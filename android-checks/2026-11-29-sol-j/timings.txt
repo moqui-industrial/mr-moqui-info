@@ -1,0 +1,129 @@
+Consent-relative milliseconds. Encoder, ICE, and send are Android clock deltas. Browser measurements use ADB clock alignment.
+baseline-211
+  211-two-browsers, encode 555, ICE 1382, send 2625, render [4763, 4810], post-send [2138, 2185]
+    android 506: nativeConsent:done sharing
+    android 506: addScreenLeg 
+    android 874: addScreenLeg:done 100003
+    android 1004: sendKey ['100001', 131076]
+    android 1499: sendKey:done ['100001', 131076, 2]
+    android 1500: sendKey ['100003', 262145]
+    android 2515: sendKey:done ['100003', 262145, 2]
+    android 2519: sendKey ['100001', 131077]
+    android 2947: sendKey:done ['100001', 131077, 2]
+    android 2947: sendKey ['100003', 262146]
+    android 3340: sendKey:done ['100003', 262146, 2]
+    browser 9411: {'workerTransform': 1407, 'workerKeyReady': 2571, 'workerFirstDecrypt': 4752, 'workerFirstFailure': 8380}
+    browser 9412: {'workerTransform': 1420, 'workerKeyReady': 2576, 'workerFirstDecrypt': 4799, 'workerFirstFailure': 8379}
+priority-1
+  211-two-browsers, encode 191, ICE 647, send 757, render [1102, 977], post-send [345, 220]
+    android 161: nativeConsent:done sharing
+    android 161: addScreenLeg 
+    android 411: addScreenLeg:done 100018
+    android 492: sendKey ['100018', 262145]
+    android 693: sendKey:done ['100018', 262145, 2]
+    android 699: sendKey ['100016', 131076]
+    browser 9411: {'workerTransform': 664, 'workerKeyReady': 751, 'receiverStats': 752, 'workerFirstDecrypt': 1095, 'workerFirstFailure': 2423}
+    browser 9412: {'workerTransform': 663, 'workerKeyReady': 748, 'receiverStats': 749, 'workerFirstDecrypt': 970}
+priority-2
+  211-two-browsers, encode 205, ICE 532, send 910, render [1373, 1312], post-send [463, 402]
+    android 114: nativeConsent:done sharing
+    android 114: addScreenLeg 
+    android 317: addScreenLeg:done 100023
+    android 401: sendKey ['100023', 262145]
+    android 811: sendKey:done ['100023', 262145, 2]
+    android 818: sendKey ['100021', 131075]
+    android 1194: sendKey:done ['100021', 131075, 2]
+    android 1194: sendKey ['100021', 131076]
+    android 1279: sendKey:done ['100021', 131076, 2]
+    android 1279: sendKey ['100023', 262146]
+    browser 9411: {'workerTransform': 548, 'receiverStats': 632, 'workerKeyReady': 838, 'workerFirstDecrypt': 1367}
+    browser 9412: {'workerTransform': 548, 'receiverStats': 712, 'workerKeyReady': 843, 'workerFirstDecrypt': 1305}
+priority-3
+  211-two-browsers, encode 205, ICE 480, send 622, render [760, 821], post-send [138, 199]
+    android 141: nativeConsent:done sharing
+    android 141: addScreenLeg 
+    android 288: addScreenLeg:done 100028
+    android 329: sendKey ['100028', 262145]
+    android 537: sendKey:done ['100028', 262145, 2]
+    android 555: sendKey ['100026', 131076]
+    browser 9411: {'workerTransform': 511, 'receiverStats': 603, 'workerKeyReady': 662, 'workerFirstDecrypt': 747}
+    browser 9412: {'workerTransform': 505, 'receiverStats': 595, 'workerKeyReady': 693, 'workerFirstDecrypt': 810}
+warm-control
+  211-two-browsers, encode 155, ICE 410, send 690, render [974, 898], post-send [284, 208]
+    android 97: nativeConsent:done sharing
+    android 97: addScreenLeg 
+    android 305: addScreenLeg:done 100033
+    android 324: sendKey ['100031', 131075]
+    android 449: sendKey:done ['100031', 131075, 2]
+    android 450: sendKey ['100033', 262145]
+    android 633: sendKey:done ['100033', 262145, 2]
+    android 639: sendKey ['100031', 131076]
+    android 899: sendKey:done ['100031', 131076, 2]
+    android 899: sendKey ['100033', 262146]
+    browser 9411: {'workerTransform': 422, 'receiverStats': 506, 'workerKeyReady': 686, 'workerFirstDecrypt': 966}
+    browser 9412: {'workerTransform': 422, 'receiverStats': 505, 'workerKeyReady': 699, 'workerFirstDecrypt': 888, 'workerFirstFailure': 2684}
+baseline-207
+  207-one-app, encode 354, ICE 1213, send 1423, render [2071, 2168], post-send [648, 745]
+    android 329: nativeConsent:done sharing
+    android 329: addScreenLeg 
+    android 1163: addScreenLeg:done 100008
+    browser 9411: {}
+    browser 9412: {}
+  207-entire-screen, encode 202, ICE 553, send 592, render [982, 897], post-send [390, 305]
+    android 268: nativeConsent:done sharing
+    android 269: addScreenLeg 
+    android 448: addScreenLeg:done 100009
+    browser 9411: {}
+    browser 9412: {}
+  207-share-before-leave, encode 184, ICE 579, send 680, render [1033, 1246], post-send [353, 566]
+    android 246: nativeConsent:done sharing
+    android 246: addScreenLeg 
+    android 400: addScreenLeg:done 100010
+    browser 9411: {}
+    browser 9412: {}
+  207-share-before-end, encode 203, ICE 851, send 906, render [2519, 1855], post-send [1613, 949]
+    android 376: nativeConsent:done sharing
+    android 376: addScreenLeg 
+    android 617: addScreenLeg:done 100014
+    browser 9411: {}
+    browser 9412: {}
+warm-207
+  207-one-app, encode 284, ICE 421, send 453, render [690, 704], post-send [237, 251]
+    android 203: nativeConsent:done sharing
+    android 203: addScreenLeg 
+    android 320: addScreenLeg:done 100038
+    browser 9411: {}
+    browser 9412: {}
+  207-entire-screen, encode 157, ICE 396, send 533, render [2177, 784], post-send [1644, 251]
+    android 130: nativeConsent:done sharing
+    android 130: addScreenLeg 
+    android 316: addScreenLeg:done 100039
+    browser 9411: {}
+    browser 9412: {}
+  207-share-before-leave, encode 158, ICE 454, send 510, render [694, 710], post-send [184, 200]
+    android 92: nativeConsent:done sharing
+    android 92: addScreenLeg 
+    android 357: addScreenLeg:done 100040
+    browser 9411: {}
+    browser 9412: {}
+  207-share-before-end, encode 193, ICE 2196, send 2236, render [2454, 3014], post-send [218, 778]
+    android 296: nativeConsent:done sharing
+    android 296: addScreenLeg 
+    android 547: addScreenLeg:done 100044
+    browser 9411: {}
+    browser 9412: {}
+packaged
+  211-two-browsers, encode 197, ICE 563, send 611, render [1782, 1815], post-send [1171, 1204]
+    android 279: nativeConsent:done sharing
+    android 279: addScreenLeg 
+    android 383: addScreenLeg:done 100054
+    android 440: sendKey ['100054', 262145]
+    android 593: sendKey:done ['100054', 262145, 2]
+    android 601: sendKey ['100052', 131076]
+    android 857: sendKey:done ['100052', 131076, 2]
+    android 857: sendKey ['100052', 131077]
+    android 1200: sendKey:done ['100052', 131077, 2]
+    android 1200: sendKey ['100054', 262146]
+    android 1296: sendKey:done ['100054', 262146, 2]
+    browser 9411: {'workerTransform': 585, 'receiverStats': 670, 'workerKeyReady': 683, 'workerFirstDecrypt': 1777}
+    browser 9412: {'workerTransform': 588, 'receiverStats': 673, 'workerKeyReady': 687, 'workerFirstDecrypt': 1809}

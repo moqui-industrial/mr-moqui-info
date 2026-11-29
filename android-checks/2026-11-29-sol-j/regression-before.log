@@ -1,0 +1,41 @@
+WebrootCall > DTX applies to Opus in every bundled audio section  PASSED (0.00s)
+WebrootCall > the other person's video coming or going in a call of two is a prompt, not a new call; not on first sight, not their hold, not in a group  PASSED (0.12s)
+WebrootCall > a call shows in the side panel on a desktop's width and on the call screen on a phone's  PASSED (0.00s)
+WebrootCall > off its screen and its panel a call is a window where windows float: Close minimizes it, Leave is on its title bar, Dock shows it, and it goes with the call  PASSED (0.00s)
+WebrootCall > Move to this device: offered for a call the user is in on another device; the push stops this page's moved leg  PASSED (0.00s)
+WebrootCall > a declined call's quick text goes to the caller's direct room, sealed in an encrypted room  PASSED (0.00s)
+WebrootCall > call waiting: a refused hold keeps the call and answers nothing; a held leg that moved or a reloaded page's held leg  PASSED (0.00s)
+WebrootCall > the mobile app's native call: its audio routes, picture-in-picture, Telecom's hold, and the held call left  PASSED (0.00s)
+WebrootCall > the app's native calls: a held call gone tells the app, one hold at a time, Telecom's mute, joined with its name  PASSED (0.02s)
+WebrootCall > the stage owner alone can capture, and takeover ends both share tracks  PASSED (0.01s)
+WebrootCall > another's snapshot asks the presenter first, and the one taken over is told who took the stage  PASSED (0.02s)
+WebrootCall > in the macOS app the share asks for the source picked in the app's list by its desktop media id  PASSED (0.00s)
+WebrootCall > the presenter sends navigation once and locates changes within the same screen  PASSED (0.02s)
+WebrootCall > a presenter's page sends what the server keeps, a follower with unsaved work pauses, and refused follow frames stay quiet  PASSED (0.01s)
+WebrootCall > screen followers confirm their own access before navigation and can pause and catch up  PASSED (0.03s)
+WebrootCall > the mobile app's native share: its screen leg's frames go to the app, the stage publishes it, another stage ends it; never in an encrypted call  PASSED (0.00s)
+WebrootCall > an encrypted call's native share: the app gets the screen leg's own keys after the others, never this page's device  FAILED (0.00s)
+WebrootCall > an encrypted call's native share asks for a sealed screen leg and gives the app its keys; an app without SFrame is refused  PASSED (0.00s)
+WebrootSFrame > every header vector encodes and decodes (the KID and CTR up to 64 bits)  PASSED (0.02s)
+WebrootSFrame > the AES-CTR with HMAC AEAD of the three CTR suites  PASSED (0.01s)
+WebrootSFrame > each cipher suite's key and salt, and its frame, encrypt and decrypt as the RFC's vectors say; a changed byte fails  PASSED (0.01s)
+WebrootSFrame > a call's frame: VP8's payload header stays in the clear (10 bytes on a keyframe, 3 on others), Opus is encrypted whole  PASSED (0.00s)
+WebrootSFrame > a call's frames come out as the sframe crate makes them (crates/moqui-rtc/testdata/sframe-call-frames.json)  PASSED (0.00s)
+WebrootSFrame > the worker's keys: a key that comes in for another leg, even under this sender's KID, is never sent with  PASSED (0.00s)
+WebrootSFrame > a receiver takes each counter once: a repeated frame or one far behind is refused, a little out of order is taken  PASSED (0.00s)
+
+Failures:
+
+FAILED WebrootCall > an encrypted call's native share: the app gets the screen leg's own keys after the others, never this page's device
+    [assertion in test]
+    Assertion failed: assert.equal
+    
+    actual:   "ME"
+    expected: "SCR"
+    
+    send the first screen key before replacing the existing page key
+
+25 features: 24 passed, 1 failed, 0 ignored, 0 skipped; 2 specs in 1.49s
+Feature time by component (serial):
+  webroot: 0.3s of 53s
+1 test failure(s)
