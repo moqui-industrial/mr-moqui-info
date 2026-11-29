@@ -1,0 +1,35 @@
+time: 2026-11-29T01:51:28-07:00
+command: python3 -B scripts/android-screen-share.py --serial emulator-5556 --app-devtools 9321 --browser-devtools 9322 --browser-origin http://localhost:18120 --out target/android-checks/2026-11-29-sol-a-row177/trial-2/steps
+--- output
+2026-11-29T01:51:30-07:00 Allow PROJECT_MEDIA for the Android fixture
+2026-11-29T01:51:31-07:00 Rotate Android to portrait
+2026-11-29T01:51:31-07:00 Start clear call
+Traceback (most recent call last):
+  File "<worktree>/scripts/android-screen-share.py", line 245, in <module>
+    main()
+    ~~~~^^
+  File "<worktree>/scripts/android-screen-share.py", line 210, in main
+    walk.run()
+    ~~~~~~~~^^
+  File "<worktree>/scripts/android-screen-share.py", line 137, in run
+    call_id = self.call(False)
+  File "<worktree>/scripts/android-screen-share.py", line 110, in call
+    wait_for(page, f"moqui.call.state.phase === 'connected' && moqui.call.state.current === {call_id}{keys}",
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+             "call connected with the requested encryption mode")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<worktree>/scripts/android-screen-share.py", line 35, in wait_for
+    return page.evaluate(f"""(async () => {{
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+        const end = performance.now() + 20000;
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+            (window.moqui?.call?.state.error ? ': ' + moqui.call.state.error : ''));
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    }})()""")
+    ^^^^^^^^^
+  File "<worktree>/scripts/android_screen_receiver.py", line 37, in evaluate
+    raise RuntimeError(exception.get("exception", {}).get("description", exception["text"]))
+RuntimeError: Error: Timed out: call connected with the requested encryption mode
+    at <anonymous>:8:15
+--- exit code: 1
