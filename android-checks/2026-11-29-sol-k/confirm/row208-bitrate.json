@@ -1,0 +1,108 @@
+{
+  "browserBefore": [
+    {
+      "protocol": "udp",
+      "nominated": true
+    },
+    {
+      "framesDecoded": 25,
+      "keyFramesDecoded": 2,
+      "pliCount": 1,
+      "bytesReceived": 129017,
+      "codec": "video/VP8"
+    }
+  ],
+  "browserAfter": [
+    {
+      "protocol": "udp",
+      "nominated": true
+    },
+    {
+      "framesDecoded": 72,
+      "keyFramesDecoded": 3,
+      "pliCount": 1,
+      "bytesReceived": 168080,
+      "codec": "video/VP8"
+    }
+  ],
+  "phoneBefore": {
+    "leg": {
+      "bytesSent": 164492,
+      "connectedMs": 1795952325784,
+      "encoderBps": 1825143,
+      "encrypted": false,
+      "estimateBps": 2338267,
+      "firstSentMs": 1795952325797,
+      "framesIn": 37,
+      "framesSent": 34,
+      "keyframeRequests": 3,
+      "kid": null,
+      "lastKeyframeRequestMs": 1795952328098,
+      "local": [
+        "127.0.0.1:41653",
+        "tcp 127.0.0.1:9"
+      ],
+      "state": "connected",
+      "unkeyed": 0
+    },
+    "capture": {
+      "state": "sharing",
+      "codec": "OMX.qcom.video.encoder.vp8",
+      "size": "640x1280",
+      "askedMs": 1795952325183,
+      "consentMs": 1795952325283,
+      "firstFrameMs": 1795952325467,
+      "frames": 39,
+      "keyframes": 5,
+      "bytes": 179661,
+      "bitrate": 1825143,
+      "lastKeyAskMs": 1795952328098,
+      "lastKeyMs": 1795952328354
+    }
+  },
+  "phoneAfter": {
+    "leg": {
+      "bytesSent": 200411,
+      "connectedMs": 1795952325784,
+      "encoderBps": 150000,
+      "encrypted": false,
+      "estimateBps": 1069973,
+      "firstSentMs": 1795952325797,
+      "framesIn": 84,
+      "framesSent": 81,
+      "keyframeRequests": 4,
+      "kid": null,
+      "lastKeyframeRequestMs": 1795952332754,
+      "local": [
+        "127.0.0.1:41653",
+        "tcp 127.0.0.1:9"
+      ],
+      "state": "connected",
+      "unkeyed": 0
+    },
+    "capture": {
+      "state": "sharing",
+      "codec": "OMX.qcom.video.encoder.vp8",
+      "size": "640x1280",
+      "askedMs": 1795952325183,
+      "consentMs": 1795952325283,
+      "firstFrameMs": 1795952325467,
+      "frames": 86,
+      "keyframes": 6,
+      "bytes": 215580,
+      "bitrate": 150000,
+      "lastKeyAskMs": 1795952332754,
+      "lastKeyMs": 1795952332845
+    }
+  },
+  "samples": [
+    {
+      "elapsedMs": 10,
+      "encoderBps": 150000,
+      "estimateBps": 2338267
+    }
+  ],
+  "forwardingLayers": [
+    "low"
+  ]
+}
