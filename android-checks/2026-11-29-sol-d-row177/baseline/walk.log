@@ -1,0 +1,42 @@
+2026-11-29T02:30:16-07:00 Android supports encrypted calls: False
+2026-11-29T02:30:16-07:00 Chromium supports encrypted calls: True
+2026-11-29T02:30:16-07:00 Allow PROJECT_MEDIA for the Android fixture
+2026-11-29T02:30:16-07:00 Rotate Android to portrait
+Rotation requested: portrait (unconfirmed)
+Warning: Requested portrait; the device owner reported no resulting orientation, so the rotation is unconfirmed.
+2026-11-29T02:30:17-07:00 Start clear call
+2026-11-29T02:30:20-07:00 Start Android native share
+2026-11-29T02:30:28-07:00 01-clear-portrait {"leg": "100002", "decoded": 2, "baseline": 1, "rendered": 2, "width": 576, "height": 1280, "received": null, "keyBaseline": 0, "keyError": null}
+./baseline/01-clear-portrait-android.png (1080x2400)
+2026-11-29T02:30:30-07:00 Rotate Android to landscape
+Rotation requested: landscape-left (unconfirmed)
+Warning: Requested landscape-left; the device owner reported no resulting orientation, so the rotation is unconfirmed.
+2026-11-29T02:30:34-07:00 02-landscape {"leg": "100002", "decoded": 39, "baseline": 37, "rendered": 3, "width": 1280, "height": 576, "received": null, "keyBaseline": 0, "keyError": null}
+./baseline/02-landscape-android.png (2400x1080)
+2026-11-29T02:30:37-07:00 Rotate Android to portrait
+Rotation requested: portrait (unconfirmed)
+Warning: Requested portrait; the device owner reported no resulting orientation, so the rotation is unconfirmed.
+2026-11-29T02:30:40-07:00 03-portrait-again {"leg": "100002", "decoded": 82, "baseline": 80, "rendered": 3, "width": 576, "height": 1280, "received": null, "keyBaseline": 0, "keyError": null}
+./baseline/03-portrait-again-android.png (1080x2400)
+2026-11-29T02:30:42-07:00 Stop the share in the call
+2026-11-29T02:30:43-07:00 04-stop
+./baseline/04-stop-android.png (1080x2400)
+2026-11-29T02:30:45-07:00 Start Android native share
+2026-11-29T02:30:48-07:00 05-share-before-leave {"leg": "100003", "decoded": 2, "baseline": 1, "rendered": 2, "width": 576, "height": 1280, "received": null, "keyBaseline": 0, "keyError": null}
+./baseline/05-share-before-leave-android.png (1080x2400)
+2026-11-29T02:30:50-07:00 Leave the call while sharing
+2026-11-29T02:30:50-07:00 06-leave
+./baseline/06-leave-android.png (1080x2400)
+2026-11-29T02:30:53-07:00 Prepare the Android crypto device
+./baseline/failure-android.png (1080x2400)
+Rotation follows the device sensor
+Traceback (most recent call last):
+  File "./walk/android-screen-share.py", line 256, in <module>
+    main()
+    ~~~~^^
+  File "./walk/android-screen-share.py", line 221, in main
+    walk.run()
+    ~~~~~~~~^^
+  File "./walk/android-screen-share.py", line 163, in run
+    raise RuntimeError(f"{label} crypto device not ready: {ready}")
+RuntimeError: Android crypto device not ready: {'reason': 'unsupportedClient', 'message': 'This call is end-to-end encrypted, and this browser cannot encrypt call media (it has no RTCRtpScriptTransform). Join it from a current Chrome, Edge, Firefox or Safari.'}

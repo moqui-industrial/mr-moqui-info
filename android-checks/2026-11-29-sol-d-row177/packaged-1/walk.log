@@ -1,0 +1,42 @@
+2026-11-29T02:52:35-07:00 Android supports encrypted calls: True
+2026-11-29T02:52:35-07:00 Chromium supports encrypted calls: True
+2026-11-29T02:52:35-07:00 Allow PROJECT_MEDIA for the Android fixture
+2026-11-29T02:52:35-07:00 Rotate Android to portrait
+Rotation requested: portrait (unconfirmed)
+Warning: Requested portrait; the device owner reported no resulting orientation, so the rotation is unconfirmed.
+2026-11-29T02:52:36-07:00 Start clear call
+2026-11-29T02:52:37-07:00 Start Android native share
+2026-11-29T02:52:41-07:00 01-clear-portrait {"leg": "100053", "decoded": 2, "baseline": 1, "rendered": 2, "width": 576, "height": 1280, "received": null, "keyBaseline": 0, "keyError": null}
+./packaged-1/01-clear-portrait-android.png (1080x2400)
+2026-11-29T02:52:42-07:00 Rotate Android to landscape
+Rotation requested: landscape-left (unconfirmed)
+Warning: Requested landscape-left; the device owner reported no resulting orientation, so the rotation is unconfirmed.
+2026-11-29T02:52:44-07:00 02-landscape {"leg": "100053", "decoded": 14, "baseline": 12, "rendered": 3, "width": 1280, "height": 576, "received": null, "keyBaseline": 0, "keyError": null}
+./packaged-1/02-landscape-android.png (2400x1080)
+2026-11-29T02:52:46-07:00 Rotate Android to portrait
+Rotation requested: portrait (unconfirmed)
+Warning: Requested portrait; the device owner reported no resulting orientation, so the rotation is unconfirmed.
+2026-11-29T02:52:47-07:00 03-portrait-again {"leg": "100053", "decoded": 31, "baseline": 30, "rendered": 1, "width": 576, "height": 1280, "received": null, "keyBaseline": 0, "keyError": null}
+./packaged-1/03-portrait-again-android.png (1080x2400)
+2026-11-29T02:52:48-07:00 Stop the share in the call
+2026-11-29T02:52:48-07:00 04-stop
+./packaged-1/04-stop-android.png (1080x2400)
+2026-11-29T02:52:49-07:00 Start Android native share
+2026-11-29T02:52:50-07:00 05-share-before-leave {"leg": "100054", "decoded": 2, "baseline": 1, "rendered": 2, "width": 576, "height": 1280, "received": null, "keyBaseline": 0, "keyError": null}
+./packaged-1/05-share-before-leave-android.png (1080x2400)
+2026-11-29T02:52:51-07:00 Leave the call while sharing
+2026-11-29T02:52:51-07:00 06-leave
+./packaged-1/06-leave-android.png (1080x2400)
+2026-11-29T02:52:52-07:00 Prepare the Android crypto device
+2026-11-29T02:52:53-07:00 Prepare the Chromium crypto device
+2026-11-29T02:52:53-07:00 Start encrypted call
+2026-11-29T02:52:54-07:00 Start Android native share
+2026-11-29T02:52:56-07:00 07-encrypted-portrait {"leg": "100057", "decoded": 3, "baseline": 1, "rendered": 3, "width": 576, "height": 1280, "received": 3, "keyBaseline": 0, "keyError": null}
+./packaged-1/07-encrypted-portrait-android.png (1080x2400)
+2026-11-29T02:52:57-07:00 08-encrypted-stop
+./packaged-1/08-encrypted-stop-android.png (1080x2400)
+2026-11-29T02:52:59-07:00 09-encrypted-leave
+./packaged-1/09-encrypted-leave-android.png (1080x2400)
+./packaged-1/last.png (1080x2400)
+Rotation follows the device sensor
+2026-11-29T02:53:01-07:00 PASS row 177

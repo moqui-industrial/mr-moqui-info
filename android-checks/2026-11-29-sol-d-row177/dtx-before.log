@@ -1,0 +1,32 @@
+WebrootCall > DTX applies to Opus in every bundled audio section  FAILED (0.00s)
+WebrootCall > the other person's video coming or going in a call of two is a prompt, not a new call; not on first sight, not their hold, not in a group  PASSED (0.12s)
+WebrootCall > a call shows in the side panel on a desktop's width and on the call screen on a phone's  PASSED (0.00s)
+WebrootCall > off its screen and its panel a call is a window where windows float: Close minimizes it, Leave is on its title bar, Dock shows it, and it goes with the call  PASSED (0.00s)
+WebrootCall > Move to this device: offered for a call the user is in on another device; the push stops this page's moved leg  PASSED (0.00s)
+WebrootCall > a declined call's quick text goes to the caller's direct room, sealed in an encrypted room  PASSED (0.00s)
+WebrootCall > call waiting: a refused hold keeps the call and answers nothing; a held leg that moved or a reloaded page's held leg  PASSED (0.00s)
+WebrootCall > the mobile app's native call: its audio routes, picture-in-picture, Telecom's hold, and the held call left  PASSED (0.00s)
+WebrootCall > the app's native calls: a held call gone tells the app, one hold at a time, Telecom's mute, joined with its name  PASSED (0.02s)
+WebrootCall > the stage owner alone can capture, and takeover ends both share tracks  PASSED (0.01s)
+WebrootCall > another's snapshot asks the presenter first, and the one taken over is told who took the stage  PASSED (0.02s)
+WebrootCall > in the macOS app the share asks for the source picked in the app's list by its desktop media id  PASSED (0.00s)
+WebrootCall > the presenter sends navigation once and locates changes within the same screen  PASSED (0.02s)
+WebrootCall > a presenter's page sends what the server keeps, a follower with unsaved work pauses, and refused follow frames stay quiet  PASSED (0.00s)
+WebrootCall > screen followers confirm their own access before navigation and can pause and catch up  PASSED (0.03s)
+WebrootCall > the mobile app's native share: its screen leg's frames go to the app, the stage publishes it, another stage ends it; never in an encrypted call  PASSED (0.00s)
+WebrootCall > an encrypted call's native share: the app gets the screen leg's own keys after the others, never this page's device  PASSED (0.60s)
+WebrootCall > an encrypted call's native share asks for a sealed screen leg and gives the app its keys; an app without SFrame is refused  PASSED (0.00s)
+
+Failures:
+
+FAILED WebrootCall > DTX applies to Opus in every bundled audio section
+    [assertion in test]
+    Assertion failed: assert.equal
+    
+    actual:   "a=group:BUNDLE 0 1\r\nm=audio 9 UDP/TLS/RTP/SAVPF 111 63\r\na=mid:0\r\na=rtpmap:111 opus/48000/2\r\na=fmtp:111 minptime=10;useinbandfec=1;usedtx=1\r\na=rtpmap:63 red/48000/2\r\na=fmtp:63 111/111\r\nm=audio 9 UDP/TLS/RTP/SAVPF 111 63\r\na=mid:1\r\na=rtpmap:111 opus/48000/2\r\na=fmtp:111 minptime=10;useinbandfec=1\r\na=rtpmap:63 red/48000/2\r\na=fmtp:63 111/111\r\n"
+    expected: "a=group:BUNDLE 0 1\r\nm=audio 9 UDP/TLS/RTP/SAVPF 111 63\r\na=mid:0\r\na=rtpmap:111 opus/48000/2\r\na=fmtp:111 minptime=10;useinbandfec=1;usedtx=1\r\na=rtpmap:63 red/48000/2\r\na=fmtp:63 111/111\r\nm=audio 9 UDP/TLS/RTP/SAVPF 111 63\r\na=mid:1\r\na=rtpmap:111 opus/48000/2\r\na=fmtp:111 minptime=10;useinbandfec=1;usedtx=1\r\na=rtpmap:63 red/48000/2\r\na=fmtp:63 111/111\r\n"
+
+18 features: 17 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 1.66s
+Feature time by component (serial):
+  webroot: 0.8s of 53s
+1 test failure(s)

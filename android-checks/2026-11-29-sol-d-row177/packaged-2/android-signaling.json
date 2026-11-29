@@ -1,0 +1,473 @@
+[
+  {
+    "direction": "out",
+    "rtc": "join",
+    "sdp": [
+      "a=group:BUNDLE 0",
+      "m=audio 9 UDP/TLS/RTP/SAVPF 111 63 9 0 8 13 110 126",
+      "a=mid:0",
+      "a=sendonly",
+      "a=rtpmap:111 opus/48000/2",
+      "a=fmtp:111 minptime=10;useinbandfec=1",
+      "a=rtpmap:63 red/48000/2",
+      "a=fmtp:63 111/111",
+      "a=rtpmap:9 G722/8000",
+      "a=rtpmap:0 PCMU/8000",
+      "a=rtpmap:8 PCMA/8000",
+      "a=rtpmap:13 CN/8000",
+      "a=rtpmap:110 telephone-event/48000",
+      "a=rtpmap:126 telephone-event/8000"
+    ]
+  },
+  {
+    "direction": "in",
+    "rtc": "joined",
+    "sdp": [
+      "a=group:BUNDLE 0",
+      "m=audio 9 UDP/TLS/RTP/SAVPF 63 111",
+      "a=mid:0",
+      "a=recvonly",
+      "a=rtpmap:111 opus/48000/2",
+      "a=fmtp:111 minptime=10;useinbandfec=1",
+      "a=rtpmap:63 red/48000/2",
+      "a=fmtp:63 111/111"
+    ]
+  },
+  {
+    "direction": "out",
+    "rtc": "candidate"
+  },
+  {
+    "direction": "out",
+    "rtc": "candidate"
+  },
+  {
+    "direction": "out",
+    "rtc": "publish"
+  },
+  {
+    "direction": "in",
+    "rtc": "stage"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "in",
+    "rtc": "offer",
+    "sdp": [
+      "a=group:BUNDLE 0 MRg",
+      "m=audio 9 UDP/TLS/RTP/SAVPF 63 111",
+      "a=mid:0",
+      "a=recvonly",
+      "a=rtpmap:111 opus/48000/2",
+      "a=fmtp:111 minptime=10;useinbandfec=1",
+      "a=rtpmap:63 red/48000/2",
+      "a=fmtp:63 111/111",
+      "m=audio 9 UDP/TLS/RTP/SAVPF 63 111",
+      "a=mid:MRg",
+      "a=sendonly",
+      "a=rtpmap:111 opus/48000/2",
+      "a=fmtp:111 minptime=10;useinbandfec=1",
+      "a=rtpmap:63 red/48000/2",
+      "a=fmtp:63 111/111"
+    ]
+  },
+  {
+    "direction": "out",
+    "rtc": "subscribe"
+  },
+  {
+    "direction": "out",
+    "rtc": "answer",
+    "sdp": [
+      "a=group:BUNDLE 0 MRg",
+      "m=audio 51866 UDP/TLS/RTP/SAVPF 63 111",
+      "a=mid:0",
+      "a=sendonly",
+      "a=rtpmap:63 red/48000/2",
+      "a=fmtp:63 111/111",
+      "a=rtpmap:111 opus/48000/2",
+      "a=fmtp:111 minptime=10;useinbandfec=1",
+      "m=audio 9 UDP/TLS/RTP/SAVPF 63 111",
+      "a=mid:MRg",
+      "a=recvonly",
+      "a=rtpmap:63 red/48000/2",
+      "a=fmtp:63 111/111",
+      "a=rtpmap:111 opus/48000/2",
+      "a=fmtp:111 minptime=10;useinbandfec=1"
+    ]
+  },
+  {
+    "direction": "in",
+    "rtc": "connected"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "in",
+    "rtc": "quality"
+  },
+  {
+    "direction": "in",
+    "rtc": "quality"
+  },
+  {
+    "direction": "out",
+    "rtc": "join",
+    "sdp": [
+      "a=group:BUNDLE dJV",
+      "m=video 9 UDP/TLS/RTP/SAVPF 96 97",
+      "a=mid:dJV",
+      "a=sendonly",
+      "a=rtpmap:96 VP8/90000",
+      "a=rtpmap:97 rtx/90000",
+      "a=fmtp:97 apt=96"
+    ]
+  },
+  {
+    "direction": "out",
+    "rtc": "stage"
+  },
+  {
+    "direction": "in",
+    "rtc": "stage"
+  },
+  {
+    "direction": "in",
+    "rtc": "stage"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "in",
+    "rtc": "participant"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "out",
+    "rtc": "subscribe"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "out",
+    "rtc": "publish"
+  },
+  {
+    "direction": "in",
+    "rtc": "stage"
+  },
+  {
+    "direction": "in",
+    "rtc": "stage"
+  },
+  {
+    "direction": "in",
+    "rtc": "quality"
+  },
+  {
+    "direction": "in",
+    "rtc": "activeSpeaker"
+  },
+  {
+    "direction": "in",
+    "rtc": "activeSpeaker"
+  },
+  {
+    "direction": "out",
+    "rtc": "leave"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "in",
+    "rtc": "participant"
+  },
+  {
+    "direction": "in",
+    "rtc": "stage"
+  },
+  {
+    "direction": "out",
+    "rtc": "join",
+    "sdp": [
+      "a=group:BUNDLE EbT",
+      "m=video 9 UDP/TLS/RTP/SAVPF 96 97",
+      "a=mid:EbT",
+      "a=sendonly",
+      "a=rtpmap:96 VP8/90000",
+      "a=rtpmap:97 rtx/90000",
+      "a=fmtp:97 apt=96"
+    ]
+  },
+  {
+    "direction": "out",
+    "rtc": "stage"
+  },
+  {
+    "direction": "in",
+    "rtc": "stage"
+  },
+  {
+    "direction": "in",
+    "rtc": "stage"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "in",
+    "rtc": "participant"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "out",
+    "rtc": "subscribe"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "out",
+    "rtc": "publish"
+  },
+  {
+    "direction": "in",
+    "rtc": "stage"
+  },
+  {
+    "direction": "in",
+    "rtc": "stage"
+  },
+  {
+    "direction": "out",
+    "rtc": "leave"
+  },
+  {
+    "direction": "out",
+    "rtc": "release"
+  },
+  {
+    "direction": "out",
+    "rtc": "join",
+    "sdp": [
+      "a=group:BUNDLE 0",
+      "m=audio 9 UDP/TLS/RTP/SAVPF 111 9 0 8 13 110 126",
+      "a=mid:0",
+      "a=sendonly",
+      "a=rtpmap:111 opus/48000/2",
+      "a=fmtp:111 minptime=10;useinbandfec=1",
+      "a=rtpmap:9 G722/8000",
+      "a=rtpmap:0 PCMU/8000",
+      "a=rtpmap:8 PCMA/8000",
+      "a=rtpmap:13 CN/8000",
+      "a=rtpmap:110 telephone-event/48000",
+      "a=rtpmap:126 telephone-event/8000"
+    ]
+  },
+  {
+    "direction": "in",
+    "rtc": "joined",
+    "sdp": [
+      "a=group:BUNDLE 0",
+      "m=audio 9 UDP/TLS/RTP/SAVPF 111",
+      "a=mid:0",
+      "a=recvonly",
+      "a=rtpmap:111 opus/48000/2",
+      "a=fmtp:111 minptime=10;useinbandfec=1"
+    ]
+  },
+  {
+    "direction": "out",
+    "rtc": "candidate"
+  },
+  {
+    "direction": "out",
+    "rtc": "candidate"
+  },
+  {
+    "direction": "out",
+    "rtc": "publish"
+  },
+  {
+    "direction": "in",
+    "rtc": "stage"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "in",
+    "rtc": "offer",
+    "sdp": [
+      "a=group:BUNDLE 0 dbQ",
+      "m=audio 9 UDP/TLS/RTP/SAVPF 111",
+      "a=mid:0",
+      "a=recvonly",
+      "a=rtpmap:111 opus/48000/2",
+      "a=fmtp:111 minptime=10;useinbandfec=1",
+      "m=audio 9 UDP/TLS/RTP/SAVPF 111",
+      "a=mid:dbQ",
+      "a=sendonly",
+      "a=rtpmap:111 opus/48000/2",
+      "a=fmtp:111 minptime=10;useinbandfec=1"
+    ]
+  },
+  {
+    "direction": "out",
+    "rtc": "subscribe"
+  },
+  {
+    "direction": "out",
+    "rtc": "answer",
+    "sdp": [
+      "a=group:BUNDLE 0 dbQ",
+      "m=audio 56713 UDP/TLS/RTP/SAVPF 111",
+      "a=mid:0",
+      "a=sendonly",
+      "a=rtpmap:111 opus/48000/2",
+      "a=fmtp:111 minptime=10;useinbandfec=1",
+      "m=audio 9 UDP/TLS/RTP/SAVPF 111",
+      "a=mid:dbQ",
+      "a=recvonly",
+      "a=rtpmap:111 opus/48000/2",
+      "a=fmtp:111 minptime=10;useinbandfec=1"
+    ]
+  },
+  {
+    "direction": "in",
+    "rtc": "connected"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "in",
+    "rtc": "quality"
+  },
+  {
+    "direction": "in",
+    "rtc": "quality"
+  },
+  {
+    "direction": "out",
+    "rtc": "join",
+    "sdp": [
+      "a=group:BUNDLE oYc",
+      "m=video 9 UDP/TLS/RTP/SAVPF 96 97",
+      "a=mid:oYc",
+      "a=sendonly",
+      "a=rtpmap:96 VP8/90000",
+      "a=rtpmap:97 rtx/90000",
+      "a=fmtp:97 apt=96"
+    ]
+  },
+  {
+    "direction": "out",
+    "rtc": "stage"
+  },
+  {
+    "direction": "in",
+    "rtc": "stage"
+  },
+  {
+    "direction": "in",
+    "rtc": "stage"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "in",
+    "rtc": "participant"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "out",
+    "rtc": "subscribe"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "out",
+    "rtc": "publish"
+  },
+  {
+    "direction": "in",
+    "rtc": "stage"
+  },
+  {
+    "direction": "in",
+    "rtc": "stage"
+  },
+  {
+    "direction": "in",
+    "rtc": "quality"
+  },
+  {
+    "direction": "out",
+    "rtc": "leave"
+  },
+  {
+    "direction": "in",
+    "rtc": "track"
+  },
+  {
+    "direction": "in",
+    "rtc": "participant"
+  },
+  {
+    "direction": "in",
+    "rtc": "stage"
+  },
+  {
+    "direction": "in",
+    "rtc": "quality"
+  },
+  {
+    "direction": "out",
+    "rtc": "leave"
+  },
+  {
+    "direction": "out",
+    "rtc": "release"
+  }
+]
