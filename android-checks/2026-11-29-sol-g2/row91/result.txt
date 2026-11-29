@@ -1,0 +1,22 @@
+2026-11-29T03:28:14-07:00 Tapped Download with Wi-Fi-only checked
+2026-11-29T03:28:14-07:00 Package request bytes=0-915400; upstream bytes=0-131071
+2026-11-29T03:28:14-07:00 Package response HTTP 206, bytes 0-131071/915401, 131072 bytes
+2026-11-29T03:28:14-07:00 Package request bytes=131072-915400; upstream bytes=131072-915400
+2026-11-29T03:28:14-07:00 Verified 131072 bytes saved in the part file
+2026-11-29T03:28:15-07:00 Inject Android process death with am crash 29211
+2026-11-29T03:28:15-07:00 Original app PID 29211 ended during the blocked range
+2026-11-29T03:28:46-07:00 Package request bytes=131072-915400; upstream bytes=131072-915400
+2026-11-29T03:28:46-07:00 Package response HTTP 206, bytes 131072-915400/915401, 784329 bytes
+2026-11-29T03:28:47-07:00 Worker wrote an installed manifest while the app activity was closed
+LaunchState: WARM
+2026-11-29T03:28:53-07:00 Installed revision 1, 907417 bytes
+2026-11-29T03:28:54-07:00 kill: passed
+2026-11-29T03:28:55-07:00 Confirm sign-out from account menu
+2026-11-29T03:28:56-07:00 No package manifests after shared-device sign-out
+2026-11-29T03:28:58-07:00 Screenshot row91-shared-signed-back-in
+2026-11-29T03:28:58-07:00 Confirm sign-out from account menu
+{"kill": "passed", "shared sign-out": "passed"}
+11-29 03:28:14.110 29211 29211 D WM-WorkerWrapper: Starting work for org.moqui.mobile.PackageDownloadWorker
+11-29 03:28:45.388  1478  1514 I ActivityManager: Start proc 29413:org.moqui.mobile.solg2/u0a208 for service {org.moqui.mobile.solg2/androidx.work.impl.background.systemjob.SystemJobService}
+11-29 03:28:46.598 29413 29413 D WM-WorkerWrapper: Starting work for org.moqui.mobile.PackageDownloadWorker
+11-29 03:28:46.924 29413 29435 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=47f0b63f-20ba-4d4f-bc2d-54ea2ce6c115, tags={ org.moqui.mobile.PackageDownloadWorker,moqui-map-packages/<fixture> } ]

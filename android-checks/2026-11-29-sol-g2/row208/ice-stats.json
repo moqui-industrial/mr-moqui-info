@@ -1,0 +1,157 @@
+{
+  "phone": {
+    "phase": "connected",
+    "connection": "connected",
+    "ice": "connected",
+    "candidates": [
+      {
+        "id": "I2EILGxRJ",
+        "type": "local-candidate",
+        "protocol": "udp",
+        "candidateType": "host",
+        "loopback": false
+      },
+      {
+        "id": "IGIKMkvew",
+        "type": "local-candidate",
+        "protocol": "tcp",
+        "candidateType": "host",
+        "tcpType": "active",
+        "loopback": false
+      },
+      {
+        "id": "II6O/kecH",
+        "type": "remote-candidate",
+        "protocol": "udp",
+        "candidateType": "host",
+        "loopback": true
+      },
+      {
+        "id": "ISUhGcjLK",
+        "type": "remote-candidate",
+        "protocol": "tcp",
+        "candidateType": "host",
+        "tcpType": "passive",
+        "loopback": true
+      },
+      {
+        "id": "IWMUeb/b9",
+        "type": "local-candidate",
+        "protocol": "tcp",
+        "candidateType": "prflx",
+        "tcpType": "active",
+        "loopback": true
+      },
+      {
+        "id": "IbdrZa0m1",
+        "type": "local-candidate",
+        "protocol": "tcp",
+        "candidateType": "host",
+        "tcpType": "active",
+        "loopback": false
+      },
+      {
+        "id": "IkavaSLfm",
+        "type": "local-candidate",
+        "protocol": "udp",
+        "candidateType": "host",
+        "loopback": false
+      }
+    ],
+    "pairs": [
+      {
+        "local": "IWMUeb/b9",
+        "remote": "ISUhGcjLK",
+        "state": "succeeded",
+        "nominated": true,
+        "requests": 7,
+        "responses": 7
+      },
+      {
+        "local": "IkavaSLfm",
+        "remote": "II6O/kecH",
+        "state": "in-progress",
+        "nominated": false,
+        "requests": 17,
+        "responses": 0
+      }
+    ]
+  },
+  "browser": {
+    "phase": "connected",
+    "connection": "connected",
+    "ice": "connected",
+    "candidates": [
+      {
+        "id": "I+ggykVEG",
+        "type": "local-candidate",
+        "protocol": "udp",
+        "candidateType": "host",
+        "loopback": false
+      },
+      {
+        "id": "I/Q4zk4Hv",
+        "type": "local-candidate",
+        "protocol": "udp",
+        "candidateType": "host",
+        "loopback": false
+      },
+      {
+        "id": "IAxoIWNN4",
+        "type": "local-candidate",
+        "protocol": "udp",
+        "candidateType": "host",
+        "loopback": false
+      },
+      {
+        "id": "IC5n9jvhW",
+        "type": "local-candidate",
+        "protocol": "tcp",
+        "candidateType": "host",
+        "tcpType": "active",
+        "loopback": false
+      },
+      {
+        "id": "ITg4Fix0z",
+        "type": "local-candidate",
+        "protocol": "tcp",
+        "candidateType": "host",
+        "tcpType": "active",
+        "loopback": false
+      },
+      {
+        "id": "IqLnPfpra",
+        "type": "local-candidate",
+        "protocol": "tcp",
+        "candidateType": "host",
+        "tcpType": "active",
+        "loopback": false
+      },
+      {
+        "id": "IrDNGz5K1",
+        "type": "remote-candidate",
+        "protocol": "udp",
+        "candidateType": "host",
+        "loopback": true
+      }
+    ],
+    "pairs": [
+      {
+        "local": "I/Q4zk4Hv",
+        "remote": "IrDNGz5K1",
+        "state": "succeeded",
+        "nominated": false,
+        "requests": 1,
+        "responses": 1
+      },
+      {
+        "local": "IAxoIWNN4",
+        "remote": "IrDNGz5K1",
+        "state": "succeeded",
+        "nominated": true,
+        "requests": 8,
+        "responses": 8
+      }
+    ]
+  }
+}
