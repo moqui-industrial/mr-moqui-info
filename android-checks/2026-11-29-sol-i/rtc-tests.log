@@ -1,0 +1,118 @@
+guard: waiting for the build lock
+   Compiling moqui-rtc v0.1.0 (crates/moqui-rtc)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 11.49s
+     Running unittests src/lib.rs (target/debug/build/moqui-rtc/900ffbfdeed760d7/out/moqui_rtc-900ffbfdeed760d7)
+
+running 94 tests
+test audio::tests::a_full_queue_drops_and_counts_rather_than_blocks ... ok
+test audio::tests::g711_matches_the_reference_points_and_round_trips ... ok
+test audio::tests::an_opus_packet_is_checked_before_it_is_decoded ... ok
+test audio::tests::a_panic_in_the_opus_decoder_drops_one_packet ... ok
+test audio::tests::the_mixer_gives_each_leg_everyone_but_itself ... ok
+test record::tests::a_lowered_total_limit_stops_the_recording_there_and_a_higher_one_changes_nothing ... ok
+test record::tests::a_segment_past_its_cap_is_cut_and_the_total_stops_the_recording ... ok
+test record::tests::a_video_cut_waits_for_a_keyframe_and_layers_switch_at_keyframes ... ok
+test record::tests::a_gap_is_a_jump_in_granule_positions_at_a_page_boundary ... ok
+test record::tests::ogg_opus_pages_carry_the_headers_checksums_and_granule_positions ... ok
+test record::tests::opus_packet_samples_follow_the_toc ... ok
+test audio::tests::opus_conceals_and_recovers_a_lost_frame ... ok
+test record::tests::webm_is_ebml_with_the_vp8_track_keyframe_clusters_and_cues ... ok
+test record::tests::mixed_only_writes_no_tracks_and_a_failing_spool_is_an_error ... ok
+test audio::tests::malformed_opus_packets_are_dropped_not_a_panic ... ok
+test audio::tests::the_jitter_buffer_recovers_conceals_and_drops_late_frames ... ok
+test audio::tests::the_jitter_buffer_puts_reordered_frames_back_in_order ... ok
+test audio::tests::g722_codes_the_reference_vector_and_round_trips_a_tone ... ok
+test audio::tests::a_legs_microphone_and_screen_audio_are_two_streams_of_one_input ... ok
+test audio::tests::a_room_decodes_and_mixes_three_legs ... ok
+test sfu::network_tests::network_profiles ... ignored, measurement: prints the in-memory network profiles of plans/Comms-Messaging.md §8.4
+test audio::tests::codecs_by_name_report_their_rates ... ok
+test record::tests::tracks_and_the_mix_are_files_and_a_pause_starts_the_next_period ... ok
+test sfu::network_tests::the_answer_has_fec_red_nack_and_rtx ... ok
+test sfu::relay_tests::a_leg_node_takes_no_new_link_from_its_origin ... ok
+test sfu::audio_tests::a_consumer_that_falls_behind_drops_frames_and_forwarding_goes_on ... ok
+test sfu::network_tests::a_new_interface_with_an_ice_restart_loses_under_a_second ... ok
+test sfu::network_tests::a_call_over_a_long_round_trip_connects_within_two_seconds ... ok
+test sfu::relay_tests::a_link_that_never_connects_is_dropped_as_unreachable ... ok
+test sfu::relay_tests::a_room_that_ended_takes_no_late_link_and_a_leg_node_none_from_its_origin ... ok
+test sfu::relay_tests::a_room_on_two_nodes_carries_media_both_ways_over_one_link ... ok
+test sfu::network_tests::jitter_with_reordering_leaves_no_long_audio_gap ... ok
+test sfu::relay_tests::links_past_the_caps_are_refused_explicitly ... ok
+test sfu::relay_tests::a_remote_follow_share_is_private_to_remote_guests_even_with_a_recorder ... ok
+test sfu::audio_tests::a_mix_minus_goes_out_through_an_injected_leg_and_is_heard ... ok
+test sfu::network_tests::red_keeps_the_audio_through_ten_percent_loss ... ok
+test sfu::tests::a_follow_presenters_first_tracks_are_camera_and_microphone ... ok
+test sfu::relay_tests::an_audio_only_tap_brings_no_video_across_and_a_video_tap_the_high_layer ... ok
+test sfu::tests::a_peers_timer_fires_with_no_traffic ... ok
+test sfu::tests::a_room_holds_its_limit ... ok
+test sfu::relay_tests::tracks_of_a_leg_at_the_leg_node_reach_the_origin_s_taps_in_every_layer ... ok
+test sfu::relay_tests::the_link_closes_when_the_leg_node_s_last_leg_leaves_or_the_room_ends ... ok
+test sfu::network_tests::heavy_and_burst_loss_keep_the_call_up ... ok
+test sfu::tests::a_leg_that_joins_after_new_tcp_candidates_is_offered_them ... ok
+test audio::tests::opus_round_trips_a_tone_at_its_level ... ok
+test sfu::tests::a_room_s_publishers_are_asked_for_keyframes ... ok
+test sfu::tests::an_older_generation_is_refused_and_a_newer_replaces ... ok
+test sfu::tests::browser_mdns_host_candidates_do_not_drop_renegotiation ... ok
+test sfu::tests::a_screen_share_opens_as_its_own_track_and_ends_on_the_others ... ok
+test sfu::tests::a_subscription_caps_the_layer ... ok
+test sfu::tests::a_screen_leg_only_publishes_and_its_video_is_the_screen ... ok
+test sfu::tests::ice_tcp_reaches_a_client_without_udp ... ok
+test sfu::relay_tests::a_lost_link_is_reported_and_a_new_link_replaces_it ... ok
+test sfu::tests::leaving_stops_the_tracks_on_the_others ... ok
+test sfu::tests::ice_restart_keeps_the_media ... ok
+test sfu::tests::a_follow_screen_a_member_does_not_receive_leaves_the_cameras_their_bandwidth ... ok
+test sfu::tests::rtp_that_fails_its_srtp_authentication_is_dropped_at_the_sfu ... ok
+test sfu::tests::sfu_work_per_packet_by_rooms ... ignored, measurement: prints SFU work per packet as independent rooms grow
+test sfu::tests::following_a_screen_forwards_its_video_only_to_a_guest ... ok
+test sfu::tests::media_is_taken_out_and_put_in ... ok
+test sfu::tests::a_subscriber_below_the_floor_gets_audio_only ... ok
+test sfu::tests::the_media_servers_dtls_and_srtp_take_only_strong_suites ... ok
+test sfu::tests::the_address_index_follows_a_moved_peer_and_forgets_one_that_left ... ok
+test sfu::tests::two_parties_send_each_other_audio_and_video ... ok
+test turn::tests::a_leg_holds_its_quota_over_all_of_its_usernames ... ok
+test turn::tests::a_legs_credential_relays_to_and_from_a_media_node ... ok
+test turn::tests::a_listener_added_later_serves_and_the_policy_applies_in_place ... ok
+test turn::tests::a_node_that_takes_no_links_reads_no_pairing_in_a_username ... ok
+test sfu::tests::the_sfu_gives_way_when_both_offer_at_once ... ok
+test turn::tests::a_pairing_paired_again_under_its_id_refuses_the_credentials_from_before ... ok
+test turn::tests::a_pairings_leg_is_never_an_xmpp_users_own ... ok
+test turn::tests::a_pairings_credential_is_taken_only_with_its_own_secret_while_it_is_paired ... ok
+test turn::tests::a_stream_is_split_into_stun_messages_and_channel_data ... ok
+test turn::tests::a_username_holds_its_quota ... ok
+test turn::tests::a_username_is_kept_only_for_a_request_that_proves_its_password ... ok
+test sfu::tests::five_parties_each_get_the_other_four ... ok
+test turn::tests::a_peer_that_is_no_media_node_is_refused ... ok
+test turn::tests::an_xmpp_users_credential_reaches_no_address_in_the_64_of_the_hosts_own ... ok
+test turn::tests::an_xmpp_users_credential_reaches_no_other_port_of_the_servers_own_addresses ... ok
+test turn::tests::an_xmpp_users_credential_reaches_none_of_the_hosts_own_addresses ... ok
+test turn::tests::an_expired_credential_or_a_name_that_is_not_ours_is_refused ... ok
+test turn::tests::an_xmpp_users_credential_relays_to_public_addresses_only ... ok
+test turn::tests::another_port_on_a_media_node_is_refused ... ok
+test turn::tests::an_allocate_is_remembered_only_while_the_server_allocates_for_it ... ok
+test turn::tests::revoking_a_leg_closes_its_relay_and_refuses_it_after ... ok
+test sfu::tests::the_loudest_leg_becomes_the_active_speaker ... ok
+test sfu::tests::the_stage_forwards_only_its_presenters_screen_and_screen_audio ... ok
+test sfu::relay_tests::a_track_crosses_in_the_layers_up_to_the_highest_wanted_behind_the_link ... ok
+test audio::tests::resampling_keeps_the_voice_band_and_stops_aliases ... ok
+test sfu::network_tests::a_bandwidth_step_moves_the_layer_down_and_back_up ... ok
+test sfu::tests::native_screen_bitrate_follows_the_highest_viewer_request ... ok
+test sfu::tests::simulcast_layer_follows_the_bandwidth_estimate ... ok
+test sfu::tests::an_idle_rooms_peers_are_not_polled_by_another_rooms_traffic ... ok
+test sfu::network_tests::outages_recover_within_two_seconds ... ok
+
+test result: ok. 92 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; finished in 4.64s
+
+     Running tests/sframe.rs (target/debug/build/moqui-rtc/c6ccd877b179bfe4/out/sframe-c6ccd877b179bfe4)
+
+running 3 tests
+test a_call_s_frames_are_what_the_browser_makes ... ok
+test the_rfc_header_vectors_encode_and_decode ... ok
+test the_rfc_frame_vectors_encrypt_and_decrypt_in_every_suite ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests moqui_rtc
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
