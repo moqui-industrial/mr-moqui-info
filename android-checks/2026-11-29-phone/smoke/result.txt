@@ -1,0 +1,36 @@
+time: 2026-11-29T01:58:36-07:00
+command: scripts/android-smoke.sh target/android-checks/2026-11-29-phone/before/initial-shell.png
+--- output
+== starting org.moqui.mobile
+== a notification tap another app makes up opens no page
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+   refused, and no page opened
+== frames: only the main frame has the IPC
+page: http://moqui-shell.localhost/
+main frame: ipc, internals, moquiDesktop = object,object,object
+frame at chrome-error://chromewebdata/: ipc, internals, moquiDesktop = undefined,undefined,undefined
+frame at chrome-error://chromewebdata/: ipc, internals, moquiDesktop = undefined,undefined,undefined
+frame at chrome-error://chromewebdata/: ipc, internals, moquiDesktop = undefined,undefined,undefined
+the shell's CSP refused the frames of other origins (give a server path to check a server page)
+ok: only the main frame has the IPC
+== backing out of the app, and starting it again
+   the activity's process (13815) ended; 14098 is the outbox's background send
+    --------- beginning of main
+    --------- beginning of system
+    11-29 01:58:45.558 13815 13853 I moqui-mobile: moqui_mobile::android: TLS verifier initialized
+    11-29 01:58:45.766 13815 13849 I moqui-mobile: moqui_mobile: moqui-mobile: the client started in /data/user/0/org.moqui.mobile/client, as "MR Moqui on Pixel 2 XL"
+    11-29 01:58:46.599 13815 13815 I moqui-mobile: moqui_mobile: moqui-mobile: the shell loaded
+    11-29 01:58:47.680 13815 13849 I moqui-mobile: moqui_mobile: moqui-mobile: paused, the mirror stopped
+    11-29 01:58:47.711 13815 13815 W moqui-mobile: moqui_mobile::commands: moqui-mobile: a notification's tap the app did not sign for the current account opens no page
+    11-29 01:58:47.712 13815 13849 I moqui-mobile: moqui_mobile: moqui-mobile: resumed
+    11-29 01:59:00.883 13815 13849 I moqui-mobile: moqui_mobile: moqui-mobile: paused, the mirror stopped
+    11-29 01:59:01.759 13815 13849 I moqui-mobile: moqui_mobile: moqui-mobile: the activity ended, the client stopped
+    --------- beginning of crash
+    11-29 01:59:06.960 14098 14162 I moqui-mobile: moqui_mobile::android: TLS verifier initialized
+    11-29 01:59:06.982 14098 14162 I moqui-mobile: Outbox: a background send ran (round 0)
+    --------- beginning of system
+    --------- beginning of main
+    11-29 01:59:10.556 14098 14185 I moqui-mobile: moqui_mobile: moqui-mobile: the client started in /data/user/0/org.moqui.mobile/client, as "MR Moqui on Pixel 2 XL"
+    11-29 01:59:11.252 14098 14098 I moqui-mobile: moqui_mobile: moqui-mobile: the shell loaded
+ok: the shell loaded, frames have no IPC, a forged notification tap opened no page, a relaunch after backing out loads it again (screenshot: target/android-checks/2026-11-29-phone/before/initial-shell.png)
+--- exit code: 0
