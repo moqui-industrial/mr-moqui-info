@@ -1,0 +1,11 @@
+Provider Mozilla/5.0 (Linux; Android 11; Pixel 2 XL Build/RQ3A.211001.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/98.0.4758.87 Mobile Safari/537.36
+Signed in row109-a
+Signed in row109-b
+Switched to row109-a
+GET /row109/main Sec-Fetch-Site=same-origin
+Storage seeded [localStorage, IndexedDB, Cache Storage] ['fixture', 1, 1]
+GET /row109/frame-get Sec-Fetch-Site=cross-site
+GET /row109/main-get Sec-Fetch-Site=same-origin
+Switched to row109-b
+GET /row109/main Sec-Fetch-Site=same-origin
+Storage after switch [localStorage, IndexedDB, Cache Storage] [None, 0, 0]
