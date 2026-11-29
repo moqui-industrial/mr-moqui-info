@@ -1,0 +1,21 @@
+diff --git a/crates/moqui-mobile/gen/android/app/src/androidTest/java/org/moqui/mobile/PageStorageTest.kt b/crates/moqui-mobile/gen/android/app/src/androidTest/java/org/moqui/mobile/PageStorageTest.kt
+index 3b0b876b7..6e54b43f1 100644
+--- a/crates/moqui-mobile/gen/android/app/src/androidTest/java/org/moqui/mobile/PageStorageTest.kt
++++ b/crates/moqui-mobile/gen/android/app/src/androidTest/java/org/moqui/mobile/PageStorageTest.kt
+@@ -10,6 +10,7 @@ import android.webkit.WebResourceRequest
+ import android.webkit.WebResourceResponse
+ import android.webkit.WebView
+ import android.webkit.WebViewClient
++import androidx.webkit.WebViewFeature
+ import androidx.test.ext.junit.runners.AndroidJUnit4
+ import androidx.test.platform.app.InstrumentationRegistry
+ import java.util.concurrent.LinkedBlockingQueue
+@@ -52,6 +53,8 @@ class PageStorageTest {
+             """.trimIndent(), """["fixture",1,1,1]""")
+ 
+             runner.runOnMainSync {
++                println("row109 DELETE_BROWSING_DATA " +
++                    WebViewFeature.isFeatureSupported(WebViewFeature.DELETE_BROWSING_DATA))
+                 PageStorage.clear(context) { results.add(it.toString()) }
+             }
+             assertEquals("storage clear completed", "true", result())

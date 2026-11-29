@@ -1,0 +1,9 @@
+Open market://details?id=com.google.android.webview on the Pixel 2 XL.
+Android resolves the Play Store package to FakeStore, with no market activity.
+Open the same listing in Aurora Store, the phone's Google Play client.
+After retrying the listing, confirm Open. Verify Google LLC and version 159.0.8154.33.
+Tap Install at 1070,784. Confirm Android's Install dialog at 1166,1610.
+Android lists the Google package as valid and keeps the old AOSP package selected.
+Select the Google provider with:
+  adb shell cmd webviewupdate set-webview-implementation com.google.android.webview
+Confirm the active provider and Wi-Fi state in device.txt.

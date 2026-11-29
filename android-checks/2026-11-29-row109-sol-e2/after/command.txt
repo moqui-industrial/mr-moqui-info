@@ -1,0 +1,62 @@
+Started 2026-11-29T03:04:28-07:00
+Command: install the ARM64 app and instrumentation APKs, run the loopback walk and PageStorageTest
+device
+Performing Streamed Install
+Success
+Performing Streamed Install
+Success
+18176
+Starting: Intent { cmp=org.moqui.mobile.row109e2/org.moqui.mobile.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: org.moqui.mobile.row109e2/org.moqui.mobile.MainActivity
+TotalTime: 1048
+WaitTime: 1050
+Complete
+11-29 03:04:36.091 22970 22970 I moqui-mobile: moqui_mobile: moqui-mobile: the shell loaded
+9376
+Provider Mozilla/5.0 (Linux; Android 11; Pixel 2 XL Build/RQ3A.211001.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/159.0.8154.33 Mobile Safari/537.36
+Signed in row109-a
+Signed in row109-b
+Switched to row109-a
+GET /row109/main Sec-Fetch-Site=same-origin
+Storage seeded [localStorage, IndexedDB, Cache Storage] ['fixture', 1, 1]
+Captured before-switch.png at 2026-11-29T03:04:38.673848-07:00
+GET /row109/frame-get Sec-Fetch-Site=cross-site
+GET /row109/main-get Sec-Fetch-Site=same-origin
+Switched to row109-b
+GET /row109/main Sec-Fetch-Site=same-origin
+Storage after switch [localStorage, IndexedDB, Cache Storage] [None, 0, 0]
+Captured after-switch.png at 2026-11-29T03:04:40.082393-07:00
+INSTRUMENTATION_STATUS: class=org.moqui.mobile.PageStorageTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stream=
+org.moqui.mobile.PageStorageTest:
+INSTRUMENTATION_STATUS: test=clearsAllAppOriginStorageBeforeAnotherDocumentOpens
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=org.moqui.mobile.PageStorageTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=clearsAllAppOriginStorageBeforeAnotherDocumentOpens
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 0.478
+
+OK (1 test)
+
+
+INSTRUMENTATION_CODE: -1
+11-29 03:04:42.289 23220 23243 I System.out: row109 seed ["fixture",1,1,1]
+11-29 03:04:42.305 23220 23220 I System.out: row109 DELETE_BROWSING_DATA true
+11-29 03:04:42.389 23220 23243 I System.out: row109 verify [null,0,0,0]
+Success
+Success
+wifi_on=1
+Remaining test mappings and packages (empty on success)
+Exit request sent.
+Exit 0 at 2026-11-29T03:04:43-07:00
