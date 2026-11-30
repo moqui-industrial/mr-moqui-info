@@ -7,7 +7,8 @@ here; its docs say what a test checks, not where a run's evidence is.
 | Directory | What is in it |
 | --- | --- |
 | `android-checks/<run>/` | Device and emulator runs of the Android checks in mr-moqui's `plans/Testing-Needed.md`: screenshots, logcat, the command and device of each step ([android-checks skill](https://github.com/moqui/mr-moqui/blob/master/.agents/skills/android-checks/SKILL.md)) |
-| `security-review/` | The reviewers' reports, briefs and prompts of the security review that [plans/archive/Security-Review.md](https://github.com/moqui/mr-moqui/blob/master/plans/archive/Security-Review.md) summarizes |
+| `security-review/` | The reviewers' reports, briefs and prompts of the security review that [plans/archive/Security-Review.md](https://github.com/moqui/mr-moqui/blob/master/plans/archive/Security-Review.md) summarizes; `round3/` is the third round's unit reports, briefs and register drafts |
+| `security-proofs/` | The readers' briefs and fragments of the security proof plan, [plans/Proofs-Initial.md](https://github.com/moqui/mr-moqui/blob/master/plans/Proofs-Initial.md), by phase |
 
 ## Adding to it
 
