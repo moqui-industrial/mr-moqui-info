@@ -1,7 +1,7 @@
 # Android screen share on the emulator, 2026-11-30
 
 Pixel 8 AVD, Android 16 (API 36), WebView 157.0.8103.50, debug x86_64 APK and debug or release server of mr-moqui
-master at `8332bd90f` (PR #260, its follow-up, and the ports of #255 and #253) plus the stage-revision fix `4fc916398`.
+master at `8332bd90f` (PR #260, its follow-up, and the ports of #255 and #253) plus the stage-revision fix `58a23b392`.
 Receivers: headless Chrome for Testing profiles (`calls.client.c`, `chat.crypto.a`, `chat.crypto.b`); the app signed
 in as `calls.client.b`. The consent dialog is answered through uiautomator (`PROJECT_MEDIA` not pre-granted).
 Times are from the consent tap (host clock) to the first `requestVideoFrameCallback` frame in each browser.
@@ -20,4 +20,4 @@ Times are from the consent tap (host clock) to the first `requestVideoFrameCallb
 | 211 | startRecording, startCaptions (captions on) | Pass: both `encrypted` | `211-late-join-2/result.json` |
 | #252 | Viewers ask low, mid, high (software `c2.android.vp8.encoder`) | Pass: encoder target 150,000 → 500,000 → 2,210,289 bps; decoding throughout | `252-bitrate/` |
 | #256 | Consent → first frame, group of two receivers | Signalling 40–190 ms (join → joined 40–80 ms); the second receiver often waits 0.8–1.9 s for a later keyframe | `256-*/timeline.json` |
-| found | Host's Add person during a share | Refused `stale` before `4fc916398`, passes after | `rev/` |
+| found | Host's Add person during a share | Refused `stale` before `58a23b392`, passes after | `rev/` |

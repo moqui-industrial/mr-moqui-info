@@ -13,4 +13,4 @@ mode on the emulator gives Android no default network. Not a real Wi-Fi or cellu
 | A place saved offline, app in the background, network back (`flush/`) | Pass: on the server 1 s later, launcher in front |
 | The same with the app's process killed (`flush-killed/`) | Pass |
 | Shared device: download, sign out (`shared/`) | Pass: `client/data/<account>.packages` gone |
-| Progress while downloading | Found: "Downloading: 1 KB of 894 KB" at a quarter (`kill/at-quarter.png`); fixed in `67dd2e3a7` (`cut-after-fix/at-quarter.png`: 203 KB) |
+| Progress while downloading | Found: "Downloading: 1 KB of 894 KB" at a quarter (`kill/at-quarter.png`); fixed in `5c67850c0` (`cut-after-fix/at-quarter.png`: 203 KB) |
