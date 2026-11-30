@@ -1,0 +1,40 @@
+time: 2026-11-29T23:12:19-06:00
+command: scripts/android-smoke.sh
+--- output
+== installing crates/moqui-mobile/gen/android/app/build/outputs/apk/universal/debug/app-universal-debug.apk on emulator-5554
+== starting org.moqui.mobile
+== a notification tap another app makes up opens no page
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+   refused, and no page opened
+== frames: only the main frame has the IPC
+page: http://moqui-shell.localhost/
+main frame: ipc, internals, moquiDesktop = object,object,object
+frame at chrome-error://chromewebdata/: ipc, internals, moquiDesktop = undefined,undefined,undefined
+frame at chrome-error://chromewebdata/: ipc, internals, moquiDesktop = undefined,undefined,undefined
+frame at chrome-error://chromewebdata/: ipc, internals, moquiDesktop = undefined,undefined,undefined
+the shell's CSP refused the frames of other origins (give a server path to check a server page)
+ok: only the main frame has the IPC
+== backing out of the app, and starting it again
+    --------- beginning of main
+    11-29 23:12:21.276 12923 12976 I moqui-mobile: moqui_mobile::android: TLS verifier initialized
+    11-29 23:12:21.601 12923 12973 W moqui-mobile: moqui_mobile::keystore: No Keystore key for the vault's device memory (a screen lock is needed): Java exception was thrown
+    11-29 23:12:21.643 12923 12973 I moqui-mobile: moqui_mobile: moqui-mobile: the client started in /data/user/0/org.moqui.mobile/client, as "MR Moqui on sdk_gphone64_x86_64"
+    11-29 23:12:21.660 12923 12996 W moqui-mobile: moqui_client::renewal: The device key of localhost-06ab06a6f725 was not renewed: http://localhost:18120/qapps/clientDevices: error sending request: client error (Connect): tcp connect error: Connection refused (os error 111)
+    11-29 23:12:22.583 12923 12923 I moqui-mobile: moqui_mobile: moqui-mobile: the shell loaded
+    11-29 23:12:23.089 12923 12973 I moqui-mobile: moqui_mobile: moqui-mobile: paused, the mirror stopped
+    11-29 23:12:23.108 12923 12923 W moqui-mobile: moqui_mobile::commands: moqui-mobile: a notification's tap the app did not sign for the current account opens no page
+    11-29 23:12:23.109 12923 12973 I moqui-mobile: moqui_mobile: moqui-mobile: resumed
+    11-29 23:12:23.115 12923 13110 I moqui-mobile: moqui_client::sync::mirror: Mirror: http://localhost:18120 /apps/Comms/Chat/chatChanges?limit=200&afterSeq=1: http://localhost:18120: error sending request: client error (Connect): tcp connect error: Connection refused (os error 111)
+    11-29 23:12:23.115 12923 13110 I moqui-mobile: moqui_client::sync::feeds: Feeds of localhost-06ab06a6f725 (All): 1 requests in 5ms
+    11-29 23:12:23.115 12923 13110 I moqui-mobile: moqui_client::sync::mirror: Mirror of localhost-06ab06a6f725 (personal): Offline in 0s
+    11-29 23:12:37.533 12923 12973 I moqui-mobile: moqui_mobile: moqui-mobile: paused, the mirror stopped
+    11-29 23:12:38.641 12923 12973 I moqui-mobile: moqui_mobile: moqui-mobile: the activity ended, the client stopped
+    --------- beginning of main
+    11-29 23:12:43.468 13168 13194 I moqui-mobile: moqui_mobile::android: TLS verifier initialized
+    11-29 23:12:43.634 13168 13190 W moqui-mobile: moqui_mobile::keystore: No Keystore key for the vault's device memory (a screen lock is needed): Java exception was thrown
+    11-29 23:12:43.661 13168 13190 I moqui-mobile: moqui_mobile: moqui-mobile: the client started in /data/user/0/org.moqui.mobile/client, as "MR Moqui on sdk_gphone64_x86_64"
+    11-29 23:12:43.672 13168 13210 W moqui-mobile: moqui_client::renewal: The device key of localhost-06ab06a6f725 was not renewed: http://localhost:18120/qapps/clientDevices: error sending request: client error (Connect): tcp connect error: Connection refused (os error 111)
+    11-29 23:12:43.847 13168 13255 I moqui-mobile: Outbox: a background send ran (round 0)
+    11-29 23:12:44.138 13168 13168 I moqui-mobile: moqui_mobile: moqui-mobile: the shell loaded
+ok: the shell loaded, frames have no IPC, a forged notification tap opened no page, a relaunch after backing out loads it again (screenshot: target/android-smoke.png)
+--- exit code: 0

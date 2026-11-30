@@ -1,0 +1,25 @@
+2026-11-29T23:14:40-06:00 Android supports encrypted calls: True
+2026-11-29T23:14:40-06:00 Chromium supports encrypted calls: True
+2026-11-29T23:14:41-06:00 Allow PROJECT_MEDIA for the Android fixture
+2026-11-29T23:14:41-06:00 Rotate Android to portrait
+2026-11-29T23:14:41-06:00 Start clear call
+2026-11-29T23:14:42-06:00 Start Android native share
+2026-11-29T23:14:45-06:00 01-clear-portrait {"leg": "100009", "decoded": 3, "baseline": 1, "rendered": 2, "width": 576, "height": 1280, "received": null, "keyBaseline": 0, "keyError": null}
+2026-11-29T23:14:45-06:00 Rotate Android to landscape
+2026-11-29T23:14:46-06:00 02-landscape {"leg": "100009", "decoded": 10, "baseline": 9, "rendered": 2, "width": 1280, "height": 576, "received": null, "keyBaseline": 0, "keyError": null}
+2026-11-29T23:14:47-06:00 Rotate Android to portrait
+2026-11-29T23:14:48-06:00 03-portrait-again {"leg": "100009", "decoded": 22, "baseline": 21, "rendered": 3, "width": 576, "height": 1280, "received": null, "keyBaseline": 0, "keyError": null}
+2026-11-29T23:14:49-06:00 Stop the share in the call
+2026-11-29T23:14:49-06:00 04-stop
+2026-11-29T23:14:50-06:00 Start Android native share
+2026-11-29T23:14:53-06:00 05-share-before-leave {"leg": "100010", "decoded": 2, "baseline": 1, "rendered": 2, "width": 576, "height": 1280, "received": null, "keyBaseline": 0, "keyError": null}
+2026-11-29T23:14:53-06:00 Leave the call while sharing
+2026-11-29T23:14:54-06:00 06-leave
+2026-11-29T23:14:55-06:00 Prepare the Android crypto device
+2026-11-29T23:14:55-06:00 Prepare the Chromium crypto device
+2026-11-29T23:14:55-06:00 Start encrypted call
+2026-11-29T23:14:56-06:00 Start Android native share
+2026-11-29T23:14:59-06:00 07-encrypted-portrait {"leg": "100013", "decoded": 4, "baseline": 1, "rendered": 4, "width": 576, "height": 1280, "received": 4, "keyBaseline": 0, "keyError": null}
+2026-11-29T23:14:59-06:00 08-encrypted-stop
+2026-11-29T23:15:00-06:00 09-encrypted-leave
+2026-11-29T23:15:00-06:00 PASS android-screen-share

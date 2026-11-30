@@ -1,0 +1,22 @@
+time: 2026-11-29T23:49:27-06:00
+command: scripts/android-location-share.sh
+--- output
+== the server half: moqui test framework tools --acceptance --spec LocationShareWalkFixtures --serve 127.0.0.1:18087
+   LocationShareWalkFixtures > the walk's users are Maps users in Walk family, and Ann has no share on  PASSED (0.00s)
+   serving http://127.0.0.1:18087 after 10 s
+== installing crates/moqui-mobile/gen/android/app/build/outputs/apk/universal/debug/app-universal-debug.apk on emulator-5554, its data cleared
+== the device half (after 13 s)
+[   0.2s] signed in as loc.walk.ann at http://localhost:18087
+[   1.2s] Browse open in the app, moquiDesktop.location there
+[   1.8s] Share my location: Walk family, 1 h, exact
+[   4.1s] the app asks: 'Send your location from this phone to Walk family (2 members) until 06:49? It goes on while the app is in the background, with a notification and Stop.'
+[   6.1s] Send tapped
+[   6.6s] share 100000: sent from this phone
+[   6.7s] notification: 'Sharing your location | Sharing your location with Walk family (2 members) until 06:49 | Sharing your location with Walk family (2 members) until 06:49'
+[  10.4s] Ben sees 'Ann Walker' at the phone's position
+[  16.2s] moved with the app in the background: Ben sees the new position
+[  23.1s] the notification's Stop tapped
+[  23.2s] stopped: Ben sees it no more, the notification is gone, Ann has no active share
+[  23.2s] PASSED: LocationShareWalk (the phone)
+LocationShareWalk (the phone) passed in 37 s
+--- exit code: 0

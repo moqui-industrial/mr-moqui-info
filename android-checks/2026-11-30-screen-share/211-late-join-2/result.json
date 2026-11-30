@@ -1,0 +1,105 @@
+{
+ "leg": "100003",
+ "call": "100000",
+ "before": {
+  "c": {
+   "kid": 262146,
+   "received": 15,
+   "failed": 0,
+   "error": null,
+   "frames": {
+    "leg": "100003",
+    "decoded": 19,
+    "baseline": 16,
+    "rendered": 4,
+    "width": 576,
+    "height": 1280,
+    "received": 19,
+    "keyBaseline": 15,
+    "keyError": null
+   }
+  },
+  "a": {
+   "kid": 262146,
+   "received": 14,
+   "failed": 0,
+   "error": null,
+   "frames": {
+    "leg": "100003",
+    "decoded": 19,
+    "baseline": 18,
+    "rendered": 1,
+    "width": 576,
+    "height": 1280,
+    "received": 18,
+    "keyBaseline": 14,
+    "keyError": null
+   }
+  }
+ },
+ "after": {
+  "c": {
+   "kid": 262147,
+   "received": 40,
+   "failed": 0,
+   "error": null,
+   "frames": {
+    "leg": "100003",
+    "decoded": 44,
+    "baseline": 42,
+    "rendered": 3,
+    "width": 576,
+    "height": 1280,
+    "received": 44,
+    "keyBaseline": 40,
+    "keyError": null
+   }
+  },
+  "a": {
+   "kid": 262147,
+   "received": 39,
+   "failed": 0,
+   "error": null,
+   "frames": {
+    "leg": "100003",
+    "decoded": 44,
+    "baseline": 43,
+    "rendered": 1,
+    "width": 576,
+    "height": 1280,
+    "received": 43,
+    "keyBaseline": 39,
+    "keyError": null
+   }
+  },
+  "b": {
+   "kid": 262147,
+   "received": 14,
+   "failed": 7,
+   "error": null,
+   "frames": {
+    "leg": "100003",
+    "decoded": 18,
+    "baseline": 17,
+    "rendered": 1,
+    "width": 576,
+    "height": 1280,
+    "received": 18,
+    "keyBaseline": 14,
+    "keyError": null
+   }
+  }
+ },
+ "refusals": {
+  "startRecording": {
+   "reasonCode": "encrypted",
+   "errors": "An end-to-end encrypted call cannot be recorded"
+  },
+  "startCaptions": {
+   "reasonCode": "encrypted",
+   "errors": "This call is end-to-end encrypted, so it cannot have captions"
+  }
+ },
+ "rotated": true,
+ "pass": true
+}

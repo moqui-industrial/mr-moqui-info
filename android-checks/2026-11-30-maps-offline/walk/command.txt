@@ -1,0 +1,27 @@
+time: 2026-11-30T00:00:04-06:00
+command: scripts/android-maps-offline.sh
+--- output
+== the server half: moqui test framework tools --acceptance --spec MapsOfflinePackage --serve 127.0.0.1:18086
+   2026-11-30 06:01:28.552  WARN   [main] core::script::host::logger  MapsOfflinePackage: package 100000 MapPkgReady revision 1, 915266 bytes, 47 members
+   MapsOfflinePackage > the user's package of the region is built with its basemap, style, places, postal codes and Overture rows  PASSED (0.00s)
+   serving http://127.0.0.1:18086 after 85 s
+== installing crates/moqui-mobile/gen/android/app/build/outputs/apk/universal/debug/app-universal-debug.apk on emulator-5554, its data cleared
+== the device half (after 88 s)
+[   0.3s] signed in as maps.offline at http://localhost:18086
+[   1.3s] package 100000 listed by the server
+[   3.3s] installed: revision 1, 907282 bytes
+[   4.0s] network cut: airplane mode, Wi-Fi and data off (no default network), adb reverse removed
+[   6.7s] the app started again, its shell offline
+[   7.2s] the drawer's Maps opened the offline screen; Open
+[   7.7s] map drawn: {'canvases': 1, 'earth': 11715, 'water': 8269}
+[   7.7s] says: Offline; Offline: this map is read from this device, built Nov 30, 2026, 6:01 AM, zooms 0–12
+[   8.6s] search 'Walk Harbor Cafe': bookmark Walk Harbor Cafe Your saved place
+[   9.4s] search '02110': markunread_mailbox 02110 Boston, Massachusetts · USA
+[  10.2s] search 'Walk Harbor Bakery': storefront Walk Harbor Bakery bakery · 100 Harbor Street
+[  11.0s] search '100 Harbor Street': home_pin 100 Harbor Street, Boston MA 02110 Address · ODbL-1.0
+[  14.7s] 'Walk offline pin 18492' queued in the outbox, not on the server
+[  16.4s] network restored (default network 114), adb reverse again
+[  18.9s] sent: the server lists 'Walk offline pin 18492' (place:100000:pmx2v1sjg)
+[  18.9s] PASSED: MapsOfflinePackage
+MapsOfflinePackage passed in 108 s
+--- exit code: 0
