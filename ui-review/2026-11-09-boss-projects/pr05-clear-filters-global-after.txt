@@ -1,0 +1,736 @@
+Browser tab: 1, Title: "Work items - Work items (open)", URL: "http://projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open".
+1 AXWebArea Work items - Work items (open), URL: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open
+	2 container
+		3 toolbar
+			4 button Menu
+			5 button Description: All applications, ID: m-launcher
+			136 button (collapsed) Projects, ID: m-app-screens, Secondary Actions: Expand
+			137 text Work items
+			10 button Description: Search, ID: m-search
+				11 text Search
+				12 text ⌘K
+			138 button (collapsed) Description: Create, ID: m-quick-create-menu, Secondary Actions: Expand
+			139 button Description: Today, ID: m-counter-today
+				140 text 3
+			141 button Description: Chat, ID: m-counter-chat
+				142 text 4
+			143 button Description: Notifications, ID: m-counter-notifications
+				144 text 13
+			145 button Description: Mail, ID: m-counter-email
+				146 text 8
+			147 button Description: Messages, ID: m-counter-messages
+				148 text 3
+			149 button Description: Missed calls, ID: m-counter-calls
+			14 button (collapsed) Description: John Doe, ID: m-account, Secondary Actions: Expand
+				15 container John Doe
+					16 text JD
+			17 button (collapsed) Description: Assist, ID: m-assist-button, Secondary Actions: Expand
+		18 container
+			150 heading Work items, Value: 5
+				151 text Work items
+			152 button New work item
+			153 link Description: Open · 47, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open
+			154 link Description: Assigned to me · 9, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=mine
+			155 link Description: Reported by me · 41, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=reported
+			156 link Description: Watching · 1, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=watching
+			157 link Description: Unassigned · 25, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=unassigned
+			158 link Description: Due this week · 8, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=week
+			159 link Description: Overdue · 7, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=overdue
+			160 link Description: Recently changed · 56, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=recent
+			161 link Description: Done · 9, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=done
+			162 link Description: All · 56, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=all
+			163 container
+				164 text Open · 47 560 h estimated · 398 h remaining · 155.27 h actual
+				165 button (expanded) Description: Collapse Open · 47, Secondary Actions: Collapse
+			166 container
+				167 container
+					168 container
+						169 text Type Task
+						170 combo box (collapsed, settable) Description: Type, ID: NewWorkItem_purposeEnumId, Secondary Actions: Expand
+					171 container
+						172 text Add a work item
+						173 text field (settable) Description: Add a work item, ID: NewWorkItem_workEffortName
+					174 container
+						175 text Assignee
+						176 combo box (collapsed, settable) Description: Assignee, ID: NewWorkItem_assignToPartyId, Secondary Actions: Expand
+					177 container
+						178 text Project Acme customer portal (ACME)
+						179 combo box (collapsed, settable) Description: Project, ID: NewWorkItem_projectId, Secondary Actions: Expand
+					180 button Add, ID: NewWorkItem_addButton
+						181 text Add
+				182 container WorkItemList_views
+					183 checkbox Peek, Value: 0
+					184 container
+						185 checkbox Description: List, Value: 1
+						186 checkbox Description: Board, Value: 0
+						187 checkbox Description: Calendar, Value: 0
+						188 checkbox Description: Tree, Value: 0
+					189 container
+						190 button Find Options
+							191 text Find Options
+						192 button Columns
+							193 text Columns
+						194 button Saved Finds
+							195 text Saved Finds
+						196 button (collapsed) Description: Expand "Export", Secondary Actions: Expand
+						197 text 1-25 / 47
+						198 container Pagination
+							199 button (disabled) First page
+							200 button (disabled) Previous page
+							201 button 1
+							202 button 2
+							203 button Next page
+							204 button Last page
+						205 container WorkItemList_table
+							206 container
+								207 checkbox 0
+								208 button (collapsed) Secondary Actions: Expand
+								209 container Key Sort Key ascending Sort Key descending
+									210 container
+										211 text Key 
+										212 link Description: Sort Key ascending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=workEffortId
+										213 link Description: Sort Key descending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=-workEffortId
+								214 container Title Sort Title ascending Sort Title descending Type Sort Type ascending Sort Type descending
+									215 container
+										216 text Title 
+										217 link Description: Sort Title ascending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=workEffortName
+										218 link Description: Sort Title descending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=-workEffortName
+									219 container
+										220 text Type 
+										221 link Description: Sort Type ascending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=purposeEnumId
+										222 link Description: Sort Type descending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=-purposeEnumId
+								223 container Status Sort Status ascending Sort Status descending Priority Sort Priority ascending Sort Priority descending
+									224 container
+										225 text Status 
+										226 link Description: Sort Status ascending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=statusId
+										227 link Description: Sort Status descending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=-statusId
+									228 container
+										229 text Priority 
+										230 link Description: Sort Priority ascending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=priority
+										231 link Description: Sort Priority descending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=-priority
+								232 container Assignee Due Sort Due ascending Sort Due descending
+									233 text Assignee
+									234 container
+										235 text Due 
+										236 link Description: Sort Due ascending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=estimatedCompletionDate
+										237 link Description: Sort Due descending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=-estimatedCompletionDate
+								238 container Project Sort Project ascending Sort Project descending Parent
+									239 container
+										240 text Project 
+										241 link Description: Sort Project ascending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=rootWorkEffortId
+										242 link Description: Sort Project descending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=-rootWorkEffortId
+									243 text Parent
+								244 container Milestone Release Sprint Labels
+									245 text Milestone
+									246 text Release
+									247 text Sprint
+									248 text Labels
+								249 container Est. Sort Est. ascending Sort Est. descending Rem. Sort Rem. ascending Sort Rem. descending Act Sort Act ascending Sort Act descending
+									250 container
+										251 text Est. 
+										252 link Description: Sort Est. ascending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=estimatedWorkTime
+										253 link Description: Sort Est. descending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=-estimatedWorkTime
+									254 container
+										255 text Rem. 
+										256 link Description: Sort Rem. ascending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=remainingWorkTime
+										257 link Description: Sort Rem. descending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=-remainingWorkTime
+									258 container
+										259 text Act 
+										260 link Description: Sort Act ascending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=actualWorkTime
+										261 link Description: Sort Act descending, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&orderByField=-actualWorkTime
+								262 container Total est. Total rem. Total act. Done
+									263 text Total est.
+									264 text Total rem.
+									265 text Total act.
+									266 text Done
+							267 container
+								268 checkbox 0
+								269 container IRON-9
+									270 link Description: IRON-9, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-9, ID: WorkItemList_workEffortId_0_workItemDetail
+								271 container The date picker closes on phones
+									272 link Description: The date picker closes on phones, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-9, ID: WorkItemList_workEffortName_0_workItemDetail
+								273 container In Testing 2
+									274 text In Testing
+									275 text 2
+								276 container Bob Developer Oct 23
+									277 text Bob Developer
+									278 text Oct 23
+								279 container IronStone Projects
+									280 text IronStone Projects
+								281 container Beta 0.9 Sprint 2 UI
+									282 text Beta
+									283 text 0.9
+									284 text Sprint 2
+									285 text UI
+								286 container 2 0.5 1.5
+									287 text 2
+									288 text 0.5
+									289 text 1.5
+								290 container 2 0.5 1.5
+									291 text 2
+									292 text 0.5
+									293 text 1.5
+							294 container
+								295 checkbox 0
+								296 container ACME-1
+									297 link Description: ACME-1, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=ACME-1, ID: WorkItemList_workEffortId_1_workItemDetail
+								298 container Customer sign-in
+									299 link Description: Customer sign-in, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=ACME-1, ID: WorkItemList_workEffortName_1_workItemDetail
+								300 container In Progress 2
+									301 text In Progress
+									302 text 2
+								303 container Oct 30
+									304 text Oct 30
+								305 container Acme customer portal
+									306 text Acme customer portal
+								307 container Go live
+									308 text Go live
+								309 container 24 0 16
+									310 text 24
+									311 text 0
+									312 text 16
+								313 container 48 3 32 1/2
+									314 text 48
+									315 text 3
+									316 text 32
+									317 text 1/2
+							318 container
+								319 checkbox 0
+								320 container BOSS_DEMO_TASK_PLAN
+									321 link Description: BOSS_DEMO_TASK_PLAN, ID: WorkItemList_workEffortId_2_workItemDetail, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=BOSS_DEMO_TASK_PLAN
+								322 container Plan the office move
+									323 link Description: Plan the office move, ID: WorkItemList_workEffortName_2_workItemDetail, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=BOSS_DEMO_TASK_PLAN
+								324 container In Progress 2
+									325 text In Progress
+									326 text 2
+								327 container John Doe Nov 14
+									328 text John Doe
+									329 text Nov 14
+								330 container Office move
+									331 text Office move
+								332 container 6 4 2
+									333 text 6
+									334 text 4
+									335 text 2
+								336 container 9 7 2 1/3
+									337 text 9
+									338 text 7
+									339 text 2
+									340 text 1/3
+							341 container
+								342 checkbox 0
+								343 container IRON-1
+									344 link Description: IRON-1, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-1, ID: WorkItemList_workEffortId_3_workItemDetail
+								345 container Work items
+									346 link Description: Work items, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-1, ID: WorkItemList_workEffortName_3_workItemDetail
+								347 container In Progress 2
+									348 text In Progress
+									349 text 2
+								350 container —
+									351 text —
+								352 container IronStone Projects
+									353 text IronStone Projects
+								354 container 0
+									355 text 0
+								356 container 19 9 9.5 1/4
+									357 text 19
+									358 text 9
+									359 text 9.5
+									360 text 1/4
+							361 container
+								362 checkbox 0
+								363 container IRON-3
+									364 link Description: IRON-3, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-3, ID: WorkItemList_workEffortId_4_workItemDetail
+								365 container Expand and collapse rows
+									366 link Description: Expand and collapse rows, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-3, ID: WorkItemList_workEffortName_4_workItemDetail
+								367 container In Review 3
+									368 text In Review
+									369 text 3
+								370 container Joe Developer Nov 2
+									371 text Joe Developer
+									372 text Nov 2
+								373 container IronStone Projects IRON-2 Work item tree view
+									374 text IronStone Projects
+									375 text IRON-2 Work item tree view
+								376 container Beta 0.9 Sprint 2 UI
+									377 text Beta
+									378 text 0.9
+									379 text Sprint 2
+									380 text UI
+								381 container 6 1 5
+									382 text 6
+									383 text 1
+									384 text 5
+								385 container 6 1 5
+									386 text 6
+									387 text 1
+									388 text 5
+							389 container
+								390 checkbox 0
+								391 container BLUTH-1
+									392 link Description: BLUTH-1, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=BLUTH-1, ID: WorkItemList_workEffortId_5_workItemDetail
+								393 container Frozen banana menu page
+									394 link Description: Frozen banana menu page, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=BLUTH-1, ID: WorkItemList_workEffortName_5_workItemDetail
+								395 container In Progress 3
+									396 text In Progress
+									397 text 3
+								398 container Joe Developer Nov 6
+									399 text Joe Developer
+									400 text Nov 6
+								401 container Bluth banana stand site
+									402 text Bluth banana stand site
+								403 container 12 8 0
+									404 text 12
+									405 text 8
+									406 text 0
+								407 container 12 8 0
+									408 text 12
+									409 text 8
+									410 text 0
+							411 container
+								412 checkbox 0
+								413 container IRON-7
+									414 link Description: IRON-7, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-7, ID: WorkItemList_workEffortId_6_workItemDetail
+								415 container Timer in the header
+									416 link Description: Timer in the header, Value: …, ID: WorkItemList_workEffortName_6_workItemDetail
+								417 container In Progress 3
+									418 text In Progress
+									419 text 3
+								420 container Bob Developer Nov 6
+									421 text Bob Developer
+									422 text Nov 6
+								423 container IronStone Projects IRON-6 Time
+									424 text IronStone Projects
+									425 text IRON-6 Time
+								426 container Beta 0.9 Sprint 2
+									427 text Beta
+									428 text 0.9
+									429 text Sprint 2
+								430 container 4 2 2
+									431 text 4
+									432 text 2
+									433 text 2
+								434 container 4 2 2
+									435 text 4
+									436 text 2
+									437 text 2
+							438 container
+								439 checkbox 0
+								440 container BOSS_DEMO_SUB_MOVERS
+									441 link Description: BOSS_DEMO_SUB_MOVERS, Value: …, ID: WorkItemList_workEffortId_7_workItemDetail
+								442 container Get quotes from two movers
+									443 link Description: Get quotes from two movers, Value: …, ID: WorkItemList_workEffortName_7_workItemDetail
+								444 container In Planning 3
+									445 text In Planning
+									446 text 3
+								447 container John Doe Nov 12
+									448 text John Doe
+									449 text Nov 12
+								450 container Office move BOSS_DEMO_TASK_PLAN Plan the office move
+									451 text Office move
+									452 text BOSS_DEMO_TASK_PLAN Plan the office move
+								453 container 0
+									454 text 0
+								455 container 0 0 0
+									456 text 0
+									457 text 0
+									458 text 0
+							459 container
+								460 checkbox 0
+								461 container IRON-2
+									462 link Description: IRON-2, Value: …, ID: WorkItemList_workEffortId_8_workItemDetail
+								463 container Work item tree view
+									464 link Description: Work item tree view, Value: …, ID: WorkItemList_workEffortName_8_workItemDetail
+								465 container In Progress 3
+									466 text In Progress
+									467 text 3
+								468 container Nov 13
+									469 text Nov 13
+								470 container IronStone Projects IRON-1 Work items
+									471 text IronStone Projects
+									472 text IRON-1 Work items
+								473 container 0
+									474 text 0
+								475 container 14 9 5 0/2
+									476 text 14
+									477 text 9
+									478 text 5
+									479 text 0/2
+							480 container
+								481 checkbox 0
+								482 container ACME-3
+									483 link Description: ACME-3, Value: …, ID: WorkItemList_workEffortId_9_workItemDetail
+								484 container Single sign-on with their directory
+									485 link Description: Single sign-on with their directory, Value: …, ID: WorkItemList_workEffortName_9_workItemDetail
+								486 container In Progress 3
+									487 text In Progress
+									488 text 3
+								489 container Joe Developer —
+									490 text Joe Developer
+									491 text —
+								492 container Acme customer portal ACME-1 Customer sign-in
+									493 text Acme customer portal
+									494 text ACME-1 Customer sign-in
+								495 container Services
+									496 text Services
+								497 container 16 3 7
+									498 text 16
+									499 text 3
+									500 text 7
+								501 container 16 3 7
+									502 text 16
+									503 text 3
+									504 text 7
+							505 container
+								506 checkbox 0
+								507 container ACME-4
+									508 link Description: ACME-4, Value: …, ID: WorkItemList_workEffortId_10_workItemDetail
+								509 container Order history page
+									510 link Description: Order history page, Value: …, ID: WorkItemList_workEffortName_10_workItemDetail
+								511 container Approved 3
+									512 text Approved
+									513 text 3
+								514 container Joe Developer —
+									515 text Joe Developer
+									516 text —
+								517 container Acme customer portal
+									518 text Acme customer portal
+								519 container Go live
+									520 text Go live
+								521 container 32 32 0
+									522 text 32
+									523 text 32
+									524 text 0
+								525 container 32 32 0
+									526 text 32
+									527 text 32
+									528 text 0
+							529 container
+								530 checkbox 0
+								531 container IRON-6
+									532 link Description: IRON-6, Value: …, ID: WorkItemList_workEffortId_11_workItemDetail
+								533 container Time
+									534 link Description: Time, Value: …, ID: WorkItemList_workEffortName_11_workItemDetail
+								535 container Approved 3
+									536 text Approved
+									537 text 3
+								538 container —
+									539 text —
+								540 container IronStone Projects
+									541 text IronStone Projects
+								542 container 0
+									543 text 0
+								544 container 41 30 11.5 2/6
+									545 text 41
+									546 text 30
+									547 text 11.5
+									548 text 2/6
+							549 container
+								550 checkbox 0
+								551 container SUPP-1
+									552 link Description: SUPP-1, Value: …, ID: WorkItemList_workEffortId_12_workItemDetail
+								553 container Answer the support queue
+									554 link Description: Answer the support queue, Value: …, ID: WorkItemList_workEffortName_12_workItemDetail
+								555 container In Progress 3
+									556 text In Progress
+									557 text 3
+								558 container Bob Developer, Joe Developer —
+									559 text Bob Developer, Joe Developer
+									560 text —
+								561 container IronStone support desk
+									562 text IronStone support desk
+								563 container 240 186 54
+									564 text 240
+									565 text 186
+									566 text 54
+								567 container 240 186 54
+									568 text 240
+									569 text 186
+									570 text 54
+							571 container
+								572 checkbox 0
+								573 container ACME-6
+									574 link Description: ACME-6, Value: …, ID: WorkItemList_workEffortId_13_workItemDetail
+								575 container Weekly status report to Acme ↻
+									576 link Description: Weekly status report to Acme ↻, Value: …, ID: WorkItemList_workEffortName_13_workItemDetail
+								577 container In Planning 4
+									578 text In Planning
+									579 text 4
+								580 container Oct 23
+									581 text Oct 23
+								582 container Acme customer portal
+									583 text Acme customer portal
+								584 container 1 1 0
+									585 text 1
+									586 text 1
+									587 text 0
+								588 container 1 1 0
+									589 text 1
+									590 text 1
+									591 text 0
+							592 container
+								593 checkbox 0
+								594 container IRON-4
+									595 link Description: IRON-4, Value: …, ID: WorkItemList_workEffortId_14_workItemDetail
+								596 container Drag to re-parent
+									597 link Description: Drag to re-parent, Value: …, ID: WorkItemList_workEffortName_14_workItemDetail
+								598 container Approved 4
+									599 text Approved
+									600 text 4
+								601 container Joe Developer Nov 6
+									602 text Joe Developer
+									603 text Nov 6
+								604 container IronStone Projects IRON-2 Work item tree view
+									605 text IronStone Projects
+									606 text IRON-2 Work item tree view
+								607 container Beta UI
+									608 text Beta
+									609 text UI
+								610 container 8 8 0
+									611 text 8
+									612 text 8
+									613 text 0
+								614 container 8 8 0
+									615 text 8
+									616 text 8
+									617 text 0
+							618 container
+								619 checkbox 0
+								620 container PRPLAN02-2
+									621 link Description: PRPLAN02-2, Value: …, ID: WorkItemList_workEffortId_15_workItemDetail
+								622 container Terminal child task
+									623 link Description: Terminal child task, Value: …, ID: WorkItemList_workEffortName_15_workItemDetail
+								624 container In Planning 4
+									625 text In Planning
+									626 text 4
+								627 container Nov 11
+									628 text Nov 11
+								629 container Terminal clone project PRPLAN02-1 Terminal planned task
+									630 text Terminal clone project
+									631 text PRPLAN02-1 Terminal planned task
+								632 container Sprint 2
+									633 text Sprint 2
+								634 container 2 2 0
+									635 text 2
+									636 text 2
+									637 text 0
+								638 container 2 2 0
+									639 text 2
+									640 text 2
+									641 text 0
+							642 container
+								643 checkbox 0
+								644 container BOSS_DEMO_SUB_FLOORPLAN
+									645 link Description: BOSS_DEMO_SUB_FLOORPLAN, Value: …, ID: WorkItemList_workEffortId_16_workItemDetail
+								646 container Draw the new floor plan
+									647 link Description: Draw the new floor plan, Value: …, ID: WorkItemList_workEffortName_16_workItemDetail
+								648 container In Planning 4
+									649 text In Planning
+									650 text 4
+								651 container Joe Developer Nov 15
+									652 text Joe Developer
+									653 text Nov 15
+								654 container Office move BOSS_DEMO_TASK_PLAN Plan the office move
+									655 text Office move
+									656 text BOSS_DEMO_TASK_PLAN Plan the office move
+								657 container 3 3 0
+									658 text 3
+									659 text 3
+									660 text 0
+								661 container 3 3 0
+									662 text 3
+									663 text 3
+									664 text 0
+							665 container
+								666 checkbox 0
+								667 container ACME-5
+									668 link Description: ACME-5, Value: …, ID: WorkItemList_workEffortId_17_workItemDetail
+								669 container Invoices and payments page
+									670 link Description: Invoices and payments page, Value: …, ID: WorkItemList_workEffortName_17_workItemDetail
+								671 container In Planning 4
+									672 text In Planning
+									673 text 4
+								674 container Dec 4
+									675 text Dec 4
+								676 container Acme customer portal
+									677 text Acme customer portal
+								678 container Go live
+									679 text Go live
+								680 container 24 24 0
+									681 text 24
+									682 text 24
+									683 text 0
+								684 container 24 24 0
+									685 text 24
+									686 text 24
+									687 text 0
+							688 container
+								689 checkbox 0
+								690 container IRON-8
+									691 link Description: IRON-8, Value: …, ID: WorkItemList_workEffortId_18_workItemDetail
+								692 container Weekly timesheet grid
+									693 link Description: Weekly timesheet grid, Value: …, ID: WorkItemList_workEffortName_18_workItemDetail
+								694 container In Planning 4
+									695 text In Planning
+									696 text 4
+								697 container Dec 11
+									698 text Dec 11
+								699 container IronStone Projects IRON-6 Time
+									700 text IronStone Projects
+									701 text IRON-6 Time
+								702 container 1.0 Sprint 3 Services
+									703 text 1.0
+									704 text Sprint 3
+									705 text Services
+								706 container 12 12 0
+									707 text 12
+									708 text 12
+									709 text 0
+								710 container 12 12 0
+									711 text 12
+									712 text 12
+									713 text 0
+							714 container
+								715 checkbox 0
+								716 container 100011
+									717 link Description: 100011, Value: …, ID: WorkItemList_workEffortId_19_workItemDetail
+								718 container Terminal planned task (copy)
+									719 link Description: Terminal planned task (copy), Value: …, ID: WorkItemList_workEffortName_19_workItemDetail
+								720 container In Planning 4
+									721 text In Planning
+									722 text 4
+								723 container John Doe —
+									724 text John Doe
+									725 text —
+								726 container Terminal clone project
+									727 text Terminal clone project
+								728 container 4 4 0
+									729 text 4
+									730 text 4
+									731 text 0
+								732 container 4 4 0
+									733 text 4
+									734 text 4
+									735 text 0
+							736 container
+								737 checkbox 0
+								738 container BLUTH-2
+									739 link Description: BLUTH-2, Value: …, ID: WorkItemList_workEffortId_20_workItemDetail
+								740 container Price the stand's hosting
+									741 link Description: Price the stand's hosting, Value: …, ID: WorkItemList_workEffortName_20_workItemDetail
+								742 container In Planning 4
+									743 text In Planning
+									744 text 4
+								745 container —
+									746 text —
+								747 container Bluth banana stand site
+									748 text Bluth banana stand site
+								749 container 0
+									750 text 0
+								751 container 0 0 0
+									752 text 0
+									753 text 0
+									754 text 0
+							755 container
+								756 checkbox 0
+								757 container PRPLAN02-1
+									758 link Description: PRPLAN02-1, Value: …, ID: WorkItemList_workEffortId_21_workItemDetail
+								759 container Terminal planned task
+									760 link Description: Terminal planned task, Value: …, ID: WorkItemList_workEffortName_21_workItemDetail
+								761 container In Planning 4
+									762 text In Planning
+									763 text 4
+								764 container John Doe —
+									765 text John Doe
+									766 text —
+								767 container Terminal clone project
+									768 text Terminal clone project
+								769 container 4 4 0
+									770 text 4
+									771 text 4
+									772 text 0
+								773 container 6 6 0 0/2
+									774 text 6
+									775 text 6
+									776 text 0
+									777 text 0/2
+							778 container
+								779 checkbox 0
+								780 container SUPP-2
+									781 link Description: SUPP-2, Value: …, ID: WorkItemList_workEffortId_22_workItemDetail
+								782 container Upgrade the client servers
+									783 link Description: Upgrade the client servers, Value: …, ID: WorkItemList_workEffortName_22_workItemDetail
+								784 container In Progress 4
+									785 text In Progress
+									786 text 4
+								787 container Joe Developer —
+									788 text Joe Developer
+									789 text —
+								790 container IronStone support desk
+									791 text IronStone support desk
+								792 container 80 40 40
+									793 text 80
+									794 text 40
+									795 text 40
+								796 container 80 40 40
+									797 text 80
+									798 text 40
+									799 text 40
+							800 container
+								801 checkbox 0
+								802 container PRPLAN01-1
+									803 link Description: PRPLAN01-1, Value: …, ID: WorkItemList_workEffortId_23_workItemDetail
+								804 container Terminal planned task
+									805 link Description: Terminal planned task, Value: …, ID: WorkItemList_workEffortName_23_workItemDetail
+								806 container In Progress 5
+									807 text In Progress
+									808 text 5
+								809 container John Doe Nov 12
+									810 text John Doe
+									811 text Nov 12
+								812 container Planning terminal review
+									813 text Planning terminal review
+								814 container 4 4 0
+									815 text 4
+									816 text 4
+									817 text 0
+								818 container 8 8 0 1/2
+									819 text 8
+									820 text 8
+									821 text 0
+									822 text 1/2
+							823 container
+								824 checkbox 0
+								825 container PRPLAN01-5
+									826 link Description: PRPLAN01-5, Value: …, ID: WorkItemList_workEffortId_24_workItemDetail
+								827 container Terminal child task ↻
+									828 link Description: Terminal child task ↻, Value: …, ID: WorkItemList_workEffortName_24_workItemDetail
+								829 container In Planning 5
+									830 text In Planning
+									831 text 5
+								832 container Nov 12
+									833 text Nov 12
+								834 container Planning terminal review PRPLAN01-1 Terminal planned task
+									835 text Planning terminal review
+									836 text PRPLAN01-1 Terminal planned task
+								837 container 2 2 0
+									838 text 2
+									839 text 2
+									840 text 0
+								841 container 2 2 0
+									842 text 2
+									843 text 2
+									844 text 0
+						845 text 1-25 / 47
+						846 container Pagination
+							847 button (disabled) First page
+							848 button (disabled) Previous page
+							849 button 1
+							850 button 2
+							851 button Next page
+							852 button Last page
+		132 container footer
+			133 link Description: Built on MR Moqui 0.1.0, Value: moqui.org/
+			134 link Description: Site Map, Value: …
+
+The focused UI element is 173 text field (settable) Description: Add a work item, ID: NewWorkItem_workEffortName

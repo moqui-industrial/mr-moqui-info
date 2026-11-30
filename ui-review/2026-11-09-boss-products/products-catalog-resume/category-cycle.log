@@ -1,0 +1,7 @@
+2026-11-10 03:57:51.575  WARN   [main] host::test_client  Native category cycle refused BOSS_PRD_PARENT_B→BOSS_PRD_CAT→BOSS_PRD_PARENT_B, named path and retainedinput73; both persisted parent edge sets unchanged
+CategoryCycleRecovery > placing a parent beneath its current child names the cycle and leaves both edge sets unchanged  PASSED (6.96s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 7.18s
+Feature time by component (serial):
+  products-catalog-resume: 7.0s (no test/budget)
+Output: /tmp/products-catalog-resume/category-cycle

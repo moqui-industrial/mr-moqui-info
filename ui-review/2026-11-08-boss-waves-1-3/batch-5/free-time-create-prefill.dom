@@ -1,0 +1,326 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Calendar
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons
+      - generic: hub
+      - generic: Commons
+    - link "Home":
+      - /url: /qapps/Commons/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Contacts":
+      - /url: /qapps/Commons/Contacts/List
+      - generic: contacts
+      - generic: Contacts
+    - link "Calendar":
+      - /url: /qapps/Commons/Calendar?date=2026-11-15&view=agenda
+      - generic: calendar_month
+      - generic: Calendar
+    - link "Tasks":
+      - /url: /qapps/Commons/Tasks/List
+      - generic: task_alt
+      - generic: Tasks
+    - link "Requests":
+      - /url: /qapps/Commons/Requests/List
+      - generic: support
+      - generic: Requests
+    - link "Files":
+      - /url: /qapps/Commons/Files?view=agenda
+      - generic: folder
+      - generic: Files
+    - link "Knowledge":
+      - /url: /qapps/Commons/Knowledge
+      - generic: menu_book
+      - generic: Knowledge
+    - link "Notes":
+      - /url: /qapps/Commons/Notes
+      - generic: sticky_note_2
+      - generic: Notes
+    - link "Notifications":
+      - /url: /qapps/Commons/Notifications
+      - generic: notifications
+      - generic: Notifications
+    - link "Settings":
+      - /url: /qapps/Commons/Settings/Index
+      - generic: settings
+      - generic: Settings
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - button "New event":
+    - generic: New event
+  - generic: November 2026
+  - button:
+  - button:
+  - generic: S
+  - generic: M
+  - generic: T
+  - generic: W
+  - generic: T
+  - generic: F
+  - generic: S
+  - button "1":
+    - generic: "1"
+  - button "2":
+    - generic: "2"
+  - button "3":
+    - generic: "3"
+  - button "4":
+    - generic: "4"
+  - button "5":
+    - generic: "5"
+  - button "6":
+    - generic: "6"
+  - button "7":
+    - generic: "7"
+  - button "8":
+    - generic: "8"
+  - button "9":
+    - generic: "9"
+  - button "10":
+    - generic: "10"
+  - button "11":
+    - generic: "11"
+  - button "12":
+    - generic: "12"
+  - button "13":
+    - generic: "13"
+  - button "14":
+    - generic: "14"
+  - button "15":
+    - generic: "15"
+  - button "16":
+    - generic: "16"
+  - button "17":
+    - generic: "17"
+  - button "18":
+    - generic: "18"
+  - button "19":
+    - generic: "19"
+  - button "20":
+    - generic: "20"
+  - button "21":
+    - generic: "21"
+  - button "22":
+    - generic: "22"
+  - button "23":
+    - generic: "23"
+  - button "24":
+    - generic: "24"
+  - button "25":
+    - generic: "25"
+  - button "26":
+    - generic: "26"
+  - button "27":
+    - generic: "27"
+  - button "28":
+    - generic: "28"
+  - button "29":
+    - generic: "29"
+  - button "30":
+    - generic: "30"
+  - button "1":
+    - generic: "1"
+  - button "2":
+    - generic: "2"
+  - button "3":
+    - generic: "3"
+  - button "4":
+    - generic: "4"
+  - button "5":
+    - generic: "5"
+  - button "6":
+    - generic: "6"
+  - button "7":
+    - generic: "7"
+  - button "8":
+    - generic: "8"
+  - button "9":
+    - generic: "9"
+  - button "10":
+    - generic: "10"
+  - button "11":
+    - generic: "11"
+  - button "12":
+    - generic: "12"
+  - generic: My calendars
+  - button:
+  - list:
+    - checkbox "Joe Developer" [checked]:
+      - generic: check_box
+      - generic: Joe Developer
+      - button:
+    - checkbox "Review shared calendar" [checked]:
+      - generic: check_box
+      - generic: Review shared calendar
+      - button:
+    - checkbox "UIReview access calendar" [checked]:
+      - generic: check_box
+      - generic: UIReview access calendar
+      - button:
+  - generic: Shared with me
+  - list:
+    - checkbox "Review read-only calendar Review Contact administrator" [checked]:
+      - generic: check_box
+      - generic: Review read-only calendar
+      - generic: Review Contact administrator
+      - button:
+    - checkbox "Team Ziziwork Services" [checked]:
+      - generic: check_box
+      - generic: Team
+      - generic: Ziziwork Services
+      - button:
+  - generic: Also show
+  - list:
+    - checkbox "My tasks":
+      - generic: check_box_outline_blank
+      - generic: My tasks
+      - generic: task_alt
+    - checkbox "Declined events":
+      - generic: check_box_outline_blank
+      - generic: Declined events
+  - separator
+  - list:
+    - button "Rooms and equipment":
+      - generic: meeting_room
+      - generic: Rooms and equipment
+    - button "Find a time":
+      - generic: event_available
+      - generic: Find a time
+  - generic: "Time zone: US/Eastern"
+  - button "Today":
+    - generic: Today
+  - button:
+  - button:
+  - generic: Nov 15 – Dec 14, 2026
+  - generic: Search events
+  - textbox "Search events"
+  - button "Day":
+    - generic: Day
+  - button "Work week":
+    - generic: Work week
+  - button "Week":
+    - generic: Week
+  - button "Month":
+    - generic: Month
+  - button "Agenda" [pressed]:
+    - generic: Agenda
+  - button:
+  - generic: Sunday, November 15
+  - list:
+    - button "4:00 PM – 5:00 PM UIReview calendar-only event":
+      - generic: 4:00 PM – 5:00 PM
+      - generic: repeat
+      - text: UIReview calendar-only event
+  - separator
+  - generic: Monday, November 16
+  - list:
+    - button "4:00 PM – 4:30 PM Team sync Maple meeting room":
+      - generic: 4:00 PM – 4:30 PM
+      - generic: repeat
+      - text: Team sync
+      - generic: Maple meeting room
+  - separator
+  - generic: Sunday, November 29
+  - list:
+    - button "11:00 AM – 11:30 AM Team sync Maple meeting room":
+      - generic: 11:00 AM – 11:30 AM
+      - generic: repeat
+      - text: Team sync
+      - generic: Maple meeting room
+  - separator
+  - generic: Sunday, December 6
+  - list:
+    - button "11:00 AM – 11:30 AM Team sync Maple meeting room":
+      - generic: 11:00 AM – 11:30 AM
+      - generic: repeat
+      - text: Team sync
+      - generic: Maple meeting room
+  - separator
+  - generic: Sunday, December 13
+  - list:
+    - button "11:00 AM – 11:30 AM Team sync Maple meeting room":
+      - generic: 11:00 AM – 11:30 AM
+      - generic: repeat
+      - text: Team sync
+      - generic: Maple meeting room
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- generic: New event
+- button:
+- generic: Title
+- textbox "Title" [active]
+- switch "All day":
+  - generic: All day
+- button "Choose date for Starts":
+- generic: Starts
+- textbox "Starts": 2026-11-12 09:00
+- button "Choose time for Starts":
+- button "Choose date for Ends":
+- generic: Ends
+- textbox "Ends": 2026-11-12 10:00
+- button "Choose time for Ends":
+- generic: Calendar
+- generic: Joe Developer
+- combobox "Calendar"
+- generic: arrow_drop_down
+- generic: Repeat
+- combobox "Repeat"
+- generic: arrow_drop_down
+- generic: Invite people
+- combobox "Invite people"
+- generic: arrow_drop_down
+- generic: Meeting room
+- generic: Maple meeting room
+- combobox "Meeting room"
+- button "Clear":
+  - generic: cancel
+- generic: arrow_drop_down
+- generic: Reminder
+- generic: 10 min before
+- combobox "Reminder"
+- button "Clear":
+  - generic: cancel
+- generic: arrow_drop_down
+- generic: Location or link
+- textbox "Location or link"
+- button "More options":
+  - generic: More options
+- button "Save":
+  - generic: Save

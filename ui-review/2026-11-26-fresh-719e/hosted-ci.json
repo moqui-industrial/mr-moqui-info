@@ -1,0 +1,352 @@
+{
+  "/pipelines/1": {
+    "canUpdate": true,
+    "jobList": [
+      {
+        "jobRunId": "100000",
+        "pipelineRunId": "100000",
+        "jobName": "source-check",
+        "matrixKey": "",
+        "attempt": 1,
+        "superseded": false,
+        "needs": [],
+        "context": "ci/review/source-check",
+        "poolName": "review",
+        "runnerPoolId": "fresh-runner",
+        "runnerId": "100000",
+        "image": "busybox:latest",
+        "statusId": "failure",
+        "exitCode": 1,
+        "timeoutMinutes": 60,
+        "logBytes": 153,
+        "hasLog": true,
+        "minutesUsed": 1,
+        "testCount": 1,
+        "testFailedCount": 1,
+        "commitStatusId": "100002",
+        "queuedDate": 1795727365329,
+        "startedDate": 1795727371460,
+        "finishedDate": 1795727371574,
+        "durationSeconds": 0
+      }
+    ],
+    "run": {
+      "pipelineRunId": "100000",
+      "repositoryId": "fresh-ci",
+      "runNum": 1,
+      "pipelineName": "review",
+      "definitionSource": "file",
+      "event": "manual",
+      "refName": "refs/heads/main",
+      "commitId": "e956be65f152b2491f93bc426635fa0d8a591bb0",
+      "triggeredByUserId": "EX_JOHN_DOE",
+      "trusted": true,
+      "protectedRef": false,
+      "hidden": false,
+      "approvalState": "none",
+      "statusId": "failure",
+      "createdDate": 1795727365328,
+      "startedDate": 1795727371460,
+      "finishedDate": 1795727371577,
+      "durationSeconds": 0
+    }
+  },
+  "/jobs/100000": {
+    "artifactList": [
+      {
+        "artifactId": "100000",
+        "jobRunId": "100000",
+        "artifactKind": "report",
+        "name": "result.xml",
+        "path": "result.xml",
+        "sizeBytes": 235,
+        "sha256": "c0edc90a5aba34d086ad91867b54d9345ce8577e549e59e9060d822c180ea401",
+        "keep": false,
+        "expireDate": 1803503371571,
+        "createdDate": 1795727371571,
+        "fileName": "result.xml",
+        "location": "ci-artifact://100000/result.xml"
+      }
+    ],
+    "failedTestList": [
+      {
+        "testSeq": 1,
+        "suiteName": "review",
+        "testName": "expected failure",
+        "filePath": "Review.txt",
+        "lineNumber": 2,
+        "message": "fixed reference mismatch\nexpected fixture failure"
+      }
+    ],
+    "job": {
+      "jobRunId": "100000",
+      "pipelineRunId": "100000",
+      "jobName": "source-check",
+      "matrixKey": "",
+      "attempt": 1,
+      "superseded": false,
+      "needs": [],
+      "context": "ci/review/source-check",
+      "poolName": "review",
+      "runnerPoolId": "fresh-runner",
+      "runnerId": "100000",
+      "image": "busybox:latest",
+      "statusId": "failure",
+      "exitCode": 1,
+      "timeoutMinutes": 60,
+      "logBytes": 153,
+      "hasLog": true,
+      "minutesUsed": 1,
+      "testCount": 1,
+      "testFailedCount": 1,
+      "commitStatusId": "100002",
+      "queuedDate": 1795727365329,
+      "startedDate": 1795727371460,
+      "finishedDate": 1795727371574,
+      "durationSeconds": 0
+    },
+    "run": {
+      "pipelineRunId": "100000",
+      "repositoryId": "fresh-ci",
+      "runNum": 1,
+      "pipelineName": "review",
+      "definitionSource": "file",
+      "event": "manual",
+      "refName": "refs/heads/main",
+      "commitId": "e956be65f152b2491f93bc426635fa0d8a591bb0",
+      "triggeredByUserId": "EX_JOHN_DOE",
+      "trusted": true,
+      "protectedRef": false,
+      "hidden": false,
+      "approvalState": "none",
+      "statusId": "failure",
+      "createdDate": 1795727365328,
+      "startedDate": 1795727371460,
+      "finishedDate": 1795727371577,
+      "durationSeconds": 0
+    },
+    "stepList": [
+      {
+        "stepSeq": 1,
+        "stepName": "Review fixture",
+        "command": "cp failure.xml result.xml; echo review-report-recorded; exit 1",
+        "statusId": "failure",
+        "exitCode": 1,
+        "firstChunkSeq": 2,
+        "startedDate": 1795727371555,
+        "finishedDate": 1795727371568,
+        "durationSeconds": 0
+      }
+    ]
+  },
+  "/jobs/100000/log": {
+    "chunkList": [],
+    "finished": true,
+    "logBytes": 153,
+    "nextChunkSeq": 3,
+    "nextOffset": 153,
+    "statusId": "failure",
+    "text": "Job source-check of pipeline review at e956be65f152b2491f93bc426635fa0d8a591bb0\n$ Review fixture\nreview-report-recorded\nThe step failed with exit code 1\n"
+  },
+  "/jobs/100000/tests": {
+    "errorCode": 404,
+    "errors": "Resource tests not valid, index 4 in path moqui/git/fresh-ci/jobs/100000/tests; resources available are log, retry"
+  },
+  "retry": {
+    "jobRunId": "100001",
+    "statusId": "queued"
+  },
+  "secondAttempt": {
+    "artifactList": [
+      {
+        "artifactId": "100001",
+        "jobRunId": "100001",
+        "artifactKind": "report",
+        "name": "result.xml",
+        "path": "result.xml",
+        "sizeBytes": 235,
+        "sha256": "c0edc90a5aba34d086ad91867b54d9345ce8577e549e59e9060d822c180ea401",
+        "keep": false,
+        "expireDate": 1803503392226,
+        "createdDate": 1795727392226,
+        "fileName": "result.xml",
+        "location": "ci-artifact://100001/result.xml"
+      }
+    ],
+    "failedTestList": [
+      {
+        "testSeq": 1,
+        "suiteName": "review",
+        "testName": "expected failure",
+        "filePath": "Review.txt",
+        "lineNumber": 2,
+        "message": "fixed reference mismatch\nexpected fixture failure"
+      }
+    ],
+    "job": {
+      "jobRunId": "100001",
+      "pipelineRunId": "100000",
+      "jobName": "source-check",
+      "matrixKey": "",
+      "attempt": 2,
+      "superseded": false,
+      "needs": [],
+      "context": "ci/review/source-check",
+      "poolName": "review",
+      "runnerPoolId": "fresh-runner",
+      "runnerId": "100000",
+      "image": "busybox:latest",
+      "statusId": "failure",
+      "exitCode": 1,
+      "timeoutMinutes": 60,
+      "logBytes": 153,
+      "hasLog": true,
+      "minutesUsed": 1,
+      "testCount": 1,
+      "testFailedCount": 1,
+      "commitStatusId": "100005",
+      "queuedDate": 1795727380868,
+      "startedDate": 1795727392117,
+      "finishedDate": 1795727392227,
+      "durationSeconds": 0
+    },
+    "run": {
+      "pipelineRunId": "100000",
+      "repositoryId": "fresh-ci",
+      "runNum": 1,
+      "pipelineName": "review",
+      "definitionSource": "file",
+      "event": "manual",
+      "refName": "refs/heads/main",
+      "commitId": "e956be65f152b2491f93bc426635fa0d8a591bb0",
+      "triggeredByUserId": "EX_JOHN_DOE",
+      "trusted": true,
+      "protectedRef": false,
+      "hidden": false,
+      "approvalState": "none",
+      "statusId": "failure",
+      "createdDate": 1795727365328,
+      "startedDate": 1795727392117,
+      "finishedDate": 1795727392230,
+      "durationSeconds": 0
+    },
+    "stepList": [
+      {
+        "stepSeq": 1,
+        "stepName": "Review fixture",
+        "command": "cp failure.xml result.xml; echo review-report-recorded; exit 1",
+        "statusId": "failure",
+        "exitCode": 1,
+        "firstChunkSeq": 2,
+        "startedDate": 1795727392209,
+        "finishedDate": 1795727392224,
+        "durationSeconds": 0
+      }
+    ]
+  },
+  "afterRetry": {
+    "canUpdate": true,
+    "jobList": [
+      {
+        "jobRunId": "100001",
+        "pipelineRunId": "100000",
+        "jobName": "source-check",
+        "matrixKey": "",
+        "attempt": 2,
+        "superseded": false,
+        "needs": [],
+        "context": "ci/review/source-check",
+        "poolName": "review",
+        "runnerPoolId": "fresh-runner",
+        "runnerId": "100000",
+        "image": "busybox:latest",
+        "statusId": "failure",
+        "exitCode": 1,
+        "timeoutMinutes": 60,
+        "logBytes": 153,
+        "hasLog": true,
+        "minutesUsed": 1,
+        "testCount": 1,
+        "testFailedCount": 1,
+        "commitStatusId": "100005",
+        "queuedDate": 1795727380868,
+        "startedDate": 1795727392117,
+        "finishedDate": 1795727392227,
+        "durationSeconds": 0
+      }
+    ],
+    "run": {
+      "pipelineRunId": "100000",
+      "repositoryId": "fresh-ci",
+      "runNum": 1,
+      "pipelineName": "review",
+      "definitionSource": "file",
+      "event": "manual",
+      "refName": "refs/heads/main",
+      "commitId": "e956be65f152b2491f93bc426635fa0d8a591bb0",
+      "triggeredByUserId": "EX_JOHN_DOE",
+      "trusted": true,
+      "protectedRef": false,
+      "hidden": false,
+      "approvalState": "none",
+      "statusId": "failure",
+      "createdDate": 1795727365328,
+      "startedDate": 1795727392117,
+      "finishedDate": 1795727392230,
+      "durationSeconds": 0
+    }
+  },
+  "committedLine": "Expected failure location",
+  "afterBrowserRetry": {
+    "canUpdate": true,
+    "jobList": [
+      {
+        "jobRunId": "100002",
+        "pipelineRunId": "100000",
+        "jobName": "source-check",
+        "matrixKey": "",
+        "attempt": 3,
+        "superseded": false,
+        "needs": [],
+        "context": "ci/review/source-check",
+        "poolName": "review",
+        "runnerPoolId": "fresh-runner",
+        "runnerId": "100000",
+        "image": "busybox:latest",
+        "statusId": "failure",
+        "exitCode": 1,
+        "timeoutMinutes": 60,
+        "logBytes": 153,
+        "hasLog": true,
+        "minutesUsed": 1,
+        "testCount": 1,
+        "testFailedCount": 1,
+        "commitStatusId": "100008",
+        "queuedDate": 1795727639601,
+        "startedDate": 1795727696491,
+        "finishedDate": 1795727696604,
+        "durationSeconds": 0
+      }
+    ],
+    "run": {
+      "pipelineRunId": "100000",
+      "repositoryId": "fresh-ci",
+      "runNum": 1,
+      "pipelineName": "review",
+      "definitionSource": "file",
+      "event": "manual",
+      "refName": "refs/heads/main",
+      "commitId": "e956be65f152b2491f93bc426635fa0d8a591bb0",
+      "triggeredByUserId": "EX_JOHN_DOE",
+      "trusted": true,
+      "protectedRef": false,
+      "hidden": false,
+      "approvalState": "none",
+      "statusId": "failure",
+      "createdDate": 1795727365328,
+      "startedDate": 1795727696491,
+      "finishedDate": 1795727696607,
+      "durationSeconds": 0
+    }
+  }
+}

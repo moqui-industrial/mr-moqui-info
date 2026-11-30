@@ -1,0 +1,22 @@
+   Compiling moqui-core v0.1.0 (<mr-moqui>/crates/moqui-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 7.24s
+     Running unittests src/lib.rs (target/debug/deps/moqui_core-4c681bcd802199d6)
+
+running 1 test
+test screen::tests::render::failed_json_submits_do_not_save_stale_fields_for_the_next_page ... FAILED
+
+failures:
+
+---- screen::tests::render::failed_json_submits_do_not_save_stale_fields_for_the_next_page stdout ----
+
+thread 'screen::tests::render::failed_json_submits_do_not_save_stale_fields_for_the_next_page' (5887275) panicked at crates/moqui-core/src/screen/tests/render.rs:829:9:
+/failTx: a JSON refusal must not override the next page's current fields
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    screen::tests::render::failed_json_submits_do_not_save_stale_fields_for_the_next_page
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 1646 filtered out; finished in 0.12s
+
+error: test failed, to rerun pass `-p moqui-core --lib`

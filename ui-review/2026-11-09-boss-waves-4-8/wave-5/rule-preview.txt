@@ -1,0 +1,225 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - button "Settings":
+      - text: Settings
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Rules
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons/Home
+      - generic: hub
+      - generic: Commons
+    - link "Comms":
+      - /url: /qapps/Comms
+      - generic: forum
+      - generic: Comms
+    - link "Home":
+      - /url: /qapps/Comms/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Inbox":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: mail
+      - generic: Inbox
+    - link "Chat":
+      - /url: /qapps/Comms/Chat
+      - generic: chat
+      - generic: Chat
+    - link "Calls":
+      - /url: /qapps/Comms/Calls/History
+      - generic: call
+      - generic: Calls
+    - link "Consent":
+      - /url: /qapps/Comms/Consent/List
+      - generic: verified_user
+      - generic: Consent
+    - link "Moderation":
+      - /url: /qapps/Comms/Moderation/Queue
+      - generic: gavel
+      - generic: Moderation
+    - link "Settings":
+      - /url: /qapps/Comms/Settings
+      - generic: settings
+      - generic: Settings
+    - link "Mail accounts":
+      - /url: /qapps/Comms/Settings/MailAccounts/List
+      - generic: alternate_email
+      - generic: Mail accounts
+    - link "Identities and signatures":
+      - /url: /qapps/Comms/Settings/Identities
+      - generic: person
+      - generic: Identities and signatures
+    - link "Rules":
+      - /url: /qapps/Comms/Settings/Rules
+      - generic: rule
+      - generic: Rules
+    - link "Out of office":
+      - /url: /qapps/Comms/Settings/OutOfOffice
+      - generic: do_not_disturb_on
+      - generic: Out of office
+    - link "Text blocks":
+      - /url: /qapps/Comms/Settings/TextBlocks
+      - generic: text_snippet
+      - generic: Text blocks
+    - link "Chat":
+      - /url: /qapps/Comms/Settings/Chat
+      - generic: chat
+      - generic: Chat
+    - link "Calls":
+      - /url: /qapps/Comms/Settings/Calls
+      - generic: call
+      - generic: Calls
+    - link "Phone":
+      - /url: /qapps/Comms/Settings/Phone
+      - generic: voicemail
+      - generic: Phone
+    - link "Desk and soft phones":
+      - /url: /qapps/Comms/Settings/PhoneDevices
+      - generic: deskphone
+      - generic: Desk and soft phones
+    - link "Call handling":
+      - /url: /qapps/Comms/Settings/CallHandling
+      - generic: phone_forwarded
+      - generic: Call handling
+    - link "My devices":
+      - /url: /qapps/Comms/Settings/Devices
+      - generic: devices
+      - generic: My devices
+    - link "Chat apps":
+      - /url: /qapps/Comms/Settings/ChatApps
+      - generic: forum
+      - generic: Chat apps
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - generic: Rules
+  - button "New rule":
+    - generic: New rule
+  - paragraph: "Rules sort your mail on the server as it arrives, before you see it: the mail from your accountant into a folder, newsletters out of the Inbox, an alert flagged. They run in this order; a rule that stops ends the rules for that message."
+  - generic: Your rules
+  - button "Collapse Your rules" [expanded]:
+  - separator
+  - text: No rules yet
+  - text: ·
+  - link "New rule":
+    - /url: "#"
+  - generic: Run rules now
+  - button "Collapse Run rules now" [expanded]:
+  - separator
+  - generic: New mail is sorted as it arrives. Run the rules on the mail already in a folder (its newest 2,000 messages).
+  - generic: Folder
+  - generic: Support · Inbox
+  - combobox "Folder"
+  - generic: arrow_drop_down
+  - generic: Which rules
+  - generic: All the rules that are on
+  - combobox "Which rules"
+  - generic: arrow_drop_down
+  - button "Run now":
+    - generic: Run now
+  - generic: Blocked senders
+  - button "Collapse Blocked senders" [expanded]:
+  - separator
+  - generic: Their mail goes straight to Spam. Block a sender from a message in the Inbox, or here.
+  - generic: Nobody is blocked
+  - list
+  - generic: Block an address
+  - textbox "Block an address"
+  - generic: In
+  - generic: Wave 5 local review mail
+  - combobox "In"
+  - generic: arrow_drop_down
+  - button "Block" [disabled]:
+    - generic: Block
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- dialog:
+  - generic: New rule
+  - button "Close dialog":
+  - separator
+  - generic: Name
+  - textbox "Name": W5 flag the review fixture
+  - generic: Mail of
+  - generic: Wave 5 local review mail
+  - combobox "Mail of"
+  - generic: arrow_drop_down
+  - generic: When
+  - generic: All of the conditions are true
+  - combobox "When"
+  - generic: arrow_drop_down
+  - generic: Conditions
+  - generic: Subject
+  - combobox "Subject"
+  - generic: arrow_drop_down
+  - generic: contains
+  - combobox "contains"
+  - generic: arrow_drop_down
+  - generic: Text
+  - textbox "Text": Wave 5
+  - button "Remove" [disabled]:
+  - button "Add a condition":
+    - generic: Add a condition
+  - generic: Actions
+  - generic: Flag it
+  - combobox "Flag it"
+  - generic: arrow_drop_down
+  - button "Remove" [disabled]:
+  - button "Add an action":
+    - generic: Add an action
+  - checkbox "On" [checked]:
+    - generic: "On"
+  - checkbox "Stop the rules after this one when it matches":
+    - generic: Stop the rules after this one when it matches
+  - separator
+  - generic: Test
+  - generic: "Try the conditions on the newest 50 messages of a folder: the matches are listed, and nothing is done to them."
+  - generic: Try it on
+  - generic: Inbox
+  - combobox "Try it on"
+  - generic: arrow_drop_down
+  - button "Test":
+    - generic: Test
+  - generic: 1 of the newest 1 messages matches; nothing was done to it
+  - list:
+    - link "Wave 5 local HTML and plain review Fictional Review Sender <review.sender@example.invalid> Nov 8, 2026":
+      - /url: /qapps/Comms/Inbox?account=100051&folder=100000&thread=email%3A100051
+      - generic: Wave 5 local HTML and plain review
+      - generic: Fictional Review Sender <review.sender@example.invalid>
+      - generic: Nov 8, 2026
+      - generic: open_in_new
+  - button "Save":
+    - generic: Save
+  - button "Cancel":
+    - generic: Cancel

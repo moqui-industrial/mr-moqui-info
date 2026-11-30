@@ -1,0 +1,62 @@
+{
+  "peerBefore": {
+    "data": [],
+    "errors": null
+  },
+  "source": {
+    "data": [
+      {
+        "exampleId": "RR_SYNC_SAMPLE",
+        "exampleTypeEnumId": null,
+        "statusId": null,
+        "exampleName": "November isolated sync sample",
+        "description": null,
+        "exampleSize": null,
+        "exampleDate": null,
+        "exampleEndDate": null,
+        "allDay": null,
+        "lastUpdatedStamp": "1795655604043",
+        "_stamp": "2026-11-26T01:13:24.043Z"
+      }
+    ],
+    "errors": null
+  },
+  "historyBefore": {
+    "data": [],
+    "errors": null
+  },
+  "failedRun": [
+    200,
+    "{ }"
+  ],
+  "requests": [
+    [
+      "POST",
+      "/rest/s1/moqui/entity/syncs/data/put"
+    ]
+  ],
+  "peerAfterFailedRun": {
+    "data": [],
+    "errors": null
+  },
+  "historyAfterFailedRun": {
+    "data": [
+      {
+        "entitySyncId": "RR_SYNC_ONE",
+        "startDate": "1795655623440",
+        "finishDate": "1795655623448",
+        "statusId": "EsOtherError",
+        "exclusiveFromTime": "1795655514042",
+        "inclusiveThruTime": "1795655623042",
+        "recordsStored": null,
+        "toRemoveDeleted": null,
+        "toRemoveAlreadyDeleted": null,
+        "runningTimeMillis": 8,
+        "errorMessage": "Remote EntitySync put at http://127.0.0.1:19867/rest/s1/moqui/entity/syncs/data/put was redirected (302) to http://127.0.0.1:19864/rest/s1/moqui/entity/syncs/data/put: set the target server URL to the address the partner serves",
+        "lastUpdatedStamp": "1795655623440",
+        "_stamp": "2026-11-26T01:13:43.44Z"
+      }
+    ],
+    "errors": null
+  }
+}

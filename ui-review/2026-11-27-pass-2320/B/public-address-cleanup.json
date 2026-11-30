@@ -1,0 +1,45 @@
+{
+  "test": [
+    {
+      "message": "The test passed",
+      "type": "success"
+    },
+    {
+      "message": "Configuration: The configuration is complete",
+      "type": "info"
+    },
+    {
+      "message": "Search: The local address index of 1 active regions answered a fixed query made from its own data with an address match; nothing was sent",
+      "type": "info"
+    }
+  ],
+  "fossi": [],
+  "maggio": [],
+  "removal": [
+    {
+      "message": "Removed: its places, footprints and layer are gone; the run history stays.",
+      "type": "success"
+    }
+  ],
+  "history": [
+    [
+      "ADDRESSES",
+      "OviRemoved",
+      15336
+    ],
+    [
+      "BUILDINGS",
+      "OviRemoved",
+      4837
+    ],
+    [
+      "PLACES",
+      "OviRemoved",
+      10264
+    ]
+  ],
+  "afterPlaces": [],
+  "afterAddress": [],
+  "actions": [],
+  "disabled": "key\n\t\nAPI key\n\t\nNone is stored. Kept on the server: a provider with a key is drawn only through this server (Through this server), which adds it\n\n\nReason\n\t\nReason\n\t\nKept in the audit log beside the change\n\n\nSave configuration\nSetting\n\t\nValue\n\n\nPrivate network\n\t\nNot allowed: an instance administrator allows it in Tools\nChecks\nexpand_less\n\nLast tested 2026-11-27 01:12: passed, as it is configured now, by John Doe.\n\nCheck\n\t\nResult\n\t\nWhat was found\n\n\nConfiguration\n\t\nPassed\n\t\nThe configuration is complete\n\n\nSearch\n\t\nPassed\n\t\nThe local address index of 1 active regions answered a fixed query made from its own data with an address match; nothing was sent\nWhere it is used\nexpand_less\nOwner\n\t\nRecord\n\t\nUse\n\t\nState\n\n\nMaps\n\t\n0 layers\n\t\nDrawn from this provider\n\t\nIn use\nBuilt on MR Moqui 0.1.0\nSite Map"
+}

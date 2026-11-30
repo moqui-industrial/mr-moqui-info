@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.Resources" tests="4" failures="1" errors="0" skipped="0" time="1.201">
+  <properties><property name="file" value="mr-boss/test/Projects/Resources.spec.js"/></properties>
+  <testcase name="john.doe&apos;s team planner: Joe over-allocated this week on IRON, ACME and SUPP, Ana on her own hours, the placeholder to staff, and the plan to change" classname="mr-boss.Resources" time="0.242"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-boss/test/Projects/Resources.spec.js:142]
+Condition not satisfied:
+
+people.columns.map(column =&gt; column.title) == [&quot;Person&quot;, &quot;Role&quot;].concat(weekTitles)
+|      |       |                           |                     |      |
+|      |       |                           false                 |      [&quot;Nov 9&quot;,&quot;Nov 16&quot;]
+|      |       [&quot;Person&quot;,&quot;Role&quot;,&quot;W0&quot;,&quot;W1&quot;,&quot;W2&quot;,&quot;W3&quot;,&quot;W4&quot;,&quot;W5&quot;]   [&quot;Person&quot;,&quot;Role&quot;,&quot;Nov 9&quot;,&quot;Nov 16&quot;]
+|      [{&quot;fields&quot;:[&quot;name&quot;],&quot;title&quot;:&quot;Person&quot;},{&quot;fields&quot;:[&quot;roleText&quot;],&quot;title&quot;:&quot;Role&quot;},{&quot;fields&quot;:[&quot;w0&quot;],&quot;ti...
+{&quot;columns&quot;:[{&quot;fields&quot;:[&quot;name&quot;],&quot;title&quot;:&quot;Person&quot;},{&quot;fields&quot;:[&quot;roleText&quot;],&quot;title&quot;:&quot;Role&quot;},{&quot;fields&quot;...
+</failure></testcase>
+  <testcase name="joe.developer sees the plan read only: no changes, no requests to decide, and a move refused" classname="mr-boss.Resources" time="0.275"></testcase>
+  <testcase name="Allocations&apos; Requested list and the staffing dialog for john.doe; Ana&apos;s PersonDetail tabs; Bob sees a person on a shared project but not an unrelated colleague" classname="mr-boss.Resources" time="0.445"></testcase>
+  <testcase name="NewProject&apos;s Team step allocates a member" classname="mr-boss.Resources" time="0.112"></testcase>
+</testsuite>

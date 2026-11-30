@@ -1,0 +1,23 @@
+   Compiling moqui-lib v0.1.0 (<mr-moqui>/crates/moqui-lib)
+   Compiling moqui-core v0.1.0 (<mr-moqui>/crates/moqui-core)
+   Compiling moqui-db v0.1.0 (<mr-moqui>/crates/moqui-db)
+   Compiling moqui-tui v0.1.0 (<mr-moqui>/crates/moqui-tui)
+   Compiling moqui-entity v0.1.0 (<mr-moqui>/crates/moqui-entity)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 49.05s
+     Running unittests src/lib.rs (target/debug/deps/moqui_core-3fa9eb9983f6dab0)
+
+running 1 test
+
+thread 'screen::tests::qvt::client_components_are_precompiled' (2510298) panicked at crates/moqui-core/src/screen/tests/qvt.rs:836:5:
+<mr-moqui>/crates/moqui-core/../../runtime/base-component/webroot/screen/webroot/js/WebrootVue.qvt.render.js is not the render functions of the current templates: UPDATE_GOLDEN=1 cargo test -p moqui-core --lib client_components_are_precompiled
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test screen::tests::qvt::client_components_are_precompiled ... FAILED
+
+failures:
+
+failures:
+    screen::tests::qvt::client_components_are_precompiled
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 1626 filtered out; finished in 0.69s
+
+error: test failed, to rerun pass `-p moqui-core --lib`

@@ -1,0 +1,107 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Search":
+    - button "Create":
+    - button "Today, Chat, Notifications":
+      - status: "4"
+    - separator
+    - button "Mail":
+      - status: "2"
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - button "Calendar":
+    - generic: Calendar
+  - generic: Rooms and equipment
+  - button "Today":
+    - generic: Today
+  - button:
+  - button:
+  - generic: Thursday, November 12, 2026
+  - button "All" [pressed]:
+    - generic: All
+  - button "Rooms":
+    - generic: Rooms
+  - button "Equipment":
+    - generic: Equipment
+  - button "Book":
+    - generic: Book
+  - generic: Find a room or equipment
+  - textbox "Find a room or equipment"
+  - generic: Seats at least
+  - spinbutton "Seats at least"
+  - text: Booked
+  - text: Waiting for approval
+  - generic: lock
+  - text: Needs approval
+  - generic: EST
+  - generic: 10 AM
+  - generic: 1 PM
+  - generic: 4 PM
+  - generic: 7 PM
+  - separator
+  - generic: meeting_room
+  - text: Board room
+  - generic: lock
+  - generic: Meeting room · Main office
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - generic: person
+  - text: UIReview Board approval
+  - separator
+  - generic: meeting_room
+  - generic: Maple meeting room
+  - generic: Meeting room · Main office
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - generic: person
+  - text: UIReview Maple booking
+  - separator
+  - generic: devices
+  - generic: Portable projector
+  - generic: Computer Hardware · Main office
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - generic: devices
+  - text: Video conference kit
+  - generic: lock
+  - generic: Computer Hardware · Main office
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - generic: Drag along a row, or click it, to book that time.
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- dialog:
+  - generic: UIReview Board approval
+  - button "Close dialog":
+  - separator
+  - generic: Thu, Nov 12 · 1:00 PM – 2:00 PM
+  - generic: meeting_room
+  - generic: Board room
+  - generic: Pending approval
+  - generic: Booked by Joe Developer (you)
+  - generic: A booking waits for approval by Bob Developer
+  - button "Cancel booking":
+    - generic: Cancel booking
+  - button "Open the event":
+    - generic: Open the event

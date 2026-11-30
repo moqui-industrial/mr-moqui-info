@@ -1,0 +1,232 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Projects":
+      - text: Projects
+      - generic: arrow_drop_down
+    - generic: Work items
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "5"
+    - button "Chat":
+      - status: "4"
+    - button "Notifications":
+      - status: "8"
+    - separator
+    - button "Mail":
+      - status: "5"
+    - button "Messages":
+      - status: "3"
+    - button "Missed calls":
+    - button "John Doe":
+      - generic "John Doe":
+        - generic: JD
+        - generic "online"
+    - button "Assist":
+- main:
+  - heading "Work items" [level=5]
+  - button "New work item":
+    - generic: New work item
+  - link "Open · 27":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=priority&purposeEnumId=WepFix
+    - button "Open · 27":
+      - generic: checklist
+      - text: Open · 27
+  - link "Assigned to me · 4":
+    - /url: /qapps/Projects/WorkItems/List?list=mine&orderByField=priority&purposeEnumId=WepFix
+    - button "Assigned to me · 4":
+      - generic: person
+      - text: Assigned to me · 4
+  - link "Reported by me · 24":
+    - /url: /qapps/Projects/WorkItems/List?list=reported&orderByField=priority&purposeEnumId=WepFix
+    - button "Reported by me · 24":
+      - generic: edit_note
+      - text: Reported by me · 24
+  - link "Watching · 0":
+    - /url: /qapps/Projects/WorkItems/List?list=watching&orderByField=priority&purposeEnumId=WepFix
+    - button "Watching · 0":
+      - generic: visibility
+      - text: Watching · 0
+  - link "Unassigned · 13":
+    - /url: /qapps/Projects/WorkItems/List?list=unassigned&orderByField=priority&purposeEnumId=WepFix
+    - button "Unassigned · 13":
+      - generic: person_off
+      - text: Unassigned · 13
+  - link "Due this week · 4":
+    - /url: /qapps/Projects/WorkItems/List?list=week&orderByField=priority&purposeEnumId=WepFix
+    - button "Due this week · 4":
+      - generic: date_range
+      - text: Due this week · 4
+  - link "Overdue · 7":
+    - /url: /qapps/Projects/WorkItems/List?list=overdue&orderByField=priority&purposeEnumId=WepFix
+    - button "Overdue · 7":
+      - generic: assignment_late
+      - text: Overdue · 7
+  - link "Recently changed · 33":
+    - /url: /qapps/Projects/WorkItems/List?list=recent&orderByField=priority&purposeEnumId=WepFix
+    - button "Recently changed · 33":
+      - generic: history
+      - text: Recently changed · 33
+  - link "Done · 6":
+    - /url: /qapps/Projects/WorkItems/List?list=done&orderByField=priority&purposeEnumId=WepFix
+    - button "Done · 6":
+      - generic: task_alt
+      - text: Done · 6
+  - link "All · 33":
+    - /url: /qapps/Projects/WorkItems/List?list=all&orderByField=priority&purposeEnumId=WepFix
+    - button "All · 33":
+      - generic: select_all
+      - text: All · 33
+  - link "Clear filters":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=priority&purposeEnumId=WepFix
+  - generic: Open · 1
+  - generic: 2 h estimated · 0.5 h remaining · 1.5 h actual
+  - button "Collapse Open · 1" [expanded]:
+  - separator
+  - generic: Type
+  - generic: Task
+  - combobox "Type"
+  - generic: arrow_drop_down
+  - generic: Add a work item
+  - textbox "Add a work item" [active]
+  - generic: Assignee
+  - combobox "Assignee"
+  - generic: arrow_drop_down
+  - generic: Project
+  - generic: Acme customer portal (ACME)
+  - combobox "Project"
+  - generic: arrow_drop_down
+  - button "Add":
+    - generic: add
+    - text: Add
+  - button "Peek":
+    - generic: Peek
+  - button "List" [pressed]:
+  - button "Board":
+  - button "Calendar":
+  - button "Tree":
+  - button "Find Options":
+    - generic: Find Options
+  - button "Columns":
+    - generic: Columns
+  - button "Saved Finds":
+    - generic: Saved Finds
+  - button "Expand \"Export\"":
+    - generic: Export
+    - generic: arrow_drop_down
+  - strong: "Type:"
+  - text: Bug Fix
+  - button "Reset filters to default":
+  - checkbox:
+  - button:
+  - text: Key
+  - link "Sort Key ascending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=workEffortId&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_up
+  - link "Sort Key descending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=-workEffortId&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_down
+  - text: Title
+  - link "Sort Title ascending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=workEffortName&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_up
+  - link "Sort Title descending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=-workEffortName&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_down
+  - text: Type
+  - link "Sort Type ascending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=purposeEnumId&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_up
+  - link "Sort Type descending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=-purposeEnumId&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_down
+  - text: Status
+  - link "Sort Status ascending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=statusId&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_up
+  - link "Sort Status descending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=-statusId&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_down
+  - text: Priority
+  - link "Sort Priority ascending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=priority&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_up
+  - link "Sort Priority descending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=-priority&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_down
+  - generic: Assignee
+  - text: Due
+  - link "Sort Due ascending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=estimatedCompletionDate&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_up
+  - link "Sort Due descending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=-estimatedCompletionDate&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_down
+  - text: Project
+  - link "Sort Project ascending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=rootWorkEffortId&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_up
+  - link "Sort Project descending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=-rootWorkEffortId&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_down
+  - generic: Parent
+  - generic: Milestone
+  - generic: Release
+  - generic: Sprint
+  - generic: Labels
+  - text: Est.
+  - link "Sort Est. ascending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=estimatedWorkTime&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_up
+  - link "Sort Est. descending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=-estimatedWorkTime&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_down
+  - text: Rem.
+  - link "Sort Rem. ascending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=remainingWorkTime&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_up
+  - link "Sort Rem. descending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=-remainingWorkTime&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_down
+  - text: Act.
+  - link "Sort Act. ascending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=actualWorkTime&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_up
+  - link "Sort Act. descending":
+    - /url: /qapps/Projects/WorkItems/List?list=open&orderByField=-actualWorkTime&purposeEnumId=WepFix&formListFindId=BOSS_PROJ_OPEN_BUGS
+    - generic: arrow_drop_down
+  - generic: Total est.
+  - generic: Total rem.
+  - generic: Total act.
+  - generic: Done
+  - checkbox:
+  - link "IRON-9":
+    - /url: /qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-9
+  - link "The date picker closes on phones":
+    - /url: /qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-9
+  - generic: bug_report
+  - generic: In Testing
+  - generic "Click to edit": "2"
+  - generic: Bob Developer
+  - generic "Click to edit": Oct 23
+  - generic: IronStone Projects
+  - generic: Beta
+  - generic: "0.9"
+  - generic: Sprint 2
+  - generic: UI
+  - generic: "2"
+  - generic: "0.5"
+  - generic: "1.5"
+  - generic: "2"
+  - generic: "0.5"
+  - generic: "1.5"
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- progressbar

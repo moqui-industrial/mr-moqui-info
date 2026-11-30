@@ -1,0 +1,165 @@
+path /apps/AppList
+title App List
+focus link AppListAppBasicComms "Comms"
+overlay none
+ ≡ App List                                                                                         john.doe  Thu 18:32
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ [[[ Comms ]]]  [ Gallery ]  [ Dashboards ]  [ Dev AIDE ]  [ Maps ]  [ System ]  [ Tools ]
+ You are using the terminal UI; the same apps are in the browser under /apps.
+  (33 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/system/Operations/Topics?term=ServiceJobError
+title System ▸ Operations ▸ Notification topics
+focus text TopicFind.term "Topic"
+overlay none
+ ≡ System ▸ Operations ▸ Notification topics                                                        john.doe  Thu 18:32
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Jobs  2:Job runs  [[3:Notification topics]]  4:Health
+ Notification topics
+ What people are notified about, and how each topic is delivered when a person has chosen nothing. A topic its owner
+ registered may be changed here. Each person's own choices are in their notification settings.
+ Topic  : [[[ServiceJobError ______________]]]
+ < Find >
+   Topic                                    Owner     Kind              Delivery when a person chose nothing          ▸
+ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   Service Job Error                        Framework Private · Updates In app: No · Email: No (not set) · Push…
+   A job run ended with an error: sent to …
+   Rows 1–1 of 1 · Page 1/1
+  (24 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Topic
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+path /apps/system/Operations/Topics?term=ServiceJobError
+title System ▸ Operations ▸ Notification topics
+focus text TopicFind.term "Topic"
+overlay none
+message Found "ServiceJobError"
+ ≡ System ▸ Operations ▸ Notification topics                                                        john.doe  Thu 18:32
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Jobs  2:Job runs  [[3:Notification topics]]  4:Health
+ Notification topics
+ What people are notified about, and how each topic is delivered when a person has chosen nothing. A topic its owner
+ registered may be changed here. Each person's own choices are in their notification settings.
+ Topic  : [[[ServiceJobError ______________]]]
+ < Find >
+   Topic                                    Owner     Kind              Delivery when a person chose nothing          ▸
+ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   Service Job Error                        Framework Private · Updates In app: No · Email: No (not set) · Push…
+   A job run ended with an error: sent to …
+   Rows 1–1 of 1 · Page 1/1
+  (24 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Found "ServiceJobError"
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+path /apps/system/Operations/Topics?term=ServiceJobError
+title System ▸ Operations ▸ Notification topics
+focus text TopicFind.term "Topic"
+overlay none
+message Found "ServiceJobError"
+ ≡ System ▸ Operations ▸ Notification topics                                                        john.doe  Thu 18:32
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Jobs  2:Job runs  [[3:Notification topics]]  4:Health
+ Notification topics
+ What people are notified about, and how each topic is delivered when a person has chosen nothing. A topic its owner
+ registered may be changed here. Each person's own choices are in their notification settings.
+ Topic  : [[[ServiceJobError ______________]]]
+ < Find >
+   Topic                                    Owner     Kind              Delivery when a person chose nothing          ▸
+ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   Service Job Error                        Framework Private · Updates In app: No · Email: No (not set) · Push…
+   A job run ended with an error: sent to …
+   Rows 1–1 of 1 · Page 1/1
+  (24 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Found "ServiceJobError"
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+path /apps/tools/Schema/Entities?filterRegexp=moqui.example.Example
+title Tools ▸ Schema ▸ Entities
+focus text FilterForm.filterRegexp "Filter Regexp"
+overlay none
+ ≡ Tools ▸ Schema ▸ Entities                                                                        john.doe  Thu 18:32
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Find entities ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Filter Regexp  : [[[moqui.example.Example ________]]]                                                                  │
+ │ View Option  . : [                      ▾]                                                                         │
+ │ < Filter >                                                                                                         │
+ │   Package       Entity Name View  Find Auto Screen Detail                                                          │
+ │ ──────────────────────────────────────────────────────────                                                         │
+ │   moqui.example Example     false Find Auto Screen Detail                                                          │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Database maintenance ─────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Database  : [transactional (postgres) ▾]                                                                           │
+ │ < Choose database >                                                                                                │
+ │ Check Tables creates the missing tables, columns, indexes and foreign keys of the entities on this database, and   │
+ │ lists the statements it ran. It does not change or drop anything.                                                  │
+ │ [ Check tables ]                                                                                                   │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (19 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Filter Regexp
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+path /apps/tools/Schema/Entities?filterRegexp=moqui.example.Example
+title Tools ▸ Schema ▸ Entities
+focus text FilterForm.filterRegexp "Filter Regexp"
+overlay none
+message Found "moqui.example.Example"
+ ≡ Tools ▸ Schema ▸ Entities                                                                        john.doe  Thu 18:32
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Find entities ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Filter Regexp  : [[[moqui.example.Example ________]]]                                                                  │
+ │ View Option  . : [                      ▾]                                                                         │
+ │ < Filter >                                                                                                         │
+ │   Package       Entity Name View  Find Auto Screen Detail                                                          │
+ │ ──────────────────────────────────────────────────────────                                                         │
+ │   moqui.example Example     false Find Auto Screen Detail                                                          │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Database maintenance ─────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Database  : [transactional (postgres) ▾]                                                                           │
+ │ < Choose database >                                                                                                │
+ │ Check Tables creates the missing tables, columns, indexes and foreign keys of the entities on this database, and   │
+ │ lists the statements it ran. It does not change or drop anything.                                                  │
+ │ [ Check tables ]                                                                                                   │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (19 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Found "moqui.example.Example"
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+path /apps/tools/Schema/Entities?filterRegexp=moqui.example.Example
+title Tools ▸ Schema ▸ Entities
+focus text FilterForm.filterRegexp "Filter Regexp"
+overlay none
+ ≡ Tools ▸ Schema ▸ Entities                                                                        john.doe  Thu 18:32
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Find entities ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Filter Regexp  : [[[moqui.example.Example ________]]]                                                                  │
+ │ View Option  . : [                      ▾]                                                                         │
+ │ < Filter >                                                                                                         │
+ │   Package       Entity Name View  Find Auto Screen Detail                                                          │
+ │ ──────────────────────────────────────────────────────────                                                         │
+ │   moqui.example Example     false Find Auto Screen Detail                                                          │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Database maintenance ─────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Database  : [transactional (postgres) ▾]                                                                           │
+ │ < Choose database >                                                                                                │
+ │ Check Tables creates the missing tables, columns, indexes and foreign keys of the entities on this database, and   │
+ │ lists the statements it ran. It does not change or drop anything.                                                  │
+ │ [ Check tables ]                                                                                                   │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (19 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Filter Regexp
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+closed
+--- ok

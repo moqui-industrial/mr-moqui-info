@@ -1,0 +1,102 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Search":
+    - button "Create":
+    - button "Today, Chat, Notifications":
+      - status: "5"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - link "Tasks":
+    - /url: /qapps/Commons/Tasks/List
+    - generic: arrow_back
+    - text: Tasks
+  - heading "Review shared task — assign, comment and complete" [level=5]
+  - generic: Task BOSS_UI_TASK · Task
+  - generic: In Planning
+  - generic: chevron_right
+  - generic: In Progress
+  - generic: chevron_right
+  - generic: Complete
+  - button "Begin":
+    - generic: Begin
+  - button "Complete":
+    - generic: Complete
+  - button "Cancel":
+    - generic: Cancel
+  - generic: Due
+  - generic: Today 6:41 PM
+  - generic: Priority
+  - generic: "5"
+  - generic: Assignees
+  - generic "Bob Developer":
+    - generic: BD
+    - generic "online"
+  - text: Bob Developer
+  - generic "Joe Developer":
+    - generic: JD
+    - generic "online"
+  - text: Joe Developer
+  - generic: Today
+  - generic: today
+  - text: On your Today
+  - button "Reassign":
+    - generic: Reassign
+  - button "Set due":
+    - generic: Set due
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - tablist:
+    - tab "Overview":
+      - generic: Overview
+    - tab "Sub-tasks":
+      - generic: Sub-tasks
+    - tab "Time":
+      - generic: Time
+    - tab "Files" [selected]:
+      - generic: Files
+    - tab "Chatter":
+      - generic: Chatter
+    - generic: chevron_left
+    - generic: chevron_right
+  - separator
+  - generic: Files (2)
+  - button "Upload":
+    - generic: Upload
+  - button "Add from Files":
+  - button "Open in Files":
+  - button "Collapse Files (2)" [expanded]:
+  - separator
+  - list:
+    - generic: description
+    - link "review-upload.txt":
+      - /url: "#"
+    - generic: Supporting Media
+    - generic: 76 B · Joe Developer · Today 18:37
+    - generic: Disposable cross-user byte check
+    - button "Download":
+    - button "Versions":
+    - button "Remove":
+    - generic: description
+    - link "commons-review-task.txt":
+      - /url: "#"
+    - generic: Supporting Media
+    - generic: 50 B · Joe Developer · Today 17:21
+    - generic: Commons review local attachment
+    - button "Download":
+    - button "Versions":
+    - button "Remove":
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

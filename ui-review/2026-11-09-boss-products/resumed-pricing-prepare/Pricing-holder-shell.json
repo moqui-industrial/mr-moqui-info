@@ -1,0 +1,717 @@
+{
+  "apps" : [ {
+    "name" : "Commons",
+    "title" : "Commons",
+    "image" : "sym_o_hub",
+    "imageType" : "icon",
+    "path" : "/qapps/Commons",
+    "menu" : [ {
+      "title" : "Home",
+      "path" : "/qapps/Commons/Home",
+      "image" : "sym_o_dashboard",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Contacts",
+      "path" : "/qapps/Commons/Contacts",
+      "image" : "sym_o_contacts",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Import",
+      "path" : "/qapps/Commons/Contacts/Import",
+      "image" : "sym_o_drive_folder_upload",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Duplicates",
+      "path" : "/qapps/Commons/Contacts/Duplicates",
+      "image" : "sym_o_content_copy",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Calendar",
+      "path" : "/qapps/Commons/Calendar",
+      "image" : "sym_o_calendar_month",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Rooms and equipment",
+      "path" : "/qapps/Commons/Calendar/Schedules",
+      "image" : "sym_o_meeting_room",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Tasks",
+      "path" : "/qapps/Commons/Tasks",
+      "image" : "sym_o_task_alt",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Requests",
+      "path" : "/qapps/Commons/Requests",
+      "image" : "sym_o_support",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Files",
+      "path" : "/qapps/Commons/Files",
+      "image" : "sym_o_folder",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Drives",
+      "path" : "/qapps/Commons/Files/Drives",
+      "image" : "sym_o_hard_drive",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Shares",
+      "path" : "/qapps/Commons/Files/Shares",
+      "image" : "sym_o_folder_shared",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Knowledge",
+      "path" : "/qapps/Commons/Knowledge",
+      "image" : "sym_o_menu_book",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Spaces",
+      "path" : "/qapps/Commons/Knowledge/Spaces",
+      "image" : "sym_o_domain",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Review",
+      "path" : "/qapps/Commons/Knowledge/Review",
+      "image" : "sym_o_fact_check",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Notes",
+      "path" : "/qapps/Commons/Notes",
+      "image" : "sym_o_sticky_note_2",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Notifications",
+      "path" : "/qapps/Commons/Notifications",
+      "image" : "sym_o_notifications",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Settings",
+      "path" : "/qapps/Commons/Settings",
+      "image" : "sym_o_settings",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Account",
+      "path" : "/qapps/Commons/Settings/Account",
+      "image" : "sym_o_manage_accounts",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Preferences",
+      "path" : "/qapps/Commons/Settings/Preferences",
+      "image" : "sym_o_tune",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Notifications",
+      "path" : "/qapps/Commons/Settings/Notifications",
+      "image" : "sym_o_notifications",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Contact books",
+      "path" : "/qapps/Commons/Settings/ContactBooks",
+      "image" : "sym_o_contacts",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Calendars",
+      "path" : "/qapps/Commons/Settings/Calendars",
+      "image" : "sym_o_calendar_month",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Sync",
+      "path" : "/qapps/Commons/Settings/Sync",
+      "image" : "sym_o_sync",
+      "imageType" : "icon",
+      "depth" : 2
+    } ],
+    "providers" : {
+      "quickCreate" : [ {
+        "kind" : "task",
+        "label" : "Task",
+        "icon" : "sym_o_task_alt",
+        "url" : "/qapps/Commons/QuickCreate?kind=task",
+        "requiresRecord" : false,
+        "sequence" : 10
+      }, {
+        "kind" : "activity",
+        "label" : "Activity",
+        "icon" : "sym_o_pending_actions",
+        "url" : "/qapps/Commons/QuickCreate?kind=activity",
+        "requiresRecord" : true,
+        "sequence" : 15
+      }, {
+        "kind" : "event",
+        "label" : "Event",
+        "icon" : "sym_o_event",
+        "url" : "/qapps/Commons/QuickCreate?kind=event",
+        "requiresRecord" : false,
+        "sequence" : 20
+      }, {
+        "kind" : "note",
+        "label" : "Note",
+        "icon" : "sym_o_sticky_note_2",
+        "url" : "/qapps/Commons/QuickCreate?kind=note",
+        "requiresRecord" : false,
+        "sequence" : 30
+      }, {
+        "kind" : "contact",
+        "label" : "Contact",
+        "icon" : "sym_o_person",
+        "url" : "/qapps/Commons/QuickCreate?kind=contact",
+        "requiresRecord" : false,
+        "sequence" : 40
+      }, {
+        "kind" : "request",
+        "label" : "Request",
+        "icon" : "sym_o_support",
+        "url" : "/qapps/Commons/QuickCreate?kind=request",
+        "requiresRecord" : false,
+        "sequence" : 50
+      } ],
+      "todaySources" : [ {
+        "service" : "mantle.request.RequestServices.get#UserTodayRequests",
+        "label" : "Requests"
+      } ],
+      "paletteActions" : [ ],
+      "paletteTypes" : [ "MantleParty", "MantleTask", "MantleEvent", "MantleRequest", "MantleProject", "MantleWikiPage", "MantleCommunicationEvent" ],
+      "paletteSources" : [ {
+        "group" : "IdLookup",
+        "label" : "Go to id",
+        "icon" : "sym_o_tag",
+        "prefix" : null,
+        "idPattern" : "\\S*\\d\\S*|[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)+",
+        "sequence" : 5
+      }, {
+        "group" : "Records",
+        "label" : "Records",
+        "icon" : "sym_o_search",
+        "prefix" : null,
+        "idPattern" : null,
+        "sequence" : 10
+      }, {
+        "group" : "People",
+        "label" : "People",
+        "icon" : "sym_o_person",
+        "prefix" : "@",
+        "idPattern" : null,
+        "sequence" : 20
+      }, {
+        "group" : "Pages",
+        "label" : "Pages and files",
+        "icon" : "sym_o_description",
+        "prefix" : null,
+        "idPattern" : null,
+        "sequence" : 40
+      }, {
+        "group" : "Files",
+        "label" : "Files",
+        "icon" : "sym_o_folder",
+        "prefix" : null,
+        "idPattern" : null,
+        "sequence" : 45
+      }, {
+        "group" : "Events",
+        "label" : "Events",
+        "icon" : "sym_o_event",
+        "prefix" : null,
+        "idPattern" : null,
+        "sequence" : 50
+      } ],
+      "notificationTopics" : [ "ChatterMention", "RecordFollow", "WorkEffortReminder", "EventInvitation", "EventInvitationResponse", "WikiPageReview", "WikiPageReviewDecision", "FileShare" ],
+      "keymaps" : [ {
+        "scope" : "",
+        "keys" : [ {
+          "keys" : "g h",
+          "label" : "Commons home",
+          "url" : "/qapps/Commons/Home",
+          "action" : null
+        }, {
+          "keys" : "g c",
+          "label" : "Contacts",
+          "url" : "/qapps/Commons/Contacts",
+          "action" : null
+        }, {
+          "keys" : "g k",
+          "label" : "Tasks",
+          "url" : "/qapps/Commons/Tasks",
+          "action" : null
+        }, {
+          "keys" : "g l",
+          "label" : "Calendar",
+          "url" : "/qapps/Commons/Calendar",
+          "action" : null
+        }, {
+          "keys" : "g f",
+          "label" : "Files",
+          "url" : "/qapps/Commons/Files",
+          "action" : null
+        }, {
+          "keys" : "g n",
+          "label" : "Notes",
+          "url" : "/qapps/Commons/Notes",
+          "action" : null
+        } ]
+      } ],
+      "accountMenuItems" : [ {
+        "label" : "Preferences",
+        "icon" : "sym_o_tune",
+        "url" : "/qapps/Commons/Settings/Preferences",
+        "sequence" : 10
+      }, {
+        "label" : "Account",
+        "icon" : "sym_o_manage_accounts",
+        "url" : "/qapps/Commons/Settings/Account",
+        "sequence" : 20
+      } ],
+      "assistPrompts" : [ ],
+      "responseActions" : [ ],
+      "pageActions" : [ ]
+    },
+    "recordScreens" : {
+      "chatter" : {
+        "url" : "/qapps/Commons/Chatter",
+        "renderModes" : [ "vue", "qvue", "tui" ]
+      },
+      "recordFiles" : {
+        "url" : "/qapps/Commons/RecordFiles",
+        "renderModes" : [ "vue", "qvue", "tui" ]
+      }
+    }
+  }, {
+    "name" : "Comms",
+    "title" : "Comms",
+    "image" : "sym_o_forum",
+    "imageType" : "icon",
+    "path" : "/qapps/Comms",
+    "menu" : [ {
+      "title" : "Home",
+      "path" : "/qapps/Comms/Home",
+      "image" : "sym_o_dashboard",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Inbox",
+      "path" : "/qapps/Comms/Inbox",
+      "image" : "sym_o_mail",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Chat",
+      "path" : "/qapps/Comms/Chat",
+      "image" : "sym_o_chat",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Calls",
+      "path" : "/qapps/Comms/Calls",
+      "image" : "sym_o_call",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Calls",
+      "path" : "/qapps/Comms/Calls/History",
+      "image" : "sym_o_call",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Dialer",
+      "path" : "/qapps/Comms/Calls/Dialer",
+      "image" : "sym_o_dialpad",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Recordings",
+      "path" : "/qapps/Comms/Calls/Recordings",
+      "image" : "sym_o_radio_button_checked",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Queues",
+      "path" : "/qapps/Comms/Calls/Queues",
+      "image" : "sym_o_support_agent",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Consent",
+      "path" : "/qapps/Comms/Consent",
+      "image" : "sym_o_verified_user",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Moderation",
+      "path" : "/qapps/Comms/Moderation",
+      "image" : "sym_o_gavel",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Settings",
+      "path" : "/qapps/Comms/Settings",
+      "image" : "sym_o_settings",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Mail accounts",
+      "path" : "/qapps/Comms/Settings/MailAccounts",
+      "image" : "sym_o_alternate_email",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Identities and signatures",
+      "path" : "/qapps/Comms/Settings/Identities",
+      "image" : "sym_o_person",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Rules",
+      "path" : "/qapps/Comms/Settings/Rules",
+      "image" : "sym_o_rule",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Out of office",
+      "path" : "/qapps/Comms/Settings/OutOfOffice",
+      "image" : "sym_o_do_not_disturb_on",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Text blocks",
+      "path" : "/qapps/Comms/Settings/TextBlocks",
+      "image" : "sym_o_text_snippet",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Chat",
+      "path" : "/qapps/Comms/Settings/Chat",
+      "image" : "sym_o_chat",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Calls",
+      "path" : "/qapps/Comms/Settings/Calls",
+      "image" : "sym_o_call",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Phone",
+      "path" : "/qapps/Comms/Settings/Phone",
+      "image" : "sym_o_voicemail",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Desk and soft phones",
+      "path" : "/qapps/Comms/Settings/PhoneDevices",
+      "image" : "sym_o_deskphone",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Call handling",
+      "path" : "/qapps/Comms/Settings/CallHandling",
+      "image" : "sym_o_phone_forwarded",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "My devices",
+      "path" : "/qapps/Comms/Settings/Devices",
+      "image" : "sym_o_devices",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Chat apps",
+      "path" : "/qapps/Comms/Settings/ChatApps",
+      "image" : "sym_o_forum",
+      "imageType" : "icon",
+      "depth" : 2
+    } ],
+    "providers" : {
+      "quickCreate" : [ {
+        "kind" : "email",
+        "label" : "Email",
+        "icon" : "sym_o_mail",
+        "url" : "/qapps/Comms/Inbox/Compose",
+        "requiresRecord" : false,
+        "sequence" : 60
+      }, {
+        "kind" : "chatMessage",
+        "label" : "Chat message",
+        "icon" : "sym_o_chat",
+        "url" : "/qapps/Comms/Panel/Chat",
+        "requiresRecord" : false,
+        "sequence" : 70
+      } ],
+      "todaySources" : [ ],
+      "paletteActions" : [ ],
+      "paletteTypes" : [ ],
+      "paletteSources" : [ {
+        "group" : "Messages",
+        "label" : "Messages and rooms",
+        "icon" : "sym_o_forum",
+        "prefix" : null,
+        "idPattern" : null,
+        "sequence" : 30
+      }, {
+        "group" : "Rooms",
+        "label" : "Chat rooms",
+        "icon" : "sym_o_chat",
+        "prefix" : "#",
+        "idPattern" : null,
+        "sequence" : 31
+      } ],
+      "notificationTopics" : [ "ChatMention", "NewMail" ],
+      "keymaps" : [ {
+        "scope" : "",
+        "keys" : [ {
+          "keys" : "g i",
+          "label" : "Inbox",
+          "url" : "/qapps/Comms/Inbox",
+          "action" : null
+        } ]
+      } ],
+      "accountMenuItems" : [ ],
+      "assistPrompts" : [ ],
+      "responseActions" : [ ],
+      "pageActions" : [ ]
+    },
+    "recordScreens" : {
+      "chatter" : {
+        "url" : "/qapps/Comms/Chatter",
+        "renderModes" : [ "vue", "qvue", "tui" ]
+      },
+      "recordFiles" : {
+        "url" : "/qapps/Comms/RecordFiles",
+        "renderModes" : [ "vue", "qvue", "tui" ]
+      }
+    }
+  }, {
+    "name" : "Products",
+    "title" : "Products",
+    "image" : "sym_o_inventory_2",
+    "imageType" : "icon",
+    "path" : "/qapps/Products",
+    "menu" : [ {
+      "title" : "Home",
+      "path" : "/qapps/Products/Home",
+      "image" : "sym_o_dashboard",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Products",
+      "path" : "/qapps/Products/Products",
+      "image" : "sym_o_inventory",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Categories",
+      "path" : "/qapps/Products/Categories",
+      "image" : "sym_o_category",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Features",
+      "path" : "/qapps/Products/Features",
+      "image" : "sym_o_style",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Feature groups",
+      "path" : "/qapps/Products/Features/FeatureGroups",
+      "image" : "sym_o_style",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Interactions",
+      "path" : "/qapps/Products/Features/FeatureInteractions",
+      "image" : "sym_o_style",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Pricing & costs",
+      "path" : "/qapps/Products/Prices",
+      "image" : "sym_o_sell",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Prices",
+      "path" : "/qapps/Products/Prices/List",
+      "image" : "sym_o_sell",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Price lists",
+      "path" : "/qapps/Products/Prices/PriceLists",
+      "image" : "sym_o_sell",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Explain price",
+      "path" : "/qapps/Products/Prices/PriceExplain",
+      "image" : "sym_o_sell",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Price history",
+      "path" : "/qapps/Products/Prices/PriceHistory",
+      "image" : "sym_o_sell",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Standard costs",
+      "path" : "/qapps/Products/Prices/StandardCosts",
+      "image" : "sym_o_sell",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Cost roll-up",
+      "path" : "/qapps/Products/Prices/CostRollup",
+      "image" : "sym_o_sell",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Cost history",
+      "path" : "/qapps/Products/Prices/CostHistory",
+      "image" : "sym_o_sell",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Documents",
+      "path" : "/qapps/Products/Documents",
+      "image" : "sym_o_inventory_2",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Documents",
+      "path" : "/qapps/Products/Documents/Index",
+      "image" : "sym_o_inventory_2",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Units & barcodes",
+      "path" : "/qapps/Products/Units",
+      "image" : "sym_o_straighten",
+      "imageType" : "icon",
+      "depth" : 1
+    }, {
+      "title" : "Units",
+      "path" : "/qapps/Products/Units/Index",
+      "image" : "sym_o_straighten",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Packaging",
+      "path" : "/qapps/Products/Units/Packaging",
+      "image" : "sym_o_straighten",
+      "imageType" : "icon",
+      "depth" : 2
+    }, {
+      "title" : "Labels",
+      "path" : "/qapps/Products/Units/Labels",
+      "image" : "sym_o_straighten",
+      "imageType" : "icon",
+      "depth" : 2
+    } ],
+    "providers" : {
+      "quickCreate" : [ ],
+      "todaySources" : [ ],
+      "paletteActions" : [ ],
+      "paletteTypes" : [ "MantleProduct" ],
+      "paletteSources" : [ {
+        "group" : "Products",
+        "label" : "Product identifiers",
+        "icon" : "sym_o_inventory_2",
+        "prefix" : "#",
+        "idPattern" : null,
+        "sequence" : 45
+      }, {
+        "group" : "Products",
+        "label" : "Products",
+        "icon" : "sym_o_inventory_2",
+        "prefix" : null,
+        "idPattern" : null,
+        "sequence" : 46
+      } ],
+      "notificationTopics" : [ "ProductPriceChanged", "ProductPriceExpiring" ],
+      "keymaps" : [ {
+        "scope" : "products",
+        "keys" : [ {
+          "keys" : "g p",
+          "label" : "Products",
+          "url" : "/qapps/Products/Products",
+          "action" : null
+        }, {
+          "keys" : "g c",
+          "label" : "Categories",
+          "url" : "/qapps/Products/Categories",
+          "action" : null
+        }, {
+          "keys" : "g f",
+          "label" : "Features",
+          "url" : "/qapps/Products/Features",
+          "action" : null
+        } ]
+      } ],
+      "accountMenuItems" : [ ],
+      "assistPrompts" : [ ],
+      "responseActions" : [ ],
+      "pageActions" : [ ]
+    },
+    "recordScreens" : {
+      "chatter" : {
+        "url" : "/qapps/Products/Chatter",
+        "renderModes" : [ "vue", "qvue", "tui" ]
+      },
+      "recordFiles" : {
+        "url" : "/qapps/Products/RecordFiles",
+        "renderModes" : [ "vue", "qvue", "tui" ]
+      }
+    }
+  } ],
+  "shell" : {
+    "trayToday" : "/qapps/Commons/Panel/Today",
+    "trayChat" : "/qapps/Comms/Panel/Chat",
+    "trayNotifications" : "/qapps/Commons/Panel/Notifications",
+    "trayDialer" : "/qapps/Comms/Panel/Dialer",
+    "quickCreate" : "/qapps/Commons/QuickCreate",
+    "mailScreen" : "/qapps/Comms/Inbox",
+    "messagesScreen" : "/qapps/Comms/Inbox?view=internal",
+    "callsScreen" : "/qapps/Comms/Calls/History?outcome=missed",
+    "chatterScreen" : "Chatter",
+    "recordFilesScreen" : "RecordFiles"
+  },
+  "tui" : {
+    "breakpoints" : { },
+    "colors" : { },
+    "keys" : { },
+    "drawerOpen" : null,
+    "mouse" : null
+  },
+  "counts" : {
+    "today" : 0,
+    "overdue" : 0,
+    "notifications" : 0,
+    "approvals" : 0,
+    "updates" : 5,
+    "messages" : 0,
+    "email" : 0,
+    "chat" : 0,
+    "calls" : 0
+  }
+}

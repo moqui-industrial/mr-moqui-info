@@ -1,0 +1,504 @@
+2026-11-27 06:38:45.497  WARN   [main] host::test_cmd::fixture  Loading the test database (all data types) in /tmp/mt-11074-1d5304e0
+2026-11-27 06:38:46.541  WARN   [main] core::service::mail_capture  email-client@capture-sends is true: sends are kept in memory and not delivered
+2026-11-27 06:38:50.179  WARN   [main] host::test_cmd::fixture  Loaded in 4.7s
+2026-11-27 06:38:50.470  WARN   [main] core::service::mail_capture  email-client@capture-sends is true: sends are kept in memory and not delivered
+2026-11-27 06:38:50.706  ERROR  [main] core::context::message  the retrieval of user SKILL_T_OWNER lists their personal skills, which needs the AgentAudit permission
+AgentSkillReads > an AgentAdmin gets another user's personal skill without its text, and AgentAudit reads it with the read logged  PASSED (0.14s)
+AgentSkillReads > Skills screens hide a personal skill's text, log the auditor's read, and find nothing by text  PASSED (0.65s)
+MapsConfig > the installation's default, then the user's preference, then the consumer's profile; a record's place sets the view  SKIPPED (0.00s)  setupSpec failed
+MapsConfig > an unusable profile, a disabled, removed or unpermitted layer and a stale preference fall back with an explanation  SKIPPED (0.00s)  setupSpec failed
+MapsConfig > with outside requests off no outside URL is handed out, the outline is drawn with a notice, and a disabled provider is offered nowhere  SKIPPED (0.00s)  setupSpec failed
+MapsConfig > a preference cannot choose a disabled provider's basemap or profile, nor a provider's that needs a key  SKIPPED (0.00s)  setupSpec failed
+MapsConfig > a saved view is its owner's: another user reads it only when shared and changes or deletes none  SKIPPED (0.00s)  setupSpec failed
+MapsConfig > a record adapter's refusal and failure are layer errors, not a failed configuration, and its layer is cut to maps@max-features  SKIPPED (0.00s)  setupSpec failed
+MapsConfig > the mapProvider kind: tested through the fixtures, enabled only after a passing test, an endpoint change clears the key  SKIPPED (0.00s)  setupSpec failed
+MapsConfig > a profile's view projection: a registered one is drawn with its definition, and a vector-style basemap refuses one  SKIPPED (0.00s)  setupSpec failed
+MapsConfig > readiness: the default profile and the outline in use, an untested provider, and a page policy that blocks a provider  SKIPPED (0.00s)  setupSpec failed
+MapsConfig > a user with no group but ALL_USERS draws a map and reads their preferences, and changes none of Maps' records  SKIPPED (0.00s)  setupSpec failed
+MapsConfig setup FAILED: Error: The spec provider's test did not pass: {"applied":false,"connectionKey":"MAPS_CFG_ON","passed":false,"reason":"Outside map requests are turned off (maps@external-requests): a map provider is neither tested nor enabled","reasonCode":"EXTERNAL_REQUESTS_OFF","error":""}
+MapsGeocoder > nothing is sent before the geocoder passes its test, whose search is a fixed public address, nor with outside requests off  FAILED (0.03s)  framework/test/MapsGeocoder.spec.js:128
+MapsGeocoder > the Census answer is street-range interpolation, several matches ambiguous; a failure is said and nothing else asked  FAILED (0.06s)  framework/test/MapsGeocoder.spec.js:188
+MapsGeocoder > the local-map dialog's reads send nothing to the geocoder  PASSED (0.01s)
+MapsOgc > a DOCTYPE, an entity declaration and an unknown entity refuse a service's capabilities; nothing is recorded  FAILED (0.02s)  framework/test/MapsOgc.spec.js:341
+MapsOgc > each service's test records the layers a map draws, on the provider's own host, and a proxied one's request rules  FAILED (0.02s)  framework/test/MapsOgc.spec.js:372
+MapsOgc > the effective configuration draws the OGC layers from what was recorded, only for a user offered the profile  FAILED (0.01s)  framework/test/MapsOgc.spec.js:411
+MapsOgc > the proxy forwards an OGC request only with its kind's parameters, each checked against the capabilities  FAILED (0.03s)  framework/test/MapsOgc.spec.js:495
+MapsOgc > a proxied WMTS forwards a registered layer's own tiles, by KVP and by its template, and refuses another  FAILED (0.01s)  framework/test/MapsOgc.spec.js:548
+2026-11-27 06:38:51.906  WARN   [main] core::context::factory  artifact authorization failed stack=
+2026-11-27 06:38:51.907  WARN   [main] core::context::factory  artifact authorization failed stack=
+MapsOgc > Add OGC layer: Configuration's alone; a layer checked as a map draws it; an overlay or a basemap of a profile  FAILED (0.01s)  framework/test/MapsOgc.spec.js:621
+MapsOverlays > a file is read before it is kept: refused with nothing written, or kept in Maps/overlays with its bad feature counted  PASSED (0.26s)
+MapsOverlays > the overlay transition answers the owner and a holder of the file's share, and refuses a non-holder and a revoked share  PASSED (0.04s)
+MapsOverlays > saved places are a GeoJSON file of the personal drive, refused out of range, found by Browse's search  PASSED (0.03s)
+MapsOverlays > a delimited text and a binary WKB upload are read by their own readers  PASSED (0.03s)
+MapsOverlays > an overlay in UTM or the British National Grid is converted to WGS84, its CRS and transform recorded  PASSED (0.02s)
+MapsOverlays > an overlay is edited on the map by its owner only: saved beside its KML file, refused when invalid or stale  PASSED (0.12s)
+MapsOverlays > a file too large to draw whole is offered simplifying, and its tiles are made beside it for its readers  PASSED (0.24s)
+2026-11-27 06:38:52.821  WARN   [main] core::context::factory  artifact authorization failed stack=
+2026-11-27 06:38:52.897  ERROR  [main] core::context::message  EXTERNAL_REQUESTS_OFF: Outside requests for maps are off (maps@external-requests): Overture data is not downloaded
+2026-11-27 06:38:52.898  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.maps.OvertureServices.start#OvertureImport (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+2026-11-27 06:38:52.913  ERROR  [main] core::context::message  LICENSE_NOT_ACKNOWLEDGED: The license of Overture buildings has not been acknowledged by an administrator
+2026-11-27 06:38:52.913  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.maps.OvertureServices.start#OvertureImport (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+2026-11-27 06:38:52.941  ERROR  [main] core::context::message  REGION_TOO_LARGE: The region is about 226872 km², more than 2500 km² (maps@overture-max-area)
+2026-11-27 06:38:52.941  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.maps.OvertureServices.store#OvertureRegion (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+MapsOverture > an import is refused to a non-holder, with outside requests off, before its license is acknowledged, for a region too large and for a release of another schema  PASSED (0.18s)
+MapsOverture > a holder's Places import is active and searched, reading only the item and row groups that meet the region, by range  PASSED (0.06s)
+MapsOverture > an update that fails part way, or whose file is replaced while it is read, leaves the release before it active, its staged rows gone  PASSED (0.12s)
+2026-11-27 06:38:53.247  ERROR  [main] core::context::message  LICENSE_NOT_ACKNOWLEDGED: Acknowledge the licenses CC-BY-4.0 of Overture places first
+2026-11-27 06:38:53.247  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.maps.OvertureServices.activate#OvertureImport (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+2026-11-27 06:38:53.265  ERROR  [main] core::context::message  NOTHING_TO_ROLL_BACK: There is no previous release kept for this region and theme
+2026-11-27 06:38:53.265  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.maps.OvertureServices.rollback#OvertureTheme (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+MapsOverture > a release with a source under a license not acknowledged waits for review; activated it keeps the one before for rollback, which makes it active again  PASSED (0.08s)
+MapsOverture > a run cancelled while it reads deletes what it staged, and a run held for review is discarded, the active release kept  PASSED (0.07s)
+MapsOverture > a Buildings import is the region's layer with the theme's attribution, and is removed with its archive  PASSED (0.06s)
+2026-11-27 06:38:53.649  WARN   [main] core::screen::screen_test  Exception in render of /apps/maps/Configuration/Overture: Error: User OVT_SPEC_USER is not authorized for AT_XML_SCREEN [component://tools/screen/Maps/Configuration.xml] action view: Maps configuration needs the user's own MAPS_ADMIN grant
+                                                                |     at <anonymous> (eval_script:5:42)
+                                                                |     at <eval> (eval_script:12:3)
+                                                                |     at generated line 5: const refusal = new Error('User ' + (ec.user.userId || '[No User]') + ' is not authorized for AT_XML_SCREEN'
+                                                                |     after // worded and marked as the framework's own refusal of an artifact (403 in a request)
+MapsOverture > Configuration › Overture renders the themes, the region's active release and the runs for an administrator, and is refused to a non-holder  PASSED (0.25s)
+2026-11-27 06:38:53.736  WARN   [main] core::context::factory  artifact authorization failed stack=
+MapsOvertureAddresses > an Addresses import is refused to a non-holder; a holder's first run waits for review of its sources' licenses and is active once they are acknowledged  PASSED (0.07s)
+MapsOvertureAddresses > the local geocoder passes its test by its own data with outside requests off; it answers an address match, choices, estimates (a postal code and city that differ among them) or the postal area, and nothing is sent  PASSED (0.05s)
+MapsOvertureAddresses > a record's address with no point is matched by the local geocoder, for a user with no Maps app too, several points offered as choices, never a match in another city, else its postal area, and nothing is saved  PASSED (0.06s)
+MapsOvertureAddresses > a refresh is activated as a whole: a moved address at its new point, a removed one gone, the changes counted by address, the run before kept for rollback, a confirmed point untouched  PASSED (0.09s)
+2026-11-27 06:38:54.117  ERROR  [main] core::context::message  The username or password is not valid
+2026-11-27 06:38:54.117  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.sso.RecentAuthServices.reauthenticate#User (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+RecentAuth > an internal login is not a recent sign-in; the user's password is, a wrong one counted as a failed login; another user's login drops it  PASSED (0.05s)
+2026-11-27 06:38:54.176  ERROR  [main] core::context::message  Enter your password first
+2026-11-27 06:38:54.176  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.sso.RecentAuthServices.send#ReauthCode (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+2026-11-27 06:38:54.200  ERROR  [main] core::context::message  Authentication factor RECENTAUTH_NO_FACTOR not found
+2026-11-27 06:38:54.201  ERROR  [main] core::context::message  Authentication factor RECENTAUTH_NO_FACTOR not found
+2026-11-27 06:38:54.201  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.impl.UserServices.send#ExternalAuthcCode (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+2026-11-27 06:38:54.201  ERROR  [main] core::context::message  A code was sent a moment ago: wait half a minute before asking for another
+2026-11-27 06:38:54.201  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.sso.RecentAuthServices.send#ReauthCode (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+RecentAuth > with a second factor the password, then the code: a wrong code counted, a code sent only after the password and not twice in half a minute  PASSED (0.05s)
+RecentAuth > factor presentation omits authenticator secrets and recovery hashes; explicit setup and code verification retain them  PASSED (0.02s)
+RecentAuth > a PASS public sign-in (start#Session) is the session's recent sign-in; a delegation's internal login is not (SEC-PFS-63)  PASSED (0.04s)
+ShellQuickCreate > a quick create with a condition is offered only where its service says so; the others stay  PASSED (0.20s)
+2026-11-27 06:38:54.653  ERROR  [main] core::context::message  Page not found
+2026-11-27 06:38:54.653  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.resource.WikiServices.get#WikiPageInfo (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+2026-11-27 06:38:54.659  ERROR  [main] core::context::message  Page not found
+2026-11-27 06:38:54.659  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.resource.WikiServices.get#WikiPageInfo (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+2026-11-27 06:38:54.664  ERROR  [main] core::context::message  Page not found
+2026-11-27 06:38:54.664  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.resource.WikiServices.get#WikiPageInfo (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+2026-11-27 06:38:54.669  ERROR  [main] core::context::message  Page not found
+2026-11-27 06:38:54.669  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.resource.WikiServices.get#WikiPageInfo (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+2026-11-27 06:38:54.674  ERROR  [main] core::context::message  Page not found
+2026-11-27 06:38:54.674  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.resource.WikiServices.get#WikiPageAttachment (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+2026-11-27 06:38:54.679  ERROR  [main] core::context::message  Page not found
+2026-11-27 06:38:54.679  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.resource.WikiServices.get#WikiPageAttachment (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+2026-11-27 06:38:54.683  ERROR  [main] core::context::message  Page not found
+2026-11-27 06:38:54.683  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.resource.WikiServices.get#WikiPageAttachment (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+WikiPagePaths > a restricted page is not read by a path with a doubled, leading or trailing slash, nor its attachment  PASSED (0.05s)
+WikiPagePaths > a file of a two-part script type is the page of its name less the type: Plain.md.fancy is page Plain  PASSED (0.01s)
+LoginSetup > with accounts, initialAdminNeeded answers needed false and hands out no token or rules  PASSED (0.06s)
+LoginSetup > the Login screen renders in tui mode without the setup form while accounts exist  PASSED (0.03s)
+LoginSetup > the Test Login is offered only on a dev or test instance or a demo, and its password check is cached  PASSED (0.11s)
+2026-11-27 06:38:55.148  WARN   [main] core::screen::screen_test  Exception in render of /apps/maps/Configuration/GeoData: Error: User MAPS_GEO_SCR_USER is not authorized for AT_XML_SCREEN [component://tools/screen/Maps/Configuration.xml] action view: Maps configuration needs the user's own MAPS_ADMIN grant
+                                                                |     at <anonymous> (eval_script:5:42)
+                                                                |     at <eval> (eval_script:12:3)
+                                                                |     at generated line 5: const refusal = new Error('User ' + (ec.user.userId || '[No User]') + ' is not authorized for AT_XML_SCREEN'
+                                                                |     after // worded and marked as the framework's own refusal of an artifact (403 in a request)
+MapsGeoData > Geo data renders its data sets, licenses and Import for an administrator, and is refused to a Maps user  PASSED (0.29s)
+2026-11-27 06:38:55.247  ERROR  [main] core::context::message  Acknowledge the license of OPERATOR_CSV (The operator's) before importing it
+2026-11-27 06:38:55.247  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.maps.GeoDataServices.start#GeoDataImport (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+MapsGeoData > Acknowledge license records who, and Import starts a GeoDataImport job run with its pending run  PASSED (0.06s)
+ArtifactBrowser > the terminal twin is the browser component on the artifact, with a find whose results open in the browser  PASSED (2.65s)
+ArtifactBrowser > browse answers the center with its links and both sides in sections by kind, filtered  PASSED (0.04s)
+ArtifactDocs > an entity's doc has its fields, relationships, diagrams and way up  PASSED (0.12s)
+ArtifactDocs > a field's id, a name and a path open the same doc  PASSED (0.05s)
+ArtifactDocs > a service's doc has its parameters and, when asked, its definition  PASSED (0.03s)
+ArtifactDocs > a package page has an E-R diagram and the root lists every tree  PASSED (0.01s)
+2026-11-27 06:38:58.281  ERROR  [main] core::service::call  Service org.moqui.devaide.DocServices.get#ArtifactDoc failed: No doc of entity:no.such.Entity
+                                                          |     Rust: runtime/components/dev/dev-aide/src/docs.rs:100:28 service=org.moqui.devaide.DocServices.get#ArtifactDoc
+2026-11-27 06:38:58.281  ERROR  [main] core::context::message  No doc of entity:no.such.Entity
+ArtifactDocs > there is no doc of an artifact that is not there  PASSED (0.02s)
+2026-11-27 06:38:58.452  ERROR  [main] core::service::call  Service org.moqui.devaide.DocServices.get#ArtifactDoc failed: No doc of entity:no.such.Entity
+                                                          |     Rust: runtime/components/dev/dev-aide/src/docs.rs:100:28 service=org.moqui.devaide.DocServices.get#ArtifactDoc
+2026-11-27 06:38:58.452  ERROR  [main] core::context::message  No doc of entity:no.such.Entity
+2026-11-27 06:38:58.453  WARN   [main] core::script::host::logger  Ignoring error running service org.moqui.devaide.DocServices.get#ArtifactDoc: No doc of entity:no.such.Entity
+ArtifactDocs > Docs renders a doc in both modes, its links under the Docs screen  PASSED (0.17s)
+2026-11-27 06:38:58.530  ERROR  [main] core::service::call  Service org.moqui.devaide.DocServices.export#ArtifactDocs failed: mr-moqui-base is upstream: extend it in a site component (Home: Create one)
+                                                          |     Rust: runtime/components/dev/dev-aide/src/workspace.rs:197:13 service=org.moqui.devaide.DocServices.export#ArtifactDocs
+2026-11-27 06:38:58.531  ERROR  [main] core::context::message  mr-moqui-base is upstream: extend it in a site component (Home: Create one)
+ArtifactDocs > Export docs renders in both modes, and an export into an upstream root is refused  PASSED (0.07s)
+ArtifactIndex > the index builds from the components' files  PASSED (0.69s)
+ArtifactIndex > an unchanged file is not read again  PASSED (0.30s)
+ArtifactIndex > find matches segments and camel case, an exact name first  PASSED (0.01s)
+ArtifactIndex > go to definition from a line  PASSED (0.03s)
+ArtifactIndex > extensions with their state  PASSED (0.01s)
+ArtifactIndex > parameters have their own artifact and incoming field-map references  PASSED (0.00s)
+CoeditAccess > a writer co-edits a file only on a shared server, with its text in LF and the bounds  PASSED (0.01s)
+2026-11-27 06:38:59.646  ERROR  [main] core::service::call  Service org.moqui.devaide.WorkspaceServices.get#CoeditAccess failed: co-editing access is answered for the user only
+                                                          |     Rust: runtime/components/dev/dev-aide/src/coedit.rs:58:20 service=org.moqui.devaide.WorkspaceServices.get#CoeditAccess
+2026-11-27 06:38:59.646  ERROR  [main] core::context::message  co-editing access is answered for the user only
+CoeditAccess > the upstream lock, a path not named as the root names it, and another user's answer are refused  PASSED (0.01s)
+DataLoad > the first load writes every record and keeps the file's text as the baseline  PASSED (0.06s)
+2026-11-27 06:38:59.790  ERROR  [main] core::service::call  Service org.moqui.devaide.EntityServices.load#ChangedRecords failed: 1 conflict the plan did not show (moqui.basic.Enumeration[enumId=SpecLoadBM1ZYV]): check it again
+                                                          |     Rust: runtime/components/dev/dev-aide/src/data_load.rs:945:37 service=org.moqui.devaide.EntityServices.load#ChangedRecords
+2026-11-27 06:38:59.790  ERROR  [main] core::context::message  1 conflict the plan did not show (moqui.basic.Enumeration[enumId=SpecLoadBM1ZYV]): check it again
+DataLoad > a changed file is planned three ways, a conflict needs a choice, and the choices settle it  PASSED (0.10s)
+DataLoad > a load whose baseline was lost finds what it wrote already applied  PASSED (0.02s)
+2026-11-27 06:38:59.889  ERROR  [main] core::context::message  Field cannot be empty (field baseHash)
+2026-11-27 06:38:59.889  ERROR  [main] core::context::message  Field cannot be empty (field fileHash)
+2026-11-27 06:38:59.889  WARN   [main] core::service::call  not run, input failed validation: Field cannot be empty (for field baseHash); Field cannot be empty (for field fileHash) service=org.moqui.devaide.EntityServices.load#ChangedRecords
+2026-11-27 06:38:59.904  ERROR  [main] core::service::call  Service org.moqui.devaide.EntityServices.load#ChangedRecords failed: data/SpecLoad.xml changed since the plan was made: check it again
+                                                          |     Rust: runtime/components/dev/dev-aide/src/data_load.rs:945:37 service=org.moqui.devaide.EntityServices.load#ChangedRecords
+2026-11-27 06:38:59.904  ERROR  [main] core::context::message  data/SpecLoad.xml changed since the plan was made: check it again
+DataLoad > a load needs the plan's hashes, and refuses a plan made on another text of the file  PASSED (0.03s)
+DataLoad > an encrypted field is neither compared nor shown, so a plan confirms no guess of it  PASSED (0.05s)
+DataLoad > a reader of the view tier sees only that a credential entity's record differs, in the plan and the data check  PASSED (0.09s)
+DataLoad > removed records are deleted the last first, so a type goes after its values  PASSED (0.11s)
+2026-11-27 06:39:00.166  WARN   [main] dev_aide::data_load  Load the changed records of <tmp>/mt-11074-1d5304e0/dev-aide-fixtures/dev-aide-data-load-spec/data/SpecLoad.xml: <moqui.basic.NoSuchEntity spec="1"/> is passed over: <tmp>/mt-11074-1d5304e0/dev-aide-fixtures/dev-aide-data-load-spec/data/SpecLoad.xml element moqui.basic.NoSuchEntity is not an entity or a service
+2026-11-27 06:39:00.182  WARN   [main] dev_aide::data_load  Load the changed records of <tmp>/mt-11074-1d5304e0/dev-aide-fixtures/dev-aide-data-load-spec/data/SpecLoad.xml: <moqui.basic.NoSuchEntity spec="1"/> is passed over: <tmp>/mt-11074-1d5304e0/dev-aide-fixtures/dev-aide-data-load-spec/data/SpecLoad.xml element moqui.basic.NoSuchEntity is not an entity or a service
+2026-11-27 06:39:00.201  WARN   [main] dev_aide::data_load  Load the changed records of <tmp>/mt-11074-1d5304e0/dev-aide-fixtures/dev-aide-data-load-spec/data/SpecLoad.xml: <moqui.basic.NoSuchEntity spec="1"/> is passed over: <tmp>/mt-11074-1d5304e0/dev-aide-fixtures/dev-aide-data-load-spec/data/SpecLoad.xml element moqui.basic.NoSuchEntity is not an entity or a service
+DataLoad > a load that passed over an element writes the rest and keeps the baseline, so the element's change is not lost  PASSED (0.05s)
+DataLoad > a date and a time stamp compare with the database across a change of the user's time zone  PASSED (0.01s)
+DataLoad > the terminal's Load the changed records loads when nothing needs a choice, and names a conflict for the browser  PASSED (0.11s)
+DbFormConvert > the DbForms that change a screen form are listed, with their groups and fields  PASSED (0.00s)
+DbFormConvert > Customizations lists a DbForm's change with Convert  PASSED (0.02s)
+2026-11-27 06:39:00.410  ERROR  [main] core::service::call  Service org.moqui.devaide.ArtifactServices.get#DbFormConversion failed: DbForm SPEC_DBF_SURVEY has responses (moqui.screen.form.FormResponse), which keep it: it stays a DbForm
+                                                          |     Rust: runtime/components/dev/dev-aide/src/dbform.rs:222:24 service=org.moqui.devaide.ArtifactServices.get#DbFormConversion
+2026-11-27 06:39:00.410  ERROR  [main] core::context::message  DbForm SPEC_DBF_SURVEY has responses (moqui.screen.form.FormResponse), which keep it: it stays a DbForm
+2026-11-27 06:39:00.411  ERROR  [main] core::service::call  Service org.moqui.devaide.ArtifactServices.get#DbFormConversion failed: DbForm SPEC_DBF_PLAIN modifies no screen form (modifyXmlScreenForm): a form that extends it stays a DbForm
+                                                          |     Rust: runtime/components/dev/dev-aide/src/dbform.rs:210:9 service=org.moqui.devaide.ArtifactServices.get#DbFormConversion
+2026-11-27 06:39:00.411  ERROR  [main] core::context::message  DbForm SPEC_DBF_PLAIN modifies no screen form (modifyXmlScreenForm): a form that extends it stays a DbForm
+2026-11-27 06:39:00.412  ERROR  [main] core::service::call  Service org.moqui.devaide.ArtifactServices.convert#DbForm failed: DbForm SPEC_DBF_SURVEY has responses (moqui.screen.form.FormResponse), which keep it: it stays a DbForm
+                                                          |     Rust: runtime/components/dev/dev-aide/src/dbform.rs:222:24 service=org.moqui.devaide.ArtifactServices.convert#DbForm
+2026-11-27 06:39:00.412  ERROR  [main] core::context::message  DbForm SPEC_DBF_SURVEY has responses (moqui.screen.form.FormResponse), which keep it: it stays a DbForm
+DbFormConvert > a DbForm with responses, or one that changes no screen form, stays a DbForm  PASSED (0.00s)
+2026-11-27 06:39:00.446  ERROR  [main] core::service::call  Service org.moqui.devaide.WorkspaceServices.store#EditorSettings failed: fontSize is a whole number from 8 to 32
+                                                          |     Rust: runtime/components/dev/dev-aide/src/editor.rs:364:18 service=org.moqui.devaide.WorkspaceServices.store#EditorSettings
+2026-11-27 06:39:00.446  ERROR  [main] core::context::message  fontSize is a whole number from 8 to 32
+2026-11-27 06:39:00.447  ERROR  [main] core::service::call  Service org.moqui.devaide.WorkspaceServices.store#EditorSettings failed: there is no keymap emacs: default, vscode, vim
+                                                          |     Rust: runtime/components/dev/dev-aide/src/editor.rs:404:24 service=org.moqui.devaide.WorkspaceServices.store#EditorSettings
+2026-11-27 06:39:00.447  ERROR  [main] core::context::message  there is no keymap emacs: default, vscode, vim
+EditorSettings > the settings are the defaults with no preference, and what is stored after  PASSED (0.00s)
+2026-11-27 06:39:00.450  ERROR  [main] core::service::call  Service org.moqui.devaide.WorkspaceServices.store#EditorKey failed: ctrl-E is the key of Undo: rebind that first
+                                                          |     Rust: /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/core/src/ops/function.rs:250:5 service=org.moqui.devaide.WorkspaceServices.store#EditorKey
+2026-11-27 06:39:00.450  ERROR  [main] core::context::message  ctrl-E is the key of Undo: rebind that first
+2026-11-27 06:39:00.451  ERROR  [main] core::service::call  Service org.moqui.devaide.WorkspaceServices.store#EditorKey failed: Mod- is not a key as the editor writes one: modifiers (Mod, Ctrl, Alt, Shift) and a key joined by -, such as Mod-Shift-f
+                                                          |     Rust: /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/core/src/ops/function.rs:250:5 service=org.moqui.devaide.WorkspaceServices.store#EditorKey
+2026-11-27 06:39:00.451  ERROR  [main] core::context::message  Mod- is not a key as the editor writes one: modifiers (Mod, Ctrl, Alt, Shift) and a key joined by -, such as Mod-Shift-f
+2026-11-27 06:39:00.451  ERROR  [main] core::service::call  Service org.moqui.devaide.WorkspaceServices.store#EditorKey failed: there is no editor command save
+                                                          |     Rust: /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/core/src/ops/function.rs:250:5 service=org.moqui.devaide.WorkspaceServices.store#EditorKey
+2026-11-27 06:39:00.452  ERROR  [main] core::context::message  there is no editor command save
+2026-11-27 06:39:00.452  ERROR  [main] core::service::call  Service org.moqui.devaide.WorkspaceServices.store#EditorKey failed: Mod-p is the key of the Workspace's Go to file, a shell action (the KEYMAP preference rebinds it)
+                                                          |     Rust: /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/core/src/ops/function.rs:250:5 service=org.moqui.devaide.WorkspaceServices.store#EditorKey
+2026-11-27 06:39:00.452  ERROR  [main] core::context::message  Mod-p is the key of the Workspace's Go to file, a shell action (the KEYMAP preference rebinds it)
+2026-11-27 06:39:00.453  ERROR  [main] core::service::call  Service org.moqui.devaide.WorkspaceServices.store#EditorKey failed: there is no editor command nothing
+                                                          |     Rust: /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/core/src/ops/function.rs:250:5 service=org.moqui.devaide.WorkspaceServices.store#EditorKey
+2026-11-27 06:39:00.453  ERROR  [main] core::context::message  there is no editor command nothing
+2026-11-27 06:39:00.455  ERROR  [main] core::service::call  Service org.moqui.devaide.WorkspaceServices.store#EditorKey failed: Mod-z is the key of Find in the file: rebind that first
+                                                          |     Rust: /rustc/0ef1bc386059596dada8fb65b50425aab2ea637a/library/core/src/ops/function.rs:250:5 service=org.moqui.devaide.WorkspaceServices.store#EditorKey
+2026-11-27 06:39:00.456  ERROR  [main] core::context::message  Mod-z is the key of Find in the file: rebind that first
+EditorSettings > a command's keys rebound over the keymap; keys another has, or not a key, refused; empty sets the default back  PASSED (0.01s)
+EntityEditTui > edits are staged, not written, and the twin in the terminal shows them with Remove's question  PASSED (0.20s)
+2026-11-27 06:39:00.730  ERROR  [main] core::context::message  That record is not in the seed file as staged: open Seed data again
+2026-11-27 06:39:00.730  WARN   [main] moqui_entity::transaction::manager  Errors running screen actions callsite=crates/moqui-core/src/screen/render.rs:2979 error=
+2026-11-27 06:39:00.730  WARN   [main] core::screen::screen_test  Error messages from Entities/EditTui/setSeedValue: That record is not in the seed file as staged: open Seed data again
+EntityEditTui > a seed record's Edit, Add row and Remove are staged in the site's seed file, with the tab's list and dialogs  PASSED (0.08s)
+EntityEditTui > Save writes a throw-away root's seed file and loads its records after it  PASSED (0.01s)
+2026-11-27 06:39:00.792  ERROR  [main] core::service::call  Service org.moqui.devaide.EntityServices.run#EntityDdl failed: type the table's name, example, to run it
+                                                          |     Rust: runtime/components/dev/dev-aide/src/entities.rs:629:20 service=org.moqui.devaide.EntityServices.run#EntityDdl
+2026-11-27 06:39:00.792  ERROR  [main] core::context::message  type the table's name, example, to run it
+2026-11-27 06:39:00.792  WARN   [main] moqui_entity::transaction::manager  type the table's name, example, to run it callsite=crates/moqui-entity/src/transaction/manager.rs:1271 error=
+2026-11-27 06:39:00.792  WARN   [main] core::screen::screen_test  Error messages from Entities/EditTui/runDdl: type the table's name, example, to run it
+EntityEditTui > a table change is planned for the full tier and runs only with the table's name typed back  PASSED (0.00s)
+EntityModeler > the entity view reads an entity with its fields' origin and its table  PASSED (0.01s)
+EntityModeler > a view entity has its members and aliases  PASSED (0.01s)
+EntityModeler > the full tier plans a change the table check never makes  PASSED (0.00s)
+2026-11-27 06:39:00.841  ERROR  [main] core::service::call  Service org.moqui.devaide.EntityServices.run#EntityDdl failed: type the table's name, example, to run it
+                                                          |     Rust: runtime/components/dev/dev-aide/src/entities.rs:629:20 service=org.moqui.devaide.EntityServices.run#EntityDdl
+2026-11-27 06:39:00.841  ERROR  [main] core::context::message  type the table's name, example, to run it
+EntityModeler > a run needs the table's name typed back  PASSED (0.00s)
+2026-11-27 06:39:00.843  ERROR  [main] core::service::call  Service org.moqui.devaide.EntityServices.plan#EntityDdl failed: This needs the full tier of Dev AIDE; you have extend
+                                                          |     Rust: runtime/components/dev/dev-aide/src/tier.rs:72:27 service=org.moqui.devaide.EntityServices.plan#EntityDdl
+2026-11-27 06:39:00.843  ERROR  [main] core::context::message  This needs the full tier of Dev AIDE; you have extend
+2026-11-27 06:39:00.843  ERROR  [main] core::service::call  Service org.moqui.devaide.EntityServices.run#EntityDdl failed: This needs the full tier of Dev AIDE; you have extend
+                                                          |     Rust: runtime/components/dev/dev-aide/src/tier.rs:72:27 service=org.moqui.devaide.EntityServices.run#EntityDdl
+2026-11-27 06:39:00.843  ERROR  [main] core::context::message  This needs the full tier of Dev AIDE; you have extend
+EntityModeler > the extend tier never sees a destructive change  PASSED (0.03s)
+EntityModeler > a view entity's Run shows its SQL  PASSED (0.00s)
+EntityModeler > Export writes an entity's records as a data file's elements, and Check compares them with the database  PASSED (0.06s)
+2026-11-27 06:39:00.936  ERROR  [main] core::service::call  Service org.moqui.devaide.EntityServices.export#Records failed: moqui.security.UserAccount holds credentials or encrypted fields: its records are exported by ADMIN only
+                                                          |     Rust: runtime/components/dev/dev-aide/src/entities.rs:197:20 service=org.moqui.devaide.EntityServices.export#Records
+2026-11-27 06:39:00.936  ERROR  [main] core::context::message  moqui.security.UserAccount holds credentials or encrypted fields: its records are exported by ADMIN only
+2026-11-27 06:39:00.937  ERROR  [main] core::service::call  Service org.moqui.devaide.EntityServices.export#Records failed: moqui.entity.sync.EntitySync holds credentials or encrypted fields: its records are exported by ADMIN only
+                                                          |     Rust: runtime/components/dev/dev-aide/src/entities.rs:197:20 service=org.moqui.devaide.EntityServices.export#Records
+2026-11-27 06:39:00.937  ERROR  [main] core::context::message  moqui.entity.sync.EntitySync holds credentials or encrypted fields: its records are exported by ADMIN only
+2026-11-27 06:39:00.968  ERROR  [main] core::service::call  Service org.moqui.devaide.EntityServices.export#Records failed: moqui.security.UserLoginKey is not exported by Dev AIDE
+                                                          |     Rust: runtime/components/dev/dev-aide/src/entities.rs:197:20 service=org.moqui.devaide.EntityServices.export#Records
+2026-11-27 06:39:00.969  ERROR  [main] core::context::message  moqui.security.UserLoginKey is not exported by Dev AIDE
+EntityModeler > Export refuses credential entities below ADMIN and never writes a password field  PASSED (0.05s)
+GroupServers > a connection shows its state, offer and plan, never its token  PASSED (0.01s)
+GroupServers > the app a server offers for its tasks opens them at the server, by its paths on the server only  PASSED (0.01s)
+GroupServers > Settings shows the group servers and the plan of one  PASSED (0.17s)
+2026-11-27 06:39:01.193  ERROR  [main] core::service::call  Service org.moqui.devaide.HostingServices.start#Connect failed: http://team.example.com is not an https address (http only for 127.0.0.1)
+                                                          |     Rust: runtime/components/dev/dev-aide/src/vcs.rs:277:24 service=org.moqui.devaide.HostingServices.start#Connect
+2026-11-27 06:39:01.193  ERROR  [main] core::context::message  http://team.example.com is not an https address (http only for 127.0.0.1)
+GroupServers > a server's address is https, or http only for this machine  PASSED (0.00s)
+2026-11-27 06:39:01.194  ERROR  [main] core::service::call  Service org.moqui.devaide.HostingServices.start#Connect failed: http://localhost:8080 is not an https address (http only for 127.0.0.1)
+                                                          |     Rust: runtime/components/dev/dev-aide/src/vcs.rs:277:24 service=org.moqui.devaide.HostingServices.start#Connect
+2026-11-27 06:39:01.195  ERROR  [main] core::context::message  http://localhost:8080 is not an https address (http only for 127.0.0.1)
+GroupServers > a server is this machine by its IP literal, never localhost  PASSED (0.00s)
+GroupServers > the gateway's lines take a key for the gateway alone, never the connection's token  PASSED (0.00s)
+GuidedOps > the entity builders make the operations of the vectors  PASSED (0.00s)
+GuidedOps > an entity's element, Add field's naming and kinds, and a data file's tables as the browser makes them  PASSED (0.00s)
+GuidedOps > the twin's parameter rows show what the definition adds inside a declared Map, not to be edited  PASSED (0.00s)
+GuidedOps > a parameter, a SECA rule and a Try's parameters as the service writer writes them  PASSED (0.00s)
+GuidedOps > the screen builder's anchors and intents as the browser makes them  PASSED (0.00s)
+2026-11-27 06:39:01.289  ERROR  [main] core::service::call  Service org.moqui.devaide.HostedRootServices.store#HostedRoot failed: You may not update SPEC_HOSTED_M216C
+                                                          |     Rust: runtime/components/dev/dev-aide/src/hosted.rs:1029:20 service=org.moqui.devaide.HostedRootServices.store#HostedRoot
+2026-11-27 06:39:01.289  ERROR  [main] core::context::message  You may not update SPEC_HOSTED_M216C
+HostedRoot > a user who may not update the repository is refused, and one who may adds it as a root with no working tree  PASSED (0.05s)
+2026-11-27 06:39:01.453  ERROR  [main] core::service::call  Service org.moqui.devaide.HostedRootServices.get#HostedRoot failed: no root hosted-100000
+                                                          |     Rust: runtime/components/dev/dev-aide/src/workspace.rs:126:52 service=org.moqui.devaide.HostedRootServices.get#HostedRoot
+2026-11-27 06:39:01.453  ERROR  [main] core::context::message  no root hosted-100000
+2026-11-27 06:39:01.471  ERROR  [main] core::service::call  Service org.moqui.devaide.HostedRootServices.store#HostedRoot failed: SPEC_HOSTED_M216C at main was added by another user: they or the full tier relabel it
+                                                          |     Rust: runtime/components/dev/dev-aide/src/hosted.rs:1055:28 service=org.moqui.devaide.HostedRootServices.store#HostedRoot
+2026-11-27 06:39:01.471  ERROR  [main] core::context::message  SPEC_HOSTED_M216C at main was added by another user: they or the full tier relabel it
+HostedRoot > a user who may not view the repository is not shown the root, and one who did not add it does not relabel it  PASSED (0.16s)
+HostedRoot > the tree, a file, Go to file and search read the branch  PASSED (0.01s)
+HostedRoot > a Save is a commit by the user with its message (Edit <path> by default) and the task trailer  PASSED (0.03s)
+HostedRoot > a Save over a file the branch moved past is a conflict with the branch's text, then commits over it  PASSED (0.03s)
+2026-11-27 06:39:01.577  ERROR  [main] core::context::message  GitProtectedBranch: protected branch: main changes through a merge request
+2026-11-27 06:39:01.578  ERROR  [main] core::service::call  Service org.moqui.devaide.WorkspaceServices.save#File failed: main of SPEC_HOSTED_M216C is protected: a Save is a direct commit, which its branch rules refuse as they refuse a push (GitProtectedBranch: protected branch: main changes through a merge request)
+                                                          |     Rust: runtime/components/dev/dev-aide/src/hosted.rs:345:13 service=org.moqui.devaide.WorkspaceServices.save#File
+2026-11-27 06:39:01.578  ERROR  [main] core::context::message  main of SPEC_HOSTED_M216C is protected: a Save is a direct commit, which its branch rules refuse as they refuse a push (GitProtectedBranch: protected branch: main changes through a merge request)
+HostedRoot > a branch whose rules refuse a direct commit refuses the Save, and the root says why  PASSED (0.02s)
+2026-11-27 06:39:01.592  ERROR  [main] core::service::call  Service org.moqui.devaide.WorkspaceServices.create#File failed: notes/new.txt is already there
+                                                          |     Rust: runtime/components/dev/dev-aide/src/hosted.rs:577:20 service=org.moqui.devaide.WorkspaceServices.create#File
+2026-11-27 06:39:01.592  ERROR  [main] core::context::message  notes/new.txt is already there
+2026-11-27 06:39:01.622  ERROR  [main] core::service::call  Service org.moqui.devaide.VcsServices.get#Status failed: Spec hosted is not a git repository
+                                                          |     Rust: runtime/components/dev/dev-aide/src/vcs.rs:59:20 service=org.moqui.devaide.VcsServices.get#Status
+2026-11-27 06:39:01.622  ERROR  [main] core::context::message  Spec hosted is not a git repository
+2026-11-27 06:39:01.623  ERROR  [main] core::service::call  Service org.moqui.devaide.WorkspaceServices.replace#Files failed: Spec hosted is a hosted repository: Replace across files is not offered there
+                                                          |     Rust: runtime/components/dev/dev-aide/src/replace.rs:397:20 service=org.moqui.devaide.WorkspaceServices.replace#Files
+2026-11-27 06:39:01.623  ERROR  [main] core::context::message  Spec hosted is a hosted repository: Replace across files is not offered there
+HostedRoot > a new file, a new folder, a move and a delete are commits; the git commands of a working tree and Replace are refused  PASSED (0.04s)
+2026-11-27 06:39:01.664  ERROR  [main] core::service::call  Service org.moqui.devaide.WorkspaceServices.delete#Path failed: many has more than 20 files: delete it from a clone
+                                                          |     Rust: runtime/components/dev/dev-aide/src/hosted.rs:757:28 service=org.moqui.devaide.WorkspaceServices.delete#Path
+2026-11-27 06:39:01.664  ERROR  [main] core::context::message  many has more than 20 files: delete it from a clone
+HostedRoot > a folder of more files than dev-aide@hosted-max-deleted is not deleted  PASSED (0.05s)
+2026-11-27 06:39:01.673  ERROR  [main] core::service::call  Service org.moqui.devaide.HostedRootServices.store#HostedRoot failed: SPEC_HOSTED_EMPTY_M216C is empty: its first commit makes its default branch, main, the one a hosted root of it is at
+                                                          |     Rust: runtime/components/dev/dev-aide/src/hosted.rs:1043:20 service=org.moqui.devaide.HostedRootServices.store#HostedRoot
+2026-11-27 06:39:01.673  ERROR  [main] core::context::message  SPEC_HOSTED_EMPTY_M216C is empty: its first commit makes its default branch, main, the one a hosted root of it is at
+HostedRoot > the first Save of an empty repository makes its branch  PASSED (0.02s)
+PushContexts > the repositories a rule's pattern takes, and the push log of the one chosen  PASSED (0.01s)
+2026-11-27 06:39:01.768  ERROR  [main] core::context::message  no git event nothing: pre-receive, pre-ref-update, ref-update, commit, tag, post-receive
+2026-11-27 06:39:01.768  ERROR  [main] core::service::call  Service org.moqui.devaide.ServiceWriterServices.get#PushContexts failed: no git event nothing: pre-receive, pre-ref-update, ref-update, commit, tag, post-receive
+                                                          |     Rust: runtime/components/dev/dev-aide/src/services.rs:140:20 service=org.moqui.devaide.ServiceWriterServices.get#PushContexts
+2026-11-27 06:39:01.768  ERROR  [main] core::context::message  no git event nothing: pre-receive, pre-ref-update, ref-update, commit, tag, post-receive
+PushContexts > a change's contexts for the rule's event, built as the events build them, marked by the rule's ref-pattern  PASSED (0.01s)
+PushContexts > the condition tried against that push in the sim  PASSED (0.77s)
+ScreenDesignTui > in place, an intent is staged on the screen's file, and the twin in the terminal shows the outline, properties and intents  PASSED (0.18s)
+2026-11-27 06:39:02.779  ERROR  [main] core::context::message  Remove is for a screen edited in place; this one is extended in the site's screen-extend, whose own elements take it
+2026-11-27 06:39:02.779  WARN   [main] moqui_entity::transaction::manager  Errors running screen actions callsite=crates/moqui-core/src/screen/render.rs:2979 error=
+2026-11-27 06:39:02.779  WARN   [main] core::screen::screen_test  Error messages from Screens/DesignTui/designEdit: Remove is for a screen edited in place; this one is extended in the site's screen-extend, whose own elements take it
+2026-11-27 06:39:02.808  ERROR  [main] core::context::message  A property is for a screen edited in place; this one is extended in the site's screen-extend, whose own elements take it
+2026-11-27 06:39:02.808  WARN   [main] moqui_entity::transaction::manager  Errors running screen actions callsite=crates/moqui-core/src/screen/render.rs:2979 error=
+2026-11-27 06:39:02.809  WARN   [main] core::screen::screen_test  Error messages from Screens/DesignTui/designEdit: A property is for a screen edited in place; this one is extended in the site's screen-extend, whose own elements take it
+2026-11-27 06:39:02.813  ERROR  [main] core::context::message  The site's own elements take Properties, Remove and Move: choose an element of the screen for the others
+2026-11-27 06:39:02.814  WARN   [main] moqui_entity::transaction::manager  Errors running screen actions callsite=crates/moqui-core/src/screen/render.rs:2979 error=
+2026-11-27 06:39:02.814  WARN   [main] core::screen::screen_test  Error messages from Screens/DesignTui/designEdit: The site's own elements take Properties, Remove and Move: choose an element of the screen for the others
+2026-11-27 06:39:02.816  WARN   [main] core::script::preview  a preview of proposed screen text renders inside a script: its code is left out
+ScreenDesignTui > an upstream screen in extension mode stages its edits in the site's screen-extend, and its terminal render shows them  PASSED (0.09s)
+ScreenDesignTui > Save writes a throw-away root's staged screen file  PASSED (0.01s)
+ServiceEditTui > an edit is staged in the buffer and not written, and Discard drops it  PASSED (0.05s)
+2026-11-27 06:39:03.014  ERROR  [main] core::context::message  No parameter specNothing to add it in
+2026-11-27 06:39:03.014  WARN   [main] moqui_entity::transaction::manager  Errors running screen actions callsite=crates/moqui-core/src/screen/render.rs:2979 error=
+2026-11-27 06:39:03.015  WARN   [main] core::screen::screen_test  Error messages from Services/EditTui/addParameter: No parameter specNothing to add it in
+ServiceEditTui > nested parameters: Add child in a Map or a List, Edit and Remove by the parameter's path, each row with its parent's  PASSED (0.09s)
+ServiceEditTui > Add SECA's service to call is searched in the index by name, and a name the index has not seen is offered too  PASSED (0.01s)
+ServiceEditTui > Save writes the staged files, and a file changed on disk since is a conflict to save over or take  PASSED (0.04s)
+ServiceEditTui > the twin in the terminal: its header with the pending line, its tabs, Try's fields and a Try's result in sim  PASSED (0.09s)
+ServiceWriter > a service's view has its parameters, its file and how it is implemented  PASSED (0.01s)
+ServiceWriter > a Try in sim answers the rows it would write and keeps none  PASSED (0.01s)
+2026-11-27 06:39:03.250  WARN   [unnamed] core::context::factory  artifact authorization failed stack=AT_SERVICE:create#moqui.example.Example:create
+2026-11-27 06:39:03.250  WARN   [unnamed] moqui_entity::entity::cache  Sim overlay terminated: A transaction that wrote to the sim was rolled back, and sim writes are not undone, so the sim state can no longer be trusted. The sim has been terminated. Start a new sim to continue testing.
+ServiceWriter > a Try in sim at the view tier has only the user's own grants  PASSED (0.01s)
+ServiceWriter > a snippet runs in sim and answers its result  PASSED (0.01s)
+ServiceWriter > the generated JavaScript of an actions block names each element  PASSED (0.00s)
+ServiceWriter > the ECA rules list the active SECA rules with their files  PASSED (0.00s)
+ServiceWriter > a rule's condition is tried against a context in the sim  PASSED (0.02s)
+2026-11-27 06:39:03.282  ERROR  [main] core::service::call  Service org.moqui.devaide.ServiceWriterServices.eval#Condition failed: This needs the extend tier of Dev AIDE; you have view
+                                                          |     Rust: runtime/components/dev/dev-aide/src/tier.rs:72:27 service=org.moqui.devaide.ServiceWriterServices.eval#Condition
+2026-11-27 06:39:03.282  ERROR  [main] core::context::message  This needs the extend tier of Dev AIDE; you have view
+ServiceWriter > a rule's condition is not tried at the view tier  PASSED (0.00s)
+ServiceWriter > a Try's log lines come back with it  PASSED (0.01s)
+ServiceWriter > a Try runs a service as its unsaved buffer defines it, and nothing else sees the buffer  PASSED (0.04s)
+2026-11-27 06:39:03.368  WARN   [unnamed] moqui_entity::entity::cache  Sim overlay terminated: A transaction that wrote to the sim was rolled back, and sim writes are not undone, so the sim state can no longer be trusted. The sim has been terminated. Start a new sim to continue testing.
+2026-11-27 06:39:03.368  ERROR  [unnamed] core::service::call  Service example.ExampleServices.make#BufferedExample failed: Error: stopped in the buffer
+                                                             |     at <anonymous> (<mr-moqui>/target/urB/components/dev/example/service/example/ExampleServices.xml#actions-258-9.generated.js:24:20)
+                                                             |     at <eval> (<mr-moqui>/target/urB/components/dev/example/service/example/ExampleServices.xml#actions-258-9.generated.js:28:3)
+                                                             |     at generated line 24: throw new Error('stopped in the buffer')
+                                                             |     after // begin inline script
+                                                             |     in service example.ExampleServices.make#BufferedExample service=example.ExampleServices.make#BufferedExample
+2026-11-27 06:39:03.368  ERROR  [unnamed] core::context::message  Error: stopped in the buffer
+ServiceWriter > a Try's trace answers each element's count and values, and the element that failed  PASSED (0.06s)
+2026-11-27 06:39:03.397  ERROR  [main] core::service::call  Service org.moqui.devaide.ServiceWriterServices.try#Service failed: This needs the extend tier of Dev AIDE; you have view
+                                                          |     Rust: runtime/components/dev/dev-aide/src/tier.rs:72:27 service=org.moqui.devaide.ServiceWriterServices.try#Service
+2026-11-27 06:39:03.397  ERROR  [main] core::context::message  This needs the extend tier of Dev AIDE; you have view
+2026-11-27 06:39:03.398  ERROR  [main] core::service::call  Service org.moqui.devaide.ServiceWriterServices.try#Service failed: This needs the extend tier of Dev AIDE; you have view
+                                                          |     Rust: runtime/components/dev/dev-aide/src/tier.rs:72:27 service=org.moqui.devaide.ServiceWriterServices.try#Service
+2026-11-27 06:39:03.398  ERROR  [main] core::context::message  This needs the extend tier of Dev AIDE; you have view
+ServiceWriter > a Try over unsaved text, or traced, needs the extend tier  PASSED (0.01s)
+2026-11-27 06:39:03.410  ERROR  [main] core::service::call  Service org.moqui.devaide.ServiceWriterServices.try#Service failed: unsaved or proposed text runs in the sim only: save it, then run it for real
+                                                          |     Rust: runtime/components/dev/dev-aide/src/services.rs:609:24 service=org.moqui.devaide.ServiceWriterServices.try#Service
+2026-11-27 06:39:03.410  ERROR  [main] core::context::message  unsaved or proposed text runs in the sim only: save it, then run it for real
+ServiceWriter > a real run over unsaved text is refused  PASSED (0.01s)
+2026-11-27 06:39:03.411  ERROR  [main] core::service::call  Service org.moqui.devaide.ServiceWriterServices.try#Rule failed: org.moqui.devaide.WorkspaceServices.save#File is a Dev AIDE service that writes files, runs git or calls a server: the sim cannot hold that
+                                                          |     Rust: runtime/components/dev/dev-aide/src/eca_specs.rs:302:32 service=org.moqui.devaide.ServiceWriterServices.try#Rule
+2026-11-27 06:39:03.411  ERROR  [main] core::context::message  org.moqui.devaide.WorkspaceServices.save#File is a Dev AIDE service that writes files, runs git or calls a server: the sim cannot hold that
+ServiceWriter > a SECA rule's trigger is not one of Dev AIDE's own writes  PASSED (0.00s)
+2026-11-27 06:39:03.445  ERROR  [main] core::service::call  Service org.moqui.devaide.TaskServices.store#TaskApp failed: https://elsewhere.example.com/t/{taskId} is not a path on the server: it starts with one /, with no backslash, space or control character
+                                                          |     Rust: runtime/components/dev/dev-aide/src/tasks.rs:716:20 service=org.moqui.devaide.TaskServices.store#TaskApp
+2026-11-27 06:39:03.445  ERROR  [main] core::context::message  https://elsewhere.example.com/t/{taskId} is not a path on the server: it starts with one /, with no backslash, space or control character
+2026-11-27 06:39:03.446  ERROR  [main] core::service::call  Service org.moqui.devaide.TaskServices.store#TaskApp failed: //elsewhere.example.com/{projectId} is not a path on the server: it starts with one /, with no backslash, space or control character
+                                                          |     Rust: runtime/components/dev/dev-aide/src/tasks.rs:716:20 service=org.moqui.devaide.TaskServices.store#TaskApp
+2026-11-27 06:39:03.446  ERROR  [main] core::context::message  //elsewhere.example.com/{projectId} is not a path on the server: it starts with one /, with no backslash, space or control character
+2026-11-27 06:39:03.447  ERROR  [main] core::service::call  Service org.moqui.devaide.TaskServices.store#TaskApp failed: /qapps/Spec/Task has no {taskId}
+                                                          |     Rust: runtime/components/dev/dev-aide/src/tasks.rs:716:20 service=org.moqui.devaide.TaskServices.store#TaskApp
+2026-11-27 06:39:03.447  ERROR  [main] core::context::message  /qapps/Spec/Task has no {taskId}
+2026-11-27 06:39:03.448  ERROR  [main] core::service::call  Service org.moqui.devaide.TaskServices.store#TaskApp failed: /\t/evil.example/t/{taskId} is not a path on the server: it starts with one /, with no backslash, space or control character
+                                                          |     Rust: runtime/components/dev/dev-aide/src/tasks.rs:716:20 service=org.moqui.devaide.TaskServices.store#TaskApp
+2026-11-27 06:39:03.448  ERROR  [main] core::context::message  /\t/evil.example/t/{taskId} is not a path on the server: it starts with one /, with no backslash, space or control character
+2026-11-27 06:39:03.449  ERROR  [main] core::service::call  Service org.moqui.devaide.TaskServices.store#TaskApp failed: /\n/evil.example/t/{taskId} is not a path on the server: it starts with one /, with no backslash, space or control character
+                                                          |     Rust: runtime/components/dev/dev-aide/src/tasks.rs:716:20 service=org.moqui.devaide.TaskServices.store#TaskApp
+2026-11-27 06:39:03.449  ERROR  [main] core::context::message  /\n/evil.example/t/{taskId} is not a path on the server: it starts with one /, with no backslash, space or control character
+2026-11-27 06:39:03.450  ERROR  [main] core::service::call  Service org.moqui.devaide.TaskServices.store#TaskApp failed: /\r/evil.example/t/{taskId} is not a path on the server: it starts with one /, with no backslash, space or control character
+                                                          |     Rust: runtime/components/dev/dev-aide/src/tasks.rs:716:20 service=org.moqui.devaide.TaskServices.store#TaskApp
+2026-11-27 06:39:03.450  ERROR  [main] core::context::message  /\r/evil.example/t/{taskId} is not a path on the server: it starts with one /, with no backslash, space or control character
+2026-11-27 06:39:03.452  ERROR  [main] core::service::call  Service org.moqui.devaide.TaskServices.store#TaskApp failed: IronStone Projects is the title of a task app of the conf
+                                                          |     Rust: runtime/components/dev/dev-aide/src/tasks.rs:751:20 service=org.moqui.devaide.TaskServices.store#TaskApp
+2026-11-27 06:39:03.452  ERROR  [main] core::context::message  IronStone Projects is the title of a task app of the conf
+2026-11-27 06:39:03.453  ERROR  [main] core::service::call  Service org.moqui.devaide.TaskServices.store#TaskApp failed: a task app has a project path or a task path
+                                                          |     Rust: runtime/components/dev/dev-aide/src/tasks.rs:705:20 service=org.moqui.devaide.TaskServices.store#TaskApp
+2026-11-27 06:39:03.453  ERROR  [main] core::context::message  a task app has a project path or a task path
+TaskApps > a task app's paths are paths on this server, each with its placeholder  PASSED (0.03s)
+2026-11-27 06:39:03.479  ERROR  [main] core::service::call  Service org.moqui.devaide.TaskServices.store#TaskApp failed: the task app spec-tracker was added by another: only they or the full tier change it
+                                                          |     Rust: runtime/components/dev/dev-aide/src/tasks.rs:736:28 service=org.moqui.devaide.TaskServices.store#TaskApp
+2026-11-27 06:39:03.479  ERROR  [main] core::context::message  the task app spec-tracker was added by another: only they or the full tier change it
+2026-11-27 06:39:03.480  ERROR  [main] core::service::call  Service org.moqui.devaide.TaskServices.delete#TaskApp failed: the task app spec-tracker was added by another: only they or the full tier remove it
+                                                          |     Rust: runtime/components/dev/dev-aide/src/tasks.rs:817:20 service=org.moqui.devaide.TaskServices.delete#TaskApp
+2026-11-27 06:39:03.480  ERROR  [main] core::context::message  the task app spec-tracker was added by another: only they or the full tier remove it
+2026-11-27 06:39:03.481  ERROR  [main] core::service::call  Service org.moqui.devaide.TaskServices.store#TaskApp failed: projects is a task app of the conf: only the full tier replaces it
+                                                          |     Rust: runtime/components/dev/dev-aide/src/tasks.rs:741:24 service=org.moqui.devaide.TaskServices.store#TaskApp
+2026-11-27 06:39:03.481  ERROR  [main] core::context::message  projects is a task app of the conf: only the full tier replaces it
+TaskApps > a task app added is among the apps a task opens in, and only who added it or the full tier removes it  PASSED (0.07s)
+2026-11-27 06:39:03.577  WARN   [main] dev_aide::workspace  Dev AIDE: user john.doe turned on editing upstream components
+WorkspaceTui > the file tree answers a directory's entries with their git letters, and the open path's directories with theirs  PASSED (0.10s)
+WorkspaceTui > a save writes the file read at its hash; a save over a file changed on disk keeps both texts and writes nothing  PASSED (0.06s)
+WorkspaceTui > the Workspace in the terminal opens its terminal form at a palette link's file and line: the header, tabs, tree, editor and the conflict's diff  PASSED (0.25s)
+WorkspaceTui > Repositories' row of a root opens the Workspace at that root with no path  PASSED (0.22s)
+WorkspaceTui > Home's row of a root opens the Workspace at that root with no path  PASSED (0.24s)
+WorkspaceTui > Save mine over it writes the text the conflict kept over the disk's  PASSED (0.04s)
+2026-11-27 06:39:04.554  ERROR  [main] core::context::message  Choose a country in Options before creating the customer
+2026-11-27 06:39:04.555  WARN   [main] moqui_entity::transaction::manager  Errors running screen actions callsite=crates/moqui-core/src/screen/render.rs:2979 error=
+2026-11-27 06:39:04.556  WARN   [main] core::screen::screen_test  Error messages from Wizard/Review/createCustomer: Choose a country in Options before creating the customer
+2026-11-27 06:39:04.563  ERROR  [main] core::context::message  Start with the customer
+2026-11-27 06:39:04.566  WARN   [main] moqui_entity::transaction::manager  Errors running screen actions callsite=crates/moqui-core/src/screen/render.rs:2979 error=
+2026-11-27 06:39:04.566  WARN   [main] core::screen::screen_test  Error messages from Wizard/Review/createCustomer: Start with the customer
+GalleryInputs > finishing a draft requires the saved Options country and retains the customer on failure  PASSED (0.02s)
+GalleryInputs > the calendar returns events from one valid month even when the bookmark is invalid  PASSED (0.00s)
+
+Failures:
+
+FAILED framework/MapsConfig setup
+    [error in setupSpec at framework/test/MapsConfig.spec.js:277]
+    Error: The spec provider's test did not pass: {"applied":false,"connectionKey":"MAPS_CFG_ON","passed":false,"reason":"Outside map requests are turned off (maps@external-requests): a map provider is neither tested nor enabled","reasonCode":"EXTERNAL_REQUESTS_OFF","error":""}
+      at setupSpec (framework/test/MapsConfig.spec.js:277:44)
+      at <anonymous> (moqui-test-prelude.js:174:51)
+      at <eval> (moqui-test-prelude.js:1:25)
+
+FAILED MapsGeocoder > nothing is sent before the geocoder passes its test, whose search is a fixed public address, nor with outside requests off
+    [assertion in then at framework/test/MapsGeocoder.spec.js:128]
+    Condition not satisfied:
+    
+    out.untested.reasonCode == "NO_GEOCODER"
+    |   |        |          |
+    |   |        |          false
+    |   |        "EXTERNAL_REQUESTS_OFF"
+    |   {"ambiguous":false,"candidates":[],"reason":"Outside requests are turned off (maps@external-reque...
+    {"untested":{"ambiguous":false,"candidates":[],"reason":"Outside requests are turned off (maps@ex...
+
+FAILED MapsGeocoder > the Census answer is street-range interpolation, several matches ambiguous; a failure is said and nothing else asked
+    [assertion in then at framework/test/MapsGeocoder.spec.js:188]
+    Condition not satisfied:
+    
+    out.found.candidates.length == 2
+    |   |     |          |      |
+    |   |     []         0      false
+    |   {"ambiguous":false,"candidates":[],"reason":"Outside requests are turned off (maps@external-reque...
+    {"found":{"ambiguous":false,"candidates":[],"reason":"Outside requests are turned off (maps@exter...
+
+FAILED MapsOgc > a DOCTYPE, an entity declaration and an unknown entity refuse a service's capabilities; nothing is recorded
+    [error in then at framework/test/MapsOgc.spec.js:341]
+    TypeError: cannot read property 'includes' of undefined
+      at <anonymous> (framework/test/MapsOgc.spec.js:341:111)
+      at <anonymous> (moqui-test-prelude.js:373:25)
+      at then$pa (framework/test/MapsOgc.spec.js:341:13)
+      at run (moqui-test-prelude.js:202:41)
+      at <anonymous> (moqui-test-prelude.js:211:12)
+      at <eval> (moqui-test-prelude.js:1:20)
+
+FAILED MapsOgc > each service's test records the layers a map draws, on the provider's own host, and a proxied one's request rules
+    [assertion in then at framework/test/MapsOgc.spec.js:372]
+    Condition not satisfied:
+    
+    tested.every(out => out.passed == true)
+    |      |
+    |      false
+    [{"applied":false,"connectionKey":"MAPS_OGC_WMS","passed":false,"reason":"Outside map requests ar...
+
+FAILED MapsOgc > the effective configuration draws the OGC layers from what was recorded, only for a user offered the profile
+    [assertion in then at framework/test/MapsOgc.spec.js:411]
+    Condition not satisfied:
+    
+    reader.profileId == PROFILE
+    |      |         |  |
+    |      "OUTLINE" |  "MAPS_OGC_PROFILE"
+    |                false
+    {"profileId":"OUTLINE","center":[0,20],"zoom":2,"profile":{"profileId":"OUTLINE","profileName":"O...
+
+FAILED MapsOgc > the proxy forwards an OGC request only with its kind's parameters, each checked against the capabilities
+    [assertion in then at framework/test/MapsOgc.spec.js:495]
+    Condition not satisfied:
+    
+    out.ok.status == 200
+    |   |  |      |
+    |   |  403    false
+    |   {"status":403,"output":""}
+    {"ok":{"status":403,"output":""},"forwarded":"","wmsOk":{"status":403,"output":""},"wmsForwarded"...
+
+FAILED MapsOgc > a proxied WMTS forwards a registered layer's own tiles, by KVP and by its template, and refuses another
+    [assertion in then at framework/test/MapsOgc.spec.js:548]
+    Condition not satisfied:
+    
+    out.kvp.status == 200
+    |   |   |      |
+    |   |   403    false
+    |   {"status":403,"output":""}
+    {"kvp":{"status":403,"output":""},"kvpSent":"","rest":{"status":403,"output":""},"restSent":"","o...
+
+FAILED MapsOgc > Add OGC layer: Configuration's alone; a layer checked as a map draws it; an overlay or a basemap of a profile
+    [assertion in then at framework/test/MapsOgc.spec.js:621]
+    Condition not satisfied:
+    
+    out.options.providers.some(row => row.value == WMS)
+    |   |       |         |
+    |   |       []        false
+    |   {"applied":true,"providers":[]}
+    {"readerOptions":{"refused":"User MAPS_OGC_READER is not authorized for AT_SERVICE [org.moqui.map...
+
+150 features: 132 passed, 8 failed, 0 ignored, 10 skipped; 31 specs, 1 spec setup or cleanup failures in 20.69s
+
+Feature time by component (serial):
+  framework: 3.3s of 33s
+  webroot: 0.2s (no test/budget)
+  tools: 0.4s of 9s
+  dev-aide: 8.5s of 30s
+  example: 0.0s of 3s
+9 test failure(s)

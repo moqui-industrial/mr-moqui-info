@@ -1,0 +1,100 @@
+Browser tab: 2, Title: "Project - Code (ACME)", URL: "http://projects-client.localhost:8090/qapps/Projects/Projects/ProjectDetail/Code?workEffortId=ACME".
+1 AXWebArea Project - Code (ACME), URL: projects-client.localhost:8090/qapps/Projects/Projects/ProjectDetail/Code?workEffortId=ACME
+	2 container
+		3 toolbar
+			4 button Menu
+			5 button Description: All applications, ID: m-launcher
+			6 button (collapsed) Projects, ID: m-app-screens, Secondary Actions: Expand
+			7 container m-breadcrumbs
+				8 button (collapsed) Projects, Secondary Actions: Expand
+				9 text /
+				10 link Description: Project, Value: projects-client.localhost:8090/qapps/Projects/Projects/ProjectDetail?workEffortId=ACME
+				11 text /
+				12 text Code
+			13 button Description: Search, ID: m-search
+				14 text Search
+				15 text ⌘K
+			16 button (collapsed) Description: Notify History, Secondary Actions: Expand
+			17 button (collapsed) Description: Sheldon Acme, ID: m-account, Secondary Actions: Expand
+				18 container Sheldon Acme
+					19 text SA
+		23 container
+			24 text ACME
+			25 heading Acme customer portal, Value: 5
+				26 text Acme customer portal
+			27 container ProjectStatusBar
+				28 text In Planning
+				29 text Approved
+				30 text In Progress
+				31 text Complete
+				32 text Closed
+			33 text At Risk · Oct 16 Another Company Making Everything
+			34 container Review Manager
+				35 text RM
+			36 text Review Manager Client Project
+			37 link Description: Open items 4, Value: projects-client.localhost:8090/qapps/Projects/Projects/ProjectDetail/WorkItems?list=open&workEffortId=ACME
+			38 link Description: Overdue 1, Value: projects-client.localhost:8090/qapps/Projects/Projects/ProjectDetail/WorkItems?list=overdue&workEffortId=ACME
+			39 link Description: Next milestone Go live · Dec 4, Value: projects-client.localhost:8090/qapps/Projects/Projects/MilestoneDetail?workEffortId=ACME-MS-1
+			40 container
+				41 text Hours 26.5 of 160 h
+			42 container ProjectTabs-tabpanel
+				43 tab group
+					44 container
+						45 tab (selectable, settable, boolean) Overview, Value: 0
+Overview
+						46 tab (selectable, settable, boolean) Work items, Value: 0
+Work items
+						47 tab (selectable, settable, boolean) Plan, Value: 0
+Plan
+						48 tab (selectable, settable, boolean) Roadmap, Value: 0
+Roadmap
+						49 tab (selectable, settable, boolean) Requests, Value: 0
+Requests
+						50 tab (selected, settable, boolean) Code, Value: 1
+Code
+						51 tab (selectable, settable, boolean) Hours, Value: 0
+Hours
+				52 container
+					53 text Repositories · 1
+					54 button (expanded) Description: Collapse Repositories · 1, Secondary Actions: Collapse
+					55 container
+						56 container acme-portal The Acme customer portal · Database · main
+							57 link Description: acme-portal, Value: projects-client.localhost:8090/qapps/Projects/Code/RepositoryDetail?repositoryId=acme-portal, ID: ProjectRepositories_repositoryId_0_/qapps/Projects/Code/RepositoryDetail
+							58 text The Acme customer portal · Database · main
+						59 container http://projects-client.localhost:8090/git/acme-portal.git
+							60 text http://projects-client.localhost:8090/git/acme-portal.git
+						61 container 32ba114ee3 Nov 9, 2026
+							62 link Description: 32ba114ee3, ID: ProjectRepositories_lastText_0_/qapps/Projects/Code/CommitDetail, Value: projects-client.localhost:8090/qapps/Projects/Code/CommitDetail?repositoryId=acme-portal&commitId=32ba114ee30a040440708c09c5342cb06ddde223
+							63 text Nov 9, 2026
+				64 container
+					65 text Recent commits
+					66 button (expanded) Description: Collapse Recent commits, Secondary Actions: Collapse
+					67 container RecentCommits_table
+						68 container
+							69 container ACME-3 Single sign-on: read the directory settings acme-portal · Joe Developer · Nov 9, 2026
+								70 link Description: ACME-3 Single sign-on: read the directory settings, ID: RecentCommits_summary_0_/qapps/Projects/Code/CommitDetail, Value: projects-client.localhost:8090/qapps/Projects/Code/CommitDetail?repositoryId=acme-portal&commitId=32ba114ee30a040440708c09c5342cb06ddde223
+								71 text acme-portal · Joe Developer · Nov 9, 2026
+							72 container 32ba114ee3
+								73 text 32ba114ee3
+						74 container
+							75 container The portal skeleton for ACME-1 acme-portal · Joe Developer · Nov 9, 2026 · ACME-1
+								76 link Description: The portal skeleton for ACME-1, ID: RecentCommits_summary_1_/qapps/Projects/Code/CommitDetail, Value: projects-client.localhost:8090/qapps/Projects/Code/CommitDetail?repositoryId=acme-portal&commitId=899b581aee40456e98db1103fdbea843cce5761b
+								77 text acme-portal · Joe Developer · Nov 9, 2026 · ACME-1
+							78 container 899b581aee
+								79 text 899b581aee
+				80 container
+					81 text Open merge requests · 0
+					82 button (expanded) Description: Collapse Open merge requests · 0, Secondary Actions: Collapse
+					83 text No open merge requests
+				84 container
+					85 text Tags
+					86 button (expanded) Description: Collapse Tags, Secondary Actions: Collapse
+					87 container
+						88 container ACME/v0.1 acme-portal · ACME · Tag name · Nov 9, 2026
+							89 link Description: ACME/v0.1, ID: ProjectTags_name_0_/qapps/Projects/Code/RepositoryDetail/Files, Value: projects-client.localhost:8090/qapps/Projects/Code/RepositoryDetail/Files?repositoryId=acme-portal&ref=ACME%2Fv0.1
+							90 text acme-portal · ACME · Tag name · Nov 9, 2026
+		20 container footer
+			21 link Description: Built on MR Moqui 0.1.0, Value: moqui.org/
+			22 link Description: Site Map, Value: projects-client.localhost:8090/qapps/ScreenTree
+
+The focused UI element is 1 AXWebArea Project - Code (ACME), URL: projects-client.localhost:8090/qapps/Projects/Projects/ProjectDetail/Code?workEffortId=ACME

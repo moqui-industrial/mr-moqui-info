@@ -1,0 +1,285 @@
+URL: http://127.0.0.1:57820/qapps/Products/Prices/StandardCosts?organizationPartyId=ORG_ZIZI_RETAIL&productId=PRD_UI_MFG_FIN&productStandardCostId=100104
+
+Problems:
+- notification: warning Error: Cost inputs changed; preview again before saving Error: Error: Cost inputs changed; preview again before saving X at http://127.0.0.1:57820/qapps/Products/Prices/CostRollup/Index?appRoot=Products&calculationId=pcalc-4P5u404Yp-ZWY72y5uY99RyF&organizationPartyId=ORG_ZIZI_RETAIL&priceUomId=USD&productId=PRD_UI_MFG_FIN
+
+Text:
+menu
+Products
+arrow_drop_down
+Pricing & costs
+/
+Standard costs
+search
+Search
+⌘K
+add
+today
+chat
+notifications
+mail
+forum
+phone_missed
+PE
+Prices
+Price lists
+Explain price
+Price history
+Standard costs
+Cost roll-up
+Cost history
+Standard costs
+Product ID
+Facility
+arrow_drop_down
+State
+arrow_drop_down
+event
+As of date
+access_time
+Include all dates
+Yes
+arrow_drop_down
+Find estimates
+Roll up estimate
+Cost history
+open_in_new
+New draft
+Product
+	
+State
+	
+Effective from
+	
+Through
+	
+Batch
+	
+Unit
+	
+Material
+	
+Labor
+	
+Machine
+	
+Overhead
+	
+Total
+	
+Unit estimate
+	
+Currency
+	
+Estimate
+
+
+PRD_UI_MFG_FIN
+	
+draft
+	
+Draft
+	
+	
+10
+	
+ea
+	
+101.25
+	
+22.5
+	
+15
+	
+7.5
+	
+$146.25
+	
+$14.62
+	
+USD
+	
+Open estimate
+Estimate 100104 · draft
+
+Retail manufactured draft after renewed review
+
+Type
+	
+Component / source
+	
+Path
+	
+Quantity
+	
+Unit
+	
+Rate
+	
+Amount
+	
+Currency
+	
+Source type
+	
+Source
+	
+Edit
+	
+Output allocation
+
+
+Material
+	
+Material PRD_UI_MFG_RM
+	
+bmi-M32BEoJhTKjE7twmArom1UwG/bmi-U5Qm9vCb_GjYZwckEDuCIfS6
+	
+10
+	
+ea
+	
+4
+	
+30
+	
+	
+mantle.product.cost.ProductStandardCost
+	
+100102
+	
+ 
+	
+0.75
+
+
+Material
+	
+Material PRD_UI_MFG_RM
+	
+bmi-mpVTlA3JFGNXbJK92U6DwO2J
+	
+10
+	
+ea
+	
+4
+	
+30
+	
+	
+mantle.product.cost.ProductStandardCost
+	
+100102
+	
+ 
+	
+0.75
+
+
+Material
+	
+Material PRD_UI_MFG_SUB
+	
+bmi-n9C-Zc3Ju_fGBPCbRsYgj21w
+	
+5
+	
+ea
+	
+11
+	
+41.25
+	
+	
+mantle.product.cost.ProductStandardCost
+	
+100103
+	
+ 
+	
+0.75
+
+
+Labor
+	
+Routing mop-g_s3TuSxmj5mA-z51KW9v7Ue
+	
+root/mop-g_s3TuSxmj5mA-z51KW9v7Ue
+	
+1.5
+	
+hr
+	
+20
+	
+22.5
+	
+USD
+	
+mantle.work.production.WorkCenterRate
+	
+wcr-vFBrgx4pZPi05x6Z0iF8D4tg
+	
+ 
+	
+0.75
+
+
+Machine
+	
+Routing mop-g_s3TuSxmj5mA-z51KW9v7Ue
+	
+root/mop-g_s3TuSxmj5mA-z51KW9v7Ue
+	
+2
+	
+hr
+	
+10
+	
+15
+	
+USD
+	
+mantle.work.production.WorkCenterRate
+	
+wcr-wUPBDeGatMsrNZyNzNSpJR12
+	
+ 
+	
+0.75
+
+
+Overhead
+	
+Routing mop-g_s3TuSxmj5mA-z51KW9v7Ue
+	
+root/mop-g_s3TuSxmj5mA-z51KW9v7Ue
+	
+2
+	
+hr
+	
+5
+	
+7.5
+	
+USD
+	
+mantle.work.production.WorkCenterRate
+	
+wcr-oiiuWagiUzJG7yR7XukdMj-p
+	
+ 
+	
+0.75
+open_in_new
+Clone estimate
+Print estimate
+Built on MR Moqui 0.1.0
+Site Map
+check_circle
+Submit successful
+X
+2

@@ -1,0 +1,104 @@
+{
+  "longKey": {
+    "message": "×\nStarted the load on a worker (job run 100004): database job 100002 drops 1 foreign keys, then the data is loaded, then database job 100003 makes them again. A notification says how it ended; Database › Jobs shows both jobs.\n",
+    "run": [
+      [
+        "100004",
+        "Y",
+        "1795746956056",
+        "{\"dropStatusId\":\"DbjsDone\",\"loadError\":\"Error loading xmlText: Could not store review.NextLoadItem [loadId=NEXT_LONG_LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL]: postgres execute: value too long for type character varying(40): db error: ERROR: value too long for type character varying(40)\",\"loaded\":false,\"outcome\":\"Error loading xmlText: Could not store review.NextLoadItem [loadId=NEXT_LONG_LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL]: postgres execute: value too long for type character varying(40): db error: ERROR: value too long for type character varying(40). Restoring the foreign keys (database job 100003) ended DbjsDone.\",\"recordsLoaded\":0,\"restoreFailedCount\":0,\"restoreStatusId\":\"DbjsDone\"}",
+        "Error loading xmlText: Could not store review.NextLoadItem [loadId=NEXT_LONG_LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL]: postgres execute: value too long for type character varying(40): db error: ERROR: value too long for type character varying(40). Restoring the foreign keys (database job 100003) ended DbjsDone."
+      ]
+    ],
+    "ddl": [
+      {
+        "status": "moqui.database.DatabaseJob is not available in the data grid",
+        "display": [
+          "Foreign keys around a load of 1 entities (drop foreign keys)",
+          "Done",
+          "Done",
+          "ALTER TABLE \"next_load_item\" DROP CONSTRAINT IF EXISTS \"nextloaditemnextscopeitem\""
+        ]
+      },
+      {
+        "status": "moqui.database.DatabaseJob is not available in the data grid",
+        "display": [
+          "Foreign keys around a load of 1 entities (restore foreign keys)",
+          "Done",
+          "Done",
+          "ALTER TABLE \"next_load_item\" ADD CONSTRAINT \"nextloaditemnextscopeitem\" FOREIGN KEY (item_id) REFERENCES next_scope_item(item_id) NOT VALID",
+          "Done",
+          "ALTER TABLE \"next_load_item\" VALIDATE CONSTRAINT \"nextloaditemnextscopeitem\""
+        ]
+      }
+    ]
+  },
+  "invalidRelation": {
+    "message": "×\nStarted the load on a worker (job run 100005): database job 100004 drops 1 foreign keys, then the data is loaded, then database job 100005 makes them again. A notification says how it ended; Database › Jobs shows both jobs.\n",
+    "run": [
+      [
+        "100005",
+        "Y",
+        "1795746958870",
+        "{\"dropStatusId\":\"DbjsDone\",\"loadError\":null,\"loaded\":true,\"outcome\":\"Loaded 1 records. Restoring the foreign keys (database job 100005) ended DbjsFailed, 1 failed.\",\"recordsLoaded\":1,\"restoreFailedCount\":1,\"restoreStatusId\":\"DbjsFailed\"}",
+        "Loaded 1 records. Restoring the foreign keys (database job 100005) ended DbjsFailed, 1 failed."
+      ]
+    ],
+    "ddl": [
+      {
+        "status": "moqui.database.DatabaseJob is not available in the data grid",
+        "display": [
+          "Foreign keys around a load of 1 entities (drop foreign keys)",
+          "Done",
+          "Done",
+          "ALTER TABLE \"next_load_item\" DROP CONSTRAINT IF EXISTS \"nextloaditemnextscopeitem\""
+        ]
+      },
+      {
+        "status": "moqui.database.DatabaseJob is not available in the data grid",
+        "display": [
+          "Foreign keys around a load of 1 entities (restore foreign keys)",
+          "Failed",
+          "Done",
+          "ALTER TABLE \"next_load_item\" ADD CONSTRAINT \"nextloaditemnextscopeitem\" FOREIGN KEY (item_id) REFERENCES next_scope_item(item_id) NOT VALID",
+          "Failed",
+          "ALTER TABLE \"next_load_item\" VALIDATE CONSTRAINT \"nextloaditemnextscopeitem\"",
+          "postgres execute: insert or update on table \"next_load_item\" violates foreign key constraint \"nextloaditemnextscopeitem\": db error: ERROR: insert or update on table \"next_load_item\" violates foreign key constraint \"nextloaditemnextscopeitem\""
+        ]
+      }
+    ]
+  },
+  "orphan": [
+    [
+      "NEXT_ORPHAN",
+      "NEXT_MISSING",
+      3
+    ]
+  ],
+  "repair": [
+    [
+      "NEXT_ORPHAN",
+      "NEXT_ALLOWED",
+      3
+    ]
+  ],
+  "retry": {
+    "errors": null
+  },
+  "final": {
+    "job": "DbjsDone",
+    "statements": [
+      "DbjsDone",
+      "DbjsDone"
+    ],
+    "keys": [
+      "blocking",
+      "job",
+      "progress",
+      "reasons",
+      "statements",
+      "errors",
+      "canAdmin"
+    ]
+  }
+}

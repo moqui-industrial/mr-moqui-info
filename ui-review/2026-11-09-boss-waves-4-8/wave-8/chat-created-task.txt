@@ -1,0 +1,215 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Tasks":
+      - text: Tasks
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Work item
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Verified Developer":
+      - generic "Joe Verified Developer":
+        - img "Joe Verified Developer"
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons
+      - generic: hub
+      - generic: Commons
+    - link "Home":
+      - /url: /qapps/Commons/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Contacts":
+      - /url: /qapps/Commons/Contacts/List
+      - generic: contacts
+      - generic: Contacts
+    - link "Calendar":
+      - /url: /qapps/Commons/Calendar
+      - generic: calendar_month
+      - generic: Calendar
+    - link "Tasks":
+      - /url: /qapps/Commons/Tasks
+      - generic: task_alt
+      - generic: Tasks
+    - link "Work item":
+      - /url: /qapps/Commons/Tasks/TaskDetail?tab=chatter&workEffortId=100055
+      - generic: task_alt
+      - generic: Work item
+    - link "Requests":
+      - /url: /qapps/Commons/Requests/List
+      - generic: support
+      - generic: Requests
+    - link "Files":
+      - /url: /qapps/Commons/Files
+      - generic: folder
+      - generic: Files
+    - link "Knowledge":
+      - /url: /qapps/Commons/Knowledge
+      - generic: menu_book
+      - generic: Knowledge
+    - link "Notes":
+      - /url: /qapps/Commons/Notes
+      - generic: sticky_note_2
+      - generic: Notes
+    - link "Notifications":
+      - /url: /qapps/Commons/Notifications
+      - generic: notifications
+      - generic: Notifications
+    - link "Settings":
+      - /url: /qapps/Commons/Settings/Index
+      - generic: settings
+      - generic: Settings
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - link "Tasks":
+    - /url: /qapps/Commons/Tasks/List
+    - generic: arrow_back
+    - text: Tasks
+  - heading "@Bob Developer Wave 8 private membership check." [level=5]
+  - generic: Task 100055 · Task
+  - generic: In Planning
+  - generic: chevron_right
+  - generic: In Progress
+  - generic: chevron_right
+  - generic: Complete
+  - button "Begin":
+    - generic: Begin
+  - button "Complete":
+    - generic: Complete
+  - button "Cancel":
+    - generic: Cancel
+  - generic: Due
+  - generic: No due date
+  - generic: Priority
+  - generic: "5"
+  - generic: Assignees
+  - generic "Joe Verified Developer":
+    - img "Joe Verified Developer"
+    - generic "online"
+  - text: Joe Verified Developer
+  - button "Reassign":
+    - generic: Reassign
+  - button "Set due":
+    - generic: Set due
+  - button "Add to Today":
+    - generic: today
+    - text: Add to Today
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - tablist:
+    - tab "Overview":
+      - generic: Overview
+    - tab "Sub-tasks":
+      - generic: Sub-tasks
+    - tab "Time":
+      - generic: Time
+    - tab "Files":
+      - generic: Files
+    - tab "Chatter" [selected]:
+      - generic: Chatter
+  - separator
+  - generic: Chatter
+  - generic: Task 100055
+  - button "Discuss in the record chat room":
+    - generic: Discuss
+  - button "Collapse Chatter" [expanded]:
+  - separator
+  - tablist:
+    - tab "Send message":
+      - generic: send
+      - generic: Send message
+    - tab "Log note" [selected]:
+      - generic: edit_note
+      - generic: Log note
+    - tab "Schedule activity":
+      - generic: event_available
+      - generic: Schedule activity
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Link":
+  - button "Bulleted list":
+  - button "Code":
+  - textbox:
+    - paragraph: "Log an internal note… @ to mention, # for a record"
+  - button "Log":
+    - generic: Log
+  - generic: Only people who can see this record
+  - generic: group
+  - generic: No followers
+  - button "Follow":
+    - generic: Follow
+  - button "Followers":
+  - generic: attach_file
+  - generic: Files 0
+  - button "Add":
+    - generic: Add
+  - separator
+  - button "All":
+    - generic: All
+  - button "Messages":
+    - generic: Messages
+  - button "Notes":
+    - generic: Notes
+  - button "Activities":
+    - generic: Activities
+  - button "Changes":
+    - generic: Changes
+  - button "Files":
+    - generic: Files
+  - generic: Search the timeline
+  - textbox "Search the timeline"
+  - generic: search
+  - list:
+    - generic: 1 min ago
+    - generic: history
+    - heading "Joe Verified Developer Joe Verified Developer · Change" [level=6]:
+      - generic "Joe Verified Developer":
+        - img "Joe Verified Developer"
+      - generic: Joe Verified Developer · Change
+    - generic: Status
+    - generic: Set to In Planning
+    - generic: 1 min ago
+    - generic: forum
+    - heading "Joe Verified Developer Joe Verified Developer · Chat Actions" [level=6]:
+      - generic "Joe Verified Developer":
+        - img "Joe Verified Developer"
+      - generic: Joe Verified Developer · Chat
+      - button "Actions":
+    - generic: Wave 8 private review room
+    - paragraph: "@Bob Developer Wave 8 private membership check."
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

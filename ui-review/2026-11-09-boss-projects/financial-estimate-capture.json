@@ -1,0 +1,36 @@
+{
+  "captureEnabled" : true,
+  "fixtureAddress" : null,
+  "fixtureInvoiceId" : null,
+  "fixtureEstimateProjectId" : "PRTIME02",
+  "count" : 2,
+  "messages" : [ {
+    "subject" : "Estimate of PRTIME manual-only billing for your approval",
+    "fromAddress" : "projects.review.manager@example.invalid",
+    "toList" : [ "prtime.client@example.invalid" ],
+    "ccList" : [ ],
+    "replyToList" : [ ],
+    "body" : "<html><body><p>Estimate of PRTIME manual-only billing for your approval (0 h)</p><p>PRTIME local estimate revision1</p><p>Approve or refuse it on the milestone Estimate of the project.</p><hr><table style=\"width:100%\"><tr><td style=\"vertical-align:top\"><div class=\"box-header\">Ziziwork Services</div></td><td style=\"vertical-align:top;text-align:right\"><div class=\"box-header\">Estimate</div><table class=\"field\" style=\"margin-left:auto\"><tr><td class=\"field-title\">Project</td><td class=\"field-value\">PRTIME manual-only billing (PRTIME02)</td></tr><tr><td class=\"field-title\">For</td><td class=\"field-value\">Another Company Making Everything</td></tr><tr><td class=\"field-title\">Date</td><td class=\"field-value\">Nov 9, 2026</td></tr></table></td></tr></table><div class=\"group-title\" style=\"margin-top:8pt\">Work</div><table class=\"list\"><tr><th>Work item</th><th style=\"text-align:right\">Hours</th><th style=\"text-align:right\">Amount</th></tr><tr><td style=\"padding-left:4px;font-weight:bold\">PRTIME manual billing source</td><td style=\"text-align:right;white-space:nowrap\">0</td><td style=\"text-align:right;white-space:nowrap\"></td></tr><tr><td style=\"font-weight:bold\">Total</td><td style=\"text-align:right;font-weight:bold\">0</td><td style=\"text-align:right;font-weight:bold\"></td></tr></table><p>The project has no client rate: the amounts are left out.</p><div class=\"group-title\" style=\"margin-top:8pt\">Order</div><table class=\"list\"><tr><th>Line</th><th>Description</th><th style=\"text-align:right\">Amount</th></tr><tr><td>PRTIME_ORDER02 01</td><td>PRTIME02 synthetic fixed-fee delivery</td><td style=\"text-align:right;white-space:nowrap\">$1,000.00</td></tr></table></body></html>",
+    "bodyText" : "Estimate of PRTIME manual-only billing for your approval (0 h)\n\nPRTIME local estimate revision1\n\nApprove or refuse it on the milestone Estimate of the project.",
+    "messageId" : "<22bbf25ffd3d2cb7b0ba96e9@example.invalid>",
+    "inReplyTo" : "",
+    "references" : "",
+    "attachmentNames" : [ ],
+    "headers" : { },
+    "capturedDate" : 1794259808654
+  }, {
+    "subject" : "Estimate of PRTIME manual-only billing for your approval",
+    "fromAddress" : "projects.review.manager@example.invalid",
+    "toList" : [ "prtime.client@example.invalid" ],
+    "ccList" : [ ],
+    "replyToList" : [ ],
+    "body" : "<html><body><p>Estimate of PRTIME manual-only billing for your approval (0 h)</p><p>PRTIME local estimate revision2 clarified scope</p><p>Approve or refuse it on the milestone Estimate of the project.</p><hr><table style=\"width:100%\"><tr><td style=\"vertical-align:top\"><div class=\"box-header\">Ziziwork Services</div></td><td style=\"vertical-align:top;text-align:right\"><div class=\"box-header\">Estimate</div><table class=\"field\" style=\"margin-left:auto\"><tr><td class=\"field-title\">Project</td><td class=\"field-value\">PRTIME manual-only billing (PRTIME02)</td></tr><tr><td class=\"field-title\">For</td><td class=\"field-value\">Another Company Making Everything</td></tr><tr><td class=\"field-title\">Date</td><td class=\"field-value\">Nov 9, 2026</td></tr></table></td></tr></table><div class=\"group-title\" style=\"margin-top:8pt\">Work</div><table class=\"list\"><tr><th>Work item</th><th style=\"text-align:right\">Hours</th><th style=\"text-align:right\">Amount</th></tr><tr><td style=\"padding-left:4px;font-weight:bold\">PRTIME manual billing source</td><td style=\"text-align:right;white-space:nowrap\">0</td><td style=\"text-align:right;white-space:nowrap\"></td></tr><tr><td style=\"font-weight:bold\">Total</td><td style=\"text-align:right;font-weight:bold\">0</td><td style=\"text-align:right;font-weight:bold\"></td></tr></table><p>The project has no client rate: the amounts are left out.</p><div class=\"group-title\" style=\"margin-top:8pt\">Order</div><table class=\"list\"><tr><th>Line</th><th>Description</th><th style=\"text-align:right\">Amount</th></tr><tr><td>PRTIME_ORDER02 01</td><td>PRTIME02 synthetic fixed-fee delivery</td><td style=\"text-align:right;white-space:nowrap\">$1,000.00</td></tr></table><div class=\"group-title\" style=\"margin-top:8pt\">Milestones</div><table class=\"list\"><tr><th>Milestone</th><th>Due</th></tr><tr><td>Estimate</td><td>Nov 9, 2026</td></tr></table></body></html>",
+    "bodyText" : "Estimate of PRTIME manual-only billing for your approval (0 h)\n\nPRTIME local estimate revision2 clarified scope\n\nApprove or refuse it on the milestone Estimate of the project.",
+    "messageId" : "<c055182e606f4c4c44ea06f1@example.invalid>",
+    "inReplyTo" : "",
+    "references" : "",
+    "attachmentNames" : [ ],
+    "headers" : { },
+    "capturedDate" : 1794259820136
+  } ]
+}

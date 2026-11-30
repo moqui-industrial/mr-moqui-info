@@ -1,0 +1,152 @@
+URL: http://127.0.0.1:57820/qapps/Products/Prices/List?productId=UI_PRICE_RECOVERY_SALES&includeHistory=true
+
+Problems:
+- notification: warning Error: Minimum quantity cannot be negative Error: Error: Minimum quantity cannot be negative X at http://127.0.0.1:57820/qapps/Products/Prices/List?productId=UI_PRICE_RECOVERY_SALES&includeHistory=true
+- response: 500 Internal Server Error http://127.0.0.1:57820/apps/Products/Prices/List/store
+- notification: warning Error: End must follow a valid price start Error: Error: End must follow a valid price start X at http://127.0.0.1:57820/qapps/Products/Prices/List?productId=UI_PRICE_RECOVERY_SALES&includeHistory=true
+- response: 500 Internal Server Error http://127.0.0.1:57820/apps/Products/Prices/List/store
+
+Text:
+menu
+Products
+arrow_drop_down
+Pricing & costs
+/
+Prices
+search
+Search
+⌘K
+add
+today
+chat
+notifications
+2
+mail
+forum
+phone_missed
+CE
+Prices
+Price lists
+Explain price
+Price history
+Standard costs
+Cost roll-up
+Cost history
+Explain price
+Price scope
+expand_less
+Product
+UI price recovery sales (UI_PRICE_RECOVERY_SALES)
+cancel
+arrow_drop_down
+Direction
+arrow_drop_down
+Organization
+arrow_drop_down
+Type
+arrow_drop_down
+Purpose
+arrow_drop_down
+Currency
+arrow_drop_down
+event
+Effective as of
+access_time
+Rows
+Include scheduled and ended rows
+arrow_drop_down
+Find prices
+open_in_new
+New sales price
+Price rows
+expand_less
+view_column
+Columns
+find_in_page
+Saved Finds
+download
+Export
+arrow_drop_down
+No results found
+more_vert
+	
+Product
+Name
+	
+Direction
+Type
+	
+Price
+Currency
+	
+Minimum quantity
+Quantity unit
+	
+Vendor
+Customer
+	
+Store
+Agreement
+	
+Effective from
+Through
+	
+State
+	
+Standard estimate
+Margin
+Margin %
+	
+History
+Built on MR Moqui 0.1.0
+Site Map
+warning
+Error: End must follow a valid price start Error: Error: End must follow a valid price start
+X
+warning
+Error: Minimum quantity cannot be negative Error: Error: Minimum quantity cannot be negative
+X
+New sales price
+close
+Product
+UI price recovery sales (UI_PRICE_RECOVERY_SALES)
+arrow_drop_down
+Selling organization
+Ziziwork Services (ORG_ZIZI_SERVICES)
+arrow_drop_down
+Customer
+arrow_drop_down
+Type
+Current Price
+arrow_drop_down
+Purpose
+Purchase/Initial
+cancel
+arrow_drop_down
+Unit price
+Currency
+USD · United States Dollar
+arrow_drop_down
+Minimum quantity
+Quantity unit
+Each/Piece (OTH_ea)
+cancel
+arrow_drop_down
+event
+Effective from
+access_time
+event
+Through
+access_time
+Store
+arrow_drop_down
+Agreement ID
+Agreement item
+Term unit
+arrow_drop_down
+Tax included
+arrow_drop_down
+Tax authority ID
+Tax percent
+Reason
+Create price

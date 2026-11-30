@@ -1,0 +1,23 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 03:49:50.115  WARN   [main] host::test_cmd::fixture  Restoring the test database from <tmp>/products-ui-review-5shvyfpx/save/test-949f89b65c868811/moqui.dump
+2026-11-10 03:49:57.994  WARN   [main] host::test_cmd::fixture  Restored in 7.9s
+ProductsChecks > check CSV retains error and warning severities without an empty retry action column  FAILED (1.43s)  mr-boss/test/Products/ProductsChecks.spec.js:116
+
+Failures:
+
+FAILED ProductsChecks > check CSV retains error and warning severities without an empty retry action column
+    [assertion in then at mr-boss/test/Products/ProductsChecks.spec.js:116]
+    Condition not satisfied:
+    
+    rendered.output.includes(",error,")
+    |        |      |
+    |        |      false
+    |        "Product,Category,Check,Severity,Evidence,Suggested action,Retry\nBOSS_CHK_EMPTY,,requiredFields,...
+    {"screenPath":"CatalogChecks/Index","output":"Product,Category,Check,Severity,Evidence,Suggested ...
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 10.75s
+
+Feature time by component (serial):
+  mr-boss: 1.4s of 264s
+1 test failure(s)

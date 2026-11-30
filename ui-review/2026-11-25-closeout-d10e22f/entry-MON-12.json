@@ -1,0 +1,15 @@
+{
+  "route": "/qapps/system/Monitor/AgentTraces",
+  "title": "Monitor - AI",
+  "headings": [],
+  "labels": [
+    "Provider",
+    "Model",
+    "Agent or frame contains",
+    "Only traces with errors",
+    "From",
+    "Through",
+    "Search"
+  ],
+  "visible": "AI and agent traces\n\nTraces with LLM calls (OTel gen_ai.* spans): calls, token use, models and errors per trace, named by the agent, gateway or assist frame that made them. Prompts and replies are never recorded. Missing traces may reflect sampling or telemetry loss.\n\nAI dashboardUsage and cost\nProvider\narrow_drop_down\nModel\narrow_drop_down\nAgent or frame contains\nOnly traces with errors\nOnly traces with errors\nFrom\nThrough\nSearch\n\n0 traces, 0 LLM calls, 0 input and 0 output tokens, 0 failed calls\n\nStarted\n\t\nAgent or frame\n\t\nService\n\t\nCalls\n\t\nInput tokens\n\t\nOutput tokens\n\t\nModels\n\t\nProviders\n\t\nSlowest call (ms)\n\t\nErrors\n\t\nTrace"
+}

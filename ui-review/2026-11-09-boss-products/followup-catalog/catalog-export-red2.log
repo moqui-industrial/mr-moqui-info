@@ -1,0 +1,25 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 04:55:09.194  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-5d49575c52820843/moqui.dump
+2026-11-10 04:55:15.711  WARN   [main] host::test_cmd::fixture  Restored in 6.5s
+ProductsCatalog > catalog CSV exports include the filtered find across pages and refuse more than 200 matches  FAILED (1.26s)  mr-boss/test/Products/ProductsCatalog.spec.js:523
+
+Failures:
+
+FAILED ProductsCatalog > catalog CSV exports include the filtered find across pages and refuse more than 200 matches
+    [assertion in then at mr-boss/test/Products/ProductsCatalog.spec.js:523]
+    Condition not satisfied:
+    
+    csv.output.trim().split(/\r?\n/).length == 4
+    |   |      |      |              |      |
+    |   |      |      |              2      false
+    |   |      |      ["Product ID,Name,Product type,Owner,Lifecycle,Modified","P2_EXPORT_SMALL_B,P2_EXPORT_SMALL_B,Ass...
+    |   |      "Product ID,Name,Product type,Owner,Lifecycle,Modified\nP2_EXPORT_SMALL_B,P2_EXPORT_SMALL_B,Asset...
+    |   "Product ID,Name,Product type,Owner,Lifecycle,Modified\nP2_EXPORT_SMALL_B,P2_EXPORT_SMALL_B,Asset...
+    {"screenPath":"Products/List","output":"Product ID,Name,Product type,Owner,Lifecycle,Modified\nP2...
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 8.74s
+
+Feature time by component (serial):
+  mr-boss: 1.3s of 264s
+1 test failure(s)

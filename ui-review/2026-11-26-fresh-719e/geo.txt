@@ -1,0 +1,11 @@
+GeoDataImport > a Census ZCTA load writes four rows a code with leading zeros kept, and a bad row goes to the error file  PASSED (0.18s)
+GeoDataImport > a re-import changes nothing and asks conditionally, and an unchanged source ends the run as current  PASSED (0.02s)
+GeoDataImport > retiring happens only after a whole load  PASSED (0.03s)
+GeoDataImport > GeoNames adds its point and place names beside the Census point, which stays active, and is removed alone  PASSED (0.04s)
+GeoDataImport > an import never changes a user-confirmed point or a code made by hand, and a Remove end-dates a code in use  PASSED (0.02s)
+GeoDataImport > an import is refused with outside requests off, for a non-administrator, and before its license is acknowledged  PASSED (0.01s)
+GeoDataImport > a ServiceJob run with no user runs as its runAsUserId only when that user added themselves to the job  PASSED (0.07s)
+GeoDataImport > every country is a queue: a run that ends starts the queue's next pending run, and a cancel of the queue stops the rest  PASSED (0.06s)
+GeoDataImport > a GeoNames first-level code finds its division by its ISO 3166-2 code through the crosswalk  PASSED (0.01s)
+GeoDataImport > a removal under way refuses an import's start and another Remove of its scope, and not another country's  PASSED (0.01s)
+10 features: 10 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 6.53s

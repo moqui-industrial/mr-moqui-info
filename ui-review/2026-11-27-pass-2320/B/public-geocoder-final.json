@@ -1,0 +1,94 @@
+{
+  "region": "100002",
+  "regionResult": [
+    "100004",
+    "OviActive",
+    15336,
+    null
+  ],
+  "test": [
+    {
+      "message": "The test passed",
+      "type": "success"
+    },
+    {
+      "message": "Configuration: The configuration is complete",
+      "type": "info"
+    },
+    {
+      "message": "Search: The local address index of 1 active regions answered a fixed query made from its own data with an address match; nothing was sent",
+      "type": "info"
+    }
+  ],
+  "enable": [
+    {
+      "message": "The connection is enabled",
+      "type": "success"
+    }
+  ],
+  "fossi": [
+    [
+      "geocoder:0",
+      "travel_explore\nVia Dei Fossi 51, Firenze\nOverture addresses (local) · Overture 2026-11-18.0: it/countrywide (CC-BY-4.0) · Address point (Overture): the source does not say whether it is an entrance, a building or parcel centre, or a position on the road"
+    ]
+  ],
+  "maggio": [
+    [
+      "geocoder:0",
+      "travel_explore\nVia Maggio 15, Firenze\nOverture addresses (local) · Overture 2026-11-18.0: it/countrywide (CC-BY-4.0) · Address point (Overture): the source does not say whether it is an entrance, a building or parcel centre, or a position on the road"
+    ],
+    [
+      "geocoder:1",
+      "travel_explore\nVia Maggio 15, Firenze\nOverture addresses (local) · Overture 2026-11-18.0: it/countrywide (CC-BY-4.0) · Address point (Overture): the source does not say whether it is an entrance, a building or parcel centre, or a position on the road"
+    ]
+  ],
+  "direct": {
+    "sources": [
+      "savedViews",
+      "records",
+      "postal",
+      "places",
+      "geocoder"
+    ],
+    "geocoder": {
+      "providerName": "Overture addresses (local)",
+      "attribution": "Overture Maps Foundation; address sources as each result names them",
+      "ambiguous": false,
+      "reasonCode": null,
+      "reason": null
+    },
+    "results": [
+      {
+        "kind": "geocoder",
+        "id": "geocoder:0",
+        "label": "Via Dei Fossi 51, Firenze",
+        "lon": 11.2486878,
+        "lat": 43.7721055,
+        "extent": null,
+        "matchKind": "address",
+        "precisionEnumId": "GPP_ADDRESS_MATCH",
+        "precisionText": "Address point (Overture): the source does not say whether it is an entrance, a building or parcel centre, or a position on the road",
+        "sourceText": "Overture addresses (local) · Overture 2026-11-18.0: it/countrywide (CC-BY-4.0)"
+      }
+    ]
+  },
+  "remove": [
+    {
+      "message": "Removed: its places, footprints and layer are gone; the run history stays.",
+      "type": "success"
+    }
+  ],
+  "disable": [
+    {
+      "message": "The connection is disabled: nothing is sent through it",
+      "type": "success"
+    }
+  ],
+  "history": [
+    [
+      "ADDRESSES",
+      "OviRemoved",
+      15336
+    ]
+  ]
+}

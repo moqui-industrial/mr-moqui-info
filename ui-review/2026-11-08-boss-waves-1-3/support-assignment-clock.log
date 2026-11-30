@@ -1,0 +1,128 @@
+2026-11-08 22:42:56.553  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-6c8024111e2c5a3d/moqui.dump
+2026-11-08 22:43:03.269  WARN   [main] host::test_cmd::fixture  Restored in 6.7s
+SupportAssignment > a queue with no assignment rule assigns nothing (P2's default)  PASSED (0.13s)
+2026-11-08 22:43:05.259  ERROR  [main] core::service::call  Service mantle.request.SupportCaseServices.save#AssignmentRule failed: Error: PERMISSION_DENIED: SUPPORT_POLICY_EDIT is required
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at saveRule (component://mr-mantle/service/mantle/request/Assignment.js:605:51)
+                                                          |     at execute (component://mr-mantle/service/mantle/request/Assignment.js:755:13)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-542-9.generated.js:2:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-542-9.generated.js:4:3)
+                                                          |     at generated line 2: assignmentRuleId = ec.resource.script('component://mr-mantle/service/mantle/request/Assignment.js').execute('save', context).assignmentRuleId;
+                                                          |     in service mantle.request.SupportCaseServices.save#AssignmentRule service=mantle.request.SupportCaseServices.save#AssignmentRule
+2026-11-08 22:43:05.259  ERROR  [main] core::context::message  Error: PERMISSION_DENIED: SUPPORT_POLICY_EDIT is required
+2026-11-08 22:43:05.299  ERROR  [main] core::service::call  Service mantle.request.SupportCaseServices.save#AssignmentRule failed: Error: CONDITION_FIELD_UNKNOWN: AcfSubject is not a field a rule reads
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at checkCondition (component://mr-mantle/service/mantle/request/Assignment.js:567:42)
+                                                          |     at <anonymous> (component://mr-mantle/service/mantle/request/Assignment.js:583:88)
+                                                          |     at map (native)
+                                                          |     at conditionsAfter (component://mr-mantle/service/mantle/request/Assignment.js:583:31)
+                                                          |     at saveRule (component://mr-mantle/service/mantle/request/Assignment.js:642:39)
+                                                          |     at execute (component://mr-mantle/service/mantle/request/Assignment.js:755:13)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-542-9.generated.js:2:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-542-9.generated.js:4:3)
+                                                          |     at generated line 2: assignmentRuleId = ec.resource.script('component://mr-mantle/service/mantle/request/Assignment.js').execute('save', context).assignmentRuleId;
+                                                          |     in service mantle.request.SupportCaseServices.save#AssignmentRule service=mantle.request.SupportCaseServices.save#AssignmentRule
+2026-11-08 22:43:05.299  ERROR  [main] core::context::message  Error: CONDITION_FIELD_UNKNOWN: AcfSubject is not a field a rule reads
+2026-11-08 22:43:05.340  ERROR  [main] core::service::call  Service mantle.request.SupportCaseServices.save#AssignmentRule failed: Error: CONDITION_OPERATOR_INVALID: Tag does not take is at most
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at checkCondition (component://mr-mantle/service/mantle/request/Assignment.js:569:15)
+                                                          |     at <anonymous> (component://mr-mantle/service/mantle/request/Assignment.js:583:88)
+                                                          |     at map (native)
+                                                          |     at conditionsAfter (component://mr-mantle/service/mantle/request/Assignment.js:583:31)
+                                                          |     at saveRule (component://mr-mantle/service/mantle/request/Assignment.js:642:39)
+                                                          |     at execute (component://mr-mantle/service/mantle/request/Assignment.js:755:13)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-542-9.generated.js:2:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-542-9.generated.js:4:3)
+                                                          |     at generated line 2: assignmentRuleId = ec.resource.script('component://mr-mantle/service/mantle/request/Assignment.js').execute('save', context).assignmentRuleId;
+                                                          |     in service mantle.request.SupportCaseServices.save#AssignmentRule service=mantle.request.SupportCaseServices.save#AssignmentRule
+2026-11-08 22:43:05.340  ERROR  [main] core::context::message  Error: CONDITION_OPERATOR_INVALID: Tag does not take is at most
+2026-11-08 22:43:05.377  ERROR  [main] core::service::call  Service mantle.request.SupportCaseServices.save#AssignmentRule failed: Error: CONDITION_VALUE_INVALID: RtgVip is not a Case type
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at invalid (component://mr-mantle/service/mantle/request/Assignment.js:570:33)
+                                                          |     at checkCondition (component://mr-mantle/service/mantle/request/Assignment.js:573:109)
+                                                          |     at <anonymous> (component://mr-mantle/service/mantle/request/Assignment.js:583:88)
+                                                          |     at map (native)
+                                                          |     at conditionsAfter (component://mr-mantle/service/mantle/request/Assignment.js:583:31)
+                                                          |     at saveRule (component://mr-mantle/service/mantle/request/Assignment.js:642:39)
+                                                          |     at execute (component://mr-mantle/service/mantle/request/Assignment.js:755:13)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-542-9.generated.js:2:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-542-9.generated.js:4:3)
+                                                          |     at generated line 2: assignmentRuleId = ec.resource.script('component://mr-mantle/service/mantle/request/Assignment.js').execute('save', context).assignmentRuleId;
+                                                          |     in service mantle.request.SupportCaseServices.save#AssignmentRule service=mantle.request.SupportCaseServices.save#AssignmentRule
+2026-11-08 22:43:05.377  ERROR  [main] core::context::message  Error: CONDITION_VALUE_INVALID: RtgVip is not a Case type
+2026-11-08 22:43:05.416  ERROR  [main] core::service::call  Service mantle.request.SupportCaseServices.save#AssignmentRule failed: Error: CONDITION_VALUE_INVALID: 12 is not a Priority
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at invalid (component://mr-mantle/service/mantle/request/Assignment.js:570:33)
+                                                          |     at checkCondition (component://mr-mantle/service/mantle/request/Assignment.js:575:44)
+                                                          |     at <anonymous> (component://mr-mantle/service/mantle/request/Assignment.js:583:88)
+                                                          |     at map (native)
+                                                          |     at conditionsAfter (component://mr-mantle/service/mantle/request/Assignment.js:583:31)
+                                                          |     at saveRule (component://mr-mantle/service/mantle/request/Assignment.js:642:39)
+                                                          |     at execute (component://mr-mantle/service/mantle/request/Assignment.js:755:13)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-542-9.generated.js:2:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-542-9.generated.js:4:3)
+                                                          |     at generated line 2: assignmentRuleId = ec.resource.script('component://mr-mantle/service/mantle/request/Assignment.js').execute('save', context).assignmentRuleId;
+                                                          |     in service mantle.request.SupportCaseServices.save#AssignmentRule service=mantle.request.SupportCaseServices.save#AssignmentRule
+2026-11-08 22:43:05.416  ERROR  [main] core::context::message  Error: CONDITION_VALUE_INVALID: 12 is not a Priority
+2026-11-08 22:43:05.454  ERROR  [main] core::service::call  Service mantle.request.SupportCaseServices.save#AssignmentRule failed: Error: QUEUE_UNAVAILABLE: Choose a service queue of Assignment Spec Org
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at saveRule (component://mr-mantle/service/mantle/request/Assignment.js:622:15)
+                                                          |     at execute (component://mr-mantle/service/mantle/request/Assignment.js:755:13)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-542-9.generated.js:2:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-542-9.generated.js:4:3)
+                                                          |     at generated line 2: assignmentRuleId = ec.resource.script('component://mr-mantle/service/mantle/request/Assignment.js').execute('save', context).assignmentRuleId;
+                                                          |     in service mantle.request.SupportCaseServices.save#AssignmentRule service=mantle.request.SupportCaseServices.save#AssignmentRule
+2026-11-08 22:43:05.454  ERROR  [main] core::context::message  Error: QUEUE_UNAVAILABLE: Choose a service queue of Assignment Spec Org
+2026-11-08 22:43:05.491  ERROR  [main] core::service::call  Service mantle.request.SupportCaseServices.save#AssignmentRule failed: Error: RECORD_UNAVAILABLE: Organization SAS_ORG is not available
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at requireOrganization (component://mr-mantle/service/mantle/request/SupportCases.js:347:15)
+                                                          |     at saveRule (component://mr-mantle/service/mantle/request/Assignment.js:608:60)
+                                                          |     at execute (component://mr-mantle/service/mantle/request/Assignment.js:755:13)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-542-9.generated.js:2:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-542-9.generated.js:4:3)
+                                                          |     at generated line 2: assignmentRuleId = ec.resource.script('component://mr-mantle/service/mantle/request/Assignment.js').execute('save', context).assignmentRuleId;
+                                                          |     in service mantle.request.SupportCaseServices.save#AssignmentRule service=mantle.request.SupportCaseServices.save#AssignmentRule
+2026-11-08 22:43:05.491  ERROR  [main] core::context::message  Error: RECORD_UNAVAILABLE: Organization SAS_ORG is not available
+2026-11-08 22:43:05.530  ERROR  [main] core::service::call  Service mantle.request.SupportCaseServices.save#AssignmentRule failed: Error: MEMBER_UNAVAILABLE: Assign AGENT3 is not a member of the rule's team
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at saveRule (component://mr-mantle/service/mantle/request/Assignment.js:634:19)
+                                                          |     at execute (component://mr-mantle/service/mantle/request/Assignment.js:755:13)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-542-9.generated.js:2:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-542-9.generated.js:4:3)
+                                                          |     at generated line 2: assignmentRuleId = ec.resource.script('component://mr-mantle/service/mantle/request/Assignment.js').execute('save', context).assignmentRuleId;
+                                                          |     in service mantle.request.SupportCaseServices.save#AssignmentRule service=mantle.request.SupportCaseServices.save#AssignmentRule
+2026-11-08 22:43:05.530  ERROR  [main] core::context::message  Error: MEMBER_UNAVAILABLE: Assign AGENT3 is not a member of the rule's team
+SupportAssignment > the rule saves: typed conditions and their refusals; a draft changes in place, a published rule is replaced  PASSED (0.51s)
+SupportAssignment > round robin skips the agent outside their hours and alternates in hours; no eligible agent tells the manager  PASSED (0.47s)
+SupportAssignment > a condition sends a case to the rule it matches; a rule's fallback takes a case no agent can  PASSED (0.26s)
+2026-11-08 22:43:06.597  WARN   [moqui-worker-22] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=SAS_ADMIN
+2026-11-08 22:43:06.597  WARN   [moqui-worker-21] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=SAS_ADMIN
+2026-11-08 22:43:06.597  WARN   [moqui-worker-7] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=SAS_ADMIN
+SupportAssignment > two intakes at once take two slots: the rule's cursor is locked with the assignment  PASSED (0.16s)
+SupportAssignment > a move into another queue reassigns the case by that queue's rule and keeps its clocks  PASSED (0.32s)
+2026-11-08 22:43:06.959  ERROR  [main] core::service::call  Service mantle.request.SupportCaseServices.save#ServiceTeamMember failed: Error: SUBSTITUTE_UNAVAILABLE: Assign AGENT3 is not another member of the team
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at saveParticipation (component://mr-mantle/service/mantle/request/Assignment.js:704:15)
+                                                          |     at saveMember (component://mr-mantle/service/mantle/request/SupportCases.js:941:66)
+                                                          |     at execute (component://mr-mantle/service/mantle/request/SupportCases.js:1087:13)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-431-9.generated.js:3:24)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-431-9.generated.js:7:3)
+                                                          |     at generated line 3: out = cases.execute('saveMember', context);
+                                                          |     in service mantle.request.SupportCaseServices.save#ServiceTeamMember service=mantle.request.SupportCaseServices.save#ServiceTeamMember
+2026-11-08 22:43:06.959  ERROR  [main] core::context::message  Error: SUBSTITUTE_UNAVAILABLE: Assign AGENT3 is not another member of the team
+2026-11-08 22:43:06.999  ERROR  [main] core::service::call  Service mantle.request.SupportCaseServices.save#ServiceTeamMember failed: Error: CALENDAR_UNAVAILABLE: Calendar 100052 is not the organization's, the team's or the member's
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at saveParticipation (component://mr-mantle/service/mantle/request/Assignment.js:709:19)
+                                                          |     at saveMember (component://mr-mantle/service/mantle/request/SupportCases.js:941:66)
+                                                          |     at execute (component://mr-mantle/service/mantle/request/SupportCases.js:1087:13)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-431-9.generated.js:3:24)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/request/SupportCaseServices.xml#actions-431-9.generated.js:7:3)
+                                                          |     at generated line 3: out = cases.execute('saveMember', context);
+                                                          |     in service mantle.request.SupportCaseServices.save#ServiceTeamMember service=mantle.request.SupportCaseServices.save#ServiceTeamMember
+2026-11-08 22:43:06.999  ERROR  [main] core::context::message  Error: CALENDAR_UNAVAILABLE: Calendar 100052 is not the organization's, the team's or the member's
+SupportAssignment > participation refusals; hours that start later are out of hours; the team's user group follows its members  PASSED (0.35s)
+
+7 features: 7 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 11.40s
+
+Feature time by component (serial):
+  mr-mantle: 2.2s of 393s

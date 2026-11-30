@@ -1,0 +1,447 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 06:02:18.905  WARN   [main] host::test_cmd::fixture  Restoring the test database from <tmp>/products-ui-review-5shvyfpx/save/test-d9dfb398877ea778/moqui.dump
+2026-11-10 06:02:25.461  WARN   [main] host::test_cmd::fixture  Restored in 6.6s
+2026-11-10 06:02:27.321  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.transition#ProductStatus failed: Error: Cannot activate product: Required field is empty: amountUomId
+                                                          |     at transition (component://mr-boss/service/ironstone/products/Catalog.js:103:49)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-221-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-221-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('transition', context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.transition#ProductStatus service=ironstone.products.CatalogServices.transition#ProductStatus
+2026-11-10 06:02:27.321  ERROR  [main] core::context::message  Error: Cannot activate product: Required field is empty: amountUomId
+ProductsCatalog > an editor creates a draft, fills activation requirements, and transitions with an audited lifecycle  PASSED (1.47s)
+2026-11-10 06:02:27.653  ERROR  [main] core::service::call  Service mantle.product.ProductServices.store#ProductIdentifier failed: Error: Identifier is already assigned to a product
+                                                          |     at store (component://mr-mantle/service/mantle/product/Identifiers.js:210:40)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/Identifiers.js:260:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-68-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-68-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                          |     at call (component://mr-mantle/service/mantle/product/CatalogPolicy.js:7:40)
+                                                          |     at call (component://mr-mantle/service/mantle/product/CatalogRecords.js:10:42)
+                                                          |     at storeRow (component://mr-mantle/service/mantle/product/CatalogRecords.js:196:9)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/CatalogRecords.js:429:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:3:115)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Catalog.js:14:22)
+                                                          |     at storeRow (component://mr-boss/service/ironstone/products/Catalog.js:143:9)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Identifiers.js').execute('store', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ProductServices.store#ProductIdentifier service=mantle.product.ProductServices.store#ProductIdentifier
+2026-11-10 06:02:27.653  ERROR  [main] core::context::message  Error: Identifier is already assigned to a product
+2026-11-10 06:02:27.653  ERROR  [main] core::service::call  Service mantle.product.CatalogRecordServices.store#CatalogRow failed: Error: Error: Identifier is already assigned to a product
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:7:47)
+                                                          |     at call (component://mr-mantle/service/mantle/product/CatalogPolicy.js:7:40)
+                                                          |     at call (component://mr-mantle/service/mantle/product/CatalogRecords.js:10:42)
+                                                          |     at storeRow (component://mr-mantle/service/mantle/product/CatalogRecords.js:196:9)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/CatalogRecords.js:429:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:3:115)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Catalog.js:14:22)
+                                                          |     at storeRow (component://mr-boss/service/ironstone/products/Catalog.js:143:9)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogRecords.js').execute('storeRow',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.CatalogRecordServices.store#CatalogRow service=mantle.product.CatalogRecordServices.store#CatalogRow
+2026-11-10 06:02:27.654  ERROR  [main] core::context::message  Error: Error: Identifier is already assigned to a product
+2026-11-10 06:02:27.654  WARN   [main] moqui_entity::transaction::manager  Error: Identifier is already assigned to a product
+                                                                         |     at store (component://mr-mantle/service/mantle/product/Identifiers.js:210:40)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/Identifiers.js:260:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-68-9.generated.js:3:112)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-68-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                                         |     at call (component://mr-mantle/service/mantle/product/CatalogPolicy.js:7:40)
+                                                                         |     at call (component://mr-mantle/service/mantle/product/CatalogRecords.js:10:42)
+                                                                         |     at storeRow (component://mr-mantle/service/mantle/product/CatalogRecords.js:196:9)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/CatalogRecords.js:429:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:3:115)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at call (component://mr-boss/service/ironstone/products/Catalog.js:14:22)
+                                                                         |     at storeRow (component://mr-boss/service/ironstone/products/Catalog.js:143:9)
+                                                                         |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                                         |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:3:110)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:6:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Identifiers.js').execute('store', context))
+                                                                         |     after // begin inline script
+                                                                         |     in service mantle.product.ProductServices.store#ProductIdentifier callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+ProductsCatalog > identifier uniqueness and customer item codes use guarded stores and authorized search  PASSED (0.24s)
+2026-11-10 06:02:27.950  ERROR  [main] core::service::call  Service mantle.product.ProductServices.store#KitComponent failed: Error: Kit component quantity must be positive
+                                                          |     at kit (component://mr-mantle/service/mantle/product/ProductPolicy.js:75:63)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/ProductPolicy.js:106:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-84-9.generated.js:3:114)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-84-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                          |     at call (component://mr-mantle/service/mantle/product/CatalogPolicy.js:7:40)
+                                                          |     at call (component://mr-mantle/service/mantle/product/CatalogRecords.js:10:42)
+                                                          |     at storeRow (component://mr-mantle/service/mantle/product/CatalogRecords.js:205:9)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/CatalogRecords.js:429:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:3:115)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Catalog.js:14:22)
+                                                          |     at storeRow (component://mr-boss/service/ironstone/products/Catalog.js:143:9)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/ProductPolicy.js').execute('kit', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ProductServices.store#KitComponent service=mantle.product.ProductServices.store#KitComponent
+2026-11-10 06:02:27.950  ERROR  [main] core::context::message  Error: Kit component quantity must be positive
+2026-11-10 06:02:27.950  ERROR  [main] core::service::call  Service mantle.product.CatalogRecordServices.store#CatalogRow failed: Error: Error: Kit component quantity must be positive
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:7:47)
+                                                          |     at call (component://mr-mantle/service/mantle/product/CatalogPolicy.js:7:40)
+                                                          |     at call (component://mr-mantle/service/mantle/product/CatalogRecords.js:10:42)
+                                                          |     at storeRow (component://mr-mantle/service/mantle/product/CatalogRecords.js:205:9)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/CatalogRecords.js:429:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:3:115)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Catalog.js:14:22)
+                                                          |     at storeRow (component://mr-boss/service/ironstone/products/Catalog.js:143:9)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogRecords.js').execute('storeRow',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.CatalogRecordServices.store#CatalogRow service=mantle.product.CatalogRecordServices.store#CatalogRow
+2026-11-10 06:02:27.950  ERROR  [main] core::context::message  Error: Error: Kit component quantity must be positive
+2026-11-10 06:02:27.951  WARN   [main] moqui_entity::transaction::manager  Error: Kit component quantity must be positive
+                                                                         |     at kit (component://mr-mantle/service/mantle/product/ProductPolicy.js:75:63)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/ProductPolicy.js:106:9)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-84-9.generated.js:3:114)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-84-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                                         |     at call (component://mr-mantle/service/mantle/product/CatalogPolicy.js:7:40)
+                                                                         |     at call (component://mr-mantle/service/mantle/product/CatalogRecords.js:10:42)
+                                                                         |     at storeRow (component://mr-mantle/service/mantle/product/CatalogRecords.js:205:9)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/CatalogRecords.js:429:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:3:115)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at call (component://mr-boss/service/ironstone/products/Catalog.js:14:22)
+                                                                         |     at storeRow (component://mr-boss/service/ironstone/products/Catalog.js:143:9)
+                                                                         |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                                         |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:3:110)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:6:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/ProductPolicy.js').execute('kit', context))
+                                                                         |     after // begin inline script
+                                                                         |     in service mantle.product.ProductServices.store#KitComponent callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 06:02:28.013  ERROR  [main] core::service::call  Service mantle.product.ProductServices.store#KitComponent failed: Error: Kit component cycle: PRD_P2_KITA → PRD_P2_KITB
+                                                          |     at walk (component://mr-mantle/service/mantle/product/ProductPolicy.js:81:48)
+                                                          |     at walk (component://mr-mantle/service/mantle/product/ProductPolicy.js:88:28)
+                                                          |     at kit (component://mr-mantle/service/mantle/product/ProductPolicy.js:91:9)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/ProductPolicy.js:106:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-84-9.generated.js:3:114)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-84-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                          |     at call (component://mr-mantle/service/mantle/product/CatalogPolicy.js:7:40)
+                                                          |     at call (component://mr-mantle/service/mantle/product/CatalogRecords.js:10:42)
+                                                          |     at storeRow (component://mr-mantle/service/mantle/product/CatalogRecords.js:205:9)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/CatalogRecords.js:429:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:3:115)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Catalog.js:14:22)
+                                                          |     at storeRow (component://mr-boss/service/ironstone/products/Catalog.js:143:9)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/ProductPolicy.js').execute('kit', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ProductServices.store#KitComponent service=mantle.product.ProductServices.store#KitComponent
+2026-11-10 06:02:28.013  ERROR  [main] core::context::message  Error: Kit component cycle: PRD_P2_KITA → PRD_P2_KITB
+2026-11-10 06:02:28.013  ERROR  [main] core::service::call  Service mantle.product.CatalogRecordServices.store#CatalogRow failed: Error: Error: Kit component cycle: PRD_P2_KITA → PRD_P2_KITB
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:7:47)
+                                                          |     at call (component://mr-mantle/service/mantle/product/CatalogPolicy.js:7:40)
+                                                          |     at call (component://mr-mantle/service/mantle/product/CatalogRecords.js:10:42)
+                                                          |     at storeRow (component://mr-mantle/service/mantle/product/CatalogRecords.js:205:9)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/CatalogRecords.js:429:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:3:115)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Catalog.js:14:22)
+                                                          |     at storeRow (component://mr-boss/service/ironstone/products/Catalog.js:143:9)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogRecords.js').execute('storeRow',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.CatalogRecordServices.store#CatalogRow service=mantle.product.CatalogRecordServices.store#CatalogRow
+2026-11-10 06:02:28.014  ERROR  [main] core::context::message  Error: Error: Kit component cycle: PRD_P2_KITA → PRD_P2_KITB
+2026-11-10 06:02:28.014  WARN   [main] moqui_entity::transaction::manager  Error: Kit component cycle: PRD_P2_KITA → PRD_P2_KITB
+                                                                         |     at walk (component://mr-mantle/service/mantle/product/ProductPolicy.js:81:48)
+                                                                         |     at walk (component://mr-mantle/service/mantle/product/ProductPolicy.js:88:28)
+                                                                         |     at kit (component://mr-mantle/service/mantle/product/ProductPolicy.js:91:9)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/ProductPolicy.js:106:9)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-84-9.generated.js:3:114)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-84-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                                         |     at call (component://mr-mantle/service/mantle/product/CatalogPolicy.js:7:40)
+                                                                         |     at call (component://mr-mantle/service/mantle/product/CatalogRecords.js:10:42)
+                                                                         |     at storeRow (component://mr-mantle/service/mantle/product/CatalogRecords.js:205:9)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/CatalogRecords.js:429:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:3:115)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at call (component://mr-boss/service/ironstone/products/Catalog.js:14:22)
+                                                                         |     at storeRow (component://mr-boss/service/ironstone/products/Catalog.js:143:9)
+                                                                         |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                                         |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:3:110)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:6:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/ProductPolicy.js').execute('kit', context))
+                                                                         |     after // begin inline script
+                                                                         |     in service mantle.product.ProductServices.store#KitComponent callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+ProductsCatalog > kit writes reject cycles and invalid quantities and retain all three components  PASSED (0.63s)
+2026-11-10 06:02:28.429  ERROR  [main] core::script::host::logger  Bulk catalog product BOSS_PRD_OTHER: Error: Catalog record BOSS_PRD_OTHER is not available for this action
+ProductsCatalog > bulk category applies a fixed ID selection independently and reports a foreign owner by ID  PASSED (0.08s)
+2026-11-10 06:02:28.537  ERROR  [main] core::script::host::logger  Bulk catalog product BOSS_PRD_OTHER: Error: Catalog record BOSS_PRD_OTHER is not available for this action
+ProductsCatalog > a bulk change from the list reports its outcome as messages that survive the redirect  PASSED (1.11s)
+ProductsCatalog > product choices search the whole authorized catalog and keep the selected product's label  PASSED (0.18s)
+2026-11-10 06:02:30.038  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.delete#UnusedDraft failed: Error: Only unused drafts may be deleted
+                                                          |     at deleteProduct (component://mr-boss/service/ironstone/products/Catalog.js:282:61)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-320-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-320-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('deleteProduct', context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.delete#UnusedDraft service=ironstone.products.CatalogServices.delete#UnusedDraft
+2026-11-10 06:02:30.038  ERROR  [main] core::context::message  Error: Only unused drafts may be deleted
+ProductsCatalog > clone copies modern dimensions without external identifiers or status and deletion preserves used masters  PASSED (0.33s)
+2026-11-10 06:02:30.146  ERROR  [main] core::service::call  Service mantle.product.ProductServices.store#CatalogSettings failed: Error: Catalog admin authority is required
+                                                          |     at scope (component://mr-mantle/service/mantle/product/CatalogPolicy.js:19:52)
+                                                          |     at organization (component://mr-mantle/service/mantle/product/CatalogSettings.js:77:31)
+                                                          |     at storeCatalogSettings (component://mr-mantle/service/mantle/product/CatalogSettings.js:149:45)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/CatalogSettings.js:256:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-155-9.generated.js:3:116)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-155-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogSettings.js').execute('storeCatalogSettings', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ProductServices.store#CatalogSettings service=mantle.product.ProductServices.store#CatalogSettings
+2026-11-10 06:02:30.146  ERROR  [main] core::context::message  Error: Catalog admin authority is required
+2026-11-10 06:02:30.222  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.store#Product failed: Error: Catalog editor authority is required
+                                                          |     at storeProduct (component://mr-boss/service/ironstone/products/Catalog.js:66:81)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-206-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-206-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('storeProduct', context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.store#Product service=ironstone.products.CatalogServices.store#Product
+2026-11-10 06:02:30.222  ERROR  [main] core::context::message  Error: Catalog editor authority is required
+ProductsCatalog > catalog settings use dated optimistic tokens and require the administrator grant  PASSED (0.18s)
+ProductsCatalog > successful dated policy saves return to current settings so the next save has a fresh token  PASSED (0.21s)
+ProductsCatalog > clone preserves scoped IDs and independently copied document bytes, meters and maintenance references  PASSED (0.42s)
+2026-11-10 06:02:30.948  ERROR  [main] core::service::call  Service mantle.product.CatalogRecordServices.store#CatalogRow failed: Error: Row is not on this product
+                                                          |     at storeRow (component://mr-mantle/service/mantle/product/CatalogRecords.js:219:67)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/CatalogRecords.js:429:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:3:115)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Catalog.js:14:22)
+                                                          |     at storeRow (component://mr-boss/service/ironstone/products/Catalog.js:143:9)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogRecords.js').execute('storeRow',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.CatalogRecordServices.store#CatalogRow service=mantle.product.CatalogRecordServices.store#CatalogRow
+2026-11-10 06:02:30.948  ERROR  [main] core::context::message  Error: Row is not on this product
+2026-11-10 06:02:30.948  WARN   [main] moqui_entity::transaction::manager  Error: Row is not on this product
+                                                                         |     at storeRow (component://mr-mantle/service/mantle/product/CatalogRecords.js:219:67)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/CatalogRecords.js:429:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:3:115)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at call (component://mr-boss/service/ironstone/products/Catalog.js:14:22)
+                                                                         |     at storeRow (component://mr-boss/service/ironstone/products/Catalog.js:143:9)
+                                                                         |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                                         |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:3:110)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:6:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogRecords.js').execute('storeRow',context))
+                                                                         |     after // begin inline script
+                                                                         |     in service mantle.product.CatalogRecordServices.store#CatalogRow callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 06:02:30.981  ERROR  [main] core::service::call  Service mantle.product.CatalogRecordServices.store#CatalogRow failed: Error: Distinguishing feature identity is fixed on a used or active variant
+                                                          |     at prepareRow (component://mr-mantle/service/mantle/product/CatalogRecords.js:335:28)
+                                                          |     at storeRow (component://mr-mantle/service/mantle/product/CatalogRecords.js:175:36)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/CatalogRecords.js:429:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:3:115)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Catalog.js:14:22)
+                                                          |     at storeRow (component://mr-boss/service/ironstone/products/Catalog.js:143:9)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogRecords.js').execute('storeRow',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.CatalogRecordServices.store#CatalogRow service=mantle.product.CatalogRecordServices.store#CatalogRow
+2026-11-10 06:02:30.981  ERROR  [main] core::context::message  Error: Distinguishing feature identity is fixed on a used or active variant
+2026-11-10 06:02:30.981  WARN   [main] moqui_entity::transaction::manager  Error: Distinguishing feature identity is fixed on a used or active variant
+                                                                         |     at prepareRow (component://mr-mantle/service/mantle/product/CatalogRecords.js:335:28)
+                                                                         |     at storeRow (component://mr-mantle/service/mantle/product/CatalogRecords.js:175:36)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/CatalogRecords.js:429:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:3:115)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogRecordServices.xml#actions-53-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at call (component://mr-boss/service/ironstone/products/Catalog.js:14:22)
+                                                                         |     at storeRow (component://mr-boss/service/ironstone/products/Catalog.js:143:9)
+                                                                         |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                                         |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:3:110)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-282-9.generated.js:6:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogRecords.js').execute('storeRow',context))
+                                                                         |     after // begin inline script
+                                                                         |     in service mantle.product.CatalogRecordServices.store#CatalogRow callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+ProductsCatalog > active distinguishing identity, forged child IDs and supplier-only item codes stay protected  PASSED (0.33s)
+2026-11-10 06:02:31.266  ERROR  [main] core::service::call  Service mantle.product.ContentServices.store#CatalogContent failed: Error: Copy external content through an authorized drive
+                                                          |     at store (component://mr-mantle/service/mantle/product/Content.js:344:24)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/Content.js:587:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-224-9.generated.js:3:108)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-224-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Documents.js:6:44)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Documents.js:153:29)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Documents.js:159:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-465-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-465-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Content.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ContentServices.store#CatalogContent service=mantle.product.ContentServices.store#CatalogContent
+2026-11-10 06:02:31.266  ERROR  [main] core::context::message  Error: Copy external content through an authorized drive
+2026-11-10 06:02:31.267  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.store#ProductContent failed: Error: Error: Copy external content through an authorized drive
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:7:47)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Documents.js:6:44)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Documents.js:153:29)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Documents.js:159:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-465-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-465-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Documents.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.store#ProductContent service=ironstone.products.CatalogServices.store#ProductContent
+2026-11-10 06:02:31.267  ERROR  [main] core::context::message  Error: Error: Copy external content through an authorized drive
+2026-11-10 06:02:31.282  ERROR  [main] core::context::message  File not found
+2026-11-10 06:02:31.282  ERROR  [main] core::service::call  Service mantle.product.ContentServices.store#CatalogContent failed: Error: File not found
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:7:47)
+                                                          |     at call (component://mr-mantle/service/mantle/product/Content.js:7:40)
+                                                          |     at store (component://mr-mantle/service/mantle/product/Content.js:351:28)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/Content.js:587:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-224-9.generated.js:3:108)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-224-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Documents.js:6:44)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Documents.js:153:29)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Documents.js:159:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-465-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-465-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Content.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ContentServices.store#CatalogContent service=mantle.product.ContentServices.store#CatalogContent
+2026-11-10 06:02:31.282  ERROR  [main] core::context::message  Error: File not found
+2026-11-10 06:02:31.282  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.store#ProductContent failed: Error: File not found
+                                                          | Error: File not found
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:7:47)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Documents.js:6:44)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Documents.js:153:29)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Documents.js:159:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-465-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-465-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Documents.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.store#ProductContent service=ironstone.products.CatalogServices.store#ProductContent
+2026-11-10 06:02:31.282  ERROR  [main] core::context::message  Error: File not found
+                                                             | Error: File not found
+ProductsCatalog > typed content copies an authorized drive file and refuses server paths and inaccessible drives  PASSED (0.11s)
+2026-11-10 06:02:31.372  ERROR  [main] core::service::call  Service mantle.product.ProductServices.store#CatalogSettings failed: Error: A policy already starts at this time; choose a later effective date
+                                                          |     at startRow (component://mr-mantle/service/mantle/product/CatalogSettings.js:90:24)
+                                                          |     at storeCatalogSettings (component://mr-mantle/service/mantle/product/CatalogSettings.js:180:30)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/CatalogSettings.js:256:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-155-9.generated.js:3:116)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-155-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogSettings.js').execute('storeCatalogSettings', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ProductServices.store#CatalogSettings service=mantle.product.ProductServices.store#CatalogSettings
+2026-11-10 06:02:31.372  ERROR  [main] core::context::message  Error: A policy already starts at this time; choose a later effective date
+ProductsCatalog > catalog policy scheduling preserves as-of reads and audits while rejecting stale or duplicate starts  PASSED (0.09s)
+2026-11-10 06:02:31.854  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.find#Products failed: Error: Narrow product export to at most 200 matching products
+                                                          |     at findProducts (component://mr-boss/service/ironstone/products/Catalog.js:653:28)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:15:122)
+                                                          |     at <eval> (eval_script:45:3)
+                                                          |     at renderSubscreen (native)
+                                                          |     at <anonymous> (eval_script:10:20)
+                                                          |     at renderSubscreen (native)
+                                                          |     at <anonymous> (eval_script:11:20)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('findProducts', context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.find#Products service=ironstone.products.CatalogServices.find#Products
+2026-11-10 06:02:31.854  ERROR  [main] core::context::message  Error: Narrow product export to at most 200 matching products
+2026-11-10 06:02:31.859  WARN   [main] core::screen::screen_test  Error messages from Products/List: Error: Narrow product export to at most 200 matching products
+2026-11-10 06:02:32.010  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.find#Products failed: Error: Narrow product export to at most 200 matching products
+                                                          |     at findProducts (component://mr-boss/service/ironstone/products/Catalog.js:653:28)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:15:122)
+                                                          |     at <eval> (eval_script:45:3)
+                                                          |     at renderSubscreen (native)
+                                                          |     at <anonymous> (eval_script:3:20)
+                                                          |     at renderSubscreen (native)
+                                                          |     at <anonymous> (eval_script:4:20)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('findProducts', context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.find#Products service=ironstone.products.CatalogServices.find#Products
+2026-11-10 06:02:32.011  ERROR  [main] core::context::message  Error: Narrow product export to at most 200 matching products
+2026-11-10 06:02:32.015  WARN   [main] core::screen::screen_test  Error messages from Products/List: Error: Narrow product export to at most 200 matching products
+2026-11-10 06:02:32.047  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.find#Products failed: Error: Narrow product export to at most 200 matching products
+                                                          |     at findProducts (component://mr-boss/service/ironstone/products/Catalog.js:653:28)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('findProducts', context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.find#Products service=ironstone.products.CatalogServices.find#Products
+2026-11-10 06:02:32.047  ERROR  [main] core::context::message  Error: Narrow product export to at most 200 matching products
+ProductsCatalog > catalog exports include the filtered find across pages and refuse more than 200 matches  PASSED (0.99s)
+
+14 features: 14 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 14.12s
+
+Feature time by component (serial):
+  mr-boss: 6.4s of 264s

@@ -1,0 +1,75 @@
+Browser tab: 1, Title: "Repository - Files (review-code-tui)", URL: "http://projects-manager.localhost:8090/qapps/Projects/Code/RepositoryDetail?repositoryId=review-code-tui".
+The following is a diff from the previous accessibility tree with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 109-175
+~				22 text 14
+~						106 tab (selectable, settable, boolean) Alerts, Value: 0
+Alerts
+14
++				109 container m-tray-today
++					110 text Today
++					111 text Monday, Nov 9
++					112 button 2 approvals waiting
++					113 text Overdue
++					114 text 1
++					115 content list
++						116 container
++							117 link Description: Send the signed service agreement to Bob Acme, Value: projects-manager.localhost:8090/qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TODAY_OVERDUE
++							118 text Overdue since Sat ·
++							119 link Description: Bob Acme, Value: projects-manager.localhost:8090/qapps/Commons/Contacts/ContactDetail?partyId=ORG_ACME_BA
++							120 button Complete Send the signed service agreement to Bob Acme
++							121 button Snooze Send the signed service agreement to Bob Acme to tomorrow 9:00
++							122 button Reschedule Send the signed service agreement to Bob Acme
++					123 text Due today
++					124 text 2
++					125 content list
++						126 container
++							127 link Description: Call Bob Acme about who may see the shared calendar, Value: projects-manager.localhost:8090/qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TODAY_CALL
++							128 text Due 11:00 AM ·
++							129 link Description: Request BOSS_DEMO_REQUEST · Set up the shared team calendar, Value: projects-manager.localhost:8090/qapps/Commons/Requests/RequestDetail?requestId=BOSS_DEMO_REQUEST
++							130 button Complete Call Bob Acme about who may see the shared calendar
++							131 button Snooze Call Bob Acme about who may see the shared calendar to tomorrow 9:00
++							132 button Reschedule Call Bob Acme about who may see the shared calendar
++						133 container
++							134 link Description: Compare the calendar options for the team, Value: projects-manager.localhost:8090/qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TODAY_DUE
++							135 text Due 5:00 PM · with Joe Developer
++							136 button Complete Compare the calendar options for the team
++							137 button Snooze Compare the calendar options for the team to tomorrow 9:00
++							138 button Reschedule Compare the calendar options for the team
++					139 container
++						140 container
++							141 text Add a task for today
++							142 text field (settable) Description: Add a task for today, ID: TodayQuickAdd_1_workEffortName_1
++						143 button Add, ID: TodayQuickAdd_1_addButton_1
++							144 text Add
++					145 text Requests
++					146 text 1
++					147 content list
++						148 container
++							149 link Description: Set up the shared team calendar, Value: projects-manager.localhost:8090/qapps/Commons/Requests/RequestDetail?requestId=BOSS_DEMO_REQUEST
++							150 text Response due 4:00 PM
++					151 text Accounting
++					152 text 1
++					153 content list
++						154 link Description: Order BOSS_ACCT_SO_HELD of Summit Retail is held for credit, Value: projects-manager.localhost:8090/qapps/Accounting/Records/OrderDetail?orderId=BOSS_ACCT_SO_HELD&organizationPartyId=BOSS_ACCT_ORG
++					155 text Projects
++					156 text 3
++					157 content list
++						158 container
++							159 link Description: SUPP-1 Answer the support queue, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=SUPP-1
++							160 text Running since 12:34 PM ·
++							161 link Description: IronStone support desk, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=SUPP-1
++							162 button Stop the timer for SUPP-1 Answer the support queue
++						163 container
++							164 link Description: !1 Expand and collapse rows (IRON-3), Value: projects-manager.localhost:8090/qapps/Projects/Code/MergeRequestDetail?mergeRequestId=100000
++							165 text ·
++							166 link Description: iron · Joe Developer, Value: projects-manager.localhost:8090/qapps/Projects/Code/MergeRequestDetail?mergeRequestId=100000
++						167 container
++							168 link Description: The sign-in page is slow on phones, Value: projects-manager.localhost:8090/qapps/Projects/Requests/RequestDetail?requestId=BOSS_DEMO_PREQ_ACME2
++							169 text ·
++							170 link Description: Acme customer portal, Value: projects-manager.localhost:8090/qapps/Projects/Projects/ProjectDetail?workEffortId=ACME
++					171 button Add activity on this record
++						172 text Add activity on this record
++					173 link Description: Open in Commons, Value: projects-manager.localhost:8090/qapps/Commons/Home
++	174 container Today, ID: f_5b69e0c5-6797-4116-91a2-bd42636e988f
++		175 text Today
+The focused UI element is 35 container

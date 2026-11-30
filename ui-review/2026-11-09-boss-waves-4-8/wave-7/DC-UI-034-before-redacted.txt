@@ -1,0 +1,294 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Settings":
+      - text: Settings
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Account
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Verified Developer":
+      - generic "Joe Verified Developer":
+        - img "Joe Verified Developer"
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons
+      - generic: hub
+      - generic: Commons
+    - link "Home":
+      - /url: /qapps/Commons/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Contacts":
+      - /url: /qapps/Commons/Contacts/List
+      - generic: contacts
+      - generic: Contacts
+    - link "Calendar":
+      - /url: /qapps/Commons/Calendar
+      - generic: calendar_month
+      - generic: Calendar
+    - link "Tasks":
+      - /url: /qapps/Commons/Tasks/List
+      - generic: task_alt
+      - generic: Tasks
+    - link "Requests":
+      - /url: /qapps/Commons/Requests/List
+      - generic: support
+      - generic: Requests
+    - link "Files":
+      - /url: /qapps/Commons/Files
+      - generic: folder
+      - generic: Files
+    - link "Knowledge":
+      - /url: /qapps/Commons/Knowledge
+      - generic: menu_book
+      - generic: Knowledge
+    - link "Notes":
+      - /url: /qapps/Commons/Notes
+      - generic: sticky_note_2
+      - generic: Notes
+    - link "Notifications":
+      - /url: /qapps/Commons/Notifications
+      - generic: notifications
+      - generic: Notifications
+    - link "Settings":
+      - /url: /qapps/Commons/Settings
+      - generic: settings
+      - generic: Settings
+    - link "Account":
+      - /url: /qapps/Commons/Settings/Account
+      - generic: manage_accounts
+      - generic: Account
+    - link "Preferences":
+      - /url: /qapps/Commons/Settings/Preferences
+      - generic: tune
+      - generic: Preferences
+    - link "Notifications":
+      - /url: /qapps/Commons/Settings/Notifications
+      - generic: notifications
+      - generic: Notifications
+    - link "Contact books":
+      - /url: /qapps/Commons/Settings/ContactBooks
+      - generic: contacts
+      - generic: Contact books
+    - link "Calendars":
+      - /url: /qapps/Commons/Settings/Calendars
+      - generic: calendar_month
+      - generic: Calendars
+    - link "Sync":
+      - /url: /qapps/Commons/Settings/Sync
+      - generic: sync
+      - generic: Sync
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - heading "Account" [level=5]
+  - generic: Photo
+  - button "Collapse Photo" [expanded]:
+  - separator
+  - generic "Joe Verified Developer":
+    - img "Joe Verified Developer"
+    - generic "online"
+  - paragraph: Your photo shows beside your name for the people you work with.
+  - generic: Change photo
+  - button "Change photo"
+  - generic: attach_file
+  - button "Upload":
+    - generic: Upload
+  - generic: PNG, JPEG, GIF or WebP, at most 5 MB.
+  - button "Remove photo":
+    - generic: Remove photo
+  - generic: Who you are
+  - button "Collapse Who you are" [expanded]:
+  - separator
+  - generic: User name
+  - textbox "User name": <redacted>
+  - generic: First name
+  - textbox "First name": Joe Verified
+  - generic: Last name
+  - textbox "Last name": Developer
+  - generic: Email
+  - textbox "Email": <redacted>
+  - generic: Language and region
+  - generic: English (United States)
+  - combobox "Language and region"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Time zone
+  - generic: US/Pacific
+  - combobox "Time zone"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - button "Save":
+    - generic: Save
+  - generic: Contact information
+  - button "Collapse Contact information" [expanded]:
+  - separator
+  - generic: Country code
+  - textbox "Country code"
+  - generic: Area code
+  - textbox "Area code"
+  - generic: Phone
+  - textbox "Phone"
+  - generic: Address
+  - textbox "Address"
+  - generic: Address line 2
+  - textbox "Address line 2"
+  - generic: City
+  - textbox "City"
+  - generic: Postal code
+  - textbox "Postal code"
+  - generic: Country
+  - generic: United States
+  - combobox "Country"
+  - generic: arrow_drop_down
+  - generic: State or province
+  - combobox "State or province"
+  - generic: arrow_drop_down
+  - button "Save":
+    - generic: Save
+  - generic: Password
+  - button "Collapse Password" [expanded]:
+  - separator
+  - generic: Current password
+  - textbox "Current password"
+  - generic: New password
+  - textbox "New password"
+  - generic: New password again
+  - textbox "New password again"
+  - generic: Authentication code
+  - textbox "Authentication code"
+  - button "Change password":
+    - generic: Change password
+  - paragraph: "Changing the password needs an authentication code from: Authenticator App (TOTP)"
+  - generic: Two-factor sign-in
+  - button "Authenticator app":
+    - generic: Authenticator app
+  - button "Email":
+    - generic: Email
+  - button "Single use codes":
+    - generic: Single use codes
+  - button "Collapse Two-factor sign-in" [expanded]:
+  - separator
+  - generic: Type
+  - generic: Sent to
+  - generic: Added
+  - generic: Valid until
+  - generic: Authenticator App (TOTP)
+  - generic: [redacted secret]
+  - generic: 2026-11-08
+  - generic: 2026-11-09
+  - button "Remove":
+    - generic: delete
+  - generic: Git and API access
+  - button "Collapse Git and API access" [expanded]:
+  - separator
+  - paragraph: Your SSH keys and access tokens, and how to clone the repositories, are in IronStone Projects.
+  - link "Git access":
+    - /url: /qapps/Projects/Code/GitAccess
+    - button "Git access":
+      - generic: key
+      - text: Git access
+  - generic: Where you are signed in
+  - button "Collapse Where you are signed in" [expanded]:
+  - separator
+  - generic: Device
+  - generic: From
+  - generic: Since
+  - generic: Ended
+  - generic: Chrome on macOS
+  - generic: 127.0.0.1
+  - generic: 2026-11-08 23:39
+  - generic: This session
+  - generic: Chrome on macOS
+  - generic: 127.0.0.1
+  - generic: 2026-11-08 22:40
+  - button "Sign out":
+    - generic: logout
+    - text: Sign out
+  - generic: Chrome on macOS
+  - generic: 127.0.0.1
+  - generic: 2026-11-08 22:10
+  - button "Sign out":
+    - generic: logout
+    - text: Sign out
+  - generic: Chrome on macOS
+  - generic: 127.0.0.1
+  - generic: 2026-11-08 21:41
+  - button "Sign out":
+    - generic: logout
+    - text: Sign out
+  - generic: Chrome on macOS
+  - generic: 127.0.0.1
+  - generic: 2026-11-08 21:24
+  - button "Sign out":
+    - generic: logout
+    - text: Sign out
+  - generic: Chrome on macOS
+  - generic: 127.0.0.1
+  - generic: 2026-11-08 21:08
+  - button "Sign out":
+    - generic: logout
+    - text: Sign out
+  - generic: Chrome on macOS
+  - generic: 127.0.0.1
+  - generic: 2026-11-08 20:08
+  - button "Sign out":
+    - generic: logout
+    - text: Sign out
+  - generic: Chrome on macOS
+  - generic: 127.0.0.1
+  - generic: 2026-11-08 19:51
+  - button "Sign out":
+    - generic: logout
+    - text: Sign out
+  - generic: Chrome on macOS
+  - generic: 127.0.0.1
+  - generic: 2026-11-08 17:00
+  - generic: Expired
+  - generic: Chrome on macOS
+  - generic: 127.0.0.1
+  - generic: 2026-11-08 16:38
+  - generic: Expired
+  - generic: Apps and devices
+  - button "Collapse Apps and devices" [expanded]:
+  - separator
+  - generic: App or device
+  - generic: Signed in
+  - generic: Last used
+  - generic: Until
+  - paragraph: No apps or devices. The MR Moqui desktop app signs in here with a key of its own.
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

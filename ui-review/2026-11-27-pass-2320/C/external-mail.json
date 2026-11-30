@@ -1,0 +1,94 @@
+{
+  "rejected": "The outgoing server did not take this sign-in: SMTP 127.0.0.1:20157: the connection was refused Nothing answers on that port: check the port and the security. IMAP is usually 993 with SSL, SMTP 465 with SSL or 587 with STARTTLS.(for field Smtp Username",
+  "setup": {
+    "account": "100059"
+  },
+  "account": "100059",
+  "invalid": {
+    "ok": false,
+    "steps": [
+      {
+        "step": "smtp",
+        "label": "Sending mail (SMTP)",
+        "ok": true,
+        "icon": "sym_o_check_circle",
+        "color": "positive",
+        "message": "Connected to 127.0.0.1:20157 and signed in as external",
+        "hint": null
+      },
+      {
+        "step": "storeLogin",
+        "label": "Receiving mail: signing in",
+        "ok": false,
+        "icon": "sym_o_error",
+        "color": "negative",
+        "message": "POP3 127.0.0.1:20156: the connection was refused",
+        "hint": "Nothing answers on that port: check the port and the security. IMAP is usually 993 with SSL, SMTP 465 with SSL or 587 with STARTTLS."
+      }
+    ],
+    "advice": "Go back to fix what failed, then test again."
+  },
+  "corrected": {
+    "ok": true,
+    "steps": [
+      {
+        "step": "smtp",
+        "label": "Sending mail (SMTP)",
+        "ok": true,
+        "icon": "sym_o_check_circle",
+        "color": "positive",
+        "message": "Connected to 127.0.0.1:20157 and signed in as external",
+        "hint": null
+      },
+      {
+        "step": "storeLogin",
+        "label": "Receiving mail: signing in",
+        "ok": true,
+        "icon": "sym_o_check_circle",
+        "color": "positive",
+        "message": "Signed in to POP3 127.0.0.1:20156",
+        "hint": null
+      }
+    ],
+    "advice": "Everything works."
+  },
+  "synced": [
+    {
+      "id": "100001",
+      "subject": "C pass external mailbox",
+      "body": "C bounded POP payload"
+    }
+  ],
+  "resync": {
+    "folderCount": 1,
+    "folderErrorList": [],
+    "message": "Synced 0 new messages",
+    "newCount": 0,
+    "outcome": "synced",
+    "pushedCount": 0,
+    "removedCount": 0,
+    "skippedCount": 0,
+    "updatedCount": 0
+  },
+  "repeat": [
+    "100001"
+  ],
+  "serverFields": [
+    "emailServerId",
+    "ownsServer",
+    "storeKind",
+    "storeSecurity",
+    "storeHost",
+    "storePort",
+    "smtpHost",
+    "smtpPort",
+    "smtpSecurity",
+    "mailUsername",
+    "hasPassword",
+    "hasStore",
+    "smtpUsername",
+    "hasSmtpPassword",
+    "authTypeEnumId",
+    "oauthProviderEnumId"
+  ]
+}

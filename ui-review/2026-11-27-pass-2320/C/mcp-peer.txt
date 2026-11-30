@@ -1,0 +1,18 @@
+Serving local A2A /card and MCP /mcp on loopback
+127.0.0.1 - - [27/Nov/2026 00:55:06] "GET /card HTTP/1.1" 200 -
+{"method": "server/discover", "authorized": true}
+127.0.0.1 - - [27/Nov/2026 00:55:06] "POST /mcp HTTP/1.1" 200 -
+{"method": "tools/list", "authorized": true}
+127.0.0.1 - - [27/Nov/2026 00:55:06] "POST /mcp HTTP/1.1" 200 -
+{"method": "tools/call", "authorized": true}
+127.0.0.1 - - [27/Nov/2026 00:55:07] "POST /mcp HTTP/1.1" 200 -
+{"method": "server/discover", "authorized": false}
+127.0.0.1 - - [27/Nov/2026 00:55:08] "POST /mcp HTTP/1.1" 401 -
+{"method": "server/discover", "authorized": true}
+127.0.0.1 - - [27/Nov/2026 00:57:13] "POST /mcp HTTP/1.1" 200 -
+{"method": "tools/list", "authorized": true}
+127.0.0.1 - - [27/Nov/2026 00:57:13] "POST /mcp HTTP/1.1" 200 -
+{"method": "tools/call", "authorized": true}
+127.0.0.1 - - [27/Nov/2026 00:57:13] "POST /mcp HTTP/1.1" 200 -
+{"method": "tools/call", "authorized": true}
+127.0.0.1 - - [27/Nov/2026 00:57:14] "POST /mcp HTTP/1.1" 200 -

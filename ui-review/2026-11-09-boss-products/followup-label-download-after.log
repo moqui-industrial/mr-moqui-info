@@ -1,0 +1,22 @@
+2026-11-10 05:11:37.574  INFO   [main] host::test_client  LABEL_PREPARED_RESPONSE {
+                                                        |   "screenPathList" : [ "apps", "Products", "Units", "Labels" ],
+                                                        |   "screenParameters" : {
+                                                        |     "appRoot" : "Products",
+                                                        |     "operationKey" : "labels-ylDaAHq94pGxE0v_2zRm1nzJ"
+                                                        |   },
+                                                        |   "screenUrl" : "/apps/Products/Units/Labels?appRoot=Products&operationKey=labels-ylDaAHq94pGxE0v_2zRm1nzJ",
+                                                        |   "currentParameters" : {
+                                                        |     "copies" : "1",
+                                                        |     "productIds" : "BOSS_PRD_OWN",
+                                                        |     "symbology" : "QR",
+                                                        |     "templateId" : "product-50x30"
+                                                        |   }
+                                                        | }
+2026-11-10 05:11:37.596  INFO   [main] host::test_client  LABEL_UNRENDERED_DOWNLOAD {"operationKey":"labels-ylDaAHq94pGxE0v_2zRm1nzJ","status":500,"text":"{\n  \"errors\" : \"Error: Render the label PDF first\"\n}"}
+2026-11-10 05:11:37.762  INFO   [main] host::test_client  LABEL_HTML_PAIRED {"holderStatus":200,"deniedStatus":500,"deniedText":"{\n  \"errors\" : \"Error: Open your own label selection\"\n}","printStatus":500,"printText":"{\n  \"errors\" : \"Error: Open your own label selection\"\n}"}
+ProductsFollowupLabelDownload > an unrendered label job names its unavailable artifact  PASSED (0.28s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.30s
+Feature time by component (serial):
+  boss-products-ui-review-evidence: 0.3s (no test/budget)
+Output: ui-review/2026-11-09-boss-products/followup/label-download-after

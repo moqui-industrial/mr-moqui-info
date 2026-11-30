@@ -1,0 +1,10 @@
+== moqui test-client --offline --acceptance
+ThemeLayout > field feedback and selected navigation retain readable text in both themes  PASSED (2.05s)
+ThemeLayout > Mermaid defaults follow fresh and changed color modes while explicit themes stay fixed  PASSED (1.24s)
+ThemeLayout > box headers retain their title beside wrapping phone actions and name the keyboard toggle  PASSED (1.03s)
+ThemeLayout > routed shell menu items activate once from the keyboard  PASSED (3.33s)
+
+4 features: 4 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 7.81s
+
+accept
+  passed  moqui test-client --offline --acceptance

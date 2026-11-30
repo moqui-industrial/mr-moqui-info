@@ -1,0 +1,24 @@
+2026-11-10 05:23:13.746  INFO   [main] host::test_client  STANDARD_SALES_VALIDITY {"step":"any","stepMismatch":false,"value":"12.50"}
+ProductsFollowupStandard > Standard performs one owned sales correction and calculates the reviewed tier explanation  FAILED (4.53s)  boss-products-ui-review-evidence/test/client/ProductsFollowupStandard.spec.js:15
+2026-11-10 05:23:17.922  INFO   [main] host::test_client  STANDARD_SUPPLIER_VALIDITY {"step":"any","stepMismatch":false,"value":"4.50"}
+2026-11-10 05:23:19.776  INFO   [main] host::test_client  STANDARD_SUPPLIER {"productId":"UI_FU_STDOFFER_mwa8v4gt","offerRows":[{"agreementId":null,"agreementItemSeqId":null,"canDropShip":null,"changeReason":"Standard native corrected offer","comments":null,"customerPartyId":"ORG_ZIZI_SERVICES","fromDate":"1794288198064","lastUpdatedStamp":"1794288199224","minQuantity":"3","otherPartyItemId":"UI-FU-STD-mwa8v4gt","otherPartyItemName":null,"preferredOrderEnumId":null,"price":"4.75","pricePurposeEnumId":"PppPurchase","priceTypeEnumId":"PptCurrent","priceUomId":"USD","productId":"UI_FU_STDOFFER_mwa8v4gt","productPriceId":"100154","productStoreId":null,"quantityIncluded":null,"quantityIncrement":null,"quantityUomId":"OTH_ea","sourceOrderId":null,"sourceOrderItemSeqId":null,"standardLeadTimeDays":null,"supplierRatingTypeEnumId":null,"taxAmount":null,"taxAuthorityId":null,"taxInPrice":null,"taxPercentage":null,"termUomId":null,"thruDate":null,"vendorPartyId":"BOSS_PRD_SUPPLIER","organizationPartyId":"ORG_ZIZI_SERVICES","productName":"Review Standard offer mwa8v4gt","supplierName":"Services Supply","buyerName":"Ziziwork Services","packProductId":null,"baseProductId":null,"packSize":null,"packQuantityUomId":null,"canEdit":true,"canCorrect":true,"state":"Effective","fromDateText":"2026-11-09 23:23:18","thruDateText":""}]}
+ProductsFollowupStandard > Standard creates and corrects a supplier offer in the retained buyer context  PASSED (4.21s)
+
+Failures:
+
+FAILED ProductsFollowupStandard > Standard performs one owned sales correction and calculates the reviewed tier explanation
+    [assertion in expect at boss-products-ui-review-evidence/test/client/ProductsFollowupStandard.spec.js:15]
+    Assertion failed: assert.equal
+    
+    actual:   12.5
+    expected: 12.75
+      notification: Error: End must follow a valid price start at http://127.0.0.1:57820/apps/Products/Prices/List?appRoot=Products&productId=UI_FU_STD_mwa8v0yz
+      notification: Error: Error: End must follow a valid price start at http://127.0.0.1:57820/apps/Products/Prices/List?appRoot=Products&productId=UI_FU_STD_mwa8v0yz
+      attachment: ui-review/2026-11-09-boss-products/followup/standard-after/failed-Standard-performs-one-owned-sales-correction-and-calculates-the-reviewed-tier-ex-1-2.png
+      attachment: ui-review/2026-11-09-boss-products/followup/standard-after/failed-Standard-performs-one-owned-sales-correction-and-calculates-the-reviewed-tier-ex-1-2.txt
+
+2 features: 1 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 8.90s
+Feature time by component (serial):
+  boss-products-ui-review-evidence: 8.7s (no test/budget)
+Output: ui-review/2026-11-09-boss-products/followup/standard-after
+1 test failure(s)

@@ -1,0 +1,304 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Home
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "6"
+    - button "Chat":
+    - button "Notifications":
+      - status: "1"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - heading "Good afternoon, Joe" [level=4]
+  - generic: Sunday, Nov 8
+  - generic: Get started
+  - button "Dismiss all":
+    - generic: Dismiss all
+  - button "Collapse Get started" [expanded]:
+  - separator
+  - list:
+    - generic: mail
+    - link "Add a mail account":
+      - /url: /qapps/Comms/Settings/MailAccounts
+    - generic: Read and send your email here
+    - button "Done":
+      - generic: check
+      - text: Done
+    - button "Dismiss":
+      - generic: Dismiss
+    - generic: contacts
+    - link "Import contacts":
+      - /url: /qapps/Commons/Contacts/Import
+    - generic: From a vCard or CSV file, Google or Outlook
+    - button "Done":
+      - generic: check
+      - text: Done
+    - button "Dismiss":
+      - generic: Dismiss
+    - generic: calendar_month
+    - link "Connect a calendar":
+      - /url: /qapps/Commons/Settings/Calendars
+    - generic: Subscribe to a calendar you already use
+    - button "Done":
+      - generic: check
+      - text: Done
+    - button "Dismiss":
+      - generic: Dismiss
+    - generic: install_mobile
+    - generic: Install on your phone
+    - generic: Open this site on your phone and add it to the home screen
+    - button "Done":
+      - generic: check
+      - text: Done
+    - button "Dismiss":
+      - generic: Dismiss
+  - generic: Today
+  - button "Open Today":
+    - generic: Open Today
+  - button "Collapse Today" [expanded]:
+  - separator
+  - generic: task_alt
+  - link "Expand and collapse rows":
+    - /url: /qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-3
+  - generic: Overdue since Nov 2
+  - generic: Task
+  - generic: task_alt
+  - link "Frozen banana menu page":
+    - /url: /qapps/Projects/WorkItems/WorkItemDetail?workEffortId=BLUTH-1
+  - generic: Overdue since Fri
+  - generic: Task
+  - generic: task_alt
+  - link "Drag to re-parent":
+    - /url: /qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-4
+  - generic: Overdue since Fri
+  - generic: Task
+  - generic: task_alt
+  - link "UI review TUI task":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=100011
+  - generic: Today
+  - generic: Task
+  - generic: task_alt
+  - link "Compare the calendar options for the team":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TODAY_DUE
+  - generic: Due 6:00 PM
+  - generic: Task
+  - generic: task_alt
+  - link "Review shared task — assign, comment and complete":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_UI_TASK
+  - generic: Due 6:41 PM
+  - generic: Request BOSS_UI_REQUEST · Review shared request — respond and collaborate
+  - generic: groups
+  - link "Calendar setup review":
+    - /url: /qapps/Commons/Calendar/EventDetail?workEffortId=BOSS_DEMO_TODAY_MEETING
+  - generic: 6:30 PM – 7:00 PM
+  - generic: Meeting
+  - generic: schedule_send
+  - link "Submit your week of Oct 12 (23 h)":
+    - /url: /qapps/Projects/Time/MyTime?weekDate=2026-10-12
+  - generic: Not submitted
+  - generic: Week of Oct 12
+  - generic: 1 more in Today
+  - link "Tasks today 3":
+    - /url: /qapps/Commons/Tasks/List?list=today
+    - generic "Tasks today"
+    - generic: "3"
+    - generic: task_alt
+  - link "Overdue tasks 3":
+    - /url: /qapps/Commons/Tasks/List?list=overdue
+    - generic "Overdue tasks"
+    - generic: "3"
+    - generic: assignment_late
+  - link "Events today 1":
+    - /url: /qapps/Commons/Calendar
+    - generic "Events today"
+    - generic: "1"
+    - generic: event
+  - link "Notifications 2":
+    - /url: /qapps/Commons/Notifications?viewed=N
+    - generic "Notifications"
+    - generic: "2"
+    - generic: notifications
+  - link "My requests 0":
+    - /url: /qapps/Commons/Requests/List?list=assigned
+    - generic "My requests"
+    - generic: "0"
+    - generic: support
+  - generic: Tasks this week
+  - link "All tasks":
+    - /url: /qapps/Commons/Tasks/List
+  - button "Collapse Tasks this week" [expanded]:
+  - separator
+  - link "Expand and collapse rows":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=IRON-3
+  - generic: Mon Nov 2
+  - link "Frozen banana menu page":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BLUTH-1
+  - generic: Fri Nov 6
+  - link "Drag to re-parent":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=IRON-4
+  - generic: Fri Nov 6
+  - link "UI review TUI task":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=100011
+  - generic: Sun Nov 8
+  - link "Compare the calendar options for the team":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TODAY_DUE
+  - generic: Sun Nov 8
+  - link "Review shared task — assign, comment and complete":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_UI_TASK
+  - generic: Sun Nov 8
+  - link "Renew the domain name":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TASK_WATCH
+  - generic: Tue Nov 10
+  - link "Draw the new floor plan":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_SUB_FLOORPLAN
+  - generic: Sat Nov 14
+  - generic: Requests assigned
+  - link "All requests":
+    - /url: /qapps/Commons/Requests/List
+  - button "Collapse Requests assigned" [expanded]:
+  - separator
+  - paragraph: No requests assigned to you
+  - generic: Upcoming events
+  - link "Calendar":
+    - /url: /qapps/Commons/Calendar
+  - button "Collapse Upcoming events" [expanded]:
+  - separator
+  - link "Calendar setup review":
+    - /url: /qapps/Commons/Calendar/EventDetail?workEffortId=BOSS_DEMO_TODAY_MEETING
+  - generic: Sun Nov 8 6:30 PM – 7:00 PM
+  - link "Dentist":
+    - /url: /qapps/Commons/Calendar/EventDetail?workEffortId=BOSS_DEMO_EV_DENTIST
+  - generic: Mon Nov 9 9:00 AM – 10:00 AM
+  - link "Release planning":
+    - /url: /qapps/Commons/Calendar/EventDetail?workEffortId=BOSS_DEMO_EV_PLANNING
+  - generic: Tue Nov 10 2:00 PM – 3:00 PM
+  - link "Office closed for training":
+    - /url: /qapps/Commons/Calendar/EventDetail?workEffortId=BOSS_DEMO_EV_CLOSED
+  - generic: Wed Nov 11 · All day
+  - generic: Shortcuts
+  - button "Collapse Shortcuts" [expanded]:
+  - separator
+  - button "New task":
+    - generic: New task
+  - button "New event":
+    - generic: New event
+  - button "New note":
+    - generic: New note
+  - button "New contact":
+    - generic: New contact
+  - button "Compose email":
+    - generic: Compose email
+  - generic: Recent pages
+  - link "Knowledge":
+    - /url: /qapps/Commons/Knowledge
+  - button "Collapse Recent pages" [expanded]:
+  - separator
+  - link "UI review notification retest":
+    - /url: /qapps/Commons/Notes?wikiPageId=100051
+  - generic: My notes · 5:25 PM
+  - link "Release process":
+    - /url: /qapps/Commons/Knowledge?wikiPageId=100009
+  - generic: Team handbook · Nov 7
+  - link "Build setup":
+    - /url: /qapps/Commons/Knowledge?wikiPageId=100013
+  - generic: Engineering notes · Nov 5
+  - link "Conference talk draft":
+    - /url: /qapps/Commons/Notes?wikiPageId=100018
+  - generic: My notes · Nov 3
+  - link "Getting started":
+    - /url: /qapps/Commons/Knowledge?wikiPageId=100019
+  - generic: IronStone Projects documentation · Nov 1
+  - generic: Recent files
+  - link "Files":
+    - /url: /qapps/Commons/Files?view=recent
+  - button "Collapse Recent files" [expanded]:
+  - separator
+  - link "Ideas.md":
+    - /url: /qapps/Commons/Files?drive=100001&path=Notes&file=Notes%2FIdeas.md
+  - generic: My files / Notes · Nov 6
+  - link "about.md":
+    - /url: /qapps/Commons/Files?drive=BOSS_DEMO_WEB&path=pages&file=pages%2Fabout.md
+  - generic: Website / pages · Oct 31
+  - link "October.csv":
+    - /url: /qapps/Commons/Files?drive=BOSS_DEMO_TEAM&path=Rotas&file=Rotas%2FOctober.csv
+  - generic: Team / Rotas · Oct 27
+- tablist:
+  - tab "Today":
+    - generic: today
+    - generic: Today
+    - status: "6"
+  - tab "Chat":
+    - generic: chat
+    - generic: Chat
+  - tab "Alerts" [selected]:
+    - generic: notifications
+    - generic: Alerts
+    - status: "1"
+  - tab "Call":
+    - generic: dialpad
+    - generic: Call
+- button:
+- separator
+- link "Notifications · 1":
+  - /url: /qapps/Commons/Panel/Notifications?inboxEnumId=NinNotifications
+  - button "Notifications · 1":
+    - generic: Notifications · 1
+- link "Updates · 1":
+  - /url: /qapps/Commons/Panel/Notifications?inboxEnumId=NinUpdates
+  - button "Updates · 1":
+    - generic: Updates · 1
+- button:
+  - generic: done_all
+- link:
+  - /url: /qapps/Commons/Settings/Notifications
+  - generic: settings
+- link "Approval · 1":
+  - /url: /qapps/Commons/Panel/Notifications?inboxEnumId=NinNotifications&reasonEnumId=NrApproval
+  - button "Approval · 1":
+    - generic: Approval · 1
+- link "Commons · 1":
+  - /url: /qapps/Commons/Panel/Notifications?inboxEnumId=NinNotifications&appName=Commons
+  - button "Commons · 1":
+    - generic: apps
+    - text: Commons · 1
+- generic: Approvals waiting
+- status: "1"
+- list:
+  - generic: how_to_reg
+  - button "Review purchase to refuse":
+    - generic: Review purchase to refuse
+  - generic: Bob Developer · Disposable review purchase refuse · 9 min ago
+  - button "Approve":
+    - generic: check
+    - text: Approve
+  - button "Refuse":
+    - generic: Refuse
+- generic: Earlier
+- list:
+  - generic: how_to_reg
+  - button "Review purchase to approve":
+    - generic: Review purchase to approve
+  - generic: Bob Developer · Commons · 9 min ago
+- link "Open in Commons":
+  - /url: /qapps/Commons/Notifications?inboxEnumId=NinNotifications
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

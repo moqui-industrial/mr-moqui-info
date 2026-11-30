@@ -1,0 +1,141 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Calendar":
+      - text: Calendar
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Event
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "2"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Bob Developer":
+      - generic "Bob Developer":
+        - generic: BD
+        - generic "online"
+- main:
+  - link "Calendar":
+    - /url: /qapps/Commons/Calendar
+    - generic: arrow_back
+    - text: Calendar
+  - heading "UIReview calendar-only event" [level=5]
+  - generic: Event 100036 · Time zone US/Eastern
+  - generic: UIReview access calendar
+  - generic: Planned
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - generic: When
+  - generic: Fri, Nov 13, 2026 · 2:00 PM – 3:00 PM
+  - generic: Organizer
+  - generic: Joe Developer
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Attendees":
+      - generic: Attendees
+    - tab "Reminders":
+      - generic: Reminders
+    - tab "Files":
+      - generic: Files
+  - separator
+  - generic: When
+  - button "Collapse When" [expanded]:
+  - separator
+  - paragraph: Fri, Nov 13, 2026 · 2:00 PM – 3:00 PM
+  - generic: Repeat
+  - button "Collapse Repeat" [expanded]:
+  - separator
+  - paragraph: Does not repeat
+  - generic: Where
+  - button "Collapse Where" [expanded]:
+  - separator
+  - paragraph: No place set
+  - generic: Details
+  - button "Collapse Details" [expanded]:
+  - separator
+  - paragraph: No description
+  - paragraph: "Who sees it: Its people and calendars"
+  - generic: Chatter
+  - generic: Event 100036
+  - button "Discuss in the record chat room":
+    - generic: Discuss
+  - button "Collapse Chatter" [expanded]:
+  - separator
+  - tablist:
+    - tab "Send message":
+      - generic: send
+      - generic: Send message
+    - tab "Log note" [selected]:
+      - generic: edit_note
+      - generic: Log note
+    - tab "Schedule activity":
+      - generic: event_available
+      - generic: Schedule activity
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Link":
+  - button "Bulleted list":
+  - button "Code":
+  - textbox:
+    - paragraph: "Log an internal note… @ to mention, # for a record"
+  - button "Log":
+    - generic: Log
+  - generic: Only people who can see this record
+  - generic: group
+  - generic: No followers
+  - button "Follow":
+    - generic: Follow
+  - button "Followers":
+  - generic: attach_file
+  - generic: Files 0
+  - button "Add":
+    - generic: Add
+  - separator
+  - button "All":
+    - generic: All
+  - button "Messages":
+    - generic: Messages
+  - button "Notes":
+    - generic: Notes
+  - button "Activities":
+    - generic: Activities
+  - button "Changes":
+    - generic: Changes
+  - button "Files":
+    - generic: Files
+  - generic: Search the timeline
+  - textbox "Search the timeline"
+  - generic: search
+  - list:
+    - generic: 2 min ago
+    - generic: history
+    - heading "Joe Developer Joe Developer · Change" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Change
+    - generic: Status
+    - generic: Set to In Planning
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

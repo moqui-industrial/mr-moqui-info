@@ -1,0 +1,237 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - generic: Inbox
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "2"
+    - button "Chat":
+    - button "Notifications":
+      - status: "6"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Bob Developer":
+      - generic "Bob Developer":
+        - generic: BD
+        - generic "online"
+- main:
+  - button "Collapse the folders":
+  - generic: Search mail and messages
+  - textbox "Search mail and messages"
+  - button "Search":
+  - button "Advanced search":
+  - button "Sync now":
+  - button "Reading pane":
+  - separator
+  - button "Compose":
+    - generic: Compose
+  - list:
+    - button "Unified inbox 2":
+      - generic: inbox
+      - generic: Unified inbox
+      - generic: "2"
+    - button "Flagged":
+      - generic: star
+      - generic: Flagged
+    - button "Snoozed":
+      - generic: snooze
+      - generic: Snoozed
+    - button "Scheduled":
+      - generic: schedule_send
+      - generic: Scheduled
+    - button "Drafts":
+      - generic: draft
+      - generic: Drafts
+    - button "Sent":
+      - generic: send
+      - generic: Sent
+    - button "Archive":
+      - generic: archive
+      - generic: Archive
+    - button "Spam":
+      - generic: report
+      - generic: Spam
+    - button "Trash":
+      - generic: delete
+      - generic: Trash
+    - button "Outbox":
+      - generic: outbox
+      - generic: Outbox
+    - button "All mail":
+      - generic: all_inbox
+      - generic: All mail
+    - separator
+    - button "Support support@ziziwork.example Storage · 0 B Fix":
+      - text: Support
+      - generic: support@ziziwork.example
+      - generic: Storage · 0 B
+      - button "Fix":
+        - generic: Fix
+      - generic: expand_less
+    - button "Inbox 1":
+      - generic: inbox
+      - generic: Inbox
+      - generic: "1"
+    - button "Drafts":
+      - generic: draft
+      - generic: Drafts
+    - button "Sent":
+      - generic: send
+      - generic: Sent
+    - button "Archive":
+      - generic: archive
+      - generic: Archive
+    - button "Spam":
+      - generic: report
+      - generic: Spam
+    - button "Trash":
+      - generic: delete
+      - generic: Trash
+    - separator
+    - button "Wave 5 local review mail joe.wave5.review@example.invalid Storage · 56 B":
+      - text: Wave 5 local review mail
+      - generic: joe.wave5.review@example.invalid
+      - generic: Storage · 56 B
+      - generic: expand_less
+    - button "Inbox":
+      - generic: inbox
+      - generic: Inbox
+    - button "Drafts":
+      - generic: draft
+      - generic: Drafts
+    - button "Sent":
+      - generic: send
+      - generic: Sent
+    - button "Archive":
+      - generic: archive
+      - generic: Archive
+    - button "Spam":
+      - generic: report
+      - generic: Spam
+    - button "Trash":
+      - generic: delete
+      - generic: Trash
+    - separator
+    - generic: Internal messages
+    - button "Received 1":
+      - generic: move_to_inbox
+      - generic: Received
+      - generic: "1"
+    - button "Sent":
+      - generic: send
+      - generic: Sent
+    - button "Comments on my records":
+      - generic: comment
+      - generic: Comments on my records
+    - button "Archive":
+      - generic: archive
+      - generic: Archive
+    - generic: Mailboxes
+    - button "Office announcements 1":
+      - generic: forum
+      - generic: Office announcements
+      - generic: "1"
+    - button "Browse mailboxes":
+      - generic: travel_explore
+      - generic: Browse mailboxes
+    - button "New mailbox":
+      - generic: add
+      - generic: New mailbox
+    - separator
+    - button "Mail accounts":
+      - generic: settings
+      - generic: Mail accounts
+  - separator
+  - checkbox "Select all":
+  - generic: Unified inbox
+  - button "Unread":
+    - generic: Unread
+  - button "Refresh":
+  - separator
+  - alert:
+    - generic: warning
+    - generic: "Support: the sign-in failed; mail is not syncing."
+    - button "Fix":
+      - generic: Fix
+  - list:
+    - generic: Today
+    - button "Wave 5 private triage handoff. me, Joe Developer. 2 messages":
+      - checkbox "Select":
+      - button "Flag":
+      - generic: forum
+      - generic: me, Joe Developer
+      - generic: "2"
+      - generic: 1:18 AM
+      - button "Archive":
+      - button "Delete":
+      - button "Mark unread":
+      - button "Snooze":
+      - generic: Wave 5 private triage handoff — Bob confirms this private mailbox handoff.
+      - generic: forum
+      - generic: Mailbox
+      - generic: forum
+      - generic: 1 reply
+    - generic: Yesterday
+    - button "The office is closed on Monday. Joe Developer. 2 messages. Unread":
+      - checkbox "Select":
+      - button "Flag":
+      - generic: forum
+      - generic: Joe Developer
+      - generic: "2"
+      - generic: Nov 8
+      - button "Archive":
+      - button "Delete":
+      - button "Mark read":
+      - button "Snooze":
+      - generic: The office is closed on Monday — Does that include the parking garage?
+      - generic: forum
+      - generic: Office announcements
+      - generic: forum
+      - generic: 1 reply
+    - button "Timesheet export drops the last day of the month. Dana Reyes, me. 2 messages. Unread":
+      - checkbox "Select":
+      - button "Flag":
+      - generic: Dana Reyes, me
+      - generic: "2"
+      - generic: Nov 8
+      - button "Archive":
+      - button "Delete":
+      - button "Mark read":
+      - button "Snooze":
+      - generic: "Timesheet export drops the last day of the month — We received your request 100000 for IronStone Projects: Timesheet export drops the last day of the month"
+    - button "Wave 5 local HTML and plain review. Fictional Review Sender, me. 2 messages":
+      - checkbox "Select":
+      - button "Remove flag":
+      - generic: Fictional Review Sender, me
+      - generic: "2"
+      - generic: attach_file
+      - generic: Nov 8
+      - button "Archive":
+      - button "Delete":
+      - button "Mark unread":
+      - button "Snooze":
+      - generic: Wave 5 local HTML and plain review — Wave 5 reply draft persists and is sent only to the local capture. On Sun, Nov 8, 2026 7:00 AM, Fictional Review Sender <review.sender@ex...
+  - separator
+  - generic: mark_email_read
+  - generic: Choose a conversation to read it here
+  - generic: Press ? for the keyboard shortcuts
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- alert:
+  - generic: Mailbox 100051 not found
+  - button "X":
+    - generic: X

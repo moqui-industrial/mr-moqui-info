@@ -1,0 +1,86 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 02:50:08.959  WARN   [main] host::test_cmd::fixture  Restoring the test database from <tmp>/products-ui-review-5shvyfpx/save/test-949f89b65c868811/moqui.dump
+2026-11-10 02:50:16.477  WARN   [main] host::test_cmd::fixture  Restored in 7.5s
+Chatter > the demo request's timeline has its notes, the email with its quoted text, the message, the call done, the change and the files  PASSED (0.72s)
+Chatter > the timeline pages by its cursor (beforeDate and seenKeys): the next page has the older entries, none again and none left out  PASSED (0.14s)
+Chatter > a wiki page's Chatter has the page's title, its first heading  PASSED (0.03s)
+Chatter > the panel data has the request, the planned call, the followers, the files and the parties with an email address  PASSED (0.23s)
+Chatter > the user search answers users for the mentions and the drop-downs  PASSED (0.01s)
+Chatter > Log note with a mention: a Comment on the request, first in the timeline, and the user mentioned notified with the host page  PASSED (0.16s)
+2026-11-10 02:50:20.222  ERROR  [main] core::context::message  Write the note first
+2026-11-10 02:50:20.222  WARN   [main] moqui_entity::transaction::manager  Error running service ironstone.shared.ChatterServices.log#Note (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 02:50:20.223  WARN   [main] core::screen::screen_test  Error messages from Chatter/logNote: Write the note first
+Chatter > an empty note is refused  PASSED (0.01s)
+Chatter > Send message: an internal message to Joe Developer, filed on the request  PASSED (0.03s)
+Chatter > Reply to a note in the timeline: a Comment in its thread, filed on the request  PASSED (0.02s)
+Chatter > Schedule activity: a call due now is planned on the request and in john.doe's Today  PASSED (0.30s)
+Chatter > Mark done with feedback: the activity is done, the feedback a Comment on the request, and the next activity scheduled  PASSED (0.26s)
+Chatter > Edit and Cancel a planned activity  PASSED (0.08s)
+2026-11-10 02:50:20.915  ERROR  [main] core::context::message  Activity BOSS_DEMO_TASK_EMAIL is not on this record
+2026-11-10 02:50:20.915  WARN   [main] moqui_entity::transaction::manager  Error running service ironstone.shared.ChatterServices.check#Activity (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 02:50:20.915  WARN   [main] core::screen::screen_test  Error messages from Chatter/markDone: Activity BOSS_DEMO_TASK_EMAIL is not on this record
+Chatter > an activity that is not on the record cannot be changed from its Chatter  PASSED (0.01s)
+Chatter > Unfollow, Follow and Add followers  PASSED (0.20s)
+Chatter > the record card of the demo request, from lookup#ById and its Commons screen  PASSED (0.05s)
+Chatter > Unlink takes a message off the request; the message stays  PASSED (0.03s)
+Chatter > the author edits a note: the new text, the timeline marks it edited, and only the user newly mentioned is notified  PASSED (0.12s)
+Chatter > the author deletes a note: it leaves the timeline and the request  PASSED (0.08s)
+2026-11-10 02:50:21.501  ERROR  [main] core::context::message  You may delete only your own notes
+2026-11-10 02:50:21.501  WARN   [main] moqui_entity::transaction::manager  Error running service mantle.party.CommunicationServices.check#RecordNoteAccess (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 02:50:21.502  WARN   [main] core::screen::screen_test  Error messages from Chatter/deleteEntry: You may delete only your own notes
+2026-11-10 02:50:21.545  ERROR  [main] core::context::message  You may change only your own notes
+2026-11-10 02:50:21.546  WARN   [main] moqui_entity::transaction::manager  Error running service mantle.party.CommunicationServices.check#RecordNoteAccess (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 02:50:21.546  WARN   [main] core::screen::screen_test  Error messages from Chatter/editEntry: You may change only your own notes
+Chatter > joe.developer, who sees the request, may neither edit nor delete john.doe's note; john.doe, an admin, deletes joe's note but may not edit it  PASSED (0.18s)
+2026-11-10 02:50:21.641  ERROR  [main] core::context::message  This note has replies: delete the replies first
+2026-11-10 02:50:21.641  WARN   [main] moqui_entity::transaction::manager  Error running service mantle.party.CommunicationServices.check#RecordNoteAccess (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 02:50:21.642  WARN   [main] core::screen::screen_test  Error messages from Chatter/deleteEntry: This note has replies: delete the replies first
+Chatter > a note with a reply is not deleted until the reply is  PASSED (0.10s)
+2026-11-10 02:50:21.679  WARN   [main] core::script::host::logger  Chatter: mantle.party.Party BOSS_TEST_CHATTER_PRIVATE is not visible to user john.doe, nothing shown: Party BOSS_TEST_CHATTER_PRIVATE not found
+2026-11-10 02:50:21.684  WARN   [main] core::script::host::logger  Chatter: mantle.party.Party BOSS_TEST_CHATTER_PRIVATE is not visible to user john.doe, nothing shown: Party BOSS_TEST_CHATTER_PRIVATE not found
+2026-11-10 02:50:21.684  ERROR  [main] core::context::message  Party BOSS_TEST_CHATTER_PRIVATE not found
+2026-11-10 02:50:21.685  WARN   [main] moqui_entity::transaction::manager  Error running service ironstone.shared.ChatterServices.get#RecordInfo (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 02:50:21.685  WARN   [main] core::screen::screen_test  Error messages from Chatter/timeline: Party BOSS_TEST_CHATTER_PRIVATE not found
+2026-11-10 02:50:21.689  WARN   [main] core::script::host::logger  Chatter: mantle.party.Party BOSS_TEST_CHATTER_PRIVATE is not visible to user john.doe, nothing shown: Party BOSS_TEST_CHATTER_PRIVATE not found
+2026-11-10 02:50:21.694  WARN   [main] core::script::host::logger  Chatter: mantle.party.Party BOSS_TEST_CHATTER_PRIVATE is not visible to user john.doe, nothing shown: Party BOSS_TEST_CHATTER_PRIVATE not found
+2026-11-10 02:50:21.694  ERROR  [main] core::context::message  Party BOSS_TEST_CHATTER_PRIVATE not found
+2026-11-10 02:50:21.694  WARN   [main] moqui_entity::transaction::manager  Error running service ironstone.shared.ChatterServices.get#RecordInfo (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 02:50:21.695  WARN   [main] core::screen::screen_test  Error messages from Chatter/logNote: Party BOSS_TEST_CHATTER_PRIVATE not found
+Chatter > a record the user may not see, another user's personal contact: the panel shows nothing and a write is refused  PASSED (0.03s)
+Chatter > the record screens render with their chatter and record-files elements, opening on the per-app default tab  PASSED (0.40s)
+Chatter > the record screens render with their chatter and record-files elements, opening on the per-app default tab  PASSED (0.22s)
+Chatter > the record screens render with their chatter and record-files elements, opening on the per-app default tab  PASSED (0.43s)
+Chatter > the record screens render with their chatter and record-files elements, opening on the per-app default tab  PASSED (0.78s)
+Chatter > a contact the user may not see shows the not available box, without Chatter  PASSED (0.01s)
+Chatter > every BOSS app root mounts its Chatter and RecordFiles panels, which answer their components in qvue  PASSED (2.83s)
+ProductsChecks > catalog checks at "CatalogChecks" render in "qvt" with guarded readiness evidence  PASSED (0.14s)
+ProductsChecks > catalog checks at "CatalogChecks" render in "html" with guarded readiness evidence  PASSED (0.25s)
+ProductsChecks > catalog checks at "CatalogChecks" render in "tui" with guarded readiness evidence  PASSED (0.12s)
+2026-11-10 02:50:27.026  ERROR  [main] core::script::host::logger  Catalog product BOSS_PRD_OTHER: Error: Catalog product is not available
+2026-11-10 02:50:27.063  ERROR  [main] core::service::call  Service mantle.product.CatalogCheckServices.validate#Catalog failed: Error: A selected check is unknown or needs additional read authority
+                                                          |     at validate (component://mr-mantle/service/mantle/product/CatalogChecks.js:63:24)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogCheckServices.xml#actions-24-9.generated.js:3:115)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogCheckServices.xml#actions-24-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogChecks.js').validate(context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.CatalogCheckServices.validate#Catalog service=mantle.product.CatalogCheckServices.validate#Catalog
+2026-11-10 02:50:27.063  ERROR  [main] core::context::message  Error: A selected check is unknown or needs additional read authority
+ProductsChecks > Home incomplete counts and report retries use the same native checks without exposing prices to readers  PASSED (0.19s)
+ProductsChecks > severity-filtered check contexts count only their displayed issues and incomplete products  PASSED (0.13s)
+2026-11-10 02:50:27.296  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.transition#ProductStatus failed: Error: Cannot activate product: PidtSku: Identifier is already assigned to a product
+                                                          |     at transition (component://mr-boss/service/ironstone/products/Catalog.js:103:49)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:835:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:851:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-220-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-220-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('transition', context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.transition#ProductStatus service=ironstone.products.CatalogServices.transition#ProductStatus
+2026-11-10 02:50:27.296  ERROR  [main] core::context::message  Error: Cannot activate product: PidtSku: Identifier is already assigned to a product
+ProductsChecks > activation uses native readiness checks and refuses a duplicate identifier without changing status  PASSED (0.16s)
+
+33 features: 33 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 19.10s
+
+Feature time by component (serial):
+  mr-boss: 8.4s of 264s

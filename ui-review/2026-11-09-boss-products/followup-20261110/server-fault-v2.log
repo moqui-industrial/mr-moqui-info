@@ -1,0 +1,74 @@
+ProductsPriceFixtures > the sample sale is available to scoped transaction statistics  PASSED (0.02s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 1.48s
+2026-11-10 05:20:42.932  WARN   [moqui-http] moqui_llm::run::pool  the agent pool runs 2 of the 8 concurrent runs llm-facade limits max-concurrent-runs asks for: the connection pool has room for no more beside the request and service workers
+Serving http://127.0.0.1:57821 (Ctrl-C to stop)
+2026-11-10 05:22:42.100  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:22:42.100  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:22:42.101  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100460 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:23:13.398  ERROR  [moqui-request-2] core::script::host::logger  Label render labels-Z_H0CfQSdBG0_V4Hu6kXh_OJ: Error: Chromium exited before it listened: exit status: 1
+2026-11-10 05:23:13.616  ERROR  [moqui-request-1] core::service::call  Service mantle.product.LabelServices.get#ProductLabels failed: Error: Label selection is not available
+                                                                     |     at job (component://mr-mantle/service/mantle/product/Labels.js:187:64)
+                                                                     |     at get (component://mr-mantle/service/mantle/product/Labels.js:227:18)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-91-9.generated.js:3:107)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-91-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:82)
+                                                                     |     at <eval> (eval_script:9:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('get',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.LabelServices.get#ProductLabels service=mantle.product.LabelServices.get#ProductLabels
+2026-11-10 05:23:13.616  ERROR  [moqui-request-1] core::context::message  Error: Label selection is not available
+2026-11-10 05:23:42.177  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:23:42.177  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:23:42.178  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100461 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:24:15.381  ERROR  [moqui-request-7] core::script::host::logger  Label render labels-m7V0W19WbZTVohPEqzwJkvtS: Error: Chromium exited before it listened: exit status: 1
+2026-11-10 05:24:15.703  ERROR  [moqui-request-0] core::service::call  Service mantle.product.LabelServices.get#ProductLabelResource failed: Error: Render the label PDF first
+                                                                     |     at resource (component://mr-mantle/service/mantle/product/Labels.js:313:54)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:3:107)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:4:42)
+                                                                     |     at <eval> (eval_script:9:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('resource',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.LabelServices.get#ProductLabelResource service=mantle.product.LabelServices.get#ProductLabelResource
+2026-11-10 05:24:15.703  ERROR  [moqui-request-0] core::context::message  Error: Render the label PDF first
+2026-11-10 05:24:15.704  WARN   [moqui-request-0] moqui_entity::transaction::manager  Error: Render the label PDF first
+                                                                                    |     at resource (component://mr-mantle/service/mantle/product/Labels.js:313:54)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:3:107)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:4:42)
+                                                                                    |     at <eval> (eval_script:9:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('resource',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.LabelServices.get#ProductLabelResource callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:24:15.862  ERROR  [moqui-request-7] core::web  Internal error processing request: Error: Chromium exited before it listened: exit status: 1
+                                                           |     at xslFoTransform (native)
+                                                           |     at <anonymous> (eval_script:8:68)
+                                                           |     at <eval> (eval_script:11:3)
+                                                           |     at generated line 8: if(outputFormat==='pdf'){const bytes=ec.resource.xslFoTransform(effectiveOutput.printHtml,null,null,'application/pdf');ec.web.response.setContentType('application/pdf');ec.web.response.setHeader('Content-Disposition','attachment; filename="Effective-prices.pdf"');ec.web.response.getOutputStream().write(bytes)}else ec.web.sendTextResponse(effectiveOutput.printHtml,'text/html',null)
+                                                           |     after // begin inline script
+2026-11-10 05:26:42.586  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:26:42.586  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:26:42.587  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100468 errors=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:27:42.675  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:27:42.675  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:27:42.677  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100469 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:28:42.925  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:28:42.925  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:28:42.926  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100471 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:29:43.052  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_Recordings_hourly error=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:29:43.052  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:29:43.052  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_Recordings_hourly run=100474 errors=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:32:43.362  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:32:43.362  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:32:43.363  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100479 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:33:43.538  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:33:43.538  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:33:43.539  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100481 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+Stopped

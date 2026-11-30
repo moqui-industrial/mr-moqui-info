@@ -1,0 +1,22 @@
+{
+  "captureEnabled" : true,
+  "fixtureAddress" : null,
+  "fixtureInvoiceId" : "100153",
+  "fixtureEstimateProjectId" : null,
+  "count" : 1,
+  "messages" : [ {
+    "subject" : "Invoice 100153 from Ziziwork Services",
+    "fromAddress" : "billing.biziwork.services@test.com",
+    "toList" : [ "prtime.client@example.invalid" ],
+    "ccList" : [ ],
+    "replyToList" : [ ],
+    "body" : "<div style=\"font:11pt Helvetica,Arial,sans-serif;margin-bottom:16px\">\nPRTIME fresh milestone PDF local capture<br>\n</div>\n\n<!doctype html>\n<html><head><meta charset=\"utf-8\"><title>Invoice 100153</title>\n<style>\n@page { size: A4; margin: 18mm; }\nbody { font: 10pt Helvetica, Arial, sans-serif; color: #20252b; }\nh1 { font-size: 18pt; margin: 0 0 6mm; }\ntable { border-collapse: collapse; width: 100%; }\ntd, th { padding: 4px 6px; text-align: left; vertical-align: top; }\nthead { display: table-header-group; }\ntbody tr { break-inside: avoid; }\n.parties td { width: 50%; padding: 0 6px 6mm 0; }\n.facts th { width: 30mm; font-weight: bold; }\n.lines { margin-top: 6mm; }\n.lines th { border-bottom: 1px solid #20252b; }\n.lines td { border-bottom: 1px solid #ddd; }\n.amount { text-align: right; white-space: nowrap; }\n.total td { border-bottom: none; font-weight: bold; }\n.message { margin-top: 6mm; white-space: pre-wrap; }\nfooter { margin-top: 10mm; font-size: 8pt; color: #555; }\n</style></head>\n<body>\n<h1>Invoice 100153</h1>\n<table class=\"parties\"><tbody><tr>\n    <td>\n        <div><strong>Ziziwork Services</strong></div>\n            <div>51 W. Center St.</div>\n            \n            <div>Orem 84057</div>\n        <div>payment.biziwork.services@test.com</div>\n    </td>\n    <td>\n        <div>Bill to</div>\n        <div><strong>Another Company Making Everything</strong></div>\n            <div>1350 E. Flamingo Rd.</div>\n            \n            <div>Las Vegas 89119</div>\n    </td>\n</tr></tbody></table>\n<table class=\"facts\"><tbody>\n    <tr><th>Date</th><td>2026-11-09</td></tr>\n    <tr><th>Due</th><td>2026-12-09 22:08</td></tr>\n    <tr><th>Terms</th><td>Net Due in 30 Days</td></tr>\n    \n    \n    <tr><th>Description</th><td>Invoice for project PRTIME manual-only billing</td></tr>\n</tbody></table>\n<table class=\"lines\">\n    <thead><tr>\n        <th>Line</th>\n        <th>Description</th>\n        <th class=\"amount\">Quantity</th>\n        <th class=\"amount\">Price</th>\n        <th class=\"amount\">Amount</th>\n    </tr></thead>\n    <tbody>\n        <tr>\n            <td>01</td>\n            <td>PRTIME delivery share: 25% of PRTIME02 synthetic fixed-fee delivery</td>\n            <td class=\"amount\">1</td>\n            <td class=\"amount\">$250.00</td>\n            <td class=\"amount\">$250.00</td>\n        </tr>\n        <tr>\n            <td></td>\n            <td></td>\n            <td class=\"amount\">1</td>\n            <td class=\"amount\">$0.00</td>\n            <td class=\"amount\">$0.00</td>\n        </tr>\n        <tr class=\"total\">\n            <td></td><td></td><td></td>\n            <td class=\"amount\">Total</td>\n            <td class=\"amount\">$250.00</td>\n        </tr>\n    </tbody>\n</table>\n\n\n\n</body></html>\n\n",
+    "bodyText" : "PRTIME fresh milestone PDF local capture\n\nInvoice 100153 from Ziziwork Services\nPRTIME delivery share: 25% of PRTIME02 synthetic fixed-fee delivery · 1 × $250.00\nTotal $250.00",
+    "messageId" : "<57ba29dab766cdbd7907a62e@test.com>",
+    "inReplyTo" : "",
+    "references" : "",
+    "attachmentNames" : [ "Invoice-100153.pdf" ],
+    "headers" : { },
+    "capturedDate" : 1794259250213
+  } ]
+}

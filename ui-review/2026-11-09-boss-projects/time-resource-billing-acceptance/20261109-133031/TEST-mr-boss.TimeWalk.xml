@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.TimeWalk" tests="6" failures="0" errors="0" skipped="0" time="2.463">
+  <properties><property name="file" value="mr-boss/acceptance/Projects/TimeWalk.spec.js"/></properties>
+  <testcase name="joe opens an empty week, adds a row, and times TWK-1 then switches the timer to TWK-2: one runs at a time" classname="mr-boss.TimeWalk" time="0.411"></testcase>
+  <testcase name="joe types hours in the grid and logs one entry in full; the grid&apos;s rules hold; bob may not see the week" classname="mr-boss.TimeWalk" time="0.482"></testcase>
+  <testcase name="joe submits the week: it is locked; john.doe finds it in To approve and opens TimesheetDetail; bob may not" classname="mr-boss.TimeWalk" time="0.328"></testcase>
+  <testcase name="john.doe returns the week with a reason; joe sees it, fixes Friday and submits again" classname="mr-boss.TimeWalk" time="0.238"></testcase>
+  <testcase name="john.doe approves it from Timesheets; the week is approved and read only, with who approved it" classname="mr-boss.TimeWalk" time="0.070"></testcase>
+  <testcase name="the other screens: MyTime&apos;s component, QuickTime, WorkItemDetail&apos;s timer and Home&apos;s timer strip" classname="mr-boss.TimeWalk" time="0.876"></testcase>
+</testsuite>

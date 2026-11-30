@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.ProjectsTui" tests="7" failures="0" errors="0" skipped="0" time="3.725">
+  <properties><property name="file" value="mr-boss/acceptance/Projects/ProjectsTui.spec.js"/></properties>
+  <testcase name="every Projects screen renders in tui as a model document with no error node" classname="mr-boss.ProjectsTui" time="2.375"></testcase>
+  <testcase name="the twins show their data and the terminal&apos;s actions: My time, Backlog, Timeline, Team planner, Changes and the Docs tab" classname="mr-boss.ProjectsTui" time="0.352"></testcase>
+  <testcase name="My time in the terminal: joe logs time, starts and stops the timer, deletes an entry and submits; john.doe returns the week" classname="mr-boss.ProjectsTui" time="0.612"></testcase>
+  <testcase name="the Backlog in the terminal: john.doe turns sprints on, makes a sprint, moves two items into it, starts it and completes it to the backlog" classname="mr-boss.ProjectsTui" time="0.143"></testcase>
+  <testcase name="the Timeline in the terminal: john.doe moves an item&apos;s dates, adds a dependency and removes it" classname="mr-boss.ProjectsTui" time="0.055"></testcase>
+  <testcase name="the Team planner in the terminal: john.doe moves joe&apos;s requested allocation a week later and approves it" classname="mr-boss.ProjectsTui" time="0.035"></testcase>
+  <testcase name="Changes in the terminal: a file&apos;s diff, a line comment refused off the diff, then made and resolved (with git built in)" classname="mr-boss.ProjectsTui" time="0.043"></testcase>
+</testsuite>

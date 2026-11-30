@@ -1,0 +1,18 @@
+{
+  "local": {
+    "job": "readme",
+    "steps": [
+      {
+        "continueOnError": false,
+        "name": "Verify README",
+        "run": "test -s README.md && echo review-readme-verified > .review-ci-result"
+      }
+    ],
+    "result": {
+      "note": "Run locally runs the job's steps on this machine, as the server's OS user, in a shell of the Terminal: not in the job's image, with none of its secrets, caches, services or artifacts.",
+      "script": "<tmp>/mt-45993-19705c10/tmp/dev-aide-run/ec6qWXoFhyB9.sh",
+      "sessionId": "4UT9-qYjKBrJJaIEqI3klZ"
+    }
+  },
+  "readback": true
+}

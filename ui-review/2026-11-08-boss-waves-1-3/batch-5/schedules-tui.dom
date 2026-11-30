@@ -1,0 +1,183 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - generic: Terminal UI
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "T Terminal UI":
+      - /url: /qapps/Terminal
+      - generic: T
+      - generic: Terminal UI
+    - link "Commons":
+      - /url: /qapps/Commons/Home
+      - generic: hub
+      - generic: Commons
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - textbox "Terminal input" [active]
+  - generic: Commons ▸ Calendar ▸ Rooms and equipment
+  - generic: Today 4 Email 1 Messages 1 Overdue 3 Updates 3 joe.developer Sun 18:51
+  - generic: ─────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  - generic: ▾ Commons
+  - generic: │
+  - generic: ┌─
+  - generic: Rooms and equipment
+  - generic: ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  - generic: Home
+  - generic: │
+  - generic: │
+  - generic: Name
+  - generic: Type
+  - generic: Site
+  - generic: Capacity
+  - generic: Policy Text
+  - generic: │
+  - generic: Contacts
+  - generic: │
+  - generic: │
+  - generic: ─────────────────────────────────────────────────────────────────────────────
+  - generic: │
+  - generic: ▶ Calendar
+  - generic: │
+  - generic: │
+  - generic: ▌
+  - generic: "[1]Board room"
+  - generic: Meeting room
+  - generic: Main office
+  - generic: "16"
+  - generic: Needs approval
+  - generic: │
+  - generic: Tasks
+  - generic: │
+  - generic: │
+  - generic: "[2]Maple meeting ro…"
+  - generic: Meeting room
+  - generic: Main office
+  - generic: "8"
+  - generic: │
+  - generic: Requests
+  - generic: │
+  - generic: │
+  - generic: "[3]Portable project…"
+  - generic: Computer Hardware
+  - generic: Main office
+  - generic: "1"
+  - generic: │
+  - generic: Files
+  - generic: │
+  - generic: │
+  - generic: "[4]Video conference…"
+  - generic: Computer Hardware
+  - generic: Main office
+  - generic: "1"
+  - generic: Needs approval
+  - generic: │
+  - generic: Knowledge
+  - generic: │
+  - generic: │
+  - generic: Rows 1–4 of 4 · Page 1/1
+  - generic: │
+  - generic: Notes
+  - generic: │
+  - generic: └───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  - generic: Notifications
+  - generic: │
+  - generic: Bookings on Sunday, Nov 8, 2026
+  - generic: Settings
+  - generic: │
+  - generic: "[5]Day before"
+  - generic: "[6]Today"
+  - generic: "[7]Day after"
+  - generic: ▾ Home
+  - generic: │
+  - generic: When
+  - generic: Resource
+  - generic: Booking
+  - generic: Status
+  - generic: Organizer
+  - generic: │
+  - generic: ──────────────────────────────────────────────────────────────
+  - generic: │
+  - generic: 11:00 – 11:30
+  - generic: Maple meeting room
+  - generic: "[8]Team …"
+  - generic: Booked
+  - generic: John Doe
+  - generic: │
+  - generic: Rows 1–1 of 1 · Page 1/1
+  - generic: │
+  - generic: Booking a room or equipment and cancelling a booking are in the browser.
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: ─────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  - generic: "F1=Help F8=Page down s=Sort f=Find F10=Actions F3=Back F5=Refresh F9=Menu Esc=Cancel #=Number links Ctrl+Q=Quit Ctrl+K=Go to F6=Create Alt+P=Mouse"
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

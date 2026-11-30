@@ -1,0 +1,116 @@
+{
+  "review": "/tmp/products-ui-review-5shvyfpx",
+  "evidence": "<mr-moqui-info>/ui-review/2026-11-09-boss-products",
+  "binary": "<mr-moqui>/target/release/moqui",
+  "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "actualRuntime": "/tmp/products-review-paused-68117",
+  "url": "http://127.0.0.1:57820",
+  "primaryHost": "products-resume.localhost",
+  "sourceDate": "2026-11-09 America/Chicago",
+  "pausedRuntime": "/tmp/products-review-paused-68117",
+  "serverStopped": true,
+  "pauseRequested": "2026-11-09 America/Chicago",
+  "financePosted": true,
+  "retainedFixtureChanges": [
+    "BOSS_PRD_PACK packaging 24",
+    "BOSS_PRD_OWN stock planning/tracking exception",
+    "Retail method routing/workcenter rate revisions"
+  ],
+  "resumed": true,
+  "initialRevisions": {
+    "framework": "7d4027eb53d652267ae6e35dfdb6f37d0cddcfb4",
+    "boss": "9622bd4ca6a191581e38f2d3a52a93dc8a469fa8",
+    "mantle": "05d33505075249150de06110f2a62b1d9a199975"
+  },
+  "testedRevisions": {
+    "framework": "fe9dbd98ca86349e09b05fabd51eb78cc228e1e2",
+    "boss": "9f037725db904b90310571d74a8649aa00118664",
+    "mantle": "57aa89a9c1d97fbd2964088383d9c4451c24c217"
+  },
+  "serverBinary": "<mr-moqui>/target/release/moqui",
+  "binarySha256": "6fe4f754708005dfb08a7f17d146bc39afebbb3e951e8e637601cf8ee4bdd4d2",
+  "finalReleaseBuild": "CARGO_BUILD_JOBS=4 ./moq build -j 4; passed in 4m15s",
+  "recordedAt": "2026-11-09T22:00:59.209111-06:00",
+  "timeZone": "America/Chicago",
+  "browserMeasuredUserZones": [
+    "UTC",
+    "America/Chicago",
+    "Asia/Tokyo"
+  ],
+  "componentLinks": {
+    "/tmp/products-review-paused-68117/component/mr-boss": "<mr-moqui>/runtime/component/mr-boss",
+    "/tmp/products-review-paused-68117/component/mr-mantle": "<mr-moqui>/runtime/component/mr-mantle",
+    "/tmp/products-review-paused-68117/base-component/basic-comms": "<mr-moqui>/runtime/base-component/basic-comms",
+    "/tmp/products-review-paused-68117/base-component/framework": "<mr-moqui>/runtime/base-component/framework",
+    "/tmp/products-review-paused-68117/base-component/tools": "<mr-moqui>/runtime/base-component/tools",
+    "/tmp/products-review-paused-68117/base-component/webroot": "<mr-moqui>/runtime/base-component/webroot",
+    "/tmp/products-review-paused-68117/dev-component/demo": "<mr-moqui>/runtime/dev-component/demo",
+    "/tmp/products-review-paused-68117/dev-component/dev-aide": "<mr-moqui>/runtime/dev-component/dev-aide",
+    "/tmp/products-review-paused-68117/dev-component/example": "<mr-moqui>/runtime/dev-component/example",
+    "/tmp/products-review-paused-68117/dev-component/site": "<mr-moqui>/runtime/dev-component/dev-aide/template/site",
+    "/tmp/products-review-paused-68117/dev-component/template": "<mr-moqui>/runtime/dev-component/template"
+  },
+  "identities": [
+    "catalog.edit",
+    "catalog.reader",
+    "catalog.price.read",
+    "catalog.price.edit",
+    "catalog.supplier.price.read",
+    "catalog.supplier.price.edit",
+    "catalog.cost.read",
+    "catalog.cost.estimate",
+    "catalog.cost.approve",
+    "catalog.cost.gl",
+    "catalog.admin",
+    "catalog.stock.plan",
+    "catalog.method.walk",
+    "review.retail.estimate",
+    "review.retail.approve",
+    "john.doe (ADMIN and temporary holder counterparts)"
+  ],
+  "gateStatus": {
+    "test-framework": "passed all seven suites",
+    "test-apps": "passed:3436/3436 server (452specs,194.52s),36/36 browser (17specs,132.15s)",
+    "cargo lint": "passed in 1m43s"
+  },
+  "fullSuitesUseRepositoryEnvironment": true,
+  "stoppedAt": "2026-11-09T22:30:51.080541-06:00",
+  "restoredSettings": {
+    "catalogFlagsAndDefaults": "Services/Retail restored; captured original assertions passed",
+    "variantBatchLimit": {
+      "Services": 1000,
+      "Retail": 1000
+    },
+    "pricing": "default USD unchanged; EUR policy boundary case isolated to regression fixture",
+    "userTimeZones": "original blanks restored; john.doe US/Central unchanged",
+    "appearance": "original effective Light restored; initial preference-row presence was not captured",
+    "savedFindDefault": "prior default restored",
+    "temporaryAccessProfileLocation": "temporary Products-read grant removed; supplier profile and stock location restored",
+    "productDiscontinuationDate": "BOSS_PRD_OWN restored originalnull after future date/Home/filter verification"
+  },
+  "cleanupEvidence": [
+    "final-cleanup-readonly-summary.json",
+    "final-variant-settings-restored",
+    "lsof port57820 and review/server postgres PIDs absent after graceful stop"
+  ],
+  "databasePath": "/tmp/products-review-paused-68117/db/embedded/data",
+  "configurationPath": "/tmp/products-review-paused-68117/conf/MoquiDevConf.xml",
+  "resourceStore": "disposable moqui_content database in retained embedded cluster; managed content uses dbresource://mantle/content",
+  "reviewHttpListener": "127.0.0.1:57820, stopped",
+  "snapshotRecovery": {
+    "quarantined": "ui-review/2026-11-09-boss-products/quarantined-test-5d49575c52820843",
+    "inspection": "final-apps-snapshot-inspection.txt",
+    "missingSeed": "BOSS_CS_SO_DELIVERED absent in dump before specs",
+    "freshRelease": "CustomerServiceOrders6/6",
+    "regeneratedSnapshot": "six CustomerService/Commerce specs51/51,37.35s wall",
+    "assertionsChanged": false,
+    "sourceChangeNeeded": false
+  },
+  "revisionNotes": "BOSS9f037725 reconciles documentation; app source unchanged from35f173e7. Final verification-only commit follows gates.",
+  "binaryVersion": "moqui0.1.0 Maximal; final release build, every feature",
+  "mailCaptureSends": true,
+  "finalDateVerification": "passed5.97s: future discontinuation15days set/reloaded; Home0\u21921 and real card/filter product; clear restored originalnull, Home1\u21920. Final release listener stopped.",
+  "listenerCleanup": "No listeners on review57820 or final app suites54410/54761/54801; test server PIDs31656/32395/32604 absent",
+  "finalVerificationCommit": "e9c4ca78a5aeafd35dcc035abc57c18c0de86d41",
+  "finalState": "All seven repositories clean; review/test listeners and review Postgres stopped; no push"
+}

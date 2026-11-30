@@ -1,0 +1,21 @@
+ProductsVariantResponses > late preview success and failure cannot overwrite a different source or release its pending preview  PASSED (0.31s)
+ProductsVariantResponses > confirmation belongs to the displayed selection and cannot submit a replacement source  PASSED (0.53s)
+ProductsVariantResponses > operation changes discard old results and prevent a delayed operation answer from replacing the new one  PASSED (1.21s)
+ProductsVariantResponses > leaving the component invalidates callbacks instead of refreshing a different page  PASSED (0.76s)
+ProductsVariantResponses > long complete feature keys stay within the phone-width combination list  FAILED (0.37s)  mr-boss/test/client/Products/ProductsVariantResponses.spec.js:174
+
+Failures:
+
+FAILED ProductsVariantResponses > long complete feature keys stay within the phone-width combination list
+    [assertion in expect at mr-boss/test/client/Products/ProductsVariantResponses.spec.js:174]
+    Assertion failed: assert.ok
+    
+    value: false
+      attachment: /tmp/products-catalog-resume/phone-key-before/failed-long-complete-feature-keys-stay-within-the-phone-width-combination-list-1.png
+      attachment: /tmp/products-catalog-resume/phone-key-before/failed-long-complete-feature-keys-stay-within-the-phone-width-combination-list-1.txt
+
+5 features: 4 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 3.91s
+Feature time by component (serial):
+  mr-boss: 3.2s of 57s
+Output: /tmp/products-catalog-resume/phone-key-before
+1 test failure(s)

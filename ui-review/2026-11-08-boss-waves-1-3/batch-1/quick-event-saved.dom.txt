@@ -1,0 +1,308 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Calendar
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+      - status: "4"
+    - button "Notifications":
+      - status: "8"
+    - separator
+    - button "Mail":
+      - status: "5"
+    - button "Messages":
+      - status: "3"
+    - button "Missed calls":
+    - button "John Doe":
+      - generic "John Doe":
+        - generic: JD
+        - generic "online"
+    - button "Assist":
+- main:
+  - button "New event":
+    - generic: New event
+  - generic: November 2026
+  - button:
+  - button:
+  - generic: S
+  - generic: M
+  - generic: T
+  - generic: W
+  - generic: T
+  - generic: F
+  - generic: S
+  - button "1":
+    - generic: "1"
+  - button "2":
+    - generic: "2"
+  - button "3":
+    - generic: "3"
+  - button "4":
+    - generic: "4"
+  - button "5":
+    - generic: "5"
+  - button "6":
+    - generic: "6"
+  - button "7":
+    - generic: "7"
+  - button "8":
+    - generic: "8"
+  - button "9":
+    - generic: "9"
+  - button "10":
+    - generic: "10"
+  - button "11":
+    - generic: "11"
+  - button "12":
+    - generic: "12"
+  - button "13":
+    - generic: "13"
+  - button "14":
+    - generic: "14"
+  - button "15":
+    - generic: "15"
+  - button "16":
+    - generic: "16"
+  - button "17":
+    - generic: "17"
+  - button "18":
+    - generic: "18"
+  - button "19":
+    - generic: "19"
+  - button "20":
+    - generic: "20"
+  - button "21":
+    - generic: "21"
+  - button "22":
+    - generic: "22"
+  - button "23":
+    - generic: "23"
+  - button "24":
+    - generic: "24"
+  - button "25":
+    - generic: "25"
+  - button "26":
+    - generic: "26"
+  - button "27":
+    - generic: "27"
+  - button "28":
+    - generic: "28"
+  - button "29":
+    - generic: "29"
+  - button "30":
+    - generic: "30"
+  - button "1":
+    - generic: "1"
+  - button "2":
+    - generic: "2"
+  - button "3":
+    - generic: "3"
+  - button "4":
+    - generic: "4"
+  - button "5":
+    - generic: "5"
+  - button "6":
+    - generic: "6"
+  - button "7":
+    - generic: "7"
+  - button "8":
+    - generic: "8"
+  - button "9":
+    - generic: "9"
+  - button "10":
+    - generic: "10"
+  - button "11":
+    - generic: "11"
+  - button "12":
+    - generic: "12"
+  - generic: My calendars
+  - button:
+  - list:
+    - checkbox "John Doe" [checked]:
+      - generic: check_box
+      - generic: John Doe
+      - button:
+    - checkbox "Family" [checked]:
+      - generic: check_box
+      - generic: Family
+      - button:
+  - generic: Subscriptions
+  - list:
+    - checkbox "Holidays (demo feed) Fetched Nov 8, 3:48 PM" [checked]:
+      - generic: check_box
+      - generic: Holidays (demo feed)
+      - generic: Fetched Nov 8, 3:48 PM
+      - generic: warning
+      - button:
+  - generic: Shared with me
+  - list:
+    - checkbox "Bob Developer free/busy only" [checked]:
+      - generic: check_box
+      - generic: Bob Developer
+      - generic: free/busy only
+      - button:
+    - checkbox "Joe Developer" [checked]:
+      - generic: check_box
+      - generic: Joe Developer
+      - button:
+    - checkbox "Team Ziziwork Services" [checked]:
+      - generic: check_box
+      - generic: Team
+      - generic: Ziziwork Services
+      - button:
+  - generic: Also show
+  - list:
+    - checkbox "My tasks":
+      - generic: check_box_outline_blank
+      - generic: My tasks
+      - generic: task_alt
+    - checkbox "Declined events":
+      - generic: check_box_outline_blank
+      - generic: Declined events
+  - separator
+  - list:
+    - button "Rooms and equipment":
+      - generic: meeting_room
+      - generic: Rooms and equipment
+    - button "Find a time":
+      - generic: event_available
+      - generic: Find a time
+  - generic: "Time zone: US/Central"
+  - button "Today":
+    - generic: Today
+  - button:
+  - button:
+  - generic: Nov 8 – 14, 2026
+  - generic: Search events
+  - textbox "Search events"
+  - button "Day":
+    - generic: Day
+  - button "Work week":
+    - generic: Work week
+  - button "Week" [pressed]:
+    - generic: Week
+  - button "Month":
+    - generic: Month
+  - button "Agenda":
+    - generic: Agenda
+  - button:
+  - generic: CST
+  - generic: Sun
+  - generic: "8"
+  - generic: Mon
+  - generic: "9"
+  - generic: Tue
+  - generic: "10"
+  - generic: Wed
+  - generic: "11"
+  - generic: Thu
+  - generic: "12"
+  - generic: Fri
+  - generic: "13"
+  - generic: Sat
+  - generic: "14"
+  - separator
+  - generic: All day
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - generic: Office closed for training
+  - generic: Mary's birthday
+  - separator
+  - generic: 1 AM
+  - generic: 2 AM
+  - generic: 3 AM
+  - generic: 4 AM
+  - generic: 5 AM
+  - generic: 6 AM
+  - generic: 7 AM
+  - generic: 8 AM
+  - generic: 9 AM
+  - generic: 10 AM
+  - generic: 11 AM
+  - generic: 12 PM
+  - generic: 1 PM
+  - generic: 2 PM
+  - generic: 3 PM
+  - generic: 4 PM
+  - generic: 5 PM
+  - generic: 6 PM
+  - generic: 7 PM
+  - generic: 8 PM
+  - generic: 9 PM
+  - generic: 10 PM
+  - generic: 11 PM
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - generic: repeat
+  - text: Team sync · 10:00 AM
+  - generic: Calendar setup review · 5:00 PM
+  - separator
+  - generic: Dentist
+  - generic: 8:00 AM – 9:00 AM
+  - generic: UI review quick event
+  - generic: 10:00 AM – 11:00 AM
+  - separator
+  - generic: "Client workshop: Acme rollout"
+  - generic: 9:00 AM – 11:00 AM
+  - generic: Board room
+  - generic: Busy
+  - generic: 11:00 AM – 12:00 PM
+  - generic: Release planning
+  - generic: 1:00 PM – 2:00 PM
+  - separator
+  - separator
+  - separator
+  - separator
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- generic: UI review quick event
+- generic: Mon, Nov 9, 2026 · 10:00 AM – 11:00 AM
+- button:
+- generic: 0 guests
+- generic "John Doe":
+  - generic: JD
+  - generic "online"
+- generic: John Doe · organizer
+- generic: calendar_month
+- text: John Doe
+- button "Delete":
+  - generic: Delete
+- button "Open and edit":
+  - generic: Open and edit

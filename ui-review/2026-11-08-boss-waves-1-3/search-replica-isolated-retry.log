@@ -1,0 +1,89 @@
+   Compiling tokio-util v0.7.20
+   Compiling moqui-core v0.1.0 (<mr-moqui>/crates/moqui-core)
+   Compiling rxml_proc v0.12.1
+   Compiling pnet_macros v0.35.0
+   Compiling logos-codegen v0.16.1
+   Compiling h2 v0.4.20
+   Compiling tower v0.5.3
+   Compiling tower-http v0.6.11
+   Compiling hyper v1.12.0
+   Compiling hyper-util v0.1.21
+   Compiling hyper-rustls v0.27.10
+   Compiling reqwest v0.13.5
+   Compiling tokio-stream v0.1.19
+   Compiling hyper-timeout v0.5.2
+   Compiling axum v0.8.9
+   Compiling rxml v0.14.0
+   Compiling moqui-lib v0.1.0 (<mr-moqui>/crates/moqui-lib)
+   Compiling tonic v0.14.9
+   Compiling tonic-prost v0.14.9
+   Compiling moqui-db v0.1.0 (<mr-moqui>/crates/moqui-db)
+   Compiling moqui-entity v0.1.0 (<mr-moqui>/crates/moqui-entity)
+   Compiling opentelemetry-proto v0.33.1
+   Compiling gix-transport v0.62.0
+   Compiling gix-protocol v0.68.0
+   Compiling minidom v0.19.0
+   Compiling reqwest-middleware v0.5.2
+   Compiling jid v0.12.3
+   Compiling gix v0.90.0
+   Compiling sqlx-core v0.9.0
+   Compiling prost-types v0.14.4
+   Compiling sqlx-postgres v0.9.0
+   Compiling reqwest-retry v0.9.1
+   Compiling reqwest-tracing v0.7.1
+   Compiling logos-derive v0.16.1
+   Compiling pnet_packet v0.35.0
+   Compiling miette-derive v7.6.0
+   Compiling miette v7.6.0
+   Compiling huskarl-core v0.10.10
+   Compiling moqui-git v0.1.0 (<mr-moqui>/crates/moqui-git)
+   Compiling moqui-devkit v0.1.0 (<mr-moqui>/crates/moqui-devkit)
+   Compiling mysql_common v0.37.3
+   Compiling turn-server-proto v0.7.3
+   Compiling sqlx v0.9.0
+   Compiling logos v0.16.1
+   Compiling postgresql_archive v0.22.0
+   Compiling xso_proc v0.3.0
+   Compiling mysql v28.0.4
+   Compiling moqui-rtc v0.1.0 (<mr-moqui>/crates/moqui-rtc)
+   Compiling rsipstack v0.7.12
+   Compiling postgresql_embedded v0.22.0
+   Compiling huskarl-crypto-native v0.11.1
+   Compiling xso v0.4.0
+   Compiling mail-auth v0.15.1
+   Compiling moqui-llm v0.1.0 (<mr-moqui>/crates/moqui-llm)
+   Compiling prost-build v0.14.4
+   Compiling russh-sftp v3.0.1
+   Compiling moqui-drivers v0.1.0 (<mr-moqui>/crates/moqui-drivers)
+   Compiling xmpp-parsers v0.23.0
+   Compiling moqui-mail v0.1.0 (<mr-moqui>/crates/moqui-mail)
+   Compiling huskarl v0.11.10
+   Compiling moqui-sip v0.1.0 (<mr-moqui>/crates/moqui-sip)
+   Compiling moqui-collab v0.1.0 (<mr-moqui>/crates/moqui-collab)
+   Compiling moqui-tui v0.1.0 (<mr-moqui>/crates/moqui-tui)
+   Compiling prost-reflect v0.16.5
+   Compiling protox-parse v0.10.0
+   Compiling moqui-channels v0.1.0 (<mr-moqui>/crates/moqui-channels)
+   Compiling moqui-dav v0.1.0 (<mr-moqui>/crates/moqui-dav)
+   Compiling moqui-tools v0.1.0 (<mr-moqui>/crates/moqui-tools)
+   Compiling moqui-report v0.1.0 (<mr-moqui>/crates/moqui-report)
+   Compiling moqui-xmpp v0.1.0 (<mr-moqui>/crates/moqui-xmpp)
+   Compiling tonic-prost-build v0.14.9
+   Compiling moqui-host v0.1.0 (<mr-moqui>/crates/moqui-host)
+   Compiling protox v0.10.0
+   Compiling tokio-xmpp v6.0.0
+   Compiling dev-aide v0.1.0 (<mr-moqui>/runtime/dev-component/dev-aide)
+   Compiling example v0.1.0 (<mr-moqui>/runtime/dev-component/example)
+warning: linker stderr: ld: __eh_frame section too large (max 16MB) to encode dwarf unwind offsets in compact unwind table, performance of exception handling might be affected
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `moqui-host` (test "it") generated 1 warning
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4m 19s
+     Running tests/it/main.rs (target/debug/deps/it-c61a01bc872c8ca3)
+
+running 1 test
+test search_replica::reads_go_to_the_replica_and_fresh_reads_wait_or_use_the_primary ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 197 filtered out; finished in 3.49s
+

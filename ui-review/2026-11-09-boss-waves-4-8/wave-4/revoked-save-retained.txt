@@ -1,0 +1,139 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Files
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "2"
+    - button "Chat":
+    - button "Notifications":
+      - status: "5"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Bob Developer":
+      - generic "Bob Developer":
+        - generic: BD
+        - generic "online"
+- main:
+  - generic: Search files
+  - textbox "Search files"
+  - button "Search":
+  - button "Everywhere":
+    - generic: Everywhere
+  - button "Sort":
+    - generic: Name
+  - button "List" [pressed]:
+  - button "Grid":
+  - button "Details":
+  - separator
+  - button "New":
+    - generic: New
+  - list:
+    - button "My files":
+      - generic: home_storage
+      - generic: My files
+    - generic: Drives
+    - button "Team":
+      - generic: folder_shared
+      - generic: Team
+    - button "Manage drives":
+      - generic: settings
+      - generic: Manage drives
+    - button "Records":
+      - generic: inventory_2
+      - generic: Records
+    - separator
+    - button "Shared with me":
+      - generic: folder_shared
+      - generic: Shared with me
+    - button "Shared by me":
+      - generic: share
+      - generic: Shared by me
+    - button "Recent":
+      - generic: schedule
+      - generic: Recent
+    - button "Favorites":
+      - generic: star
+      - generic: Favorites
+    - separator
+    - button "Trash":
+      - generic: delete
+      - generic: Trash
+  - separator
+  - generic: Storage · My files
+  - generic: 0 B used
+  - separator
+  - button "Shared with me":
+    - generic: Shared with me
+  - generic: chevron_right
+  - button "W4 review" [disabled]:
+    - generic: W4 review
+  - button "Upload":
+    - generic: Upload
+  - button "New folder":
+    - generic: New folder
+  - button "All":
+    - generic: All
+  - button "Folders":
+    - generic: folder
+    - generic: Folders
+  - button "Documents":
+    - generic: article
+    - generic: Documents
+  - button "Images":
+    - generic: image
+    - generic: Images
+  - button "Audio and video":
+    - generic: movie
+    - generic: Audio and video
+  - button "Archives":
+    - generic: folder_zip
+    - generic: Archives
+  - list:
+    - checkbox "Select all":
+    - text: Name
+    - generic: arrow_upward
+    - generic: Modified
+    - generic: By
+    - generic: Size
+    - separator
+    - button "Select roundtrip.txt roundtrip.txt 9:57 PM Bob Developer 44 B Actions":
+      - checkbox "Select roundtrip.txt":
+      - generic: description
+      - generic: roundtrip.txt
+      - generic: 9:57 PM
+      - generic: Bob Developer
+      - generic: 44 B
+      - button "Actions":
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- alert:
+  - generic: File not found
+  - button "X":
+    - generic: X
+- dialog:
+  - generic: roundtrip.txt
+  - button "Close dialog":
+  - separator
+  - generic: Text
+  - textbox "Text": Wave 4 revocation retry retained draft.
+  - generic: What changed (optional)
+  - textbox "What changed (optional)"
+  - button "Save":
+    - generic: Save
+  - button "Cancel":
+    - generic: Cancel

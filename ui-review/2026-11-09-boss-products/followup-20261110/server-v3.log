@@ -1,0 +1,113 @@
+ProductsPriceFixtures > the sample sale is available to scoped transaction statistics  PASSED (0.02s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 1.48s
+2026-11-10 05:20:20.119  WARN   [moqui-http] moqui_llm::run::pool  the agent pool runs 2 of the 8 concurrent runs llm-facade limits max-concurrent-runs asks for: the connection pool has room for no more beside the request and service workers
+Serving http://127.0.0.1:57820 (Ctrl-C to stop)
+2026-11-10 05:22:19.303  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:22:19.304  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:22:19.305  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100460 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:23:15.083  ERROR  [moqui-request-6] core::service::call  Service mantle.product.PriceServices.store#ProductPrice failed: Error: End must follow a valid price start
+                                                                     |     at validate (component://mr-mantle/service/mantle/product/PricePolicy.js:162:24)
+                                                                     |     at prepare (component://mr-mantle/service/mantle/product/PricePolicy.js:256:13)
+                                                                     |     at store (component://mr-mantle/service/mantle/product/PricePolicy.js:274:29)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/PricePolicy.js:402:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-30-9.generated.js:3:112)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-30-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:84:32)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Prices.js:12:70)
+                                                                     |     at store (component://mr-boss/service/ironstone/products/Prices.js:171:9)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:3:109)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:142)
+                                                                     |     at <eval> (eval_script:8:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PricePolicy.js').execute('store',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.PriceServices.store#ProductPrice service=mantle.product.PriceServices.store#ProductPrice
+2026-11-10 05:23:15.083  ERROR  [moqui-request-6] core::context::message  Error: End must follow a valid price start
+2026-11-10 05:23:15.083  ERROR  [moqui-request-6] core::service::call  Service ironstone.products.CatalogServices.store#ProductPrice failed: Error: Error: End must follow a valid price start
+                                                                     |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:85:69)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Prices.js:12:70)
+                                                                     |     at store (component://mr-boss/service/ironstone/products/Prices.js:171:9)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:3:109)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:142)
+                                                                     |     at <eval> (eval_script:8:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Prices.js').execute('store',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.CatalogServices.store#ProductPrice service=ironstone.products.CatalogServices.store#ProductPrice
+2026-11-10 05:23:15.083  ERROR  [moqui-request-6] core::context::message  Error: Error: End must follow a valid price start
+2026-11-10 05:23:15.083  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error: End must follow a valid price start
+                                                                                    |     at validate (component://mr-mantle/service/mantle/product/PricePolicy.js:162:24)
+                                                                                    |     at prepare (component://mr-mantle/service/mantle/product/PricePolicy.js:256:13)
+                                                                                    |     at store (component://mr-mantle/service/mantle/product/PricePolicy.js:274:29)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/PricePolicy.js:402:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-30-9.generated.js:3:112)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-30-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:84:32)
+                                                                                    |     at call (component://mr-boss/service/ironstone/products/Prices.js:12:70)
+                                                                                    |     at store (component://mr-boss/service/ironstone/products/Prices.js:171:9)
+                                                                                    |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:3:109)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:142)
+                                                                                    |     at <eval> (eval_script:8:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PricePolicy.js').execute('store',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.PriceServices.store#ProductPrice callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:23:19.315  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:23:19.315  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:23:19.316  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100461 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:24:15.246  ERROR  [moqui-request-5] core::context::message  Field cannot be empty (field recordId)
+2026-11-10 05:24:15.246  WARN   [moqui-request-5] core::service::call  not run, input failed validation: Field cannot be empty (for field recordId) service=ironstone.products.CatalogServices.get#CatalogRecord
+2026-11-10 05:24:15.246  WARN   [moqui-request-5] core::service::call  Found error(s) before service ironstone.products.CatalogServices.get#SharedContext, so not running service service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 05:24:15.250  ERROR  [moqui-request-5] core::web  Error found when sending JSON, the JSON is not a map so no errors were added: Field cannot be empty(for field Record ID of service Ironstone Products Catalog Services Get Catalog Record
+2026-11-10 05:26:03.017  WARN   [moqui-request-2] core::context::factory  artifact authorization failed stack=AT_XML_SCREEN:component://mr-boss/screen/Products/Products/VariantBuilder.xml:view, AT_XML_SCREEN:component://mr-boss/screen/Products/Products.xml:view, AT_XML_SCREEN:component://mr-boss/screen/Products.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot/apps.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot.xml:view
+2026-11-10 05:26:19.711  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:26:19.711  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:26:19.711  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100468 errors=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:27:19.791  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:27:19.791  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:27:19.791  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100469 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:27:28.776  ERROR  [moqui-request-3] core::service::call  Service ironstone.products.CatalogServices.find#Products failed: Error: Narrow product export to at most 200 matching products
+                                                                     |     at findProducts (component://mr-boss/service/ironstone/products/Catalog.js:653:28)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:3:110)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:15:122)
+                                                                     |     at <eval> (eval_script:41:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('findProducts', context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.CatalogServices.find#Products service=ironstone.products.CatalogServices.find#Products
+2026-11-10 05:27:28.777  ERROR  [moqui-request-3] core::context::message  Error: Narrow product export to at most 200 matching products
+2026-11-10 05:27:28.777  ERROR  [moqui-request-3] core::web  Internal error processing request: Error: cannot read property 'length' of null
+                                                           |     at <anonymous> (eval_script:30:42)
+                                                           |     at <eval> (eval_script:41:3)
+                                                           |     at generated line 30: productListPageRangeLow = productList.length ? pageIndex * pageSize + 1 : 0;
+                                                           |     after // end inline script
+2026-11-10 05:27:28.777  ERROR  [moqui-request-3] core::web  Internal error processing request: Error: cannot read property 'length' of null
+                                                           |     at <anonymous> (eval_script:30:42)
+                                                           |     at <eval> (eval_script:41:3)
+                                                           |     at generated line 30: productListPageRangeLow = productList.length ? pageIndex * pageSize + 1 : 0;
+                                                           |     after // end inline script
+2026-11-10 05:28:20.020  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:28:20.020  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:28:20.021  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100471 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:29:20.038  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=expire_Recordings_hourly error=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:29:20.038  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:29:20.039  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=expire_Recordings_hourly run=100474 errors=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:32:20.245  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:32:20.245  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:32:20.247  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100479 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:33:20.271  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:33:20.271  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:33:20.272  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100481 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+Stopped

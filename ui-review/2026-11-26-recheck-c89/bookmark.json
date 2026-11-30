@@ -1,0 +1,41 @@
+{
+  "create": 200,
+  "readerBefore": {
+    "status": 200,
+    "url": "/apps/dashboards/Dashboard?definitionId=c89-bookmark-board",
+    "title": true,
+    "lines": [
+      "C89 owner and reader dashboard"
+    ],
+    "error": false
+  },
+  "ownerBefore": {
+    "status": 200,
+    "url": "/apps/dashboards/Dashboard?definitionId=c89-bookmark-board",
+    "title": true,
+    "lines": [
+      "C89 owner and reader dashboard"
+    ],
+    "error": false
+  },
+  "unshare": 200,
+  "readerAfter": {
+    "status": 200,
+    "url": "/apps/dashboards/Dashboard?definitionId=c89-bookmark-board",
+    "title": false,
+    "lines": [
+      "Dashboard not available",
+      "This dashboard does not exist or is not shared with you."
+    ],
+    "error": false
+  },
+  "ownerAfter": {
+    "status": 200,
+    "url": "/apps/dashboards/Dashboard?definitionId=c89-bookmark-board",
+    "title": true,
+    "lines": [
+      "C89 owner and reader dashboard"
+    ],
+    "error": false
+  }
+}

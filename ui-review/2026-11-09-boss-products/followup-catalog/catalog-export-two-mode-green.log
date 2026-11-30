@@ -1,0 +1,56 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 05:31:38.574  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-5d49575c52820843/moqui.dump
+2026-11-10 05:31:44.622  WARN   [main] host::test_cmd::fixture  Restored in 6.0s
+2026-11-10 05:31:47.323  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.find#Products failed: Error: Narrow product export to at most 200 matching products
+                                                          |     at findProducts (component://mr-boss/service/ironstone/products/Catalog.js:653:28)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:15:122)
+                                                          |     at <eval> (eval_script:45:3)
+                                                          |     at renderSubscreen (native)
+                                                          |     at <anonymous> (eval_script:10:20)
+                                                          |     at renderSubscreen (native)
+                                                          |     at <anonymous> (eval_script:11:20)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('findProducts', context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.find#Products service=ironstone.products.CatalogServices.find#Products
+2026-11-10 05:31:47.323  ERROR  [main] core::context::message  Error: Narrow product export to at most 200 matching products
+2026-11-10 05:31:47.333  WARN   [main] core::screen::screen_test  Error messages from Products/List: Error: Narrow product export to at most 200 matching products
+2026-11-10 05:31:47.485  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.find#Products failed: Error: Narrow product export to at most 200 matching products
+                                                          |     at findProducts (component://mr-boss/service/ironstone/products/Catalog.js:653:28)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:15:122)
+                                                          |     at <eval> (eval_script:45:3)
+                                                          |     at renderSubscreen (native)
+                                                          |     at <anonymous> (eval_script:3:20)
+                                                          |     at renderSubscreen (native)
+                                                          |     at <anonymous> (eval_script:4:20)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('findProducts', context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.find#Products service=ironstone.products.CatalogServices.find#Products
+2026-11-10 05:31:47.485  ERROR  [main] core::context::message  Error: Narrow product export to at most 200 matching products
+2026-11-10 05:31:47.490  WARN   [main] core::screen::screen_test  Error messages from Products/List: Error: Narrow product export to at most 200 matching products
+2026-11-10 05:31:47.521  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.find#Products failed: Error: Narrow product export to at most 200 matching products
+                                                          |     at findProducts (component://mr-boss/service/ironstone/products/Catalog.js:653:28)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('findProducts', context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.find#Products service=ironstone.products.CatalogServices.find#Products
+2026-11-10 05:31:47.522  ERROR  [main] core::context::message  Error: Narrow product export to at most 200 matching products
+ProductsCatalog > catalog exports include the filtered find across pages and refuse more than 200 matches  PASSED (2.68s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 9.92s
+
+Feature time by component (serial):
+  mr-boss: 2.7s of 264s

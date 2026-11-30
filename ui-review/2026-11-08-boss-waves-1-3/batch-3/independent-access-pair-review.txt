@@ -1,0 +1,11 @@
+Independent access-pair evidence inspection
+
+Inspected chatter-positive-data.dom, files-positive-data.dom, cross-org-chatter-refused.dom and cross-org-files-refused.dom, and the Shared Chatter/RecordFiles screen transition definitions.
+
+Positive Chatter response explicitly identifies Bob Developer (ORG_ZIZI_BD), mantle.work.effort.WorkEffort BOSS_UI_TASK, visible=true, mayUpdate/canMessage/canSchedule=true and two attachment summaries. Positive files response has visible=true, canUpload=true and the same task title plus review-upload.txt (76 bytes) and commons-review-task.txt (50 bytes). This proves the positive request reaches an existing, populated authorized fixture, rather than an inaccessible/missing-record negative-only probe.
+
+Both negative response snapshots contain only visible=false and no record metadata, names or attachment summaries. That is consistent with the intentionally minimal refusal contract. Shared Chatter.xml maps request recordEntity and recordId into get#ChatterData(recordEntityName,recordId); Shared RecordFiles uses the corresponding record arguments for get#RecordFiles. The existing source access check runs before these response fields are constructed.
+
+Evidence limit: the raw negative DOMs do not include request URLs, query parameters or the signed-in actor. They cannot alone distinguish a same-record other-organization refusal from missing recordEntity/recordId. Coordinator reports these are matched same-record requests with the other-org staff identity; retain that exact URL/actor context alongside the snapshots before treating the pair as independently reproducible. No defect is inferred from the minimal response itself.
+
+This review inspected coordinator-driven evidence; it did not drive another browser journey, rerun tests or query the database.

@@ -1,0 +1,8 @@
+CalcGrid > an entity's rows open in Calc as a data sheet, and the document is saved, listed, exported and deleted  PASSED (2.18s)
+CalcGrid > in Dashboards an author starts a document over an entity, saves it, opens it from the list and deletes it  PASSED (1.64s)
+CalcGrid > in Calc a sheet is added, a formula over the data is typed in the bar, a cell is made bold, and Undo takes it back  PASSED (1.11s)
+CalcGrid > two pages on one document see each other, an edit in one shows in the other, and Discard takes it back in both  PASSED (2.25s)
+DataGrid > the grid edits, pastes a range, undoes, saves and exports  PASSED (1.78s)
+LoadRunner > a holder starts ServiceCall, follows and stops it, finds it in Runs and compares it with a second run  PASSED (15.91s)
+TerminalWalk > a shell on the server floats through another app and a reload, and comes back to a pane  PASSED (4.06s)
+7 features: 7 passed, 0 failed, 0 ignored, 0 skipped; 4 specs in 29.69s

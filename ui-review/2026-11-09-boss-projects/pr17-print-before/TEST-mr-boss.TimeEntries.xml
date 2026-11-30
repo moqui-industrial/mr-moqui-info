@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.TimeEntries" tests="7" failures="1" errors="0" skipped="6" time="1.130">
+  <properties><property name="file" value="mr-boss/test/Projects/TimeEntries.spec.js"/></properties>
+  <testcase name="joe logs time in TimeEntries&apos; dialog and finds it; bob, his line manager, sees it read only; john.doe sees it with the rates and the print link" classname="mr-boss.TimeEntries" time="0.882"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-boss/test/Projects/TimeEntries.spec.js:360]
+Condition not satisfied:
+
+johnPage.output.includes(&quot;entryDate_from=2027-01-11&quot;) &amp;&amp;
+                johnPage.output.includes(&quot;entryDate_thru=2027-01-17&quot;) &amp;&amp;
+                johnPage.output.includes(&quot;partyId=ORG_ZIZI_JD&quot;) &amp;&amp; !johnPage.output.includes(&quot;entryDate_thru=%7B%7D&quot;)
+
+  johnPage  -&gt;  {&quot;status&quot;:200,&quot;errors&quot;:&quot;&quot;,&quot;output&quot;:&quot;&lt;m-screen-context selection-form=\&quot;TimeEntryList\&quot;&gt;&lt;/m-screen...
+  johnPage.output  -&gt;  &quot;&lt;m-screen-context selection-form=\&quot;TimeEntryList\&quot;&gt;&lt;/m-screen-context&gt;\n&lt;div class=\&quot;row items-c...
+  johnPage.output.includes(&quot;entryDate_from=2027-01-11&quot;)  -&gt;  true
+  johnPage.output.includes(&quot;entryDate_from=2027-01-11&quot;) &amp;&amp;
+                johnPage.output.includes(&quot;entryDate_thru=2027-01-17&quot;)  -&gt;  true
+  johnPage  -&gt;  {&quot;status&quot;:200,&quot;errors&quot;:&quot;&quot;,&quot;output&quot;:&quot;&lt;m-screen-context selection-form=\&quot;TimeEntryList\&quot;&gt;&lt;/m-screen...
+  johnPage.output  -&gt;  &quot;&lt;m-screen-context selection-form=\&quot;TimeEntryList\&quot;&gt;&lt;/m-screen-context&gt;\n&lt;div class=\&quot;row items-c...
+  johnPage.output.includes(&quot;entryDate_thru=2027-01-17&quot;)  -&gt;  true
+  johnPage.output.includes(&quot;entryDate_from=2027-01-11&quot;) &amp;&amp;
+                johnPage.output.includes(&quot;entryDate_thru=2027-01-17&quot;) &amp;&amp;
+                johnPage.output.includes(&quot;partyId=ORG_ZIZI_JD&quot;)  -&gt;  true
+  johnPage  -&gt;  {&quot;status&quot;:200,&quot;errors&quot;:&quot;&quot;,&quot;output&quot;:&quot;&lt;m-screen-context selection-form=\&quot;TimeEntryList\&quot;&gt;&lt;/m-screen...
+  johnPage.output  -&gt;  &quot;&lt;m-screen-context selection-form=\&quot;TimeEntryList\&quot;&gt;&lt;/m-screen-context&gt;\n&lt;div class=\&quot;row items-c...
+  johnPage.output.includes(&quot;partyId=ORG_ZIZI_JD&quot;)  -&gt;  true
+  johnPage.output.includes(&quot;entryDate_from=2027-01-11&quot;) &amp;&amp;
+                johnPage.output.includes(&quot;entryDate_thru=2027-01-17&quot;) &amp;&amp;
+                johnPage.output.includes(&quot;partyId=ORG_ZIZI_JD&quot;) &amp;&amp; !johnPage.output.includes(&quot;entryDate_thru=%7B%7D&quot;)  -&gt;  false
+  !johnPage.output.includes(&quot;entryDate_thru=%7B%7D&quot;)  -&gt;  false
+  johnPage  -&gt;  {&quot;status&quot;:200,&quot;errors&quot;:&quot;&quot;,&quot;output&quot;:&quot;&lt;m-screen-context selection-form=\&quot;TimeEntryList\&quot;&gt;&lt;/m-screen...
+  johnPage.output  -&gt;  &quot;&lt;m-screen-context selection-form=\&quot;TimeEntryList\&quot;&gt;&lt;/m-screen-context&gt;\n&lt;div class=\&quot;row items-c...
+  johnPage.output.includes(&quot;entryDate_thru=%7B%7D&quot;)  -&gt;  true
+</failure></testcase>
+  <testcase name="the bulk changes keep the lock: a submitted week&apos;s entry changes only in its money, by john.doe; an open week&apos;s is moved and retyped" classname="mr-boss.TimeEntries" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+  <testcase name="joe imports a Time entries CSV through the wizard: the bad rows are named and the others imported; the same file again skips them" classname="mr-boss.TimeEntries" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+  <testcase name="the Today source gives joe&apos;s running timer and his week to submit; Stop in the Today panel stops the timer" classname="mr-boss.TimeEntries" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+  <testcase name="ProjectDetail&apos;s Time tab renders the project&apos;s time with its totals; a work item&apos;s All time shows the time logged on it" classname="mr-boss.TimeEntries" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+  <testcase name="TimeSettings keeps the policy and the work types offered; MyTime and the entry dialog offer them" classname="mr-boss.TimeEntries" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+  <testcase name="a Projects manager who is not payroll: joe&apos;s worker rate is left out of his row and the dialog, and saving one is refused" classname="mr-boss.TimeEntries" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+</testsuite>

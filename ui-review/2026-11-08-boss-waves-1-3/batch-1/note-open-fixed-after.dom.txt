@@ -1,0 +1,88 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Notes
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "5"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - generic: Notes
+  - button "New note":
+    - generic: New note
+  - generic: Search notes
+  - textbox "Search notes"
+  - list:
+    - button "UI review notification retest Open should work as soon as the success action appears. 5:25 PM Pin":
+      - generic: UI review notification retest
+      - generic: Open should work as soon as the success action appears.
+      - generic: 5:25 PM
+      - button "Pin":
+    - 'button "Conference talk draft Opening: why we moved to IronStone. Nov 3 Pin"':
+      - generic: Conference talk draft
+      - generic: "Opening: why we moved to IronStone."
+      - generic: Nov 3
+      - button "Pin":
+  - generic: UI review notification retest
+  - generic: Saved just now
+  - button:
+  - button "History":
+    - generic: History
+  - button:
+  - generic: Add a tag
+  - textbox "Add a tag"
+  - status:
+    - generic: cloud_done
+    - generic: Up to date
+  - button "Expand \"Paragraph\"":
+    - generic: Paragraph
+    - generic: arrow_drop_down
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Strikethrough":
+  - separator
+  - button "Bulleted list":
+  - button "Numbered list":
+  - separator
+  - button "Link":
+  - button "Image":
+  - button "Table":
+    - generic: arrow_drop_down
+  - button "Code":
+  - button "Code block":
+  - button "Quote":
+  - separator
+  - button "Undo":
+  - button "Redo":
+  - textbox:
+    - paragraph: Open should work as soon as the success action appears.
+  - generic: Linked tasks and requests
+  - generic: None yet
+  - generic: Link a task, event or request (id or words)
+  - combobox "Link a task, event or request (id or words)"
+  - generic: arrow_drop_down
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- tooltip "Messages"

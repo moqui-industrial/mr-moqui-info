@@ -1,0 +1,22 @@
+   Compiling moqui-core v0.1.0 (<mr-moqui>/crates/moqui-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 7.05s
+     Running unittests src/lib.rs (target/debug/deps/moqui_core-4c681bcd802199d6)
+
+running 1 test
+test screen::tests::tui::a_separate_subscreen_menu_keeps_nested_navigation_and_renders_content_once ... FAILED
+
+failures:
+
+---- screen::tests::tui::a_separate_subscreen_menu_keeps_nested_navigation_and_renders_content_once stdout ----
+
+thread 'screen::tests::tui::a_separate_subscreen_menu_keeps_nested_navigation_and_renders_content_once' (6109984) panicked at crates/moqui-core/src/screen/tests/tui.rs:1689:28:
+nested menu missing: {"c":[{"c":[{"c":[{"id":"widgets/label","t":"text","text":"Content Projection"}],"id":"subscreens","t":"active"}],"id":"Outer","items":[{"active":true,"title":"Stock","url":"/Stock"},{"active":false,"title":"Other","url":"/Other"}],"kind":"tab","t":"subscreens"}],"focus":"","messages":{"errors":[],"info":[],"validationErrors":[]},"parameters":{"lastStandalone":"3"},"screen":{"extraPathCount":0,"path":"/Stock/Projection","pathList":["Stock","Projection"],"renderModes":["all"],"standalone":0,"title":"Projection"},"v":1}
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    screen::tests::tui::a_separate_subscreen_menu_keeps_nested_navigation_and_renders_content_once
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 1647 filtered out; finished in 0.06s
+
+error: test failed, to rerun pass `-p moqui-core --lib`

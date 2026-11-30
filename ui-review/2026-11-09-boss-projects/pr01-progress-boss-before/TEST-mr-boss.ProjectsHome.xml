@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.ProjectsHome" tests="3" failures="3" errors="0" skipped="0" time="0.916">
+  <properties><property name="file" value="mr-boss/test/Projects/ProjectsHome.spec.js"/></properties>
+  <testcase name="a manager&apos;s Home: the counters with the projects at risk, my work items, the recent changes and the projects I manage" classname="mr-boss.ProjectsHome" time="0.595"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-boss/test/Projects/ProjectsHome.spec.js:37]
+Condition not satisfied:
+
+home.myWorkProgress?.open == home.counts.myOpen
+|                         |  |    |      |
+11                        |  |    |      4
+                          |  |    {&quot;myOpen&quot;:4,&quot;dueWeek&quot;:2,&quot;overdue&quot;:0,&quot;reviewsWaiting&quot;:1,&quot;hoursWeek&quot;:0.5,&quot;expectedWeek&quot;:40,&quot;timeshe...
+                          |  {&quot;isManager&quot;:true,&quot;counts&quot;:{&quot;myOpen&quot;:4,&quot;dueWeek&quot;:2,&quot;overdue&quot;:0,&quot;reviewsWaiting&quot;:1,&quot;hoursWeek&quot;:0.5...
+                          false
+</failure></testcase>
+  <testcase name="a team member&apos;s Home has the team&apos;s counters, the work assigned to him and the projects he is on" classname="mr-boss.ProjectsHome" time="0.131"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-boss/test/Projects/ProjectsHome.spec.js:68]
+Condition not satisfied:
+
+home.myWorkProgress?.open == home.counts.myOpen
+|                         |  |    |      |
+10                        |  |    |      7
+                          |  |    {&quot;myOpen&quot;:7,&quot;dueWeek&quot;:1,&quot;overdue&quot;:2,&quot;reviewsWaiting&quot;:0,&quot;hoursWeek&quot;:0,&quot;expectedWeek&quot;:40,&quot;timesheet...
+                          |  {&quot;isManager&quot;:false,&quot;counts&quot;:{&quot;myOpen&quot;:7,&quot;dueWeek&quot;:1,&quot;overdue&quot;:2,&quot;reviewsWaiting&quot;:0,&quot;hoursWeek&quot;:0,...
+                          false
+</failure></testcase>
+  <testcase name="a user on no project sees the first-run card" classname="mr-boss.ProjectsHome" time="0.109"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-boss/test/Projects/ProjectsHome.spec.js:98]
+Condition not satisfied:
+
+home.myWorkProgress?.open == 0 &amp;&amp; home.myWorkProgress?.done == 0
+|                         |    |
+undefined                 |    false
+                          false
+</failure></testcase>
+</testsuite>

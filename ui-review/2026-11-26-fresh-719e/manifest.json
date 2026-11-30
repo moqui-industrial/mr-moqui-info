@@ -1,0 +1,200 @@
+{
+  "comparisonStart": "d10e22fde7b0105a5676cc39dc4ad76bcf38568b",
+  "checkout": "719e1ddf966584bc2d4b82cd7b8d4c4c652e0ef2",
+  "date": "2026-11-26",
+  "timezone": "America/Chicago",
+  "executionClock": "See dated server error, source/receiver millisecond instants and hosted job start/finish values. Browser and test times use the local review machine.",
+  "executable": {
+    "sha256": "7e6551a29f72cf006cbde36e7e7b9c22c2b7e9f23d85185684e86df091689fe0",
+    "versionAndFeatures": "moqui 0.1.0 (maximal): axum, calc, channels, cluster-tls, collab, dav, devkit, devtools, edge, embedded-postgres, git, http, image, imap, inbound-smtp, instances, llm, mysql, overture, pdf, postgres, print, rtc, sip, smtp, ssh, sso, telemetry, test-client, tools, tui, vault, web-push, xlsx, xmpp",
+    "provenance": "Release executable copied from the sibling checkout at the same framework HEAD. The focused native Chromium gates used the local Cargo test build. Offline webroot assets rebuilt in the execution checkout and copied into the fixture.",
+    "browserAssetsManifestSha256": "f38bbc6fe2f649b93b4c93a48d48f58e1528ddc7c472bf66af4175e547ef4372"
+  },
+  "componentTrees": {
+    "base/framework": "e46185a86d4f9c7e07bb4dbdf06892e3e78a1b50",
+    "base/webroot": "5ec6494f7b5358af3ede89f10f76b0af639e0ca5",
+    "base/tools": "5861db6cbf85c15e570a88cc9323ce64712efd2a",
+    "base/basic-comms": "bc4bceaf25106d9ef36db6d8d8dd1bf9fb8d8c7b",
+    "dev/dev-aide": "85a3f8ad0d3a2ad8f9880d335f04b406e69bc773",
+    "dev/example": "e6b3508384594291991a75715b9fa2cdef7dd49b"
+  },
+  "assets": {
+    "mapChunks": "See live.json. Browser requested the current OpenLayers chunk and CSS from localhost.",
+    "editorWorker": "See editor.txt and keymaps.txt for the TypeScript compiler worker, declarations, and the editor libraries.",
+    "rebuiltAssetSummary": "       Built 47 npm libraries of webroot: 186 files in screen/webroot/libs"
+  },
+  "ports": {
+    "19874": "main review and receiving database",
+    "19875": "independent sending database",
+    "19876": "shared Dev AIDE editor",
+    "19877": "group server, Git and registered CI runner endpoint",
+    "19878": "successive isolated snapshot databases for the four-tile COG and the explicit Gallery record link"
+  },
+  "actors": {
+    "maps.walk": "Maps owner and record writer",
+    "maps.local": "local registered archive profile",
+    "john.doe": "independent Maps share reader, administrator and Dev AIDE owner in separate sessions",
+    "fresh.contrib": "Fixture Contributor in second browser context",
+    "otherFixtures": "MapsWalkFixtures restricted reader, hosted repository viewer, scoped Dev AIDE service actors, BasicComms test sender and callee"
+  },
+  "fixtures": {
+    "maps": [
+      "OUTLINE",
+      "MAPS_WALK_RECORDS",
+      "MAPS_WALK_HARBOR",
+      "LOCAL_PROTOMAPS_LIGHT",
+      "US 60601",
+      "Florence Overture data"
+    ],
+    "sync": [
+      "FRESH_SPLIT",
+      "FRESH_NEXT"
+    ],
+    "viewerTime": "FRESH_ZONE",
+    "git": [
+      "fresh-ci",
+      "e956be65f152b2491f93bc426635fa0d8a591bb0",
+      "Review.txt:2",
+      "fresh-runner"
+    ],
+    "other": [
+      "fresh-review manual Recovery adapter",
+      "fresh-geo-board dashboard"
+    ],
+    "raster": "FRESH_COG, EPSG:3857, origin −2560,2560, 10 m pixels, 512 pixels square, four 256×256 grey tiles",
+    "recordLink": "FRESH_GALLERY_ROUTE, Maps record LOCATED to Gallery enumeration RELATED",
+    "nativeTerminal": "review-site/Terminal.txt in an in-process runtime"
+  },
+  "viewports": [
+    "1920×1080 Material light and dark",
+    "1280×800",
+    "390×844",
+    "120×40 native TUI"
+  ],
+  "executionResults": {
+    "browser": "31 features: 31 passed, 0 failed, 0 ignored, 0 skipped; 5 specs in 53.75s",
+    "terminal": "7 features: 7 passed, 0 failed, 0 ignored, 0 skipped; 3 specs in 11.80s",
+    "rules": "154 features: 134 passed, 10 failed, 0 ignored, 10 skipped; 28 specs, 1 spec setup or cleanup failures in 24.95s",
+    "editor": "167 features: 165 passed, 2 failed, 0 ignored, 0 skipped; 7 specs in 21.51s",
+    "vectors": "25 features: 25 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 3.10s",
+    "provider": "25 features: 25 passed, 0 failed, 0 ignored, 0 skipped; 4 specs in 6.36s",
+    "ogc-series": "3 features: 3 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 3.62s",
+    "geo": "10 features: 10 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 6.53s",
+    "geo-cancel": "2 features: 2 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 22.20s",
+    "extra-editor": "45 features: 45 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 14.22s",
+    "extra-guided": "15 features: 15 passed, 0 failed, 0 ignored, 0 skipped; 4 specs in 5.64s",
+    "report-client": "91 features: 90 passed, 1 failed, 0 ignored, 0 skipped; 2 specs in 14.92s",
+    "gates": "test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 27 filtered out; finished in 73.40s",
+    "native": "test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 271 filtered out; finished in 21.73s",
+    "context": "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 272 filtered out; finished in 6.85s",
+    "mentions": "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2212 filtered out; finished in 0.62s",
+    "zones": "8 features: 8 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 4.08s",
+    "keymaps": "55 features: 55 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 3.98s",
+    "fixtures": "22 features: 22 passed, 0 failed, 0 ignored, 0 skipped; 3 specs in 5.03s",
+    "issues": "test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 271 filtered out; finished in 11.52s",
+    "rule-consumer": "test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 270 filtered out; finished in 15.97s",
+    "recovery-native": "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 272 filtered out; finished in 3.39s",
+    "recovery-form": "1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 4.14s"
+  },
+  "runAccounting": [
+    "The initial current rules sweep ran with outside requests off. MapsConfig setup and provider-dependent features failed or skipped. See provider.txt and ogc-series.txt for the reruns with recorded providers. The original suite includes OGC proxy and invalid-document branches outside the selected user walks that were not repeated.",
+    "The first editor sweep lacked the schema-operation vectors. vectors.txt shows their rerun. The first report/static golden check lacked render fixtures. extra-editor.txt records the rerun. The first keymap run lacked the Autodoc Mermaid golden. keymaps.txt records its complete rerun.",
+    "Before pinning the executable and building the assets, preflight exposed missing runtime features and stale static bundles. These runs were excluded. The first hosted container fixture lacked moqui ci-run and was replaced with a registered local runner. The final two separate execution modes of the working-tree job are recorded in runner.json.",
+    "Feature counts overlap between focused reruns. They should not be added to produce an activity total."
+  ],
+  "cleanup": {
+    "verifiedAt": "2026-11-26T15:40:20-06:00",
+    "listeners": "No TCP listener on 19874–19878 after stopping the five review processes.",
+    "jobsAndContainers": "All registered-runner attempts ended. The earlier exited 127 container was removed. Docker listed no review containers or matching volumes.",
+    "settingsAndActors": "All changed grants, preferences, saved views, Recovery records and schedules belonged to disposable databases. No benchmark or job schedule was installed on the shared development runtime. All review scratch database directories named in the test logs were absent.",
+    "files": "Verified the disposable editor Git root and target/fresh-review-719e were removed, including browser profiles, runner credentials and temporary runtime copies. Retained the review evidence and build caches."
+  },
+  "results": {
+    "originalActivityIds": 147,
+    "reselectedOriginalIds": 35,
+    "historicalOnlyOriginalIds": 112,
+    "newActivityIds": 16,
+    "newIdsSelectedLocalOutcomesDemonstrated": 13,
+    "newIdsWithConditionalExternalBranches": [
+      "MAP-07",
+      "DEVW-14"
+    ],
+    "newIdWithObservedFailure": "MAP-08",
+    "newFindings": [
+      "AI-UI-006 P2",
+      "DASH-UI-006 P2"
+    ],
+    "physicalDeviceEvidence": false
+  },
+  "fixtureChecks": {
+    "tools": "fixtures.txt",
+    "retry": "map-retry.json",
+    "renderedRaster": "raster.json",
+    "zonePair": "zones.txt",
+    "recipient": "mentions.txt and PushDevice in rules.txt",
+    "coediting": "coedit.json and resolve.json",
+    "genuineJobRetry": "hosted-ci.json and checks-ui.json",
+    "receiverBoundary": "sync-consecutive.json",
+    "numericControl": "detail-numeric.json"
+  },
+  "evidenceSha256": {
+    "archive-interrupted.jpg": "44f83dc8cd5322aab5aa44d5b040d4771db87514ed9f94f3f4161f853833f61b",
+    "archive-recovered.jpg": "ca124693da69f1d1106e9296a077b1886d74939cd0f5725e5eb1183af62e1901",
+    "browse-1280.jpg": "57fe72e9902e919e0c9ed90e1325753eee704c811c9c42e22febb5e085e1ac30",
+    "browse-dark.jpg": "bc52bb26c492f32c9037154e5127d71c9fe9b4fe023ce79d4d7fe567a8783992",
+    "browse-desktop.jpg": "11685d4627363beb749f2caeadd238485f605dfc12e66152d406e3492695625e",
+    "browse-phone.jpg": "fefc913caa6ad30a5cada8f5eaeac4c48accea1640ff3c129faa16184004e929",
+    "browser.txt": "1bdc54fda6236147bccc2031e15a63c111c3a5154d243410eddb5e4eb61cac7c",
+    "changes.tsv": "0885112ae15ca5b7cb34798abbda1b0df2a9c549096e49277522c7087abd4373",
+    "checks-ui.json": "cfe983a596ee8ffde02f62e6da903ea94aa971f6b35b14d86b4512d850fb6a55",
+    "coedit.json": "5eac2f2f9b72e9b738ff34c831343c836645c0fff0b8bac03c30c2a9e87d0c2b",
+    "context.txt": "8349519998e88138c933eef1e1ad6ff3bfd5aefe29e286db72e41cd3e32b7c52",
+    "control.json": "6cf93619a45a3ce9f747dd1ff4f1e637783b3105734f21d5ea5d0599d8292435",
+    "dashboard-drill.json": "110d54c69f630014c30005c010a4084b268be6a10798a609af31f78d34b0a682",
+    "detail-numeric.json": "59d255f78b00d06c476571d682a3610e633f1834e70744b7b9c22f5c2db02d6c",
+    "editor.txt": "454149a7acc60dc36002304ed4d80430d5b3fe2d2f3b6a8688c32b57aa74b49f",
+    "extent.json": "0c945a82c4557b5c8e2bf09ef2ab14db8d8e05e9d23617241bbfab77ce9bdc19",
+    "extra-editor.txt": "42f42738684fdf8d881702b8cc45d0a398f671f33a8bd699d05eab8f553b6508",
+    "extra-guided.txt": "92a72cf3c6bb4027b458a7aab51fb5503354514c6f2ffd00d60a08f0c4152ff2",
+    "fixtures.txt": "5001476f24c45e19f76bbd13d7d3f17b209b2ac74541a1a8058fdf11c9d73741",
+    "gates.txt": "64b73fcb7b04de4bf887dd3f3c69105683a86ee1b4e88fccfcd926b537d95433",
+    "geo-cancel.txt": "4e36578289a3ec003615bcd360a6dd35ccdb2e6a1cbf7d0e4b586044e43dff4e",
+    "geo.txt": "aa638775136c9dfc8f8bd4d0c6d2f31e72aafa607d32570d568ab46f437f57df",
+    "hosted-ci.json": "3a6842fcf1c93b6dce7d34482ecb1202381419bd73e7fc44c99679629682f7f4",
+    "interactive-tui.txt": "cec5163d4b365593ffb8f4a024750beb8b66d70d13d4b8a4fe66c0eb1fcae966",
+    "inventory.json": "8616416b3b23f678ac3e3bdb9bf012c84fdb3807de850bb760dc74e6a8bc9583",
+    "issues.txt": "8b7305aa8b3dcd5bad15b96b079fbb2a687fad607a6ccc36487384ad245ce30b",
+    "keymaps.txt": "899fdea29572a58fb5c21a85e43646c51030959ab79e785c0526ddcf13833e1c",
+    "layers-phone.jpg": "3048bf3e6607709bccfa1ebde3916444072d461f700228982fed285d1af36ee2",
+    "live.json": "1b0fdba244d9e1d0b88ee69fa1a9f5e5a8806c8e2b14509ab64bb29aecdba902",
+    "map-retry.json": "96b98f9c8e578be462afb8bb23cf7b81cd3cc4d2abc3af5857ad80583c8799db",
+    "maps-modes.json": "6b550b8a9e8e7db69b61adbef3134800223c1f3a83a8e8db565efbdabb1a5561",
+    "mentions.txt": "070b7a640513d4dd73cf914bb0bc948bcba5c629d27bb1624d1aa07cda5d65c7",
+    "native.txt": "17afee53eafa77503a03e6acc36f0f374031c1fab35209ea1282c17a29757aca",
+    "numeric-error.txt": "6efd91c450b1ee1dc33e7299b9761a55e2f2f872a657d10d1df3499c21cdfe3f",
+    "ogc-series.txt": "0ea8554d5062ed26fde6ac787e4e08a51a97e2d15aa591516d7b5492155cc82b",
+    "overlay.json": "84e29c310bbc4699ff7939309c6843fcef28df3379879667d9d7994ca7008466",
+    "provider.txt": "a17af0fc8dd7df867484ed7aac5b1e0721044f9f7478cfd8dead34b89b6b4162",
+    "raster.json": "ec990f3720bd3370df3f32d2e618f0ff7c241dc2734d96538cb161988b2ab627",
+    "raster.png": "28a88e4d182085357b1b9c6c23ed138040f7b262c256fe21446d3b35ef4c2deb",
+    "record-link.json": "096b99dd41fc2995944d6460ab338ad443dac36d029672854935e6fa190e4b5e",
+    "recovery-form.txt": "de17d8c7861bf8e8c0f516ac080ad175501d22721203e2d7e27b4e7808b92b41",
+    "recovery-native.txt": "efc9ac26886142b0007c4fcd12ab027f21b5032ca7c438413102b3f4df33bfcd",
+    "report-client.txt": "0d3c09a43aa31e95099d43297478b30c1281d52825aaa8ef41061714862273ed",
+    "resolve.json": "4d732790629efbbdce67b7cce83f5478d286ec718140bfe7e47764f3f8e14d6a",
+    "rule-consumer.txt": "578cb289231dbc1f9e07ecdce81bc10ee3fa4984231060035ccbbab404d2f5e6",
+    "rules.txt": "4fba28024aec5b688261424cfbe16a6a2c68a7093f7856fb5984cbaefe91eb4d",
+    "runner.json": "842e12deb0dc8d9cd073c9fe3d844dd70f7be2ab0106375550dee3e4dd676561",
+    "sync-consecutive.json": "bb8e13b311cfa0dfd98d2cb59c6dbbc94eb74fe4f0802d28a751977a6693af98",
+    "sync.json": "b7c64e4bbc8089e3818dad17331859684acadd6feb0de2a4ab3a3c75ba78ae64",
+    "terminal-workspace.txt": "6e0d3110530468ce823ff339462096a586215e4c1712c312350c56c0dc3dd823",
+    "terminal.txt": "ac1229125443c6d6938e862211ca93d71d73f90eaeda384625d4c45331e2f255",
+    "vectors.txt": "da80a246858328dac5b3a7bfe8852bd7ab6b6087d9e82cefd5e47c43485b00a6",
+    "workspace-1280.jpg": "85cf4d66053fe4a7426e5314d594739f6f7f7c8d8034c2ca532197837e7d28be",
+    "workspace-dark.jpg": "2ddd52cfa99ae15d4d6ad4349ed9415e8ca4bbb11bf3f2640e94f03e52134fae",
+    "workspace-layout.json": "a22d49b456cfb6e251c5abfbcdda807d8b3e2b899615b6fcac7b451482ac148f",
+    "workspace-light.jpg": "e0988d10672d54bcbbdf8a5bedeadfe3e7779e1e5a848a805ae673648016f722",
+    "workspace-phone.jpg": "cb111f814e7221271db3a7f1ec9660254f585f7c9bad2b7da4c69485295b0e99",
+    "zones.txt": "bc22653a42c4ebdde18d6b274542e6cf9d39d7f7253e57cf4f15a7d6786920eb"
+  }
+}

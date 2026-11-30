@@ -1,0 +1,375 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - generic: Terminal UI
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "T Terminal UI":
+      - /url: /qapps/Terminal
+      - generic: T
+      - generic: Terminal UI
+    - link "Commons":
+      - /url: /qapps/Commons/Home
+      - generic: hub
+      - generic: Commons
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - textbox "Terminal input" [active]
+  - generic: Commons ▸ Contacts ▸ Contacts
+  - generic: Today 4 Email 1 Messages 1 Overdue 3 Updates 3 joe.developer Sun 19:30
+  - generic: ─────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  - generic: ▾ Commons
+  - generic: │
+  - generic: Contacts
+  - generic: Home
+  - generic: │
+  - generic: "[1]New contact"
+  - generic: ▶ Contacts
+  - generic: │
+  - generic: "[2]Import"
+  - generic: "[3]Print"
+  - generic: Calendar
+  - generic: │
+  - generic: Search
+  - generic: ":"
+  - generic: "[____________________]"
+  - generic: ▣ render-mode has a browser-only part · o=Open in browser
+  - generic: Tasks
+  - generic: │
+  - generic: Show .
+  - generic: ":"
+  - generic: "[All contacts ▾]"
+  - generic: Alex Rivera
+  - generic: Requests
+  - generic: │
+  - generic: < Find >
+  - generic: "[80]Star"
+  - generic: Files
+  - generic: │
+  - generic: "[4]A"
+  - generic: "[5]B"
+  - generic: "[6]C"
+  - generic: "[7]D"
+  - generic: "[8]E"
+  - generic: "[9]F"
+  - generic: Person · BOSS_DEMO_CON_ALEX · Customer
+  - generic: Knowledge
+  - generic: │
+  - generic: "[10]G"
+  - generic: "[11]H"
+  - generic: "[12]I"
+  - generic: "[13]J"
+  - generic: "[14]K"
+  - generic: "[15]L"
+  - generic: ▣ render-mode has a browser-only part · o=Open in browser
+  - generic: Notes
+  - generic: │
+  - generic: "[16]M"
+  - generic: "[17]N"
+  - generic: "[18]O"
+  - generic: "[19]P"
+  - generic: "[20]Q"
+  - generic: "[21]R"
+  - generic: ▣ render-mode has a browser-only part · o=Open in browser
+  - generic: Notifications
+  - generic: │
+  - generic: "[22]S"
+  - generic: "[23]T"
+  - generic: "[24]U"
+  - generic: "[25]V"
+  - generic: "[26]W"
+  - generic: "[27]X"
+  - generic: "[ More ▾ ]"
+  - generic: Settings
+  - generic: │
+  - generic: "[28]Y"
+  - generic: "[29]Z"
+  - generic: ▣ render-mode has a browser-only part · o=Open in browser
+  - generic: ▾ Home
+  - generic: │
+  - generic: 193 contacts
+  - generic: ┌─
+  - generic: Name
+  - generic: ───────────────────────────────┐
+  - generic: ┌─
+  - generic: Contact info
+  - generic: ───────────────────────┐
+  - generic: ┌─
+  - generic: Addresses
+  - generic: ────────────────────────────┐
+  - generic: │
+  - generic: ─────────────────────────────────────────│─
+  - generic: Full name
+  - generic: ":"
+  - generic: Alex Rivera
+  - generic: │
+  - generic: │
+  - generic: Address or number / Purpose
+  - generic: ▸
+  - generic: │
+  - generic: │
+  - generic: Address / Purpose
+  - generic: Row Actions
+  - generic: │
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[30]Alex Rivera · alex.rivera@examp"
+  - generic: └──────────────────────────────────────┘
+  - generic: │
+  - generic: ──────────────────────────────
+  - generic: │
+  - generic: │
+  - generic: ────────────────────────────────
+  - generic: │
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[31]Ana Designer · Ziziwork Services · …"
+  - generic: │
+  - generic: Email · Primary Address
+  - generic: │
+  - generic: │
+  - generic: No rows match
+  - generic: │
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[32]Bob Acme · bob.acme@test.com"
+  - generic: │
+  - generic: Rows 1–1 of 1 · Page 1/1
+  - generic: │
+  - generic: │
+  - generic: Rows 0 of 0
+  - generic: │
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[33]Bob Developer · Ziziwork Services ·…"
+  - generic: └──────────────────────────────────────┘
+  - generic: │
+  - generic: No address yet
+  - generic: │
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[34]Casey Morgan · casey.morgan@example…"
+  - generic: └────────────────────────────────────────┘
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[35]Dana Reyes · dana.reyes@acme.ex"
+  - generic: ┌─
+  - generic: Organization and title
+  - generic: ─────────────────────────────────────────────────────────────────────────────────────────────────┐
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[36]Demo Consultant"
+  - generic: │
+  - generic: Organization / Title
+  - generic: Row Actions
+  - generic: │
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[37]Demo Contractor"
+  - generic: │
+  - generic: ───────────────────────────────────
+  - generic: │
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[38]Gob Bluth"
+  - generic: │
+  - generic: No rows match
+  - generic: │
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[39]Joe Developer · Ziziwork Servic"
+  - generic: │
+  - generic: s ·
+  - generic: Rows 0 of 0
+  - generic: │
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[40]John Doe"
+  - generic: │
+  - generic: No organization
+  - generic: │
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[41]Jordan Lee · jordan.lee@example"
+  - generic: └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[42]Pat Quinn · Owner · Quinn Consu"
+  - generic: ┌─
+  - generic: Relationships
+  - generic: ──────────────────────┐
+  - generic: ┌─
+  - generic: Books and groups
+  - generic: ───────────────────┐
+  - generic: ┌─
+  - generic: Notes
+  - generic: ────────────────────────────────┐
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[43]Patricia Quinn · pat.quinn@quin"
+  - generic: │
+  - generic: co.
+  - generic: Relationship / Name / Since
+  - generic: ▸
+  - generic: │
+  - generic: │
+  - generic: "[ Add… ]"
+  - generic: │
+  - generic: │
+  - generic: No notes
+  - generic: │
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[44]Purchasing Buyer"
+  - generic: │
+  - generic: ──────────────────────────────
+  - generic: │
+  - generic: │
+  - generic: Book / Groups
+  - generic: Row Actions
+  - generic: │
+  - generic: └────────────────────────────────────────┘
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[45]Sam Patel · sam.patel@example.o"
+  - generic: │
+  - generic: g
+  - generic: No rows match
+  - generic: │
+  - generic: │
+  - generic: ────────────────────────────
+  - generic: │
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[46]Sam Secret · pat.quinn@quinnco."
+  - generic: │
+  - generic: xam
+  - generic: Rows 0 of 0
+  - generic: │
+  - generic: │
+  - generic: No rows match
+  - generic: │
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[47]Service Administrator"
+  - generic: │
+  - generic: No relationships
+  - generic: │
+  - generic: │
+  - generic: Rows 0 of 0
+  - generic: │
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[48]Service Agent"
+  - generic: └──────────────────────────────────────┘
+  - generic: │
+  - generic: In none of your books
+  - generic: │
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[49]Service Agent receiver"
+  - generic: └──────────────────────────────────────┘
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[50]Service Knowledge author"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[51]Service Manager"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[52]Service Services agent"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[53]Sheldon Acme · sheldon.acme@test.com"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[54]Taylor Brooks · taylor.brooks@examp…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[55]UIReview Private Person · uireview.…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[56]UIReview-BadEmailOne Refused · ui-r…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[57]UIReview-BadEmailTwo Refused · ui-r…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[58]UIReview-Bulk001 Contact001 · ui-re…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[59]UIReview-Bulk002 Contact002 · ui-re…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[60]UIReview-Bulk003 Contact003 · ui-re…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[61]UIReview-Bulk004 Contact004 · ui-re…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[62]UIReview-Bulk005 Contact005 · ui-re…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[63]UIReview-Bulk006 Contact006 · ui-re…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[64]UIReview-Bulk007 Contact007 · ui-re…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[65]UIReview-Bulk008 Contact008 · ui-re…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[66]UIReview-Bulk009 Contact009 · ui-re…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[67]UIReview-Bulk010 Contact010 · ui-re…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[68]UIReview-Bulk011 Contact011 · ui-re…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[69]UIReview-Bulk012 Contact012 · ui-re…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[70]UIReview-Bulk013 Contact013 · ui-re…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[71]UIReview-Bulk014 Contact014 · ui-re…"
+  - generic: │
+  - generic: "[ ]"
+  - generic: "[72]UIReview-Bulk015 Contact015 · ui-re"
+  - generic: …
+  - generic: ─────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  - generic: "F1=Help F3=Back F5=Refresh F9=Menu Esc=Cancel #=Number links Ctrl+Q=Quit Ctrl+K=Go to F6=Create Alt+P=Mouse"
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

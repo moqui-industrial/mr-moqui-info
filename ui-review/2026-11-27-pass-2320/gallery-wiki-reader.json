@@ -1,0 +1,40 @@
+{
+  "readerId": "100000",
+  "setup": [
+    {
+      "userGroupId": "UR_WIKI_READ"
+    },
+    {
+      "errors": "Entity moqui.security.UserGroupMember is written only by its own services, not by a generic call of its entity-auto services"
+    },
+    {
+      "errors": "Entity moqui.security.ArtifactGroup is written only by its own services, not by a generic call of its entity-auto services"
+    },
+    {
+      "errors": "Entity moqui.security.ArtifactGroupMember is written only by its own services, not by a generic call of its entity-auto services"
+    },
+    {
+      "errors": "Entity moqui.security.ArtifactGroupMember is written only by its own services, not by a generic call of its entity-auto services"
+    },
+    {
+      "errors": "Entity moqui.security.ArtifactAuthz is written only by its own services, not by a generic call of its entity-auto services"
+    },
+    {
+      "errors": "Entity moqui.security.ArtifactAuthz is written only by its own services, not by a generic call of its entity-auto services"
+    }
+  ],
+  "publisher": [
+    200,
+    "{\n  \"pageLocation\" : \"git://example-wiki/EXGIT/Welcome.md\",\n  \"pageReference\" : {\n    \"location\" : \"git://example-wiki/EXGIT/Welcome.md\",\n    \"fileName\" : \"Welcome.md\",\n    \"exists\" : true,\n    \"directory\" : false,\n    \"file\" : true,\n    \"contentType\" : \"text/plain\",\n    \"text\" : true,\n    \"binary\" : false,\n    \"__wrap\" : \"Resource\",\n    \"size\" : 13,\n    \"lastModified\" : 1795762712451\n  },\n  \"pageText\" : \"# Review One\\n\",\n  \"publishedVersionName\" : \"9a8ec672c66c31f776e6ef9c4bf998411d8f012a\",\n  \"versionName\" : \"9a8ec672c66c31f776e6ef9c4bf998411d8f012a\",\n  \"wikiPageId\" : \"100051\"\n}"
+  ],
+  "screen": [
+    "User ur.wiki.reader is not authorized for View on Screen component://example/screen/Gallery/Editor.xml"
+  ],
+  "published": [
+    403,
+    "{\n  \"errorCode\" : 403,\n  \"errors\" : \"User 100000 is not authorized for AT_REST_PATH [/moqui/wiki/pages/{wikiSpaceId}/{pagePathList}] action view\"\n}"
+  ],
+  "cleanup": {
+    "errors": "Entity moqui.security.UserGroupMember is written only by its own services, not by a generic call of its entity-auto services"
+  }
+}

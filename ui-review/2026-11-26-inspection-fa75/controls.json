@@ -1,0 +1,171 @@
+{
+  "SYS-20": {
+    "cap": [
+      "Security test VIEW-only",
+      "Security test VIEW-only",
+      "System App (via root screen)",
+      "Security test VIEW-only",
+      "Tools App (via root screen)"
+    ],
+    "at": "2026-11-27T00:13:01.823Z",
+    "review": [
+      "SEC_VIEW_GROUP",
+      "System App (via root screen)",
+      "SEC_VIEW_GROUP",
+      "Tools App (via root screen)",
+      "SEC_VIEW_GROUP",
+      "SEC_VIEW_GROUP",
+      "sec.view.only",
+      "sec.view.only"
+    ]
+  },
+  "SYS-04": {
+    "fields": [
+      "errorCode",
+      "errors"
+    ]
+  },
+  "SYS-14": {
+    "before": [
+      "Last success",
+      "No archive has been verified by a restore here: test a restore on another machine",
+      "Not included in an archive",
+      "Not included",
+      "No archive yet."
+    ],
+    "submitted": true,
+    "result": [
+      "A backup cannot be asked for now: A backup is running: a second one is not started beside it.",
+      "Embedded database, run by this server · Embedded database backup",
+      "The first backup is running: nothing has been backed up yet",
+      "A backup is running since 2026-11-27 00:13",
+      "Paused: no backup is made on a schedule until an instance administrator resumes the job",
+      "Archives kept",
+      "0 archives",
+      "No off-site mirror: the archives are kept on this server only",
+      "Kept: 7 daily, 5 weekly, 12 monthly and every yearly one. An older archive is removed by the run that passes it.",
+      "No archive has been verified by a restore here: test a restore on another machine",
+      "Not included in an archive",
+      "The instance's settings and secrets (.env) are not in an archive.",
+      "Encrypted fields in an archive cannot be read without the key they were encrypted under, and the key is not in the archive.",
+      "Files kept outside the database (the runtime directory's resources and components, an object store) are not in an archive.",
+      "Archives",
+      "The archives on this server, newest first. An archive is the whole instance's data: it is not downloaded here, and restoring one is done on the server, with the instance stopped.",
+      "No archive yet.",
+      "Archive"
+    ]
+  },
+  "SYS-11": {
+    "error": "Error: TypeError: Cannot read properties of null (reading 'value')\n    at <anonymous>:1:60"
+  },
+  "TOOL-15": {
+    "valid": [
+      "Results for Service: org.moqui.impl.BasicServices.echo#Data",
+      "ui-inspection-fa75",
+      "ping"
+    ],
+    "invalid": [
+      "Number In",
+      "Value entered (bad-number) could not be converted to a BigDecimal"
+    ],
+    "reader": {
+      "errors": "Session token is missing or is not valid",
+      "denied": false
+    }
+  },
+  "TOOL-07": {
+    "first": [
+      "Internal Server Error (500)",
+      "commit failed"
+    ],
+    "before": [
+      [],
+      []
+    ],
+    "after": [
+      [
+        [
+          "UI_FA75_LOAD",
+          "Review loaded"
+        ]
+      ],
+      [
+        [
+          "UI_FA75_LOADB",
+          "Review loaded"
+        ]
+      ]
+    ]
+  },
+  "TOOL-13": {
+    "saved": true,
+    "good": {},
+    "changed": true,
+    "fail": {},
+    "recovered": {},
+    "removed": false
+  },
+  "SH-05": {
+    "changed": "Inspection warehouse",
+    "readerPath": "/apps/gallery/EditExample",
+    "refused": [
+      "User sec.all.only is not authorized for View on Screen component://example/screen/Gallery/EditExample.xml"
+    ],
+    "restored": true
+  },
+  "MON-12": {
+    "holder": [
+      {
+        "path": "/apps/system/Llm/Traces",
+        "signals": [
+          "Traces",
+          "AI and agent traces",
+          "Traces with LLM calls (OTel gen_ai.* spans): calls, token use, models and errors per trace, named by the agent, gateway or assist frame that made them. Prompts and replies are never recorded. Missing traces may reflect sampling or telemetry loss.",
+          "Provider",
+          "Model",
+          "Only traces with errors",
+          "0 traces, 0 LLM calls, 0 input and 0 output tokens, 0 failed calls",
+          "Models",
+          "Providers",
+          "Trace"
+        ]
+      },
+      {
+        "path": "/apps/system/Monitor/AgentTraces",
+        "signals": [
+          "AI and agent traces",
+          "Traces with LLM calls (OTel gen_ai.* spans): calls, token use, models and errors per trace, named by the agent, gateway or assist frame that made them. Prompts and replies are never recorded. Missing traces may reflect sampling or telemetry loss.",
+          "Provider",
+          "Model",
+          "Only traces with errors",
+          "0 traces, 0 LLM calls, 0 input and 0 output tokens, 0 failed calls",
+          "Models",
+          "Providers",
+          "Trace"
+        ]
+      }
+    ],
+    "viewer": [
+      {
+        "path": "/apps/system/Llm/Traces",
+        "signals": [
+          "User does not have permission to administer the models and agents (AgentAdmin)"
+        ]
+      },
+      {
+        "path": "/apps/system/Monitor/AgentTraces",
+        "signals": [
+          "AI and agent traces",
+          "Traces with LLM calls (OTel gen_ai.* spans): calls, token use, models and errors per trace, named by the agent, gateway or assist frame that made them. Prompts and replies are never recorded. Missing traces may reflect sampling or telemetry loss.",
+          "Provider",
+          "Model",
+          "Only traces with errors",
+          "0 traces, 0 LLM calls, 0 input and 0 output tokens, 0 failed calls",
+          "Models",
+          "Providers",
+          "Trace"
+        ]
+      }
+    ]
+  }
+}

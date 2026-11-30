@@ -1,0 +1,4 @@
+2026-11-10 04:49:30.129  INFO   [main] host::test_client  {"productId":"UI_TUI_CHECK_FOLLOW","terminalRoute":"Products/CatalogChecks/Index?productIds=UI_TUI_CHECK_FOLLOW&checkIds=requiredFields&runChecks=true&organizationPartyId=ORG_ZIZI_SERVICES","issueRows":[{"productId":"UI_TUI_CHECK_FOLLOW","productName":null,"checkId":"requiredFields","severity":"error","evidence":"Required field is empty: productName","suggestedAction":"Fill productName"}],"fixProductName":"Terminal corrected catalog name"}
+EngineeringFollowup > prepare a single disposable missing-name record for actual terminal fix and rerun  PASSED (0.01s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.06s

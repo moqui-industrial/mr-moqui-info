@@ -1,0 +1,14 @@
+WebrootVue.qvt.layout > the tray fits its layout when a scrollbar reduces the available width  PASSED (0.93s)
+WebrootVue.qvt.layout > the compact wizard retains named previous steps and prevents forward header navigation  PASSED (0.83s)
+WebrootVue.qvt.layout > returning to a cached custom parent clears its child and retains the placeholder for another visit  PASSED (0.00s)
+WebrootVue.qvt.layout > a split stacks below 1024 px and when side and main do not fit, and keeps the side width in its limits  PASSED (0.00s)
+WebrootVue.qvt.layout > a step's URL keeps the current parameters under its own and the answer's, without the session token  PASSED (0.00s)
+WebrootVue.qvt.layout > after an answer the wizard stays on errors, goes where another screen is named, and else to the next step  PASSED (0.00s)
+WebrootVue.qvt.layout > a split side by side fills the viewport below its top, so each pane scrolls in itself; stacked the page scrolls  PASSED (0.00s)
+WebrootVue.qvt.layout > the wizard covers the step while its form posts and waits for the screen the answer names  PASSED (0.00s)
+WebrootVue.qvt.layout > an opt-in wizard keeps only unsent non-secret fields for the same record and discards them after save or exit  PASSED (0.00s)
+WebrootVue.qvt.layout > a wizard acknowledges only its submitted snapshot after a delayed response  PASSED (0.00s)
+
+10 features: 10 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 2.14s
+Feature time by component (serial):
+  webroot: 1.8s of 44s

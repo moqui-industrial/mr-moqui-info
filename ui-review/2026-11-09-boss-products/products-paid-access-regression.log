@@ -1,0 +1,297 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 02:18:27.286  WARN   [main] host::test_cmd::fixture  Restoring the test database from <tmp>/products-ui-review-5shvyfpx/save/test-5f6f2b819272229a/moqui.dump
+2026-11-10 02:18:34.156  WARN   [main] host::test_cmd::fixture  Restored in 6.9s
+2026-11-10 02:18:35.576  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.get#ProductPaidAccess failed: Error: RECORD_UNAVAILABLE: Product SHSU_FOREIGN_ACCESS is not available
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at getProductPaidAccess (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:401:15)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-221-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-221-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('getProductPaidAccess', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.get#ProductPaidAccess service=mantle.product.ShopSubscriptionServices.get#ProductPaidAccess
+2026-11-10 02:18:35.576  ERROR  [main] core::context::message  Error: RECORD_UNAVAILABLE: Product SHSU_FOREIGN_ACCESS is not available
+2026-11-10 02:18:35.629  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.get#ProductPaidAccess failed: Error: RECORD_UNAVAILABLE: Product SHSU_MONTH is not available
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at getProductPaidAccess (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:401:15)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-221-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-221-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('getProductPaidAccess', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.get#ProductPaidAccess service=mantle.product.ShopSubscriptionServices.get#ProductPaidAccess
+2026-11-10 02:18:35.629  ERROR  [main] core::context::message  Error: RECORD_UNAVAILABLE: Product SHSU_MONTH is not available
+2026-11-10 02:18:35.738  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.get#ProductPaidAccess failed: Error: RECORD_UNAVAILABLE: Product SHSU_MONTH is not available
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at getProductPaidAccess (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:401:15)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-221-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-221-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('getProductPaidAccess', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.get#ProductPaidAccess service=mantle.product.ShopSubscriptionServices.get#ProductPaidAccess
+2026-11-10 02:18:35.738  ERROR  [main] core::context::message  Error: RECORD_UNAVAILABLE: Product SHSU_MONTH is not available
+2026-11-10 02:18:35.790  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.get#ProductPaidAccess failed: Error: RECORD_UNAVAILABLE: Product SHSU_MONTH is not available
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at getProductPaidAccess (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:401:15)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-221-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-221-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('getProductPaidAccess', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.get#ProductPaidAccess service=mantle.product.ShopSubscriptionServices.get#ProductPaidAccess
+2026-11-10 02:18:35.790  ERROR  [main] core::context::message  Error: RECORD_UNAVAILABLE: Product SHSU_MONTH is not available
+2026-11-10 02:18:35.841  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.get#ProductPaidAccess failed: Error: PERMISSION_DENIED: PRODUCT_CATALOG_VIEW or COMMERCE_VIEW is required
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at getProductPaidAccess (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:387:15)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-221-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-221-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('getProductPaidAccess', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.get#ProductPaidAccess service=mantle.product.ShopSubscriptionServices.get#ProductPaidAccess
+2026-11-10 02:18:35.841  ERROR  [main] core::context::message  Error: PERMISSION_DENIED: PRODUCT_CATALOG_VIEW or COMMERCE_VIEW is required
+ShopSubscriptions > paid-access reads require catalog ownership or an authorized store  PASSED (0.43s)
+2026-11-10 02:18:35.887  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.begin#SubscriptionPurchase failed: Error: SIGN_IN_REQUIRED: Sign in with a verified email address to manage subscriptions
+                                                          |     at refuse (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:73:28)
+                                                          |     at reach (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:280:15)
+                                                          |     at beginSubscriptionPurchase (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:432:26)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:1419:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-30-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-30-9.generated.js:6:3)
+                                                          |     at generated line 3: result = ec.resource.script("component://mr-mantle/service/mantle/product/ShopSubscriptions.js").execute("beginSubscriptionPurchase", input)
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.begin#SubscriptionPurchase service=mantle.product.ShopSubscriptionServices.begin#SubscriptionPurchase
+2026-11-10 02:18:35.887  ERROR  [main] core::context::message  Error: SIGN_IN_REQUIRED: Sign in with a verified email address to manage subscriptions
+2026-11-10 02:18:36.398  ERROR  [main] core::service::call  Service mantle.order.ShopCheckoutServices.submit#Checkout failed: Error: VALUE_INVALID: Agree to the renewal charges to subscribe
+                                                          |     at refuse (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:73:28)
+                                                          |     at invalid (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:79:43)
+                                                          |     at submitCheck (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:501:16)
+                                                          |     at submitCheckout (component://mr-mantle/service/mantle/order/ShopCheckout.js:976:32)
+                                                          |     at execute (component://mr-mantle/service/mantle/order/ShopCheckout.js:1712:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/order/ShopCheckoutServices.xml#actions-127-9.generated.js:3:102)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/order/ShopCheckoutServices.xml#actions-127-9.generated.js:6:3)
+                                                          |     at generated line 3: result = ec.resource.script("component://mr-mantle/service/mantle/order/ShopCheckout.js").execute("submitCheckout", input)
+                                                          |     after // begin inline script
+                                                          |     in service mantle.order.ShopCheckoutServices.submit#Checkout service=mantle.order.ShopCheckoutServices.submit#Checkout
+2026-11-10 02:18:36.398  ERROR  [main] core::context::message  Error: VALUE_INVALID: Agree to the renewal charges to subscribe
+2026-11-10 02:18:36.893  WARN   [moqui-worker-12] core::script::host::logger  Not applying payment 100051 to invoice 100051 in status InvoiceInProcess
+2026-11-10 02:18:37.063  ERROR  [main] core::context::message  RECURRING_TEMPLATE: Order 100052 is a recurring template; invoice its renewal orders
+2026-11-10 02:18:37.064  WARN   [main] moqui_entity::transaction::manager  Error running service mantle.account.InvoiceServices.create#EntireOrderPartInvoice (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+ShopSubscriptions > a verified buyer subscribes with consent; the first term is the contract's; its base never reserves, invoices, emails or counts  PASSED (1.25s)
+2026-11-10 02:18:37.256  WARN   [moqui-worker-6] core::script::host::logger  Not applying payment 100052 to invoice 100052 in status InvoiceInProcess
+ShopSubscriptions > two concurrent renewal jobs make one occurrence, one order and one charge; access goes on from the paid boundary  PASSED (0.37s)
+ShopSubscriptions > a declined renewal is retried after a day with one notice and no extension; without consent nothing is charged  PASSED (0.14s)
+2026-11-10 02:18:37.667  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.cancel#Subscription failed: Error: RENEWAL_IN_PROGRESS: A renewal payment is being processed. Try again in a few minutes
+                                                          |     at refuse (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:73:28)
+                                                          |     at stopRenewal (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:1233:15)
+                                                          |     at cancelSubscription (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:1219:16)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:1419:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-46-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-46-9.generated.js:6:3)
+                                                          |     at generated line 3: result = ec.resource.script("component://mr-mantle/service/mantle/product/ShopSubscriptions.js").execute("cancelSubscription", input)
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.cancel#Subscription service=mantle.product.ShopSubscriptionServices.cancel#Subscription
+2026-11-10 02:18:37.667  ERROR  [main] core::context::message  Error: RENEWAL_IN_PROGRESS: A renewal payment is being processed. Try again in a few minutes
+2026-11-10 02:18:37.719  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.cancel#Subscription failed: Error: STALE_REVISION: The subscription changed. Review it and try again
+                                                          |     at refuse (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:73:28)
+                                                          |     at checkRevision (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:296:15)
+                                                          |     at cancelSubscription (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:1215:18)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:1419:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-46-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-46-9.generated.js:6:3)
+                                                          |     at generated line 3: result = ec.resource.script("component://mr-mantle/service/mantle/product/ShopSubscriptions.js").execute("cancelSubscription", input)
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.cancel#Subscription service=mantle.product.ShopSubscriptionServices.cancel#Subscription
+2026-11-10 02:18:37.719  ERROR  [main] core::context::message  Error: STALE_REVISION: The subscription changed. Review it and try again
+ShopSubscriptions > cancelling keeps the paid term and stops renewals; a renewal in flight must settle first  PASSED (0.20s)
+ShopSubscriptions > a refund revokes only the term it paid for; a manual grant and the other term stay  PASSED (0.04s)
+ShopSubscriptions > another recurring order keeps today's behaviour; a merge carries a contract but never its consent  PASSED (0.21s)
+2026-11-10 02:18:38.370  WARN   [moqui-worker-0] core::script::host::logger  Not applying payment 100054 to invoice 100053 in status InvoiceInProcess
+2026-11-10 02:18:38.679  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.change#SubscriptionMethod failed: Error: STALE_REVISION: The subscription changed. Review it and try again
+                                                          |     at refuse (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:73:28)
+                                                          |     at checkRevision (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:296:15)
+                                                          |     at changeSubscriptionMethod (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:1115:18)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:1419:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-38-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-38-9.generated.js:6:3)
+                                                          |     at generated line 3: result = ec.resource.script("component://mr-mantle/service/mantle/product/ShopSubscriptions.js").execute("changeSubscriptionMethod", input)
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.change#SubscriptionMethod service=mantle.product.ShopSubscriptionServices.change#SubscriptionMethod
+2026-11-10 02:18:38.679  ERROR  [main] core::context::message  Error: STALE_REVISION: The subscription changed. Review it and try again
+2026-11-10 02:18:38.766  WARN   [moqui-worker-16] core::script::host::logger  Not applying payment 100057 to invoice 100054 in status InvoiceInProcess
+2026-11-10 02:18:38.930  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.get#Subscription failed: Error: NOT_AVAILABLE: This subscription is not available
+                                                          |     at refuse (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:73:28)
+                                                          |     at notAvailable (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:78:34)
+                                                          |     at contractReached (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:289:124)
+                                                          |     at getSubscription (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:379:37)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/ShopSubscriptions.js:1419:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-22-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-22-9.generated.js:6:3)
+                                                          |     at generated line 3: result = ec.resource.script("component://mr-mantle/service/mantle/product/ShopSubscriptions.js").execute("getSubscription", input)
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.get#Subscription service=mantle.product.ShopSubscriptionServices.get#Subscription
+2026-11-10 02:18:38.930  ERROR  [main] core::context::message  Error: NOT_AVAILABLE: This subscription is not available
+ShopSubscriptions > review: retries run out, then a changed card's consent charges the renewal once; another's contract is not reachable  PASSED (0.86s)
+2026-11-10 02:18:39.196  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.retry#Renewal failed: Error: PAYMENT_UNRESOLVED: A renewal payment is still being processed; it is looked up, never charged again
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at retryRenewal (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:326:15)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-207-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-207-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('retryRenewal', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.retry#Renewal service=mantle.product.ShopSubscriptionServices.retry#Renewal
+2026-11-10 02:18:39.196  ERROR  [main] core::context::message  Error: PAYMENT_UNRESOLVED: A renewal payment is still being processed; it is looked up, never charged again
+2026-11-10 02:18:39.267  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.retry#Renewal failed: Error: PERMISSION_DENIED: COMMERCE_SUBSCRIPTION_MANAGE is required
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at scope (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:105:50)
+                                                          |     at retryRenewal (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:309:20)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-207-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-207-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('retryRenewal', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.retry#Renewal service=mantle.product.ShopSubscriptionServices.retry#Renewal
+2026-11-10 02:18:39.267  ERROR  [main] core::context::message  Error: PERMISSION_DENIED: COMMERCE_SUBSCRIPTION_MANAGE is required
+2026-11-10 02:18:39.396  WARN   [moqui-worker-11] core::script::host::logger  Not applying payment 100059 to invoice 100055 in status InvoiceInProcess
+2026-11-10 02:18:39.557  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.retry#Renewal failed: Error: NOTHING_TO_RETRY: Subscription 100001 has no renewal to try again
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at retryRenewal (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:330:24)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-207-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-207-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('retryRenewal', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.retry#Renewal service=mantle.product.ShopSubscriptionServices.retry#Renewal
+2026-11-10 02:18:39.558  ERROR  [main] core::context::message  Error: NOTHING_TO_RETRY: Subscription 100001 has no renewal to try again
+ShopSubscriptions > P12: the hourly job starts a due renewal, one occurrence with the nightly hand-off (F113); staff retry it once per operation, refused while a payment is unresolved  PASSED (0.63s)
+ShopSubscriptions > P12 (F112): refunding an automatic contract's latest term ends its renewal at the new paid-through; nothing renews  PASSED (0.08s)
+2026-11-10 02:18:39.799  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.get#StoreSubscription failed: Error: RECORD_UNAVAILABLE: Subscription SHSU_DIRECT is not available
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at contractOf (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:120:15)
+                                                          |     at getStoreSubscription (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:220:32)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-171-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-171-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('getStoreSubscription', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.get#StoreSubscription service=mantle.product.ShopSubscriptionServices.get#StoreSubscription
+2026-11-10 02:18:39.799  ERROR  [main] core::context::message  Error: RECORD_UNAVAILABLE: Subscription SHSU_DIRECT is not available
+2026-11-10 02:18:39.833  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.get#StoreSubscription failed: Error: RECORD_UNAVAILABLE: Subscription SHSU_DIRECT is not available
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at contractOf (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:120:15)
+                                                          |     at getStoreSubscription (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:220:32)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-171-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-171-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('getStoreSubscription', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.get#StoreSubscription service=mantle.product.ShopSubscriptionServices.get#StoreSubscription
+2026-11-10 02:18:39.833  ERROR  [main] core::context::message  Error: RECORD_UNAVAILABLE: Subscription SHSU_DIRECT is not available
+2026-11-10 02:18:39.955  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.cancel#RecurringContract failed: Error: STALE_REVISION: Subscription SHSU_DIRECT changed; its current revision is 2
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at cancelRecurringContract (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:293:15)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-187-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-187-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('cancelRecurringContract', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.cancel#RecurringContract service=mantle.product.ShopSubscriptionServices.cancel#RecurringContract
+2026-11-10 02:18:39.955  ERROR  [main] core::context::message  Error: STALE_REVISION: Subscription SHSU_DIRECT changed; its current revision is 2
+2026-11-10 02:18:39.989  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.cancel#RecurringContract failed: Error: PERMISSION_DENIED: COMMERCE_SUBSCRIPTION_MANAGE is required
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at scope (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:105:50)
+                                                          |     at cancelRecurringContract (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:289:20)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-187-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-187-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('cancelRecurringContract', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.cancel#RecurringContract service=mantle.product.ShopSubscriptionServices.cancel#RecurringContract
+2026-11-10 02:18:39.989  ERROR  [main] core::context::message  Error: PERMISSION_DENIED: COMMERCE_SUBSCRIPTION_MANAGE is required
+ShopSubscriptions > P12: staff read the store's contracts, the method masked, and cancel keeping the paid term, in their scope; a card's end bumps the revision (F114)  PASSED (0.39s)
+2026-11-10 02:18:40.132  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource failed: Error: PERMISSION_DENIED: COMMERCE_SUBSCRIPTION_MANAGE is required
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at scope (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:105:50)
+                                                          |     at storeProductSubscriptionResource (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:450:20)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-250-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-250-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('storeProductSubscriptionResource', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource service=mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource
+2026-11-10 02:18:40.133  ERROR  [main] core::context::message  Error: PERMISSION_DENIED: COMMERCE_SUBSCRIPTION_MANAGE is required
+2026-11-10 02:18:40.165  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource failed: Error: RECORD_UNAVAILABLE: Product SHSU_MONTH is not available
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at productOf (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:135:15)
+                                                          |     at storeProductSubscriptionResource (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:451:30)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-250-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-250-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('storeProductSubscriptionResource', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource service=mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource
+2026-11-10 02:18:40.165  ERROR  [main] core::context::message  Error: RECORD_UNAVAILABLE: Product SHSU_MONTH is not available
+2026-11-10 02:18:40.199  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource failed: Error: RESOURCE_UNAVAILABLE: Uninstalled access has no installed handlers; its component binds it
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at storeProductSubscriptionResource (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:476:15)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-250-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-250-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('storeProductSubscriptionResource', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource service=mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource
+2026-11-10 02:18:40.199  ERROR  [main] core::context::message  Error: RESOURCE_UNAVAILABLE: Uninstalled access has no installed handlers; its component binds it
+2026-11-10 02:18:40.234  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource failed: Error: RESOURCE_BOUND: The product already grants Subscriptions paid access; change that row
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at storeProductSubscriptionResource (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:511:15)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-250-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-250-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('storeProductSubscriptionResource', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource service=mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource
+2026-11-10 02:18:40.234  ERROR  [main] core::context::message  Error: RESOURCE_BOUND: The product already grants Subscriptions paid access; change that row
+2026-11-10 02:18:40.304  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource failed: Error: SUBSCRIPTIONS_LIVE: 4 live subscriptions use this paid access; it stays until they end
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at storeProductSubscriptionResource (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:467:19)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-250-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-250-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('storeProductSubscriptionResource', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource service=mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource
+2026-11-10 02:18:40.304  ERROR  [main] core::context::message  Error: SUBSCRIPTIONS_LIVE: 4 live subscriptions use this paid access; it stays until they end
+ShopSubscriptions > P12: paid access takes installed resources only, a change starts a successor row, and a resource in use is not removed  PASSED (0.28s)
+ShopSubscriptions > P12 review: refunding a past-due contract's only term ends its renewal; no new period is claimed (R1)  PASSED (0.07s)
+2026-11-10 02:18:40.463  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource failed: Error: PRODUCT_SHARED: Product SHSU_MONTH is also sold in a store you do not work; its paid access is changed by staff of all its stores
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at productOf (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:137:15)
+                                                          |     at storeProductSubscriptionResource (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:451:30)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-250-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-250-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('storeProductSubscriptionResource', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource service=mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource
+2026-11-10 02:18:40.463  ERROR  [main] core::context::message  Error: PRODUCT_SHARED: Product SHSU_MONTH is also sold in a store you do not work; its paid access is changed by staff of all its stores
+2026-11-10 02:18:40.532  ERROR  [main] core::service::call  Service mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource failed: Error: RECORD_UNAVAILABLE: That paid access row is not available
+                                                          |     at denied (component://mr-mantle/service/mantle/ledger/EntityLib.js:18:28)
+                                                          |     at storeProductSubscriptionResource (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:463:61)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/StoreSubscriptions.js:617:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-250-9.generated.js:3:119)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ShopSubscriptionServices.xml#actions-250-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/StoreSubscriptions.js').execute('storeProductSubscriptionResource', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource service=mantle.product.ShopSubscriptionServices.store#ProductSubscriptionResource
+2026-11-10 02:18:40.532  ERROR  [main] core::context::message  Error: RECORD_UNAVAILABLE: That paid access row is not available
+ShopSubscriptions > P12 review: a product also sold in a store outside the user's scope is not theirs to edit (R2)  PASSED (0.16s)
+ShopSubscriptions > Shop P9 (F126): the fulfillment job finds a renewal order whose approval never started fulfillment  PASSED (0.06s)
+ShopSubscriptions > P15 (F148): an in-flight renewal does not hold a newly due contract out of the job's batch  PASSED (0.10s)
+
+16 features: 16 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 14.08s
+
+Feature time by component (serial):
+  mr-mantle: 5.3s of 393s

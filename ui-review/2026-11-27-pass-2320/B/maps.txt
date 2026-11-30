@@ -1,0 +1,15 @@
+MapsBrowseWalk > desktop: the map draws; Layers, Search, a record's details and Save view  PASSED (6.23s)
+MapsBrowseWalk > phone width: the map fills the page and a panel is a bottom sheet over it  PASSED (1.24s)
+MapsDialogWalk > desktop: View map opens the dialog over the page; Escape closes it and the focus is back on View map  PASSED (2.06s)
+MapsDialogWalk > desktop: a record the user may write: its place, Open in Maps, and Save location from a click on the map  PASSED (1.57s)
+MapsDialogWalk > desktop: Save location in a dialog over Saved views closes the dialog and reloads the page behind it in place  PASSED (1.62s)
+MapsDialogWalk > a record the user may not read is not available, with nothing of it, and no way into the Maps app  PASSED (1.23s)
+MapsDialogWalk > phone width: the dialog fills the screen  PASSED (0.83s)
+2026-11-27 06:40:05.256  WARN   [main] host::test_client  MapsLocalOnly: a pan of 6 steps and 2 zooms asked 17 archive ranges in 4.1 s (the all rate limit: 50 a second, a burst of 500)
+MapsLocalOnly > Browse draws the local archive with the packaged style, sprite and fonts, asking only this server  PASSED (5.49s)
+MapsLocalOnly > the local-map dialog of a locally resolvable place asks nothing outside  PASSED (0.61s)
+MapsFrameworkOnly > no Mantle: its entities and apps are not there  PASSED (0.03s)
+MapsFrameworkOnly > the Maps app, Configuration's Archives and a registered archive answer an administrator  PASSED (0.15s)
+MapsFrameworkOnly > the local-map dialog shows a record of the framework's test adapter, in a browser  PASSED (1.33s)
+
+12 features: 12 passed, 0 failed, 0 ignored, 0 skipped; 4 specs in 22.99s

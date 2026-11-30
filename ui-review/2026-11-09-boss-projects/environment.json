@@ -1,0 +1,76 @@
+{
+  "bootstrap": "<tmp>/boss-projects-bootstrap-2tdhjbcj",
+  "evidence": "<mr-moqui-info>/ui-review/2026-11-09-boss-projects",
+  "framework_revision": "33eac9d7ee4c143d5c408fbe67b92becfc023e2d",
+  "boss_revision": "d375f61a9642c58b473b2c1bbee057f61b23d80d",
+  "mantle_revision": "c7ba7015a9b1c2a7b786a3345f8ad0324caab86c",
+  "runtime": "<tmp>/boss-projects-review-runtime",
+  "url": "http://127.0.0.1:8090",
+  "manager_hostname": "projects-manager.localhost",
+  "dom_viewport": {
+    "width": 1920,
+    "height": 1080,
+    "devicePixelRatio": 2
+  },
+  "binary": "target/release/moqui",
+  "features": "maximal: git ssh mail pdf print tui test-client",
+  "components": [
+    "mr-mantle",
+    "mr-boss"
+  ],
+  "relocated_from": "<tmp>/mt-20666-2bf86c88",
+  "binary_sha256": "b3b3fc2623feb8ca9306869e42ef9a663ef34727c185ccefbaa01e70e669b618",
+  "screenshot_size": [
+    1905,
+    1072
+  ],
+  "screenshot_format": "JPEG; browser capture output differs from DOM viewport",
+  "iteration_binary": "target/debug/moqui",
+  "real_zoom": "Deferred by user: internal browser only; 200%/etc may wait",
+  "manual_fixtures": "<tmp>/boss-projects-review-runtime/acceptance/manual/ProjectsReviewData.xml",
+  "fixture_actors": [
+    "projects.review.manager",
+    "projects.review.payroll",
+    "projects.review.approver",
+    "projects.review.admin",
+    "projects.review.other"
+  ],
+  "fixture_timezone": "Europe/Berlin",
+  "final_review_framework_revision": "40a55d3618f369c84abd192cb2abae3db6acf0a0",
+  "final_review_boss_revision": "1aa1c1e5db98b62767b5849b96578cc6ddcb24e0",
+  "final_review_mantle_revision": "25fcdaa2cd2f63d0d4aa6503bb87adf4933bad90",
+  "final_release_sha256": "a9e5c6b54df3a4a9ae6f2ca03d37c499998fbe01b9b2fabccd6e370a7a83af16",
+  "final_release_build": "CARGO_BUILD_JOBS=4 ./moq build --release; incremental post-PR037 passed in3m47s",
+  "additional_measured_viewports": [
+    {
+      "width": 1280,
+      "height": 720,
+      "devicePixelRatio": 2,
+      "scrollWidth": 1280
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "result": "day-view overflow absent"
+    }
+  ],
+  "cleanup": {
+    "review_listeners": "stopped HTTP8090/SSH2222/SMTP19926/webhook62867",
+    "active_login_keys_ended": 27,
+    "sharing_overrides_removed": [
+      "ACME WstShareHours",
+      "ACME WstShareRepositories"
+    ],
+    "manual_mail_hook": "removed from copied runtime",
+    "temporary_cleanup_component": "removed",
+    "appearance": "John light, boardStatus/List/peekoff, viewport override reset",
+    "webhook_private_network_exception": "original copied configuration restored",
+    "last_browser_rerun": "PR037 Time offered8 and WorkItemTypes offered6 restored; no new TUI keys; last tab closed; restarted listeners stopped",
+    "retained_disposable_mr": "100102 Open afterreopentest; optionalreclose rejectedbyautomaticapprovalreview; detailedreasonnotretained",
+    "final_working_trees": "all three clean"
+  },
+  "pre_pr037_release_sha256": "43a28b82129b1c3c74daa39046b3541e3fb54baab0e5928b543d77abb9de394c",
+  "final_release_production_revision": "89391fd2",
+  "final_followup_scope": "2bc33063 acceptance placement; 9a5111da cfg(test) memory isolation; 40a55d36 integration fixture readiness; release production code unchanged",
+  "final_verification": "test-apps/test-framework/cargo lint/cargo lint-min pass; Projects11spec63features and webroot4features pass"
+}

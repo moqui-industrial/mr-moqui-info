@@ -1,0 +1,60 @@
+{
+  "asOfDate" : 1794283404321,
+  "copyFieldOptions" : [ {
+    "value" : "description",
+    "label" : "Description"
+  }, {
+    "value" : "comments",
+    "label" : "Comments"
+  }, {
+    "value" : "productClassEnumId",
+    "label" : "Product class"
+  }, {
+    "value" : "amountUomId",
+    "label" : "Stock unit"
+  }, {
+    "value" : "amountFixed",
+    "label" : "Fixed amount"
+  }, {
+    "value" : "amountRequire",
+    "label" : "Require amount"
+  }, {
+    "value" : "salesAllowed",
+    "label" : "Allow sales"
+  }, {
+    "value" : "purchaseAllowed",
+    "label" : "Allow purchases"
+  }, {
+    "value" : "requireInventory",
+    "label" : "Require inventory"
+  }, {
+    "value" : "chargeShipping",
+    "label" : "Charge shipping"
+  }, {
+    "value" : "taxable",
+    "label" : "Taxable"
+  }, {
+    "value" : "returnable",
+    "label" : "Returnable"
+  }, {
+    "value" : "originGeoId",
+    "label" : "Origin"
+  } ],
+  "fromDate" : "1794277250181",
+  "history" : [ {
+    "fromDate" : "1794277250181",
+    "thruDate" : null,
+    "batchLimit" : 100,
+    "copyFields" : "description,productClassEnumId,amountUomId,salesAllowed,purchaseAllowed,requireInventory,chargeShipping,taxable,returnable",
+    "changeReason" : "Browser variant policy validation"
+  } ],
+  "organizationPartyId" : "ORG_ZIZI_SERVICES",
+  "safeCopyFields" : [ "description", "comments", "productClassEnumId", "amountUomId", "amountFixed", "amountRequire", "salesAllowed", "purchaseAllowed", "requireInventory", "chargeShipping", "taxable", "returnable", "originGeoId" ],
+  "settings" : {
+    "batchLimit" : 100,
+    "copyFields" : [ "description", "productClassEnumId", "amountUomId", "salesAllowed", "purchaseAllowed", "requireInventory", "chargeShipping", "taxable", "returnable" ],
+    "copyCategoryMembers" : false,
+    "identifierPattern" : "{base}_{features}"
+  },
+  "thruDate" : null
+}

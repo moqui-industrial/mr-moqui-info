@@ -1,0 +1,139 @@
+{
+  "SYS-04": {
+    "ack": "1 session(s) signed out",
+    "selected": "100014",
+    "target": {
+      "path": "/apps/tools",
+      "login": false,
+      "page": "Error - Forbidden"
+    },
+    "neighbor": {
+      "path": "/apps/tools",
+      "login": false,
+      "page": "Tools - Home"
+    },
+    "stored": "ended"
+  },
+  "SYS-11": {
+    "topic": "ServiceJobError",
+    "old": "Y",
+    "updated": "N",
+    "stored": "N",
+    "restored": "Y"
+  },
+  "SYS-15": {
+    "matches": [
+      "Who changed what, when and why, for the records registered as administrative evidence: what belongs to the whole instance, and what belongs to an organization within those you administer. A credential, and any value not registered to be shown, reads as not shown. Prepared 2026-11-26 18:18 by john.doe.",
+      "Operations: Notification topic",
+      "john.doe (John Doe)",
+      "Notification topic: showAlert",
+      "Topic: ServiceJobError",
+      "john.doe (John Doe)",
+      "Notification topic: showAlert",
+      "Topic: ServiceJobError"
+    ]
+  },
+  "TOOL-11": {
+    "before": [
+      "idxexampleetypeenumeration",
+      "idxexamplestatusitem",
+      "pk_example"
+    ],
+    "mutationError": null,
+    "beforeRepair": [
+      "idxexampleetypeenumeration",
+      "pk_example",
+      "ui_fa75_spare"
+    ],
+    "check": "Checked the table: 1 statements ran, 0 failed ×CREATE INDEX \"idxexamplestatusitem\" ON \"example\" (",
+    "after": [
+      "idxexampleetypeenumeration",
+      "idxexamplestatusitem",
+      "pk_example",
+      "ui_fa75_spare"
+    ]
+  },
+  "TOOL-13": {
+    "fields": {
+      "dbType": "postgres",
+      "host": "127.0.0.1",
+      "port": "19,876",
+      "databaseName": "postgres",
+      "userName": "inspect",
+      "sslMode": "disable"
+    },
+    "first": {
+      "save": 200,
+      "test": "Not connected: The connection did not open (the server log has the detail) Tools home Hometable Datacode SQLschema Schemamove_down ETLd"
+    },
+    "fail": {
+      "save": 200,
+      "test": "Not connected: The connection did not open (the server log has the detail) Tools home Hometable Datacode SQLschema Schemamove_down ETLd"
+    },
+    "last": {
+      "save": 200,
+      "test": "Not connected: The connection did not open (the server log has the detail) Tools home Hometable Datacode SQLschema Schemamove_down ETLd"
+    },
+    "removed": true
+  },
+  "AI-01": {
+    "calls": 3,
+    "response": 200,
+    "rows": [
+      {
+        "text": "100002\n\t\nui-fa75-model\n\t\ntest\n\t\n503\n\t\noverloaded\n\t\noverloaded (HTTP 503): Inspect provider temporarily unavailable\n\t\n2026-11-26 18:18",
+        "href": "/apps/system/Llm/Calls/CallDetail?callId=100002"
+      },
+      {
+        "text": "100001\n\t\nui-fa75-model\n\t\ntest\n\t\n503\n\t\noverloaded\n\t\noverloaded (HTTP 503): Inspect provider temporarily unavailable\n\t\n2026-11-26 18:18",
+        "href": "/apps/system/Llm/Calls/CallDetail?callId=100001"
+      },
+      {
+        "text": "100000\n\t\nui-fa75-model\n\t\ntest\n\t\n503\n\t\noverloaded\n\t\noverloaded (HTTP 503): Inspect provider temporarily unavailable\n\t\n2026-11-26 18:18",
+        "href": "/apps/system/Llm/Calls/CallDetail?callId=100000"
+      }
+    ],
+    "detail": [
+      "ui-fa75-model",
+      "ui-fa75-peer",
+      "503",
+      "overloaded (HTTP 503): Inspect provider temporarily unavailable"
+    ]
+  },
+  "AI-07": {
+    "fs": [
+      [
+        "SelectAgent",
+        [
+          "moquiFormName",
+          "agentId"
+        ]
+      ],
+      [
+        "AddPolicy",
+        [
+          "moquiFormName",
+          "agentId",
+          "sequenceNum",
+          "toolPattern",
+          "classificationEnumId",
+          "approvalModeEnumId",
+          "allowDestructive",
+          "callsPerRun",
+          "submitButton"
+        ]
+      ]
+    ],
+    "options": [
+      "LLM and Agents",
+      "Agent",
+      "Tool Policy of assist"
+    ]
+  },
+  "SH-11": {
+    "page": [
+      "The files of moqui.basic.Enumeration UI_FA75_LOAD: the gallery's stand-in for an app's shared RecordFiles screen, loaded by the record-files element under null."
+    ],
+    "uploads": 0
+  }
+}

@@ -1,0 +1,22 @@
+ScreenQvt > empty entity displays preserve a line in list cells, not single-form inputs  PASSED (0.05s)
+ScreenQvt > server-static remote choices preserve the current description before searching  PASSED (0.05s)
+ScreenQvt > sortable headers separate title and sort links with whitespace like Java  PASSED (0.02s)
+ScreenQvt > Find Options includes header-only filters and sort choices in declaration order  PASSED (0.02s)
+ScreenQvt > compiled Find Options keeps header-only filters outside table columns  PASSED (0.02s)
+ScreenQvt > empty-list warning reads the shared no-search-parameters marker  PASSED (0.05s)
+ScreenQvt > saved finds have a separate named dialog, not inside Find Options  PASSED (0.02s)
+ScreenQvt > saved finds remain available without a header dialog  PASSED (0.02s)
+ScreenQvt > disabled, unauthorized and hidden navigation do not expose saved finds  PASSED (0.07s)
+ScreenQvt > server-static forms also separate Saved Finds from Find Options  PASSED (0.03s)
+ScreenQvt > filter summary uses all fields, escapes labels and keeps hidden reset parameters only  PASSED (0.02s)
+ScreenQvt > empty filters have no reset control; inline headers and hidden navigation have no summary  PASSED (0.07s)
+ScreenQvt > existing saved find actions stay in the Saved Finds dialog  PASSED (0.02s)
+ScreenQvt > the active saved find can be scheduled, and a scheduled one shows its schedule  PASSED (0.07s)
+ScreenQvt > the filter summary shows a display header field by its value and a display-entity by its entity text  PASSED (0.02s)
+ScreenQvt > dependent remote dropdowns load initial options with one dependency  PASSED (0.02s)
+ScreenQvt > compiled summaries retain header-only filters without adding table columns  PASSED (0.02s)
+
+17 features: 17 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.64s
+
+Feature time by component (serial):
+  framework: 0.6s of 12s

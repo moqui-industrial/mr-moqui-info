@@ -1,0 +1,101 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - generic: Inbox
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "1"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+    - button "Messages":
+    - button "Missed calls":
+    - button "Review Other staff":
+      - generic "Review Other staff":
+        - generic: RS
+        - generic "online"
+- main:
+  - button "Collapse the folders":
+  - generic: Search mail and messages
+  - textbox "Search mail and messages"
+  - button "Search":
+  - button "Advanced search":
+  - button "Reading pane":
+  - separator
+  - button "Compose":
+    - generic: Compose
+  - list:
+    - button "Inbox":
+      - generic: inbox
+      - generic: Inbox
+    - button "Flagged":
+      - generic: star
+      - generic: Flagged
+    - button "Snoozed":
+      - generic: snooze
+      - generic: Snoozed
+    - button "Sent":
+      - generic: send
+      - generic: Sent
+    - button "Archive":
+      - generic: archive
+      - generic: Archive
+    - button "All mail":
+      - generic: all_inbox
+      - generic: All mail
+    - separator
+    - generic: Internal messages
+    - button "Received":
+      - generic: move_to_inbox
+      - generic: Received
+    - button "Sent":
+      - generic: send
+      - generic: Sent
+    - button "Comments on my records":
+      - generic: comment
+      - generic: Comments on my records
+    - button "Archive":
+      - generic: archive
+      - generic: Archive
+    - generic: Mailboxes
+    - button "Browse mailboxes":
+      - generic: travel_explore
+      - generic: Browse mailboxes
+    - button "New mailbox":
+      - generic: add
+      - generic: New mailbox
+    - separator
+    - button "Mail accounts":
+      - generic: settings
+      - generic: Mail accounts
+  - separator
+  - checkbox "Select all":
+  - generic: Mailbox
+  - button "Unread":
+    - generic: Unread
+  - button "Refresh":
+  - separator
+  - generic: mail
+  - generic: Read your email here
+  - generic: Add a mail account (Gmail, Outlook, your own domain) to read and send email next to your internal messages.
+  - button "Add an account":
+    - generic: Add an account
+  - generic: Mailbox 100051 not found
+  - list
+  - separator
+  - generic: mark_email_read
+  - generic: Choose a conversation to read it here
+  - generic: Press ? for the keyboard shortcuts
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

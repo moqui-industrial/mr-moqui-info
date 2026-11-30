@@ -1,0 +1,217 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Search":
+    - button "Create":
+    - button "Today, Chat, Notifications":
+      - status: "5"
+    - separator
+    - button "Mail":
+      - status: "2"
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - link "Tasks":
+    - /url: /qapps/Commons/Tasks/List
+    - generic: arrow_back
+    - text: Tasks
+  - heading "Review shared task — assign, comment and complete" [level=5]
+  - generic: Task BOSS_UI_TASK · Task
+  - generic: check
+  - generic: In Planning
+  - generic: chevron_right
+  - generic: check
+  - generic: In Progress
+  - generic: chevron_right
+  - generic: Complete
+  - button "Resume":
+    - generic: Resume
+  - generic: Due
+  - generic: Today 6:41 PM
+  - generic: Priority
+  - generic: "5"
+  - generic: Assignees
+  - generic "Bob Developer":
+    - generic: BD
+    - generic "online"
+  - text: Bob Developer
+  - generic "Joe Developer":
+    - generic: JD
+    - generic "online"
+  - text: Joe Developer
+  - button "Reassign":
+    - generic: Reassign
+  - button "Set due":
+    - generic: Set due
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - tablist:
+    - tab "Overview":
+      - generic: Overview
+    - tab "Sub-tasks":
+      - generic: Sub-tasks
+    - tab "Time":
+      - generic: Time
+    - tab "Files":
+      - generic: Files
+    - tab "Chatter" [selected]:
+      - generic: Chatter
+    - generic: chevron_left
+    - generic: chevron_right
+  - separator
+  - generic: Chatter
+  - button "Discuss in the record chat room":
+  - button "Collapse Chatter" [expanded]:
+  - separator
+  - button "Message":
+    - generic: Message
+  - button "Note":
+    - generic: Note
+  - button "Activity":
+    - generic: Activity
+  - generic: group
+  - generic "Bob Developer":
+    - generic: BD
+  - generic: 1 follower
+  - button "Follow":
+    - generic: Follow
+  - button "Followers":
+  - generic: attach_file
+  - generic: Files 2
+  - button "review-upload.txt":
+    - generic: description
+    - generic: review-upload.txt
+  - button "commons-review-task.txt":
+    - generic: description
+    - generic: commons-review-task.txt
+  - button "Add":
+    - generic: Add
+  - separator
+  - button "All":
+    - generic: All
+  - button "Messages":
+    - generic: Messages
+  - button "Notes":
+    - generic: Notes
+  - button "Activities":
+    - generic: Activities
+  - button "Changes":
+    - generic: Changes
+  - button "Files":
+    - generic: Files
+  - generic: Search the timeline
+  - textbox "Search the timeline"
+  - generic: search
+  - list:
+    - generic: Just now
+    - generic: history
+    - heading "Joe Developer Joe Developer · Change" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Change
+    - generic: Status
+    - generic: In Progress → Complete
+    - generic: Just now
+    - generic: history
+    - heading "Joe Developer Joe Developer · Change" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Change
+    - generic: Resolution
+    - generic: WerUnresolved → WerCompleted
+    - generic: Just now
+    - generic: history
+    - heading "Joe Developer Joe Developer · Change" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Change
+    - generic: Status
+    - generic: In Planning → In Progress
+    - generic: Just now
+    - generic: sticky_note_2
+    - heading "Joe Developer Joe Developer · Note Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Note
+      - button "Actions":
+    - generic: "To-do done: UIReview follow-up check"
+    - paragraph: Checked and completed in the disposable review.
+    - generic: Just now
+    - generic: checklist
+    - heading "Joe Developer Joe Developer · To-do done" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · To-do done
+    - generic: UIReview follow-up check
+    - generic: Just now
+    - generic: sticky_note_2
+    - heading "Bob Developer Bob Developer · Note Actions" [level=6]:
+      - generic "Bob Developer":
+        - generic: BD
+      - generic: Bob Developer · Note
+      - button "Actions":
+    - paragraph: Bob confirms the review handoff.
+    - generic: 2 min ago
+    - generic: attach_file
+    - heading "Joe Developer Joe Developer · File added Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · File added
+      - button "Actions":
+    - link "review-upload.txt":
+      - /url: "#"
+    - generic: Disposable cross-user byte check
+    - generic: 24 min ago
+    - generic: sticky_note_2
+    - heading "Joe Developer Joe Developer · Note Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Note
+      - button "Actions":
+    - paragraph: Review handoff @Bob Developer please confirm this disposable review handoff.
+    - generic: 58 min ago
+    - generic: sticky_note_2
+    - heading "Bob Developer Bob Developer · Note Actions" [level=6]:
+      - generic "Bob Developer":
+        - generic: BD
+      - generic: Bob Developer · Note
+      - button "Actions":
+    - generic: Review note by BOB
+    - generic: Disposable authored note for edit and refusal checks.
+    - generic: 58 min ago
+    - generic: sticky_note_2
+    - heading "Joe Developer Joe Developer · Note Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Note
+      - button "Actions":
+    - generic: Review note by JOE
+    - generic: Disposable authored note for edit and refusal checks.
+    - generic: Today 17:21
+    - generic: attach_file
+    - heading "Joe Developer Joe Developer · File added Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · File added
+      - button "Actions":
+    - link "commons-review-task.txt":
+      - /url: "#"
+    - generic: Commons review local attachment
+    - generic: Today 17:21
+    - generic: history
+    - heading "John Doe John Doe · Change" [level=6]:
+      - generic "John Doe":
+        - generic: JD
+      - generic: John Doe · Change
+    - generic: Status
+    - generic: Set to In Planning
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

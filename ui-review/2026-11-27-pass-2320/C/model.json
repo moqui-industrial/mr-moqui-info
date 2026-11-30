@@ -1,0 +1,68 @@
+{
+  "endpoint": {
+    "status": 200,
+    "hasId": true
+  },
+  "model": {
+    "status": 200,
+    "hasId": true
+  },
+  "allowed": {
+    "status": 200,
+    "feedback": [],
+    "read": {
+      "callId": "100001",
+      "httpStatus": 200,
+      "latencyMs": 2,
+      "ok": true,
+      "replyText": "Local review fixture response.",
+      "messages": "Model c-pass-model answered in 2 ms: Local review fixture response."
+    }
+  },
+  "refused": {
+    "status": 200,
+    "feedback": [
+      "×Model c-pass-model did not answer (error): auth (HTTP 401) invalid_api_key: controlled credential refused"
+    ],
+    "read": {
+      "callId": "100003",
+      "httpStatus": 401,
+      "latencyMs": 1,
+      "ok": false,
+      "replyText": "",
+      "messages": "Model c-pass-model did not answer (error): auth (HTTP 401) invalid_api_key: controlled credential refused"
+    }
+  },
+  "restored": {
+    "status": 200,
+    "feedback": [],
+    "read": {
+      "callId": "100005",
+      "httpStatus": 200,
+      "latencyMs": 1,
+      "ok": true,
+      "replyText": "Local review fixture response.",
+      "messages": "Model c-pass-model answered in 1 ms: Local review fixture response."
+    }
+  },
+  "calls": [
+    "Model: c-pass-model ",
+    "Error",
+    "c-pass-model",
+    "c-pass-model",
+    "c-pass-model",
+    "error",
+    "c-pass-model",
+    "error",
+    "c-pass-model",
+    "c-pass-model"
+  ],
+  "health": [
+    "Failed today: 0",
+    "Calls: 6 (2 failed)",
+    "Recent Failed Runs",
+    "Recent Failed Calls",
+    "c-pass-model",
+    "c-pass-model"
+  ]
+}

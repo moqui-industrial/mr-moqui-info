@@ -1,0 +1,183 @@
+http://coordinator.localhost:18765/qapps/system/Protocols/MailRelayDetail?adapterKey=relay&connectionKey=ROUND_REVIEW_SINK
+
+Mail relay
+Protocols
+Mail relays
+Mail queue
+Server configuration
+ROUND_REVIEW_SINK
+
+ROUND_REVIEW_SINK · Mail relay · 127.0.0.1:18873 · no TLS
+
+Enabled
+network_check
+Test
+more_horiz
+More
+arrow_drop_down
+Configuration
+expand_less
+
+Changing a setting marked endpoint needs every secret entered again: otherwise the stored secrets are cleared. Either way the connection is disabled until a test of it passes. A secret is never shown: leave it empty to keep the stored one.
+
+Setting
+	
+Value
+	
+Note
+
+
+SMTP host (endpoint)
+	
+Value
+	
+
+
+Port (endpoint)
+	
+Value
+	
+465 for TLS from the start, 587 for STARTTLS; empty is 25
+
+
+TLS from the start (endpoint)
+	
+Value
+No
+arrow_drop_down
+	
+
+
+STARTTLS (endpoint)
+	
+Value
+No
+arrow_drop_down
+	
+
+
+User (endpoint)
+	
+Value
+	
+The user the relay signs in; empty for none
+
+
+Separate SMTP user (endpoint)
+	
+Value
+	
+Only when sending signs in as another user; with its own password below
+
+
+Allowed recipient domains
+	
+Value
+	
+Comma separated; empty allows every domain
+
+
+Link base URL
+	
+Value
+	
+The base of links in mail sent through this relay: an address of this instance; empty for its own
+
+
+Password
+	
+	
+None is stored.
+
+
+Separate SMTP password
+	
+	
+None is stored. Only with a separate SMTP user
+
+
+Reason
+	
+Value
+	
+Kept in the audit log beside the change
+
+
+Save configuration
+Setting
+	
+Value
+
+
+Sign-in
+	
+Password
+Checks
+expand_less
+
+Last tested 2026-11-25 05:50: passed, as it is configured now, by John Doe.
+
+Check
+	
+Result
+	
+What was found
+
+
+Configuration
+	
+Passed
+	
+The configuration is complete
+
+
+Connection
+	
+Passed
+	
+Connected to 127.0.0.1:18873
+Where it is used
+expand_less
+Owner
+	
+Record
+	
+Use
+	
+State
+
+
+Email templates
+	
+Dashboard report with inline PNG
+	
+Sent through this relay
+	
+In use
+
+
+Email templates
+	
+Business alert
+	
+Sent through this relay
+	
+In use
+
+
+Email templates
+	
+Synthetic recovery mail
+	
+Sent through this relay
+	
+In use
+
+
+Mail accounts
+	
+1 account
+	
+Send through this relay without owning it
+	
+In use

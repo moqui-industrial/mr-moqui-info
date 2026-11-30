@@ -1,0 +1,72 @@
+{
+  "schedules": {
+    "before": [
+      {
+        "screenScheduledId": "100000",
+        "paused": "Y",
+        "reportOwnerId": "RDA_OTHER"
+      },
+      {
+        "screenScheduledId": "100001",
+        "paused": "N",
+        "reportOwnerId": "RDA_NEXT"
+      },
+      {
+        "screenScheduledId": "100002",
+        "paused": "N",
+        "reportOwnerId": "RDA_NEXT"
+      },
+      {
+        "screenScheduledId": "100003",
+        "paused": "N",
+        "reportOwnerId": "RDA_NEXT"
+      }
+    ],
+    "actions": [
+      {
+        "id": "100001",
+        "errors": null,
+        "messages": "Screen schedule 100001 is not available"
+      },
+      {
+        "id": "100002",
+        "errors": null,
+        "messages": "Screen schedule 100002 is not available"
+      },
+      {
+        "id": "100003",
+        "errors": null,
+        "messages": "Screen schedule 100003 is not available"
+      }
+    ],
+    "admin": {
+      "errors": null,
+      "pausedCount": 3,
+      "summary": [
+        "pausedCount"
+      ]
+    },
+    "after": [
+      {
+        "screenScheduledId": "100000",
+        "paused": "Y",
+        "reportOwnerId": "RDA_OTHER"
+      },
+      {
+        "screenScheduledId": "100001",
+        "paused": "Y",
+        "reportOwnerId": "RDA_NEXT"
+      },
+      {
+        "screenScheduledId": "100002",
+        "paused": "Y",
+        "reportOwnerId": "RDA_NEXT"
+      },
+      {
+        "screenScheduledId": "100003",
+        "paused": "Y",
+        "reportOwnerId": "RDA_NEXT"
+      }
+    ]
+  }
+}

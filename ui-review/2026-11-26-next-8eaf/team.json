@@ -1,0 +1,128 @@
+{
+  "before": [
+    [
+      [
+        "NEXT_ALLOWED"
+      ]
+    ],
+    [
+      [
+        "NEXT_OTHER"
+      ]
+    ]
+  ],
+  "binds": [
+    "NEXT_AUTH_1",
+    "NEXT_AUTH_2"
+  ],
+  "boundList": [
+    "First of two review rows",
+    "First of two review rowsNEXT_SCOPE",
+    "First of two review rowsNEXT_SCOPE",
+    "First of two review rows",
+    "NEXT_SCOPE"
+  ],
+  "bound": [
+    [
+      [
+        "NEXT_ALLOWED"
+      ]
+    ],
+    [
+      [
+        "NEXT_OTHER"
+      ]
+    ]
+  ],
+  "unbound": [
+    [
+      [
+        "NEXT_ALLOWED"
+      ]
+    ],
+    [
+      [
+        "NEXT_OTHER"
+      ]
+    ]
+  ],
+  "create": 200,
+  "first": {
+    "title": "Review team original",
+    "version": "1",
+    "text": [
+      "Version note",
+      "Save version",
+      "Version",
+      "Compare version"
+    ]
+  },
+  "firstReader": {
+    "title": "Dashboards - Dashboard",
+    "lines": [
+      "Review team original",
+      "Change markers are unavailable for this viewer"
+    ]
+  },
+  "edit": 200,
+  "revised": {
+    "title": "Review team revised",
+    "version": "2",
+    "text": [
+      "Version note",
+      "Save version",
+      "Version",
+      "Compare version"
+    ]
+  },
+  "revisedReader": {
+    "title": "Dashboards - Dashboard",
+    "lines": [
+      "Review team revised",
+      "Change markers are unavailable for this viewer"
+    ]
+  },
+  "staleResult": "Error: cannot read property 'id' of null",
+  "afterStale": {
+    "title": "Review team revised",
+    "version": "2",
+    "text": [
+      "Version note",
+      "Save version",
+      "Version",
+      "Compare version"
+    ]
+  },
+  "restored": {
+    "title": "Review team original",
+    "version": "3",
+    "text": [
+      "Version note",
+      "Save version",
+      "Version",
+      "Restored version"
+    ]
+  },
+  "restoredReader": {
+    "title": "Dashboards - Dashboard",
+    "lines": [
+      "Review team original",
+      "Change markers are unavailable for this viewer"
+    ]
+  },
+  "unshare": 200,
+  "finalReader": {
+    "title": "Dashboards - Dashboard",
+    "lines": []
+  },
+  "ownerAfter": {
+    "title": "Review team original",
+    "version": "4",
+    "text": [
+      "Version note",
+      "Save version",
+      "Version",
+      "Restored version"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+2026-11-10 04:58:44.328  INFO   [main] host::test_client  LABEL_TEMPLATE_OPTIONS ["Product · 50 × 30 mm","Shipping · 100 × 60 mm"]
+2026-11-10 04:58:45.824  INFO   [main] host::test_client  LOCAL_LABEL {"case":{"name":"Product-50x30-QR","productIds":"UI_FU_PACK_mwa7wxms","template":"Product · 50 × 30 mm","templateId":"product-50x30","symbology":"QR","copies":"2","code":"UI_FU_CODE_mwa7wxms"},"download":"/apps/Products/Units/Labels/download?appRoot=Products&operationKey=labels-sQ8y2DPDohc3JoJADOX7K_Co","print":"/apps/Products/Units/Labels/printable?appRoot=Products&operationKey=labels-sQ8y2DPDohc3JoJADOX7K_Co&inputFingerprint=c6cd301072744425081c1a6ff04d3684450ada3a7d0df7a194d8f16306e5b3fe"}
+2026-11-10 04:58:46.705  INFO   [main] host::test_client  LABEL_TEMPLATE_OPTIONS ["Product · 50 × 30 mm","Shipping · 100 × 60 mm"]
+2026-11-10 04:58:48.218  INFO   [main] host::test_client  LOCAL_LABEL {"case":{"name":"Shipping-100x60-Code128","productIds":"BOSS_PRD_OWN","template":"Shipping · 100 × 60 mm","templateId":"shipping-100x60","symbology":"Code128","copies":"1","code":"BOSS_SAMPLE"},"download":"/apps/Products/Units/Labels/download?appRoot=Products&operationKey=labels-T9zeBT99JExqv-6OqJNM9UoN","print":"/apps/Products/Units/Labels/printable?appRoot=Products&operationKey=labels-T9zeBT99JExqv-6OqJNM9UoN&inputFingerprint=b3a2b44fcc12e78fb15a4d87f184c72331ba25eeba1c420f2a040f2de33ba2ac"}
+ProductsFollowupLabels > both approved local label layouts render exact page sizes and retain decoded identifier context  PASSED (6.10s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 6.25s
+Feature time by component (serial):
+  boss-products-ui-review-evidence: 6.1s (no test/budget)
+Output: ui-review/2026-11-09-boss-products/followup/labels

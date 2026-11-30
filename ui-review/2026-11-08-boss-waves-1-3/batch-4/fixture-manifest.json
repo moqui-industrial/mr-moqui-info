@@ -1,0 +1,95 @@
+{
+  "status": "Artifacts generated and structurally read back only; not exercised in Moqui.",
+  "files": [
+    {
+      "file": "01-valid-google.csv",
+      "kind": "CSV",
+      "encoding": "UTF-8",
+      "rows": 3,
+      "purpose": "Private contact identity, Unicode, long names, CSV quoting and multiline notes",
+      "expected": "Fresh import: 3 created, 0 failed; all personal to importing actor.",
+      "sha256": "c100317bd1d5a69bc29b06cbc2d5e134d8158b1341fd5ab938f189cf9b3c7ee3"
+    },
+    {
+      "file": "02-duplicates-google.csv",
+      "kind": "CSV",
+      "encoding": "UTF-8",
+      "rows": 2,
+      "purpose": "Duplicate skip then update-adds-missing against 01 imported by same actor",
+      "expected": "After 01: skip policy skips 2; update policy matches 2 and adds their absent phones; verify no extra people.",
+      "sha256": "dbfb1e43862a46f623a38bdeb721a805dd4d13425a0b288e922bfb548661377c"
+    },
+    {
+      "file": "03-partial-failure-outlook.csv",
+      "kind": "CSV",
+      "encoding": "UTF-8",
+      "rows": 4,
+      "purpose": "Partial row failure and CSV failure download",
+      "expected": "Fresh import: 2 created, 2 failed, with contact-row numbers 2 and 3 (header excluded).",
+      "sha256": "8850b010702ce8aae0bde7f20fc79a163ed1c18cafc16513a285a905109ac130"
+    },
+    {
+      "file": "04-corrected-retry-outlook.csv",
+      "kind": "CSV",
+      "encoding": "UTF-8",
+      "rows": 2,
+      "purpose": "Correct failed rows without reimporting successful rows",
+      "expected": "After 03: 2 new contacts, 0 failed.",
+      "sha256": "7cbddb692781740c64f70f8964d3bf5888dec787b0bcfea2aea2b3a6f6b0f3c4"
+    },
+    {
+      "file": "07-directory-pairs-google.csv",
+      "kind": "CSV",
+      "encoding": "UTF-8",
+      "rows": 4,
+      "purpose": "Disposable directory-only duplicate pairs for admin merge and Not a duplicate",
+      "expected": "Import as Directory contacts with Create another contact anyway: 4 created; run scan to find email pairs. Personal imports are excluded from Duplicates.",
+      "sha256": "80523662ff65b84f9833b92dc4ef1a1b633482dbf03247cb89ea79d7e8af23a2"
+    },
+    {
+      "file": "08-large-google-125.csv",
+      "kind": "CSV",
+      "encoding": "UTF-8",
+      "rows": 125,
+      "purpose": "Automatic background job and live progress",
+      "expected": "Fresh import: 125 created, 0 failed. More than 100 rows selects async path automatically; progress may finish rapidly.",
+      "sha256": "d1059f38715f345fbb4adaa7695ece2d247daa6359cbf729c780de175b02a2ae"
+    },
+    {
+      "file": "05-valid.vcf",
+      "kind": "vCard 3.0",
+      "encoding": "UTF-8",
+      "rows": 2,
+      "purpose": "vCard Unicode, escaped punctuation, folded line and multiline note",
+      "expected": "Fresh import: 2 created, 0 failed. N/FN names, email and note remain consistent.",
+      "sha256": "5bb0799d1f16d2d51fadaf6ae6e63765898b5de1d8632fd26c0bc00e131e9f03"
+    },
+    {
+      "file": "06-partial-failure.vcf",
+      "kind": "vCard 3.0",
+      "encoding": "UTF-8",
+      "rows": 2,
+      "purpose": "Valid vCard structure with a genuine invalid-email row",
+      "expected": "Fresh import: 1 created, 1 failed; failed contact-row 2.",
+      "sha256": "f768a291ce5606a0c09a9f2333778130a52aeb8981919eab6dfba66693b0c8df"
+    },
+    {
+      "file": "10-duplicate-update.vcf",
+      "kind": "vCard 3.0",
+      "encoding": "UTF-8",
+      "rows": 1,
+      "purpose": "vCard duplicate matches private CSV contact",
+      "expected": "After 01: skip policy skips 1; update matches existing Ada; existing primary phone is not promised to be replaced.",
+      "sha256": "347d0a50a52930bc4a6a8de12704e8f89ba8f802a09e2d419a671406e4ceb545"
+    },
+    {
+      "file": "09-empty.csv",
+      "kind": "empty CSV",
+      "encoding": "UTF-8",
+      "rows": 0,
+      "purpose": "Recoverable Source-step invalid-file refusal",
+      "expected": "Source refuses an empty file; no import draft/result success.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

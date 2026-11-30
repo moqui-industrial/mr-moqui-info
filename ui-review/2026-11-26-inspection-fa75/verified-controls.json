@@ -1,0 +1,31 @@
+{
+  "SYS-04": {
+    "rows": [
+      [
+        "100001",
+        false,
+        "active"
+      ],
+      [
+        "100000",
+        false,
+        "active"
+      ]
+    ]
+  },
+  "TOOL-13": {
+    "ok": "Connected: PostgreSQL 18.6 on aarch64-apple-darwin24.6.0, compiled by Apple clang version 17.0.0 (clang-1700.0.13.5), 64-bit",
+    "bad": "Not connected: The connection did not open (the server log has the detail)",
+    "fixed": "Connected: PostgreSQL 18.6 on aarch64-apple-darwin24.6.0, compiled by Apple clang version 17.0.0 (clang-1700.0.13.5), 64-bit",
+    "deleted": true
+  },
+  "TOOL-12": {
+    "pid": [],
+    "active": [
+      "Timeout: PgSleep"
+    ],
+    "stored": [],
+    "elapsed": 9007,
+    "listed": []
+  }
+}

@@ -1,0 +1,154 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - generic: Chat
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "2"
+    - button "Chat":
+    - button "Notifications":
+      - status: "7"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Bob Developer":
+      - generic "Bob Developer":
+        - generic: BD
+        - generic "online"
+- main:
+  - button "My status":
+    - generic "Bob Developer":
+      - generic: BD
+      - generic "online"
+    - generic: Chat
+    - generic: 🌴 Out on Friday
+    - generic: expand_more
+  - button "New message or room":
+  - generic: Find a room or person
+  - textbox "Find a room or person"
+  - button "All":
+    - generic: All
+  - button "Unread":
+    - generic: Unread
+  - button "Mentions":
+    - generic: Mentions
+  - button "Direct":
+    - generic: Direct
+  - button "Rooms":
+    - generic: Rooms
+  - button "Records":
+    - generic: Records
+  - separator
+  - list:
+    - 'button "Wave 8 private review room 1:56 AM Joe: @Bob Developer Wave 8 private membership check."':
+      - generic: lock
+      - generic: Wave 8 private review room
+      - generic: 1:56 AM
+      - generic: "Joe: @Bob Developer Wave 8 private membership check."
+    - button "Joe Verified Developer Joe Verified Developer 12:24 AM Wave 6 review handoff ready?":
+      - generic "Joe Verified Developer":
+        - img "Joe Verified Developer"
+        - generic "online"
+      - generic: Joe Verified Developer
+      - generic: 12:24 AM
+      - generic: Wave 6 review handoff ready?
+    - 'button "John Doe John Doe Sun Not yet, I am setting it up: Set up the shared team calendar"':
+      - generic "John Doe":
+        - generic: JD
+        - generic "offline"
+      - generic: John Doe
+      - generic: Sun
+      - generic: "Not yet, I am setting it up: Set up the shared team calendar"
+    - 'button "Team Sun You: @John Doe lunch on Friday?"':
+      - generic: lock
+      - generic: Team
+      - generic: Sun
+      - generic: "You: @John Doe lunch on Friday?"
+    - 'button "Random Sun Joe: Count me in 🎲"':
+      - generic: tag
+      - generic: Random
+      - generic: Sun
+      - generic: "Joe: Count me in 🎲"
+    - 'button "General Sat Joe: The coffee machine on the second floor works again ☕"':
+      - generic: tag
+      - generic: General
+      - generic: Sat
+      - generic: "Joe: The coffee machine on the second floor works again ☕"
+    - 'button "Set up the shared team calendar Sat You: I can test the room bookings tomorrow."':
+      - generic: description
+      - generic: Set up the shared team calendar
+      - generic: Sat
+      - generic: "You: I can test the room bookings tomorrow."
+    - 'button "Leadership Sat John: Thanks, I will go through it this week."':
+      - generic: lock
+      - generic: Leadership
+      - generic: Sat
+      - generic: "John: Thanks, I will go through it this week."
+  - separator
+  - generic: lock
+  - generic "Wave 8 private review room"
+  - generic: Disposable membership and source-link checks
+  - generic "Joe Verified Developer":
+    - img "Joe Verified Developer"
+    - generic "online"
+  - generic "Bob Developer":
+    - generic: BD
+    - generic "online"
+  - generic: "2"
+  - button "Call":
+  - button "Search in the room":
+  - button "Pinned messages":
+  - button "Threads":
+  - button "Files":
+  - button "Room":
+  - separator
+  - generic: lock
+  - generic: Wave 8 private review room
+  - generic: This is the start of Wave 8 private review room. Disposable membership and source-link checks
+  - separator
+  - generic: Today
+  - separator
+  - generic: add_circle
+  - text: Joe Verified Developer created the room · 1:55 AM
+  - separator
+  - generic: New messages
+  - article "Message from Joe Verified Developer, Monday, November 9, 2026 at 1:56 AM":
+    - generic "Joe Verified Developer":
+      - img "Joe Verified Developer"
+      - generic "online"
+    - generic: Joe Verified Developer
+    - generic: 1:56 AM
+    - paragraph: "@Bob Developer Wave 8 private membership check."
+    - generic "Joe Verified Developer":
+      - img "Joe Verified Developer"
+      - generic "online"
+  - generic: Message Wave 8 private review room
+  - button "Bold":
+  - button "Italic":
+  - button "Link":
+  - button "Bulleted list":
+  - button "Code":
+  - textbox "Message Wave 8 private review room":
+    - paragraph: Message Wave 8 private review room… @ to mention
+  - button "Attach files":
+  - button "Emoji":
+  - button "Mention someone":
+  - button "Make a poll":
+  - generic: Enter to send, Shift+Enter for a new line
+  - button "Send" [disabled]:
+    - generic: Send
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

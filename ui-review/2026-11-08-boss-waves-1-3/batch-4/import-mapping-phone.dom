@@ -1,0 +1,175 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Search":
+    - button "Create":
+    - button "Today, Chat, Notifications":
+      - status: "5"
+    - separator
+    - button "Mail":
+      - status: "2"
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - heading "Import contacts" [level=5]
+  - link "Contacts":
+    - /url: /qapps/Commons/Contacts/List
+    - button "Contacts":
+      - generic: contacts
+      - generic: Contacts
+  - button "Source":
+    - generic: check
+    - generic: Source
+  - generic: edit
+  - generic: Mapping
+  - generic: tune
+  - generic: Options
+  - generic: visibility
+  - generic: Preview
+  - generic: cloud_done
+  - generic: Import
+  - generic: Map the columns
+  - button "Auto-map":
+    - generic: auto_fix
+    - generic: Auto-map
+  - button "Collapse Map the columns" [expanded]:
+  - separator
+  - paragraph: "08-large-google-125.csv: Google Contacts CSV, 21 columns, 21 mapped. Choose what each column is; an empty one is left out."
+  - generic: First Name · UIReview-Bulk001, UIReview-Bulk002
+  - generic: First name
+  - combobox "First Name · UIReview-Bulk001, UIReview-Bulk002"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Middle Name
+  - generic: Middle name
+  - combobox "Middle Name"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Last Name · Contact001, Contact002
+  - generic: Last name
+  - combobox "Last Name · Contact001, Contact002"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Name Prefix
+  - generic: Name prefix
+  - combobox "Name Prefix"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Name Suffix
+  - generic: Name suffix
+  - combobox "Name Suffix"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Nickname
+  - generic: Nickname
+  - combobox "Nickname"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Organization Name
+  - generic: Organization
+  - combobox "Organization Name"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Organization Title
+  - generic: Job title
+  - combobox "Organization Title"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Birthday
+  - generic: Birthday
+  - combobox "Birthday"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Notes · Disposable background-import r, Disposable background-import r
+  - generic: Notes
+  - combobox "Notes · Disposable background-import r, Disposable background-import r"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Labels · UIReviewBulk, UIReviewBulk
+  - generic: Groups (labels)
+  - combobox "Labels · UIReviewBulk, UIReviewBulk"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: E-mail 1 - Label · * Work, * Work
+  - generic: Email 1 label
+  - combobox "E-mail 1 - Label · * Work, * Work"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: E-mail 1 - Value · ui-review.bulk001@example.inva, ui-review.bulk002@example.inva
+  - generic: Email 1
+  - combobox "E-mail 1 - Value · ui-review.bulk001@example.inva, ui-review.bulk002@example.inva"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Phone 1 - Label
+  - generic: Phone 1 label
+  - combobox "Phone 1 - Label"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Phone 1 - Value
+  - generic: Phone 1
+  - combobox "Phone 1 - Value"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Address 1 - Label
+  - generic: Address 1 label
+  - combobox "Address 1 - Label"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Address 1 - Street
+  - generic: Address 1 street
+  - combobox "Address 1 - Street"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Address 1 - City
+  - generic: Address 1 city
+  - combobox "Address 1 - City"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Address 1 - Region
+  - generic: Address 1 state or region
+  - combobox "Address 1 - Region"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Address 1 - Postal Code
+  - generic: Address 1 postal code
+  - combobox "Address 1 - Postal Code"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Address 1 - Country
+  - generic: Address 1 country
+  - combobox "Address 1 - Country"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - button "Back":
+    - generic: Back
+  - button "Next":
+    - generic: Next
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

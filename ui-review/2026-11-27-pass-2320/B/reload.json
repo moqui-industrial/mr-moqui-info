@@ -1,0 +1,61 @@
+{
+  "model": {
+    "field": {
+      "artifactId": "field:review.urb.WalkEntry.extraNote",
+      "component": "example",
+      "fromExtension": false,
+      "line": 2,
+      "name": "extraNote",
+      "path": "target/urB/components/dev/example/entity/ZReviewExtension.xml",
+      "rootId": "mr-moqui-base",
+      "site": false
+    },
+    "table": [
+      {
+        "name": "entry_id",
+        "sqlType": "character varying"
+      },
+      {
+        "name": "kind_id",
+        "sqlType": "character varying"
+      },
+      {
+        "name": "label",
+        "sqlType": "character varying"
+      },
+      {
+        "name": "extra_note",
+        "sqlType": "character varying"
+      },
+      {
+        "name": "last_updated_stamp",
+        "sqlType": "timestamp without time zone"
+      }
+    ],
+    "rows": {
+      "count": 1,
+      "rows": [
+        {
+          "entryId": "E1",
+          "extraNote": null,
+          "kindId": "K1",
+          "label": "Seed entry",
+          "lastUpdatedStamp": "1795762298985"
+        }
+      ]
+    }
+  },
+  "scoped": {
+    "path": "/qapps/tools/Data/Grid",
+    "body": "menu\nTools\narrow_drop_down\nData\narrow_drop_down\n/\nGrid\nsearch\nSearch\n⌘K\nnotifications\nSO\nEntity\narrow_drop_down\nreview.urb.WalkEntry\nupload_file\nFile\nRecords\nCalc\nundo\nUndo\nredo\nRedo\nadd\nAdd row\ndelete\nDelete rows\nfilter_list\nHide filters\nview_column\nColumns\narrow_drop_down\nnumbers\nCount rows\ndownload\nExport\narrow_drop_down\nbookmarks\nViews\narrow_drop_down\nDiscard\nsave\nSave\n1 row\n⋮Entry ID\n⋮Kind ID\n⋮Label\n⋮Extra Note\n⋮Last Updated Stamp\n \n\n\nE1K1Seed entrynull2026-11-27 06:51Record\nBuilt on MR Moqui 0.1.0\nSite Map"
+  },
+  "owner": {
+    "path": "/qapps/tools/Data/Grid",
+    "body": "menu\nTools\narrow_drop_down\nData\narrow_drop_down\n/\nGrid\nsearch\nSearch\n⌘K\nadd\nchat\nmail\nphone_missed\nnotifications\nJD\nauto_awesome\nEntity\narrow_drop_down\nreview.urb.WalkEntry\nupload_file\nFile\nRecords\nCalc\nundo\nUndo\nredo\nRedo\nadd\nAdd row\ndelete\nDelete rows\nfilter_list\nHide filters\nview_column\nColumns\narrow_drop_down\nnumbers\nCount rows\ndownload\nExport\narrow_drop_down\nbookmarks\nViews\narrow_drop_down\nDiscard\nsave\nSave\n1 row\n⋮Entry ID\n⋮Kind ID\n⋮Label\n⋮Extra Note\n⋮Last Updated Stamp\n \n\n\nE1K1Seed entrynull2026-11-27 00:51Record\nBuilt on MR Moqui 0.1.0\nSite Map"
+  },
+  "docs": {
+    "title": "Artifacts - Docs",
+    "shows": false,
+    "relationship": false
+  }
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "actor": "anonymous",
+    "status": 403,
+    "result": {
+      "errorCode": 403,
+      "errors": "Local administrator required"
+    }
+  },
+  {
+    "actor": "demo administrator",
+    "status": 200,
+    "result": {
+      "captureEnabled": true,
+      "fixtureAddress": "planning-review@example.invalid",
+      "fixtureInvoiceId": null,
+      "count": 0,
+      "messages": []
+    }
+  }
+]

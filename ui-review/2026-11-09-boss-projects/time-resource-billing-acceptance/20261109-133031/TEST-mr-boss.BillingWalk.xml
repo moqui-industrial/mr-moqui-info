@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.BillingWalk" tests="6" failures="0" errors="0" skipped="0" time="1.831">
+  <properties><property name="file" value="mr-boss/acceptance/Projects/BillingWalk.spec.js"/></properties>
+  <testcase name="john.doe adds the project&apos;s client rate on Rates, from June 2027: 150 an hour; Rates lists it and Which rate finds it for joe&apos;s time" classname="mr-boss.BillingWalk" time="0.235"></testcase>
+  <testcase name="joe logs his week and submits it: Unbilled lists the project, its time waiting for approval and nothing ready to invoice" classname="mr-boss.BillingWalk" time="0.165"></testcase>
+  <testcase name="john.doe approves the week; the time is ready and the invoice dialog offers each approved billable entry, all ticked" classname="mr-boss.BillingWalk" time="0.079"></testcase>
+  <testcase name="Create invoice makes a draft client invoice of the approved time, a line per entry, with its time detail; the time is no longer unbilled" classname="mr-boss.BillingWalk" time="0.197"></testcase>
+  <testcase name="InvoiceDetail shows the lines and the time behind them; john.doe approves the invoice, sends it to the client, and the print has the time detail" classname="mr-boss.BillingWalk" time="0.792"></testcase>
+  <testcase name="joe may not open Billing: Unbilled, the invoice and its print are refused or not available to him" classname="mr-boss.BillingWalk" time="0.039"></testcase>
+</testsuite>

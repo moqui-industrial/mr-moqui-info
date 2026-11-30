@@ -1,0 +1,490 @@
+{
+  "model": {
+    "keys": [
+      "artifact",
+      "data",
+      "eecas",
+      "entity",
+      "extensions",
+      "fieldTypes",
+      "fields",
+      "inPlace",
+      "seedFile",
+      "site",
+      "table",
+      "target",
+      "tier",
+      "upstream",
+      "upstreamEdits",
+      "usedByCount"
+    ],
+    "entity": {
+      "allDescendants": [],
+      "allFieldNames": [
+        "entryId",
+        "kindId",
+        "label",
+        "lastUpdatedStamp"
+      ],
+      "cache": "false",
+      "createOnly": false,
+      "databaseName": "postgres",
+      "dependentsText": "",
+      "entityAttributes": {
+        "cache": "false",
+        "entity-name": "WalkEntry",
+        "package": "review.urb",
+        "use": "transactional"
+      },
+      "entityName": "WalkEntry",
+      "fields": [
+        {
+          "aiOptOut": false,
+          "columnName": "ENTRY_ID",
+          "createOnly": false,
+          "defaultStr": null,
+          "enableAuditLog": "false",
+          "enableLocalization": false,
+          "encrypt": false,
+          "isPk": true,
+          "javaType": "String",
+          "name": "entryId",
+          "notNull": false,
+          "type": "id"
+        },
+        {
+          "aiOptOut": false,
+          "columnName": "KIND_ID",
+          "createOnly": false,
+          "defaultStr": null,
+          "enableAuditLog": "false",
+          "enableLocalization": false,
+          "encrypt": false,
+          "isPk": false,
+          "javaType": "String",
+          "name": "kindId",
+          "notNull": false,
+          "type": "id"
+        },
+        {
+          "aiOptOut": false,
+          "columnName": "LABEL",
+          "createOnly": false,
+          "defaultStr": null,
+          "enableAuditLog": "false",
+          "enableLocalization": false,
+          "encrypt": false,
+          "isPk": false,
+          "javaType": "String",
+          "name": "label",
+          "notNull": false,
+          "type": "text-short"
+        },
+        {
+          "aiOptOut": false,
+          "columnName": "LAST_UPDATED_STAMP",
+          "createOnly": false,
+          "defaultStr": null,
+          "enableAuditLog": "false",
+          "enableLocalization": false,
+          "encrypt": false,
+          "isPk": false,
+          "javaType": "Timestamp",
+          "name": "lastUpdatedStamp",
+          "notNull": false,
+          "type": "date-time"
+        }
+      ],
+      "fullEntityName": "review.urb.WalkEntry",
+      "groupName": null,
+      "indexes": [
+        {
+          "fields": [
+            "label"
+          ],
+          "name": "URB_WALK_LABEL",
+          "unique": true
+        }
+      ],
+      "isViewEntity": false,
+      "masterNames": [],
+      "masters": [],
+      "needsAuditLog": false,
+      "needsEncrypt": false,
+      "packageName": "review.urb",
+      "pkFieldNames": [
+        "entryId"
+      ],
+      "relationships": [
+        {
+          "dependent": false,
+          "isAutoReverse": false,
+          "isTypeOne": true,
+          "keyMap": {
+            "kindId": "kindId"
+          },
+          "mutable": false,
+          "prettyName": "Kind",
+          "relatedEntityName": "review.urb.WalkKind",
+          "relationshipName": "review.urb.WalkKind",
+          "shortAlias": null,
+          "title": null,
+          "type": "one"
+        }
+      ],
+      "shortAlias": null,
+      "sqlTypes": {
+        "entryId": null,
+        "kindId": null,
+        "label": null,
+        "lastUpdatedStamp": null
+      },
+      "tableName": "WALK_ENTRY"
+    },
+    "table": {
+      "columns": [
+        {
+          "name": "entry_id",
+          "sqlType": "character varying"
+        },
+        {
+          "name": "kind_id",
+          "sqlType": "character varying"
+        },
+        {
+          "name": "label",
+          "sqlType": "character varying"
+        },
+        {
+          "name": "last_updated_stamp",
+          "sqlType": "timestamp without time zone"
+        },
+        {
+          "name": "urb_retired",
+          "sqlType": "character varying"
+        }
+      ],
+      "exists": true,
+      "extraColumns": [
+        "urb_retired"
+      ],
+      "missingColumns": []
+    },
+    "rows": {
+      "count": 1,
+      "rows": [
+        {
+          "entryId": "E1",
+          "kindId": "K1",
+          "label": "Seed entry",
+          "lastUpdatedStamp": "1795762052056"
+        }
+      ]
+    }
+  },
+  "joined": {
+    "keys": [
+      "artifact",
+      "data",
+      "eecas",
+      "entity",
+      "extensions",
+      "fieldTypes",
+      "fields",
+      "inPlace",
+      "seedFile",
+      "site",
+      "table",
+      "target",
+      "tier",
+      "upstream",
+      "upstreamEdits",
+      "usedByCount"
+    ],
+    "entity": {
+      "aliasAlls": [],
+      "aliases": [
+        {
+          "entityAlias": "E",
+          "field": null,
+          "function": null,
+          "name": "entryId",
+          "type": "id"
+        },
+        {
+          "entityAlias": "E",
+          "field": null,
+          "function": null,
+          "name": "label",
+          "type": "text-short"
+        },
+        {
+          "entityAlias": "K",
+          "field": null,
+          "function": null,
+          "name": "kindName",
+          "type": "text-short"
+        }
+      ],
+      "allDescendants": [],
+      "allFieldNames": [
+        "entryId",
+        "label",
+        "kindName"
+      ],
+      "cache": "false",
+      "createOnly": false,
+      "databaseName": "postgres",
+      "dependentsText": "",
+      "entityAttributes": {
+        "cache": "false",
+        "entity-name": "WalkJoined",
+        "package": "review.urb",
+        "use": "transactional"
+      },
+      "entityName": "WalkJoined",
+      "fields": [],
+      "fullEntityName": "review.urb.WalkJoined",
+      "groupName": null,
+      "hasCondition": false,
+      "indexes": [],
+      "isViewEntity": true,
+      "masterNames": [],
+      "masters": [],
+      "members": [
+        {
+          "entityAlias": "E",
+          "entityName": "review.urb.WalkEntry",
+          "joinFromAlias": null,
+          "joinOptional": false,
+          "keyMaps": [],
+          "relationship": null
+        },
+        {
+          "entityAlias": "K",
+          "entityName": "review.urb.WalkKind",
+          "joinFromAlias": "E",
+          "joinOptional": false,
+          "keyMaps": [
+            {
+              "fieldName": "kindId",
+              "related": null
+            }
+          ],
+          "relationship": null
+        }
+      ],
+      "needsAuditLog": false,
+      "needsEncrypt": false,
+      "packageName": "review.urb",
+      "pkFieldNames": [
+        "entryId"
+      ],
+      "relationships": [],
+      "shortAlias": null,
+      "sqlTypes": {},
+      "tableName": "WALK_JOINED"
+    },
+    "rows": {
+      "count": 1,
+      "rows": [
+        {
+          "entryId": "E1",
+          "kindName": "Review kind",
+          "label": "Seed entry"
+        }
+      ]
+    }
+  },
+  "sqlInfo": {
+    "db": "group:transactional",
+    "databases": [
+      {
+        "value": "group:transactional",
+        "label": "transactional (postgres)"
+      },
+      {
+        "value": "group:content",
+        "label": "content (postgres)"
+      }
+    ],
+    "backend": "embedded-postgres",
+    "databaseName": "moqui",
+    "canRun": true,
+    "canAdmin": true
+  },
+  "classification": {
+    "keys": [
+      "changeCount",
+      "confirmDatabaseName",
+      "implicitCommit",
+      "parameterNames",
+      "statements",
+      "token",
+      "errors"
+    ]
+  },
+  "fixtureChange": {
+    "cancelled": false,
+    "results": [
+      {
+        "seq": 1,
+        "sql": "ALTER TABLE WALK_ENTRY ADD COLUMN IF NOT EXISTS URB_RETIRED VARCHAR(40)",
+        "givesRows": false,
+        "columns": [],
+        "records": [],
+        "limitReached": false,
+        "rowsAffected": 0,
+        "durationMs": 0,
+        "error": null,
+        "rerunnable": false,
+        "skipped": false,
+        "rolledBack": false,
+        "auditId": "100001"
+      }
+    ],
+    "rolledBack": false,
+    "runId": "da24d727a932478ca59e64c45dc47cdc",
+    "timedOut": false,
+    "errors": null
+  },
+  "before": {
+    "columns": [
+      {
+        "name": "entry_id",
+        "sqlType": "character varying"
+      },
+      {
+        "name": "kind_id",
+        "sqlType": "character varying"
+      },
+      {
+        "name": "label",
+        "sqlType": "character varying"
+      },
+      {
+        "name": "last_updated_stamp",
+        "sqlType": "timestamp without time zone"
+      },
+      {
+        "name": "urb_retired",
+        "sqlType": "character varying"
+      }
+    ],
+    "exists": true,
+    "extraColumns": [
+      "urb_retired"
+    ],
+    "missingColumns": []
+  },
+  "plan": {
+    "statements": [
+      "ALTER TABLE \"walk_entry\" DROP COLUMN \"urb_retired\""
+    ],
+    "tableName": "walk_entry"
+  },
+  "wrong": "refused",
+  "retained": [
+    "urb_retired"
+  ],
+  "applied": {
+    "ran": [
+      "ALTER TABLE \"walk_entry\" DROP COLUMN \"urb_retired\""
+    ]
+  },
+  "after": {
+    "columns": [
+      {
+        "name": "entry_id",
+        "sqlType": "character varying"
+      },
+      {
+        "name": "kind_id",
+        "sqlType": "character varying"
+      },
+      {
+        "name": "label",
+        "sqlType": "character varying"
+      },
+      {
+        "name": "last_updated_stamp",
+        "sqlType": "timestamp without time zone"
+      }
+    ],
+    "exists": true,
+    "extraColumns": [],
+    "missingColumns": []
+  },
+  "retry": "refused",
+  "index": {
+    "cancelled": false,
+    "results": [
+      {
+        "seq": 1,
+        "sql": "SELECT indexname,indexdef FROM pg_indexes WHERE tablename='walk_entry' AND indexdef LIKE '%UNIQUE%'",
+        "givesRows": true,
+        "columns": [
+          "indexname",
+          "indexdef"
+        ],
+        "records": [
+          [
+            "pk_walk_entry",
+            "CREATE UNIQUE INDEX pk_walk_entry ON public.walk_entry USING btree (entry_id)"
+          ],
+          [
+            "urb_walk_label",
+            "CREATE UNIQUE INDEX urb_walk_label ON public.walk_entry USING btree (label)"
+          ]
+        ],
+        "limitReached": false,
+        "rowsAffected": null,
+        "durationMs": 1,
+        "error": null,
+        "rerunnable": true,
+        "skipped": false,
+        "rolledBack": false,
+        "auditId": "100002"
+      }
+    ],
+    "rolledBack": false,
+    "runId": "cab56722273b4627ad51763728024b12",
+    "timedOut": false,
+    "errors": null
+  },
+  "joinedRead": {
+    "cancelled": false,
+    "results": [
+      {
+        "seq": 1,
+        "sql": "SELECT E.ENTRY_ID, E.LABEL, K.KIND_NAME FROM WALK_ENTRY E JOIN WALK_KIND K ON K.KIND_ID = E.KIND_ID",
+        "givesRows": true,
+        "columns": [
+          "entry_id",
+          "label",
+          "kind_name"
+        ],
+        "records": [
+          [
+            "E1",
+            "Seed entry",
+            "Review kind"
+          ]
+        ],
+        "limitReached": false,
+        "rowsAffected": null,
+        "durationMs": 1,
+        "error": null,
+        "rerunnable": true,
+        "skipped": false,
+        "rolledBack": false,
+        "auditId": "100003"
+      }
+    ],
+    "rolledBack": false,
+    "runId": "6075733d33c548bea7492ac0cd19511a",
+    "timedOut": false,
+    "errors": null
+  },
+  "consumer": "menu\nTools\narrow_drop_down\nData\narrow_drop_down\n/\nGrid\nsearch\nSearch\n⌘K\nadd\nchat\nmail\nphone_missed\nnotifications\nJD\nauto_awesome\nEntity\narrow_drop_down\nreview.urb.WalkJoined\nupload_file\nFile\nRecords\nCalc\nundo\nUndo\nredo\nRedo\nfilter_list\nHide filters\nview_column\nColumns\narrow_drop_down\nnumbers\nCount rows\ndownload\nExport\narrow_drop_down\nbookmarks\nViews\narrow_drop_down\nRead only: review.urb.WalkJoined is a view: open a member entity's record to change it\n1 row\n⋮Entry ID\n⋮Label\n⋮Kind Name\n\n\nE1Seed entryReview kind\nBuilt on MR Moqui 0.1.0\nSite Map"
+}

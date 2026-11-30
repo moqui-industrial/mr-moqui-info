@@ -1,0 +1,11 @@
+Step,Action,Source,Eligible,Reason,Quantity,Unit,Currency,Before,Operation,Operand,After
+1,base-selected,,No,No eligible configured price,2,,USD,,,,
+2,rule-candidate,100158,No,"Selector, tier, geography or effective date differs",2,,USD,,,,
+3,rule-candidate,100159,No,"Selector, tier, geography or effective date differs",2,,USD,,,,
+4,rule-candidate,100160,Yes,First eligible rule in sequence,2,,USD,,,,
+5,rule-base,100160,Yes,,2,,USD,,fixed,,50
+6,percentage,,,,2,,USD,50,,0,50
+7,adjustment,,,,2,,USD,50,,0,50
+8,rounding,,,,2,,USD,50,,,50
+9,bounds,,,,2,,USD,50,,,50
+10,list-selected,100155,Yes,,2,,USD,,,,50

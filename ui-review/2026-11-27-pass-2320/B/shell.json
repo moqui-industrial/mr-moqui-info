@@ -1,0 +1,141 @@
+{
+  "route": [
+    {
+      "shell": "qapps",
+      "role": "owner",
+      "list": {
+        "url": "/qapps/gallery/List",
+        "title": "Gallery - List",
+        "message": "dered\n\t\nallAtOnce\n\t\n3\n\t\n\t\n2026-11-27 00:38\n\t\n\n\n26\narrow_drop_down\narrow_forward\n1-26 / 740\nfirst_page\nkeyboard_arrow_left\n1\n2\n3\n4\n5\n…\n29\nkeyboard_arrow_right\nlast_page\nBack to the Landing\nBuilt on MR Moqui 0.1.0\nSite Map",
+        "focus": "BODY"
+      },
+      "missing": {
+        "url": "/qapps/gallery/RetiredReviewFixture",
+        "title": "Webroot - Applications",
+        "message": "menu\nGallery\nsearch\nSearch\n⌘K\nadd\nchat\nmail\nphone_missed\nnotifications\nJD\nauto_awesome\n \nBuilt on MR Moqui 0.1.0\nSite Map\nwarning\nScreen not found for path [\"apps\", \"gallery\", \"RetiredReviewFixture\"]\nX",
+        "focus": "BODY"
+      },
+      "returned": {
+        "url": "/qapps/gallery/List",
+        "title": "Gallery - List",
+        "message": "dered\n\t\nallAtOnce\n\t\n3\n\t\n\t\n2026-11-27 00:38\n\t\n\n\n26\narrow_drop_down\narrow_forward\n1-26 / 740\nfirst_page\nkeyboard_arrow_left\n1\n2\n3\n4\n5\n…\n29\nkeyboard_arrow_right\nlast_page\nBack to the Landing\nBuilt on MR Moqui 0.1.0\nSite Map",
+        "focus": "BODY"
+      }
+    },
+    {
+      "shell": "qapps",
+      "role": "reader",
+      "list": {
+        "url": "/qapps/gallery/List",
+        "title": "Webroot - Applications",
+        "message": "menu\nsearch\nSearch\n⌘K\nnotifications\nSO\n \nBuilt on MR Moqui 0.1.0\nSite Map\nwarning\nView not permitted for path [\"apps\", \"gallery\", \"List\"]\nX",
+        "focus": "BODY"
+      },
+      "missing": {
+        "url": "/qapps/gallery/RetiredReviewFixture",
+        "title": "Webroot - Applications",
+        "message": "menu\nsearch\nSearch\n⌘K\nnotifications\nSO\n \nBuilt on MR Moqui 0.1.0\nSite Map\nwarning\nScreen not found for path [\"apps\", \"gallery\", \"RetiredReviewFixture\"]\nX",
+        "focus": "BODY"
+      },
+      "returned": {
+        "url": "/qapps/gallery/List",
+        "title": "Webroot - Applications",
+        "message": "menu\nsearch\nSearch\n⌘K\nnotifications\nSO\n \nBuilt on MR Moqui 0.1.0\nSite Map\nwarning\nView not permitted for path [\"apps\", \"gallery\", \"List\"]\nX",
+        "focus": "BODY"
+      }
+    },
+    {
+      "shell": "apps",
+      "role": "owner",
+      "list": {
+        "url": "/apps/gallery/List",
+        "title": "Gallery - List",
+        "message": "horization Action\n\t\nPlain\n\t\nALL\n\t\n\t\n\t\n2026-11-27 00:38\n\t\n\n\nCqsAllAtOnce\n\t\nAll agents at once\n\t\nCall Queue Strategy\n\t\nOrdered\n\t\nallAtOnce\n\t\n3\n\t\n\t\n2026-11-27 00:38\n\t\n\n\nBack to the Landing\n\nBuilt on MR Moqui 0.1.0\n\nSite Map",
+        "focus": "BODY"
+      },
+      "missing": {
+        "url": "/apps/gallery/RetiredReviewFixture",
+        "title": "Error - Not Found",
+        "message": " Page Not Found (404)\n\nCould not find RetiredReviewFixture.\n\nThe full path was: apps/gallery/RetiredReviewFixture\n\nGo Home Go Back",
+        "focus": "BODY"
+      },
+      "returned": {
+        "url": "/apps/gallery/List",
+        "title": "Gallery - List",
+        "message": "horization Action\n\t\nPlain\n\t\nALL\n\t\n\t\n\t\n2026-11-27 00:38\n\t\n\n\nCqsAllAtOnce\n\t\nAll agents at once\n\t\nCall Queue Strategy\n\t\nOrdered\n\t\nallAtOnce\n\t\n3\n\t\n\t\n2026-11-27 00:38\n\t\n\n\nBack to the Landing\n\nBuilt on MR Moqui 0.1.0\n\nSite Map",
+        "focus": "BODY"
+      }
+    },
+    {
+      "shell": "apps",
+      "role": "reader",
+      "list": {
+        "url": "/apps/gallery/List",
+        "title": "Error - Forbidden",
+        "message": " Access Forbidden (403)\n\nUser sec.none.only is not authorized for View on Screen component://example/screen/Gallery/List.xml\n\nGo Home Go Back See Detail",
+        "focus": "BODY"
+      },
+      "missing": {
+        "url": "/apps/gallery/RetiredReviewFixture",
+        "title": "Error - Not Found",
+        "message": " Page Not Found (404)\n\nCould not find RetiredReviewFixture.\n\nThe full path was: apps/gallery/RetiredReviewFixture\n\nGo Home Go Back",
+        "focus": "BODY"
+      },
+      "returned": {
+        "url": "/apps/gallery/List",
+        "title": "Error - Forbidden",
+        "message": " Access Forbidden (403)\n\nUser sec.none.only is not authorized for View on Screen component://example/screen/Gallery/List.xml\n\nGo Home Go Back See Detail",
+        "focus": "BODY"
+      }
+    }
+  ],
+  "draft": {
+    "interrupted": {
+      "url": "/qapps/gallery/Wizard/Options",
+      "title": "Wizard - Options",
+      "message": "nt to receive.\n\nCountry\nUnited States\narrow_drop_down\nCurrency\nUnited States Dollar (USD)\ncancel\narrow_drop_down\nPreferences\nSend the monthly newsletter\narrow_back\nBack\nNext\narrow_forward\nBuilt on MR Moqui 0.1.0\nSite Map",
+      "focus": "BODY"
+    },
+    "restored": "B saved customer"
+  },
+  "beforeQuick": {
+    "field": "WizardCustomer_customerName",
+    "buttons": [
+      [
+        "Create",
+        ""
+      ]
+    ]
+  },
+  "shortcut": {
+    "quick": true,
+    "opened": "ft kept; the last step is a review with a single primary.\n\nThe steps keep a draft in the session; a real wizard saves a draft record. Try Next with an empty customer name: the field shows the error and the wizard stays.\n\nedit\nCustomer\nauto_awesome\nOptions\nauto_awesome\nReview\nCustomer\nexpand_less\n\nWho the customer is and how to reach them.\n\nCustomer name\nContact\nEmail\nPhone\nNext\narrow_forward\nBuilt on MR Moqui 0.1.0\nSite Map\nnote_add\nGallery note\nadd_task\nGallery task\nmail\nEmail\nchat\nChat message",
+    "after": {
+      "field": "B unsaved customer",
+      "focused": "BODY"
+    }
+  },
+  "scan": {
+    "text": "Gallery\narrow_drop_down\nJD\nScan anything\nexpand_less\nbarcode_scanner\nCode\nPut away: scan the bin, then confirm\nexpand_less\nbarcode_scanner\nBin",
+    "devices": true,
+    "actions": [
+      [
+        "expand_less",
+        "Collapse Scan anything"
+      ],
+      [
+        "expand_less",
+        "Collapse Put away: scan the bin, then confirm"
+      ]
+    ]
+  },
+  "invalid": {
+    "size": [
+      1280,
+      720
+    ],
+    "step": "Customer",
+    "focus": "WizardCustomer_customerName",
+    "text": " review with a single primary.\n\nThe steps keep a draft in the session; a real wizard saves a draft record. Try Next with an empty customer name: the field shows the error and the wizard stays.\n\nedit\nCustomer\nauto_awesome\nOptions\nauto_awesome\nReview\nCustomer\nexpand_less\n\nWho the customer is and how to reach them.\n\nCustomer name\nContact\nEmail\nPhone\nNext\narrow_forward\nBuilt on MR Moqui 0.1.0\nSite Map"
+  }
+}

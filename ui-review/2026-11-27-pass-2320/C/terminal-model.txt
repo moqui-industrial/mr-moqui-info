@@ -1,0 +1,24 @@
+John Doe
+path /apps/AppList
+title App List
+path /apps/system/Llm/Models/ModelDetail?modelId=c-pass-model
+title System ▸ LLM and Agents ▸ Models ▸ Model
+path /apps/system/Llm/Models/ModelDetail?modelId=c-pass-model
+title System ▸ LLM and Agents ▸ Models ▸ Model
+message Model c-pass-model answered in 1 ms: Local review fixture response.
+path /apps/system/Llm/Models/ModelDetail?modelId=c-pass-model
+title System ▸ LLM and Agents ▸ Models ▸ Model
+message Model c-pass-model answered in 1 ms: Local review fixture response.
+
+Calls Client B
+path 
+title 
+path 
+title 
+path 
+title 
+path /apps/AppList
+title App List
+path /apps/AppList
+title App List
+error HTTP 403: {   "errorCode" : 403,   "errors" : "User 100026 is not authorized for AT_XML_SCREEN [component://tools/screen/System/Llm/Models/ModelDetail.xml] action view" }

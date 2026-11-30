@@ -1,0 +1,105 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 02:57:19.422  WARN   [main] host::test_cmd::fixture  Restoring the test database from <tmp>/products-ui-review-5shvyfpx/save/test-949f89b65c868811/moqui.dump
+2026-11-10 02:57:26.381  WARN   [main] host::test_cmd::fixture  Restored in 7.0s
+ProductsImport > the import wizard renders in "qvt" with guarded mapping choices  PASSED (1.33s)
+ProductsImport > the import wizard renders in "html" with guarded mapping choices  PASSED (0.19s)
+ProductsImport > the import wizard renders in "tui" with guarded mapping choices  PASSED (0.12s)
+2026-11-10 02:57:28.834  ERROR  [main] core::service::call  Service mantle.product.ProductImportServices.validate#CatalogImportRow failed: Error: Product name is required
+                                                          |     at prepareProduct (component://mr-mantle/service/mantle/product/CatalogRecords.js:85:64)
+                                                          |     at validate (component://mr-mantle/service/mantle/product/CatalogImportAdapters.js:64:44)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-767-9.generated.js:3:123)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-767-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at fresh (component://mr-mantle/service/mantle/product/CatalogImport.js:15:106)
+                                                          |     at preview (component://mr-mantle/service/mantle/product/CatalogImport.js:285:25)
+                                                          |     at validate (component://mr-mantle/service/mantle/product/CatalogImport.js:309:30)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-271-9.generated.js:3:114)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-271-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImportAdapters.js').validate(context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ProductImportServices.validate#CatalogImportRow service=mantle.product.ProductImportServices.validate#CatalogImportRow
+2026-11-10 02:57:28.834  ERROR  [main] core::context::message  Error: Product name is required
+2026-11-10 02:57:28.834  ERROR  [main] core::script::host::logger  Catalog import import-c96eceef9eff314c66176cef23ee101e row 3: Error: Error: Product name is required
+ProductsImport > the BOSS mapping form configures native work and emits one aggregate result notice for an applied run  PASSED (0.41s)
+2026-11-10 02:57:29.015  ERROR  [main] core::service::call  Service mantle.product.ProductImportServices.stage#CatalogImport failed: Error: This import kind needs its own edit authority
+                                                          |     at kind (component://mr-mantle/service/mantle/product/CatalogImport.js:34:24)
+                                                          |     at stage (component://mr-mantle/service/mantle/product/CatalogImport.js:78:19)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-135-9.generated.js:3:114)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-135-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('stage',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ProductImportServices.stage#CatalogImport service=mantle.product.ProductImportServices.stage#CatalogImport
+2026-11-10 02:57:29.016  ERROR  [main] core::context::message  Error: This import kind needs its own edit authority
+2026-11-10 02:57:29.093  ERROR  [main] core::service::call  Service mantle.product.ProductImportServices.stage#CatalogImport failed: Error: This import kind needs its own edit authority
+                                                          |     at kind (component://mr-mantle/service/mantle/product/CatalogImport.js:34:24)
+                                                          |     at stage (component://mr-mantle/service/mantle/product/CatalogImport.js:78:19)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-135-9.generated.js:3:114)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-135-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('stage',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ProductImportServices.stage#CatalogImport service=mantle.product.ProductImportServices.stage#CatalogImport
+2026-11-10 02:57:29.094  ERROR  [main] core::context::message  Error: This import kind needs its own edit authority
+ProductsImport > native import staging and source reports keep their role and owner guards  PASSED (0.14s)
+2026-11-10 02:57:29.269  ERROR  [main] core::service::call  Service mantle.product.ProductImportServices.get#CatalogImportReport failed: Error: Open your own catalog import
+                                                          |     at job (component://mr-mantle/service/mantle/product/CatalogImport.js:71:84)
+                                                          |     at report (component://mr-mantle/service/mantle/product/CatalogImport.js:539:18)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-611-9.generated.js:3:114)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-611-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:4:85)
+                                                          |     at <eval> (eval_script:9:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('report',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ProductImportServices.get#CatalogImportReport service=mantle.product.ProductImportServices.get#CatalogImportReport
+2026-11-10 02:57:29.269  ERROR  [main] core::context::message  Error: Open your own catalog import
+2026-11-10 02:57:29.269  WARN   [main] moqui_entity::transaction::manager  Error: Open your own catalog import
+                                                                         |     at job (component://mr-mantle/service/mantle/product/CatalogImport.js:71:84)
+                                                                         |     at report (component://mr-mantle/service/mantle/product/CatalogImport.js:539:18)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-611-9.generated.js:3:114)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-611-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at <anonymous> (eval_script:4:85)
+                                                                         |     at <eval> (eval_script:9:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('report',context))
+                                                                         |     after // begin inline script
+                                                                         |     in service mantle.product.ProductImportServices.get#CatalogImportReport callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 02:57:29.270  WARN   [main] core::screen::screen_test  Error messages from ProductImport/Index/results: Error: Open your own catalog import
+2026-11-10 02:57:29.322  ERROR  [main] core::service::call  Service mantle.product.ProductImportServices.get#CatalogImportSample failed: Error: Import kind is not available
+                                                          |     at kind (component://mr-mantle/service/mantle/product/CatalogImport.js:29:28)
+                                                          |     at sample (component://mr-mantle/service/mantle/product/CatalogImport.js:560:19)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-679-9.generated.js:3:114)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-679-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:4:91)
+                                                          |     at <eval> (eval_script:9:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('sample',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ProductImportServices.get#CatalogImportSample service=mantle.product.ProductImportServices.get#CatalogImportSample
+2026-11-10 02:57:29.322  ERROR  [main] core::context::message  Error: Import kind is not available
+2026-11-10 02:57:29.322  WARN   [main] moqui_entity::transaction::manager  Error: Import kind is not available
+                                                                         |     at kind (component://mr-mantle/service/mantle/product/CatalogImport.js:29:28)
+                                                                         |     at sample (component://mr-mantle/service/mantle/product/CatalogImport.js:560:19)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-679-9.generated.js:3:114)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-679-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at <anonymous> (eval_script:4:91)
+                                                                         |     at <eval> (eval_script:9:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('sample',context))
+                                                                         |     after // begin inline script
+                                                                         |     in service mantle.product.ProductImportServices.get#CatalogImportSample callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 02:57:29.323  WARN   [main] core::screen::screen_test  Error messages from ProductImport/Index/sample: Error: Import kind is not available
+ProductsImport > import downloads return named failures rather than a successful empty CSV  PASSED (0.23s)
+ProductsImport > a price import sends its aggregate notice while suppressing per-row price notifications  PASSED (0.68s)
+
+7 features: 7 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 11.25s
+
+Feature time by component (serial):
+  mr-boss: 3.1s of 264s

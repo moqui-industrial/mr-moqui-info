@@ -1,0 +1,9 @@
+Existing release, isolated databases, no build.
+Combined server command: moqui test mr-boss basic-comms --spec mr-boss/QuickCreate,mr-boss/Notifications,mr-boss/EventDetail,mr-boss/Files,mr-boss/Notes,mr-boss/MailAccounts,mr-boss/InboxMailboxes,mr-boss/CallTarget,mr-boss/Unsubscribe,mr-boss/ProductsSharedContext,mr-boss/ProductsInventory,mr-boss/ProductsPriceLists,mr-boss/ProductsDocuments,mr-boss/ProductsImport,mr-boss/PublishedCalendar,mr-boss/PublicShare,basic-comms/ChatReach --db fresh.
+178 BOSS features passed, 0 failed or skipped. ChatReach setup alone failed because the example gallery was absent.
+Isolated rerun with example linked: moqui test basic-comms --spec ChatReach --db fresh. 1 passed, 0 failed or skipped.
+
+Named server acceptance fixtures: moqui test mr-boss --acceptance --spec ProductsPriceFixtures,ProductsInventoryFixtures,ProductsMethodFixtures,ProductsCostFixtures,ProductsToolsFixtures,ProductsImportFixtures --db fresh --serve 127.0.0.1:57942. 6 passed across 6 specs, 0 failed or skipped.
+Existing focused client command: moqui test-client mr-boss --server http://127.0.0.1:57942 --spec ProductsWalk,ProductsVariantResponses. 9 passed across 2 specs, 0 failed or skipped.
+Manual combined browser probe had three observed outcomes and then a 15-second client per-spec timing report after 201 temporary creates and deletes. This did not affect either official client spec; all 201 temporary drafts were removed.
+No acceptance walkthroughs or sweeps run.

@@ -1,0 +1,8 @@
+2026-11-10 04:50:19.511  WARN   [main] host::test_client  Selected FOLLOWUP_CAT_DIM_mwa7j4xk unselectedVisible FOLLOWUP_CAT_DIM_mwa7jssj actualExportURL /apps/Products/Products/List?pageIndex=0&pageSize=2&text=FOLLOWUP_CAT_&renderMode=csv&pageNoLimit=true&lastStandalone=true&saveFilename=ProductList.csv actualCSVRows 2 includesUnselected true
+2026-11-10 04:50:19.511  WARN   [main] host::test_client  Actual export menu [{"href":"/apps/Products/Products/List?pageIndex=0&pageSize=2&text=FOLLOWUP_CAT_&renderMode=csv&pageNoLimit=true&lastStandalone=true&saveFilename=ProductList.csv","text":"CSV"},{"href":"/apps/Products/Products/List?pageIndex=0&pageSize=2&text=FOLLOWUP_CAT_&renderMode=xlsx&pageNoLimit=true&lastStandalone=true&saveFilename=ProductList.xlsx","text":"XLS"}]
+ListSelectedExport > inspect actual export scope after selecting one visible Product row  PASSED (1.98s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 2.13s
+Feature time by component (serial):
+  products-followup-catalog: 2.0s (no test/budget)
+Output: /tmp/products-followup-catalog/selected-export

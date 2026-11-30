@@ -1,0 +1,195 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Knowledge":
+      - text: Knowledge
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Spaces
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons
+      - generic: hub
+      - generic: Commons
+    - link "Home":
+      - /url: /qapps/Commons/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Contacts":
+      - /url: /qapps/Commons/Contacts/List
+      - generic: contacts
+      - generic: Contacts
+    - link "Calendar":
+      - /url: /qapps/Commons/Calendar
+      - generic: calendar_month
+      - generic: Calendar
+    - link "Tasks":
+      - /url: /qapps/Commons/Tasks/List
+      - generic: task_alt
+      - generic: Tasks
+    - link "Requests":
+      - /url: /qapps/Commons/Requests/List
+      - generic: support
+      - generic: Requests
+    - link "Files":
+      - /url: /qapps/Commons/Files
+      - generic: folder
+      - generic: Files
+    - link "Knowledge":
+      - /url: /qapps/Commons/Knowledge
+      - generic: menu_book
+      - generic: Knowledge
+    - link "Spaces":
+      - /url: /qapps/Commons/Knowledge/Spaces
+      - generic: domain
+      - generic: Spaces
+    - link "Review":
+      - /url: /qapps/Commons/Knowledge/Review
+      - generic: fact_check
+      - generic: Review
+    - link "Notes":
+      - /url: /qapps/Commons/Notes
+      - generic: sticky_note_2
+      - generic: Notes
+    - link "Notifications":
+      - /url: /qapps/Commons/Notifications
+      - generic: notifications
+      - generic: Notifications
+    - link "Settings":
+      - /url: /qapps/Commons/Settings/Index
+      - generic: settings
+      - generic: Settings
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - heading "Spaces" [level=5]
+  - button "Clone":
+    - generic: Clone
+  - button "New space":
+    - generic: New space
+  - generic: Your spaces
+  - button "Collapse Your spaces" [expanded]:
+  - separator
+  - generic: Space
+  - generic: Id
+  - generic: Pages
+  - generic: Access
+  - generic: You
+  - generic: Kept in
+  - link "Content for Ziziwork Retail":
+    - /url: /qapps/Commons/Knowledge?wikiSpaceId=ZZW_RETAIL
+  - generic: ZZW_RETAIL
+  - generic: "7"
+  - generic: Everyone read · everyone write
+  - generic: you may edit
+  - generic: Database files
+  - link "Details":
+    - /url: /qapps/Commons/Knowledge/SpaceDetail?wikiSpaceId=ZZW_RETAIL
+  - link "Engineering notes":
+    - /url: /qapps/Commons/Knowledge?wikiSpaceId=BOSSENG
+  - generic: BOSSENG
+  - generic: "2"
+  - generic: Everyone read · everyone write
+  - generic: you may edit
+  - generic: Git in the database
+  - link "Details":
+    - /url: /qapps/Commons/Knowledge/SpaceDetail?wikiSpaceId=BOSSENG
+  - link "Example wiki (dbresource)":
+    - /url: /qapps/Commons/Knowledge?wikiSpaceId=EXAMPLE
+  - generic: EXAMPLE
+  - generic: "3"
+  - generic: Everyone read · everyone write
+  - generic: you may edit
+  - generic: Database files
+  - link "Details":
+    - /url: /qapps/Commons/Knowledge/SpaceDetail?wikiSpaceId=EXAMPLE
+  - link "IronStone Projects documentation":
+    - /url: /qapps/Commons/Knowledge?wikiSpaceId=IRON
+  - generic: IRON
+  - generic: "2"
+  - generic: Everyone read · members who may edit write
+  - generic: you may edit
+  - generic: Git in the database
+  - link "Details":
+    - /url: /qapps/Commons/Knowledge/SpaceDetail?wikiSpaceId=IRON
+  - link "Pages of Ziziwork Retail Store":
+    - /url: /qapps/Commons/Knowledge?wikiSpaceId=SP100000
+  - generic: SP100000
+  - generic: "2"
+  - generic: Everyone read · members who may edit write
+  - generic: you may read
+  - generic: Database files
+  - link "Details":
+    - /url: /qapps/Commons/Knowledge/SpaceDetail?wikiSpaceId=SP100000
+  - link "Team handbook":
+    - /url: /qapps/Commons/Knowledge?wikiSpaceId=BOSSKB
+  - generic: BOSSKB
+  - generic: "10"
+  - generic: Everyone read · members who may edit write
+  - generic: you may edit
+  - generic: Database files
+  - link "Details":
+    - /url: /qapps/Commons/Knowledge/SpaceDetail?wikiSpaceId=BOSSKB
+  - link "Templates for Ziziwork Retail eCommerce":
+    - /url: /qapps/Commons/Knowledge?wikiSpaceId=ZZWR_TMP
+  - generic: ZZWR_TMP
+  - generic: "5"
+  - generic: Everyone read · everyone write
+  - generic: you may edit
+  - generic: Database files
+  - link "Details":
+    - /url: /qapps/Commons/Knowledge/SpaceDetail?wikiSpaceId=ZZWR_TMP
+  - link "W4 disposable knowledge":
+    - /url: /qapps/Commons/Knowledge?wikiSpaceId=W4KB
+  - generic: W4KB
+  - generic: "2"
+  - generic: Members read · members who may edit write
+  - generic: you administer it
+  - generic: Database files
+  - link "Settings":
+    - /url: /qapps/Commons/Knowledge/SpaceDetail?wikiSpaceId=W4KB
+  - link "Ziziwork Retail service desk notes":
+    - /url: /qapps/Commons/Knowledge?wikiSpaceId=ZZW_SVC
+  - generic: ZZW_SVC
+  - generic: "1"
+  - generic: Everyone read · everyone write
+  - generic: you may edit
+  - generic: Database files
+  - link "Details":
+    - /url: /qapps/Commons/Knowledge/SpaceDetail?wikiSpaceId=ZZW_SVC
+  - paragraph: "Your personal notes are in Notes, not here: only you read them."
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

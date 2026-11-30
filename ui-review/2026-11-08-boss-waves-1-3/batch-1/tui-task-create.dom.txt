@@ -1,0 +1,415 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - generic: Terminal UI
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+      - status: "4"
+    - button "Notifications":
+      - status: "8"
+    - separator
+    - button "Mail":
+      - status: "5"
+    - button "Messages":
+      - status: "3"
+    - button "Missed calls":
+    - button "John Doe":
+      - generic "John Doe":
+        - generic: JD
+        - generic "online"
+    - button "Assist":
+- main:
+  - textbox "Terminal input" [active]
+  - generic: Commons ▸ Home
+  - generic: Today 4 Chat 4 Notif 8 Approvals 1 Email 5 Messages 3 Overdue 1 Updates 2 john.doe Sun 16:03
+  - generic: ─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  - generic: ▾ Commons
+  - generic: │
+  - generic: Good afternoon, John
+  - generic: ▶ Home
+  - generic: │
+  - generic: Sunday, Nov 8
+  - generic: Contacts
+  - generic: │
+  - generic: ┌─
+  - generic: Get started
+  - generic: ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  - generic: Calendar
+  - generic: │
+  - generic: ┃
+  - generic: Dismiss all
+  - generic: │
+  - generic: Tasks
+  - generic: │
+  - generic: ┃
+  - generic: Add a mail account
+  - generic: │
+  - generic: Requests
+  - generic: │
+  - generic: ┃
+  - generic: Read and send your email here
+  - generic: │
+  - generic: Files
+  - generic: │
+  - generic: ┃
+  - generic: Done
+  - generic: "[ Dismiss ]"
+  - generic: │
+  - generic: Knowledge
+  - generic: │
+  - generic: ┃
+  - generic: Import contacts
+  - generic: │
+  - generic: Notes
+  - generic: │
+  - generic: ┃
+  - generic: From a vCard or CSV file, Google or Outlook
+  - generic: │
+  - generic: Notifications
+  - generic: │
+  - generic: ┃
+  - generic: Done
+  - generic: "[ Dismiss ]"
+  - generic: │
+  - generic: Settings
+  - generic: │
+  - generic: ┃
+  - generic: Connect a calendar
+  - generic: │
+  - generic: ▾ Home
+  - generic: │
+  - generic: ┃
+  - generic: Subscribe to a calendar you already use
+  - generic: │
+  - generic: │
+  - generic: ┃
+  - generic: Done
+  - generic: "[ Dismiss ]"
+  - generic: │
+  - generic: │
+  - generic: ┃
+  - generic: Install on your phone
+  - generic: │
+  - generic: │
+  - generic: ┃
+  - generic: Open this site on your phone and add it to the home screen
+  - generic: │
+  - generic: │
+  - generic: ┃
+  - generic: Done
+  - generic: "[ Dismiss ]"
+  - generic: │
+  - generic: │
+  - generic: └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: ┌─
+  - generic: Today
+  - generic: ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  - generic: │
+  - generic: │
+  - generic: Send the signed service agreement to Bob Acme
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Overdue since Fri
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Bob Acme
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: UI review root quick task
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Today
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Task
+  - generic: ┌─
+  - generic: Task
+  - generic: ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Call Bo
+  - generic: │
+  - generic: "* Task ."
+  - generic: ":"
+  - generic: "["
+  - generic: _______________________________________]
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: "Due 11:"
+  - generic: │
+  - generic: Due . . .
+  - generic: ":"
+  - generic: "[2026-11-08________]"
+  - generic: Assignee
+  - generic: ":"
+  - generic: "[EX_JOHN_DOE ▾]"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Request
+  - generic: │
+  - generic: Priority
+  - generic: ":"
+  - generic: ( ) High
+  - generic: (•) Normal
+  - generic: ( ) Low
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Compare
+  - generic: │
+  - generic: Notes . .
+  - generic: ":"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Due 5:0
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Task
+  - generic: │
+  - generic: < Create >
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Calenda
+  - generic: │
+  - generic: More options
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: 5:00 PM
+  - generic: └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Meeting
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Set up the shared team calendar
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Response due 4:00 PM
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Requests
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Order BOSS_ACCT_SO_HELD of Summit Retail is held for credit
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Accounting
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: SUPP-1 Answer the support queue
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Running since 3:11 PM
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: IronStone support desk
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: 3 more in Today
+  - generic: │
+  - generic: │
+  - generic: └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: ┌─
+  - generic: Due today
+  - generic: ─────────────┐
+  - generic: ┌─
+  - generic: Overdue
+  - generic: ───────────────┐
+  - generic: ┌─
+  - generic: Events today
+  - generic: ──────────┐
+  - generic: ┌─
+  - generic: Notifications
+  - generic: ─────────┐
+  - generic: ┌─
+  - generic: My requests
+  - generic: ───────────┐
+  - generic: │
+  - generic: │
+  - generic: "9"
+  - generic: │
+  - generic: │
+  - generic: "1"
+  - generic: │
+  - generic: │
+  - generic: "1"
+  - generic: │
+  - generic: │
+  - generic: "8"
+  - generic: │
+  - generic: │
+  - generic: "5"
+  - generic: │
+  - generic: │
+  - generic: └─────────────────────────┘
+  - generic: └─────────────────────────┘
+  - generic: └─────────────────────────┘
+  - generic: └─────────────────────────┘
+  - generic: └─────────────────────────┘
+  - generic: │
+  - generic: ┌─
+  - generic: Tasks this week
+  - generic: ──────────────────────┐
+  - generic: ┌─
+  - generic: Requests assigned
+  - generic: ────────────────────┐
+  - generic: ┌─
+  - generic: Upcoming events
+  - generic: ────────────────────────┐
+  - generic: ┌─
+  - generic: Shortcuts
+  - generic: ───────────────────────────────────────────────────┐
+  - generic: │
+  - generic: │
+  - generic: All tasks
+  - generic: │
+  - generic: │
+  - generic: All requests
+  - generic: │
+  - generic: │
+  - generic: Calendar
+  - generic: │
+  - generic: │
+  - generic: New task
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Work Effort Name
+  - generic: ▸
+  - generic: │
+  - generic: │
+  - generic: Request Name
+  - generic: ▸
+  - generic: │
+  - generic: │
+  - generic: Title
+  - generic: ▸
+  - generic: │
+  - generic: │
+  - generic: New event
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: ───────────────────────────────────────│
+  - generic: │
+  - generic: ───────────────────────────────────────│
+  - generic: │
+  - generic: ────────────────────────────────
+  - generic: │
+  - generic: │
+  - generic: New note
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Send the signed service agreement to
+  - generic: │
+  - generic: │
+  - generic: Printer on the second floor jams
+  - generic: │
+  - generic: │
+  - generic: Calendar setup review
+  - generic: │
+  - generic: │
+  - generic: New contact
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: UI review root quick task
+  - generic: │
+  - generic: │
+  - generic: Set up the shared team calendar
+  - generic: │
+  - generic: │
+  - generic: "Client workshop: Acme rollout"
+  - generic: │
+  - generic: │
+  - generic: Compose email
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Call Bob Acme about who may see the s
+  - generic: │
+  - generic: │
+  - generic: Export the portal's users to a spread
+  - generic: │
+  - generic: │
+  - generic: Release planning
+  - generic: │
+  - generic: └───────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: │
+  - generic: Compare the calendar options for the
+  - generic: │
+  - generic: │
+  - generic: Timesheet export drops the last day o
+  - generic: │
+  - generic: │
+  - generic: Office closed for training
+  - generic: │
+  - generic: ┌─
+  - generic: Recent pages
+  - generic: ────────────────────────────────────────────────┐
+  - generic: │
+  - generic: │
+  - generic: Email the customers waiting on an ans
+  - generic: │
+  - generic: │
+  - generic: Add a dark theme to the request form
+  - generic: │
+  - generic: │
+  - generic: Mary's birthday
+  - generic: │
+  - generic: │
+  - generic: Knowledge
+  - generic: │
+  - generic: ─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  - generic: Task
+  - generic: "F1=Help Alt+Enter=Save F3=Back F5=Refresh F9=Menu Esc=Cancel #=Number links Ctrl+Q=Quit Ctrl+K=Go to F6=Create Alt+P=Mouse"
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

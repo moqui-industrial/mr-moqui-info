@@ -1,0 +1,89 @@
+Independent final artifact review (read-only app/source inspection)
+
+Recurrence evidence
+- recurrence-following-actual-time-before.dom is Joe Developer's Calendar
+  Agenda, date=2026-11-15, Time zone US/Eastern. Sunday November 15 shows
+  UIReview calendar-only event at 4:00 PM–5:00 PM. This is the correct
+  actor/date/time capture, not the separate Berlin DST capture.
+- recurrence-following-stale-form-before.dom explicitly identifies Event
+  100043 and the same title, but retains instanceStart=2026-11-15 19:00
+  and editor values 19:00–20:00. The Agenda DOM does not encode event IDs,
+  so it establishes actual displayed time; its ID association depends on
+  the coordinator's navigation context or a companion row/summary response.
+  A self-contained event-ID/time artifact would strengthen that association.
+- Earlier recurrence-all-shift-observed and single-exception snapshots
+  reflect earlier states. Do not substitute them for the final Nov15
+  16:00–17:00 versus stale editor19:00–20:00 comparison.
+
+Observed terminal-mode capabilities and gaps
+- Contacts: contacts-tui.jpg and .dom show search/scope/alphabet controls,
+  the selected Alex Rivera name and record sections. The left list shows
+  repeated unlabeled checkboxes despite '193 contacts'; the selected
+  contact's email value is absent, while 'Email · Primary Address' remains.
+  Multiple explicit browser-only fallback notices are visible. This is a
+  captured usability gap, not evidence of full Contacts TUI equivalence.
+- Calendar: calendar-tui.dom has a populated dated agenda with times,
+  titles, locations and Repeats, including Nov15 16:00–17:00. It explicitly
+  directs day/week/month grids, new events and calendar selection to the
+  browser. Those browser-only capabilities were not tested in terminal.
+- Schedules: schedules-tui.dom has all four resource rows, needs-approval
+  policy labels, day navigation and a booking row with status/organizer.
+  It says booking/cancelling are in the browser.
+- Resource detail: resource-detail-tui.dom includes Maple's name and
+  description, named booking links, and a Book it form with date/time,
+  purpose, notes and Book. The form was visible, not submitted in this
+  evidence. About facts show labels without their companion values; the
+  booking table mostly shows titles with hidden-column arrows. Do not
+  claim all details or booking behavior passed from this snapshot.
+- Calendar settings: calendar-settings-tui.dom exposes create/subscribe/
+  import entry controls, export links, named per-calendar sections and
+  share/unshare controls. The overview table shows kinds/owners but omits
+  the calendar names, though names appear in the sections below. Actual
+  terminal creation, sharing and download actions remain unexecuted here.
+- Sync: sync-tui-no-devices.dom shows username/server, DAV/SFTP addresses,
+  setup instructions, New app password entry and a No devices empty state.
+  Long DAV addresses are clipped in the overview. No external sync client
+  was connected and terminal credential creation was not executed.
+- Source ownership to investigate for the observed missing TUI row values:
+  Contacts/List.xml's authored per-row TUI link, Contacts/ContactDetail.xml,
+  Settings/Calendars.xml's nameHtml TUI branches, Schedules/ResourceDetail.xml
+  and framework row-scoped render-mode evaluation/table column presentation.
+  The common cause is a source suspicion; this review did not reproduce it
+  through a fresh terminal interaction or change any implementation.
+
+Credential evidence hygiene and revocation
+- sync-one-time-redacted.dom exists and contains an explicit redaction
+  marker and one-time guidance. This inspection emitted only booleans,
+  never the credential or full redacted file contents.
+- sync-device-revoked.dom and sync-tui-no-devices.dom both contain the
+  No devices empty state. The reload snapshot contains no redaction marker;
+  the coordinator's browser capture records the one-time display lifecycle.
+  Device disappearance is UI revocation evidence; no external-client
+  authentication attempt was made by this reviewer.
+
+vCard outcome correction
+- batch-4/vcard-import-result.dom is Imported: Created2, Updated0, Skipped0,
+  Failed0. batch-4/vcard-imported-fields.dom identifies private contact
+  100237, UIReview-Élodie Dubois 山田, its email, and +1 555 010-0145 with
+  tel:+15550100145. The freeform phone survives visibly. The logged NANP
+  validation warning was followed by freeform fallback, not an import
+  failure or lost field. No fixture correction or product defect is needed.
+
+Remaining scope to state accurately
+- Stale recurrence editor values need the coordinator's fix/retest outcome;
+  current before artifacts establish a real displayed mismatch.
+- Resource approval completion is unavailable: Commons is read-only for
+  that decision and Maintenance Facilities/Equipment remain placeholders.
+  Bob sees private bookings as Busy by intended privacy rules; no hidden
+  Approve action was found in the current source.
+- Calendar publication creation/revocation UI is absent; invalid-public-
+  token refusal does not prove successful anonymous publication/revocation.
+- Successful external sync-client operation and emitted invitation REQUEST/
+  RSVP REPLY transport were not demonstrated. The inspected downloaded ICS
+  is a PUBLISH export; registered Bob/Joe use in-app notifications.
+- Full terminal equivalents and actual 200% browser zoom remain separate
+  gaps. Snapshot inspection does not turn visible entry controls into
+  completed interactions.
+
+No tests, builds, runtime processes, DB commands or tracked source edits
+were performed for this review.

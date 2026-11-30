@@ -1,0 +1,20 @@
+2026-11-10 03:54:18.079  WARN   [main] host::test_client  Existing prices BOSS_PRD_PACK [{"productPriceId":"BOSS_SUPPLIER_PACK","price":84,"state":"Effective","direction":"purchase","vendorPartyId":"BOSS_PRD_SUPPLIER","priceUomId":"USD","minQuantity":1}]
+ApprovedMarginProbe > inspect existing approved standard and price context without writing  FAILED (0.05s)  products-catalog-resume/test/client/ApprovedMarginProbe.spec.js:1
+
+Failures:
+
+FAILED ApprovedMarginProbe > inspect existing approved standard and price context without writing
+    [assertion in expect at products-catalog-resume/test/client/ApprovedMarginProbe.spec.js:1]
+    Assertion failed: assert.equal
+    
+    actual:   500
+    expected: 200
+    
+    {
+      "errors" : "Error: Product is not available"
+    }
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 0.07s
+Feature time by component (serial):
+  products-catalog-resume: 0.0s (no test/budget)
+1 test failure(s)

@@ -1,0 +1,158 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Calendar":
+      - text: Calendar
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Rooms and equipment
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "2"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Bob Developer":
+      - generic "Bob Developer":
+        - generic: BD
+        - generic "online"
+- main:
+  - button "Calendar":
+    - generic: Calendar
+  - generic: Rooms and equipment
+  - button "Today":
+    - generic: Today
+  - button:
+  - button:
+  - generic: Thursday, November 12, 2026
+  - button "All" [pressed]:
+    - generic: All
+  - button "Rooms":
+    - generic: Rooms
+  - button "Equipment":
+    - generic: Equipment
+  - button "Day" [pressed]:
+    - generic: Day
+  - button "Week":
+    - generic: Week
+  - button "Book":
+    - generic: Book
+  - generic: Find a room or equipment
+  - textbox "Find a room or equipment"
+  - generic: Seats at least
+  - spinbutton "Seats at least"
+  - text: Booked
+  - text: Waiting for approval
+  - generic: lock
+  - text: Needs approval
+  - generic: EST
+  - generic: 8 AM
+  - generic: 9 AM
+  - generic: 10 AM
+  - generic: 11 AM
+  - generic: 12 PM
+  - generic: 1 PM
+  - generic: 2 PM
+  - generic: 3 PM
+  - generic: 4 PM
+  - generic: 5 PM
+  - generic: 6 PM
+  - generic: 7 PM
+  - separator
+  - generic: meeting_room
+  - generic: Board room
+  - generic: Meeting room · Main office
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - generic: Busy
+  - separator
+  - generic: meeting_room
+  - generic: Maple meeting room
+  - generic: Meeting room · Main office
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - generic: Busy
+  - separator
+  - generic: devices
+  - generic: Portable projector
+  - generic: Computer Hardware · Main office
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - generic: devices
+  - generic: Video conference kit
+  - generic: Computer Hardware · Main office
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - generic: Drag along a row, or click it, to book that time.
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- dialog:
+  - generic: Busy
+  - button "Close dialog":
+  - separator
+  - generic: Thu, Nov 12 · 1:00 PM – 2:00 PM
+  - generic: meeting_room
+  - generic: Board room
+  - generic: Pending approval
+  - generic: You approve bookings of it, so yours are booked at once

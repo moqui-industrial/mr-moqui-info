@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.MilestoneBillingWalk" tests="8" failures="0" errors="0" skipped="0" time="1.313">
+  <properties><property name="file" value="mr-boss/acceptance/Projects/MilestoneBillingWalk.spec.js"/></properties>
+  <testcase name="john.doe links the client&apos;s order line on the Money tab; the tab shows the budget, the line and no milestone shares yet" classname="mr-boss.MilestoneBillingWalk" time="0.098"></testcase>
+  <testcase name="the estimate printed and sent for approval: the Estimate milestone waits for the client&apos;s manager, the order is a quote, the Roadmap shows it awaiting" classname="mr-boss.MilestoneBillingWalk" time="0.368"></testcase>
+  <testcase name="john.doe records the client&apos;s approval of the estimate: the Estimate is reached, the project and its order are approved" classname="mr-boss.MilestoneBillingWalk" time="0.033"></testcase>
+  <testcase name="two milestones share the order line on MilestoneDetail (Design 25%, Delivery 75%); Design&apos;s gate goes to the client&apos;s manager" classname="mr-boss.MilestoneBillingWalk" time="0.089"></testcase>
+  <testcase name="joe asks for Design&apos;s approval; he may not decide it; john.doe records the client&apos;s approval and Design is reached, its share due" classname="mr-boss.MilestoneBillingWalk" time="0.133"></testcase>
+  <testcase name="joe&apos;s approved week and Design&apos;s share become one client invoice: the dialog offers both, InvoiceDetail shows the milestone line and the time" classname="mr-boss.MilestoneBillingWalk" time="0.164"></testcase>
+  <testcase name="the Money tab shows the invoice, the share billed and the one still to reach; OrderDetail shows the share billed; joe may not see the money" classname="mr-boss.MilestoneBillingWalk" time="0.115"></testcase>
+  <testcase name="Delivery reached without a gate is due; Unbilled&apos;s Invoice adds it to the open draft; the estimate file opens from its milestone" classname="mr-boss.MilestoneBillingWalk" time="0.072"></testcase>
+</testsuite>

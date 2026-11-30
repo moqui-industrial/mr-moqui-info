@@ -1,0 +1,197 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 06:15:16.942  WARN   [main] host::test_cmd::fixture  Restoring the test database from <tmp>/products-ui-review-5shvyfpx/save/test-d9dfb398877ea778/moqui.dump
+2026-11-10 06:15:23.244  WARN   [main] host::test_cmd::fixture  Restored in 6.3s
+ProductsMethodFixtures > method fixtures provide approved dated methods and operation standards through owner contracts  PASSED (2.33s)
+2026-11-10 06:15:26.489  ERROR  [main] core::service::call  Service ironstone.products.MethodServices.get#MethodContext failed: Error: BOM does not belong to this product
+                                                          |     at method (component://mr-boss/service/ironstone/products/Methods.js:20:88)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Methods.js:67:39)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Methods.js:417:31)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Methods.js:483:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-186-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-186-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Methods.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.MethodServices.get#MethodContext service=ironstone.products.MethodServices.get#MethodContext
+2026-11-10 06:15:26.489  ERROR  [main] core::context::message  Error: BOM does not belong to this product
+2026-11-10 06:15:26.511  ERROR  [main] core::service::call  Service ironstone.products.MethodServices.get#MethodContext failed: Error: Product is not available
+                                                          |     at method (component://mr-boss/service/ironstone/products/Methods.js:24:38)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Methods.js:67:39)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Methods.js:417:31)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Methods.js:483:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-186-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-186-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Methods.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.MethodServices.get#MethodContext service=ironstone.products.MethodServices.get#MethodContext
+2026-11-10 06:15:26.511  ERROR  [main] core::context::message  Error: Product is not available
+ProductsMethods > Products method contexts fix the product and omit money from engineer responses  PASSED (0.31s)
+2026-11-10 06:15:26.607  ERROR  [main] core::service::call  Service ironstone.products.MethodServices.store#Bom failed: Error: Manufacturing edit authority is required
+                                                          |     at requireAccess (component://mr-boss/service/ironstone/products/Methods.js:63:71)
+                                                          |     at storeBom (component://mr-boss/service/ironstone/products/Methods.js:233:36)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Methods.js:418:32)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Methods.js:483:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-192-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-192-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Methods.js').execute('storeBom',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.MethodServices.store#Bom service=ironstone.products.MethodServices.store#Bom
+2026-11-10 06:15:26.607  ERROR  [main] core::context::message  Error: Manufacturing edit authority is required
+2026-11-10 06:15:26.625  ERROR  [main] core::service::call  Service ironstone.products.MethodServices.store#WorkCenterRate failed: Error: Manufacturing resources authority is required
+                                                          |     at requireAccess (component://mr-boss/service/ironstone/products/Methods.js:63:71)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Methods.js:478:36)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Methods.js:483:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-285-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-285-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Methods.js').execute('storeRate',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.MethodServices.store#WorkCenterRate service=ironstone.products.MethodServices.store#WorkCenterRate
+2026-11-10 06:15:26.625  ERROR  [main] core::context::message  Error: Manufacturing resources authority is required
+ProductsMethods > Products administrators retain all Products grants without method, resource or stock writes  PASSED (0.11s)
+ProductsMethods > routing resource summaries distinguish current drafts from retained releases and respect time visibility  PASSED (1.63s)
+ProductsMethods > Manufacturing owned "BOM" renders in Products without a Manufacturing launcher in "qvt"  PASSED (0.57s)
+ProductsMethods > Manufacturing owned "BOM" renders in Products without a Manufacturing launcher in "html"  PASSED (0.56s)
+ProductsMethods > Manufacturing owned "BOM" renders in Products without a Manufacturing launcher in "tui"  PASSED (0.49s)
+ProductsMethods > Manufacturing owned "BOM/BillOfMaterialsExplosion" renders in Products without a Manufacturing launcher in "qvt"  PASSED (0.40s)
+2026-11-10 06:15:30.801  ERROR  [main] core::script::host::logger  Cost roll-up DEMO_1_1 input DEMO_SA_1: Error: No approved component standard estimate
+2026-11-10 06:15:30.802  ERROR  [main] core::script::host::logger  Cost roll-up DEMO_1_1 input DEMO_RM_1: Error: No approved component standard estimate
+2026-11-10 06:15:30.802  ERROR  [main] core::script::host::logger  Cost roll-up DEMO_1_1 input DEMO_SA_2: Error: No approved component standard estimate
+ProductsMethods > Manufacturing owned "BOM/BillOfMaterialsExplosion" renders in Products without a Manufacturing launcher in "html"  PASSED (0.59s)
+2026-11-10 06:15:31.392  ERROR  [main] core::script::host::logger  Cost roll-up DEMO_1_1 input DEMO_SA_1: Error: No approved component standard estimate
+2026-11-10 06:15:31.393  ERROR  [main] core::script::host::logger  Cost roll-up DEMO_1_1 input DEMO_RM_1: Error: No approved component standard estimate
+2026-11-10 06:15:31.393  ERROR  [main] core::script::host::logger  Cost roll-up DEMO_1_1 input DEMO_SA_2: Error: No approved component standard estimate
+ProductsMethods > Manufacturing owned "BOM/BillOfMaterialsExplosion" renders in Products without a Manufacturing launcher in "tui"  PASSED (0.57s)
+ProductsMethods > Manufacturing owned "BOM/BillOfMaterialsCompare" renders in Products without a Manufacturing launcher in "qvt"  PASSED (0.40s)
+ProductsMethods > Manufacturing owned "BOM/BillOfMaterialsCompare" renders in Products without a Manufacturing launcher in "html"  PASSED (0.52s)
+ProductsMethods > Manufacturing owned "BOM/BillOfMaterialsCompare" renders in Products without a Manufacturing launcher in "tui"  PASSED (0.50s)
+ProductsMethods > Manufacturing owned "BOM/WhereUsed" renders in Products without a Manufacturing launcher in "qvt"  PASSED (0.40s)
+ProductsMethods > Manufacturing owned "BOM/WhereUsed" renders in Products without a Manufacturing launcher in "html"  PASSED (0.51s)
+ProductsMethods > Manufacturing owned "BOM/WhereUsed" renders in Products without a Manufacturing launcher in "tui"  PASSED (0.50s)
+ProductsMethods > Manufacturing owned "BOM/RoutingDetail" renders in Products without a Manufacturing launcher in "qvt"  PASSED (0.40s)
+ProductsMethods > Manufacturing owned "BOM/RoutingDetail" renders in Products without a Manufacturing launcher in "html"  PASSED (0.52s)
+ProductsMethods > Manufacturing owned "BOM/RoutingDetail" renders in Products without a Manufacturing launcher in "tui"  PASSED (0.58s)
+2026-11-10 06:15:36.265  ERROR  [main] core::service::call  Service mantle.product.BomServices.store#Bom failed: Error: BOM draft changed; reload and review before saving or releasing
+                                                          |     at checkRevision (component://mr-mantle/service/mantle/product/Boms.js:98:64)
+                                                          |     at storeBom (component://mr-mantle/service/mantle/product/Boms.js:167:22)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/Boms.js:820:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/BomServices.xml#actions-178-9.generated.js:3:105)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/BomServices.xml#actions-178-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Methods.js:10:47)
+                                                          |     at storeBom (component://mr-boss/service/ironstone/products/Methods.js:234:23)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Methods.js:418:32)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Methods.js:483:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-192-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-192-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:3:132)
+                                                          |     at <eval> (eval_script:14:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Boms.js').execute('storeBom',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.BomServices.store#Bom service=mantle.product.BomServices.store#Bom
+2026-11-10 06:15:36.265  ERROR  [main] core::context::message  Error: BOM draft changed; reload and review before saving or releasing
+2026-11-10 06:15:36.265  ERROR  [main] core::service::call  Service ironstone.products.MethodServices.store#Bom failed: Error: Error: BOM draft changed; reload and review before saving or releasing
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:7:47)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Methods.js:10:47)
+                                                          |     at storeBom (component://mr-boss/service/ironstone/products/Methods.js:234:23)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Methods.js:418:32)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Methods.js:483:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-192-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-192-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:3:132)
+                                                          |     at <eval> (eval_script:14:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Methods.js').execute('storeBom',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.MethodServices.store#Bom service=ironstone.products.MethodServices.store#Bom
+2026-11-10 06:15:36.265  ERROR  [main] core::context::message  Error: Error: BOM draft changed; reload and review before saving or releasing
+2026-11-10 06:15:36.266  WARN   [main] moqui_entity::transaction::manager  Error: BOM draft changed; reload and review before saving or releasing
+                                                                         |     at checkRevision (component://mr-mantle/service/mantle/product/Boms.js:98:64)
+                                                                         |     at storeBom (component://mr-mantle/service/mantle/product/Boms.js:167:22)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/Boms.js:820:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/BomServices.xml#actions-178-9.generated.js:3:105)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/BomServices.xml#actions-178-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                                         |     at call (component://mr-boss/service/ironstone/products/Methods.js:10:47)
+                                                                         |     at storeBom (component://mr-boss/service/ironstone/products/Methods.js:234:23)
+                                                                         |     at execute (component://mr-boss/service/ironstone/products/Methods.js:418:32)
+                                                                         |     at run (component://mr-boss/service/ironstone/products/Methods.js:483:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-192-9.generated.js:3:110)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-192-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at <anonymous> (eval_script:3:132)
+                                                                         |     at <eval> (eval_script:14:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Boms.js').execute('storeBom',context))
+                                                                         |     after // begin inline script
+                                                                         |     in service mantle.product.BomServices.store#Bom callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 06:15:36.266  WARN   [main] core::screen::screen_test  Error messages from Products/Product360/BOM/saveHeader: Error: BOM draft changed; reload and review before saving or releasing
+                                                                | Error: Error: BOM draft changed; reload and review before saving or releasing
+2026-11-10 06:15:36.624  ERROR  [main] core::service::call  Service mantle.work.RoutingServices.store#RoutingOperation failed: Error: Routing changed; reload and review
+                                                          |     at lock (component://mr-mantle/service/mantle/work/Routings.js:65:70)
+                                                          |     at operation (component://mr-mantle/service/mantle/work/Routings.js:258:9)
+                                                          |     at execute (component://mr-mantle/service/mantle/work/Routings.js:660:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/work/RoutingServices.xml#actions-103-9.generated.js:3:106)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/work/RoutingServices.xml#actions-103-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Methods.js:10:47)
+                                                          |     at native (component://mr-boss/service/ironstone/products/Methods.js:262:25)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Methods.js:481:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Methods.js:483:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-255-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-255-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:3:119)
+                                                          |     at <eval> (eval_script:7:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/work/Routings.js').execute('operation',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.work.RoutingServices.store#RoutingOperation service=mantle.work.RoutingServices.store#RoutingOperation
+2026-11-10 06:15:36.624  ERROR  [main] core::context::message  Error: Routing changed; reload and review
+2026-11-10 06:15:36.624  ERROR  [main] core::service::call  Service ironstone.products.MethodServices.store#RoutingOperation failed: Error: Error: Routing changed; reload and review
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:7:47)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Methods.js:10:47)
+                                                          |     at native (component://mr-boss/service/ironstone/products/Methods.js:262:25)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Methods.js:481:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Methods.js:483:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-255-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-255-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:3:119)
+                                                          |     at <eval> (eval_script:7:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Methods.js').execute('storeOperation',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.MethodServices.store#RoutingOperation service=ironstone.products.MethodServices.store#RoutingOperation
+2026-11-10 06:15:36.624  ERROR  [main] core::context::message  Error: Error: Routing changed; reload and review
+2026-11-10 06:15:36.624  WARN   [main] moqui_entity::transaction::manager  Error: Routing changed; reload and review
+                                                                         |     at lock (component://mr-mantle/service/mantle/work/Routings.js:65:70)
+                                                                         |     at operation (component://mr-mantle/service/mantle/work/Routings.js:258:9)
+                                                                         |     at execute (component://mr-mantle/service/mantle/work/Routings.js:660:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/work/RoutingServices.xml#actions-103-9.generated.js:3:106)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/work/RoutingServices.xml#actions-103-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                                         |     at call (component://mr-boss/service/ironstone/products/Methods.js:10:47)
+                                                                         |     at native (component://mr-boss/service/ironstone/products/Methods.js:262:25)
+                                                                         |     at execute (component://mr-boss/service/ironstone/products/Methods.js:481:9)
+                                                                         |     at run (component://mr-boss/service/ironstone/products/Methods.js:483:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-255-9.generated.js:3:110)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-255-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at <anonymous> (eval_script:3:119)
+                                                                         |     at <eval> (eval_script:7:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/work/Routings.js').execute('operation',context))
+                                                                         |     after // begin inline script
+                                                                         |     in service mantle.work.RoutingServices.store#RoutingOperation callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 06:15:36.625  WARN   [main] core::screen::screen_test  Error messages from Products/Product360/BOM/RoutingDetail/saveOperation: Error: Routing changed; reload and review
+                                                                | Error: Error: Routing changed; reload and review
+ProductsMethods > parent screen actions never replace submitted BOM or routing optimistic tokens  PASSED (0.87s)
+2026-11-10 06:15:37.139  ERROR  [main] core::context::message  You may not add files to Bill of materials Demo Product One-One
+2026-11-10 06:15:37.139  WARN   [main] moqui_entity::transaction::manager  Error running service ironstone.shared.RecordFilesServices.upload#RecordFile (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+ProductsMethods > method files and record links keep owner permissions inside generic Commons callbacks  PASSED (0.61s)
+
+21 features: 21 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 20.96s
+
+Feature time by component (serial):
+  mr-boss: 13.4s of 264s

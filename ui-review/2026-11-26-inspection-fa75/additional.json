@@ -1,0 +1,109 @@
+{
+  "TOOL-14": {
+    "upload": true,
+    "sample": [
+      {},
+      {
+        "_row": "The value [bad] is not valid for type Long for field moqui.test.TestEntity.testNumberInteger"
+      }
+    ],
+    "sampleError": null,
+    "first": {
+      "started": {
+        "runId": "100002",
+        "statusId": "EtlrPending",
+        "errors": null
+      },
+      "info": {}
+    },
+    "file": {
+      "status": 200,
+      "type": "text/csv;charset=UTF-8",
+      "bytes": 171,
+      "bad": true
+    },
+    "again": {
+      "started": {
+        "runId": "100003",
+        "statusId": "EtlrPending",
+        "errors": null
+      },
+      "info": {}
+    },
+    "rows": [
+      [
+        [
+          "ETL_FA75_ONE",
+          12
+        ]
+      ],
+      [
+        [
+          "ETL_FA75_TWO",
+          13
+        ]
+      ]
+    ]
+  },
+  "AI-07": {
+    "before": [
+      "write_ui\n"
+    ],
+    "ack": 200,
+    "row": [
+      [
+        "assist",
+        "write_ui",
+        "AgamNever"
+      ]
+    ],
+    "after": [
+      "write_ui\n"
+    ],
+    "restored": [
+      "write_ui\n"
+    ]
+  },
+  "responsive": [
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "documentWidth": 1920,
+      "bodyClass": "dev qapps desktop no-touch body--light",
+      "focus": "Menu",
+      "hasControl": true
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "documentWidth": 1920,
+      "bodyClass": "dev qapps desktop no-touch body--light",
+      "focus": "Menu",
+      "hasControl": true
+    },
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "documentWidth": 1280,
+      "bodyClass": "dev qapps desktop no-touch body--light",
+      "focus": "Menu",
+      "hasControl": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "documentWidth": 390,
+      "bodyClass": "dev qapps desktop no-touch body--light",
+      "focus": "Menu",
+      "hasControl": false
+    }
+  ]
+}

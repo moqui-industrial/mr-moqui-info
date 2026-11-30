@@ -1,0 +1,87 @@
+{
+  "runs": [
+    {
+      "mode": "530 siblings",
+      "trace_id": "bd55a6207781528ad731a95c5d487c80",
+      "label": "A bounded trace-tail fixture child failed",
+      "documentCount": 513,
+      "reportedTotal": 513,
+      "hasNext": true,
+      "child": "example.UiTail.fail#ReviewChild",
+      "parent": "example.UiTail.run#ReviewTail",
+      "failedStatus": [],
+      "parentStatus": [],
+      "ordinaryChildCount": 511,
+      "otherNames": [
+        "sql",
+        "POST"
+      ],
+      "actualTracePage": {
+        "correctTrace": true,
+        "showsFailedChild": false,
+        "showsParent": false,
+        "showsOrdinaryChild": true,
+        "truncationNotice": false
+      }
+    },
+    {
+      "mode": "530 siblings",
+      "trace_id": "bbed84a80934f503febd4254880fc93c",
+      "label": "A bounded trace-tail fixture child failed",
+      "documentCount": 513,
+      "reportedTotal": 513,
+      "hasNext": true,
+      "child": "example.UiTail.fail#ReviewChild",
+      "parent": "example.UiTail.run#ReviewTail",
+      "failedStatus": [],
+      "parentStatus": [],
+      "ordinaryChildCount": 511,
+      "otherNames": [
+        "sql",
+        "POST"
+      ],
+      "actualTracePage": {
+        "correctTrace": true,
+        "showsFailedChild": false,
+        "showsParent": false,
+        "showsOrdinaryChild": true,
+        "truncationNotice": false
+      }
+    },
+    {
+      "mode": "1 sibling",
+      "trace_id": "7ec3f02bb6f472b4770c083386532dd5",
+      "label": "Review A short tail control failure",
+      "documentCount": 16,
+      "reportedTotal": 16,
+      "hasNext": true,
+      "child": "example.UiTailControls.fail#Short",
+      "parent": "example.UiTailControls.run#Short",
+      "failedStatus": [
+        "ERROR"
+      ],
+      "parentStatus": [
+        "ERROR"
+      ],
+      "ordinaryChildCount": 1,
+      "otherNames": [
+        "sql",
+        "transaction",
+        "component://tools/screen/Tools/Service.xml",
+        "component://tools/screen/Tools.xml",
+        "component://tools/screen/Tools/Service/ServiceRun.xml",
+        "component://webroot/screen/webroot/apps.xml",
+        "component://tools/screen/Tools/Service/ServiceRun.xml/runJson",
+        "component://webroot/screen/webroot.xml",
+        "POST"
+      ],
+      "actualTracePage": {
+        "correctTrace": true,
+        "showsFailedChild": true,
+        "showsParent": true,
+        "showsOrdinaryChild": true,
+        "truncationNotice": false
+      }
+    }
+  ]
+}

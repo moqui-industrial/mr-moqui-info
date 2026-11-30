@@ -1,0 +1,37 @@
+   Compiling moqui-core v0.1.0 (<mr-moqui>/crates/moqui-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 6.97s
+     Running unittests src/lib.rs (target/debug/deps/moqui_core-4c681bcd802199d6)
+
+running 29 tests
+test screen::tests::tui::a_parent_level_alone_has_an_empty_active_node ... ok
+test screen::tests::tui::a_dialog_a_dependent_drop_down_a_list_and_a_tui_text_are_one_document ... ok
+test screen::tests::tui::a_no_current_selected_key_expression_is_expanded ... ok
+test screen::tests::tui::a_list_with_a_transition_is_a_multi_form_or_a_form_per_row ... ok
+test screen::tests::tui::a_list_gives_its_exports_and_columns ... ok
+test screen::tests::tui::a_container_dialog_in_a_list_cell_is_a_dialog_of_its_row ... ok
+test screen::tests::tui::a_password_a_credential_parameter_and_a_control_sequence_are_left_out ... ok
+test screen::tests::tui::a_row_selection_action_is_a_dialog_of_its_list ... ok
+test screen::tests::tui::a_separate_subscreen_menu_keeps_nested_navigation_and_renders_content_once ... ok
+test screen::tests::tui::a_transition_asked_for_in_tui_answers_its_redirect_as_json ... ok
+test screen::tests::tui::a_row_selection_condition_and_a_board_move_condition_turn_them_off ... ok
+test screen::tests::tui::a_column_chooser_leaves_out_a_field_its_hide_hides ... ok
+test screen::tests::tui::a_tree_view_is_the_rows_with_their_parents_and_a_board_groups_by_the_first_group_field ... ok
+test screen::tests::tui::an_empty_section_a_failed_section_and_a_section_iterate_are_one_document ... ok
+test screen::tests::tui::every_phase_two_widget_and_region_is_a_node_the_client_reads ... ok
+test screen::tests::tui::autocomplete_default_and_dynamic_values_and_editables_carry_their_transitions ... ok
+test screen::tests::tui::links_keep_their_parameters_and_options_send_fixed_and_dependent_ones ... ok
+test screen::tests::tui::list_views_open_the_first_navigation_link_instead_of_a_leading_row_action ... ok
+test screen::tests::tui::only_control_characters_but_tab_and_line_feed_are_dropped ... ok
+test screen::tests::tui::node_ids_are_unique_across_sections_includes_and_iterations ... ok
+test screen::tests::tui::a_list_gives_the_users_saved_finds ... ok
+test screen::tests::tui::texts_from_a_location_and_single_node_fragments_are_checked_before_they_are_written ... ok
+test screen::tests::tui::trees_button_menus_and_components ... ok
+test screen::tests::tui::render_modes_choose_the_last_typed_match_before_fallbacks_and_keep_tui_conversion ... ok
+test screen::tests::tui::stacked_columns_are_parts_and_no_cell_is_an_element_name ... ok
+test screen::tests::tui::wizard_and_stack_panels_are_subscreens_nodes ... ok
+test screen::tests::tui::form_dom_ids_and_field_names_match_the_qvt_render ... ok
+test screen::tests::tui::a_screen_document_for_the_terminal_is_an_html_node ... ok
+test screen::tests::tui::a_status_bar_has_its_stages_and_a_link_per_transition ... ok
+
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 1619 filtered out; finished in 0.46s
+

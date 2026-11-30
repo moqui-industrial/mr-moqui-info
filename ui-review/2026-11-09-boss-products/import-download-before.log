@@ -1,0 +1,74 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 02:54:06.724  WARN   [main] host::test_cmd::fixture  Restoring the test database from <tmp>/products-ui-review-5shvyfpx/save/test-949f89b65c868811/moqui.dump
+2026-11-10 02:54:13.313  WARN   [main] host::test_cmd::fixture  Restored in 6.6s
+2026-11-10 02:54:15.326  ERROR  [main] core::service::call  Service mantle.product.ProductImportServices.get#CatalogImportReport failed: Error: Open your own catalog import
+                                                          |     at job (component://mr-mantle/service/mantle/product/CatalogImport.js:71:84)
+                                                          |     at report (component://mr-mantle/service/mantle/product/CatalogImport.js:539:18)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-611-9.generated.js:3:114)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-611-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:3:188)
+                                                          |     at <eval> (eval_script:11:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('report',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ProductImportServices.get#CatalogImportReport service=mantle.product.ProductImportServices.get#CatalogImportReport
+2026-11-10 02:54:15.326  ERROR  [main] core::context::message  Error: Open your own catalog import
+2026-11-10 02:54:15.326  WARN   [main] moqui_entity::transaction::manager  Error: Open your own catalog import
+                                                                         |     at job (component://mr-mantle/service/mantle/product/CatalogImport.js:71:84)
+                                                                         |     at report (component://mr-mantle/service/mantle/product/CatalogImport.js:539:18)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-611-9.generated.js:3:114)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-611-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at <anonymous> (eval_script:3:188)
+                                                                         |     at <eval> (eval_script:11:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('report',context))
+                                                                         |     after // begin inline script
+                                                                         |     in service mantle.product.ProductImportServices.get#CatalogImportReport callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 02:54:15.326  WARN   [main] core::screen::screen_test  Error messages from ProductImport/Index/results: Error: Open your own catalog import
+2026-11-10 02:54:15.378  ERROR  [main] core::service::call  Service mantle.product.ProductImportServices.get#CatalogImportSample failed: Error: Import kind is not available
+                                                          |     at kind (component://mr-mantle/service/mantle/product/CatalogImport.js:29:28)
+                                                          |     at sample (component://mr-mantle/service/mantle/product/CatalogImport.js:560:19)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-679-9.generated.js:3:114)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-679-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:3:194)
+                                                          |     at <eval> (eval_script:11:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('sample',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ProductImportServices.get#CatalogImportSample service=mantle.product.ProductImportServices.get#CatalogImportSample
+2026-11-10 02:54:15.378  ERROR  [main] core::context::message  Error: Import kind is not available
+2026-11-10 02:54:15.378  WARN   [main] moqui_entity::transaction::manager  Error: Import kind is not available
+                                                                         |     at kind (component://mr-mantle/service/mantle/product/CatalogImport.js:29:28)
+                                                                         |     at sample (component://mr-mantle/service/mantle/product/CatalogImport.js:560:19)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-679-9.generated.js:3:114)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-679-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at <anonymous> (eval_script:3:194)
+                                                                         |     at <eval> (eval_script:11:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('sample',context))
+                                                                         |     after // begin inline script
+                                                                         |     in service mantle.product.ProductImportServices.get#CatalogImportSample callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 02:54:15.378  WARN   [main] core::screen::screen_test  Error messages from ProductImport/Index/sample: Error: Import kind is not available
+ProductsImport > import downloads return named failures rather than a successful empty CSV  FAILED (1.52s)  mr-boss/test/Products/ProductsImport.spec.js:160
+
+Failures:
+
+FAILED ProductsImport > import downloads return named failures rather than a successful empty CSV
+    [assertion in then at mr-boss/test/Products/ProductsImport.spec.js:160]
+    Condition not satisfied:
+    
+    otherActor.status >= 400
+    |          |      |
+    |          200    false
+    {"screenPath":"ProductImport/Index/results","output":"","errorMessages":["Error: Open your own ca...
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 9.29s
+
+Feature time by component (serial):
+  mr-boss: 1.5s of 264s
+1 test failure(s)

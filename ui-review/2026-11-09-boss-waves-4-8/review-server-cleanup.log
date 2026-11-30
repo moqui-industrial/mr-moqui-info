@@ -1,0 +1,259 @@
+2026-11-09 08:32:56.840  INFO   [moqui-http] host  Initializing Moqui Framework, runtime directory <tmp>/boss-ui-review-data, framework directory <mr-moqui>/runtime/base-component/framework
+2026-11-09 08:32:56.840  INFO   [moqui-http] host  Built as moqui 0.1.0 (debug): axum, channels, cluster-tls, collab, dav, devkit, devtools, edge, embedded-postgres, git, http, image, imap, inbound-smtp, llm, mysql, pdf, postgres, print, rtc, sip, smtp, ssh, sso, telemetry, test-client, tools, tui, web-push, xlsx, xmpp
+2026-11-09 08:32:56.841  INFO   [moqui-http] core::context::factory  Initializing Moqui Framework version 0.1.0
+                                                                   |  - runtime directory: <tmp>/boss-ui-review-data
+                                                                   |  - framework directory: <mr-moqui>/runtime/base-component/framework
+2026-11-09 08:32:56.845  INFO   [moqui-http] core::context::conf  Merging runtime conf <tmp>/boss-ui-review-data/conf/MoquiDevConf.xml
+2026-11-09 08:32:56.846  INFO   [moqui-http] core::context::factory  Merged configuration in 5ms
+2026-11-09 08:32:56.847  INFO   [moqui-http] core::context::component  Added component framework          at <mr-moqui>/runtime/base-component/framework
+2026-11-09 08:32:56.847  INFO   [moqui-http] core::context::component  Added component basic-comms        at <tmp>/boss-ui-review-data/base-component/basic-comms
+2026-11-09 08:32:56.847  INFO   [moqui-http] core::context::component  Added component tools              at <tmp>/boss-ui-review-data/base-component/tools
+2026-11-09 08:32:56.847  INFO   [moqui-http] core::context::component  Added component webroot            at <tmp>/boss-ui-review-data/base-component/webroot
+2026-11-09 08:32:56.847  INFO   [moqui-http] core::context::component  Skipping component directory <tmp>/boss-ui-review-data/mantle, not found
+2026-11-09 08:32:56.847  INFO   [moqui-http] core::context::component  Added component boss-ui-review-capture at <tmp>/boss-ui-review-data/component/boss-ui-review-capture
+2026-11-09 08:32:56.848  INFO   [moqui-http] core::context::component  Added component mr-boss            at <tmp>/boss-ui-review-data/component/mr-boss
+2026-11-09 08:32:56.848  INFO   [moqui-http] core::context::component  Added component mr-mantle          at <tmp>/boss-ui-review-data/component/mr-mantle
+2026-11-09 08:32:56.848  INFO   [moqui-http] core::context::component  Added component mr-pass            at <tmp>/boss-ui-review-data/component/mr-pass
+2026-11-09 08:32:56.848  INFO   [moqui-http] core::context::component  Skipping component directory <tmp>/boss-ui-review-data/ecomponent, not found
+2026-11-09 08:32:56.848  INFO   [moqui-http] core::context::component  Skipping component <tmp>/boss-ui-review-data/dev-component/demo, its component.xml has disabled=true
+2026-11-09 08:32:56.848  INFO   [moqui-http] core::context::component  Added component dev-aide           at <tmp>/boss-ui-review-data/dev-component/dev-aide
+2026-11-09 08:32:56.848  INFO   [moqui-http] core::context::component  Added component example            at <tmp>/boss-ui-review-data/dev-component/example
+2026-11-09 08:32:56.848  INFO   [moqui-http] core::context::component  Added component @component@        at <tmp>/boss-ui-review-data/dev-component/site
+2026-11-09 08:32:56.848  INFO   [moqui-http] core::context::component  Skipping component <tmp>/boss-ui-review-data/dev-component/template, its component.xml has disabled=true
+2026-11-09 08:32:56.848  INFO   [moqui-http] core::context::component  Skipping component directory <tmp>/boss-ui-review-data/deployed-component, not found
+2026-11-09 08:32:56.849  INFO   [moqui-http] core::context::component  Components after depends-on sort: framework, basic-comms, tools, webroot, boss-ui-review-capture, mr-mantle, mr-boss, mr-pass, dev-aide, example, @component@
+2026-11-09 08:32:56.849  INFO   [moqui-http] core::context::component  Loaded components restricted to instance purpose dev: dev-aide, example, @component@
+2026-11-09 08:32:56.849  INFO   [moqui-http] core::context::factory  Discovered 11 components in 2ms
+2026-11-09 08:32:56.853  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/base-component/basic-comms/MoquiConf.xml
+2026-11-09 08:32:56.853  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/base-component/tools/MoquiConf.xml
+2026-11-09 08:32:56.853  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/component/mr-mantle/MoquiConf.xml
+2026-11-09 08:32:56.853  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/component/mr-boss/MoquiConf.xml
+2026-11-09 08:32:56.854  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/dev-component/dev-aide/MoquiConf.xml
+2026-11-09 08:32:56.854  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/dev-component/example/MoquiConf.xml
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Setting property instance_purpose from default with value [dev]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Setting property default_locale from default with value [en_US]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Setting property default_time_zone from default with value [UTC]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Setting property database_time_zone from default with value [UTC]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Found property webapp_http_bind with value [127.0.0.1]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Found property webapp_http_port with value [18090]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Setting property webapp_https_enabled from default with value [false]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Setting property telemetry_enabled from default with value [true]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Setting property telemetry_sample_ratio from default with value [0]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Found property webapp_https_listen_port with value [off]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Setting property webapp_http2 from default with value [true]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Setting property webapp_allow_origins from default with value [*]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Setting property webapp_handle_cors from default with value [true]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Setting property webapp_status_ips from default with value [127.0.0.1]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Setting property webapp_dev_marker_color from default with value [#2196f3]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Setting property webapp_require_session_token from default with value [true]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Setting property webapp_upload_executable_allow from default with value [false]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Setting property webapp_max_upload from default with value [2147483648]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Setting property webapp_upload_idle_timeout from default with value [60]
+2026-11-09 08:32:56.856  INFO   [moqui-http] core::context::factory  Setting property ssh_port from default with value [2222]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property ssh_host from default with value [127.0.0.1]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Found secret property ssh_host_key
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Found secret property git_lfs_token_key
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property smtp_listen_host from default with value [127.0.0.1]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property mail_dkim_selector from default with value [moqui]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property mail_delivery_retry_seconds from default with value [300]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property mail_delivery_days from default with value [5]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property mail_change_keep_days from default with value [30]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property client_request_keep_days from default with value [30]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property client_upload_expire_hours from default with value [24]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property client_upload_min_chunk_bytes from default with value [262144]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property client_upload_max_count from default with value [20]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property client_upload_max_mb from default with value [100]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property chat_server_name from default with value [localhost]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property chat_to_device_retention_days from default with value [30]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Found secret property chat_store_key_secret
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Found property rtc_media_port with value [0]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Found property rtc_media_host with value [127.0.0.1]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property call_ring_seconds from default with value [45]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property call_captions_enabled from default with value [false]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property call_captions_provider from default with value [llm]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property call_captions_chunk_seconds from default with value [5]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property call_captions_queue from default with value [6]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property call_captions_workers from default with value [2]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property call_captions_timeout_seconds from default with value [20]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property call_captions_store from default with value [false]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property turn_relay_ports from default with value [49152-65535]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Found secret property turn_auth_secret
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property turn_credential_hours from default with value [4]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property turn_max_allocations from default with value [1000]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property turn_max_kbps from default with value [4000]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Found property call_recording_enabled with value [true]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property call_recording_ack_required from default with value [false]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property call_recording_policy_revision from default with value [1]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property call_recording_retention_days from default with value [90]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property call_recording_queue_frames from default with value [4096]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property call_recording_segment_mb from default with value [64]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property call_recording_segment_minutes from default with value [30]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property call_recording_max_mb from default with value [2048]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property sip_host from default with value [127.0.0.1]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property sip_rtp_ports from default with value [20000-20999]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property sip_request_rate from default with value [20]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property sip_request_burst from default with value [100]
+2026-11-09 08:32:56.857  INFO   [moqui-http] core::context::factory  Setting property sip_max_transactions from default with value [2000]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property sip_max_connections from default with value [500]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property sip_max_connections_per_source from default with value [100]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property channels_webhooks_enabled from default with value [false]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property channels_webhook_max_bytes from default with value [262144]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Found secret property channels_media_key
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property channels_media_minutes from default with value [60]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property sip_registrar_enabled from default with value [false]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property sip_registrar_min_expires from default with value [60]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property sip_registrar_max_expires from default with value [3600]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property sip_registrar_default_expires from default with value [600]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property sip_registrar_nat_expires from default with value [60]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property xmpp_host from default with value [0.0.0.0]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property xmpp_websocket_enabled from default with value [false]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property xmpp_upload_max_bytes from default with value [20971520]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Found secret property xmpp_upload_secret
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property xmpp_resume_seconds from default with value [300]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property xmpp_fast_token_days from default with value [14]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property xmpp_upload_seconds from default with value [300]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property xmpp_turn_enabled from default with value [false]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property xmpp_turn_per_hour from default with value [30]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Found secret property xmpp_scram_decoy_key
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property voicemail_max_seconds from default with value [120]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property voicemail_trash_days from default with value [30]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property voicemail_transcribe from default with value [false]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property voicemail_pin_min_digits from default with value [6]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property call_queue_tick_seconds from default with value [5]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property call_transfer_ring_seconds from default with value [30]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property entity_ds_db_conf from default with value [h2]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property entity_ds_host from default with value [127.0.0.1]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property entity_ds_database from default with value [moqui]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property entity_ds_url from default with value [jdbc:h2:/db/h2/moqui;lock_timeout=30000]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property entity_ds_user from default with value [sa]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting secret property entity_ds_password from default
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Found secret property entity_ds_crypt_pass
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting secret property entity_ds_crypt_pass_old from default
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property content_ds_database from default with value [moqui_content]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Found secret property session_cookie_key
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Found secret property web_push_vapid_key
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property web_push_subject from default with value [mailto:admin@localhost]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Found secret property edge_link_key
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property entity_add_missing_runtime from default with value [false]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property entity_add_missing_startup from default with value [true]
+2026-11-09 08:32:56.858  INFO   [moqui-http] core::context::factory  Setting property entity_lock_track from default with value [true]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property entity_statement_timeout from default with value [false]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property entity_tx_cache from default with value [true]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property screen_tx_cache from default with value [true]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property script_module_cache from default with value [true]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property entity_empty_db_load from default with value [all]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property entity_on_start_load_types from default with value [none]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property entity_ds_c1_disabled from default with value [true]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property entity_ds_c1_db_conf from default with value [mysql]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property scheduled_job_check_time from default with value [60]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property search_backend from default with value [postgres]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property elasticsearch_url from default with value [http://127.0.0.1:9200]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Found property opensearch_run with value [false]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property moqui_log_level from default with value [info]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property moqui_log_color from default with value [auto]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property moqui_log_dir from default with value [runtime://log]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property llm_openai_url from default with value [http://127.0.0.1:1234]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property llm_log_content from default with value [false]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property a2a_enabled from default with value [false]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property mcp_enabled from default with value [false]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property llm_gateway_enabled from default with value [false]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property kibana_host from default with value [127.0.0.1]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property kibana_port from default with value [5601]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Setting property comms_app_root from default with value [/qapps/Comms]
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Found secret property cluster_tls_cert
+2026-11-09 08:32:56.859  INFO   [moqui-http] core::context::factory  Found secret property cluster_tls_key
+2026-11-09 08:32:56.859  INFO   [moqui-http] host::port_check  Ports available: 18090, 8444, 2222
+2026-11-09 08:32:56.861  INFO   [moqui-http] core::l10n  Default time zone UTC
+2026-11-09 08:32:56.861  INFO   [moqui-http] core::context::factory  Resource Facade initialized
+2026-11-09 08:32:56.861  INFO   [moqui-http] core::context::cache  Initialized 36 caches
+2026-11-09 08:32:56.861  INFO   [moqui-http] core::context::factory  Cache Facade initialized
+2026-11-09 08:32:56.866  INFO   [moqui-http] core::context::factory  Execution Context Factory initialized in 0.025 seconds runtime=<tmp>/boss-ui-review-data framework=<mr-moqui>/runtime/base-component/framework
+2026-11-09 08:32:56.868  INFO   [moqui-http] moqui_report::definitions  shipped alert rules are templates and are not evaluated; save a copy to enable one file=<tmp>/boss-ui-review-data/component/mr-mantle/report/mantle-sales-daily-floor.json definition=mantle-sales-daily-floor
+2026-11-09 08:32:56.868  INFO   [moqui-http] moqui_report::definitions  shipped alert rules are templates and are not evaluated; save a copy to enable one file=<tmp>/boss-ui-review-data/component/mr-boss/report/boss-commerce-checkout-failures.json definition=boss-commerce-checkout-failures
+2026-11-09 08:32:56.869  INFO   [moqui-http] moqui_report::definitions  shipped alert rules are templates and are not evaluated; save a copy to enable one file=<tmp>/boss-ui-review-data/component/mr-boss/report/boss-commerce-feed-build-failures.json definition=boss-commerce-feed-build-failures
+2026-11-09 08:32:56.869  INFO   [moqui-http] moqui_report::definitions  shipped alert rules are templates and are not evaluated; save a copy to enable one file=<tmp>/boss-ui-review-data/component/mr-boss/report/boss-commerce-payment-unresolved.json definition=boss-commerce-payment-unresolved
+2026-11-09 08:32:56.869  INFO   [moqui-http] moqui_report::definitions  shipped alert rules are templates and are not evaluated; save a copy to enable one file=<tmp>/boss-ui-review-data/component/mr-boss/report/boss-service-sla-breach.json definition=boss-service-sla-breach
+2026-11-09 08:32:56.871  INFO   [moqui-http] host  Writing log files moqui.log and moqui-error.log in <tmp>/boss-ui-review-data/log
+2026-11-09 08:32:56.872  INFO   [moqui-http] host::chromium  Chromium for PDF: found a common install location at /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+2026-11-09 08:32:56.873  INFO   [moqui-http] host::chromium  Chromium for PDF: using /Applications/Google Chrome.app/Contents/MacOS/Google Chrome from a common install location
+2026-11-09 08:32:56.873  INFO   [moqui-http] host  Opening DataSource transactional, database postgres, max pool 80, cluster directory <tmp>/boss-ui-review-data/db/embedded
+2026-11-09 08:32:57.011  INFO   [moqui-http] moqui_drivers::pgwire  postgres NOTICE: extension "pg_stat_statements" already exists, skipping
+2026-11-09 08:32:57.011  INFO   [moqui-http] moqui_drivers::entity_db  pg_stat_statements is installed for datasource transactional
+2026-11-09 08:32:57.011  INFO   [moqui-http] host  DataSource transactional opened in 0.138 seconds
+2026-11-09 08:32:57.024  INFO   [moqui-http] moqui_drivers::pgwire  postgres NOTICE: extension "pg_stat_statements" already exists, skipping
+2026-11-09 08:32:57.024  INFO   [moqui-http] moqui_drivers::entity_db  pg_stat_statements is installed for datasource content
+2026-11-09 08:32:57.024  INFO   [moqui-http] moqui_drivers::entity_facade  Opened datasource content, database moqui_content of the embedded cluster
+2026-11-09 08:32:57.024  INFO   [moqui-http] moqui_drivers::entity_facade  Datasource logging uses org.moqui.impl.entity.elastic.ElasticDatasourceFactory, which this port does not serve; its entities use the transactional group
+2026-11-09 08:32:57.025  INFO   [moqui-http] moqui_entity::entity::facade  Loading entity definitions from <mr-moqui>/runtime/base-component/framework/entity, <tmp>/boss-ui-review-data/component/mr-mantle/entity, <tmp>/boss-ui-review-data/component/mr-boss/entity, <tmp>/boss-ui-review-data/dev-component/dev-aide/entity, <tmp>/boss-ui-review-data/dev-component/example/entity, <tmp>/boss-ui-review-data/dev-component/site/entity
+2026-11-09 08:32:57.288  INFO   [moqui-http] moqui_entity::entity::facade  Loaded 1487 entity definitions (390 view-entities) in 263ms
+2026-11-09 08:32:57.288  INFO   [moqui-http] moqui_entity::entity::facade  Created 2883 automatic reverse relationships
+2026-11-09 08:32:57.289  INFO   [moqui-http] host  Entity Facade initialized in 0.279 seconds
+2026-11-09 08:32:57.295  INFO   [moqui-http] moqui_drivers::pgwire  postgres NOTICE: schema "search" already exists, skipping
+2026-11-09 08:32:57.295  INFO   [moqui-http] moqui_drivers::pgwire  postgres NOTICE: extension "pg_trgm" already exists, skipping
+2026-11-09 08:32:57.295  INFO   [moqui-http] moqui_drivers::pgwire  postgres NOTICE: relation "document_index" already exists, skipping
+2026-11-09 08:32:57.295  INFO   [moqui-http] host  Search attached, data feeds and logs can index documents
+2026-11-09 08:32:57.307  INFO   [moqui-http] moqui_entity::entity::load_feed::eca  Loaded 62 Entity ECA rules from 18 .eecas.xml files, 0 rules have no id
+2026-11-09 08:32:57.318  INFO   [moqui-http] example::example_tool  ExampleTool init, greeting Hello
+2026-11-09 08:32:57.579  INFO   [moqui-http] host  Service definitions registered in 0.236 seconds
+2026-11-09 08:32:58.327  INFO   [moqui-http] core::service::eca_rules  Loaded 114 Service ECA rules from 29 .secas.xml files, 0 rules have no id, 114 SECA rules active, 0 skipped for an undefined service, in 747ms
+2026-11-09 08:32:58.327  INFO   [moqui-http] core::service::eca_rules  Loaded [2] Email ECA rules from 2 .emecas.xml files
+2026-11-09 08:32:58.327  INFO   [moqui-http] core::service::eca_rules  Loaded [8] git ECA rules from 2 .gitecas.xml files, 0 skipped
+2026-11-09 08:32:58.328  INFO   [moqui-http] host  114 Service ECA rules are active
+2026-11-09 08:32:58.458  INFO   [moqui-http] host  Checking tables for 1096 framework entities
+2026-11-09 08:32:58.462  INFO   [moqui-http] moqui_entity::entity::meta  Checking tables for entities in groups [content, transactional]
+2026-11-09 08:32:58.476  INFO   [moqui-http] moqui_entity::entity::meta  Checked 9 entities in group content in 0.014 seconds: 0 tables created, 9 already existed, 0 columns added, 0 indexes, 0 full-text indexes, 0 foreign keys, 0 errors
+2026-11-09 08:32:58.579  INFO   [moqui-http] moqui_entity::entity::meta  Checked 1087 entities in group transactional in 0.103 seconds: 0 tables created, 1087 already existed, 0 columns added, 0 indexes, 0 full-text indexes, 0 foreign keys, 0 errors
+2026-11-09 08:32:58.581  INFO   [moqui-http] moqui_entity::entity::meta  No tables needed to be created
+2026-11-09 08:32:58.581  INFO   [moqui-http] moqui_entity::entity::meta  Checked tables for all entities in 0.119 seconds
+2026-11-09 08:32:58.585  INFO   [moqui-http] host  Found 2944 Enumeration records, NOT loading empty-db-load data types (all); use the load command with types or components to load more
+2026-11-09 08:32:58.585  INFO   [moqui-http] host  Data load of 0 records finished in 0.002 seconds
+2026-11-09 08:32:58.586  INFO   [moqui-http] host  Loaded 0 records; enumeration 2944; user group permission 514
+2026-11-09 08:32:58.586  INFO   [moqui-http] host  Table check and empty-db load finished in 1.245 seconds
+2026-11-09 08:32:58.586  INFO   [moqui-http] host  Request pool started
+2026-11-09 08:32:58.587  INFO   [moqui-http] host::ssh::server  SSH server listening on 127.0.0.1:2222
+2026-11-09 08:32:58.587  INFO   [moqui-http] host  SSH server started
+2026-11-09 08:32:58.598  INFO   [moqui-http] moqui_llm::skills::sync  skills synced: 0 added, 0 changed, 39 unchanged, 0 retired, 0 problems
+2026-11-09 08:32:58.601  WARN   [moqui-http] moqui_llm::run::pool  the agent pool runs 2 of the 8 concurrent runs llm-facade limits max-concurrent-runs asks for: the connection pool has room for no more beside the request and service workers
+2026-11-09 08:32:58.604  INFO   [moqui-http] host  Cluster notify listener not started, not configured
+2026-11-09 08:32:58.604  INFO   [moqui-http] host  Cluster, cluster edge listener and notification WebSocket push initialized
+2026-11-09 08:32:58.604  INFO   [moqui-http] host  Integrations installed: SSH client, SSO, IPP
+2026-11-09 08:32:58.605  INFO   [moqui-http] host::rtc  Call media started on 127.0.0.1:53633, advertised as 127.0.0.1:53633
+2026-11-09 08:32:58.605  INFO   [moqui-http] host::sip  Not starting SIP, sip_port and sip_tls_port are not set
+2026-11-09 08:32:58.605  INFO   [moqui-http] host  Not starting the SMTP listener, smtp_listen_port is not set
+2026-11-09 08:32:58.605  INFO   [moqui-http] host  Moqui Framework initialized in 1.765 seconds
+2026-11-09 08:32:59.621  INFO   [moqui-http] moqui_devkit::watch  Dev reload: watching 582 directories of 11 components in 1015 ms; a changed file reloads what it defines
+2026-11-09 08:32:59.621  INFO   [moqui-http] host::guard  Web protection per client is off (no trusted-proxies and enabled is not true); global limits apply
+2026-11-09 08:32:59.622  INFO   [moqui-http] host::http  Listening for HTTP on 127.0.0.1:18090 and cluster on 0.0.0.0:8444; routes /health, /metrics, /dav, /notws, /termws, /git and the webapp's servlets; 2.783 seconds since start
+Listening on 127.0.0.1:18090
+2026-11-09 08:32:59.622  INFO   [tokio-rt-worker] host::grpc_listen  gRPC listener (OTLP/gRPC receiver) on 127.0.0.1:4317
+2026-11-09 08:32:59.964  WARN   [artifact-index] moqui_entity::entity::exec  slow statement sql=SELECT "artifact_id" AS "artifactId", "artifact_kind" AS "artifactKind", "artifact_name" AS "artifactName", "short_name" AS "shortName", "file_path" AS "filePath", "summary", "parent_artifact_id" AS "parentArtifactId", "origin" FROM "dev_artifact" duration_ms=298
+2026-11-09 08:33:01.014  INFO   [artifact-index] moqui_devkit::index  Artifact index built in 1361 ms: 3479 files (0 read, 3483 unchanged, 0 removed, 0 stale), 0 artifacts and 0 references written
+2026-11-09 08:33:07.507  INFO   [moqui-request-5] moqui_entity::entity::meta  Checking tables for entities in groups [content, transactional]
+2026-11-09 08:33:07.569  INFO   [moqui-request-5] moqui_entity::entity::meta  Checked 1 entities in group transactional in 0.062 seconds: 0 tables created, 1 already existed, 0 columns added, 0 indexes, 0 full-text indexes, 0 foreign keys, 0 errors
+2026-11-09 08:33:07.571  INFO   [moqui-request-5] moqui_entity::entity::meta  Checked 3 entities in group content in 0.002 seconds: 0 tables created, 3 already existed, 0 columns added, 0 indexes, 0 full-text indexes, 0 foreign keys, 0 errors
+2026-11-09 08:33:07.571  INFO   [moqui-request-5] moqui_entity::entity::meta  No tables needed to be created
+2026-11-09 08:33:07.571  INFO   [moqui-request-5] moqui_entity::entity::meta  Checked tables for all entities in 0.065 seconds
+2026-11-09 08:33:53.593  INFO   [moqui-request-4] core::context::message  Photo removed
+2026-11-09 08:34:09.536  INFO   [moqui-request-1] core::script::host::logger  No fields were different for contact info ORG_ZIZI_JD_EM, not updating.
+2026-11-09 08:34:09.538  INFO   [moqui-request-1] core::context::message  Account saved
+2026-11-09 08:34:56.497  ERROR  [moqui-request-5] core::context::message  Email account 100102 not found
+2026-11-09 08:34:56.498  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service mantle.party.CommunicationServices.find#InboxThreads (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 08:34:56.498  ERROR  [moqui-request-5] core::service::shell  inbox-source provider boss.internal (ironstone.comms.InboxServices.get#InboxSource) failed; left out: Email account 100102 not found
+2026-11-09 08:34:56.498  ERROR  [moqui-request-5] core::context::message  Email account 100102 not found
+2026-11-09 08:34:56.498  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.comms.InboxServices.run#Operation (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 08:34:57.062  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=101428
+2026-11-09 08:34:57.065  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101429
+2026-11-09 08:35:57.110  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=101430
+2026-11-09 08:35:57.114  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=101431
+2026-11-09 08:36:40.995  INFO   [dev-reload] moqui_devkit::watch  Dev reload: Preferences.xml (screen reloaded: 3 cached screens dropped); CommonsSettings.spec.js (script: read again on next use) in 62 ms
+2026-11-09 08:36:57.119  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101432
+2026-11-09 08:36:57.122  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101433
+2026-11-09 08:37:57.349  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101434
+2026-11-09 08:37:57.351  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101435
+2026-11-09 08:38:57.503  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101436
+2026-11-09 08:38:57.513  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101437
+2026-11-09 08:39:02.493  INFO   [moqui-request-2] core::context::message  Appearance saved
+2026-11-09 08:39:21.369  INFO   [moqui-http] host  HTTP listener stopped, shutting down
+2026-11-09 08:39:21.372  INFO   [moqui-http] host  Sessions flushed
+2026-11-09 08:39:21.374  INFO   [moqui-rtc-media] host::rtc::driver  Call media stopped
+2026-11-09 08:39:21.933  INFO   [moqui-http] example::example_tool  ExampleTool destroy, counter at 0

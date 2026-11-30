@@ -1,0 +1,151 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 05:10:20.747  WARN   [main] host::test_cmd::fixture  Restoring the test database from <tmp>/products-ui-review-5shvyfpx/save/test-949f89b65c868811/moqui.dump
+2026-11-10 05:10:27.317  WARN   [main] host::test_cmd::fixture  Restored in 6.6s
+ProductsTools > catalog tool "Units/Index" renders in "qvt"  PASSED (0.79s)
+ProductsTools > catalog tool "Units/Index" renders in "html"  PASSED (0.22s)
+ProductsTools > catalog tool "Units/Index" renders in "tui"  PASSED (0.08s)
+ProductsTools > catalog tool "Units/Packaging" renders in "qvt"  PASSED (0.04s)
+ProductsTools > catalog tool "Units/Packaging" renders in "html"  PASSED (0.08s)
+ProductsTools > catalog tool "Units/Packaging" renders in "tui"  PASSED (0.06s)
+ProductsTools > catalog tool "Units/Labels" renders in "qvt"  PASSED (0.04s)
+ProductsTools > catalog tool "Units/Labels" renders in "html"  PASSED (0.05s)
+ProductsTools > catalog tool "Units/Labels" renders in "tui"  PASSED (0.05s)
+ProductsTools > catalog tool "Settings/IdentificationTypes" renders in "qvt"  PASSED (0.04s)
+ProductsTools > catalog tool "Settings/IdentificationTypes" renders in "html"  PASSED (0.08s)
+ProductsTools > catalog tool "Settings/IdentificationTypes" renders in "tui"  PASSED (0.06s)
+ProductsTools > catalog tool "Products/Product360/Packaging" renders in "qvt"  PASSED (0.32s)
+ProductsTools > catalog tool "Products/Product360/Packaging" renders in "html"  PASSED (0.19s)
+ProductsTools > catalog tool "Products/Product360/Packaging" renders in "tui"  PASSED (0.11s)
+ProductsTools > catalog tool "Products/Product360/Identifiers" renders in "qvt"  PASSED (0.07s)
+ProductsTools > catalog tool "Products/Product360/Identifiers" renders in "html"  PASSED (0.10s)
+ProductsTools > catalog tool "Products/Product360/Identifiers" renders in "tui"  PASSED (0.09s)
+2026-11-10 05:10:30.123  ERROR  [main] core::service::call  Service mantle.product.ProductServices.store#ProductPackaging failed: Error: Catalog edit authority is required
+                                                          |     at scope (component://mr-mantle/service/mantle/product/CatalogPolicy.js:19:52)
+                                                          |     at store (component://mr-mantle/service/mantle/product/Packaging.js:116:29)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/Packaging.js:272:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-1331-5.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-1331-5.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Packaging.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ProductServices.store#ProductPackaging service=mantle.product.ProductServices.store#ProductPackaging
+2026-11-10 05:10:30.123  ERROR  [main] core::context::message  Error: Catalog edit authority is required
+2026-11-10 05:10:30.123  ERROR  [main] core::service::call  Service org.moqui.ui.UnitServices.store#Unit failed: Error: Global unit changes require framework ADMIN
+                                                          |     at admin (component://framework/service/org/moqui/ui/UnitPolicy.js:7:75)
+                                                          |     at store (component://framework/service/org/moqui/ui/UnitPolicy.js:18:7)
+                                                          |     at execute (component://framework/service/org/moqui/ui/UnitPolicy.js:43:24)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/base-component/framework/service/org/moqui/ui/UnitServices.xml#actions-77-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/base-component/framework/service/org/moqui/ui/UnitServices.xml#actions-77-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://framework/service/org/moqui/ui/UnitPolicy.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service org.moqui.ui.UnitServices.store#Unit service=org.moqui.ui.UnitServices.store#Unit
+2026-11-10 05:10:30.123  ERROR  [main] core::context::message  Error: Global unit changes require framework ADMIN
+ProductsTools > a reader sees dated packaging and resolves a pack without global unit or catalog edit authority  PASSED (0.08s)
+2026-11-10 05:10:30.156  ERROR  [main] core::service::call  Service org.moqui.ui.UnitServices.store#Unit failed: Error: Global unit changes require framework ADMIN
+                                                          |     at admin (component://framework/service/org/moqui/ui/UnitPolicy.js:7:75)
+                                                          |     at store (component://framework/service/org/moqui/ui/UnitPolicy.js:18:7)
+                                                          |     at execute (component://framework/service/org/moqui/ui/UnitPolicy.js:43:24)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/base-component/framework/service/org/moqui/ui/UnitServices.xml#actions-77-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/base-component/framework/service/org/moqui/ui/UnitServices.xml#actions-77-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://framework/service/org/moqui/ui/UnitPolicy.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service org.moqui.ui.UnitServices.store#Unit service=org.moqui.ui.UnitServices.store#Unit
+2026-11-10 05:10:30.157  ERROR  [main] core::context::message  Error: Global unit changes require framework ADMIN
+ProductsTools > catalog administrator cannot write framework units or currencies and foreign products stay masked  PASSED (0.04s)
+2026-11-10 05:10:30.207  ERROR  [main] core::script::host::logger  Label product BOSS_PRD_OTHER: Error: Catalog product is not available
+2026-11-10 05:10:30.208  ERROR  [main] core::script::host::logger  Label product NO_SUCH_PRODUCT: Error: Catalog product is not available
+2026-11-10 05:10:30.259  ERROR  [main] core::script::host::logger  Label product BOSS_PRD_OTHER: Error: Catalog product is not available
+2026-11-10 05:10:30.259  ERROR  [main] core::script::host::logger  Label product NO_SUCH_PRODUCT: Error: Catalog product is not available
+2026-11-10 05:10:30.315  ERROR  [main] core::service::call  Service mantle.product.LabelServices.get#ProductLabels failed: Error: Open your own label selection
+                                                          |     at job (component://mr-mantle/service/mantle/product/Labels.js:190:84)
+                                                          |     at get (component://mr-mantle/service/mantle/product/Labels.js:227:18)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-91-9.generated.js:3:107)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-91-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('get',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.LabelServices.get#ProductLabels service=mantle.product.LabelServices.get#ProductLabels
+2026-11-10 05:10:30.315  ERROR  [main] core::context::message  Error: Open your own label selection
+ProductsTools > a label selection retains ready products and named failures, and its actor boundary survives disabled authz  PASSED (0.15s)
+2026-11-10 05:10:30.397  ERROR  [main] core::service::call  Service mantle.product.LabelServices.get#ProductLabelResource failed: Error: Render the label PDF first
+                                                          |     at resource (component://mr-mantle/service/mantle/product/Labels.js:313:54)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:3:107)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:4:42)
+                                                          |     at <eval> (eval_script:9:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('resource',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.LabelServices.get#ProductLabelResource service=mantle.product.LabelServices.get#ProductLabelResource
+2026-11-10 05:10:30.397  ERROR  [main] core::context::message  Error: Render the label PDF first
+2026-11-10 05:10:30.397  WARN   [main] moqui_entity::transaction::manager  Error: Render the label PDF first
+                                                                         |     at resource (component://mr-mantle/service/mantle/product/Labels.js:313:54)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:3:107)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at <anonymous> (eval_script:4:42)
+                                                                         |     at <eval> (eval_script:9:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('resource',context))
+                                                                         |     after // begin inline script
+                                                                         |     in service mantle.product.LabelServices.get#ProductLabelResource callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:10:30.397  WARN   [main] core::screen::screen_test  Error messages from Units/Labels/download: Error: Render the label PDF first
+2026-11-10 05:10:30.435  ERROR  [main] core::service::call  Service mantle.product.LabelServices.get#ProductLabelPrint failed: Error: Open your own label selection
+                                                          |     at job (component://mr-mantle/service/mantle/product/Labels.js:190:84)
+                                                          |     at printable (component://mr-mantle/service/mantle/product/Labels.js:305:18)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-183-9.generated.js:3:107)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-183-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:4:42)
+                                                          |     at <eval> (eval_script:9:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('printable',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.LabelServices.get#ProductLabelPrint service=mantle.product.LabelServices.get#ProductLabelPrint
+2026-11-10 05:10:30.435  ERROR  [main] core::context::message  Error: Open your own label selection
+2026-11-10 05:10:30.435  WARN   [main] moqui_entity::transaction::manager  Error: Open your own label selection
+                                                                         |     at job (component://mr-mantle/service/mantle/product/Labels.js:190:84)
+                                                                         |     at printable (component://mr-mantle/service/mantle/product/Labels.js:305:18)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-183-9.generated.js:3:107)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-183-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at <anonymous> (eval_script:4:42)
+                                                                         |     at <eval> (eval_script:9:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('printable',context))
+                                                                         |     after // begin inline script
+                                                                         |     in service mantle.product.LabelServices.get#ProductLabelPrint callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:10:30.435  WARN   [main] core::screen::screen_test  Error messages from Units/Labels/printable: Error: Open your own label selection
+2026-11-10 05:10:30.548  ERROR  [main] core::service::call  Service mantle.product.LabelServices.get#ProductLabelResource failed: Error: Open your own label selection
+                                                          |     at job (component://mr-mantle/service/mantle/product/Labels.js:190:84)
+                                                          |     at resource (component://mr-mantle/service/mantle/product/Labels.js:312:18)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:3:107)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:4:42)
+                                                          |     at <eval> (eval_script:9:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('resource',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.LabelServices.get#ProductLabelResource service=mantle.product.LabelServices.get#ProductLabelResource
+2026-11-10 05:10:30.548  ERROR  [main] core::context::message  Error: Open your own label selection
+2026-11-10 05:10:30.548  WARN   [main] moqui_entity::transaction::manager  Error: Open your own label selection
+                                                                         |     at job (component://mr-mantle/service/mantle/product/Labels.js:190:84)
+                                                                         |     at resource (component://mr-mantle/service/mantle/product/Labels.js:312:18)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:3:107)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at <anonymous> (eval_script:4:42)
+                                                                         |     at <eval> (eval_script:9:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('resource',context))
+                                                                         |     after // begin inline script
+                                                                         |     in service mantle.product.LabelServices.get#ProductLabelResource callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:10:30.548  WARN   [main] core::screen::screen_test  Error messages from Units/Labels/download: Error: Open your own label selection
+ProductsTools > label resource navigation names unavailable artifacts and actor refusals while preserving authorized bytes  PASSED (0.27s)
+
+22 features: 22 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 10.51s
+
+Feature time by component (serial):
+  mr-boss: 3.0s of 264s

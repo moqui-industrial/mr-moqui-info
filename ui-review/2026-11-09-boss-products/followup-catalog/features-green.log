@@ -1,0 +1,7 @@
+2026-11-10 04:55:20.160  WARN   [main] host::test_client  Contradiction FOLLOWUP_CAT_RULE_A_mwa7v3f2→FOLLOWUP_CAT_RULE_B_mwa7v3f2→FOLLOWUP_CAT_RULE_C_mwa7v3f2 incompatibleA→C refused; only2dependenciespersist. Used BOSS_VAR_BLUE native deleteconfirm refused and masterremains.
+FeatureRecovery > a contradictory transitive feature rule is refused with retained input and a used feature cannot be deleted  PASSED (5.58s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 5.74s
+Feature time by component (serial):
+  products-followup-catalog: 5.6s (no test/budget)
+Output: /tmp/products-followup-catalog/features-green

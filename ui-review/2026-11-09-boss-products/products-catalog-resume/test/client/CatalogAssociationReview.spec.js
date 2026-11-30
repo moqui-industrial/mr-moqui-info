@@ -1,0 +1,28 @@
+feature("equivalent associations read from both products and the generic route refuses packaging semantics", {
+    expect(){
+        const page=browser.newPage({user:"catalog.edit",viewport:{width:1280,height:900},timeout:6}),id="REVIEW_ASSOC_SOURCE_"+Date.now()
+        page.allowProblems(/userPhoto\?userId=/)
+        page.goto("/qapps/Products/Products/NewProduct")
+        page.fill("input[name=productId]",id)
+        page.fill("input[name=productName]","Review association source")
+        page.getByRole("button",{name:"Create draft",exact:true}).click()
+        page.waitForURL(/Product360/)
+        const url="/qapps/Products/Products/Product360/Associations?productId="+id
+        page.goto(url)
+        page.getByRole("button",{name:"Add substitute",exact:true}).click()
+        const dialog=page.getByRole("dialog")
+        dialog.getByLabel("Substitute product",{exact:true}).fill("BOSS_PRD_DRAFT")
+        page.getByRole("option",{name:/BOSS_PRD_DRAFT/}).click()
+        dialog.getByLabel("Type",{exact:true}).click()
+        assert.equal(page.getByRole("option").count(),2)
+        page.getByRole("option",{name:"Equivalent",exact:true}).click()
+        dialog.getByRole("button",{name:"Save",exact:true}).click()
+        page.waitFor(()=>!document.querySelector("[role=dialog]"))
+        assert.ok(page.text().includes("BOSS_PRD_DRAFT"))
+        page.goto("/qapps/Products/Products/Product360/Associations?productId=BOSS_PRD_DRAFT")
+        assert.ok(page.text().includes(id))
+        const s=session({user:"catalog.edit"}),refused=s.post("/apps/Products/Products/Product360/Associations/storeRow",{form:{productId:id,toProductId:"BOSS_PRD_DRAFT",productAssocTypeEnumId:"PatPackagingFor",quantity:12}})
+        assert.ok(refused.status>=400)
+        log.warn("Equivalent association observed in source and incoming target; packaging POST refused "+refused.status+"; source "+id)
+    }
+})

@@ -1,0 +1,88 @@
+{
+  "good": {
+    "message": "×\nStarted the load on a worker (job run 100001): database job 100000 drops 1 foreign keys, then the data is loaded, then database job 100001 makes them again. A notification says how it ended; Database › Jobs shows both jobs.\n",
+    "run": [
+      [
+        "100001",
+        "N",
+        "1795746904353",
+        "{\"dropStatusId\":\"DbjsDone\",\"loadError\":null,\"loaded\":true,\"outcome\":\"Loaded 1 records. Restoring the foreign keys (database job 100001) ended DbjsDone.\",\"recordsLoaded\":1,\"restoreFailedCount\":0,\"restoreStatusId\":\"DbjsDone\"}",
+        null
+      ]
+    ],
+    "ddl": [
+      {
+        "status": "moqui.database.DatabaseJob is not available in the data grid",
+        "display": [
+          "Foreign keys around a load of 1 entities (drop foreign keys)",
+          "Done",
+          "Done",
+          "ALTER TABLE \"next_load_item\" DROP CONSTRAINT IF EXISTS \"nextloaditemnextscopeitem\""
+        ]
+      },
+      {
+        "status": "moqui.database.DatabaseJob is not available in the data grid",
+        "display": [
+          "Foreign keys around a load of 1 entities (restore foreign keys)",
+          "Done",
+          "Done",
+          "ALTER TABLE \"next_load_item\" ADD CONSTRAINT \"nextloaditemnextscopeitem\" FOREIGN KEY (item_id) REFERENCES next_scope_item(item_id) NOT VALID",
+          "Done",
+          "ALTER TABLE \"next_load_item\" VALIDATE CONSTRAINT \"nextloaditemnextscopeitem\""
+        ]
+      }
+    ]
+  },
+  "goodRow": [
+    [
+      "NEXT_WRAP",
+      "NEXT_ALLOWED",
+      1
+    ]
+  ],
+  "failed": {
+    "message": " Internal Server Error (500)\n\nError: Error loading xmlText: The value [not-an-integer] is not valid for type Long for field review.NextLoadItem.units : The value [not-an-integer] is not valid for type Long for field review.NextLoadItem.units\n\nGo Home Go Back See Detail"
+  },
+  "badRow": [],
+  "check": "",
+  "diff": "\nImport Data - Create Only\nImport Data - Create or Update\nPage 1 of 1 (1 - 3 of 3)\n\n\nEntity\nPrimary Key\n\t\nNot Found\nPk Complete\n\t\nField\n\t\nCheck/File Value\nDb Value\n\t\nLocation\n\n\nreview.NextLoadItem\n{\"loadId\":\"NEXT_WRAP\"}\n\t\nfalse\ntrue\n\t\nunits\n\t\n7\n1\n\t\nxmlText\n\n\nreview.NextLoadItem\n{\"loadId\":\"NEXT_WRAPM\"}\n\t\ntrue\ntrue\n\t\n\t\n\t\nxmlText\n\n\nreview.NextLoadItem\n{\"loadId\":null}\n\t\ntrue\nfalse\n\t\n\t\n\t\nxmlText\n\nBuilt on MR Moqui 0.1.0\n\nSite Map",
+  "selection": [
+    [
+      "dummyFks",
+      "true",
+      null
+    ],
+    [
+      "useTryInsert",
+      "true",
+      null
+    ],
+    [
+      "hideNoActionFiles",
+      "true",
+      null
+    ],
+    [
+      "wrapForeignKeys",
+      "true",
+      null
+    ]
+  ],
+  "held": [
+    [
+      [
+        "NEXT_WRAP",
+        "NEXT_ALLOWED",
+        1
+      ]
+    ],
+    []
+  ],
+  "unreadable": "×\nLoaded 0 records from [component://example/data/NoSuchNextReview.xml]\n",
+  "limited": {
+    "form": true,
+    "worker": false
+  },
+  "refusal": "User 100026 is not authorized for AT_XML_SCREEN_TRANS [component://tools/screen/Tools/Data/Load.xml/load] action all",
+  "deniedRow": []
+}

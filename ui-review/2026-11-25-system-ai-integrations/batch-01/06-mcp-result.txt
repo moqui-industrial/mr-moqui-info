@@ -1,0 +1,84 @@
+http://coordinator.localhost:18765/qapps/system/Llm/Remote/McpServerDetail?mcpServerId=review-mcp&listNow=Y
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "System":
+      - text: System
+      - generic: arrow_drop_down
+    - button "LLM and Agents":
+      - text: LLM and Agents
+      - generic: arrow_drop_down
+    - generic: /
+    - button "Remote":
+      - text: Remote
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: MCP Server
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+
+MCP Server review-mcp
+List Tools Now
+expand_less
+Mcp Server ID
+Name
+Description
+URL
+Per User Token
+arrow_drop_down
+Allowed Agents
+Allow Private Network
+Y
+cancel
+arrow_drop_down
+Timeout Seconds
+Disabled
+N
+cancel
+arrow_drop_down
+Credential
+Save
+Credential
+expand_less
+Kind
+bearer
+arrow_drop_down
+Username
+Header Name
+Secret
+Set
+Allowed Tools
+expand_less
+Tool
+	
+Class
+	
+Description
+	
+Disabled
+	
+Allow Tool
+Allow
+Tools the Server Lists
+expand_less
+Tool
+	
+Title
+	
+Description
+	
+Allowed
+	
+
+
+review_ack
+	
+Review acknowledgement
+	
+Returns a fixed review acknowledgement.
+	
+N
+	
+Allow

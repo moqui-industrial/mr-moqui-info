@@ -1,0 +1,97 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - button "Inbox":
+      - text: Inbox
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Compose
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "5"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - generic: New message
+  - button "Collapse New message" [expanded]:
+  - separator
+  - generic: From
+  - generic: Ziziwork Support <support@ziziwork.example>
+  - combobox "Ziziwork Support <support@ziziwork.example>"
+  - generic: arrow_drop_down
+  - generic: To
+  - generic: uireview.private@example.invalid
+  - button "Remove":
+    - generic: cancel
+  - combobox
+  - generic: arrow_drop_down
+  - button "Cc":
+    - generic: Cc
+  - button "Bcc":
+    - generic: Bcc
+  - generic: Subject
+  - textbox "Subject"
+  - generic: person
+  - generic: File on Person UIReview Private Person
+  - button "Remove":
+    - generic: cancel
+  - button "Expand \"Paragraph\"":
+    - generic: Paragraph
+    - generic: arrow_drop_down
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Strikethrough":
+  - separator
+  - button "Bulleted list":
+  - button "Numbered list":
+  - separator
+  - button "Link":
+  - button "Image":
+  - button "Table":
+    - generic: arrow_drop_down
+  - button "Code":
+  - button "Code block":
+  - button "Quote":
+  - separator
+  - button "Undo":
+  - button "Redo":
+  - separator
+  - button "Plain text":
+  - textbox:
+    - paragraph
+    - paragraph
+    - paragraph: "--"
+    - paragraph:
+      - text: Ziziwork Support · (555) 010-0199
+      - text: Monday to Friday, 8 to 6
+  - button "Send":
+    - generic: Send
+  - button "Expand \"Send\"":
+    - generic: arrow_drop_down
+  - button "Attach files":
+  - button "Attach from Files":
+  - button "Text blocks":
+  - button "Discard":
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

@@ -1,0 +1,111 @@
+VariantPermissionReceipt > revoked unique editor cannot process pending work and restoring the grant resumes the same operation safely  FAILED (8.78s)  products-followup-catalog/test/client/VariantPermissionReceipt.spec.js:15
+
+Failures:
+
+FAILED VariantPermissionReceipt > revoked unique editor cannot process pending work and restoring the grant resumes the same operation safely
+    [error in expect at products-followup-catalog/test/client/VariantPermissionReceipt.spec.js:15]
+    Error: waitFor: not true (the last value was false) within 6s at http://127.0.0.1:57820/qapps/Products/Products/VariantBuilder?productId=FOLLOWUP_CAT_VAR_20261110
+    page text: menu
+    Products
+    arrow_drop_down
+    Products
+    arrow_drop_down
+    /
+    Build variants
+    search
+    Search
+    ⌘K
+    add
+    today
+    chat
+    notifications
+    mail
+    forum
+    phone_missed
+    FE
+    Build variants
+    expand_less
+    
+    Preview the selectable features, choose complete combinations, then generate their SKUs. Existing combinations keep their product and overrides.
+    
+    Virtual product
+    Followup isolated variant source (FOLLOWUP_CAT_VAR_20261110)
+    cancel
+    arrow_drop_down
+    Variant type
+    Asset (Good)
+    arrow_drop_down
+    Copy categories
+    Copy fields
+    Description
+    Product class
+    Stock unit
+    Allow sales
+    Allow purchases
+    Require inventory
+    Charge shipping
+    Taxable
+    Returnable
+    Refresh preview
+    Combination list / terminal setup
+    
+    [object Object]
+    
+    Choose combinations · 4
+    expand_less
+    Columns
+    Color
+    arrow_drop_down
+    Rows
+    Size
+    arrow_drop_down
+    Show list
+    Select allowed on page
+    Clear selection
+    
+    4 selected · 4 existing on page · interactive limit 1000. Full feature keys identify combinations in both views.
+    
+    Size / Color	Ocean blue	Brick red
+    Large	
+    FOLLOWUP_CAT_VAR_20261110_BL_L
+    Existing: FOLLOWUP_CAT_VAR_20261110_BL_L
+    	
+    FOLLOWUP_CAT_VAR_20261110_RD_L
+    Existing: FOLLOWUP_CAT_VAR_20261110_RD_L
+    
+    Small	
+    FOLLOWUP_CAT_VAR_20261110_BL_S
+    Existing: FOLLOWUP_CAT_VAR_20261110_BL_S
+    	
+    FOLLOWUP_CAT_VAR_20261110_RD_S
+    Existing: FOLLOWUP_CAT_VAR_20261110_RD_S
+    Previous
+    Page 1 of 1
+    Next
+    Generate selected
+    Queue selected
+    Results and durable operations
+    expand_less
+    
+    0 created · 0 existing · 0 failed · Operation variants-mwa8i5qt-yok3xcv1
+    
+    Operation key
+    Load operation
+    Process next batch
+    Ret
+      at call (native)
+      at host (moqui-test-client.js:7:65)
+      at _host (moqui-test-client.js:306:29)
+      at waitFor (moqui-test-client.js:339:13)
+      at expect$pa (products-followup-catalog/test/client/VariantPermissionReceipt.spec.js:15:25)
+      at run (moqui-test-prelude.js:197:41)
+      at <anonymous> (moqui-test-prelude.js:207:12)
+      at <eval> (moqui-test-prelude.js:1:20)
+      attachment: /tmp/products-followup-catalog/variant-permission-clean/failed-revoked-unique-editor-cannot-process-pending-work-and-restoring-the-grant-resume-1.png
+      attachment: /tmp/products-followup-catalog/variant-permission-clean/failed-revoked-unique-editor-cannot-process-pending-work-and-restoring-the-grant-resume-1.txt
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 8.94s
+Feature time by component (serial):
+  products-followup-catalog: 8.8s (no test/budget)
+Output: /tmp/products-followup-catalog/variant-permission-clean
+1 test failure(s)

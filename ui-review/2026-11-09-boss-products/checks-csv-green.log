@@ -1,0 +1,35 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 03:50:42.079  WARN   [main] host::test_cmd::fixture  Restoring the test database from <tmp>/products-ui-review-5shvyfpx/save/test-949f89b65c868811/moqui.dump
+2026-11-10 03:50:50.332  WARN   [main] host::test_cmd::fixture  Restored in 8.3s
+ProductsChecks > catalog checks at "CatalogChecks" render in "qvt" with guarded readiness evidence  PASSED (1.97s)
+ProductsChecks > catalog checks at "CatalogChecks" render in "html" with guarded readiness evidence  PASSED (0.59s)
+ProductsChecks > catalog checks at "CatalogChecks" render in "tui" with guarded readiness evidence  PASSED (0.21s)
+2026-11-10 03:50:54.583  ERROR  [main] core::script::host::logger  Catalog product BOSS_PRD_OTHER: Error: Catalog product is not available
+2026-11-10 03:50:54.651  ERROR  [main] core::service::call  Service mantle.product.CatalogCheckServices.validate#Catalog failed: Error: A selected check is unknown or needs additional read authority
+                                                          |     at validate (component://mr-mantle/service/mantle/product/CatalogChecks.js:63:24)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogCheckServices.xml#actions-24-9.generated.js:3:115)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CatalogCheckServices.xml#actions-24-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogChecks.js').validate(context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.CatalogCheckServices.validate#Catalog service=mantle.product.CatalogCheckServices.validate#Catalog
+2026-11-10 03:50:54.651  ERROR  [main] core::context::message  Error: A selected check is unknown or needs additional read authority
+ProductsChecks > Home incomplete counts and report retries use the same native checks without exposing prices to readers  PASSED (0.32s)
+ProductsChecks > severity-filtered check contexts count only their displayed issues and incomplete products  PASSED (0.39s)
+ProductsChecks > check CSV retains error and warning severities without an empty retry action column  PASSED (0.31s)
+2026-11-10 03:50:55.614  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.transition#ProductStatus failed: Error: Cannot activate product: PidtSku: Identifier is already assigned to a product
+                                                          |     at transition (component://mr-boss/service/ironstone/products/Catalog.js:103:49)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:835:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:851:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-220-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-220-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('transition', context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.transition#ProductStatus service=ironstone.products.CatalogServices.transition#ProductStatus
+2026-11-10 03:50:55.614  ERROR  [main] core::context::message  Error: Cannot activate product: PidtSku: Identifier is already assigned to a product
+ProductsChecks > activation uses native readiness checks and refuses a duplicate identifier without changing status  PASSED (0.39s)
+
+7 features: 7 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 14.68s
+
+Feature time by component (serial):
+  mr-boss: 4.2s of 264s

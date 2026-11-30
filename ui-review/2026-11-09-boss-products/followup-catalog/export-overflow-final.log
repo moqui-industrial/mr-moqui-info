@@ -1,0 +1,11 @@
+2026-11-10 05:35:01.055  WARN   [main] host::test_client  Actual authored CSV/XLSX export request201matches, stalepage1/size1/pageNoLimittrue→500 namednarrow-filterguidance, no partialCSVsuccess
+2026-11-10 05:35:44.577  WARN   [main] host::test_client  Removed all 201 temporary overflowdrafts; prefixcount0
+ExportOverflowReceipt > actual catalog export returns named narrow-filter guidance for201 matches and removes its temporary fixtures  PASSED (51.90s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 51.95s
+FAILED: regression specs over 15 seconds (move each to acceptance/ or delete it):
+  products-followup-catalog/test/client/ExportOverflowReceipt.spec.js (51.92s)
+Feature time by component (serial):
+  products-followup-catalog: 51.9s (no test/budget)
+Output: /tmp/products-followup-catalog/export-overflow-final
+1 test failure(s)

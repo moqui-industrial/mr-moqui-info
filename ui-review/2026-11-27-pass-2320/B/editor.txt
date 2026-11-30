@@ -1,0 +1,116 @@
+DevAide > tabs open once, and a close moves to the neighbour  PASSED (0.00s)
+DevAide > changes group as the Changes tab shows them  PASSED (0.00s)
+DevAide > the files of a reload report in a root  PASSED (0.00s)
+DevAide > the root element of an XML text  PASSED (0.00s)
+DevAide > error text from a transition's answer  PASSED (0.00s)
+DevAide > go to definition takes the attribute value under the cursor  PASSED (0.00s)
+DevAide > a review counts the hunks of a proposal and those kept  PASSED (0.00s)
+DevAide > the views of a file follow its root element  PASSED (0.00s)
+DevAide > Save all writes entities, services, rules, screens, then the rest  PASSED (0.00s)
+DevAide > the restart banner follows a rebuild and offers Rebuild only where it can run  PASSED (0.00s)
+DevAide > a selection follows to its element in the outline an edit answers  PASSED (0.00s)
+DevAide > an outline is walked and read by path  PASSED (0.00s)
+DevAide > a shared server's editors of a file, and a notification's payload  PASSED (0.00s)
+DevAide > a view offered by a file's extension, as a .qvue's Design  PASSED (0.00s)
+DevAide > a doc's link to another doc is its path after the Docs screen's  PASSED (0.00s)
+DevAide > the artifact doc component is registered with the workspace  PASSED (0.00s)
+DevAide > Go to dialogs keep empty or loading searches open and open a selected result  PASSED (0.00s)
+DevAide > artifact search ignores stale answers and keeps failures available for retry  PASSED (0.00s)
+DevAide > the Libraries panel reviews the chosen release and refreshes the owning component after apply  PASSED (0.00s)
+DevAide > an earlier version's drafts in localStorage move to IndexedDB once, and Assist's hand-off stays  PASSED (0.00s)
+DevAide > pagehide's copy in localStorage is taken in only over an older draft  PASSED (0.00s)
+DevAide > with no IndexedDB the drafts stay in localStorage, and a move that fails leaves them there  PASSED (0.00s)
+    console.warning: Dev AIDE: the drafts in localStorage were not moved Error: quota
+        at Object.transaction (https://moqui.test/files/component/dev-aide/test/client/pages/DevAide.page.js:316:73)
+        at https://moqui.test/files/component/dev-aide/screen/devstatic/DevAide.js:446:27
+        at new Promise (<anonymous>)
+        at each (https://moqui.test/files/component/dev-aide/screen/devstatic/DevAide.js:445:42)
+        at migrate (https://moqui.test/files/component/dev-aide/screen/devstatic/DevAide.js:464:20)
+        at https://moqui.test/files/component/dev-aide/screen/devstatic/DevAide.js:482:30
+        at async Object.fn (https://moqui.test/files/component/dev-aide/test/client/pages/DevAide.page.js:320:22)
+        at async g.__moquiRunPageTests (<anonymous>:66:64)
+DevAide > the Workspace closes the app drawer for its stay, and puts it back unless the user changed it  PASSED (0.00s)
+DevAide > a commit names an issue by its number, else its key; Amend drops only that trailer  PASSED (0.00s)
+DevAide > the editor settings: the code editor's rebound keys, and the Workspace's own commands as key map actions  PASSED (0.00s)
+DevAide > Replace sends the chosen matches with each file's hash, and refuses a file with unsaved changes in any open buffer  PASSED (0.00s)
+DevAide > a .qvue saves after its XML screen, and a companion's draft is not its file's tab's  PASSED (0.00s)
+DevAide > columns go by generation; a card sits at its row and is pushed past the card above it  PASSED (0.00s)
+DevAide > down, the generations stack by their tallest card and the cards go across  PASSED (0.00s)
+DevAide > a connector curves from the row to the near edge, either way  PASSED (0.00s)
+DevAide > a card's sections by kind, one row per artifact, filtered  PASSED (0.00s)
+DevAide > rows of one name in a section are told apart by their owner  PASSED (0.00s)
+DevAide > an artifact already on the path from the center is a cycle  PASSED (0.00s)
+DevAide > conflicts are read with their sides, the base when diff3 wrote it  PASSED (0.00s)
+DevAide > a side is taken into the result, one conflict at a time  PASSED (0.00s)
+DevAide > a remote's page on its host  PASSED (0.00s)
+DevAide > a hunk's label names its lines  PASSED (0.00s)
+DevAide > Run locally shows the combination it runs, and names a secret without setting it  PASSED (0.00s)
+DevAide > Run locally in the job's image shows its own script, and a run ends by its state  PASSED (0.00s)
+DevAide > Open on the server fills the server's page templates, each value as path parts  PASSED (0.00s)
+DevAide > each git component of the Workspace is in a slot made after DevAideGit.js loaded  PASSED (0.00s)
+DevAide > a tab's room key, which tabs join, and what a joining tab does with the room's text  PASSED (0.00s)
+DevAide > two tabs on one room: edits go both ways, unsaved edits go into a fresh room, and the other's caret has its name  PASSED (0.19s)
+DevAide > the Workspace's sessions end with the socket and start again when it opens; a refused file waits  PASSED (0.04s)
+DevAide > a session the server ends past its join starts again with a new document, so a room seeded again is not doubled  PASSED (0.08s)
+DevAide > a tab that read another version of the file than the room was seeded from is told  PASSED (0.04s)
+DevAide > a server script is a JavaScript file under script/, wrapped as the function body it runs as  PASSED (0.00s)
+DevAide > the worker checks a script's buffer against the declarations: a type error is a problem at its line  PASSED (0.18s)
+DevAide > each Dev AIDE component's template compiles, its expressions too  PASSED (0.05s)
+DevAideEntity > the view's builders make the operations of the vectors  PASSED (0.00s)
+DevAideEntity > an entity's element is its definition or its extension  PASSED (0.00s)
+DevAideEntity > Add field names a field from words and types it by its kind  PASSED (0.00s)
+DevAideEntity > an entity's seed tab shows its own records, or an empty table of its fields to add the first  PASSED (0.00s)
+DevAideEntity > a data file's records are tables by entity  PASSED (0.00s)
+DevAideEntity > the fields shown are the server's with the buffer's element over them  PASSED (0.00s)
+DevAideEntity > a view entity's members as the diagram's cards: each a generation past the member it joins from  PASSED (0.00s)
+DevAideScreen > a new screen preview retires its old frame without hiding buffer preparation errors  PASSED (0.00s)
+DevAideScreen > the extension points name the anchors, and the nearest anchor of one with no name  PASSED (0.00s)
+DevAideScreen > an upstream list gets a column through the site's form merge, placed by after  PASSED (0.00s)
+DevAideScreen > in place, a field goes after the selected one with its field-ref in the layout  PASSED (0.00s)
+DevAideScreen > a drag moves a block before the one that ends up after it, or last  PASSED (0.00s)
+DevAideScreen > a section or transition is copied into the site's screen-extend to replace it; actions run before or after  PASSED (0.00s)
+DevAideScreen > a filter, a section, a button and a row action as written  PASSED (0.00s)
+DevAideScreen > Use on this screen inserts one declaration into the active screen or extension outline  PASSED (0.00s)
+DevAideScreen > a new preview marks only the departing frame after its buffer is ready  PASSED (0.00s)
+DevAideScreen > the template's elements, with the lines and columns the server stamps  PASSED (0.00s)
+DevAideScreen > the shared vectors: the server's stamps and this scan agree  FAILED (0.00s)
+DevAideScreen > an element removed with its line, moved among its siblings, and its opening tag changed  PASSED (0.00s)
+DevAideScreen > a snippet inserted before, after or last inside, at the element's indent  PASSED (0.00s)
+DevAideScreen > a .qvue tab is Design, Text .qvue and Text .xml, its sibling XML a companion buffer of the tab  PASSED (0.00s)
+DevAideScreen > Design renders both buffers' unsaved text, and a saved or missing one from disk  PASSED (0.00s)
+DevAideService > each sentence's chips are attributes the XSD gives its element  PASSED (0.01s)
+DevAideService > a chip edit, a palette insert and a field-map are the vectors' operations  FAILED (0.00s)
+DevAideService > the names known before a block mark an unknown one in an expression  PASSED (0.00s)
+DevAideService > a parameter, a SECA rule and a Try's parameters as written  PASSED (0.00s)
+DevAideService > a nested parameter added in its parent, edited and removed by its path of names  PASSED (0.00s)
+DevAideService > an Add of a name there already, and an Edit of a holder of parameters to a type that holds none, are refused  PASSED (0.00s)
+DevAideService > the parameter rows: the buffer's, nested by path, then the definition's implied ones  PASSED (0.00s)
+DevAideService > a gitECA rule asks for the pushes its patterns take, and a change of the push log reads in a line  PASSED (0.00s)
+DevAideService > a Try's trace marks the composer's blocks run, not run or failed, with the counts and values on hover  PASSED (0.00s)
+DevAideService > a Try runs over the unsaved service and script buffers, and a rule's spec names its trigger  PASSED (0.00s)
+DevAideCard > a file approval's card body is the change set's  PASSED (0.00s)
+DevAideCard > the card reads a patch as artifacts, and its files with their counts and side  PASSED (0.03s)
+DevAideCard > the first vector's summary names each artifact it changes  PASSED (0.00s)
+DevAideCard > a new title is worded on the card, and the change set's arguments carry it  PASSED (0.01s)
+DevAideCard > once decided the card keeps its summary, with no titles to word and no Preview  PASSED (0.01s)
+
+Failures:
+
+FAILED DevAideScreen > the shared vectors: the server's stamps and this scan agree
+    [error in test]
+    Unexpected token 'o', "not found" is not valid JSON
+      SyntaxError: Unexpected token 'o', "not found" is not valid JSON
+      response: 404 https://moqui.test/files/crates/moqui-lib/testdata/qvue-element-vectors.json
+      response: 404 Not Found https://moqui.test/files/crates/moqui-lib/testdata/qvue-element-vectors.json
+
+FAILED DevAideService > a chip edit, a palette insert and a field-map are the vectors' operations
+    [error in test]
+    Unexpected token 'o', "not found" is not valid JSON
+      SyntaxError: Unexpected token 'o', "not found" is not valid JSON
+      response: 404 https://moqui.test/files/crates/moqui-lib/testdata/xml-edit-vectors.json
+      response: 404 Not Found https://moqui.test/files/crates/moqui-lib/testdata/xml-edit-vectors.json
+
+86 features: 84 passed, 2 failed, 0 ignored, 0 skipped; 5 specs in 6.63s
+Feature time by component (serial):
+  dev-aide: 0.7s of 2s
+2 test failure(s)

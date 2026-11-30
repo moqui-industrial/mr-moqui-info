@@ -1,0 +1,7 @@
+2026-11-10 05:11:56.107  WARN   [main] host::test_client  After sharedfix:4validchoices atlimit2→500 namedlimit; missingrevision→500 namedpreview; missingoperation→500 namedunavailable. No extra variantproducts created.
+VariantErrorAfter > actual over-limit and missing-revision errors return JSON while the original variant policy is restored  PASSED (3.75s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 3.89s
+Feature time by component (serial):
+  products-followup-catalog: 3.7s (no test/budget)
+Output: /tmp/products-followup-catalog/variant-errors-after

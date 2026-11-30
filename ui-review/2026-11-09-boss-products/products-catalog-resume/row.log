@@ -1,0 +1,7 @@
+2026-11-10 02:49:04.427  WARN   [main] host::test_client  Two row keys and persisted edits verified on BOSS_PRD_DRAFT: [{"type":"SKU","key":"PidtSku","value":"REVIEW-SKU-1794278935076"},{"type":"Other","key":"PidtOther","value":"REVIEW-OTHER-1794278935076"}]
+CatalogRowIdentity > two identifier row dialogs keep their own type and saved value after reload  PASSED (10.47s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 10.71s
+Feature time by component (serial):
+  products-catalog-resume: 10.5s (no test/budget)
+Output: /tmp/products-catalog-resume/row-evidence

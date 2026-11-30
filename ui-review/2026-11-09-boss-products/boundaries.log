@@ -1,0 +1,5 @@
+2026-11-10 03:10:55.789  INFO   [main] host::test_client  {"stockHolder":"PRD_UI_BOUNDARY_ASSET","productsMoveStatus":500,"movedTo":"REVIEW_FROM","warehouseStatus":200,"warehouseLocation":"REVIEW_TO","glStatus":500,"glRefusal":"{\n  \"errorCode\" : 500,\n  \"errors\" : \"Error: This action is not available in Products\"\n}","supplierHolder":"BOSS_PRD_SUPPLIER","supplierStatus":500,"supplierRefusal":"{\n  \"errorCode\" : 500,\n  \"errors\" : \"Error: Supplier approval actions require the Purchasing context\"\n}","purchasingStatus":200}
+ReviewProbe > probe excluded stock and inherited owning-app transitions  PASSED (0.45s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.54s
+Output: /tmp/products-review-native/out/boundaries

@@ -1,0 +1,35 @@
+focus link AppListAppCommons "Commons"
+overlay none
+path /apps/Commons/Notifications
+focus link widgets/container/link[0] "Mark all read"
+overlay none
+path /apps/Commons/Notifications
+focus list NotificationList "NotificationList"
+overlay none
+message Found "Joe Developer mentioned you"
+ │ ▌ [ ] Joe Developer mentioned you on Request BOSS_D… Mention    Commons Joe Developer 2 h ago            Nov 16 1:53 PM │
+ Found "Joe Developer mentioned you"
+path /apps/Commons/Notifications
+focus list NotificationList "NotificationList"
+overlay none
+message Nothing to open on this row.
+ │ ▌ [ ] Joe Developer mentioned you on Request BOSS_D… Mention    Commons Joe Developer 2 h ago            Nov 16 1:53 PM │
+path /apps/Commons/Notifications
+focus list NotificationList "NotificationList"
+overlay none
+message Nothing to open on this row.
+ │ ▌ [ ] Joe Developer mentioned you on Request BOSS_D… Mention    Commons Joe Developer 2 h ago            Nov 16 1:53 PM │
+path /apps/Commons/Settings/Preferences
+focus check Appearance.darkMode "Theme"
+overlay none
+ │ Working days . . . : [x] Mon  [x] Tue  [x] Wed  [x] Thu  [│ │   Files                          Commons          g f     │
+path /apps/Commons/Settings/Preferences
+focus check CalendarDefaults.workDays "Working days"
+overlay none
+message Found "Working days"
+ │ Working days . . . : [[[x] Mon]]  [[[x] Tue]]  [[[x] Wed]]  [[[x] Thu]]  [[[]]│ │   Files                          Commons          g f     │
+ Found "Working days"
+path /apps/Commons/Settings/Preferences
+focus check CalendarDefaults.workDays "Working days"
+overlay none
+ │ Working days . . . : [[[x] Mon]]  [[[x] Tue]]  [[[x] Wed]]  [[[x] Thu]]  [[[]]│ │   Files                          Commons          g f     │

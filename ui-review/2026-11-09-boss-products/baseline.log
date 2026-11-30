@@ -1,0 +1,7 @@
+2026-11-10 02:46:55.240  INFO   [main] host::test_client  {"assets":[{"assetId":"BOSS_COST_STOCK","productId":"BOSS_PRD_PACK","ownerPartyId":"ORG_ZIZI_SERVICES","facilityId":"BOSS_PRD_WH","quantityOnHandTotal":5,"acquireCost":10,"acquireCostUomId":"USD","_stamp":"2026-11-10T02:14:36.865Z"}],"priorEventCount":0,"preferences":[{"organizationPartyId":"ORG_ZIZI_SERVICES","baseCurrencyUomId":"USD","inventoryRevaluationEnabled":"Y","_stamp":"2026-11-10T02:14:47.178Z"}]}
+ReviewProbe > capture finance baseline  PASSED (0.02s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.08s
+Feature time by component (serial):
+  products-review-native: 0.0s (no test/budget)
+Output: /tmp/products-review-native/out/baseline

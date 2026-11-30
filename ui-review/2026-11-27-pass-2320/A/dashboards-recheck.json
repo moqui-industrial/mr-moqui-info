@@ -1,0 +1,219 @@
+{
+  "playlistAndBookmark": {
+    "ReviewAFirst": {
+      "errors": null,
+      "messages": null,
+      "http": null,
+      "screen": "/apps/dashboards/Definition?definitionId=ReviewAFirst&definitionType=dashboard"
+    },
+    "ReviewASecond": {
+      "errors": null,
+      "messages": null,
+      "http": null,
+      "screen": "/apps/dashboards/Definition?definitionId=ReviewASecond&definitionType=dashboard"
+    },
+    "share": [
+      {
+        "errors": null,
+        "messages": "Shared",
+        "http": null,
+        "screen": "/apps/dashboards/Dashboard?definitionId=ReviewAFirst"
+      },
+      {
+        "errors": null,
+        "messages": "Shared",
+        "http": null,
+        "screen": "/apps/dashboards/Dashboard?definitionId=ReviewASecond"
+      }
+    ],
+    "created": {
+      "errors": null,
+      "messages": null,
+      "http": null,
+      "screen": "/apps/dashboards/Playlist?definitionId=ReviewAList"
+    },
+    "listShare": {
+      "errors": null,
+      "messages": "Shared",
+      "http": null,
+      "screen": "/apps/dashboards/Playlists"
+    },
+    "before": {
+      "visible": [
+        "Playlist",
+        "All playlists",
+        "Review A display",
+        "Previous",
+        "Next",
+        "Review A first",
+        "Review A first",
+        "Review A first",
+        "Review A second"
+      ],
+      "buttons": [
+        [
+          "Previous",
+          "Previous dashboard"
+        ],
+        [
+          "Pause",
+          null
+        ],
+        [
+          "Next",
+          "Next dashboard"
+        ]
+      ],
+      "frames": [
+        {
+          "keys": [
+            "dashboard",
+            "frames"
+          ],
+          "title": "Review A first",
+          "summary": "{\"dashboard\":{\"annotations\":[{\"created_by\":\"EX_JOHN_DOE\",\"id\":\"load-run-20261127-064317-11027-1795761797672\",\"scope\":\"service\",\"service.name\":\"moqui\",\"source\":\"user\",\"tags\":[\"load-run\",\"20261127-064317-11027\"],\"text\":\"Load run walk B 1795761787324: completed\",\"time\":\"2026-11-27T06:43:17.672538Z\"},{\"created_by\":\"EX_JOHN_DOE\",\"id\":\"load-run-20261127-064317-11027-1795761797543\",\"scope\":\"service\",\"service.name\":\"moqui\",\"source\":\"user\",\"tags\":[\"load-run\",\"20261127-064317-11027\"],\"text\":\"Load run walk B 1795761787324: started\",\"time\":\"2026-11-27T06:43:17.543993Z\"},{\"created_by\":\"EX_JOHN_DOE\",\"id\":\"load-run-20261127-064"
+        },
+        {
+          "keys": [
+            "dashboard",
+            "frames"
+          ],
+          "title": "Review A second",
+          "summary": "{\"dashboard\":{\"annotations\":[{\"created_by\":\"EX_JOHN_DOE\",\"id\":\"load-run-20261127-064317-11027-1795761797672\",\"scope\":\"service\",\"service.name\":\"moqui\",\"source\":\"user\",\"tags\":[\"load-run\",\"20261127-064317-11027\"],\"text\":\"Load run walk B 1795761787324: completed\",\"time\":\"2026-11-27T06:43:17.672538Z\"},{\"created_by\":\"EX_JOHN_DOE\",\"id\":\"load-run-20261127-064317-11027-1795761797543\",\"scope\":\"service\",\"service.name\":\"moqui\",\"source\":\"user\",\"tags\":[\"load-run\",\"20261127-064317-11027\"],\"text\":\"Load run walk B 1795761787324: started\",\"time\":\"2026-11-27T06:43:17.543993Z\"},{\"created_by\":\"EX_JOHN_DOE\",\"id\":\"load-run-20261127-064"
+        }
+      ]
+    },
+    "bookmarkBefore": [
+      "Review A second"
+    ],
+    "revoked": {
+      "errors": null,
+      "messages": "Made private",
+      "http": null,
+      "screen": "/apps/dashboards/Dashboard?definitionId=ReviewASecond"
+    },
+    "after": {
+      "visible": [
+        "Playlist",
+        "All playlists",
+        "Review A display",
+        "Previous",
+        "Next",
+        "Review A first",
+        "Review A first",
+        "Review A first"
+      ],
+      "buttons": [
+        [
+          "Previous",
+          "Previous dashboard"
+        ],
+        [
+          "Pause",
+          null
+        ],
+        [
+          "Next",
+          "Next dashboard"
+        ]
+      ],
+      "frames": [
+        {
+          "keys": [
+            "dashboard",
+            "frames"
+          ],
+          "title": "Review A first",
+          "summary": "{\"dashboard\":{\"annotations\":[{\"created_by\":\"EX_JOHN_DOE\",\"id\":\"load-run-20261127-064317-11027-1795761797672\",\"scope\":\"service\",\"service.name\":\"moqui\",\"source\":\"user\",\"tags\":[\"load-run\",\"20261127-064317-11027\"],\"text\":\"Load run walk B 1795761787324: completed\",\"time\":\"2026-11-27T06:43:17.672538Z\"},{\"created_by\":\"EX_JOHN_DOE\",\"id\":\"load-run-20261127-064317-11027-1795761797543\",\"scope\":\"service\",\"service.name\":\"moqui\",\"source\":\"user\",\"tags\":[\"load-run\",\"20261127-064317-11027\"],\"text\":\"Load run walk B 1795761787324: started\",\"time\":\"2026-11-27T06:43:17.543993Z\"},{\"created_by\":\"EX_JOHN_DOE\",\"id\":\"load-run-20261127-064"
+        },
+        {
+          "keys": [
+            "errorCode",
+            "errors"
+          ],
+          "summary": "{\"errorCode\":500,\"errors\":\"Error: Viewer may not read definition ReviewASecond\"}"
+        }
+      ]
+    },
+    "bookmarkAfter": [
+      "Dashboard not available"
+    ],
+    "owner": [
+      "Review A second"
+    ],
+    "remove": [
+      {
+        "errors": null,
+        "messages": null,
+        "http": null,
+        "screen": "/apps/dashboards/Home"
+      },
+      {
+        "errors": null,
+        "messages": null,
+        "http": null,
+        "screen": "/apps/dashboards/Home"
+      },
+      {
+        "errors": null,
+        "messages": null,
+        "http": null,
+        "screen": "/apps/dashboards/Home"
+      }
+    ]
+  },
+  "savedSearch": {
+    "created": {
+      "errors": null,
+      "messages": null,
+      "http": null,
+      "screen": "/apps/dashboards/Explore?datasetId=otel_logs&from=now-1h&queryString=service.name%3A%22reviewA%22&savedSearchId=ReviewASearch&thru=now"
+    },
+    "owner": [
+      "search",
+      "Search",
+      "Saved search",
+      "Review A search",
+      "Open saved search",
+      "service.name:\"reviewA\"",
+      "Pinned filters and query history are stored in this browser for this user and dataset. Search applies the filters.",
+      "Search",
+      "Save search / add to dashboard"
+    ],
+    "reader": [
+      "search",
+      "Search",
+      "Saved search",
+      "ReviewASearch",
+      "Open saved search",
+      "Pinned filters and query history are stored in this browser for this user and dataset. Search applies the filters.",
+      "Search",
+      "Save search / add to dashboard",
+      "Queries run with your dataset permissions and row filters. Search syntax: field:value, AND, OR, NOT, quoted text, term~ for native typo matching, and clause^2 for relevance boosts. Fuzzy matches can differ between PostgreSQL and OpenSearch. Use attributes.key:value, attributes.key:*, and keyword wildcards for custom attributes. Numbered fuzziness and phrase slop are unsupported."
+    ],
+    "badField": [
+      "Query and filters",
+      "Query",
+      "Choose a query",
+      "review_missing_field_x:\"match\"",
+      "Clear query history",
+      "Pinned filters and query history are stored in this browser for this user and dataset. Search applies the filters."
+    ],
+    "recovered": [
+      "otel_logs",
+      "Query and filters",
+      "Query",
+      "Choose a query",
+      "Clear query history",
+      "Pinned filters and query history are stored in this browser for this user and dataset. Search applies the filters.",
+      "Documents over time: The first or last time bucket covers only part of its interval",
+      "Documents over time"
+    ],
+    "cleanup": {
+      "errors": null,
+      "messages": null,
+      "http": null,
+      "screen": "/apps/dashboards/Home"
+    }
+  }
+}

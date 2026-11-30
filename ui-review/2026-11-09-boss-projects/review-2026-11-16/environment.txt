@@ -1,0 +1,13 @@
+November 16, 2026, America/Chicago. Review bootstrap at about 14:35 CST.
+Framework: 6517a8b2f6ed744f2104b9e78ff19d0f1634d73f
+Binary checkout: 6517a8b2f6ed744f2104b9e78ff19d0f1634d73f
+BOSS: 3eb52ce41a0d39c82110727f8b110b31784e51c9
+Mantle: f758c82fff99b46ba165b348d935a4af4f839f34
+Maximal release: <moquiwork>/mr-moqui/target/release/moqui
+SHA-256: f37fab7e583709f3b133f71b04241f73fcb137c6cc29158c107768163e2c10f1
+Current sibling release matches framework checkout; BOSS and Mantle symlinked to the working checkout's sources.
+Bootstrap: /tmp/boss-projects-rereview-x6keclmt/live. Fresh runner scratch: /tmp/mt-15361-34b83f10. HTTP 127.0.0.1:57951, terminal SSH 56045.
+Base framework, webroot, tools and basic-comms; mr-mantle and mr-boss. No mr-pass. Independent checks runtime.
+Loopback only for HTTP and Git actions. Postgres, Chrome for PDF and local Git available. Local mail capture confirmed on boot. Scheduled jobs use disposable data.
+Browser profiles separated by reviewer and identity. John (composed admin/manager), Joe and Bob (team), Sheldon (ACME client), Gob (BLUTH client), and anonymous intake.
+Only disposable test/playback records, files, repositories and preference changes. No real mail or financial delivery.

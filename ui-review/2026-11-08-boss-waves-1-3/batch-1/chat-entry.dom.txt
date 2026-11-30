@@ -1,0 +1,229 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Tasks":
+      - text: Tasks
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Work item
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+      - status: "4"
+    - button "Notifications":
+      - status: "8"
+    - separator
+    - button "Mail":
+      - status: "5"
+    - button "Messages":
+      - status: "3"
+    - button "Missed calls":
+    - button "John Doe":
+      - generic "John Doe":
+        - generic: JD
+        - generic "online"
+    - button "Assist":
+- main:
+  - link "Tasks":
+    - /url: /qapps/Commons/Tasks/List
+    - generic: arrow_back
+    - text: Tasks
+  - heading "UI review linked call" [level=5]
+  - generic: Task 100013 · Phone Call
+  - generic: In Planning
+  - generic: chevron_right
+  - generic: In Progress
+  - generic: chevron_right
+  - generic: Complete
+  - button "Begin":
+    - generic: Begin
+  - button "Complete":
+    - generic: Complete
+  - button "Cancel":
+    - generic: Cancel
+  - generic: Due
+  - generic: Nov 9 2:00 PM
+  - generic: Priority
+  - generic: "5"
+  - generic: Assignees
+  - generic "John Doe":
+    - generic: JD
+    - generic "online"
+  - text: John Doe
+  - button "Reassign":
+    - generic: Reassign
+  - button "Set due":
+    - generic: Set due
+  - button "Add to Today":
+    - generic: today
+    - text: Add to Today
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Sub-tasks":
+      - generic: Sub-tasks
+    - tab "Time":
+      - generic: Time
+    - tab "Files":
+      - generic: Files
+  - separator
+  - generic: Details
+  - button "Edit":
+    - generic: Edit
+  - button "Collapse Details" [expanded]:
+  - separator
+  - paragraph: No description
+  - generic: Status
+  - textbox "Status": In Planning
+  - generic: Purpose
+  - textbox "Purpose": Phone Call
+  - generic: Linked records
+  - button "Collapse Linked records" [expanded]:
+  - separator
+  - generic: support
+  - link "UI review contact-linked request":
+    - /url: /qapps/Commons/Requests/RequestDetail?requestId=100011
+  - generic: Request · 100011
+  - generic: Type Support
+  - generic: Priority 5
+  - generic: Submitted
+  - generic: People
+  - button "Collapse People" [expanded]:
+  - separator
+  - generic: John Doe (you)
+  - generic: Owner
+  - generic: John Doe (you)
+  - generic: Assignee
+  - generic: Assigned
+  - generic: Chatter
+  - generic: Task 100013
+  - button "Discuss in the record chat room":
+    - generic: Discuss
+  - button "Collapse Chatter" [expanded]:
+  - separator
+  - tablist:
+    - tab "Send message":
+      - generic: send
+      - generic: Send message
+    - tab "Log note" [selected]:
+      - generic: edit_note
+      - generic: Log note
+    - tab "Schedule activity":
+      - generic: event_available
+      - generic: Schedule activity
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Link":
+  - button "Bulleted list":
+  - button "Code":
+  - textbox:
+    - paragraph: "Log an internal note… @ to mention, # for a record"
+  - button "Log":
+    - generic: Log
+  - generic: Only people who can see this record
+  - generic: group
+  - generic: No followers
+  - button "Follow":
+    - generic: Follow
+  - button "Followers":
+  - generic: attach_file
+  - generic: Files 0
+  - button "Add":
+    - generic: Add
+  - separator
+  - button "All":
+    - generic: All
+  - button "Messages":
+    - generic: Messages
+  - button "Notes":
+    - generic: Notes
+  - button "Activities":
+    - generic: Activities
+  - button "Changes":
+    - generic: Changes
+  - button "Files":
+    - generic: Files
+  - generic: Search the timeline
+  - textbox "Search the timeline"
+  - generic: search
+  - list:
+    - generic: Just now
+    - generic: history
+    - heading "John Doe John Doe · Change" [level=6]:
+      - generic "John Doe":
+        - generic: JD
+      - generic: John Doe · Change
+    - generic: Status
+    - generic: Set to In Planning
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- dialog:
+  - generic: Chat message
+  - button "Close dialog":
+  - separator
+  - generic: Chat · 4 unread
+  - button "New message":
+  - button "Mark all read":
+  - button "Open in Comms":
+    - generic: Open in Comms
+  - generic: "To: one person or several"
+  - 'combobox "To: one person or several"'
+  - generic: arrow_drop_down
+  - button "Start" [disabled]:
+    - generic: Start
+  - button "Cancel":
+    - generic: Cancel
+  - separator
+  - list:
+    - 'button "Team 11:28 AM Bob: @John Doe lunch on Friday?"':
+      - generic: lock
+      - generic: Team
+      - generic: 11:28 AM
+      - generic: "Bob: @John Doe lunch on Friday?"
+      - status: "@1"
+    - button "Joe Developer Joe Developer 2:34 PM Bob cannot make it on Friday.":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "offline"
+      - generic: Joe Developer
+      - generic: 2:34 PM
+      - generic: Bob cannot make it on Friday.
+      - status: "2"
+    - 'button "Bob Developer Bob Developer 1:04 PM You: Not yet, I am setting it up: Set up the shared team calendar"':
+      - generic "Bob Developer":
+        - generic: BD
+        - generic "offline"
+      - generic: Bob Developer
+      - generic: 1:04 PM
+      - generic: "You: Not yet, I am setting it up: Set up the shared team calendar"
+    - 'button "General Sat Joe: The coffee machine on the second floor works again ☕"':
+      - generic: tag
+      - generic: General
+      - generic: Sat
+      - generic: "Joe: The coffee machine on the second floor works again ☕"
+    - 'button "Set up the shared team calendar Sat Bob: I can test the room bookings tomorrow."':
+      - generic: support
+      - generic: Set up the shared team calendar
+      - generic: Sat
+      - generic: "Bob: I can test the room bookings tomorrow."
+    - 'button "Leadership Sat You: Thanks, I will go through it this week."':
+      - generic: lock
+      - generic: Leadership
+      - generic: Sat
+      - generic: "You: Thanks, I will go through it this week."

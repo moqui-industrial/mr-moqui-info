@@ -1,0 +1,161 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Files
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons
+      - generic: hub
+      - generic: Commons
+    - link "Home":
+      - /url: /qapps/Commons/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Contacts":
+      - /url: /qapps/Commons/Contacts/List
+      - generic: contacts
+      - generic: Contacts
+    - link "Calendar":
+      - /url: /qapps/Commons/Calendar
+      - generic: calendar_month
+      - generic: Calendar
+    - link "Tasks":
+      - /url: /qapps/Commons/Tasks/List
+      - generic: task_alt
+      - generic: Tasks
+    - link "Requests":
+      - /url: /qapps/Commons/Requests/List
+      - generic: support
+      - generic: Requests
+    - link "Files":
+      - /url: /qapps/Commons/Files?drive=100052
+      - generic: folder
+      - generic: Files
+    - link "Knowledge":
+      - /url: /qapps/Commons/Knowledge
+      - generic: menu_book
+      - generic: Knowledge
+    - link "Notes":
+      - /url: /qapps/Commons/Notes
+      - generic: sticky_note_2
+      - generic: Notes
+    - link "Notifications":
+      - /url: /qapps/Commons/Notifications
+      - generic: notifications
+      - generic: Notifications
+    - link "Settings":
+      - /url: /qapps/Commons/Settings/Index
+      - generic: settings
+      - generic: Settings
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - generic: Search files
+  - textbox "Search files"
+  - button "Search":
+  - button "Everywhere":
+    - generic: Everywhere
+  - button "Sort":
+    - generic: Name
+  - button "List" [pressed]:
+  - button "Grid":
+  - button "Details":
+  - separator
+  - button "New":
+    - generic: New
+  - list:
+    - button "My files":
+      - generic: home_storage
+      - generic: My files
+    - generic: Drives
+    - button "Team":
+      - generic: folder_shared
+      - generic: Team
+    - button "W4 scratch Git":
+      - generic: history
+      - generic: W4 scratch Git
+    - button "Website":
+      - generic: history
+      - generic: Website
+    - button "Manage drives":
+      - generic: settings
+      - generic: Manage drives
+    - button "Records":
+      - generic: inventory_2
+      - generic: Records
+    - separator
+    - button "Shared with me":
+      - generic: folder_shared
+      - generic: Shared with me
+      - status: "1"
+    - button "Shared by me":
+      - generic: share
+      - generic: Shared by me
+    - button "Recent":
+      - generic: schedule
+      - generic: Recent
+    - button "Favorites":
+      - generic: star
+      - generic: Favorites
+    - separator
+    - button "Trash":
+      - generic: delete
+      - generic: Trash
+  - separator
+  - generic: Storage · W4 scratch Git
+  - progressbar
+  - generic: 0 B of 1.0 MB used
+  - separator
+  - button "W4 scratch Git" [disabled]:
+    - generic: W4 scratch Git
+  - button "Upload":
+    - generic: Upload
+  - button "New folder":
+    - generic: New folder
+  - generic: folder_open
+  - generic: This folder is empty
+  - generic: Drop files here, or use Upload
+  - button "Upload files":
+    - generic: Upload files
+  - button "New folder":
+    - generic: New folder
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- alert:
+  - generic: "Upload refused: it would pass the quota of drive W4 scratch Git (1048576 bytes; 0 used, 2097183 more)"
+  - button "X":
+    - generic: X

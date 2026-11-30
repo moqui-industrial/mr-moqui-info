@@ -1,0 +1,20 @@
+feature("a scoped dependency explains an invalid choice and accepts the corrected feature set", {
+    expect(){
+        const page=browser.newPage({user:"catalog.edit",viewport:{width:1280,height:900},timeout:6})
+        page.allowProblems(/userPhoto\?userId=/)
+        page.goto("/qapps/Products/Features/FeatureInteractions?productId=REVIEW_VIRT_3AXIS")
+        const form=page.locator("#InteractionPreview")
+        form.getByLabel("Selected features",{exact:true}).click()
+        for(const name of ["Ocean blue","Review fabric B","Small"])page.getByRole("option",{name,exact:true}).click()
+        page.keyboard.press("Escape")
+        form.getByRole("button",{name:"Preview",exact:true}).click()
+        page.waitFor(()=>document.body.innerText.includes("Selection has conflicts"))
+        form.getByLabel("Selected features",{exact:true}).click()
+        page.getByRole("option",{name:"Review fabric B",exact:true}).click()
+        page.getByRole("option",{name:"Review fabric A",exact:true}).click()
+        page.keyboard.press("Escape")
+        form.getByRole("button",{name:"Preview",exact:true}).click()
+        page.waitFor(()=>document.body.innerText.includes("Selection is valid"))
+        log.warn("Dependency preview refused blue+fabricB and accepted blue+fabricA on REVIEW_VIRT_3AXIS")
+    }
+})

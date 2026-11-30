@@ -1,0 +1,47 @@
+{
+  "start1": {
+    "status": 200,
+    "id": "100002",
+    "url": "http://127.0.0.1:20150/apps/system/Llm/Evals/ExperimentDetail",
+    "error": "",
+    "title": "Evals - Experiment"
+  },
+  "end1": [
+    "Browser compare 1 · c-job-agent · dataset C_JOB_DATA v1 · Completed · 1/1 done · cost 0.0000",
+    "By scorer",
+    "Scorer",
+    "Scores",
+    "Scores",
+    "Scored",
+    "Local review fixture response.",
+    "Local review fixture response.",
+    "Scorer",
+    "Score (0 to 1)",
+    "Save score"
+  ],
+  "start2": {
+    "status": 200,
+    "id": "100003",
+    "url": "http://127.0.0.1:20150/apps/system/Llm/Evals/ExperimentDetail",
+    "error": "",
+    "title": "Evals - Experiment"
+  },
+  "end2": [
+    "Browser compare 2 · c-job-agent · dataset C_JOB_DATA v1 · Completed · 1/1 done · cost 0.0000",
+    "By scorer",
+    "Scorer",
+    "Scores",
+    "Scores",
+    "Scored",
+    "Local review fixture response.",
+    "Local review fixture response.",
+    "Scorer",
+    "Score (0 to 1)",
+    "Save score"
+  ],
+  "compare": [
+    "Browser compare 2 (c-job-agent)",
+    "Browser compare 1: mean –, passed – → Browser compare 2: mean –, passed – · 0 worse, 0 better",
+    "Item"
+  ]
+}

@@ -1,0 +1,236 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - button "Settings":
+      - text: Settings
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Out of office
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons/Home
+      - generic: hub
+      - generic: Commons
+    - link "Comms":
+      - /url: /qapps/Comms
+      - generic: forum
+      - generic: Comms
+    - link "Home":
+      - /url: /qapps/Comms/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Inbox":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: mail
+      - generic: Inbox
+    - link "Chat":
+      - /url: /qapps/Comms/Chat
+      - generic: chat
+      - generic: Chat
+    - link "Calls":
+      - /url: /qapps/Comms/Calls/History
+      - generic: call
+      - generic: Calls
+    - link "Consent":
+      - /url: /qapps/Comms/Consent/List
+      - generic: verified_user
+      - generic: Consent
+    - link "Moderation":
+      - /url: /qapps/Comms/Moderation/Queue
+      - generic: gavel
+      - generic: Moderation
+    - link "Settings":
+      - /url: /qapps/Comms/Settings
+      - generic: settings
+      - generic: Settings
+    - link "Mail accounts":
+      - /url: /qapps/Comms/Settings/MailAccounts/List
+      - generic: alternate_email
+      - generic: Mail accounts
+    - link "Identities and signatures":
+      - /url: /qapps/Comms/Settings/Identities
+      - generic: person
+      - generic: Identities and signatures
+    - link "Rules":
+      - /url: /qapps/Comms/Settings/Rules
+      - generic: rule
+      - generic: Rules
+    - link "Out of office":
+      - /url: /qapps/Comms/Settings/OutOfOffice?emailAccountId=100051
+      - generic: do_not_disturb_on
+      - generic: Out of office
+    - link "Text blocks":
+      - /url: /qapps/Comms/Settings/TextBlocks
+      - generic: text_snippet
+      - generic: Text blocks
+    - link "Chat":
+      - /url: /qapps/Comms/Settings/Chat
+      - generic: chat
+      - generic: Chat
+    - link "Calls":
+      - /url: /qapps/Comms/Settings/Calls
+      - generic: call
+      - generic: Calls
+    - link "Phone":
+      - /url: /qapps/Comms/Settings/Phone
+      - generic: voicemail
+      - generic: Phone
+    - link "Desk and soft phones":
+      - /url: /qapps/Comms/Settings/PhoneDevices
+      - generic: deskphone
+      - generic: Desk and soft phones
+    - link "Call handling":
+      - /url: /qapps/Comms/Settings/CallHandling
+      - generic: phone_forwarded
+      - generic: Call handling
+    - link "My devices":
+      - /url: /qapps/Comms/Settings/Devices
+      - generic: devices
+      - generic: My devices
+    - link "Chat apps":
+      - /url: /qapps/Comms/Settings/ChatApps
+      - generic: forum
+      - generic: Chat apps
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - heading "Out of office" [level=5]
+  - paragraph: An automatic reply to the people who write while you are away. Each sender gets it once every few days; mailing lists, newsletters, other automatic replies and spam get nothing.
+  - button "Wave 5 local review mail · off" [disabled]:
+    - generic: Wave 5 local review mail · off
+  - button "Wave 5 loopback remote · off" [disabled]:
+    - generic: Wave 5 loopback remote · off
+  - generic: Wave 5 local review mail
+  - button "Collapse Wave 5 local review mail" [expanded]:
+  - separator
+  - paragraph: Off.
+  - button "Save":
+    - generic: Save
+  - generic: Apply To All
+  - checkbox "The same reply on all my accounts":
+    - generic: The same reply on all my accounts
+  - generic: Reply content
+  - button "Collapse Reply content" [expanded]:
+  - separator
+  - generic: Subject
+  - textbox "Subject": Wave 5 scheduled reply
+  - generic: Message
+  - button "Expand \"Paragraph\"":
+    - generic: Paragraph
+    - generic: arrow_drop_down
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Strikethrough":
+  - separator
+  - button "Bulleted list":
+  - button "Numbered list":
+  - separator
+  - button "Link":
+  - button "Image":
+  - button "Table":
+    - generic: arrow_drop_down
+  - button "Code":
+  - button "Code block":
+  - button "Quote":
+  - separator
+  - button "Undo":
+  - button "Redo":
+  - separator
+  - button "Plain text":
+  - textbox "Message":
+    - paragraph: Fictional review automatic reply.
+  - generic: For people inside the organization
+  - button "Expand \"Paragraph\"":
+    - generic: Paragraph
+    - generic: arrow_drop_down
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Strikethrough":
+  - separator
+  - button "Bulleted list":
+  - button "Numbered list":
+  - separator
+  - button "Link":
+  - button "Image":
+  - button "Table":
+    - generic: arrow_drop_down
+  - button "Code":
+  - button "Code block":
+  - button "Quote":
+  - separator
+  - button "Undo":
+  - button "Redo":
+  - separator
+  - button "Plain text":
+  - textbox "For people inside the organization":
+    - paragraph: Fictional internal review reply.
+  - generic: When
+  - button "Collapse When" [expanded]:
+  - separator
+  - generic: Enabled
+  - checkbox "Send an automatic reply" [checked]:
+    - generic: Send an automatic reply
+  - button "Choose date for From":
+  - generic: From
+  - textbox "From": 2026-11-10 09:00
+  - button "Choose time for From":
+  - button "Choose date for Until":
+  - generic: Until
+  - textbox "Until": 2026-11-09 09:00
+  - button "Choose time for Until":
+  - generic: Audience and frequency
+  - button "Collapse Audience and frequency" [expanded]:
+  - separator
+  - generic: Reply to
+  - radiogroup:
+    - radio "Everyone who writes":
+      - generic: Everyone who writes
+    - radio "My contacts and people inside the organization":
+      - generic: My contacts and people inside the organization
+    - radio "Only people inside the organization" [checked]:
+      - generic: Only people inside the organization
+  - generic: Reply to each sender once every
+  - generic: 4 days
+  - combobox "Reply to each sender once every"
+  - generic: arrow_drop_down
+  - generic: Other domains inside the organization
+  - textbox "Other domains inside the organization"
+  - paragraph: Your contacts are the people your address book knows, when this system has one. People inside the organization are the system's users and addresses at the domains of your shared accounts and the other domains you list. Turning the reply on again sends it to everyone again.
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- alert:
+  - generic: The automatic reply ends before it starts
+  - button "X":
+    - generic: X

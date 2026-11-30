@@ -1,0 +1,6 @@
+2026-11-10 04:54:51.756  INFO   [main] host::test_client  {"revokedUsername":"review.import.1794286488991_r4x1p","operationKey":"import-6f71aaf2a60453277b9a290a40e27882","revokedState":"validated","noProduct":true,"notice":["warning\nError: This import kind needs its own edit authority\nX","check_circle\nSubmit successful\nX\n2"]}
+2026-11-10 04:54:52.740  INFO   [main] host::test_client  {"operationKey":"import-6f71aaf2a60453277b9a290a40e27882","productId":"UI_IMP_REVOKED_1794286488991_r4x1p","restoredGrant":true,"appliedCount":1}
+EngineeringFollowup > a live reviewed import refuses a revoked grant and applies once after restoration  PASSED (3.83s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 4.07s
+Output: /tmp/products-review-native/out/followup-import-revoked

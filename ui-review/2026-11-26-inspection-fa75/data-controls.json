@@ -1,0 +1,210 @@
+{
+  "SYS-12": {
+    "operationKey": "transfer-406cde1dcda042d0185d4e664cc54017",
+    "keys": [
+      "appliedCount",
+      "appliedDate",
+      "attemptedCount",
+      "batchOptions",
+      "canEdit",
+      "changedRows",
+      "clearFields",
+      "columns",
+      "completedDate",
+      "dateFormat",
+      "defaults",
+      "errorCount",
+      "failedCount",
+      "fileHash",
+      "filename",
+      "headers",
+      "importRows",
+      "inputFingerprint",
+      "kindDescription",
+      "kindId",
+      "lastError",
+      "mapping",
+      "mappingRevision",
+      "numberFormat",
+      "operationKey",
+      "organizationPartyId",
+      "pageIndex",
+      "pageSize",
+      "purged",
+      "rowCount",
+      "shownCount",
+      "skippedCount",
+      "stagedDate",
+      "state",
+      "targetId",
+      "updateMode",
+      "userId",
+      "userName",
+      "validCount",
+      "valueMappings"
+    ],
+    "before": [
+      "Partly applied",
+      "2 rows · 1 applied · 1 need attention",
+      "staged 2026-11-27 00:21 · applied 2026-11-27 00:21 (UTC)",
+      "applied",
+      "original: Inspection fa75; locale: eo; localized: Saluton",
+      "Original: Inspection fa75; Locale: eo; Translation: Saluton",
+      "Translation saved · eo: Inspection fa75",
+      "original: Inspection fa75 token ${name}; locale: eo; localized: Saluton"
+    ],
+    "retryStatus": 200,
+    "after": [
+      "Partly applied",
+      "2 rows · 1 applied · 1 need attention",
+      "staged 2026-11-27 00:21 · applied 2026-11-27 00:21 (UTC)",
+      "applied",
+      "original: Inspection fa75; locale: eo; localized: Saluton",
+      "Original: Inspection fa75; Locale: eo; Translation: Saluton",
+      "Translation saved · eo: Inspection fa75",
+      "original: Inspection fa75 token ${name}; locale: eo; localized: Saluton"
+    ],
+    "fields": [],
+    "row": [
+      [
+        "Inspection fa75",
+        "eo",
+        "Saluton"
+      ]
+    ]
+  },
+  "SYS-13": {
+    "before": [
+      "Export data",
+      "file_download Data export",
+      "Exports",
+      "Export data",
+      "Export data",
+      "list Exports",
+      "A registered format of its owner's, with the fields you may read, as a file in your browser. What is exported and by which fields is its owner's registration: nothing else can be named here.",
+      "1. What to export",
+      "Message translations",
+      "The translations of the messages people see, by original text and locale, as a file the import of translations reads",
+      "Translation",
+      "Translation",
+      "Review"
+    ],
+    "out": {
+      "status": 200,
+      "type": "text/csv;charset=UTF-8",
+      "file": "attachment; filename=\"messageTranslationsExport-20261127-0021.csv\"; filename*=utf-8''messageTranslationsExport-20261127-0021.csv",
+      "bytes": 72,
+      "header": "\"Original\",\"Locale\",\"Translation\"\r",
+      "fixture": [
+        "\"Inspection fa75\",\"eo\",\"Saluton\"\r"
+      ],
+      "sha256": "59f3e8ad5b20a6d245112c81231297e02c2917ddd626c32dedae65864cf48d2f"
+    },
+    "history": [
+      "file_download Data export",
+      "Message translations",
+      "Message translations · Framework",
+      "messageTranslationsExport-20261127-0021.csv",
+      "John Doe",
+      "file_download Message translations",
+      "The translations of the messages people see, by original text and locale, as a file the import of translations reads"
+    ]
+  },
+  "TOOL-14": {
+    "mapping": "100000",
+    "first": {
+      "committedBatches": 0,
+      "errorCount": 0,
+      "errorLocation": null,
+      "errors": [],
+      "extractCount": 0,
+      "failedBatches": 0,
+      "failedRanges": [],
+      "failure": "Not available",
+      "fieldErrorCount": 0,
+      "lastCommittedRow": 0,
+      "loadCount": 0,
+      "nextStartRow": 0,
+      "runId": "100000",
+      "skipCount": 0,
+      "statusId": "EtlrFailed"
+    },
+    "next": {
+      "committedBatches": 0,
+      "errorCount": 0,
+      "errorLocation": null,
+      "errors": [],
+      "extractCount": 0,
+      "failedBatches": 0,
+      "failedRanges": [],
+      "failure": "Not available",
+      "fieldErrorCount": 0,
+      "lastCommittedRow": 0,
+      "loadCount": 0,
+      "nextStartRow": 0,
+      "runId": "100001",
+      "skipCount": 0,
+      "statusId": "EtlrFailed"
+    },
+    "before": [
+      [],
+      []
+    ],
+    "after": [
+      [],
+      []
+    ],
+    "bytes": {
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "bytes": 10728,
+      "hasBadValue": false,
+      "includesRow": false
+    }
+  },
+  "AI-07": {
+    "before": [
+      "core",
+      "addendum",
+      "constitution",
+      "agent",
+      "catalog",
+      "facts",
+      "language",
+      "tail",
+      "ask",
+      "data",
+      "describe_tools",
+      "find_tools",
+      "remember",
+      "run_tool",
+      "screen",
+      "search",
+      "skill",
+      "write_ui"
+    ],
+    "after": [
+      "core",
+      "addendum",
+      "constitution",
+      "agent",
+      "catalog",
+      "facts",
+      "language",
+      "tail",
+      "ask",
+      "data",
+      "describe_tools",
+      "find_tools",
+      "remember",
+      "run_tool",
+      "screen",
+      "search",
+      "skill",
+      "write_ui"
+    ],
+    "target": "describe_tools",
+    "saved": false,
+    "afterShows": true
+  }
+}

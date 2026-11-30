@@ -1,0 +1,283 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - generic: Inbox
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons/Home
+      - generic: hub
+      - generic: Commons
+    - link "Comms":
+      - /url: /qapps/Comms
+      - generic: forum
+      - generic: Comms
+    - link "Home":
+      - /url: /qapps/Comms/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Inbox":
+      - /url: /qapps/Comms/Inbox/Mail?account=100102
+      - generic: mail
+      - generic: Inbox
+    - link "Chat":
+      - /url: /qapps/Comms/Chat
+      - generic: chat
+      - generic: Chat
+    - link "Calls":
+      - /url: /qapps/Comms/Calls/History
+      - generic: call
+      - generic: Calls
+    - link "Consent":
+      - /url: /qapps/Comms/Consent/List
+      - generic: verified_user
+      - generic: Consent
+    - link "Moderation":
+      - /url: /qapps/Comms/Moderation/Queue
+      - generic: gavel
+      - generic: Moderation
+    - link "Settings":
+      - /url: /qapps/Comms/Settings/Index
+      - generic: settings
+      - generic: Settings
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - button "Collapse the folders":
+  - generic: Search mail and messages
+  - textbox "Search mail and messages"
+  - button "Search":
+  - button "Advanced search":
+  - button "Sync now":
+  - button "Reading pane":
+  - separator
+  - button "Compose":
+    - generic: Compose
+  - list:
+    - button "Unified inbox 2":
+      - generic: inbox
+      - generic: Unified inbox
+      - generic: "2"
+    - button "Flagged":
+      - generic: star
+      - generic: Flagged
+    - button "Snoozed":
+      - generic: snooze
+      - generic: Snoozed
+    - button "Scheduled":
+      - generic: schedule_send
+      - generic: Scheduled
+    - button "Drafts 1":
+      - generic: draft
+      - generic: Drafts
+      - generic: "1"
+    - button "Sent":
+      - generic: send
+      - generic: Sent
+    - button "Archive":
+      - generic: archive
+      - generic: Archive
+    - button "Spam":
+      - generic: report
+      - generic: Spam
+    - button "Trash":
+      - generic: delete
+      - generic: Trash
+    - button "Outbox":
+      - generic: outbox
+      - generic: Outbox
+    - button "All mail":
+      - generic: all_inbox
+      - generic: All mail
+    - separator
+    - button "Support support@ziziwork.example Storage · 0 B Fix":
+      - text: Support
+      - generic: support@ziziwork.example
+      - generic: Storage · 0 B
+      - button "Fix":
+        - generic: Fix
+      - generic: expand_less
+    - button "Inbox 1":
+      - generic: inbox
+      - generic: Inbox
+      - generic: "1"
+    - button "Drafts":
+      - generic: draft
+      - generic: Drafts
+    - button "Sent":
+      - generic: send
+      - generic: Sent
+    - button "Archive":
+      - generic: archive
+      - generic: Archive
+    - button "Spam":
+      - generic: report
+      - generic: Spam
+    - button "Trash":
+      - generic: delete
+      - generic: Trash
+    - separator
+    - button "Wave 5 local review mail joe.wave5.review@example.invalid Storage · 56 B":
+      - text: Wave 5 local review mail
+      - generic: joe.wave5.review@example.invalid
+      - generic: Storage · 56 B
+      - generic: expand_less
+    - button "Inbox":
+      - generic: inbox
+      - generic: Inbox
+    - button "Drafts":
+      - generic: draft
+      - generic: Drafts
+    - button "Sent":
+      - generic: send
+      - generic: Sent
+    - button "Archive":
+      - generic: archive
+      - generic: Archive
+    - button "Spam":
+      - generic: report
+      - generic: Spam
+    - button "Trash":
+      - generic: delete
+      - generic: Trash
+    - separator
+    - button "Wave 5 loopback remote remote.wave5.review@example.invalid Storage · 0 B":
+      - text: Wave 5 loopback remote
+      - generic: remote.wave5.review@example.invalid
+      - generic: Storage · 0 B
+      - generic: expand_less
+    - button "Inbox":
+      - generic: inbox
+      - generic: Inbox
+    - button "Drafts":
+      - generic: draft
+      - generic: Drafts
+    - button "Sent":
+      - generic: send
+      - generic: Sent
+    - button "Archive":
+      - generic: archive
+      - generic: Archive
+    - button "Spam":
+      - generic: report
+      - generic: Spam
+    - button "Trash":
+      - generic: delete
+      - generic: Trash
+    - separator
+    - generic: Internal messages
+    - button "Received 1":
+      - generic: move_to_inbox
+      - generic: Received
+      - generic: "1"
+    - button "Sent":
+      - generic: send
+      - generic: Sent
+    - button "Comments on my records":
+      - generic: comment
+      - generic: Comments on my records
+    - button "Archive":
+      - generic: archive
+      - generic: Archive
+    - generic: Mailboxes
+    - button "Leadership Pending":
+      - generic: hourglass_empty
+      - generic: Leadership
+      - generic: Pending
+    - button "Office announcements":
+      - generic: forum
+      - generic: Office announcements
+    - button "Browse mailboxes":
+      - generic: travel_explore
+      - generic: Browse mailboxes
+    - button "New mailbox":
+      - generic: add
+      - generic: New mailbox
+    - separator
+    - button "Mail accounts":
+      - generic: settings
+      - generic: Mail accounts
+  - separator
+  - checkbox "Select all":
+  - generic: Wave 5 loopback remote · Unified inbox
+  - button "Unread":
+    - generic: Unread
+  - button "Refresh":
+  - separator
+  - alert:
+    - generic: warning
+    - generic: "Support: the sign-in failed; mail is not syncing."
+    - button "Fix":
+      - generic: Fix
+  - list:
+    - generic: Today
+    - button "Wave 5 loopback IMAP review. Fictional IMAP Sender. 1 message":
+      - checkbox "Select":
+      - button "Flag":
+      - generic: Fictional IMAP Sender
+      - generic: 11:06 PM
+      - button "Archive":
+      - button "Delete":
+      - button "Mark unread":
+      - button "Snooze":
+      - generic: Wave 5 loopback IMAP review — This fictional message was fetched over the local IMAP connection.
+  - separator
+  - generic: Wave 5 loopback IMAP review
+  - button "Archive":
+  - button "Delete":
+  - button "Report spam":
+  - button "Mark unread":
+  - button "Snooze":
+  - button "More":
+  - button "Close":
+  - generic "Fictional IMAP Sender":
+    - generic: FS
+  - generic: Fictional IMAP Sender
+  - generic: <sender@fixture.example.invalid>
+  - generic: Sun, Nov 8, 11:06 PM (13 min ago)
+  - button "Collapse message from Fictional IMAP Sender, Sun, Nov 8, 11:06 PM (13 min ago)" [expanded]:
+  - button "Flag":
+  - button "Reply":
+  - button "More":
+  - button "Message details from Fictional IMAP Sender, Sun, Nov 8, 11:06 PM (13 min ago)":
+    - generic: to Wave 5 Remote
+    - generic: expand_more
+  - iframe:
+    - generic: This fictional message was fetched over the local IMAP connection.
+  - button "Reply":
+    - generic: Reply
+  - button "Reply all":
+    - generic: Reply all
+  - button "Forward":
+    - generic: Forward
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

@@ -1,0 +1,23 @@
+{
+  "runtime": "<tmp>/boss-ui-review-m6x4q4px",
+  "evidence": "<mr-moqui-info>/ui-review/2026-11-08-boss-waves-1-3",
+  "port": 18090,
+  "framework_revision": "8d22dddccaf122dd01fec20697f2568537cb1bfd",
+  "boss_revision": "58cffc1f79068c28d8163d1f3c57bfd5c8f84834",
+  "scratch_runtime": "<tmp>/boss-ui-review-data",
+  "bootstrap_spec": "framework/ClientFixtures",
+  "bootstrap_features_passed": 16,
+  "browser": "in-app browser",
+  "browser_id": "2",
+  "initial_tab_id": "1",
+  "binary": "target/debug/moqui",
+  "kept": true,
+  "ordinary_staff_origin": "http://localhost:18090",
+  "storage_note": "Moved stopped kept runtime outside mt-PID cleanup namespace; data retained",
+  "finalRuntimePath": "<tmp>/boss-ui-review-data",
+  "finalRuntimeStatus": "stopped cleanly after final browser and embedded TUI retests",
+  "finalRuntimeLog": "review-server-final-pane.log",
+  "browserCompletion": "Observed fixes 001\u2013018 retested, including final native pane and distinct destinations; temporary viewport override reset; browser work finished",
+  "credentialOutcome": "Approved disposable sync device created, one-time display checked with redacted evidence, hidden after reload, then revoked; no device retained",
+  "browserConsoleEvidence": "browser-final-console.json"
+}

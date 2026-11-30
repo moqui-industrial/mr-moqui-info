@@ -1,0 +1,15 @@
+Baseline gate invalidated by scratch-runtime loss (2026-11-08)
+
+Command: env -u MOQUI_RUNTIME -u MOQUI_FRAMEWORK -u MOQUI_CONF mail_capture_sends=true MOQ_TEST_WORKERS=4 ./moq test-apps --nobuild
+Evidence: test-apps-baseline.log; runtime/tmp/test-workers-55864/worker-{1,2,3,4}.log.
+
+Workers restored successfully around 21:53:31 UTC and ran before their source and database files disappeared together around 21:55:44 UTC. Worker 3 reports missing PostgreSQL relation files (base/16384/27027 and others), then missing BOSS/Mantle scripts. Worker 1 starts reporting missing Accounting screens at 21:55:45. These are runtime removal symptoms, not evidence that the source files are absent from the checkout.
+
+Lost source paths explicitly reported include:
+- <tmp>/mt-56090-100e2738/component/mr-mantle/template/account/ReceivableStatement.print.html.fancy
+- <tmp>/mt-56092-1019e320/component/mr-marble/screen/SimpleScreens/Order/FindOrder.xml
+- <tmp>/mt-56093-10209210/component/mr-marble/screen/SimpleScreens/Project/ProjectSummary.xml
+
+Mechanism found in source: every fresh/snapshot fixture startup invokes test_cmd::interrupt::remove_stale. It removes /tmp/mt-* when embedded::process_live returns false. On macOS that liveness check runs external kill -0 and treats any nonzero result, including EPERM from different sandbox process visibility, as dead. Concurrent fixture startup at a different visibility level can therefore delete a live worker runtime. Exact deleting process is not identified by these warning-level logs.
+
+Coordinator confirmed the baseline ran with different process visibility from concurrent fixture setup. Disposition: this aggregate failure count is invalid as an application baseline. Serialize setup and run all subsequent test invocations through the coordinator at the same escalated process visibility. Do not start sandboxed fixture/test processes while another test or review server is live. Rerun the gate before using its results for commits; assess any remaining rule failures separately.

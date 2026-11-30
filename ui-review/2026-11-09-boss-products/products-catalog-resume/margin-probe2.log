@@ -1,0 +1,39 @@
+2026-11-10 03:54:39.366  WARN   [main] host::test_client  Existing standards [{"productStandardCostId":"BOSS_COST_SAMPLE","productId":"BOSS_PRD_OWN","state":"approved","organizationPartyId":"ORG_ZIZI_SERVICES","totalCost":6.25,"unitCost":6.25,"quantity":1,"quantityUomId":"OTH_ea","priceUomId":"USD"},{"productStandardCostId":"100000","productId":"BOSS_PRD_PACK","state":"approved","organizationPartyId":"ORG_ZIZI_SERVICES","totalCost":8,"unitCost":8,"quantity":1,"quantityUomId":"OTH_ea","priceUomId":"USD"},{"productStandardCostId":"100051","productId":"BOSS_PRD_PACK","state":"approved","organizationPartyId":"ORG_ZIZI_SERVICES","totalCost":80,"unitCost":8,"quantity":10,"quantityUomId":"OTH_ea","priceUomId":"USD"}]
+2026-11-10 03:54:39.380  WARN   [main] host::test_client  Existing prices BOSS_PRD_PACK [{"productPriceId":"BOSS_SUPPLIER_PACK","price":84,"state":"Effective","direction":"purchase","vendorPartyId":"BOSS_PRD_SUPPLIER","priceUomId":"USD","minQuantity":1}]
+2026-11-10 03:54:39.421  WARN   [main] host::test_client  Existing prices BOSS_PRD_OWN [{"productPriceId":"BOSS_PRICE_NEXT","price":16,"state":"Scheduled","direction":"sales","vendorPartyId":"ORG_ZIZI_SERVICES","priceUomId":"USD","minQuantity":0},{"productPriceId":"100002","price":17,"state":"Scheduled","direction":"sales","vendorPartyId":"ORG_ZIZI_SERVICES","priceUomId":"USD","minQuantity":0},{"productPriceId":"100001","price":24,"state":"Scheduled","direction":"sales","vendorPartyId":"ORG_ZIZI_SERVICES","priceUomId":"USD","minQuantity":5},{"productPriceId":"100004","price":9.25,"state":"Effective","direction":"purchase","vendorPartyId":"BOSS_PRD_SUPPLIER","priceUomId":"USD","minQuantity":250},{"productPriceId":"100003","price":6.75,"state":"Effective","direction":"purchase","vendorPartyId":"BOSS_PRD_SUPPLIER","priceUomId":"USD","minQuantity":125},{"productPriceId":"100000","price":23,"state":"Ended","direction":"sales","vendorPartyId":"ORG_ZIZI_SERVICES","priceUomId":"USD","minQuantity":5},{"productPriceId":"BOSS_PRICE_SALES","price":15,"state":"Effective","direction":"sales","vendorPartyId":"ORG_ZIZI_SERVICES","priceUomId":"USD","minQuantity":0},{"productPriceId":"BOSS_PRICE_SUPPLIER","price":8,"state":"Effective","direction":"purchase","vendorPartyId":"BOSS_PRD_SUPPLIER","priceUomId":"USD","minQuantity":0},{"productPriceId":"BOSS_SUPPLIER_RETAIL","price":9,"state":"Effective","direction":"purchase","vendorPartyId":"BOSS_PRD_SUPPLIER","priceUomId":"USD","minQuantity":12}]
+2026-11-10 03:54:39.450  WARN   [main] host::test_client  catalog.admin qvtstatus 200 prefix (function(){var m=globalThis.moqui=globalThis.moqui||{};(m.qvtStatic=m.qvtStatic||{})["/apps/Products/Prices/PriceExplain"]=function(Vue){
+                                                        | const { resolveComponent: _resolveComponent, openBlock: _openBlock, createBlock: _createBlock } = Vue
+                                                        | 
+                                                        | return function render(_ctx, _cache) {
+                                                        |   const _component_m_subscreens_active = _resolveComponent("m-subscreens-active")
+                                                        | 
+                                                        |   return (_openBlock(), _createBlock(_component_m_subscreens_active))
+                                                        | }
+                                                        | };})();
+                                                        | 
+2026-11-10 03:54:39.473  WARN   [main] host::test_client  catalog.price.read qvtstatus 200 prefix (function(){var m=globalThis.moqui=globalThis.moqui||{};(m.qvtStatic=m.qvtStatic||{})["/apps/Products/Prices/PriceExplain"]=function(Vue){
+                                                        | const { resolveComponent: _resolveComponent, openBlock: _openBlock, createBlock: _createBlock } = Vue
+                                                        | 
+                                                        | return function render(_ctx, _cache) {
+                                                        |   const _component_m_subscreens_active = _resolveComponent("m-subscreens-active")
+                                                        | 
+                                                        |   return (_openBlock(), _createBlock(_component_m_subscreens_active))
+                                                        | }
+                                                        | };})();
+                                                        | 
+2026-11-10 03:54:39.531  WARN   [main] host::test_client  catalog.cost.read qvtstatus 200 prefix (function(){var m=globalThis.moqui=globalThis.moqui||{};(m.qvtStatic=m.qvtStatic||{})["/apps/Products/Prices/PriceExplain"]=function(Vue){
+                                                        | const { resolveComponent: _resolveComponent, openBlock: _openBlock, createBlock: _createBlock } = Vue
+                                                        | 
+                                                        | return function render(_ctx, _cache) {
+                                                        |   const _component_m_subscreens_active = _resolveComponent("m-subscreens-active")
+                                                        | 
+                                                        |   return (_openBlock(), _createBlock(_component_m_subscreens_active))
+                                                        | }
+                                                        | };})();
+                                                        | 
+ApprovedMarginProbe > inspect existing approved standard and price context without writing  PASSED (0.20s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.22s
+Feature time by component (serial):
+  products-catalog-resume: 0.2s (no test/budget)
+Output: /tmp/products-catalog-resume/margin-probe2

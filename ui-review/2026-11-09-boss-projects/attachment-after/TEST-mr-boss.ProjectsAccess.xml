@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.ProjectsAccess" tests="9" failures="1" errors="0" skipped="0" time="6.601">
+  <properties><property name="file" value="mr-boss/test/Projects/ProjectsAccess.spec.js"/></properties>
+  <testcase name="who opens what: a client opens Projects alone, refused the internal screens, Accounting&apos;s and the REST API; the team opens them" classname="mr-boss.ProjectsAccess" time="1.972"></testcase>
+  <testcase name="internal users are unchanged by client access: Commons and Comms as under ALWAYS, the team&apos;s menus, denies, items, rooms and drive; an ALL_USERS-only account is refused both roots" classname="mr-boss.ProjectsAccess" time="0.592"></testcase>
+  <testcase name="the client&apos;s own project: its lists, timeline and services hold its project, shared items and requests, nothing internal or of another client" classname="mr-boss.ProjectsAccess" time="0.875"></testcase>
+  <testcase name="a client writes only its own: its request, file, message, reply and gate are taken; the same on another&apos;s record, and every other write, refused" classname="mr-boss.ProjectsAccess" time="0.615"></testcase>
+  <testcase name="every IronStone write service is in the client&apos;s deny pattern, and only ironstone.client services are outside it" classname="mr-boss.ProjectsAccess" time="0.026"></testcase>
+  <testcase name="a client reads no record of another client nor an internal one: by its id, in search, the palette or the pickers" classname="mr-boss.ProjectsAccess" time="0.161"></testcase>
+  <testcase name="a client&apos;s request files exclude internal and unclassified content from lists and direct downloads" classname="mr-boss.ProjectsAccess" time="0.191"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-boss/test/Projects/ProjectsAccess.spec.js:750]
+Condition not satisfied:
+
+client.drive._errors.includes(&quot;not available&quot;)
+|      |     |       |
+|      |     |       false
+|      |     &quot;User ORG_ACME_SA is not authorized for AT_SERVICE [ironstone.shared.RecordFilesServices.check#Re...
+|      {&quot;_errors&quot;:&quot;User ORG_ACME_SA is not authorized for AT_SERVICE [ironstone.shared.RecordFilesServic...
+{&quot;list&quot;:{&quot;status&quot;:200,&quot;errors&quot;:&quot;&quot;,&quot;output&quot;:&quot;{\n  \&quot;visible\&quot; : true,\n  \&quot;record\&quot; : {\n    \&quot;tit...
+</failure></testcase>
+  <testcase name="a client&apos;s chat and drive: Chatter without notes, no record room, records drive, internal presence or agent" classname="mr-boss.ProjectsAccess" time="0.459"></testcase>
+  <testcase name="shared repositories: a client reads its project&apos;s, read only and without the team&apos;s review; never an internal one, another client&apos;s or one unshared" classname="mr-boss.ProjectsAccess" time="0.654"></testcase>
+</testsuite>

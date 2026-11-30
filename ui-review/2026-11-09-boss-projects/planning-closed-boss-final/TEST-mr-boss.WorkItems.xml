@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.WorkItems" tests="10" failures="0" errors="0" skipped="0" time="3.176">
+  <properties><property name="file" value="mr-boss/test/Projects/WorkItems.spec.js"/></properties>
+  <testcase name="closed project work is read only in Projects and Commons, while its manager can reopen it" classname="mr-boss.WorkItems" time="0.187"></testcase>
+  <testcase name="the smart lists and the find narrow the work items, each row with its type, status, people, plan items, labels and roll-up" classname="mr-boss.WorkItems" time="0.454"></testcase>
+  <testcase name="Employees see their member and organization-visible projects; the Work group project HIRE stays private" classname="mr-boss.WorkItems" time="0.226"></testcase>
+  <testcase name="the list renders in qvt with the chips and counts, the four views, the peek pane, the find, the saved finds and the quick-add row" classname="mr-boss.WorkItems" time="0.691"></testcase>
+  <testcase name="the quick-add row makes a work item in a project the user is on, numbered from the project&apos;s key; one the user is not on is refused" classname="mr-boss.WorkItems" time="0.085"></testcase>
+  <testcase name="in-place edits, the board&apos;s moves (the status along the flow, the assignee, the milestone) and the calendar&apos;s due date" classname="mr-boss.WorkItems" time="0.121"></testcase>
+  <testcase name="the tree: a level through the form request, the ancestors of a match, and a move under another item and back" classname="mr-boss.WorkItems" time="0.204"></testcase>
+  <testcase name="the bulk changes take each selected item on its own: one Joe may not change is skipped and named, the others are changed" classname="mr-boss.WorkItems" time="0.280"></testcase>
+  <testcase name="the sprints of WorkItems: the current sprint find, the quick add into a sprint, a board move to a sprint and the bulk Sprint" classname="mr-boss.WorkItems" time="0.387"></testcase>
+  <testcase name="QuickCreate&apos;s work item in the project of the screen context; QuickTime logs time (P6a); the project kind is the managers&apos; QuickProject" classname="mr-boss.WorkItems" time="0.488"></testcase>
+</testsuite>

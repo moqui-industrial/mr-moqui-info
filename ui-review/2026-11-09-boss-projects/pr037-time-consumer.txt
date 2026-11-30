@@ -1,0 +1,308 @@
+Browser tab: 1, Title: "Settings - Time", URL: "http://projects-manager.localhost:8090/qapps/Projects/Settings/Time".
+1 AXWebArea Settings - Time, URL: projects-manager.localhost:8090/qapps/Projects/Settings/Time
+	2 container
+		3 toolbar
+			4 button Menu
+			5 button Description: All applications, ID: m-launcher
+			6 button (collapsed) Projects, ID: m-app-screens, Secondary Actions: Expand
+			7 container m-breadcrumbs
+				8 button (collapsed) Settings, Secondary Actions: Expand
+				9 text /
+				10 text Time
+			11 button Description: Search, ID: m-search
+				12 text Search
+				13 text ⌘K
+			14 button (collapsed) Description: Create, ID: m-quick-create-menu, Secondary Actions: Expand
+			15 button Description: Today, ID: m-counter-today
+				16 text 3
+			17 button Description: Chat, ID: m-counter-chat
+				18 text 4
+			19 button Description: Notifications, ID: m-counter-notifications
+				20 text 13
+			21 button Description: Mail, ID: m-counter-email
+				22 text 8
+			23 button Description: Messages, ID: m-counter-messages
+				24 text 3
+			25 button Description: Missed calls, ID: m-counter-calls
+			26 button (collapsed) Description: John Doe, ID: m-account, Secondary Actions: Expand
+				27 container John Doe
+					28 text JD
+			29 button (collapsed) Description: Assist, ID: m-assist-button, Secondary Actions: Expand
+		30 container
+			31 heading Time, Value: 5
+				32 text Time
+			33 button New work type
+				34 text New work type
+			35 text How time is kept and approved at Ziziwork Services, and the work types people log.
+			36 container
+				37 text Timesheet policy
+				38 button (expanded) Description: Collapse Timesheet policy, Secondary Actions: Collapse
+			39 container
+				40 container
+					41 container
+						42 text The week starts on Monday
+						43 combo box (collapsed, settable) Description: The week starts on, ID: TimesheetPolicy_weekStart, Secondary Actions: Expand
+					44 container
+						45 text Who approves a week
+						46 TimesheetPolicy_approvers
+							47 radio button Description: The managers of the projects the week's time is on, Value: 1
+								48 text The managers of the projects the week's time is on
+							49 radio button Description: The person's line manager (else the projects' managers), Value: 0
+								50 text The person's line manager (else the projects' managers)
+							51 radio button Description: Any project manager (the Time approve permission), Value: 0
+								52 text Any project manager (the Time approve permission)
+					53 container
+						54 checkbox Description: Lock a week's time when it is submitted (rates may still change), Value: 1
+							55 text Lock a week's time when it is submitted (rates may still change)
+					56 container
+						57 checkbox Description: Every entry is on a work item, Value: 0
+							58 text Every entry is on a work item
+					59 container
+						60 checkbox Description: Flag entries without a comment to the approver, Value: 0
+							61 text Flag entries without a comment to the approver
+					62 container
+						63 checkbox Description: Time may be logged on future days, Value: 1
+							64 text Time may be logged on future days
+					65 container
+						66 text Smallest entry, hours are rounded to it 15 minutes (0.25 h)
+						67 combo box (collapsed, settable) Description: Smallest entry, hours are rounded to it, ID: TimesheetPolicy_minHours, Secondary Actions: Expand
+					68 container
+						69 text Hours of a working day
+						70 stepper (settable, integer) Description: Hours of a working day, Value: 8, ID: TimesheetPolicy_dayHours
+					71 container
+						72 text Working days
+						73 container TimesheetPolicy_workDays
+							74 checkbox Description: Mon, Value: 1
+								75 text Mon
+							76 checkbox Description: Tue, Value: 1
+								77 text Tue
+							78 checkbox Description: Wed, Value: 1
+								79 text Wed
+							80 checkbox Description: Thu, Value: 1
+								81 text Thu
+							82 checkbox Description: Fri, Value: 1
+								83 text Fri
+							84 checkbox Description: Sat, Value: 0
+								85 text Sat
+							86 checkbox Description: Sun, Value: 0
+								87 text Sun
+					88 container
+						89 text Remind of a missing week on Monday
+						90 combo box (collapsed, settable) Description: Remind of a missing week on, ID: TimesheetPolicy_remindDay, Secondary Actions: Expand
+					91 container
+						92 text At (hour, 0 to 23)
+						93 stepper (settable, integer) Description: At (hour, 0 to 23), Value: 10, ID: TimesheetPolicy_remindHour
+					94 button Save, ID: TimesheetPolicy_submitButton
+						95 text Save
+				96 text The working days and hours set the expected hours of a week until people's own schedules are kept; holidays come off them.
+			97 container
+				98 text Work types
+				99 button (expanded) Description: Collapse Work types, Secondary Actions: Collapse
+			100 container
+				101 text The work types offered when time is logged, in this order. 9 offered.
+				102 container WorkTypeList_table
+					103 container
+						104 container Work type
+							105 text Work type
+						106 container Order
+							107 text Order
+						108 container Offered
+							109 text Offered
+						110 container Move
+							111 text Move
+						112 container Rename
+							113 text Rename
+					114 container
+						115 container Development
+							116 text Development
+						117 container 1
+							118 text 1
+						119 button Stop offering
+							120 text Stop offering
+						121 button Down
+							122 text Down
+					123 container
+						124 container Design
+							125 text Design
+						126 container 2
+							127 text 2
+						128 button Stop offering
+							129 text Stop offering
+						130 container
+							131 button Up
+								132 text Up
+							133 button Down
+								134 text Down
+					135 container
+						136 container Testing
+							137 text Testing
+						138 container 3
+							139 text 3
+						140 button Stop offering
+							141 text Stop offering
+						142 container
+							143 button Up
+								144 text Up
+							145 button Down
+								146 text Down
+					147 container
+						148 container Meeting
+							149 text Meeting
+						150 container 4
+							151 text 4
+						152 button Stop offering
+							153 text Stop offering
+						154 container
+							155 button Up
+								156 text Up
+							157 button Down
+								158 text Down
+					159 container
+						160 container Support
+							161 text Support
+						162 container 5
+							163 text 5
+						164 button Stop offering
+							165 text Stop offering
+						166 container
+							167 button Up
+								168 text Up
+							169 button Down
+								170 text Down
+					171 container
+						172 container Project Management
+							173 text Project Management
+						174 container 6
+							175 text 6
+						176 button Stop offering
+							177 text Stop offering
+						178 container
+							179 button Up
+								180 text Up
+							181 button Down
+								182 text Down
+					183 container
+						184 container Consulting
+							185 text Consulting
+						186 container 7
+							187 text 7
+						188 button Stop offering
+							189 text Stop offering
+						190 container
+							191 button Up
+								192 text Up
+							193 button Down
+								194 text Down
+					195 container
+						196 container Travel
+							197 text Travel
+						198 container 8
+							199 text 8
+						200 button Stop offering
+							201 text Stop offering
+						202 container
+							203 button Up
+								204 text Up
+							205 button Down
+								206 text Down
+					207 container
+						208 container General Office
+							209 text General Office
+						210 container 9
+							211 text 9
+						212 button Stop offering
+							213 text Stop offering
+						214 button Up
+							215 text Up
+					216 container
+						217 container General Labor
+							218 text General Labor
+						219 button Offer
+							220 text Offer
+					221 container
+						222 container Management
+							223 text Management
+						224 button Offer
+							225 text Offer
+					226 container
+						227 container Paid Break
+							228 text Paid Break
+						229 button Offer
+							230 text Offer
+					231 container
+						232 container Paid Non-productive Time
+							233 text Paid Non-productive Time
+						234 button Offer
+							235 text Offer
+					236 container
+						237 container Production rework
+							238 text Production rework
+						239 button Offer
+							240 text Offer
+					241 container
+						242 container Production run
+							243 text Production run
+						244 button Offer
+							245 text Offer
+					246 container
+						247 container Production set-up
+							248 text Production set-up
+						249 button Offer
+							250 text Offer
+					251 container
+						252 container Programming
+							253 text Programming
+						254 button Offer
+							255 text Offer
+		256 container footer
+			257 link Description: Built on MR Moqui 0.1.0, Value: moqui.org/
+			258 link Description: Site Map, Value: projects-manager.localhost:8090/qapps/ScreenTree
+	259 container m-quick-create
+		260 container
+			261 text Log time
+			262 button Close dialog
+			263 container m-quick-create-body
+				264 container
+					265 container
+						266 text Work item BOSS_DEMO_TASK Review the open support requests
+						267 combo box (collapsed, settable) Description: Work item, ID: QuickTime_timeWorkEffortId, Secondary Actions: Expand
+					268 container
+						269 button (collapsed) Description: Choose date for Day, Secondary Actions: Expand
+						270 text Day
+						271 text field (settable) Description: Day, Value: 2026-11-09, ID: QuickTime_day
+					272 container
+						273 text Hours
+						274 stepper (settable) Description: Hours, ID: QuickTime_hours
+					275 container
+						276 text Work type
+						277 combo box (expanded, settable) Description: Work type, ID: QuickTime_workTypeEnumId, Secondary Actions: Collapse
+					278 container
+						279 checkbox Description: Billable, Value: 1
+							280 text Billable
+					281 container
+						282 text What was done
+						283 text entry area (settable) Description: What was done, ID: QuickTime_comments
+					284 button Log time, ID: QuickTime_createButton
+						285 text Log time
+				286 link Description: More options, Value: projects-manager.localhost:8090/qapps/Projects/Time/MyTime
+		287 list QuickTime_workTypeEnumId_lb
+			288 Value: Development, ID: QuickTime_workTypeEnumId_0
+				289 text Development
+			290 Value: Design, ID: QuickTime_workTypeEnumId_1
+				291 text Design
+			292 Value: Testing, ID: QuickTime_workTypeEnumId_2
+				293 text Testing
+			294 Value: Meeting, ID: QuickTime_workTypeEnumId_3
+				295 text Meeting
+			296 Value: Support, ID: QuickTime_workTypeEnumId_4
+				297 text Support
+			298 Value: Project Management, ID: QuickTime_workTypeEnumId_5
+				299 text Project Management
+			300 Value: Consulting, ID: QuickTime_workTypeEnumId_6
+				301 text Consulting
+			302 Value: Travel, ID: QuickTime_workTypeEnumId_7
+				303 text Travel
+			304 Value: General Office, ID: QuickTime_workTypeEnumId_8
+				305 text General Office
+
+The focused UI element is 277 combo box (expanded, settable) Description: Work type, ID: QuickTime_workTypeEnumId, Secondary Actions: Collapse

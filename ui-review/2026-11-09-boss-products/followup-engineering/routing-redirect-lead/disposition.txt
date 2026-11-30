@@ -1,0 +1,21 @@
+Bounded routing redirect lead: no defect reproduced in actual Qvt browser.
+
+Only new disposable Retail routing100055 and its operation mop-OQKwP8a1YWV5rJJ5BPklpEIQ were changed. Existing routing100044 and other method/cost fixtures were untouched.
+
+First browser release from a fresh current route persisted one release and displayed one released operation. The probe timed out because its instrumentation watched XMLHttpRequest while Qvt submits through fetch; this was not a product failure.
+
+The same routing was revised once and opened with an explicit dated-review query. The second real browser release persisted the revised operation and returned screenParameters.asOfDate="" and a screenUrl without asOfDate. Actual browser readback showed the revised operation. dated-browser-response.log is a failed expectation of the suspected defect: the assertion expected a nonempty date and correctly found it empty. Its response and screenshot are positive product evidence, not an unresolved UI finding.
+
+A later read-only historical browser check used a raw epoch value in the URL rather than the screen's formatted ISO date; the current readback succeeded, but that historical locator timed out. It is not classified as an application bug and was not used for coverage.
+
+Coordinator requested an actual terminal counterpart. Prepared one further draft, without release: operation name Terminal release candidate 1794291092637_p8q8x, expectedRevision4c03c52a3ee48b43a83120088ab9f518b50f08afed850bea4172f3ccdec61cee. Prior release history remains2; current draft count1. Actor catalog.method.approve; path /apps/Products/Products/Product360/BOM/RoutingDetail?productId=PRD_UI_MFG_FIN&workEffortId=100055 . Preparation passed1/1 in0.05s. No additional native launches or source edits after preparation; coordinator owns the terminal release observation.
+
+Terminal counterpart subsequently CONFIRMED PRD-UI-035: fresh default-date screen release returned Saved, zero drafts and one released operation, but the visible name stayed Revised disposable operation... even after F5. Returned location inherited asOfDate2026-11-10 06:11:58. Fresh Go to the same route displayed the persisted Terminal release candidate..., proving the earlier displayed snapshot hid the just-approved revision. Coordinator source evidence is followup-20261110/tui-routing.log. Qvt positives above remain valid: its form omits the screen date while TUI posts it as a hidden screen parameter.
+
+Bounded correction: only Shared/RoutingDetail.xml's nine existing success-response clears changed from ignored value="" to supported from="''". Error responses, explicit historical GET reads, owning record/org/appRoot parameters and native authority are unchanged. No BOM or framework parser edit was made.
+
+Existing ProductsMethods resource fixture's first approval now submits through the TUI JSON transition with an earlier rendered snapshot date, then follows returned screenParameters through BOSS RoutingDetail. Meaningful red retained the old date instead of empty. Complete focused green21/21 in2specs,20.96s wall and13.4s feature time on debug; final screen lint1280files/35085expression sites/0parse failures,87preexisting heuristic flags. Independent catalog peer review approved the two-file diff; diff check clean. No new widget render or registered acceptance journey.
+
+After green, prepared ONLY one further100055 draft for coordinator verification: Terminal postfix release candidate 1794291372918_re9gf, expectedRevisionba75bdbf58f26b3939d04b0e3a2e0e0406069792e769035147f7c9f968d36175, prior release history3. Preparation1/1 in0.06s. No release by this worker and no additional native launches after preparation. Coordinator owns final actual terminal save/F5 closure.
+
+Final coordinator closure: actual terminal Save and F5 display Terminal postfix release candidate..., one released operation and zero drafts. Returned asOfDate is empty and no fresh Go is needed. Commit0ccbe6b4 contains the reviewed fix. tui-routing-before-after.log archives the observed before/after protocol and screen receipts. Coordinator stopped the disposable main server gracefully and closed all TUI clients. This engineering workstream is frozen; no more tests or probes.

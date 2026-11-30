@@ -1,0 +1,196 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Notifications
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "2"
+    - button "Chat":
+    - button "Notifications":
+      - status: "4"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Bob Developer":
+      - generic "Bob Developer":
+        - generic: BD
+        - generic "online"
+- main:
+  - heading "Notifications" [level=5]
+  - button "Mark all read":
+    - generic: done_all
+    - text: Mark all read
+  - link "Notification settings":
+    - /url: /qapps/Commons/Settings/Notifications
+  - generic: Inboxes
+  - button "Collapse Inboxes" [expanded]:
+  - separator
+  - list:
+    - generic: notifications
+    - link "Notifications":
+      - /url: /qapps/Commons/Notifications?inboxEnumId=NinNotifications
+    - status: "4"
+    - generic: dynamic_feed
+    - link "Updates":
+      - /url: /qapps/Commons/Notifications?inboxEnumId=NinUpdates
+    - status: "2"
+  - generic: Reason
+  - combobox "Reason"
+  - generic: arrow_drop_down
+  - generic: App
+  - combobox "App"
+  - generic: arrow_drop_down
+  - generic: Read
+  - combobox "Read"
+  - generic: arrow_drop_down
+  - generic: event
+  - generic: Received
+  - textbox "Received": ____-__-__
+  - button "Choose a period for Received":
+  - button "Use a date range for Received":
+  - button "Clear Received filter":
+  - generic: Text
+  - textbox "Text"
+  - button "Find":
+    - generic: Find
+  - generic: Approvals waiting
+  - button "Collapse Approvals waiting" [expanded]:
+  - separator
+  - checkbox:
+  - button:
+  - generic: What
+  - generic: Summary
+  - generic: Requested by
+  - generic: Waiting since
+  - paragraph: Nothing waiting on you
+  - generic: Notifications
+  - button "Collapse Notifications" [expanded]:
+  - separator
+  - generic: 1-5 / 5
+  - checkbox:
+  - button:
+  - generic: Notification
+  - generic: Reason
+  - generic: App
+  - generic: From
+  - generic: Received
+  - generic: Read
+  - checkbox:
+  - button "Joe Developer cancelled UIReview team scheduling, Thu, Nov 12, 2026 11:00 AM EST to 12:00 PM EST":
+    - generic: Joe Developer cancelled UIReview team scheduling, Thu, Nov 12, 2026 11:00 AM EST to 12:00 PM EST
+  - generic: Joe Developer
+  - generic: 6 min ago
+  - button "Mark read":
+    - generic: mark_email_read
+  - checkbox:
+  - button "Joe Developer updated UIReview team scheduling, Thu, Nov 12, 2026 11:00 AM EST to 12:00 PM EST":
+    - generic: Joe Developer updated UIReview team scheduling, Thu, Nov 12, 2026 11:00 AM EST to 12:00 PM EST
+  - generic: Joe Developer
+  - generic: 13 min ago
+  - button "Mark read":
+    - generic: mark_email_read
+  - checkbox:
+  - button "Joe Developer invited you to UIReview team scheduling, Thu, Nov 12, 2026 10:00 AM EST to 11:00 AM EST":
+    - generic: Joe Developer invited you to UIReview team scheduling, Thu, Nov 12, 2026 10:00 AM EST to 11:00 AM EST
+  - generic: Joe Developer
+  - generic: 1 h ago
+  - button "Mark read":
+    - generic: mark_email_read
+  - checkbox:
+  - 'button "Joe Developer mentioned you on Work Effort BOSS_UI_TASK: Review handoff @Bob Developer please confirm this disposable review handoff."':
+    - generic: "Joe Developer mentioned you on Work Effort BOSS_UI_TASK: Review handoff @Bob Developer please confirm this disposable review handoff."
+  - generic: Joe Developer
+  - generic: 1 h ago
+  - generic: Nov 8 6:16 PM
+  - checkbox:
+  - 'button "Your week of Oct 26 – Nov 1, 2026 was returned by John Doe: Friday has no time: add the testing you did, or log it as leave."':
+    - generic: "Your week of Oct 26 – Nov 1, 2026 was returned by John Doe: Friday has no time: add the testing you did, or log it as leave."
+  - generic: John Doe
+  - generic: 2 h ago
+  - button "Mark read":
+    - generic: mark_email_read
+  - generic: 1-5 / 5
+- tablist:
+  - tab "Today":
+    - generic: today
+    - generic: Today
+    - status: "2"
+  - tab "Chat":
+    - generic: chat
+    - generic: Chat
+  - tab "Alerts" [selected]:
+    - generic: notifications
+    - generic: Alerts
+    - status: "4"
+  - tab "Call":
+    - generic: dialpad
+    - generic: Call
+- button:
+- separator
+- link "Notifications · 4":
+  - /url: /qapps/Commons/Panel/Notifications?inboxEnumId=NinNotifications
+  - button "Notifications · 4":
+    - generic: Notifications · 4
+- link "Updates · 2":
+  - /url: /qapps/Commons/Panel/Notifications?inboxEnumId=NinUpdates
+  - button "Updates · 2":
+    - generic: Updates · 2
+- button "Mark all read":
+  - generic: done_all
+- link "Notification settings":
+  - /url: /qapps/Commons/Settings/Notifications
+  - generic: settings
+- generic: Unread
+- status: "4"
+- list:
+  - generic: notifications
+  - button "Joe Developer cancelled UIReview team scheduling, Thu, Nov 12, 2026 11:00 AM EST to 12:00 PM EST":
+    - generic: Joe Developer cancelled UIReview team scheduling, Thu, Nov 12, 2026 11:00 AM EST to 12:00 PM EST
+  - generic: Joe Developer · 6 min ago
+  - status
+  - button "Mark read":
+    - generic: mark_email_read
+  - generic: notifications
+  - button "Joe Developer updated UIReview team scheduling, Thu, Nov 12, 2026 11:00 AM EST to 12:00 PM EST":
+    - generic: Joe Developer updated UIReview team scheduling, Thu, Nov 12, 2026 11:00 AM EST to 12:00 PM EST
+  - generic: Joe Developer · 12 min ago
+  - status
+  - button "Mark read":
+    - generic: mark_email_read
+  - generic: notifications
+  - button "Joe Developer invited you to UIReview team scheduling, Thu, Nov 12, 2026 10:00 AM EST to 11:00 AM EST":
+    - generic: Joe Developer invited you to UIReview team scheduling, Thu, Nov 12, 2026 10:00 AM EST to 11:00 AM EST
+  - generic: Joe Developer · 1 h ago
+  - status
+  - button "Mark read":
+    - generic: mark_email_read
+  - generic: notifications
+  - 'button "Your week of Oct 26 – Nov 1, 2026 was returned by John Doe: Friday has no time: add the testing you did, or log it as leave."':
+    - generic: "Your week of Oct 26 – Nov 1, 2026 was returned by John Doe: Friday has no time: add the testing you did, or log it as leave."
+  - generic: John Doe · 2 h ago
+  - status
+  - button "Mark read":
+    - generic: mark_email_read
+- generic: Earlier
+- list:
+  - generic: notifications
+  - 'button "Joe Developer mentioned you on Work Effort BOSS_UI_TASK: Review handoff @Bob Developer please confirm this disposable review handoff."':
+    - generic: "Joe Developer mentioned you on Work Effort BOSS_UI_TASK: Review handoff @Bob Developer please confirm this disposable review handoff."
+  - generic: Joe Developer · 1 h ago
+- link "Open in Commons":
+  - /url: /qapps/Commons/Notifications?inboxEnumId=NinNotifications
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

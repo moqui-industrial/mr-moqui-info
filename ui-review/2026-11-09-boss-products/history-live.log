@@ -1,0 +1,4 @@
+2026-11-10 03:19:28.220  INFO   [main] host::test_client  {"trace":[{"before":{"length":4,"url":"http://127.0.0.1:57820/qapps/Admin/Settings/SettingsHome?ownerApp=Products"},"after":{"length":5,"referrer":"http://127.0.0.1:57820/qapps/Admin/Settings/SettingsHome?ownerApp=Products","url":"http://127.0.0.1:57820/qapps/Products/Settings/Index"},"returned":"http://127.0.0.1:57820/qapps/Admin/Settings/SettingsHome?ownerApp=Products"},{"before":{"length":5,"url":"http://127.0.0.1:57820/qapps/Insights/Reports?ownerApp=Products"},"after":{"length":6,"referrer":"http://127.0.0.1:57820/qapps/Insights/Reports?ownerApp=Products","url":"http://127.0.0.1:57820/qapps/Products/Prices/CostHistory"},"returned":"http://127.0.0.1:57820/qapps/Insights/Reports?ownerApp=Products"}]}
+ReviewProbe > cold cross-app document navigation returns with one browser Back  PASSED (3.51s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 3.72s

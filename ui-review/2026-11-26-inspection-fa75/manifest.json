@@ -1,0 +1,127 @@
+{
+  "reviewBuild": "fa75eceb6d815e403eeee5bd90d9964b7f9f8268",
+  "binary": "target/debug/moqui",
+  "sha256": "da82399b8e1afa932dafe4fce7447f0d82bdb2890f9f5c499ed239c74390517b",
+  "build": "cargo build --offline -j4 -p moqui --no-default-features --features maximal,devtools",
+  "componentTrees": {
+    "framework": "e46185a86d4f9c7e07bb4dbdf06892e3e78a1b50",
+    "webroot": "e71b2741363aa50dd505b716078d50653c317e51",
+    "tools": "256f6c78414cb7de2b52bed981724440d8a20cae",
+    "basic-comms": "bc4bceaf25106d9ef36db6d8d8dd1bf9fb8d8c7b",
+    "dev-aide": "85a3f8ad0d3a2ad8f9880d335f04b406e69bc773",
+    "example": "e6b3508384594291991a75715b9fa2cdef7dd49b"
+  },
+  "reviewClock": "2026-11-26T18:38:24-06:00",
+  "browser": "headless Google Chrome, independent browser contexts",
+  "actors": [
+    "john.doe",
+    "sec.all.only",
+    "sec.none.only",
+    "sec.view.only",
+    "sec.lock.test",
+    "scoped identities declared in the named component and native fixtures"
+  ],
+  "fixtures": {
+    "standardAndMaterial": 19874,
+    "postgresPeer": 19876,
+    "statisticsAndPrivateDatabaseRuntime": 19877,
+    "intentionalConnectionFailure": 19875,
+    "controlledModel503": 19879,
+    "terminalRuntimePortSetting": 19881,
+    "otlpRuntime": 19882,
+    "sync": "UI_RECHECK",
+    "dashboard": "ui-recheck-map",
+    "galleryRecord": "EX_100",
+    "topic": "ServiceJobError",
+    "grantGroup": "SEC_VIEW_GROUP",
+    "etlRuns": [
+      "100002",
+      "100003"
+    ],
+    "otlpMarker": "browser-otlp-dc16538bc0564af099016100922527c8"
+  },
+  "result": {
+    "fixRechecks": 2,
+    "inspectionIds": [
+      "SYS-04",
+      "SYS-07",
+      "SYS-11",
+      "SYS-12",
+      "SYS-13",
+      "SYS-14",
+      "SYS-15",
+      "SYS-17",
+      "SYS-18",
+      "SYS-19",
+      "SYS-20",
+      "TOOL-06",
+      "TOOL-07",
+      "TOOL-11",
+      "TOOL-12",
+      "TOOL-13",
+      "TOOL-14",
+      "TOOL-15",
+      "MON-05",
+      "MON-06",
+      "MON-12",
+      "AI-01",
+      "AI-07",
+      "AI-20",
+      "COM-12",
+      "COM-14",
+      "COM-15",
+      "COM-16",
+      "SH-05",
+      "SH-11"
+    ],
+    "partial": 28,
+    "failedActivity": "TOOL-07",
+    "blockedActivity": "SH-11",
+    "nativeCasesPassed": 17,
+    "componentAndBrowserFeaturesPassed": 125,
+    "findings": [
+      "TOOL-UI-005 P2",
+      "SYS-UI-003 P3"
+    ]
+  },
+  "cleanup": {
+    "restoredInSession": [
+      "topic Show alert",
+      "EX_100 name",
+      "assist/write_ui policy removed",
+      "local database registration deleted",
+      "ingest key revoked",
+      "browser rendering reset to light"
+    ],
+    "destroyedDisposableState": [
+      "three served scratch databases",
+      "fixture accounts, visits, models and schedules in scratch databases",
+      "terminal, credential and local PostgreSQL peer files"
+    ],
+    "listenerCheck": "lsof -nP -iTCP:19874-19882 -sTCP:LISTEN returned no rows",
+    "rawEvidence": "Local and git-ignored. The owning Markdown ledgers retain the results."
+  },
+  "receipts": {
+    "additional.json": "b923088d4f346976fbbdee403bf361e719b483c80a2453b047b8417f97f87402",
+    "audience.txt": "3bfa6b16810900fe7ca955db7b38d960e7c2c6b31ba8f8a964143298385996bf",
+    "backup-catalog.json": "5dad182c890510b1773d32b3978d9c2bdb372a37490f00beae8a8277ede9f70c",
+    "consumers.txt": "5ca59510fe167a5b695fd276d77cd373c841bb95998dd08fb7434f507a37c21a",
+    "controls.json": "33b0a349e3c21d794df7b120b12793d64cfa28b2098933961d038c7d32351c29",
+    "data-controls.json": "f0f6e9f3ce58eb8e18febbb800255771ea36383a051fcbffc31d6e77de262c2b",
+    "etl.txt": "478c578437ee3571b9ee683e00ada3b0b187c0d637be9d57dde16a993f484280",
+    "finalwalk.json": "abcc89f5d3c63ea57913bed24e7a6bb13e06d008de4628a905188661fa9038e8",
+    "fixes.json": "9ca6bb51ca9539dd7bb3c9426e6552b0e9c6797d78cd8dadcb60612753402560",
+    "followup.json": "8191158bc0b20552d5ecc5bc8dcb10c8eb78efa1d0374b1f4dfd69572eada46d",
+    "hosts.txt": "e7195fb45cda5e2d1c6c400fa16f4496af4aba3b40315b474846905fe4a09f07",
+    "index.txt": "7c587a67c044eb0f23da83d3b52536a0fd3365434b136f6710bc8e5bf4535e8d",
+    "monitor-detail.json": "3d9e9ce820fac04eda14fd33ae828f5e92536b41b787b5846d567781c3e6b3f7",
+    "monitor.txt": "d746638f6d2e29a422122800b8563f7d255bec9122c01d58670feb2d34acd433",
+    "otlp-drill.json": "41bfcddbc65d0c75dd8435586b8cf8a4c473b30e9004ce09d16841ffce55f70f",
+    "policy.txt": "6b47420a3d5b4cc2dc3f4e5bdc76475230187d465183e0f472774d32d871d552",
+    "recovery.json": "ae61d0481715576c9a364cdd181c9445d62d2360d11ad7b649e05c593b3d39d1",
+    "services.txt": "4bbe54b683822bf44298165ad56f7b08882079d6911dc684c60151fb65efe51b",
+    "sessions.json": "d7df768bb8a8a8fa476f339c8c33007501113aa1006019b5763b9ff8d57951bd",
+    "tui.txt": "7fb3bcb54236a167fe96f8f64762a61ba8391b129db6d51a2da0abbf165e8c18",
+    "verified-controls.json": "fd373b471390cb1ebdd399d1e3862e1a72e219e4dbfa15582c38caeda21ec316"
+  }
+}

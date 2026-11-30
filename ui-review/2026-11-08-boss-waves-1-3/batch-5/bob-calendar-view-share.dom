@@ -1,0 +1,114 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Settings":
+      - text: Settings
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Calendars
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "2"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Bob Developer":
+      - generic "Bob Developer":
+        - generic: BD
+        - generic "online"
+- main:
+  - heading "Calendars" [level=5]
+  - button "New calendar":
+    - generic: New calendar
+  - button "Subscribe":
+    - generic: Subscribe
+  - button "Import .ics":
+    - generic: Import .ics
+  - generic: My calendars and calendars shared with me
+  - button "Collapse My calendars and calendars shared with me" [expanded]:
+  - separator
+  - generic: Calendar
+  - generic: Kind
+  - generic: Shared with
+  - generic: You
+  - text: Bob Developer
+  - generic: Default
+  - generic: Personal
+  - generic: John Doe
+  - generic: Yours
+  - button "Export as .ics":
+    - generic: download
+  - generic: Review shared calendar
+  - generic: Personal · Joe Developer
+  - generic: Make changes
+  - button "Export as .ics":
+    - generic: download
+  - generic: UIReview access calendar
+  - generic: Personal · Joe Developer
+  - generic: See all details
+  - button "Export as .ics":
+    - generic: download
+  - generic: Bob Developer
+  - button:
+  - button:
+  - button "Collapse Bob Developer" [expanded]:
+  - separator
+  - text: Bob Developer
+  - generic: Default
+  - paragraph: Personal
+  - generic: Shared with
+  - generic: John Doe
+  - generic: Free/busy only
+  - button "Stop sharing":
+    - generic: person_remove
+  - generic: Subscriptions
+  - button "Collapse Subscriptions" [expanded]:
+  - separator
+  - generic: Calendar
+  - generic: Address
+  - generic: Last read
+  - generic: Read
+  - generic: Status
+  - paragraph: No subscriptions · Subscribe to a holiday list, a school or a team calendar by its address
+  - generic: Phones and desktop apps (CalDAV)
+  - button "Collapse Phones and desktop apps (CalDAV)" [expanded]:
+  - separator
+  - paragraph: A phone or a calendar app logged in with your username bob.developer and an app password (Settings, Sync) finds all of these from http://bob.localhost:18090/dav/, with your tasks as a Tasks list. An app that asks for one calendar takes its address.
+  - generic: Calendar
+  - generic: CalDAV address
+  - generic: On the device
+  - generic: Bob Developer
+  - generic: http://bob.localhost:18090/dav/calendars/bob.developer/BOSS_DEMO_CAL_BOB/
+  - generic: Read and change
+  - generic: Review shared calendar
+  - generic: http://bob.localhost:18090/dav/calendars/bob.developer/BOSS_UI_CAL/
+  - generic: Read and change
+  - generic: UIReview access calendar
+  - generic: http://bob.localhost:18090/dav/calendars/bob.developer/100051/
+  - generic: Read only
+  - link "Set up a device":
+    - /url: /qapps/Commons/Settings/Sync
+    - generic: sync
+    - text: Set up a device
+  - generic: Google and Microsoft 365
+  - button "Collapse Google and Microsoft 365" [expanded]:
+  - separator
+  - paragraph: "Coming later: a Google or Microsoft 365 account as a subscription. Until then, subscribe here to the calendar's secret iCal address."
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

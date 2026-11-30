@@ -1,0 +1,20 @@
+{
+  "actor": "Bob Developer",
+  "userId": "ORG_ZIZI_BD",
+  "origin": "http://bob.localhost:18090",
+  "recordEntity": "mantle.work.effort.WorkEffort",
+  "positiveRecordId": "BOSS_UI_TASK",
+  "negativeRecordId": "BOSS_UI_OTHER_TASK",
+  "surfaces": {
+    "Chatter": {
+      "positive": "/apps/Commons/Chatter/chatterData?recordEntity=mantle.work.effort.WorkEffort&recordId=BOSS_UI_TASK",
+      "negative": "/apps/Commons/Chatter/chatterData?recordEntity=mantle.work.effort.WorkEffort&recordId=BOSS_UI_OTHER_TASK"
+    },
+    "RecordFiles": {
+      "positive": "/apps/Commons/RecordFiles/filesData?recordEntity=mantle.work.effort.WorkEffort&recordId=BOSS_UI_TASK",
+      "negative": "/apps/Commons/RecordFiles/filesData?recordEntity=mantle.work.effort.WorkEffort&recordId=BOSS_UI_OTHER_TASK"
+    }
+  },
+  "positiveOutcome": "visible true, matching fixture identity and two task files",
+  "negativeOutcome": "visible false only; no record fields"
+}

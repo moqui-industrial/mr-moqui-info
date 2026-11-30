@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.TimeEntries" tests="7" failures="0" errors="0" skipped="0" time="3.488">
+  <properties><property name="file" value="mr-boss/test/Projects/TimeEntries.spec.js"/></properties>
+  <testcase name="joe logs time in TimeEntries&apos; dialog and finds it; bob, his line manager, sees it read only; john.doe sees it with the rates and the print link" classname="mr-boss.TimeEntries" time="0.948"></testcase>
+  <testcase name="the bulk changes keep the lock: a submitted week&apos;s entry changes only in its money, by john.doe; an open week&apos;s is moved and retyped" classname="mr-boss.TimeEntries" time="0.413"></testcase>
+  <testcase name="joe imports a Time entries CSV through the wizard: the bad rows are named and the others imported; the same file again skips them" classname="mr-boss.TimeEntries" time="0.634"></testcase>
+  <testcase name="the Today source gives joe&apos;s running timer and his week to submit; Stop in the Today panel stops the timer" classname="mr-boss.TimeEntries" time="0.576"></testcase>
+  <testcase name="ProjectDetail&apos;s Time tab renders the project&apos;s time with its totals; a work item&apos;s All time shows the time logged on it" classname="mr-boss.TimeEntries" time="0.266"></testcase>
+  <testcase name="TimeSettings keeps the policy and the work types offered; MyTime and the entry dialog offer them" classname="mr-boss.TimeEntries" time="0.182"></testcase>
+  <testcase name="a Projects manager who is not payroll: joe&apos;s worker rate is left out of his row and the dialog, and saving one is refused" classname="mr-boss.TimeEntries" time="0.230"></testcase>
+</testsuite>

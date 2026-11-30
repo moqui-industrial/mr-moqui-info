@@ -1,0 +1,42 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - button "Moderation":
+      - text: Moderation
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Review
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "1"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+    - button "Messages":
+    - button "Missed calls":
+    - button "Review Other staff":
+      - generic "Review Other staff":
+        - generic: RS
+        - generic "online"
+- main:
+  - link "Moderation":
+    - /url: /qapps/Comms/Moderation/Queue?scope=-aQOGb6vqE6ccpWM-Bp61XEJBn75lekL%7C100102
+    - generic: arrow_back
+    - text: Moderation
+  - generic: Review
+  - button "Collapse Review" [expanded]:
+  - separator
+  - paragraph: This item is not in a site or category you moderate, or it was already decided.
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

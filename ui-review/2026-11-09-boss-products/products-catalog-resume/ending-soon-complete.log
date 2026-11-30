@@ -1,0 +1,9 @@
+2026-11-10 04:29:33.841  WARN   [main] host::test_client  Scheduled raw "1795580940000" requested 2026-11-25 04:29 zone UTC futureepoch 1795580940000 reloadedinput 2026-11-25 04:29
+2026-11-10 04:29:34.561  WARN   [main] host::test_client  Actual Summary BOSS_PRD_OWN salesDiscontinuationDate 2026-11-25 04:29 (UTC), epoch1795580940000; Home Ending soon 0→1; native card opened list=discontinuingSoon containing correctid
+2026-11-10 04:29:36.723  WARN   [main] host::test_client  Restored BOSS_PRD_OWN salesDiscontinuationDate=null through Summary; reload Homecount 0 and endingsoonlist excludes product; no lifecycle/price/stock changes
+EndingSoonReview > a future sales-discontinuation date adds one Home item and the card opens that product; restoring removes it  PASSED (5.97s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 6.13s
+Feature time by component (serial):
+  products-catalog-resume: 6.0s (no test/budget)
+Output: /tmp/products-catalog-resume/ending-soon-complete

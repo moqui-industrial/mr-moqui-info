@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.Billing" tests="6" failures="0" errors="0" skipped="0" time="3.063">
+  <properties><property name="file" value="mr-boss/test/Projects/Billing.spec.js"/></properties>
+  <testcase name="the demo: SUPP is unbilled for Brightwater, on Home and SUPP&apos;s header too; its draft invoice bills Joe&apos;s approved week, 40 h at 140 in a line, with the 10 entries behind it; Home&apos;s blocks" classname="mr-boss.Billing" time="0.965"></testcase>
+  <testcase name="the invoice dialog refuses nothing selected, and a project with no client; joe.developer may not invoice or see what is unbilled" classname="mr-boss.Billing" time="0.259"></testcase>
+  <testcase name="a draft&apos;s header edited: Net 15 moves the due date; a line removed frees its time; the invoice cancelled frees the rest" classname="mr-boss.Billing" time="0.154"></testcase>
+  <testcase name="a rate edited (amount and thru) and ended; ended rates are listed on asking" classname="mr-boss.Billing" time="0.087"></testcase>
+  <testcase name="the billing settings saved and shown again" classname="mr-boss.Billing" time="0.110"></testcase>
+  <testcase name="a narrow project billing editor sends only a linked visible invoice without general invoice read authority" classname="mr-boss.Billing" time="1.369"></testcase>
+</testsuite>

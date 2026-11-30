@@ -1,0 +1,17 @@
+CatalogAssociationReview > equivalent associations read from both products and the generic route refuses packaging semantics  FAILED (7.84s)  products-catalog-resume/test/client/CatalogAssociationReview.spec.js:25
+
+Failures:
+
+FAILED CatalogAssociationReview > equivalent associations read from both products and the generic route refuses packaging semantics
+    [assertion in expect at products-catalog-resume/test/client/CatalogAssociationReview.spec.js:25]
+    Assertion failed: assert.ok
+    
+    value: false
+      attachment: /tmp/products-catalog-resume/association-evidence/failed-equivalent-associations-read-from-both-products-and-the-generic-route-refuses-pa-1-2.png
+      attachment: /tmp/products-catalog-resume/association-evidence/failed-equivalent-associations-read-from-both-products-and-the-generic-route-refuses-pa-1-2.txt
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 8.00s
+Feature time by component (serial):
+  products-catalog-resume: 7.8s (no test/budget)
+Output: /tmp/products-catalog-resume/association-evidence
+1 test failure(s)

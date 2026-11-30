@@ -1,0 +1,137 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Search":
+    - button "Create":
+    - button "Today, Chat, Notifications":
+      - status: "4"
+    - separator
+    - button "Mail":
+      - status: "2"
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - heading "Contacts" [level=5]
+  - button "New contact":
+    - generic: New contact
+  - link "Import":
+    - /url: /qapps/Commons/Contacts/Import/Source
+    - button "Import":
+      - generic: upload_file
+      - text: Import
+  - link "Print":
+    - /url: /apps/Commons/Contacts/List?renderMode=html-print&find=Y&scope=BOSS_DEMO_BOOK_JOE&text=UIReview-%C3%89lodie
+    - button "Print":
+      - generic: print
+      - text: Print
+  - button "Contacts":
+    - generic: Contacts
+  - generic "UIReview-Élodie Dubois 山田":
+    - generic: U山
+  - heading "UIReview-Élodie Dubois 山田" [level=5]
+  - button "Star":
+    - generic: star_border
+  - generic: Person · 100237
+  - link "Email":
+    - /url: /qapps/Comms/Inbox/Compose?to=ui-review.elodie%40example.invalid&recordEntity=mantle.party.Party&recordId=100237
+    - button "Email":
+      - generic: Email
+  - button "New event":
+    - generic: New event
+  - button "New task":
+    - generic: New task
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - alert:
+    - generic: lock
+    - generic: Private · in My Contacts · Link it to a directory party to share it with your organization.
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Activity":
+      - generic: Activity
+    - tab "Calendar":
+      - generic: Calendar
+    - tab "Tasks":
+      - generic: Tasks
+    - tab "Requests":
+      - generic: Requests
+    - tab "Files":
+      - generic: Files
+    - tab "Consent":
+      - generic: Consent
+    - generic: chevron_left
+    - generic: chevron_right
+  - separator
+  - generic: Name
+  - button "Edit":
+    - generic: Edit
+  - button "Collapse Name" [expanded]:
+  - separator
+  - generic: Full name
+  - textbox "Full name": UIReview-Élodie Dubois 山田
+  - generic: About
+  - textbox "About": Unicode, comma, semicolon; and a newline. Second line.
+  - generic: Contact info
+  - link:
+    - /url: /qapps/Commons/Contacts?partyId=100237&tab=overview&showExpired=Y
+  - button "Add":
+    - generic: Add
+  - button "Collapse Contact info" [expanded]:
+  - separator
+  - link "ui-review.elodie@example.invalid":
+    - /url: mailto:ui-review.elodie@example.invalid
+  - generic: Email · Primary Address
+  - button:
+  - button "Remove":
+    - generic: delete
+  - link "+1 555 010-0145":
+    - /url: tel:+15550100145
+  - generic: Phone · Mobile
+  - button:
+  - button "Remove":
+    - generic: delete
+  - generic: Addresses
+  - button "Add":
+    - generic: Add
+  - button "Collapse Addresses" [expanded]:
+  - separator
+  - paragraph: No address yet
+  - generic: Organization and title
+  - button "Add":
+    - generic: Add
+  - button "Collapse Organization and title" [expanded]:
+  - separator
+  - paragraph: No organization
+  - generic: Relationships
+  - button "Add":
+    - generic: Add
+  - button "Collapse Relationships" [expanded]:
+  - separator
+  - paragraph: No relationships
+  - generic: Books and groups
+  - button "Collapse Books and groups" [expanded]:
+  - separator
+  - generic: My Contacts
+  - generic: UIReview
+  - button:
+  - button "Remove from the book":
+    - generic: bookmark_remove
+  - generic: Notes
+  - button "Collapse Notes" [expanded]:
+  - separator
+  - generic: New note
+  - textbox "New note"
+  - button "Add note":
+    - generic: Add note
+  - paragraph: No notes
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

@@ -1,0 +1,33 @@
+ProductsVariantResponses > late preview success and failure cannot overwrite a different source or release its pending preview  PASSED (0.31s)
+ProductsVariantResponses > confirmation belongs to the displayed selection and cannot submit a replacement source  PASSED (0.52s)
+ProductsVariantResponses > operation changes discard old results and prevent a delayed operation answer from replacing the new one  PASSED (1.22s)
+ProductsVariantResponses > leaving the component invalidates callbacks instead of refreshing a different page  PASSED (0.73s)
+ProductsVariantResponses > long complete feature keys stay within the phone-width combination list  FAILED (0.35s)  mr-boss/test/client/Products/ProductsVariantResponses.spec.js:181
+ProductsVariantResponses > destination parameters cannot start requests while the departing variant component is still mounted  FAILED (0.36s)  mr-boss/test/client/Products/ProductsVariantResponses.spec.js:194
+
+Failures:
+
+FAILED ProductsVariantResponses > long complete feature keys stay within the phone-width combination list
+    [assertion in expect at mr-boss/test/client/Products/ProductsVariantResponses.spec.js:181]
+    Assertion failed: assert.ok
+    
+    value: false
+    
+    {"client":375,"key":[{"client":307,"scroll":307,"wrap":"anywhere"}],"scroll":416}
+      attachment: /tmp/products-catalog-resume/variant-departure-before/failed-long-complete-feature-keys-stay-within-the-phone-width-combination-list-1.png
+      attachment: /tmp/products-catalog-resume/variant-departure-before/failed-long-complete-feature-keys-stay-within-the-phone-width-combination-list-1.txt
+
+FAILED ProductsVariantResponses > destination parameters cannot start requests while the departing variant component is still mounted
+    [assertion in expect at mr-boss/test/client/Products/ProductsVariantResponses.spec.js:194]
+    Assertion failed: assert.equal
+    
+    actual:   2
+    expected: 1
+      attachment: /tmp/products-catalog-resume/variant-departure-before/failed-destination-parameters-cannot-start-requests-while-the-departing-variant-compone-1.png
+      attachment: /tmp/products-catalog-resume/variant-departure-before/failed-destination-parameters-cannot-start-requests-while-the-departing-variant-compone-1.txt
+
+6 features: 4 passed, 2 failed, 0 ignored, 0 skipped; 1 specs in 4.28s
+Feature time by component (serial):
+  mr-boss: 3.5s of 57s
+Output: /tmp/products-catalog-resume/variant-departure-before
+2 test failure(s)

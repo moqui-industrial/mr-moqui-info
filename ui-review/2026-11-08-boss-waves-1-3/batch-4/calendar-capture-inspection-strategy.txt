@@ -1,0 +1,73 @@
+Read-only calendar invitation/output inspection strategy
+Runtime: <tmp>/boss-ui-review-data. Coordinator owns every runtime/DB action; this preparation only read source.
+
+Observed event 100033 uses Joe organizer and Bob invitee, both with user accounts. mantle.work.EventServices.send#EventInvitations sends an EventInvitation notification for such an attendee; Bob's RSVP sends EventInvitationResponse to Joe. It does not create invite.ics or reply.ics email for this internal-user pair. User notification preferences could independently email a generic notification, but that is not the external iMIP invitation branch. Absence of captured invitation mail is therefore expected, not a failure of this observed path.
+
+Coordinator can run these read-only SQL queries through its already-established isolated database connection. Use the connection/socket discovery already owned by the coordinator; never print pgpass, .env, account credentials or app-password hashes. Default physical entity tables use the underscored names shown; qualify the already-selected application schema if the configured database requires it.
+
+SELECT work_effort_id, party_id, role_type_id, status_id, comments,
+       invitation_sent_date, invitation_digest, from_date, thru_date
+FROM work_effort_party
+WHERE work_effort_id = '100033'
+ORDER BY party_id, role_type_id, from_date;
+
+SELECT n.notification_message_id, n.topic, n.sent_date, n.title_text,
+       n.link_text, n.message_json, u.user_id, u.viewed_date
+FROM notification_message n
+JOIN notification_message_user u USING (notification_message_id)
+WHERE n.record_entity_name = 'mantle.work.effort.WorkEffort'
+  AND n.record_id = '100033'
+  AND n.topic IN ('EventInvitation', 'EventInvitationResponse')
+ORDER BY n.sent_date, n.notification_message_id, u.user_id;
+
+Expected inspection: active Bob WorkEffortParty after the final Maybe is WeptTentative, with the entered note in comments. Invitation response payloads identify response, responseText, statusId, responderPartyId/name and message. The two observed Yes then Maybe actions should be represented by their respective response notifications if both persisted; do not infer intermediate history solely from the final WorkEffortParty row.
+
+SELECT work_effort_id, work_effort_name, status_id, owner_party_id,
+       estimated_start_date, estimated_completion_date, location
+FROM work_effort WHERE work_effort_id = '100033';
+
+For actual email only (for example a non-user attendee added in a separately documented local captured-send step), first discover event title using the query above, then filter by that exact disposable title:
+
+SELECT email_message_id, email_template_id, status_id, subject,
+       from_address, to_addresses, sent_date, body_text
+FROM email_message
+WHERE email_template_id = 'MANTLE_CALENDAR_EMAIL'
+  AND subject LIKE '%' || (SELECT work_effort_name FROM work_effort WHERE work_effort_id = '100033') || '%'
+ORDER BY sent_date NULLS LAST, email_message_id;
+
+SELECT email_message_id, file_name, content_type, file_size, attachment_location
+FROM email_message_attachment
+WHERE email_message_id IN (
+  SELECT email_message_id FROM email_message
+  WHERE email_template_id = 'MANTLE_CALENDAR_EMAIL'
+    AND subject LIKE '%' || (SELECT work_effort_name FROM work_effort WHERE work_effort_id = '100033') || '%'
+)
+ORDER BY email_message_id, email_message_attachment_id;
+
+Important storage limit: send#EmailTemplate defaults createEmailMessage=true, so its message headers/body/status normally persist. Its contentText attachment parameters are assembled directly into the outgoing Letter, however; this path does not create EmailMessageAttachment rows/resources for those parameters. Empty attachment-row results do not prove no ICS was assembled. Event invitations return the original outgoing iMIP text in send#EventInvitations.icsTextMap keyed by the external attendee's party ID. BOSS's send#Invitations wrapper omits that output. A past UI request's exact attachment bytes are not recoverable from the ordinary persisted mail rows in this implementation.
+
+MailCapture is in-memory per server factory, holds at most 500 messages, and is lost on restart. Its getMessages answers subject/from/to/bodyText/messageId/attachmentNames/headers/capturedDate, but no attachment bytes. A new CLI test factory will not see the live server's capture. In an already-authorized same-server script context, this strictly filtered read is suitable:
+
+const event = ec.entity.find('mantle.work.effort.WorkEffort').condition('workEffortId', '100033').one()
+const title = String(event?.workEffortName || '')
+const capture = ec.factory.getTool('MailCapture')
+const rows = title ? Array.from(capture.getMessages()).filter(row => String(row.subject || '').includes(title)) : []
+rows.map(row => ({subject:row.subject, toList:row.toList, bodyText:row.bodyText,
+  messageId:row.messageId, attachmentNames:row.attachmentNames, capturedDate:row.capturedDate}))
+
+Do not clear/reset the capture or print all unrelated captured messages. This read does not prove delivery to a remote provider. For a new captured external invitation, a non-user example.invalid attendee and a configured nonempty SMTP host are required even with mail_capture_sends=true: send_template checks host before calling capture. A safe configuration check selects only a boolean, not server credentials:
+
+SELECT t.email_template_id, t.email_server_id,
+       COALESCE(length(trim(s.smtp_host)) > 0, false) AS smtp_host_configured
+FROM email_template t LEFT JOIN email_server s USING (email_server_id)
+WHERE t.email_template_id = 'MANTLE_CALENDAR_EMAIL';
+
+If the host is empty, record the successful external-capture fixture as unavailable; a separately authorized isolated-fixture adjustment can supply a harmless local host with capture confirmed. Do not claim success from invitationSentDate alone, since an empty SMTP host logs a warning and returns no message ID rather than throwing.
+
+For file output already offered by the actual UI, use EventDetail Export .ics and inspect the downloaded file. That is METHOD:PUBLISH, not an invitation METHOD:REQUEST and not Bob's METHOD:REPLY. A read-only reconstruction can call get#EventIcsMaps(workEffortIdList:['100033']) and ICalendar.write({method:'REQUEST',events:eventMapList}), but must be labeled regenerated content, not the original emitted attachment. To inspect original REQUEST bytes in a future explicitly captured retest, retain the send#EventInvitations.icsTextMap from that exact sending call in ignored local evidence; do not alter the product solely to expose it.
+
+DC-10 source/UI boundaries
+- Settings/Calendars Share uses With/shareUserId and They may/permissionEnumId; it refuses missing shareUserId and has no Publish action. get#CalendarSettings excludes publishToken shares without a user/group/party. Anonymous PublishedCalendar route exists, but publishing through the current user's UI is a source gap to confirm in browser and explicitly defer. Existing public-route regression creates tokens via Mantle service setup; this is not an end-user publishing journey.
+- Settings/Sync does implement New app password (name -> createAppPassword) and one-time session display, Devices and Revoke. Only name/createdDate/lastUsedDate and revocation outcome should enter evidence, never generated password/hash/salt. These are implemented UI controls, not an absent feature; actual credential actions remain subject to browser-tool action policy.
+- get#SyncAddresses returns enabled, username, serverHost, davUrl, principalUrl, filesUrl, calendarsUrl, addressBooksUrl, sftpUrl, driveUrl, driveSftpPath. With the actual returned DAV base (not an assumed hostname), Joe's suffixes are principals/joe.developer/, files/joe.developer/, calendars/joe.developer/ and addressbooks/joe.developer/. Calendar/contact homes are null when their adapters are absent. SFTP is null when SSH/drives are disabled; driveUrl/driveSftpPath require an allowed driveId.
+- Never record publication tokens, one-time app passwords, .env or server credentials. Anonymous route testing from a coordinator-created disposable token fixture must be labeled separately from the missing publishing UI and from actual device-sync success.

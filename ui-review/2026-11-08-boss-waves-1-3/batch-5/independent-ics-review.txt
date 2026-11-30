@@ -1,0 +1,14 @@
+Independent inspection of actual EventDetail export
+
+Artifact: <home>/Downloads/UIReview-team-scheduling.ics
+Context: event 100033, organizer Joe Developer, invitee Bob Developer, Joe's actual timezone US/Eastern, Thursday November 12 2026 10:00-11:00. This is the actual downloaded METHOD:PUBLISH event export, not a captured METHOD:REQUEST invitation or METHOD:REPLY response.
+
+The 1036-byte UTF-8 file has 43 actual CRLF lines and no literal escaped CRLF separators. It contains exactly one complete VCALENDAR and one VEVENT. UID is mantle-100033, summary/calendar name UIReview team scheduling, STATUS:CONFIRMED. Organizer is Joe Developer at the fixture's joe.developer@test.com address.
+
+DTSTART;TZID=US/Eastern:20261112T100000 and DTEND;TZID=US/Eastern:20261112T110000 agree with the browser event caption and form. The included VTIMEZONE supplies EST -0500 after the first Sunday in November, and EDT -0400 after the second Sunday in March. Independent Python zoneinfo conversion confirms the exported interval is 2026-11-12T15:00:00Z through 16:00:00Z. The UI's local hour was not mislabeled as UTC.
+
+The folded ATTENDEE line unfolds to Bob Developer with ROLE=REQ-PARTICIPANT, PARTSTAT=TENTATIVE, RSVP=TRUE and his fixture mailto address. PARTSTAT=TENTATIVE matches the final Maybe displayed in organizer-rsvp-maybe.dom; the earlier bob-rsvp-yes.dom belongs to the earlier Yes state and is not the final export state. A DISPLAY alarm is present at -PT10M. DTSTAMP and LAST-MODIFIED are UTC instants; a response stored on WorkEffortParty need not change the event row's LAST-MODIFIED.
+
+No syntax/content discrepancy is established in this sample export. This inspection does not claim recurrence/DST export coverage, outside-recipient delivery or acceptance by a third-party calendar client. Joe/Bob internal invitations and replies use persisted notifications; no email invitation attachment is expected for this pair.
+
+No database, test or runtime commands executed; the only computation read the downloaded file and converted its times locally.

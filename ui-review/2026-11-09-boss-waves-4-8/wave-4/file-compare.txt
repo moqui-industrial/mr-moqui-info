@@ -1,0 +1,240 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Files
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons
+      - generic: hub
+      - generic: Commons
+    - link "Home":
+      - /url: /qapps/Commons/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Contacts":
+      - /url: /qapps/Commons/Contacts/List
+      - generic: contacts
+      - generic: Contacts
+    - link "Calendar":
+      - /url: /qapps/Commons/Calendar
+      - generic: calendar_month
+      - generic: Calendar
+    - link "Tasks":
+      - /url: /qapps/Commons/Tasks/List
+      - generic: task_alt
+      - generic: Tasks
+    - link "Requests":
+      - /url: /qapps/Commons/Requests/List
+      - generic: support
+      - generic: Requests
+    - link "Files":
+      - /url: /qapps/Commons/Files?drive=100001&path=W4+review
+      - generic: folder
+      - generic: Files
+    - link "Knowledge":
+      - /url: /qapps/Commons/Knowledge
+      - generic: menu_book
+      - generic: Knowledge
+    - link "Notes":
+      - /url: /qapps/Commons/Notes
+      - generic: sticky_note_2
+      - generic: Notes
+    - link "Notifications":
+      - /url: /qapps/Commons/Notifications
+      - generic: notifications
+      - generic: Notifications
+    - link "Settings":
+      - /url: /qapps/Commons/Settings/Index
+      - generic: settings
+      - generic: Settings
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - generic: Search files
+  - textbox "Search files"
+  - button "Search":
+  - button "Everywhere":
+    - generic: Everywhere
+  - button "Sort":
+    - generic: Name
+  - button "List" [pressed]:
+  - button "Grid":
+  - button "Details":
+  - separator
+  - button "New":
+    - generic: New
+  - list:
+    - button "My files":
+      - generic: home_storage
+      - generic: My files
+    - generic: Drives
+    - button "Team":
+      - generic: folder_shared
+      - generic: Team
+    - button "Website":
+      - generic: history
+      - generic: Website
+    - button "Manage drives":
+      - generic: settings
+      - generic: Manage drives
+    - button "Records":
+      - generic: inventory_2
+      - generic: Records
+    - separator
+    - button "Shared with me":
+      - generic: folder_shared
+      - generic: Shared with me
+      - status: "1"
+    - button "Shared by me":
+      - generic: share
+      - generic: Shared by me
+    - button "Recent":
+      - generic: schedule
+      - generic: Recent
+    - button "Favorites":
+      - generic: star
+      - generic: Favorites
+    - separator
+    - button "Trash":
+      - generic: delete
+      - generic: Trash
+  - separator
+  - generic: Storage · My files
+  - generic: 82 B used
+  - separator
+  - button "My files":
+    - generic: My files
+  - generic: chevron_right
+  - button "W4 review" [disabled]:
+    - generic: W4 review
+  - button "Upload":
+    - generic: Upload
+  - button "New folder":
+    - generic: New folder
+  - button "All":
+    - generic: All
+  - button "Folders":
+    - generic: folder
+    - generic: Folders
+  - button "Documents":
+    - generic: article
+    - generic: Documents
+  - button "Images":
+    - generic: image
+    - generic: Images
+  - button "Audio and video":
+    - generic: movie
+    - generic: Audio and video
+  - button "Archives":
+    - generic: folder_zip
+    - generic: Archives
+  - list:
+    - checkbox "Select all":
+    - text: Name
+    - generic: arrow_upward
+    - generic: Modified
+    - generic: By
+    - generic: Size
+    - separator
+    - button "Select roundtrip.txt roundtrip.txt 9:57 PM Bob Developer 44 B Actions":
+      - checkbox "Select roundtrip.txt":
+      - generic: description
+      - generic: roundtrip.txt
+      - generic: 9:57 PM
+      - generic: Bob Developer
+      - generic: 44 B
+      - button "Actions":
+  - separator
+  - generic: description
+  - generic: roundtrip.txt
+  - button "Close":
+  - separator
+  - tablist:
+    - tab "Details":
+      - generic: Details
+    - tab "Sharing":
+      - generic: Sharing
+    - tab "Versions" [selected]:
+      - generic: Versions
+    - tab "Activity":
+      - generic: Activity
+  - separator
+  - list:
+    - generic: "02"
+    - generic: Current
+    - generic: Nov 8, 2026 9:57 PM · Bob Developer
+    - generic: Bob review revision
+    - button "Version actions":
+    - generic: "01"
+    - generic: Nov 8, 2026 9:55 PM · Joe Developer
+    - button "Version actions":
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- dialog:
+  - generic: Compare 01 → current · 1 added, 1 removed
+  - button "Close dialog":
+  - separator
+  - table:
+    - rowgroup:
+      - row "01 current":
+        - columnheader "01"
+        - columnheader "current"
+        - columnheader
+        - columnheader
+    - rowgroup:
+      - row "@@ -1 +1 @@":
+        - cell
+        - cell
+        - cell
+        - cell "@@ -1 +1 @@"
+      - row "1 - Wave 4 disposable file — Joe version one.":
+        - cell "1"
+        - cell
+        - cell "-"
+        - cell "Wave 4 disposable file — Joe version one.":
+          - text: Wave 4 disposable file —
+          - deletion: Joe
+          - text: version
+          - deletion: one.
+      - row "1 + Wave 4 disposable file — Bob version two.":
+        - cell
+        - cell "1"
+        - cell "+"
+        - cell "Wave 4 disposable file — Bob version two.":
+          - text: Wave 4 disposable file —
+          - insertion: Bob
+          - text: version
+          - insertion: two.

@@ -1,0 +1,497 @@
+URL: http://127.0.0.1:57820/qapps/Products/Prices/PriceExplain?productId=BOSS_PRD_OWN&organizationPartyId=ORG_ZIZI_SERVICES&direction=sales&priceListId=BOSS_PRICE_LIST&priceUomId=USD&quantity=1&quantityUomId=OTH_ea
+
+Problems:
+(none)
+
+Text:
+menu
+Products
+arrow_drop_down
+Pricing & costs
+/
+Explain price
+search
+Search
+⌘K
+add
+today
+chat
+notifications
+1
+mail
+forum
+phone_missed
+CR
+Prices
+Price lists
+Explain price
+Price history
+Standard costs
+Cost roll-up
+Cost history
+Transaction price context
+expand_less
+Product ID
+Organization
+Ziziwork Services (ORG_ZIZI_SERVICES)
+arrow_drop_down
+Direction
+Sales
+arrow_drop_down
+Vendor ID
+Customer ID
+Currency
+USD · United States Dollar
+arrow_drop_down
+Quantity
+Quantity unit
+Each/Piece (OTH_ea)
+cancel
+arrow_drop_down
+event
+Effective date
+access_time
+Explicit price list
+Services catalog policy (BOSS_PRICE_LIST)
+cancel
+arrow_drop_down
+Agreement ID
+Agreement item
+Store ID
+Term unit ID
+Ship-to country ID
+Bill-to country ID
+Calculate price
+
+Product BOSS_PRD_OWN · Organization ORG_ZIZI_SERVICES · Quantity 1 OTH_ea · sales
+
+Resolved price
+expand_less
+Available
+Unit price
+Currency
+List price
+Source
+Base price row
+Price list
+Dated rule
+Tax included
+
+Order promotions and final tax calculation are excluded.
+
+Price explanation
+expand_less
+Step
+	
+Action
+	
+Source
+	
+Eligible
+	
+Reason
+	
+Quantity
+	
+Unit
+	
+Currency
+	
+Before
+	
+Operation
+	
+Operand
+	
+After
+
+
+1
+	
+base-candidate
+	
+BOSS_PRICE_NEXT
+	
+No
+	
+Outside effective interval
+	
+1
+	
+Each/Piece
+	
+USD
+	
+	
+	
+	
+16
+
+
+2
+	
+base-candidate
+	
+100001
+	
+No
+	
+Outside effective interval
+	
+1
+	
+Each/Piece
+	
+USD
+	
+	
+	
+	
+24
+
+
+3
+	
+base-candidate
+	
+BOSS_PRICE_SALES
+	
+Yes
+	
+Eligible
+	
+1
+	
+Each/Piece
+	
+USD
+	
+	
+	
+	
+15
+
+
+4
+	
+base-candidate
+	
+100002
+	
+No
+	
+Outside effective interval
+	
+1
+	
+Each/Piece
+	
+USD
+	
+	
+	
+	
+17
+
+
+5
+	
+base-candidate
+	
+100000
+	
+No
+	
+Outside effective interval
+	
+1
+	
+Each/Piece
+	
+USD
+	
+	
+	
+	
+23
+
+
+6
+	
+base-selected
+	
+BOSS_PRICE_SALES
+	
+Yes
+	
+Selected dated base price
+	
+1
+	
+Each/Piece
+	
+USD
+	
+	
+	
+	
+15
+
+
+7
+	
+rule-candidate
+	
+BOSS_PRICE_RULE
+	
+Yes
+	
+First eligible rule in sequence
+	
+1
+	
+Each/Piece
+	
+USD
+	
+	
+	
+	
+
+
+8
+	
+base-candidate
+	
+BOSS_PRICE_NEXT
+	
+No
+	
+Outside effective interval
+	
+1
+	
+Each/Piece
+	
+USD
+	
+	
+	
+	
+16
+
+
+9
+	
+base-candidate
+	
+100001
+	
+No
+	
+Outside effective interval
+	
+1
+	
+Each/Piece
+	
+USD
+	
+	
+	
+	
+24
+
+
+10
+	
+base-candidate
+	
+BOSS_PRICE_SALES
+	
+Yes
+	
+Eligible
+	
+1
+	
+Each/Piece
+	
+USD
+	
+	
+	
+	
+15
+
+
+11
+	
+base-candidate
+	
+100002
+	
+No
+	
+Outside effective interval
+	
+1
+	
+Each/Piece
+	
+USD
+	
+	
+	
+	
+17
+
+
+12
+	
+base-candidate
+	
+100000
+	
+No
+	
+Outside effective interval
+	
+1
+	
+Each/Piece
+	
+USD
+	
+	
+	
+	
+23
+
+
+13
+	
+rule-base
+	
+BOSS_PRICE_RULE
+	
+Yes
+	
+	
+1
+	
+Each/Piece
+	
+USD
+	
+	
+typed
+	
+	
+15
+
+
+14
+	
+percentage
+	
+	
+	
+	
+1
+	
+Each/Piece
+	
+USD
+	
+15
+	
+	
+-10
+	
+13.50
+
+
+15
+	
+adjustment
+	
+	
+	
+	
+1
+	
+Each/Piece
+	
+USD
+	
+13.50
+	
+	
+0
+	
+13.50
+
+
+16
+	
+rounding
+	
+	
+	
+	
+1
+	
+Each/Piece
+	
+USD
+	
+13.50
+	
+	
+0.05
+	
+13.50
+
+
+17
+	
+bounds
+	
+	
+	
+	
+1
+	
+Each/Piece
+	
+USD
+	
+13.50
+	
+	
+	
+13.50
+
+
+18
+	
+list-selected
+	
+BOSS_PRICE_LIST
+	
+Yes
+	
+	
+1
+	
+Each/Piece
+	
+USD
+	
+	
+	
+	
+13.50
+Built on MR Moqui 0.1.0
+Site Map

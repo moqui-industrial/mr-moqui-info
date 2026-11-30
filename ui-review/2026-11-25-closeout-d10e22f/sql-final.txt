@@ -1,0 +1,5 @@
+SqlServices > a read-only run returns rows and the user sees it in the history; a write needs the confirmation  PASSED (0.03s)
+SqlServices > saved queries are the owner's to change; the catalog maps entities to their tables; the database's stats read  PASSED (0.02s)
+SqlServices > a user without SQL_RUNNER_WEB is refused the SQL services  PASSED (0.06s)
+SqlServices > with authorization on, the service itself asks for all actions on the Tools app  PASSED (0.06s)
+4 features: 4 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 3.83s

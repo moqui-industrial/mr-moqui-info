@@ -1,0 +1,18 @@
+WebrootVue.qvt > find and compact checkbox controls name their field and preserve keyboard values  FAILED (3.13s)  webroot/test/client/WebrootVue.qvt.spec.js:173
+
+Failures:
+
+FAILED WebrootVue.qvt > find and compact checkbox controls name their field and preserve keyboard values
+    [assertion in expect at webroot/test/client/WebrootVue.qvt.spec.js:173]
+    Assertion failed: assert.deepEqual
+    
+    actual:   {0: "Y"}
+    expected: ["Y"]
+      attachment: runtime/tmp/test-client/20261109-013834-69875/failed-find-and-compact-checkbox-controls-name-their-field-and-preserve-keyboard-values-1.png
+      attachment: runtime/tmp/test-client/20261109-013834-69875/failed-find-and-compact-checkbox-controls-name-their-field-and-preserve-keyboard-values-1.txt
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 3.81s
+Feature time by component (serial):
+  webroot: 3.1s of 44s
+Output: runtime/tmp/test-client/20261109-013834-69875
+1 test failure(s)

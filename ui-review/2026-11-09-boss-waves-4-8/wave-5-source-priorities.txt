@@ -1,0 +1,101 @@
+Wave 5 concrete browser priorities — source preparation only
+
+Use agent1's "Wave 5 local mail review fixtures" feature in
+acceptance/Commons/CommonsClientFixtures.spec.js. It requires enabled MailCapture
+before creating anything; it reuses the Joe-owned hosted review account and its
+imported RFC822 Message-ID on repeat. Runtime IDs are logged by the fixture, not
+hardcoded here. Account display name: Wave 5 local review mail. Imported subject:
+Wave 5 local HTML and plain review. Bob has EapRead; commons.review.other has no
+account access. This is separate from John's no-server demo account and the
+deliberately failed demo Support account. No product changes are proposed by these
+source leads. Avoid file choosers; use the seeded attachment and Attach from Files.
+
+1. Read the hostile/safe multipart fixture and inspect the actual message body.
+   Joe -> Comms Inbox -> review account -> imported subject. Expand sender and
+   recipients; compare HTML and available plain-text representation. Body should
+   be readable with no application effect from the deliberately inert script and
+   image-onerror fixture. Read-only DOM evidence can inspect the message iframe's
+   sandbox tokens, referrerpolicy, srcdoc/CSP, sanitized script/event attributes,
+   and the host document's reviewUnsafe data attribute (must not become yes).
+   m-html-view intentionally permits same-origin measurement and popup links,
+   but no scripts; its CSP default-src none also forbids forms and nested frames.
+   The expected remote image is initially hidden unless the sender/preferences
+   already trust it. Show images may expose Always show images from sender; the
+   local 127.0.0.1:1 URL then fails to load by design. Do not call that a UI defect
+   or claim successful remote content retrieval. Prefer retaining ask-per-message
+   privacy; restore a preference if the review changes it.
+   Owners: BasicComms Inbox/Mail.qvue -> shared webroot m-html-view and htmlView
+   sanitization. Existing focused rules: Inbox; webroot htmlview page regression.
+
+2. Exercise recipient/identity/draft continuity without sending first.
+   Reply and Reply all on the imported message; verify the fictional sender and
+   expected recipient chips, correct Joe review identity, subject/quoted body and
+   signature. Forward should carry the existing wave5-review.txt attachment.
+   Add one authorized drive file with Attach from Files (no chooser), cancel and
+   reopen that picker once, save/close the draft, reopen it in Drafts, and compare
+   recipients, chosen identity, body, source link and attachments. Inspect only
+   the current composer when multiple docked composers exist. Name/keyboard
+   checks: From, To/Cc/Bcc expansion, attachment removal, Text blocks, pop-out,
+   close/save, Discard, Send's split menu and Schedule. Most generic icons are
+   already named in source; classify only actual unnamed/ambiguous controls.
+   Owners: BasicComms Inbox/Compose.{xml,qvue}; ComposeServices, FilePickerServices;
+   BOSS ComposeServices supplies recipients/record hooks. Focused: Compose,
+   BasicCommsComposeRef, BasicCommsFiles (or the relevant existing client spec).
+
+3. Captured Send, Undo and one scheduled/cancelled outcome.
+   Keep outbound capture enabled; use fictional recipients only. Blank recipients
+   should give Add a recipient in To and retain the draft. A valid Send must post
+   once even if clicked again while sending. Observe Undo during the existing
+   hold (default can be 10s), verify it returns the same draft and sends nothing.
+   Resend once, await settled status and captured bytes/recipients/attachment;
+   ES_READY is pending after commit, not proof of delivery. Future Schedule should
+   be labelled pending with chosen time; cancel/reopen without duplicate send.
+   Do not enable an external provider to make a path pass. No new chooser needed.
+   Source: Compose.send/sendSucceeded/undo, EmailClientServices.send#Draft.
+
+4. Save attachment to Files and file message on a permitted record.
+   Use the existing attachment menu -> Save to Files -> a disposable review folder
+   -> Save here. Verify exact 25 bytes, name and drive destination in Files. Repeat
+   once for the supported conflict/rename result. Use message More -> Link to a
+   record on the existing shared BOSS_UI_REQUEST or BOSS_UI_TASK; navigate to the
+   actual record and confirm the correct association. Open the contact/record
+   picker with the other-org negative fixture and confirm a refused record is
+   absent/refused, without confusing missing input with access refusal. Generic
+   file-picker fixes also need a representative Compose/Chat/RecordFiles consumer.
+
+5. Pair the same account/message with Bob and other-org staff.
+   Bob can read and download the fixture. Email Reply uses thread.canSend and
+   should not send through the read-only review account; managing its servers or
+   members also requires more access. Forward is offered independently in current
+   source: forwarding content through Bob's own authorized identity is not itself
+   an access defect. commons.review.other must not read the same account/message
+   IDs or attachment. Use the same positive target IDs and correct parameters for
+   the negative path. Do not infer email shared-state policy from internal
+   mailbox personal-read policy; compare the actual services/established specs.
+
+6. Account setup/failure recovery, on a new disposable account only.
+   Review the hosted/gateway setup path as such: it needs no remote credentials or
+   incoming sync. Inspect account identity in every step/header/back link, signature,
+   rules, text blocks, OOO, pause/resume and removed-account recovery. For a real
+   refusal use remote IMAP/SMTP 127.0.0.1:1, not an external provider: Test must show
+   the failed step and useful recovery; Next requires Continue anyway; cancelled
+   removal retains the account. SMTP MailCapture proves only captured send, while
+   test#MailAccount makes its real local connection check. Missing OAuth provider
+   should remain explicit; do not fabricate successful sign-in. Preserve the
+   review mail account until message flows finish; use another disposable account
+   for remove/restore. Focused: MailAccounts, MailSignIn, MailSettings.
+
+7. Internal/shared mailbox continuity (DC-17), using existing local demos.
+   John owns BOSS_DEMO_MBX_OFFICE, Joe/Bob are members. BOSS_DEMO_MBX_LEAD has Joe
+   pending and a private-post boundary. Compose Internal -> Office -> post/reply,
+   inspect Reply to mailbox versus Reply to sender, mark read and compare per-user
+   view/header count, file the message on the shared record, remove/rejoin a
+   disposable membership. Prefer a new UIReview mailbox for destructive/archive
+   lifecycle; do not reset demo loaders mid-review. Owners: BOSS InboxServices and
+   Mantle ContactList/InternalMessage services, generic BasicComms Inbox UI.
+   Focused: InboxMailboxes, Inbox, CommsHome plus the owning rule spec if changed.
+
+Evidence should distinguish observed browser outcomes from these source leads.
+Capture relevant DOM and screenshots, current actor/account/message, actual bytes
+and persisted outcomes. Do not include SMTP passwords, auth tokens or raw share
+tokens. Only focused/local checks run during Waves4–8; broad gates wait until8.

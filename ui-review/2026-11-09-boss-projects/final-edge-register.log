@@ -1,0 +1,35 @@
+   Compiling moqui-core v0.1.0 (<mr-moqui>/crates/moqui-core)
+   Compiling moqui-tui v0.1.0 (<mr-moqui>/crates/moqui-tui)
+   Compiling moqui-git v0.1.0 (<mr-moqui>/crates/moqui-git)
+   Compiling moqui-dav v0.1.0 (<mr-moqui>/crates/moqui-dav)
+   Compiling moqui-drivers v0.1.0 (<mr-moqui>/crates/moqui-drivers)
+   Compiling moqui-devkit v0.1.0 (<mr-moqui>/crates/moqui-devkit)
+   Compiling moqui-mail v0.1.0 (<mr-moqui>/crates/moqui-mail)
+   Compiling moqui-llm v0.1.0 (<mr-moqui>/crates/moqui-llm)
+   Compiling moqui-report v0.1.0 (<mr-moqui>/crates/moqui-report)
+   Compiling moqui-channels v0.1.0 (<mr-moqui>/crates/moqui-channels)
+   Compiling moqui-collab v0.1.0 (<mr-moqui>/crates/moqui-collab)
+   Compiling moqui-tools v0.1.0 (<mr-moqui>/crates/moqui-tools)
+   Compiling dev-aide v0.1.0 (<mr-moqui>/runtime/dev-component/dev-aide)
+   Compiling moqui-host v0.1.0 (<mr-moqui>/crates/moqui-host)
+   Compiling example v0.1.0 (<mr-moqui>/runtime/dev-component/example)
+warning: linker stderr: ld: __eh_frame section too large (max 16MB) to encode dwarf unwind offsets in compact unwind table, performance of exception handling might be affected
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `moqui-host` (test "it") generated 1 warning
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 16s
+     Running tests/it/main.rs (target/debug/deps/it-2db3fcd8c77bbbe2)
+
+running 1 test
+
+running 1 test
+test edge_allinone::own_numbers_and_phones_stay_on_the_server_and_the_nodes_go_to_it ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 197 filtered out; finished in 10.47s
+
+all-in-one SIP test took 10.010130292s
+test edge_allinone::own_numbers_and_phones_stay_on_the_server_and_the_nodes_go_to_it ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 197 filtered out; finished in 10.48s
+

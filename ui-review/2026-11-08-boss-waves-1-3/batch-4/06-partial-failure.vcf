@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Continues;UIReview-VCardValid;;;
+FN:UIReview-VCardValid Continues
+EMAIL;TYPE=INTERNET,WORK:ui-review.vcard.valid@example.invalid
+CATEGORIES:UIReview
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:Email;UIReview-VCardInvalid;;;
+FN:UIReview-VCardInvalid Email
+EMAIL;TYPE=INTERNET,WORK:not an email address
+CATEGORIES:UIReview
+END:VCARD

@@ -1,0 +1,8 @@
+MapsArchiveBackends > the same viewport's tile ranges from one archive on each of the four backends  PASSED (0.83s)
+MapsArchiveBackends > a replacement is a new revision: the old one still answers until it is registered, then it is 409  PASSED (0.48s)
+MapsArchiveBackends > a revoked share of the drive is refused at the next range  PASSED (0.01s)
+MapsWalkFixtures > the Maps walks' users, adapter, record layer and saved view are there  PASSED (0.00s)
+MapsTerminalWalk > Browse in the terminal: the map component, its places, the cut said and the attribution  PASSED (0.30s)
+MapsTerminalWalk > LocalMap in the terminal: the record's place and Choose location, saved through the adapter from typed numbers  PASSED (0.05s)
+MapsTerminalWalk > Saved views, Preferences and Configuration in the terminal  PASSED (0.48s)
+7 features: 7 passed, 0 failed, 0 ignored, 0 skipped; 3 specs in 11.80s

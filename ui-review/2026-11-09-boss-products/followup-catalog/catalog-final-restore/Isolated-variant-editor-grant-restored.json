@@ -1,0 +1,177 @@
+{
+  "batchLimit" : 1000,
+  "categoryCopyAllowed" : false,
+  "copyCategoryMembers" : false,
+  "copyFieldOptions" : [ {
+    "value" : "description",
+    "label" : "Description"
+  }, {
+    "value" : "productClassEnumId",
+    "label" : "Product class"
+  }, {
+    "value" : "amountUomId",
+    "label" : "Stock unit"
+  }, {
+    "value" : "salesAllowed",
+    "label" : "Allow sales"
+  }, {
+    "value" : "purchaseAllowed",
+    "label" : "Allow purchases"
+  }, {
+    "value" : "requireInventory",
+    "label" : "Require inventory"
+  }, {
+    "value" : "chargeShipping",
+    "label" : "Charge shipping"
+  }, {
+    "value" : "taxable",
+    "label" : "Taxable"
+  }, {
+    "value" : "returnable",
+    "label" : "Returnable"
+  } ],
+  "copyFields" : [ "description", "productClassEnumId", "amountUomId", "salesAllowed", "purchaseAllowed", "requireInventory", "chargeShipping", "taxable", "returnable" ],
+  "featureTypeInfoList" : [ {
+    "enumId" : "PftColor",
+    "description" : "Color",
+    "featureInfoList" : [ {
+      "productFeatureId" : "BOSS_VAR_BLUE",
+      "productFeatureTypeEnumId" : "PftColor",
+      "description" : "Ocean blue",
+      "abbrev" : "BL",
+      "idCode" : null,
+      "defaultSequenceNum" : null,
+      "numberSpecified" : null,
+      "numberUomId" : null
+    }, {
+      "productFeatureId" : "BOSS_VAR_RED",
+      "productFeatureTypeEnumId" : "PftColor",
+      "description" : "Brick red",
+      "abbrev" : "RD",
+      "idCode" : null,
+      "defaultSequenceNum" : null,
+      "numberSpecified" : null,
+      "numberUomId" : null
+    } ]
+  }, {
+    "enumId" : "PftSize",
+    "description" : "Size",
+    "featureInfoList" : [ {
+      "productFeatureId" : "BOSS_VAR_LARGE",
+      "productFeatureTypeEnumId" : "PftSize",
+      "description" : "Large",
+      "abbrev" : "L",
+      "idCode" : null,
+      "defaultSequenceNum" : null,
+      "numberSpecified" : null,
+      "numberUomId" : null
+    }, {
+      "productFeatureId" : "BOSS_VAR_SMALL",
+      "productFeatureTypeEnumId" : "PftSize",
+      "description" : "Small",
+      "abbrev" : "S",
+      "idCode" : null,
+      "defaultSequenceNum" : null,
+      "numberSpecified" : null,
+      "numberUomId" : null
+    } ]
+  } ],
+  "groupOptions" : [ ],
+  "pageIndex" : 0,
+  "pageSize" : 50,
+  "previewRevision" : "b8474527705aeac96235d93b82769a4045ffd43d4414f7a336da5c4f1e4c0004",
+  "product" : {
+    "amountFixed" : null,
+    "amountRequire" : null,
+    "amountUomId" : "OTH_ea",
+    "assetClassEnumId" : null,
+    "assetTypeEnumId" : null,
+    "chargeShipping" : null,
+    "comments" : "FOLLOWUP_UNSELECTED_COMMENTS_20261110",
+    "defaultShipmentBoxTypeId" : null,
+    "description" : "FOLLOWUP_SELECTED_DESCRIPTION_20261110",
+    "inShippingBox" : null,
+    "lastUpdatedStamp" : "1794286544424",
+    "originGeoId" : null,
+    "ownerPartyId" : "ORG_ZIZI_SERVICES",
+    "productClassEnumId" : null,
+    "productId" : "FOLLOWUP_CAT_VAR_20261110",
+    "productName" : "Followup isolated variant source",
+    "productTypeEnumId" : "PtVirtual",
+    "pseudoId" : "FOLLOWUP_CAT_VAR_20261110",
+    "purchaseAllowed" : null,
+    "requireInventory" : null,
+    "returnable" : null,
+    "salesAllowed" : null,
+    "salesDiscWhenNotAvail" : null,
+    "salesDiscontinuationDate" : null,
+    "salesIntroductionDate" : null,
+    "shippingInsuranceReqd" : null,
+    "signatureRequiredEnumId" : null,
+    "statusId" : "PrdDraft",
+    "storageTypeEnumId" : null,
+    "supportDiscontinuationDate" : null,
+    "taxCode" : null,
+    "taxable" : null
+  },
+  "rows" : [ {
+    "featureKey" : "[\"BOSS_VAR_BLUE\",\"BOSS_VAR_LARGE\"]",
+    "productFeatureIds" : [ "BOSS_VAR_BLUE", "BOSS_VAR_LARGE" ],
+    "combination" : "Ocean blue / Large",
+    "proposedProductId" : "FOLLOWUP_CAT_VAR_20261110_BL_L",
+    "existingProductId" : "FOLLOWUP_CAT_VAR_20261110_BL_L",
+    "allowed" : true,
+    "reason" : ""
+  }, {
+    "featureKey" : "[\"BOSS_VAR_BLUE\",\"BOSS_VAR_SMALL\"]",
+    "productFeatureIds" : [ "BOSS_VAR_BLUE", "BOSS_VAR_SMALL" ],
+    "combination" : "Ocean blue / Small",
+    "proposedProductId" : "FOLLOWUP_CAT_VAR_20261110_BL_S",
+    "existingProductId" : "FOLLOWUP_CAT_VAR_20261110_BL_S",
+    "allowed" : true,
+    "reason" : ""
+  }, {
+    "featureKey" : "[\"BOSS_VAR_LARGE\",\"BOSS_VAR_RED\"]",
+    "productFeatureIds" : [ "BOSS_VAR_LARGE", "BOSS_VAR_RED" ],
+    "combination" : "Brick red / Large",
+    "proposedProductId" : "FOLLOWUP_CAT_VAR_20261110_RD_L",
+    "existingProductId" : "FOLLOWUP_CAT_VAR_20261110_RD_L",
+    "allowed" : true,
+    "reason" : ""
+  }, {
+    "featureKey" : "[\"BOSS_VAR_RED\",\"BOSS_VAR_SMALL\"]",
+    "productFeatureIds" : [ "BOSS_VAR_RED", "BOSS_VAR_SMALL" ],
+    "combination" : "Brick red / Small",
+    "proposedProductId" : "FOLLOWUP_CAT_VAR_20261110_RD_S",
+    "existingProductId" : "FOLLOWUP_CAT_VAR_20261110_RD_S",
+    "allowed" : true,
+    "reason" : ""
+  } ],
+  "totalCount" : 4,
+  "variantTypes" : [ {
+    "value" : "PtAsset",
+    "label" : "Asset (Good)"
+  }, {
+    "value" : "PtAssetUse",
+    "label" : "Asset Use"
+  }, {
+    "value" : "PtConfigurable",
+    "label" : "Configurable Good"
+  }, {
+    "value" : "PtDigital",
+    "label" : "Digital (download)"
+  }, {
+    "value" : "PtDigitalAsset",
+    "label" : "Digital and Asset"
+  }, {
+    "value" : "PtFacilityUse",
+    "label" : "Facility Use"
+  }, {
+    "value" : "PtPickAssembly",
+    "label" : "Pick Assembly"
+  }, {
+    "value" : "PtService",
+    "label" : "Service"
+  } ],
+  "errors" : ""
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "stage": "tui-pane-build-debug",
+    "command": [
+      "./moq",
+      "build",
+      "--debug",
+      "-j",
+      "4"
+    ],
+    "exit": 0
+  },
+  {
+    "stage": "tui-pane-build-release",
+    "command": [
+      "./moq",
+      "build",
+      "--release",
+      "-j",
+      "4"
+    ],
+    "exit": 0
+  }
+]

@@ -1,0 +1,281 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - generic: Terminal UI
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+      - status: "4"
+    - button "Notifications":
+      - status: "8"
+    - separator
+    - button "Mail":
+      - status: "5"
+    - button "Messages":
+      - status: "3"
+    - button "Missed calls":
+    - button "John Doe":
+      - generic "John Doe":
+        - generic: JD
+        - generic "online"
+    - button "Assist":
+- main:
+  - textbox "Terminal input" [active]
+  - generic: App List
+  - generic: Today 4 Chat 4 Notif 8 Approvals 1 Email 5 Messages 3 Overdue 1 Updates 2 john.doe Sun 16:03
+  - generic: ─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  - generic: ▾ App List
+  - generic: │
+  - generic: IronStone BOSS
+  - generic: ┌─
+  - generic: Go to anything
+  - generic: ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  - generic: ▾ Home
+  - generic: │
+  - generic: Workspace
+  - generic: │
+  - generic: "? _"
+  - generic: │
+  - generic: │
+  - generic: "[ Commons ]"
+  - generic: "[ Comms ]"
+  - generic: │
+  - generic: Apps
+  - generic: │
+  - generic: │
+  - generic: Customer-facing
+  - generic: │
+  - generic: Commons · /apps/Commons
+  - generic: │
+  - generic: │
+  - generic: "[ Sales ]"
+  - generic: "[ Marketing ]"
+  - generic: "[ C"
+  - generic: │
+  - generic: Comms · /apps/Comms
+  - generic: │
+  - generic: │
+  - generic: Supply & Operations
+  - generic: │
+  - generic: Sales · /apps/Sales
+  - generic: │
+  - generic: │
+  - generic: "[ Products ]"
+  - generic: "[ Purchasing ]"
+  - generic: │
+  - generic: Marketing · /apps/Marketing
+  - generic: │
+  - generic: │
+  - generic: Finance, People & Projects
+  - generic: │
+  - generic: Customer Service · /apps/CustomerService
+  - generic: │
+  - generic: │
+  - generic: "[ Accounting ]"
+  - generic: "[ People ]"
+  - generic: "["
+  - generic: │
+  - generic: Commerce · /apps/Commerce
+  - generic: │
+  - generic: │
+  - generic: Management
+  - generic: │
+  - generic: Products · /apps/Products
+  - generic: │
+  - generic: │
+  - generic: "[ Insights ]"
+  - generic: "[ Admin ]"
+  - generic: │
+  - generic: Purchasing · /apps/Purchasing
+  - generic: │
+  - generic: │
+  - generic: Other Applications
+  - generic: │
+  - generic: Warehouse · /apps/Warehouse
+  - generic: │
+  - generic: │
+  - generic: "[ Gallery ]"
+  - generic: "[ Dashboards ]"
+  - generic: │
+  - generic: Manufacturing · /apps/Manufacturing
+  - generic: │
+  - generic: │
+  - generic: You are using the terminal UI
+  - generic: │
+  - generic: Maintenance · /apps/Maintenance
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Accounting · /apps/Accounting
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: People · /apps/People
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Projects · /apps/Projects
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Insights · /apps/Insights
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Admin · /apps/Admin
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Gallery · /apps/gallery
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Dashboards · /apps/dashboards
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Dev AIDE · /apps/dev
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Monitor · /apps/monitor
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: System · /apps/system
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Tools · /apps/tools
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Actions
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: New work item · Projects
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: New project · Projects
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Log time · Projects
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: My time · Projects
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Team planner · Projects
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Invite users · Admin
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Open the widget gallery · Gallery
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Dev AIDE Workspace · Dev AIDE
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: "Dev AIDE Home: publish site changes · Dev AIDE"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Dev AIDE Settings · Dev AIDE
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Go to artifact · Dev AIDE
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: "Dev AIDE Customizations: what the site extends · Dev AIDE"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: "Dev AIDE Entities: the entity modeler · Dev AIDE"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: "Dev AIDE Screens: the screen builder · Dev AIDE"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: "Dev AIDE Services: the service writer · Dev AIDE"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Dev AIDE ECA Rules · Dev AIDE
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Task · Commons
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Activity · Commons
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Event · Commons
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Note · Commons
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Contact · Commons
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Request · Commons
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Email · Comms
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Chat message · Comms
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Case · Customer Service
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Return · Customer Service
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Product · Products
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Category · Products
+  - generic: │
+  - generic: │
+  - generic: └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: ─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  - generic: "F1=Help F3=Back F5=Refresh F9=Menu Esc=Cancel #=Number links Ctrl+Q=Quit Ctrl+K=Go to F6=Create Alt+P=Mouse"
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

@@ -1,0 +1,37 @@
+{
+  "build": "23204bf61b5c",
+  "ports": [
+    20110,
+    20111,
+    20124
+  ],
+  "verifiedAt": "2026-11-27T01:16:43-06:00",
+  "runtimeChildExited": 0,
+  "ephemeralRuntime": "<tmp>/mt-11027-143d6198",
+  "runtimeDirectoryAbsent": true,
+  "loopbackCheck": "lsof -nP -iTCP:20110-20129 -sTCP:LISTEN returned no rows (exit 1)",
+  "containerCheck": "docker ps --filter label=moqui.review=2320 returned no rows. docker stop on moqui-ui-review-a-2320 completed. The container had --rm and tmpfs storage.",
+  "preShutdown": [
+    "Original account enabled; review row deleted; four search/dashboard/playlist definitions absent. See restoration.json.",
+    "All four seeded report schedules paused after administrator used pause#OwnedSchedules for the three owned by RDA_NEXT. See schedule-owner-cleanup.json.",
+    "Review.xml restored. Changes showed zero differences. Monitor receiver limit 600 with no override. External connection removed and the private-network fixture setting restored.",
+    "503/200 peer and three source-key fixtures revoked or closed. No session-specific listener remained.",
+    "The local Git resource and database-view metadata created in this run lived only in the erased test database."
+  ],
+  "validation": {
+    "activities": 62,
+    "older": 29,
+    "current": 58,
+    "emptyOrBrokenLocalReceipts": [],
+    "focusedPassesByRun": {
+      "browser.log": 26,
+      "rules.log": 135,
+      "continuation.log": 48,
+      "etl.log": 1,
+      "fixture.log": 38
+    },
+    "deduplication": "Feature executions overlap across runs. These totals are not activity counts."
+  },
+  "disposableProfilesRemoved": 27,
+  "reviewOnlyPrivateComponentFixturesRemoved": 3
+}

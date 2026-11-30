@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": "100054"
+  },
+  "bridge": {
+    "id": "100000"
+  },
+  "map": {
+    "chatRoomBridgeId": "100000",
+    "reasonCode": null
+  },
+  "sent": {
+    "eventSeq": 2
+  },
+  "problem": {
+    "chatBridgeDeliveryId": "100000",
+    "chatBridgeId": "100000",
+    "bridgeName": "C bounded bridge",
+    "chatRoomId": "100054",
+    "error": "GroupMe did not take the message: GroupMe answered 403",
+    "attemptCount": 1,
+    "lastAttemptDate": 1795763593172
+  },
+  "retryStatus": 200,
+  "after": [],
+  "repeat": {
+    "reasonCode": "notRetryable",
+    "errors": "Only a failed or uncertain delivery is sent again"
+  },
+  "ended": {},
+  "disabled": {
+    "chatBridgeId": "100000"
+  }
+}

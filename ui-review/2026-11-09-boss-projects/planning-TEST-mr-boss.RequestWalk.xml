@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.RequestWalk" tests="6" failures="0" errors="0" skipped="0" time="0.530">
+  <properties><property name="file" value="mr-boss/acceptance/Projects/RequestWalk.spec.js"/></properties>
+  <testcase name="a request arrives by email to IRON&apos;s address and one from IRON&apos;s public form" classname="mr-boss.RequestWalk" time="0.081"></testcase>
+  <testcase name="john.doe, IRON&apos;s triage assignee, finds both to review on the project&apos;s Requests tab" classname="mr-boss.RequestWalk" time="0.156"></testcase>
+  <testcase name="he triages them: accepts both, gives the bug to Joe Developer at priority 2" classname="mr-boss.RequestWalk" time="0.037"></testcase>
+  <testcase name="he makes a work item from each: a Bug Fix and a New Feature in IRON, assigned to Joe Developer" classname="mr-boss.RequestWalk" time="0.109"></testcase>
+  <testcase name="Joe Developer starts and completes the work on WorkItemDetail: each request follows to In Progress, then Completed" classname="mr-boss.RequestWalk" time="0.086"></testcase>
+  <testcase name="a reply to the email joins its request&apos;s conversation; the request shows the work done" classname="mr-boss.RequestWalk" time="0.041"></testcase>
+</testsuite>

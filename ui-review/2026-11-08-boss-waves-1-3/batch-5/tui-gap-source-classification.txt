@@ -1,0 +1,55 @@
+Read-only classification of terminal captures
+
+1. Confirmed framework bug: authored TUI render-mode in a list cell is lost.
+   Contacts/List.xml:299 explicitly supplies a tui link containing name,
+   subtitle, email and phone; Settings/Calendars.xml:189 and259 explicitly
+   supply tui text containing the calendar name. These are existing authored
+   representations, not absent features to defer.
+   ScreenTui.js columnCells (773-783) calls cellPiece (716-750), which falls
+   through to cellText (646-705). cellText handles display, display-entity,
+   label and link but has no render-mode branch, so it returns an empty
+   string. By contrast the top-level render-mode handler (1529-1532) chooses
+   the tui text and emits it. This matches blank Contacts rows and missing
+   calendar names while the neighboring normal display fields still render.
+   This is not a row expression scope error: the expression is never run.
+   Priority: Contacts is P1 essential unreadability/navigation in terminal;
+   Calendar overview alone is P2 ambiguity with named sections available.
+
+   Narrow repair if assigned: handle authored render-mode in list-cell
+   generation, using the existing TUI text selection, validation/error and
+   row-context machinery. Preserve text/link nodes as actual cell nodes,
+   rather than plain JSON strings. Existing TUI text generation wraps nodes
+   in a fragment, but Cell.text/link_url recognize text/link/field, not a
+   fragment: unwrap its children into cell parts. Cell::Stack recursively
+   supports nested parts (model.rs792-847). Do not add a general browser
+   component renderer or infer missing app representations. Extend an
+   existing focused form-list TUI render once with two rows of explicit
+   tui text/link branches, verify both text and distinct row URLs, and an
+   existing no-TUI branch's declared fallback. Coordinator owns test runs.
+
+2. Missing app representation: ContactRecord.xml:494 chooses a linkHtml
+   branch containing only qvt text for an email/phone/website value. Its
+   normal display fallback is chosen only when linkHtml is false, so the
+   usual linked contact method has no authored TUI text. Adding a display
+   or native link for that value is an app-mode feature, unlike item1's
+   discarded explicit TUI branches. State the gap or assign it explicitly;
+   do not claim field loss in stored data or a display-entity failure.
+
+3. Resource facts are horizontally hidden, not proven missing.
+   Schedules/ResourceDetail.xml:94-95 has supported label widgets for both
+   label and value. ScreenTui.js697-700 uses the shared labelTextExpr,
+   which expands the row expression; normal display/display-entity also
+   have explicit cell handlers677-678. No common label/value generator
+   defect is supported by source.
+   The capture has header Label with a right-arrow glyph. draw_list in
+   crates/moqui-tui/src/ui/draw.rs1340 onward retains the first column and
+   draws only fitting remaining columns; the arrow signals additional
+   columns. session/lists.rs45-54 implements Shift+Right and Shift+Left
+   horizontal scrolling while the list has focus. The three-column card
+   arrangement leaves a narrow table, and the My bookings table likewise
+   shows only its title column. Verification: focus the individual table
+   and Shift+Right to inspect the value/time/status columns. Until that
+   interaction is captured, record presentation/coverage limits, not a
+   lost-data defect or a requirement to build a new feature.
+
+No edits outside ignored evidence; no tests/builds/runtime commands run.

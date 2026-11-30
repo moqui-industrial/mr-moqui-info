@@ -1,0 +1,111 @@
+Wave7 fixture preparation and coordinator execution steps (not executed).
+
+Update: the coordinator authorized a serialized append after the Wave5
+editor released the shared file. The authoritative prepared implementation
+is now the separately named "Wave 7 moderation review fixtures" feature in
+CommonsClientFixtures.spec.js. Unlike the initial one-shot prototype below,
+its repeat path reads the existing site/actors/posts/reviews and preserves
+decisions; missing/partial fixtures fail for inspection without repair.
+No execution has occurred. fixture-script.js remains the original proposal,
+not the version to run alongside the appended feature.
+Independent source review identified a per-member posting interval: the
+authoritative feature uses two distinct public first-post authors
+(wave7.author and wave7.author.refuse). Each creates only one held item;
+no clock, post timestamp, moderation policy or previous decision is changed.
+
+Source: mr-boss/test/Comms/CommsModeration.spec.js plus PASS
+test/Forum/Forum.spec.js store#Mounts and docs/Deployment.md host allowlist.
+fixture-script.js is a self-contained ec-facade setup value. It does not
+use spec-only global login/call helpers. Review/adapt into a new isolated
+feature in acceptance/Commons/CommonsClientFixtures.spec.js ONLY AFTER
+the current Wave5 editor releases that shared file. Do not append now.
+
+Coordinator launch pattern, following the existing-runtime fixture flow:
+1. Stop the review server cleanly. Preserve the stable isolated review DB.
+2. Add mr-pass only for the Wave7 activity and keep fixture/network conf.
+3. Append the prepared feature serially. With MOQUI_RUNTIME/MOQUI_FRAMEWORK/
+   MOQUI_CONF pointing at that isolated runtime, run the new feature only:
+   <built-moqui> test mr-boss --acceptance --spec CommonsClientFixtures
+       --feature '<new Wave7 feature name>' --db existing
+   Coordinator owns execution, exact build path/env, and CLI feature filter.
+   This document is a command proposal, not evidence of execution. Do not
+   run the complete acceptance/component/regression suites before Wave8.
+4. Retain only the returned IDs/usernames/routes manifest. Hashes never
+   leave the setup context. All actors use Joe's existing local demo login.
+5. The script is one-shot guarded: if actors/site already exist, stop and
+   inspect the retained manifest; do not recreate decided queue entries.
+   A partial setup needs coordinator inspection, not automatic deletion.
+
+Prepared data:
+- Published site UIReview Wave7 moderation; public category UIReview Wave7
+  held questions; two independent pending first-contribution posts explicitly
+  titled approve this question and refuse this question. The author has no
+  approved contributions, so both enter the actual moderation queue.
+- wave7.moderator: BOSS_USERS+BOSS_PROJECT_TEAM, public member, current
+  category ContactListParty ListModerator / CLPT_ACCEPTED.
+- wave7.member: BOSS_USERS only, public member, no list/site moderation.
+- wave7.author: public member, no internal group. Creates the approval item.
+- wave7.author.refuse: separate public member, no internal group; creates
+  the refusal item. wave7.author creates only the approval item.
+- wave7.publicmod: active public-site moderator, no internal group.
+  Internal classification uses ForumInternalAccount's current non-ALL_USERS
+  membership, so leave public actors without other framework/app groups.
+- No ADMIN, contact-admin, cross-org, ordinary-user or demo records altered.
+- Setup checks the internal moderator receives the category scope and both
+  review IDs; internal nonmoderator gets internal=true/zero scopes, public
+  moderator internal=false/zero scopes. These setup checks do not certify
+  browser authorization or complete user interactions.
+
+Public forum prerequisite:
+The proposal calls mantle.public.SiteServices.store#Mounts for
+wave7-forum.localhost with /forum, /account and /members. After obtaining
+the siteId, the coordinator must add the matching review-runtime allowlist:
+<webapp-list><webapp name="webroot">
+  <public-site host="wave7-forum.localhost" site-id="MANIFEST_SITE_ID"
+      screen-location="component://mr-pass/screen/Pass.xml"
+      resolver-service="pass.RouteServices.resolve#Route">
+    <mount path="/forum" screen="Forum"/>
+    <mount path="/account" screen="Account"/>
+    <mount path="/members" screen="Members"/>
+  </public-site>
+</webapp></webapp-list>
+Restart using the stable review runtime. Loading PASS alone does not bind
+the new site. Use the existing review server's port on this hostname.
+
+Browser step order:
+1. Public anonymous /forum: pending titles absent; retain site/category context.
+2. Internal moderator /qapps/Comms/Moderation/Queue?scope=<manifest.scope>:
+   two held items. Open each exact review using manifest reviewPaths.
+3. Internal nonmoderator: same queue/scope and same still-pending Review
+   parameters must refuse on access, not missing ID/revision. Attempt a
+   decision only after recording the positive holder's exact parameters.
+4. Public-only moderator: public moderation role must not open Comms root;
+   same direct Comms route refused. Public forum moderation is distinct.
+5. Internal moderator approves the approve item, refuses the other with a
+   reason; verify queue removal, per-item persisted decision/revision and
+   public /forum publication only for the approved title. Repeat decided
+   item for stale-state recovery using its actual current revision.
+6. Anonymous unsubscribe /u/<issued-disposable-token> belongs to a separate
+   consent fixture; never print the bearer token in tracked notes. Existing
+   commons.review.contacts is the narrow consent admin; Joe is its refusal.
+
+Wave8 existing restricted project clients (no new grants required):
+- sheldon.acme / ORG_ACME_SA: BOSS_PROJECT_CLIENT, own customer project ACME;
+  gob.bluth / ORG_BLUTH_GOB: BOSS_PROJECT_CLIENT, own project BLUTH.
+- BossUsersDemoData.xml explicitly grants only BOSS_PROJECT_CLIENT to these
+  two, not BOSS_USERS; verify live memberships before claiming the root
+  refusal if the review DB has been changed elsewhere.
+- Both projects have WstClientSignIn=Y and direct ClientManager assignments.
+  ACME-1 is WevGeneral and client-visible; ACME-3 is WevWorkGroup/private to
+  staff. BLUTH-1 is client-visible and BLUTH-2 is the staff-private countercase.
+- Pair Sheldon own ACME/ACME-1 reads against BLUTH/BLUTH-1 and ACME-3 refusal;
+  pair Gob conversely. Check Projects/Projects/ProjectDetail?workEffortId=ACME
+  and Projects/WorkItems/WorkItemDetail?workEffortId=ACME-1 at the actual app
+  mount. Same required IDs for positive and refused panel requests.
+- Shared Chatter/RecordFiles transitions take recordEntity and recordId;
+  use mantle.work.effort.WorkEffort with the exact matched record. Check
+  Commons/Comms launcher/direct-root refusal separately: client project
+  access does not imply BOSS_USERS. Do not bulk-grant BOSS_USERS to fix it.
+- ProjectsAccess.spec.js constructs its own ZQX internal notes/chat/record
+  file fixtures and removes some; those special records are not assumed
+  present merely because the demo client/project data exists.

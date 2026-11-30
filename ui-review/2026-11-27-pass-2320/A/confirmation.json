@@ -1,0 +1,144 @@
+{
+  "invalidSnapshot": {
+    "filename": "ReviewA-repeat-corrupt.zip",
+    "size": 50,
+    "sha256": "f34f1b59b369a28ed524db6e03567433d8946f4bf8e4474f58ae29bd20d07abc",
+    "prefix": "this second re",
+    "upload": "Uploaded snapshot ReviewA-repeat-corrupt.zip",
+    "dispatch": "Started Import Entity Data Snapshot ReviewA-repeat-corrupt.zip (Job ID 100033)",
+    "details": {
+      "100027": {
+        "stored": [
+          {
+            "jobRunId": "100027",
+            "jobName": "ImportEntityDataSnapshot",
+            "startTime": "1795762402176",
+            "endTime": "1795762402183",
+            "hasError": "N",
+            "messages": "",
+            "errors": null,
+            "results": "{\"recordsLoaded\":1}"
+          }
+        ],
+        "consumer": "Job run\nRun 100027\n\nImportEntityDataSnapshot\n\nSucceeded\naccount_tree Trace in Monitor schedule Job arrow_back Runs\nEvidence\n\t\n\n\nJob\n\t\nImportEntityDataSnapshot\n\n\nOwner\n\t\nNot registered\n\n\nStarted by\n\t\nA person\n\n\nStarted\n\t\n2026-11-27 00:53:22 (America/Chicago)\n\n\nEnded\n\t\n2026-11-27 00:53:22\n\n\nTook\n\t\n7 ms\n\n\nRan on\n\t\nlocalhost · (hidden) · moqui-job-0\n\n\nResult counts\n\t\nrecordsLoaded 1\n\nStarted with\n\nParameter\n\t\nValue\n\n\ndisableAuditLog\n\t\ntrue\n\n\ndisableDataFeed\n\t\ntrue\n\n\ndisableEntityEca\n\t\ntrue\n\n\ndisableFkCreate\n\t\ntrue\n\n\ndummyFks\n\t\nfalse\n\n\ntransactionTimeout\n\t\n3600\n\n\nuseTryInsert\n\t\nfalse\n\n\nzipFilename\n\t\n(not shown)\nItems\n\nIts owner registered no detail of what each run did.\n\nItem\n\t\nState\n\t\nReason and next step\nInstance administrator\n\nThe run as it is stored: its parameters, results, messages and errors whole.\n\nStored run\nsubject Logs in Monitor\nStarted by\njohn.doe - John DoeEX_JOHN_DOE\nError recorded\nNo\nErrors\nNo error details recorded\nResults\n{\"recordsLoaded\":1}\nMessages\nNo messages recorded\nParameters\n{\"disableAuditLog\":true,\"disableDataFeed\":true,\"disableEntityEca\":true,\"disableFkCreate\":true,\"dummyFks\":false,\"transactionTimeout\":3600,\"useTryInsert\":false,\"zipFilename\":\"ReviewA-valid.zip\"}\nHost Address\n127.0.0.1\nRun Thread\nmoqui-job-0\nTrace ID\nc1fca54214e13e5b1b0c8ab854a5ed98\n\nBuilt on MR Moqui 0.1.0\n\nSite Map"
+      },
+      "100028": {
+        "stored": [
+          {
+            "jobRunId": "100028",
+            "jobName": "ImportEntityDataSnapshot",
+            "startTime": "1795762403675",
+            "endTime": "1795762403678",
+            "hasError": "N",
+            "messages": "",
+            "errors": null,
+            "results": "{\"recordsLoaded\":0}"
+          }
+        ],
+        "consumer": "Job run\nRun 100028\n\nImportEntityDataSnapshot\n\nSucceeded\naccount_tree Trace in Monitor schedule Job arrow_back Runs\nEvidence\n\t\n\n\nJob\n\t\nImportEntityDataSnapshot\n\n\nOwner\n\t\nNot registered\n\n\nStarted by\n\t\nA person\n\n\nStarted\n\t\n2026-11-27 00:53:23 (America/Chicago)\n\n\nEnded\n\t\n2026-11-27 00:53:23\n\n\nTook\n\t\n3 ms\n\n\nRan on\n\t\nlocalhost · (hidden) · moqui-job-1\n\n\nResult counts\n\t\nrecordsLoaded 0\n\nStarted with\n\nParameter\n\t\nValue\n\n\ndisableAuditLog\n\t\ntrue\n\n\ndisableDataFeed\n\t\ntrue\n\n\ndisableEntityEca\n\t\ntrue\n\n\ndisableFkCreate\n\t\ntrue\n\n\ndummyFks\n\t\nfalse\n\n\ntransactionTimeout\n\t\n3600\n\n\nuseTryInsert\n\t\nfalse\n\n\nzipFilename\n\t\n(not shown)\nItems\n\nIts owner registered no detail of what each run did.\n\nItem\n\t\nState\n\t\nReason and next step\nInstance administrator\n\nThe run as it is stored: its parameters, results, messages and errors whole.\n\nStored run\nsubject Logs in Monitor\nStarted by\njohn.doe - John DoeEX_JOHN_DOE\nError recorded\nNo\nErrors\nNo error details recorded\nResults\n{\"recordsLoaded\":0}\nMessages\nNo messages recorded\nParameters\n{\"disableAuditLog\":true,\"disableDataFeed\":true,\"disableEntityEca\":true,\"disableFkCreate\":true,\"dummyFks\":false,\"transactionTimeout\":3600,\"useTryInsert\":false,\"zipFilename\":\"ReviewA-invalid.zip\"}\nHost Address\n127.0.0.1\nRun Thread\nmoqui-job-1\nTrace ID\nd1612beba70bea76f5610f6bd64ab0b0\n\nBuilt on MR Moqui 0.1.0\n\nSite Map"
+      },
+      "100033": {
+        "stored": [
+          {
+            "jobRunId": "100033",
+            "jobName": "ImportEntityDataSnapshot",
+            "startTime": "1795762514316",
+            "endTime": "1795762514318",
+            "hasError": "N",
+            "messages": "",
+            "errors": null,
+            "results": "{\"recordsLoaded\":0}"
+          }
+        ],
+        "consumer": "Job run\nRun 100033\n\nImportEntityDataSnapshot\n\nSucceeded\naccount_tree Trace in Monitor schedule Job arrow_back Runs\nEvidence\n\t\n\n\nJob\n\t\nImportEntityDataSnapshot\n\n\nOwner\n\t\nNot registered\n\n\nStarted by\n\t\nA person\n\n\nStarted\n\t\n2026-11-27 00:55:14 (America/Chicago)\n\n\nEnded\n\t\n2026-11-27 00:55:14\n\n\nTook\n\t\n2 ms\n\n\nRan on\n\t\nlocalhost · (hidden) · moqui-job-1\n\n\nResult counts\n\t\nrecordsLoaded 0\n\nStarted with\n\nParameter\n\t\nValue\n\n\ndisableAuditLog\n\t\ntrue\n\n\ndisableDataFeed\n\t\ntrue\n\n\ndisableEntityEca\n\t\ntrue\n\n\ndisableFkCreate\n\t\ntrue\n\n\ndummyFks\n\t\nfalse\n\n\ntransactionTimeout\n\t\n3600\n\n\nuseTryInsert\n\t\nfalse\n\n\nzipFilename\n\t\n(not shown)\nItems\n\nIts owner registered no detail of what each run did.\n\nItem\n\t\nState\n\t\nReason and next step\nInstance administrator\n\nThe run as it is stored: its parameters, results, messages and errors whole.\n\nStored run\nsubject Logs in Monitor\nStarted by\njohn.doe - John DoeEX_JOHN_DOE\nError recorded\nNo\nErrors\nNo error details recorded\nResults\n{\"recordsLoaded\":0}\nMessages\nNo messages recorded\nParameters\n{\"disableAuditLog\":true,\"disableDataFeed\":true,\"disableEntityEca\":true,\"disableFkCreate\":true,\"dummyFks\":false,\"transactionTimeout\":3600,\"useTryInsert\":false,\"zipFilename\":\"ReviewA-repeat-corrupt.zip\"}\nHost Address\n127.0.0.1\nRun Thread\nmoqui-job-1\nTrace ID\n07e71bb155ded625fe84ac269415c259\n\nBuilt on MR Moqui 0.1.0\n\nSite Map"
+      }
+    }
+  },
+  "healthLink": {
+    "found": [
+      {
+        "href": "/qapps/system/Monitor/Sources",
+        "row": " \nbuild\nFix\nrefresh\nCheck again"
+      }
+    ],
+    "route": "/qapps/system/Monitor/Sources",
+    "consumer": [
+      "Missing telemetry is unknown health. Export failures and queue loss do not interrupt business requests.",
+      "exported",
+      "dropped",
+      "remoteExported",
+      "remoteDropped"
+    ]
+  },
+  "servicePair": {
+    "reader": {
+      "status": 403,
+      "errors": "User 100000 is not authorized for AT_XML_SCREEN_TRANS [component://tools/screen/Tools/Service/ServiceRun.xml/runJson] action all",
+      "keys": [
+        "http",
+        "errors",
+        "details"
+      ]
+    },
+    "grantHolder": {
+      "status": null,
+      "errors": null,
+      "keys": []
+    }
+  },
+  "retention": {
+    "before": {
+      "at": "2026-11-27T06:55:18.662Z",
+      "setting": {
+        "attribute": "requests-per-minute",
+        "choices": [],
+        "effective": "421",
+        "group": "receiver",
+        "key": "telemetry/receiver@requests-per-minute",
+        "name": "Requests per minute",
+        "onDisk": "600",
+        "override": {
+          "expiresAt": 1795762534691,
+          "key": "telemetry/receiver@requests-per-minute",
+          "reason": "Pass A measured expiry",
+          "setAt": 1795761634691,
+          "setBy": "EX_JOHN_DOE",
+          "value": "421"
+        },
+        "source": "default",
+        "subject": ""
+      },
+      "screen": [
+        "Requests per minute",
+        "600 · default",
+        "421",
+        "EX_JOHN_DOE · Pass A measured expiry",
+        "Requests per minute",
+        "600 · default",
+        "421"
+      ]
+    },
+    "after": {
+      "at": "2026-11-27T06:55:36.461Z",
+      "setting": {
+        "attribute": "requests-per-minute",
+        "choices": [],
+        "effective": "600",
+        "group": "receiver",
+        "key": "telemetry/receiver@requests-per-minute",
+        "name": "Requests per minute",
+        "onDisk": "600",
+        "override": null,
+        "source": "default",
+        "subject": ""
+      },
+      "screen": [
+        "Requests per minute",
+        "600 · default",
+        "600"
+      ]
+    },
+    "expectedExpiry": "2026-11-27T06:55:34.695Z",
+    "revertedManually": false
+  }
+}

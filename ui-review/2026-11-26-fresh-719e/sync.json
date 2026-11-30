@@ -1,0 +1,87 @@
+{
+  "source": {
+    "data": [
+      {
+        "exampleId": "FRESH_SPLIT",
+        "exampleTypeEnumId": null,
+        "statusId": null,
+        "exampleName": "Boundary sample",
+        "description": null,
+        "exampleSize": null,
+        "exampleDate": null,
+        "exampleEndDate": null,
+        "allDay": null,
+        "lastUpdatedStamp": "1795725833591",
+        "_stamp": "2026-11-26T20:43:53.591Z"
+      }
+    ],
+    "errors": null
+  },
+  "before": {
+    "wall": 1795725837389,
+    "history": {
+      "data": [],
+      "errors": null
+    },
+    "receiver": {
+      "data": [],
+      "errors": null
+    }
+  },
+  "first": {
+    "post": {
+      "messages": "EntitySync FRESH_SPLIT not run: the next split, after 2026-11-26T20:42:53.59Z, passes the delay buffer at 2026-11-26T20:43:58.59Z"
+    },
+    "wall": 1795725837984,
+    "history": {
+      "data": [],
+      "errors": null
+    },
+    "receiver": {
+      "data": [],
+      "errors": null
+    }
+  },
+  "second": {
+    "post": {},
+    "wall": 1795725899650,
+    "history": {
+      "data": [
+        {
+          "entitySyncId": "FRESH_SPLIT",
+          "startDate": "1795725899118",
+          "finishDate": "1795725899147",
+          "statusId": "EsComplete",
+          "exclusiveFromTime": "1795725773590",
+          "inclusiveThruTime": "1795725893590",
+          "recordsStored": 1,
+          "toRemoveDeleted": null,
+          "toRemoveAlreadyDeleted": null,
+          "runningTimeMillis": 29,
+          "errorMessage": null,
+          "lastUpdatedStamp": "1795725899118",
+          "_stamp": "2026-11-26T20:44:59.118Z"
+        }
+      ],
+      "errors": null
+    },
+    "receiver": {
+      "data": [
+        {
+          "exampleId": "FRESH_SPLIT",
+          "exampleTypeEnumId": null,
+          "statusId": null,
+          "exampleName": "Boundary sample",
+          "description": null,
+          "exampleSize": null,
+          "exampleDate": null,
+          "exampleEndDate": null,
+          "allDay": null,
+          "lastUpdatedStamp": "1795725833591",
+          "_stamp": "2026-11-26T20:43:53.591Z"
+        }
+      ],
+      "errors": null
+    }
+  }
+}

@@ -1,0 +1,48 @@
+http://coordinator.localhost:18765/qapps/system/Protocols/MailRelays
+
+Protocols
+Mail relays
+Mail queue
+Server configuration
+Mail relays
+
+The servers this instance sends its own mail through: notices, templates and what an app sends for an organization. A person's or a team's mail account has its own server, set up in that account.
+
+add
+New relay
+Relay
+Find
+Relay
+	
+Host and transport
+	
+Last test
+	
+State
+
+
+MOQUI_LOCAL
+	
+localhost:2525 · no TLS
+	
+Not tested
+	
+Enabled, not tested as it is configured now
+
+
+ROUND_REVIEW_SINK
+	
+127.0.0.1:18873 · no TLS
+	
+Not tested
+	
+Enabled, not tested as it is configured now
+
+
+SYSTEM
+	
+Not set
+	
+Not tested
+	
+Not configured

@@ -1,0 +1,24 @@
+ProductsVariantResponses > structured HTTP failures name the refusal and preserve the current operation results  FAILED (0.43s)  mr-boss/test/client/Products/ProductsVariantResponses.spec.js:72
+ProductsVariantResponses > late preview success and failure cannot overwrite a different source or release its pending preview  PASSED (0.29s)
+ProductsVariantResponses > confirmation belongs to the displayed selection and cannot submit a replacement source  PASSED (0.51s)
+ProductsVariantResponses > operation changes discard old results and prevent a delayed operation answer from replacing the new one  PASSED (1.16s)
+ProductsVariantResponses > leaving the component invalidates callbacks instead of refreshing a different page  PASSED (0.72s)
+ProductsVariantResponses > long complete feature keys stay within the phone-width combination list  PASSED (0.29s)
+ProductsVariantResponses > destination parameters cannot start requests while the departing variant component is still mounted  PASSED (0.29s)
+
+Failures:
+
+FAILED ProductsVariantResponses > structured HTTP failures name the refusal and preserve the current operation results
+    [assertion in expect at mr-boss/test/client/Products/ProductsVariantResponses.spec.js:72]
+    Assertion failed: assert.equal
+    
+    actual:   "[object Object]"
+    expected: "Catalog edit access was revoked"
+      attachment: runtime/tmp/test-client/20261109-231842-41085/failed-structured-HTTP-failures-name-the-refusal-and-preserve-the-current-operation-res-1.png
+      attachment: runtime/tmp/test-client/20261109-231842-41085/failed-structured-HTTP-failures-name-the-refusal-and-preserve-the-current-operation-res-1.txt
+
+7 features: 6 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 4.52s
+Feature time by component (serial):
+  mr-boss: 3.7s of 57s
+Output: runtime/tmp/test-client/20261109-231842-41085
+1 test failure(s)

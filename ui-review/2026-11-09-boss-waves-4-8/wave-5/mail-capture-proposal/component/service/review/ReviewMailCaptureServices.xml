@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<services xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://moqui.org/xsd/service-definition-3.xsd">
+    <service verb="write" noun="ReviewMailCapture" authenticate="false" allow-remote="false" transaction="ignore">
+        <description>Disposable runtime-only review job. No endpoint, input parameters, mail send, or capture clearing.</description>
+        <out-parameters><parameter name="matchedCount" type="Integer"/><parameter name="writtenCount" type="Integer"/></out-parameters>
+        <actions><script><![CDATA[
+            matchedCount = 0
+            writtenCount = 0
+            const runtime = String(ec.factory.getRuntimePath()).replace(/\/+$/, '')
+            if (!['<tmp>/boss-ui-review-data', '/tmp/boss-ui-review-data'].includes(runtime))
+                throw new Error('Review mail capture refuses this runtime: ' + runtime)
+            if (String(System.getProperty('boss_ui_review_mail_capture') || '') !== 'true') return
+            const capture = ec.factory.getTool('MailCapture')
+            if (!capture.isEnabled()) throw new Error('Review mail capture needs mail_capture_sends=true')
+            const address = 'joe.wave5.review@example.invalid'
+            const output = 'file:<tmp>/boss-ui-review-data/ui-review-evidence/wave-5-mail-capture/'
+            const selected = Array.from(capture.getMessages()).filter(message => {
+                const subject = String(message.subject || '').replace(/^(?:(?:re|fw|fwd):\s*)+/i, '')
+                const recipients = [].concat(message.toList || [], message.ccList || [], message.bccList || [], message.replyToList || [])
+                return String(message.fromAddress || '').toLowerCase() === address && /^Wave 5(?:\s|$)/i.test(subject) &&
+                    recipients.every(value => /@[^<>\s]+\.invalid(?:>|$)/i.test(String(value).trim()))
+            })
+            matchedCount = selected.length
+            for (const [index, message] of selected.entries()) {
+                try {
+                    const date = Number(message.capturedDate)
+                    if (!Number.isFinite(date)) throw new Error('Capture has no numeric capturedDate')
+                    const id = String(message.messageId || '').replace(/[^a-zA-Z0-9_-]/g, '_').slice(0, 140)
+                    if (!id) throw new Error('Capture has no messageId')
+                    const location = output + 'captured-' + date + '-' + id + '.json'
+                    const ref = ec.resource.getLocationReference(location)
+                    if (!ref.exists) {
+                        ref.putText(JSON.stringify({kind: 'actual-live-MailCapture-entry', exportedAt: Date.now(),
+                            qualification: 'Captured send envelope/body/headers and attachment names; not raw MIME or attachment bytes.',
+                            message}, null, 2))
+                        writtenCount++
+                    }
+                } catch (error) {
+                    ec.logger.error('Review mail capture could not export selected entry ' + index + ': ' + String(error))
+                }
+            }
+            ec.resource.getLocationReference(output + 'status.json').putText(JSON.stringify({kind: 'review-capture-job-status',
+                observedAt: Date.now(), address, subjectPrefix: 'Wave 5', matchedCount, writtenCount}, null, 2))
+        ]]></script></actions>
+    </service>
+</services>

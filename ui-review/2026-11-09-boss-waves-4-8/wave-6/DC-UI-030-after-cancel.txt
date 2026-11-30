@@ -1,0 +1,151 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - button "Settings":
+      - text: Settings
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Calls
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons/Home
+      - generic: hub
+      - generic: Commons
+    - link "Comms":
+      - /url: /qapps/Comms
+      - generic: forum
+      - generic: Comms
+    - link "Home":
+      - /url: /qapps/Comms/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Inbox":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: mail
+      - generic: Inbox
+    - link "Chat":
+      - /url: /qapps/Comms/Chat
+      - generic: chat
+      - generic: Chat
+    - link "Calls":
+      - /url: /qapps/Comms/Calls/History
+      - generic: call
+      - generic: Calls
+    - link "Consent":
+      - /url: /qapps/Comms/Consent/List
+      - generic: verified_user
+      - generic: Consent
+    - link "Moderation":
+      - /url: /qapps/Comms/Moderation/Queue
+      - generic: gavel
+      - generic: Moderation
+    - link "Settings":
+      - /url: /qapps/Comms/Settings
+      - generic: settings
+      - generic: Settings
+    - link "Mail accounts":
+      - /url: /qapps/Comms/Settings/MailAccounts/List
+      - generic: alternate_email
+      - generic: Mail accounts
+    - link "Identities and signatures":
+      - /url: /qapps/Comms/Settings/Identities
+      - generic: person
+      - generic: Identities and signatures
+    - link "Rules":
+      - /url: /qapps/Comms/Settings/Rules
+      - generic: rule
+      - generic: Rules
+    - link "Out of office":
+      - /url: /qapps/Comms/Settings/OutOfOffice
+      - generic: do_not_disturb_on
+      - generic: Out of office
+    - link "Text blocks":
+      - /url: /qapps/Comms/Settings/TextBlocks
+      - generic: text_snippet
+      - generic: Text blocks
+    - link "Chat":
+      - /url: /qapps/Comms/Settings/Chat
+      - generic: chat
+      - generic: Chat
+    - link "Calls":
+      - /url: /qapps/Comms/Settings/Calls
+      - generic: call
+      - generic: Calls
+    - link "Phone":
+      - /url: /qapps/Comms/Settings/Phone
+      - generic: voicemail
+      - generic: Phone
+    - link "Desk and soft phones":
+      - /url: /qapps/Comms/Settings/PhoneDevices
+      - generic: deskphone
+      - generic: Desk and soft phones
+    - link "Call handling":
+      - /url: /qapps/Comms/Settings/CallHandling
+      - generic: phone_forwarded
+      - generic: Call handling
+    - link "My devices":
+      - /url: /qapps/Comms/Settings/Devices
+      - generic: devices
+      - generic: My devices
+    - link "Chat apps":
+      - /url: /qapps/Comms/Settings/ChatApps
+      - generic: forum
+      - generic: Chat apps
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - generic: Calls
+  - alert:
+    - generic: These choices are kept in this browser; each of your devices has its own.
+  - generic: Microphone
+  - generic: The default
+  - combobox "Microphone": <redacted>
+  - generic: arrow_drop_down
+  - generic: Camera
+  - generic: The default
+  - combobox "Camera": The default
+  - generic: arrow_drop_down
+  - generic: Speaker
+  - generic: The default
+  - combobox "Speaker": The default
+  - generic: arrow_drop_down
+  - button "Test the microphone and camera":
+    - generic: Test the microphone and camera
+  - switch "Play a ringtone for a call" [checked]:
+    - generic: Play a ringtone for a call
+  - switch "Start calls muted":
+    - generic: Start calls muted
+  - switch "Start calls with the camera off":
+    - generic: Start calls with the camera off
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

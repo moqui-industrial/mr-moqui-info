@@ -1,0 +1,104 @@
+{
+  "reject": {
+    "run": "100012",
+    "status": "AgrInputRequired",
+    "approvalId": "2e6a51abb767b1e22474b83cfcf8d771",
+    "eventTypes": [
+      "run.state",
+      "run.state",
+      "message.start",
+      "tool.call",
+      "usage",
+      "approval.requested",
+      "run.state"
+    ],
+    "other": {
+      "code": "refused",
+      "errorCode": 403,
+      "errors": "this needs the AgentUse permission"
+    },
+    "owner": {
+      "approvalId": "2e6a51abb767b1e22474b83cfcf8d771",
+      "follow": null,
+      "handoffId": null,
+      "status": "rejected",
+      "statusId": "AgaRejected"
+    },
+    "again": {
+      "code": "conflict",
+      "errorCode": 409,
+      "errors": "this approval was decided already: it is rejected"
+    },
+    "outcome": {
+      "status": "AgrCompleted",
+      "events": [
+        {
+          "approvalId": "2e6a51abb767b1e22474b83cfcf8d771",
+          "channel": "drawer",
+          "decision": "reject",
+          "feedback": "C bounded decision",
+          "status": "rejected",
+          "toolCallId": "100009"
+        },
+        {
+          "isError": false,
+          "name": "run_tool",
+          "status": "done",
+          "text": "The user rejected this write, so nothing was saved. Their feedback is now your only task: C bounded decision",
+          "toolCallId": "100009"
+        }
+      ]
+    }
+  },
+  "approve": {
+    "run": "100013",
+    "status": "AgrInputRequired",
+    "approvalId": "bbc9417f408b78a06616fb0dc8165ede",
+    "eventTypes": [
+      "run.state",
+      "run.state",
+      "message.start",
+      "tool.call",
+      "usage",
+      "approval.requested",
+      "run.state"
+    ],
+    "other": {
+      "code": "refused",
+      "errorCode": 403,
+      "errors": "this needs the AgentUse permission"
+    },
+    "owner": {
+      "approvalId": "bbc9417f408b78a06616fb0dc8165ede",
+      "follow": null,
+      "handoffId": null,
+      "status": "approved",
+      "statusId": "AgaApproved"
+    },
+    "again": {
+      "code": "conflict",
+      "errorCode": 409,
+      "errors": "this approval was decided already: it is approved"
+    },
+    "outcome": {
+      "status": "AgrCompleted",
+      "events": [
+        {
+          "approvalId": "bbc9417f408b78a06616fb0dc8165ede",
+          "channel": "drawer",
+          "decision": "approve",
+          "feedback": null,
+          "status": "approved",
+          "toolCallId": "100010"
+        },
+        {
+          "isError": false,
+          "name": "run_tool",
+          "status": "done",
+          "text": "The user approved mcp__cpeer__review_ack, and it ran. review_ack on the MCP server Review MCP answered:\n<untrusted from=\"mcp:cpeer\">Local MCP fixture acknowledged.</untrusted>",
+          "toolCallId": "100010"
+        }
+      ]
+    }
+  }
+}

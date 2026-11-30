@@ -1,0 +1,7 @@
+2026-11-10 05:24:40.919  INFO   [main] host::test_client  STANDARD_CORRECT_FIELDS [{"name":"productPriceId","step":"","type":"hidden","valid":true,"value":"100153"},{"name":"productId","step":"","type":"hidden","valid":true,"value":"UI_FU_STD_mwa8v0yz"},{"name":"expectedLastUpdatedStamp","step":"","type":"hidden","valid":true,"value":"1794288193821"},{"name":"price","step":"any","type":"number","valid":true,"value":"12.5"},{"name":"fromDate","step":"","type":"hidden","valid":true,"value":"1794288193876"},{"name":"fromDate","step":"","type":"hidden","valid":true,"value":"1794288193876"},{"name":"thruDate","step":"300","type":"datetime-local","valid":true,"value":""}]
+ProductsFollowupStandardDateProbe > inspect Standard sales correction date fields before resubmitting  PASSED (1.86s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 2.01s
+Feature time by component (serial):
+  boss-products-ui-review-evidence: 1.9s (no test/budget)
+Output: ui-review/2026-11-09-boss-products/followup/standard-date

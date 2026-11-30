@@ -1,0 +1,8 @@
+2026-11-10 03:44:49.533  WARN   [main] host::test_client  Reloaded publication request {"fields":{"changeReason":"UI freshly reviewed exact scope","moquiFormName":"PublishPriceList","priceListId":"100052","publicationToken":"af4502642816e1437dc64caf909a2d93bb26a4c17ce0a1fdb446f79cddfadf4c","submitButton":"submitButton"},"url":"/apps/Products/Prices/PriceLists/PriceListDetail/publish"} freshAdminDetailToken ff22509bbd9d2180738812d37157723502d75859d06a0148d7613fe458c5c34b
+2026-11-10 03:44:51.334  WARN   [main] host::test_client  Price list cancellation/stale/fresh recovery 100052 scoped only to UI_PRICE_RECOVERY_LIST_mwa5ccgh
+PriceListRecovery > current draft publication cancels safely, refuses a stale scope, and publishes the freshly reviewed rules  PASSED (10.72s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 10.88s
+Feature time by component (serial):
+  products-catalog-resume: 10.7s (no test/budget)
+Output: /tmp/products-catalog-resume/list-payload

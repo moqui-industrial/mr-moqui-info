@@ -1,0 +1,60 @@
+{
+  "region": "100001",
+  "regionResult": [
+    "100003",
+    "OviActive",
+    15336,
+    null
+  ],
+  "test": [
+    {
+      "message": "The test passed",
+      "type": "success"
+    },
+    {
+      "message": "Configuration: The configuration is complete",
+      "type": "info"
+    },
+    {
+      "message": "Search: The local address index of 1 active regions answered a fixed query made from its own data with an address match; nothing was sent",
+      "type": "info"
+    }
+  ],
+  "enable": [
+    {
+      "message": "The connection was changed since it was read; read it again and repeat the change",
+      "type": "warning"
+    }
+  ],
+  "fossi": [],
+  "maggio": [],
+  "direct": {
+    "sources": [
+      "savedViews",
+      "records",
+      "postal",
+      "places"
+    ],
+    "geocoder": null,
+    "results": []
+  },
+  "remove": [
+    {
+      "message": "Removed: its places, footprints and layer are gone; the run history stays.",
+      "type": "success"
+    }
+  ],
+  "disable": [
+    {
+      "message": "The connection was changed since it was read; read it again and repeat the change",
+      "type": "warning"
+    }
+  ],
+  "history": [
+    [
+      "ADDRESSES",
+      "OviRemoved",
+      15336
+    ]
+  ]
+}

@@ -1,0 +1,214 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - generic: Inbox
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "2"
+    - button "Chat":
+    - button "Notifications":
+      - status: "6"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Bob Developer":
+      - generic "Bob Developer":
+        - generic: BD
+        - generic "online"
+- main:
+  - button "Collapse the folders":
+  - generic: Search mail and messages
+  - textbox "Search mail and messages"
+  - button "Search":
+  - button "Advanced search":
+  - button "Sync now":
+  - button "Reading pane":
+  - separator
+  - button "Compose":
+    - generic: Compose
+  - list:
+    - button "Unified inbox 2":
+      - generic: inbox
+      - generic: Unified inbox
+      - generic: "2"
+    - button "Flagged":
+      - generic: star
+      - generic: Flagged
+    - button "Snoozed":
+      - generic: snooze
+      - generic: Snoozed
+    - button "Scheduled":
+      - generic: schedule_send
+      - generic: Scheduled
+    - button "Drafts":
+      - generic: draft
+      - generic: Drafts
+    - button "Sent":
+      - generic: send
+      - generic: Sent
+    - button "Archive":
+      - generic: archive
+      - generic: Archive
+    - button "Spam":
+      - generic: report
+      - generic: Spam
+    - button "Trash":
+      - generic: delete
+      - generic: Trash
+    - button "Outbox":
+      - generic: outbox
+      - generic: Outbox
+    - button "All mail":
+      - generic: all_inbox
+      - generic: All mail
+    - separator
+    - button "Support support@ziziwork.example Storage · 0 B Fix":
+      - text: Support
+      - generic: support@ziziwork.example
+      - generic: Storage · 0 B
+      - button "Fix":
+        - generic: Fix
+      - generic: expand_less
+    - button "Inbox 1":
+      - generic: inbox
+      - generic: Inbox
+      - generic: "1"
+    - button "Drafts":
+      - generic: draft
+      - generic: Drafts
+    - button "Sent":
+      - generic: send
+      - generic: Sent
+    - button "Archive":
+      - generic: archive
+      - generic: Archive
+    - button "Spam":
+      - generic: report
+      - generic: Spam
+    - button "Trash":
+      - generic: delete
+      - generic: Trash
+    - separator
+    - button "Wave 5 local review mail joe.wave5.review@example.invalid Storage · 56 B":
+      - text: Wave 5 local review mail
+      - generic: joe.wave5.review@example.invalid
+      - generic: Storage · 56 B
+      - generic: expand_less
+    - button "Inbox":
+      - generic: inbox
+      - generic: Inbox
+    - button "Drafts":
+      - generic: draft
+      - generic: Drafts
+    - button "Sent":
+      - generic: send
+      - generic: Sent
+    - button "Archive":
+      - generic: archive
+      - generic: Archive
+    - button "Spam":
+      - generic: report
+      - generic: Spam
+    - button "Trash":
+      - generic: delete
+      - generic: Trash
+    - separator
+    - generic: Internal messages
+    - button "Received 1":
+      - generic: move_to_inbox
+      - generic: Received
+      - generic: "1"
+    - button "Sent":
+      - generic: send
+      - generic: Sent
+    - button "Comments on my records":
+      - generic: comment
+      - generic: Comments on my records
+    - button "Archive":
+      - generic: archive
+      - generic: Archive
+    - generic: Mailboxes
+    - button "Office announcements 1":
+      - generic: forum
+      - generic: Office announcements
+      - generic: "1"
+    - button "Browse mailboxes":
+      - generic: travel_explore
+      - generic: Browse mailboxes
+    - button "New mailbox":
+      - generic: add
+      - generic: New mailbox
+    - separator
+    - button "Mail accounts":
+      - generic: settings
+      - generic: Mail accounts
+  - separator
+  - checkbox "Select all":
+  - generic: Mailbox
+  - button "Unread":
+    - generic: Unread
+  - button "Refresh":
+  - separator
+  - alert:
+    - generic: warning
+    - generic: "Support: the sign-in failed; mail is not syncing."
+    - button "Fix":
+      - generic: Fix
+  - generic: Mailbox 100051 not found
+  - list
+  - separator
+  - generic: Wave 5 private triage handoff
+  - generic: public
+  - generic: Community topic
+  - button "Archive":
+  - button "Delete":
+  - button "Mark unread":
+  - button "Snooze":
+  - button "More":
+  - button "Close":
+  - generic: "On"
+  - button "Task Review shared task — assign, comment and complete":
+    - generic: task_alt
+    - generic: Task Review shared task — assign, comment and complete
+  - button "Read message from Joe Developer, Mon, Nov 9, 1:18 AM (3 min ago)":
+    - generic "Joe Developer":
+      - generic: JD
+    - generic: Joe Developer
+    - generic: Disposable internal handoff for Joe and Bob only.
+    - generic: 1:18 AM
+  - generic "Bob Developer":
+    - generic: BD
+  - generic: me
+  - generic: Mon, Nov 9, 1:18 AM (2 min ago)
+  - button "Collapse message from me, Mon, Nov 9, 1:18 AM (2 min ago)" [expanded]:
+  - button "Flag":
+  - button "More":
+  - button "Message details from me, Mon, Nov 9, 1:18 AM (2 min ago)":
+    - generic: to
+    - generic: expand_more
+  - iframe:
+    - paragraph: Bob confirms this private mailbox handoff.
+  - generic: link
+  - button "Task Review shared task — assign, comment and complete Remove":
+    - generic: task_alt
+    - generic: Task Review shared task — assign, comment and complete
+    - button "Remove":
+      - generic: cancel
+  - button "Reply to sender":
+    - generic: Reply to sender
+  - generic: Join the mailbox to reply
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

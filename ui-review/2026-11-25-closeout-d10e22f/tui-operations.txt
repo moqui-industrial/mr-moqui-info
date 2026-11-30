@@ -1,0 +1,959 @@
+path /apps/AppList
+title App List
+focus link AppListAppBasicComms "Comms"
+overlay none
+ ≡ App List                                                                                         john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ [[[ Comms ]]]  [ Round Review App ]  [ Gallery ]  [ Dashboards ]  [ Dev AIDE ]  [ Maps ]  [ System ]  [ Tools ]
+ You are using the terminal UI; the same apps are in the browser under /apps.
+  (33 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/tools/Sql
+title Tools ▸ SQL
+focus drop-down SqlTui/DatabasePickerForm.db "Database"
+overlay none
+ ≡ Tools ▸ SQL                                                                                      john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Database  : [[[transactional (postgres) ▾]]]
+ < Choose database >
+ SQL
+   1
+ Ln 1, Col 1  sql
+          [ ] Allow changes: list the statements that may change data, then run them on confirmation
+ Limit  : [500__]
+ < Run SQL >
+ Query Results
+  (26 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Database
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+>#1 drop-down SqlTui/DatabasePickerForm.db Database = "group:transactional"
+ #2 button    SqlTui/DatabasePickerForm.submitButton Choose database
+ #3 component SqlTui/SqlText               code
+ #4 check     SqlTui/SqlOptions.allowChanges Allow changes: list the statements that may change data, then run them on confirmation = ""
+ #5 text      SqlTui/SqlOptions.limit      Limit = "500"
+ #6 button    SqlTui/SqlOptions.submitButton Run SQL
+--- ok
+path /apps/tools/Sql
+title Tools ▸ SQL
+focus button SqlTui/SqlOptions.submitButton "Run SQL"
+overlay none
+ ≡ Tools ▸ SQL                                                                                      john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Database  : [transactional (postgres) ▾]
+ < Choose database >
+ SQL
+   1
+ Ln 1, Col 1  sql
+          [ ] Allow changes: list the statements that may change data, then run them on confirmation
+ Limit  : [500__]
+ [[< Run SQL >]]
+ Query Results
+  (26 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Run SQL
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- error SqlTui/SqlOptions.submitButton is not a field to set; use do or key
+path /apps/tools/Sql
+title Tools ▸ SQL
+focus button SqlTui/SqlOptions.submitButton "Run SQL"
+overlay none
+ ≡ Tools ▸ SQL                                                                                      john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Database  : [transactional (postgres) ▾]
+ < Choose database >
+ SQL
+   1
+ Ln 1, Col 1  sql
+          [ ] Allow changes: list the statements that may change data, then run them on confirmation
+ Limit  : [500__]
+ [[< Run SQL >]]
+ Query Results
+  (26 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Run SQL
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- error "Run" names more than one element: Allow changes: list the statements that may change data, then run them on confirmation (check), Run SQL (button); write the whole label, the id or #n
+ #1 drop-down SqlTui/DatabasePickerForm.db Database = "group:transactional"
+ #2 button    SqlTui/DatabasePickerForm.submitButton Choose database
+ #3 component SqlTui/SqlText               code
+ #4 check     SqlTui/SqlOptions.allowChanges Allow changes: list the statements that may change data, then run them on confirmation = ""
+ #5 text      SqlTui/SqlOptions.limit      Limit = "500"
+>#6 button    SqlTui/SqlOptions.submitButton Run SQL
+--- ok
+path /apps/tools/Schema/Entities
+title Tools ▸ Schema ▸ Entities
+focus text FilterForm.filterRegexp "Filter Regexp"
+overlay none
+ ≡ Tools ▸ Schema ▸ Entities                                                                        john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Find entities ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Filter Regexp  : [[[ _____________________________]]]                                                                  │
+ │ View Option  . : [                      ▾]                                                                         │
+ │ < Filter >                                                                                                         │
+ │   Package     Entity Name               View  Find Auto Screen Detail                                              │
+ │ ──────────────────────────────────────────────────────────────────────                                             │
+ │   moqui.agent AgentApproval             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentArtifact             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentArtifactPart         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentAuditLog             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentConstitutionSnapshot false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentConversation         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentDataset              false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentDatasetItem          false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentDefinition           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentExperiment           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentExperimentResult     false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentHandoff              false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentInput                false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentLesson               false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMcpServer            false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMcpServerTool        false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMcpUserToken         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMemory               false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMessage              false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMessagePart          false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentPushConfig           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentPushDelivery         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentQuestion             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentRemoteA2a            false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentRemoteTask           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentRun                  false Find Auto Screen Detail                                              │
+ │   Rows 1–26 of 600 · Page 1/24                                                                                     │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Database maintenance ─────────────────────────────────────────────────────────────────────────────────────────────┐
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Filter Regexp
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+>#1 text      FilterForm.filterRegexp      Filter Regexp = ""
+ #2 drop-down FilterForm.viewOption        View Option = ""
+ #3 button    FilterForm.submitButton      Filter
+ #4 list      EntityList                   EntityList (26 rows)
+ #5 drop-down DatabasePickerForm.db        Database = "group:transactional"
+ #6 button    DatabasePickerForm.submitButton Choose database
+ #7 link      widgets/container-box[1]/box-body/link Check tables
+--- ok
+path /apps/tools/Schema/Entities
+title Tools ▸ Schema ▸ Entities
+focus text FilterForm.filterRegexp "Filter Regexp"
+overlay none
+error "RoundReviewAppItem" is not on this screen
+ ≡ Tools ▸ Schema ▸ Entities                                                                        john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Find entities ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Filter Regexp  : [[[ _____________________________]]]                                                                  │
+ │ View Option  . : [                      ▾]                                                                         │
+ │ < Filter >                                                                                                         │
+ │   Package     Entity Name               View  Find Auto Screen Detail                                              │
+ │ ──────────────────────────────────────────────────────────────────────                                             │
+ │   moqui.agent AgentApproval             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentArtifact             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentArtifactPart         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentAuditLog             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentConstitutionSnapshot false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentConversation         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentDataset              false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentDatasetItem          false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentDefinition           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentExperiment           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentExperimentResult     false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentHandoff              false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentInput                false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentLesson               false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMcpServer            false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMcpServerTool        false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMcpUserToken         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMemory               false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMessage              false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMessagePart          false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentPushConfig           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentPushDelivery         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentQuestion             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentRemoteA2a            false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentRemoteTask           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentRun                  false Find Auto Screen Detail                                              │
+ │   Rows 1–26 of 600 · Page 1/24                                                                                     │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Database maintenance ─────────────────────────────────────────────────────────────────────────────────────────────┐
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ! "RoundReviewAppItem" is not on this screen
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- error "RoundReviewAppItem" is not on this screen
+path /apps/tools/Schema/Entities
+title Tools ▸ Schema ▸ Entities
+focus text FilterForm.filterRegexp "Filter Regexp"
+overlay none
+error "RoundReviewAppItem" is not on this screen
+ ≡ Tools ▸ Schema ▸ Entities                                                                        john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Find entities ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Filter Regexp  : [[[ _____________________________]]]                                                                  │
+ │ View Option  . : [                      ▾]                                                                         │
+ │ < Filter >                                                                                                         │
+ │   Package     Entity Name               View  Find Auto Screen Detail                                              │
+ │ ──────────────────────────────────────────────────────────────────────                                             │
+ │   moqui.agent AgentApproval             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentArtifact             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentArtifactPart         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentAuditLog             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentConstitutionSnapshot false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentConversation         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentDataset              false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentDatasetItem          false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentDefinition           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentExperiment           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentExperimentResult     false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentHandoff              false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentInput                false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentLesson               false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMcpServer            false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMcpServerTool        false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMcpUserToken         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMemory               false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMessage              false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMessagePart          false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentPushConfig           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentPushDelivery         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentQuestion             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentRemoteA2a            false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentRemoteTask           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentRun                  false Find Auto Screen Detail                                              │
+ │   Rows 1–26 of 600 · Page 1/24                                                                                     │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Database maintenance ─────────────────────────────────────────────────────────────────────────────────────────────┐
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ! "RoundReviewAppItem" is not on this screen
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+>#1 text      FilterForm.filterRegexp      Filter Regexp = ""
+ #2 drop-down FilterForm.viewOption        View Option = ""
+ #3 button    FilterForm.submitButton      Filter
+ #4 list      EntityList                   EntityList (26 rows)
+ #5 drop-down DatabasePickerForm.db        Database = "group:transactional"
+ #6 button    DatabasePickerForm.submitButton Choose database
+ #7 link      widgets/container-box[1]/box-body/link Check tables
+--- ok
+path /apps/tools/Database/Overview
+title Tools ▸ Database ▸ Overview
+focus drop-down DatabasePickerForm.db "Database"
+overlay none
+ ≡ Tools ▸ Database ▸ Overview                                                                      john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Database  : [[[transactional (postgres) ▾]]]
+ < Choose database >
+ ┌─ transactional ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Refresh  Settings  External databases                                                                              │
+ │ Server: Embedded PostgreSQL                                                                                        │
+ │ Version: PostgreSQL 18.6 on aarch64-apple-darwin24.6.0, compiled by Apple clang version 17.0.0                     │
+ │ (clang-1700.0.13.5), 64-bit                                                                                        │
+ │ Database: moqui                                                                                                    │
+ │ User: postgres                                                                                                     │
+ │ Started: 2026-11-25 19:03                                                                                          │
+ │ Uptime: 0d 0h 14m                                                                                                  │
+ │ Size: 175.5 MiB                                                                                                    │
+ │ The embedded database backup job is paused: no backups are made until it is turned on. It can also run now.        │
+ │ Backup job                                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ Database pool
+ ▸ 1 annotation
+ inUse                                             ▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+ waiting                                             ▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+ time                                                                In use                               Waiting
+ 2026-11-26T00:19:00Z                                                     —                                     —
+ 2026-11-26T00:20:00Z                                                     —                                     —
+ 2026-11-26T00:21:00Z                                                     —                                     —
+ 2026-11-26T00:22:00Z                                                     —                                     —
+ 2026-11-26T00:23:00Z                                                     —                                     —
+ 2026-11-26T00:24:00Z                                                     —                                     —
+ 2026-11-26T00:25:00Z                                                     —                                     —
+ 2026-11-26T00:26:00Z                                                     —                                     —
+ 2026-11-26T00:27:00Z                                                     —                                     —
+ 2026-11-26T00:28:00Z                                                     —                                     —
+ 2026-11-26T00:29:00Z                                                     —                                     —
+ 2026-11-26T00:30:00Z                                                     —                                     —
+ 2026-11-26T00:31:00Z                                                     —                                     —
+ 2026-11-26T00:32:00Z                                                     —                                     —
+ 2026-11-26T00:33:00Z                                                     —                                     —
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Database
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+>#1 drop-down DatabasePickerForm.db        Database = "group:transactional"
+ #2 button    DatabasePickerForm.submitButton Choose database
+ #3 link      widgets/container-box[0]/box-toolbar/link[0] Refresh
+ #4 link      widgets/container-box[0]/box-toolbar/link[1] Settings
+ #5 link      widgets/container-box[0]/box-toolbar/link[2] External databases
+ #6 link      widgets/link                 Backup job
+ #7 component DatabasePoolEmbed            report-dashboard
+ #8 list      FeatureList                  FeatureList (15 rows)
+ #9 list      DatabaseList                 DatabaseList (2 rows)
+--- ok
+path /apps/tools/Database/Activity
+title Tools ▸ Database ▸ Activity
+focus drop-down DatabasePickerForm.db "Database"
+overlay none
+ ≡ Tools ▸ Database ▸ Activity                                                                      john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Sessions ─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Database  : [[[transactional (postgres) ▾]]]                                                                           │
+ │ < Choose database >                                                                                                │
+ │ Sessions marked this server are of instance cd04b64f-8309-4e23-add3-af07ef2f16bb.                                  │
+ │   Session User     Client                               State  Waiting on         Statement for Transaction for   ▸│
+ │ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────   │
+ │   53,366  postgres cd04b64f-8309-4e23-add3-af07ef2f16bb idle   Client: ClientRead 46.8 s                           │
+ │   52,664  postgres cd04b64f-8309-4e23-add3-af07ef2f16bb idle   Client: ClientRead 8.9 s                            │
+ │   54,478  postgres cd04b64f-8309-4e23-add3-af07ef2f16bb idle   Client: ClientRead 8.9 s                            │
+ │   53,881  postgres cd04b64f-8309-4e23-add3-af07ef2f16bb idle   Client: ClientRead 8.9 s                            │
+ │   52,663  postgres cd04b64f-8309-4e23-add3-af07ef2f16bb idle   Client: ClientRead 5.5 s                            │
+ │   54,479  postgres cd04b64f-8309-4e23-add3-af07ef2f16bb idle   Client: ClientRead 0.2 s                            │
+ │   54,480  postgres cd04b64f-8309-4e23-add3-af07ef2f16bb idle   Client: ClientRead 0.2 s                            │
+ │   53,367  postgres cd04b64f-8309-4e23-add3-af07ef2f16bb idle   Client: ClientRead 0.1 s                            │
+ │   54,485  postgres cd04b64f-8309-4e23-add3-af07ef2f16bb idle   Client: ClientRead 0.0 s                            │
+ │   54,484  postgres cd04b64f-8309-4e23-add3-af07ef2f16bb active                    -0.0 s        0.0 s              │
+ │   Rows 1–10 of 10 · Page 1/1                                                                                       │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Index health ─────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Index use is counted since 1795655006305.                                                                          │
+ │   Check                    Table                          Name                                     Detail         ▸│
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────│
+ │   Unused index             dev_artifact                   dev_artifact_comp                        0.4 MiB         │
+ │   Unused index             dev_artifact_binding           dev_abind_to                             0.1 MiB         │
+ │   Unused index             dev_artifact_ref               dev_aref_kind                            0.1 MiB         │
+ │   Unused index             agent_skill                    fts_agent_skill_body                     0.1 MiB         │
+ │   Unused index             dev_artifact_binding           dev_abind_from                           0.1 MiB         │
+ │   Unused index             entity_audit_log               entaudlog_fld1pk                         0.0 MiB         │
+ │   Unused index             entity_audit_log               entaudlog_entpkpr                        0.0 MiB         │
+ │   Unused index             call_leg                       idxcalllegcltypeenumeration              0.0 MiB         │
+ │   Unused index             call_leg                       idxcalllegcendreasonenumeration          0.0 MiB         │
+ │   Unused index             call_connection                call_conn_status                         0.0 MiB         │
+ │   Unused index             call_user_log                  call_log_user                            0.0 MiB         │
+ │   Unused index             call_user_log                  idxcalluserlogcuroleenumeration          0.0 MiB         │
+ │   Unused index             data_document_user_group       idxdatadocumentusergroupug               0.0 MiB         │
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Database
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+>#1 drop-down DatabasePickerForm.db        Database = "group:transactional"
+ #2 button    DatabasePickerForm.submitButton Choose database
+ #3 list      SessionList                  SessionList (10 rows)
+ #4 list      HealthList                   HealthList (1016 rows)
+--- ok
+path /apps/system/Operations/Jobs
+title System ▸ Operations ▸ Jobs
+focus link widgets/container/container[1]/link "Job runs"
+overlay none
+ ≡ System ▸ Operations ▸ Jobs                                                                       john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ [[1:Jobs]]  2:Job runs  3:Notification topics  4:Health
+ Jobs
+ The work this instance does on a schedule: what runs when, what is failing or late, and what is paused. Times are in
+ America/Chicago, the zone schedules are read in. A job its owner registered may be changed here; the others are their
+ owner's deployment.
+ [[Job runs]]
+ ┌─ Service job scheduler ────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Last check: 2026-11-25 19:17                                                                                       │
+ │ Checks performed: 13 · Jobs run: 26                                                                                │
+ │ At last check: 11 active · 7 paused                                                                                │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ 0 failing · 17 late · 7 paused
+ Failing jobs alert through the shipped alert template “Failing job runs”, once it is copied to an owner.
+ Alerts
+ State  : [All             ▾]
+ Owner  : [               ▾]
+ Name . : [________________________]
+ < Find >
+   Job                                      Owner          Schedule                      State                        ▸
+ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   DatabaseAuditPurge                       Not registered At 03:41.                     Scheduled
+   Delete DatabaseAudit rows older than to…
+   DatabaseLoadWrap                         Not registered No schedule                   No schedule: started by its o…
+   Data load with the foreign keys dropped…
+   ExampleSftpLocal_poll                    Not registered Every 15 minutes.             Paused
+   SFTP Poll Example Local
+   ExportEntityDataSnapshot                 Not registered No schedule                   No schedule: started by its o…
+   Export Entity Data Snapshot
+   GeoDataImport                            Not registered No schedule                   No schedule: started by its o…
+   Import a Geo data set
+   GeoDataRefresh                           Not registered No schedule                   No schedule: started by its o…
+   Refresh the imported Geo data
+   ImportEntityDataSnapshot                 Not registered No schedule                   No schedule: started by its o…
+   Import Entity Data Snapshot
+   IndexDataFeedDocuments                   Not registered No schedule                   No schedule: started by its o…
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+>#1 link      widgets/container/container[1]/link Job runs
+ #2 link      widgets/container/link       Alerts
+ #3 drop-down JobFind.state                State = "all"
+ #4 drop-down JobFind.ownerApp             Owner = ""
+ #5 text      JobFind.term                 Name = ""
+ #6 button    JobFind.submitButton         Find
+ #7 list      JobList                      JobList (50 rows)
+--- ok
+path /apps/system/Operations/Jobs
+title System ▸ Operations ▸ Jobs
+focus list JobList "JobList"
+overlay none
+message Found "telemetry"
+ ≡ System ▸ Operations ▸ Jobs                                                                       john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   Do not disturb hours of the chat users
+   backup_EmbeddedDatabase_daily            Not registered At 02:00.                     Paused
+   Back up the embedded database and rotat…
+   check_FullMailboxes_frequent             Not registered Every 15 minutes.             Scheduled
+   Clear the full mark of mail accounts wi…
+   clean_ChatAttachments_daily              Not registered At 03:30.                     Scheduled
+   Remove chat files never sent
+   clean_ChatChanges_daily                  Not registered At 03:50.                     Scheduled
+   Remove old chat changes from the users'…
+   clean_ChatRetention_daily                Not registered At 03:45.                     Scheduled
+   Delete chat events past their room's re…
+   clean_ChatSchedule_daily                 Not registered At 03:55.                     Scheduled
+   Remove old scheduled chat messages and …
+   clean_ChatToDevice_daily                 Not registered At 04:23.                     Scheduled
+   Delete old to-device messages and claim…
+   clean_ClientRequests_daily               Not registered At 04:20.                     Scheduled
+   Remove old client request references
+   clean_ClientUploads_hourly               Not registered At minute 23 past every hour. Scheduled
+   Remove chunked uploads left unfinished …
+   clean_DriveTempFiles_hourly              Not registered At minute 17 past every hour. Due: starts at the scheduler'…
+   Remove drive temporary files older than…
+   clean_GitUpdates_daily                   Not registered At 02:00.                     Late: due since 2026-11-25 02…
+   Clean done GitUpdate rows past 90 days
+   clean_GridUploads_daily                  Not registered At 03:35.                     Late: due since 2026-11-25 03…
+   Remove old grid uploads and export files
+   clean_LlmCallContent_daily               Not registered At 02:00.                     Late: due since 2026-11-25 02…
+   Clear old LLM call content
+   clean_MailChanges_daily                  Not registered At 04:10.                     Late: due since 2026-11-25 04…
+   Remove old mail change logs
+   clean_PrintJobData_daily                 Not registered At 02:00.                     Late: due since 2026-11-25 02…
+   Clean PrintJob Data
+   clean_ServiceJobRun_daily                Framework      At 02:00.                     Late: due since 2026-11-25 02…
+   Clean the job run history
+ ▌ clean_TelemetryData_daily                Not registered At 02:15.                     Late: due since 2026-11-25 02…
+ ▌ Apply configured telemetry retention
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Found "telemetry"
+ F1=Help  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+path /apps/system/Operations/JobDetail?jobName=clean_TelemetryData_daily
+title System ▸ Operations ▸ Job
+focus link widgets/container/container[2]/link[0] "Runs"
+overlay none
+ ≡ System ▸ Operations ▸ Job                                                                        john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Jobs  2:Job runs  3:Notification topics  4:Health
+ Apply configured telemetry retention
+ clean_TelemetryData_daily
+ Late: due since 2026-11-25 02:15
+ [[Runs]]  Jobs
+ ┌─ Run ──────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Run now: No recovery is registered for this job: it is recovered by its owner, or by an instance administrator     │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Configuration ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │                                                                                                                    │
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────│
+ │   Owner               Not registered                                                                               │
+ │   What it does        Apply configured telemetry retention                                                         │
+ │   Service             org.moqui.monitor.TelemetryServices.clean#TelemetryData (its owner’s: not changed here)      │
+ │   Schedule            At 02:15. (0 15 2 * * ?, in America/Chicago)                                                 │
+ │   Next run            2026-11-26 02:15 (America/Chicago)                                                           │
+ │   Wait after an error 5 minutes                                                                                    │
+ │   Lock expiry         1440 minutes: only then, or when its server is gone, does the scheduler take over the lock … │
+ │   Rows 1–7 of 7 · Page 1/1                                                                                         │
+ │ Its owner registered nothing an administrator changes here: it is its owner's deployment, or an instance           │
+ │ administrator's in Tools.                                                                                          │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Parameters ───────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ It runs with its service's defaults.                                                                               │
+ │   Parameter Value Set by                                                                                           │
+ │ ──────────────────────────                                                                                         │
+ │   No rows match                                                                                                    │
+ │   Rows 0 of 0                                                                                                      │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Notifications ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Nobody is told when its runs end.                                                                                  │
+ │   User Notifications                                                                                               │
+ │ ──────────────────────                                                                                             │
+ │   No rows match                                                                                                    │
+ │   Rows 0 of 0                                                                                                      │
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+>#1 link      widgets/container/container[2]/link[0] Runs
+ #2 link      widgets/container/container[2]/link[1] Jobs
+ #3 list      JobFacts                     JobFacts (7 rows)
+ #4 list      JobParameters                JobParameters (0 rows)
+ #5 list      JobNotifications             JobNotifications (0 rows)
+ #6 link      widgets/container-row/row-col[0]/container-box/box-toolbar/link Run directly now
+ #7 text      ServiceJobForm.description   Description = "Apply configured telemetry retention"
+ #8 text      ServiceJobForm.serviceName   Service Name = "org.moqui.monitor.TelemetryServices.clean#TelemetryData"
+ #9 text      ServiceJobForm.expireLockTime Expire lock minutes = ""
+ #10 text      ServiceJobForm.minRetryTime  Min retry minutes = ""
+ #11 drop-down ServiceJobForm.errorHistoryOnly History on error only = ""
+ #12 text      ServiceJobForm.transactionTimeout Transaction Timeout = ""
+ #13 drop-down ServiceJobForm.noTimeLimit   No Time Limit = ""
+ #14 text      ServiceJobForm.topic         Topic = ""
+ #15 drop-down ServiceJobForm.localOnly     Local Only = ""
+ #16 text      ServiceJobForm.cronExpression Cron Expression = "0 15 2 * * ?"
+ #17 text      ServiceJobForm.fromDate      From Date = "2026-11-25 19:18"
+ #18 text      ServiceJobForm.thruDate      Thru Date = ""
+ #19 text      ServiceJobForm.repeatCount   Repeat Count = ""
+ #20 drop-down ServiceJobForm.paused        Paused = "N"
+ #21 text      ServiceJobForm.priority      Priority = ""
+ #22 text      ServiceJobForm.queuedCall    Queued Call = ""
+ #23 button    ServiceJobForm.submitButton  Update job
+ #24 dialog    AddParameterDialog           Add parameter
+ #25 list      UpdateJobParameter           UpdateJobParameter (0 rows)
+ #26 dialog    AddUserDialog                Add user
+ #27 list      UpdateJobUser                UpdateJobUser (0 rows)
+--- ok
+path /apps/system/Operations/Topics
+title System ▸ Operations ▸ Notification topics
+focus text TopicFind.term "Topic"
+overlay none
+ ≡ System ▸ Operations ▸ Notification topics                                                        john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Jobs  2:Job runs  [[3:Notification topics]]  4:Health
+ Notification topics
+ What people are notified about, and how each topic is delivered when a person has chosen nothing. A topic its owner
+ registered may be changed here. Each person's own choices are in their notification settings.
+ Topic  : [[[ _____________________________]]]
+ < Find >
+   Topic                                    Owner          Kind                                     Delivery when a pe▸
+ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   A chat message reminder                  Not registered Private · Notifications                  In app: Yes · Emai…
+   ChatReminder
+   A chat room join request decided         Not registered Private · Notifications                  In app: Yes · Emai…
+   ChatJoinDecision
+   A chat room's text member gets no texts  Not registered Private · Notifications                  In app: Yes · Emai…
+   ChatTextMember
+   A deployment waits for approval or ended Not registered Open · Notifications                     In app: Yes · Emai…
+   GitDeployment
+   A push mirror's pushes fail              Not registered Open · Notifications                     In app: Yes · Emai…
+   GitMirrorFailure
+   A scheduled chat message was not sent    Not registered Private · Notifications                  In app: Yes · Emai…
+   ChatScheduleFailed
+   A vault you are a member of is being re… Not registered Private · Notifications                  In app: Yes · Emai…
+   VaultRecovery
+   Agent Inbox                              Not registered Open · Notifications                     In app: Yes · Emai…
+   AgentInbox
+   Agent Run                                Not registered Open · Notifications                     In app: Yes · Emai…
+   AgentRun
+   Asks to join a chat room                 Not registered Private · Notifications                  In app: Yes · Emai…
+   ChatJoinRequest
+   Data load with foreign keys dropped and… Not registered Private · Updates                        In app: Yes · Emai…
+   DatabaseLoadWrap
+   Database Job                             Not registered Private · Updates                        In app: Yes · Emai…
+   DatabaseJob
+   Dev AIDE reload                          Not registered Open · Notifications                     In app: Yes (not s…
+   DevReload
+   Edge node: a new node took over a pairi… Not registered Private · Updates                        In app: No · Email…
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Topic
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+>#1 text      TopicFind.term               Topic = ""
+ #2 button    TopicFind.submitButton       Find
+ #3 list      TopicList                    TopicList (37 rows)
+--- ok
+path /apps/system/Operations/Topics
+title System ▸ Operations ▸ Notification topics
+focus list TopicList "TopicList"
+overlay none
+message Found "ChatMention"
+ ≡ System ▸ Operations ▸ Notification topics                                                        john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   ChatJoinRequest
+   Data load with foreign keys dropped and… Not registered Private · Updates                        In app: Yes · Emai…
+   DatabaseLoadWrap
+   Database Job                             Not registered Private · Updates                        In app: Yes · Emai…
+   DatabaseJob
+   Dev AIDE reload                          Not registered Open · Notifications                     In app: Yes (not s…
+   DevReload
+   Edge node: a new node took over a pairi… Not registered Private · Updates                        In app: No · Email…
+   EdgeMemberTakeover
+   Edge node: a pairing paused at a cap     Not registered Private · Updates                        In app: No · Email…
+   EdgePairingPaused
+   Edge node: content refused at this node… Not registered Private · Updates                        In app: No · Email…
+   EdgeContentRefused
+   Export Entity Data Snapshot Completed    Not registered Private · Updates                        In app: Yes · Emai…
+   ExportEntityDataSnapshot
+   Geo data import                          Not registered Private · Updates                        In app: Yes · Emai…
+   GeoDataImport
+   Geo data refresh                         Not registered Private · Updates                        In app: Yes · Emai…
+   GeoDataRefresh
+   Import Entity Data Snapshot Completed    Not registered Private · Updates                        In app: Yes · Emai…
+   ImportEntityDataSnapshot
+   Index DataFeed Documents Completed       Not registered Open · Updates                           In app: Yes · Emai…
+   IndexDataFeedDocuments
+   Mail account full                        Not registered Private · Notifications                  In app: Yes · Emai…
+   EmailMailboxFull
+   Managed instance: a due credential's la… Not registered Private · Updates                        In app: No · Email…
+   InstanceRotationFailed
+   Managed instance: a link from a new add… Not registered Private · Updates                        In app: No · Email…
+   InstanceLinkAddress
+   Managed instance: an unseal refused, or… Not registered Private · Updates                        In app: No · Email…
+   InstanceUnsealRefused
+   Managed instance: an unseal waits for y… Not registered Private · Updates                        In app: No · Email…
+   InstanceUnsealApproval
+ ▌ Mentioned in a Chat Room                 Not registered Private · Notifications                  In app: Yes · Emai…
+ ▌ ChatMention
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Found "ChatMention"
+ F1=Help  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+path /apps/system/Operations/TopicDetail?topic=ChatMention
+title System ▸ Operations ▸ Notification topic
+focus link widgets/container/container[1]/link "Topics"
+overlay none
+ ≡ System ▸ Operations ▸ Notification topic                                                         john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Jobs  2:Job runs  3:Notification topics  4:Health
+ Mentioned in a Chat Room
+ ChatMention
+ [[Topics]]
+ ┌─ Delivery defaults ────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │                                                                                                                    │
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────│
+ │   Owner                Not registered                                                                              │
+ │   Kind                 Private: for those a notification is sent to, and a user set to receive every message of t… │
+ │   Users with a setting 0                                                                                           │
+ │   Rows 1–3 of 3 · Page 1/1                                                                                         │
+ │ Its owner registered nothing an administrator changes here.                                                        │
+ │   Setting                         Value                                                                            │
+ │ ───────────────────────────────────────────────────────────                                                        │
+ │   Description                     Mentioned in a Chat Room                                                         │
+ │   Shown as an alert               Yes                                                                              │
+ │   The alert stays until dismissed Not set                                                                          │
+ │   Kept in the notification list   Yes                                                                              │
+ │   In app, by default              Yes                                                                              │
+ │   By email, by default            Not set                                                                          │
+ │   By push, by default             Not set                                                                          │
+ │   In the daily digest, by default Not set                                                                          │
+ │   Rows 1–8 of 8 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Subscriptions ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Its owner registered no audience an administrator subscribes here: each user sets their own in their notification  │
+ │ settings.                                                                                                          │
+ │   User In app Email Digest Every message                                                                           │
+ │ ───────────────────────────────────────────                                                                        │
+ │   No rows match                                                                                                    │
+ │   Rows 0 of 0                                                                                                      │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (3 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+>#1 link      widgets/container/container[1]/link Topics
+ #2 list      TopicFacts                   TopicFacts (3 rows)
+ #3 list      TopicSettings                TopicSettings (8 rows)
+ #4 list      TopicSubscriptions           TopicSubscriptions (0 rows)
+--- ok
+path /apps/system/Data/Imports
+title System ▸ Data ▸ Imports
+focus drop-down ImportFind.targetId "Target"
+overlay none
+ ≡ System ▸ Data ▸ Imports                                                                          john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Entity data of the instance itself, in Tools:
+ Data export  Data load  Snapshots
+ [[1:Imports]]  2:Exports  3:Export data  4:Backups
+ Imports
+ What each import came to, for every registered target. An owner's own imports are listed as far as you may read them
+ in its app, and open there. Times are in UTC.
+ Target  : [[[                     ▾]]]
+ State . : [               ▾]
+ From  . : [__________________]
+ Before  : [__________________]
+ < Find >
+ No import matches.
+   Started Target Import For State Rows By Owner
+ ────────────────────────────────────────────────
+   No rows match
+   Rows 0 of 0
+ ┌─ Import targets ───────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ What can be imported, each by its owner's own rules. One imported in a wizard is started from here where this app  │
+ │ has the wizard; an owner's own wizard opens in its app.                                                            │
+ │   Target               Owner     What it imports                          What applying it does                   ▸│
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────│
+ │   Message translations Framework Translations of the messages people see… Each row saves one translation, replaci… │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (11 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Target
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+ #1 link      widgets/container/link[0]    Data export
+ #2 link      widgets/container/link[1]    Data load
+ #3 link      widgets/container/link[2]    Snapshots
+>#4 drop-down ImportFind.targetId          Target = ""
+ #5 drop-down ImportFind.state             State = ""
+ #6 text      ImportFind.fromDate          From = ""
+ #7 text      ImportFind.thruDate          Before = ""
+ #8 button    ImportFind.submitButton      Find
+ #9 list      ImportList                   ImportList (0 rows)
+ #10 list      ImportTargets                ImportTargets (1 rows)
+--- ok
+path /apps/system/Data/Exports
+title System ▸ Data ▸ Exports
+focus link widgets/container/link[0] "Data export"
+overlay none
+ ≡ System ▸ Data ▸ Exports                                                                          john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Entity data of the instance itself, in Tools:
+ [[Data export]]  Data load  Snapshots
+ 1:Imports  [[2:Exports]]  3:Export data  4:Backups
+ Exports
+ What was exported here, and how the deliveries of scheduled reports and business alerts went. Status only: an export's
+ file went to who made it and is not kept, and a report or an alert is read by its own recipients. Times are in UTC.
+ Kind  . : [                 ▾]
+ Target  : [                     ▾]
+ State . : [                 ▾]
+ From  . : [__________________]
+ Before  : [__________________]
+ < Find >
+ No export or delivery matches.
+   When Target Export or delivery Of State Counts By or owner Output
+ ────────────────────────────────────────────────────────────────────
+   No rows match
+   Rows 0 of 0
+ ┌─ Export targets ───────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ What can be exported in a format of its owner's, each by its owner's own rules and only the fields you may read.   │
+ │ One exported in its owner's own place is opened there.                                                             │
+ │   Target               Owner     What it exports                                                       Exported in │
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────│
+ │   Message translations Framework The translations of the messages people see, by original text and lo… Export data │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (10 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+>#1 link      widgets/container/link[0]    Data export
+ #2 link      widgets/container/link[1]    Data load
+ #3 link      widgets/container/link[2]    Snapshots
+ #4 drop-down ExportFind.kind              Kind = ""
+ #5 drop-down ExportFind.targetId          Target = ""
+ #6 drop-down ExportFind.state             State = ""
+ #7 text      ExportFind.fromDate          From = ""
+ #8 text      ExportFind.thruDate          Before = ""
+ #9 button    ExportFind.submitButton      Find
+ #10 list      ExportList                   ExportList (0 rows)
+ #11 list      ExportTargets                ExportTargets (1 rows)
+--- ok
+path /apps/system/Data/Backups
+title System ▸ Data ▸ Backups
+focus link widgets/container/link[0] "Data export"
+overlay none
+ ≡ System ▸ Data ▸ Backups                                                                          john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Entity data of the instance itself, in Tools:
+ [[Data export]]  Data load  Snapshots
+ 1:Imports  2:Exports  3:Export data  [[4:Backups]]
+ Backups
+ What of this instance's data is backed up and how the last backup went, as its run recorded it. Times are in UTC.
+ A database archive is not the whole instance. The .env file and the field-encryption key are not in it: keep a copy of
+ both with the archives, apart from this server, or an archive cannot be restored to a working instance. Files kept
+ outside the database are not in it either.
+ ┌─ Coverage ─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ [ Back up now… ]                                                                                                   │
+ │ Database  . . . . : Embedded database, run by this server · Embedded database backup                               │
+ │ Schedule  . . . . : Paused: no backup is made on a       Last run  . . . . : No run yet                            │
+ │                     schedule until an instance                                                                     │
+ │                     administrator resumes the job                                                                  │
+ │ Last success  . . : None recorded                        Archives kept . . : 0 archives                            │
+ │ Off-site mirror . : No off-site mirror: the archives are Retention . . . . : Kept: 7 daily, 5 weekly, 12 monthly   │
+ │                     kept on this server only                                 and every yearly one. An older        │
+ │                                                                              archive is removed by the run that    │
+ │                                                                              passes it.                            │
+ │ Restore verified  : No archive has been verified by a restore here: test a restore on another machine              │
+ │ Not included in an archive                                                                                         │
+ │   Not included                          What that means                                                            │
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────│
+ │   The .env file                         The instance's settings and secrets (.env) are not in an archive.          │
+ │   The field-encryption key              Encrypted fields in an archive cannot be read without the key they were e… │
+ │   Resource files                        Files kept outside the database (the runtime directory's resources and co… │
+ │   External databases and search servers A database or a search server this process does not run itself is backed … │
+ │   Rows 1–4 of 4 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Archives ─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ The archives on this server, newest first. An archive is the whole instance's data: it is not downloaded here, and │
+ │ restoring one is done on the server, with the instance stopped.                                                    │
+ │ No archive yet.                                                                                                    │
+ │   Archive Database Kind Kept as Made Size                                                                          │
+ │ ──────────────────────────────────────────                                                                         │
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+>#1 link      widgets/container/link[0]    Data export
+ #2 link      widgets/container/link[1]    Data load
+ #3 link      widgets/container/link[2]    Snapshots
+ #4 dialog    BackupNowDialog              Back up now
+ #5 list      BackupNotIncluded            BackupNotIncluded (4 rows)
+ #6 list      BackupArchives               BackupArchives (0 rows)
+--- ok
+path /apps/system/Print/Printer/PrinterList
+title System ▸ Print ▸ Printers ▸ Printer List
+focus dialog GetDialog "Get Server Printers"
+overlay none
+ ≡ System ▸ Print ▸ Printers ▸ Printer List                                                         john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ [[[ Get Server Printers… ]]]  [ Create Printer… ]
+   Jobs ID Server Host Server Port Printer Name Description Location
+ ──────────────────────────────────────────────────────────────────────
+   No rows match
+   Rows 0 of 0
+  (30 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+>#1 dialog    GetDialog                    Get Server Printers
+ #2 dialog    CreateDialog                 Create Printer
+ #3 list      PrintJobList                 PrintJobList (0 rows) [find: do Find]
+--- ok
+path /apps/gallery/Editor?pagePath=Closeout&wikiSpaceId=EXAMPLE
+title Gallery ▸ Editor
+focus link widgets/container/link "Home"
+overlay none
+ ≡ Gallery ▸ Editor                                                                                 john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Archetype 3.13 Editor ────────────────────────────────────────────────────────────────────────────────────────────┐
+ ┃ Browse pages, edit Markdown, and inspect versions from History. Compare changes before restoring or publishing a   │
+ ┃ version. Editing, restoring and publishing change the selected demo space.                                         │
+ ┃ Two storages under one resource API: the EXAMPLE space keeps its pages as dbresource files (each past version a    │
+ ┃ reverse delta), the EXGIT space as files in a git repository in the database (each version a commit). The compare  │
+ ┃ is rendered on the server.                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Example wiki (dbresource) ────────────────────────────────────────────────────────────────────────────────────────┐
+ │ [[Home]]                                                                                                               │
+ │ Welcome                                                                                                            │
+ │ Notes                                                                                                              │
+ │ Closeout                                                                                                           │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Spaces ───────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ dbresource: EXAMPLE                                                                                                │
+ │ Create the git space                                                                                               │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ Closeout
+ Version 02 · 2 versions in dbresource history
+ [ Edit… ]  [ History… ]
+ ┌────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Closeout version Two                                                                                               │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (12 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+>#1 link      widgets/container/link       Home
+ #2 link      widgets/container/link~2     Welcome
+ #3 link      widgets/container/link~3     Notes
+ #4 link      widgets/container/link~4     Closeout
+ #5 link      widgets/container-row/row-col[0]/container-box[1]/box-body/container[0]/link dbresource: EXAMPLE
+ #6 link      widgets/container-row/row-col[0]/container-box[1]/box-body/link Create the git space
+ #7 dialog    EditPageDialog               Edit
+ #8 dialog    HistoryDialog                History
+--- ok
+path /apps/gallery/QuickNote
+title Gallery ▸ Gallery note
+focus text GalleryNote.noteText "Note"
+overlay none
+ ≡ Gallery ▸ Gallery note                                                                           john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ A note from the shell's quick create. With a record in the screen context it is linked to it.
+ Note  : │[[ ]]
+         │
+         │
+ < Save >
+  (30 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Note
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+>#1 text      GalleryNote.noteText         Note = ""
+ #2 button    GalleryNote.saveButton       Save
+--- ok
+path /apps/gallery/Chatter?enumId=RDR_E1
+title Gallery ▸ Chatter
+focus button LogNote.logButton "Log"
+overlay none
+ ≡ Gallery ▸ Chatter                                                                                john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Chatter ──────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ On null null · opens on log. The gallery's stand-in for an app's shared Chatter screen, loaded by the chatter      │
+ │ element.                                                                                                           │
+ │ No record                                                                                                          │
+ │ Log note  : │                                                                                                      │
+ │             HTML is read-only in the terminal. Use the browser form.                                               │
+ │ [[< Log >]]                                                                                                            │
+ │ ● Today 09:12  John Doe logged a note                                                                              │
+ │ │   Description reviewed with @John Doe and the Products team.                                                     │
+ │ ● Yesterday 16:40  Ada Lovelace logged a call                                                                      │
+ │ ● Last week  spec-sheet.pdf was attached                                                                           │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (23 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Log
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+>#1 button    LogNote.logButton            Log
+ #2 component ChatterTimeline              timeline
+--- ok
+path /apps/gallery/RecordFiles
+title Gallery ▸ Files
+focus list RecordFilesList "RecordFilesList"
+overlay none
+ ≡ Gallery ▸ Files                                                                                  john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Files ────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ The files of null null: the gallery's stand-in for an app's shared RecordFiles screen, loaded by the record-files  │
+ │ element under null.                                                                                                │
+ │   File           Kind    Size Added     By                                                                         │
+ │ ─────────────────────────────────────────────────────                                                              │
+ │ ▌ spec-sheet.pdf PDF   240 KB Last week John Doe                                                                   │
+ │   photo.png      Image 1.2 MB Yesterday Ada Lovelace                                                               │
+ │   Rows 1–2 of 2 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (26 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+>#1 list      RecordFilesList              RecordFilesList (2 rows)
+--- ok
+path /apps/BasicComms/Calls/Queues
+title Comms ▸ Calls ▸ Queues
+focus list QueueList "QueueList"
+overlay none
+ ≡ Comms ▸ Calls ▸ Queues                                                                           john.doe  Wed 19:18
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ My queues
+ ┌────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Queue You Waiting Agents free                                                                                    │
+ │ ─────────────────────────────────                                                                                  │
+ │   No rows match                                                                                                    │
+ │   Rows 0 of 0                                                                                                      │
+ │ You take calls for no queue. A voice administrator adds agents to queues under System, Voice, Queues.              │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (27 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+>#1 list      QueueList                    QueueList (0 rows)
+--- ok
+closed
+--- ok

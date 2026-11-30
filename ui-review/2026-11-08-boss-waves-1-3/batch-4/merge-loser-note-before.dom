@@ -1,0 +1,187 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Contacts":
+      - text: Contacts
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Contact
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "1"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+    - button "Messages":
+    - button "Missed calls":
+    - button "Review Contact administrator":
+      - generic "Review Contact administrator":
+        - generic: RA
+        - generic "online"
+- main:
+  - link "Contacts":
+    - /url: /qapps/Commons/Contacts/List?partyId=100234
+    - generic: arrow_back
+    - text: Contacts
+  - generic "UIReview-Patricia Quinn":
+    - generic: UQ
+  - heading "UIReview-Patricia Quinn" [level=5]
+  - button "Star":
+    - generic: star_border
+  - generic: Person · 100234 · Sales Contact
+  - link "Email":
+    - /url: /qapps/Comms/Inbox/Compose?to=ui-review.merge.one%40example.invalid&recordEntity=mantle.party.Party&recordId=100234
+    - button "Email":
+      - generic: Email
+  - button "New event":
+    - generic: New event
+  - button "New task":
+    - generic: New task
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Calendar":
+      - generic: Calendar
+    - tab "Tasks":
+      - generic: Tasks
+    - tab "Requests":
+      - generic: Requests
+    - tab "Files":
+      - generic: Files
+    - tab "Consent":
+      - generic: Consent
+  - separator
+  - generic: Name
+  - button "Edit":
+    - generic: Edit
+  - button "Collapse Name" [expanded]:
+  - separator
+  - generic: Full name
+  - textbox "Full name": UIReview-Patricia Quinn
+  - generic: Contact info
+  - link:
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=100234&tab=overview&showExpired=Y
+  - button "Add":
+    - generic: Add
+  - button "Collapse Contact info" [expanded]:
+  - separator
+  - link "ui-review.merge.one@example.invalid":
+    - /url: mailto:ui-review.merge.one@example.invalid
+  - generic: Email · Primary Address
+  - button:
+  - button "Remove":
+    - generic: delete
+  - link "+1 555 010-0144":
+    - /url: tel:+15550100144
+  - generic: Phone · Mobile
+  - button:
+  - button "Remove":
+    - generic: delete
+  - generic: Addresses
+  - button "Add":
+    - generic: Add
+  - button "Collapse Addresses" [expanded]:
+  - separator
+  - paragraph: No address yet
+  - generic: Organization and title
+  - button "Add":
+    - generic: Add
+  - button "Collapse Organization and title" [expanded]:
+  - separator
+  - paragraph: No organization
+  - generic: Relationships
+  - button "Add":
+    - generic: Add
+  - button "Collapse Relationships" [expanded]:
+  - separator
+  - paragraph: No relationships
+  - generic: Books and groups
+  - button "Collapse Books and groups" [expanded]:
+  - separator
+  - paragraph: In none of your books
+  - generic: Notes
+  - button "Collapse Notes" [expanded]:
+  - separator
+  - generic: New note
+  - textbox "New note"
+  - button "Add note":
+    - generic: Add note
+  - paragraph: No notes
+  - generic: Chatter
+  - generic: Person 100234
+  - button "Discuss in the record chat room":
+    - generic: Discuss
+  - button "Collapse Chatter" [expanded]:
+  - separator
+  - tablist:
+    - tab "Send message":
+      - generic: send
+      - generic: Send message
+    - tab "Log note" [selected]:
+      - generic: edit_note
+      - generic: Log note
+    - tab "Schedule activity":
+      - generic: event_available
+      - generic: Schedule activity
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Link":
+  - button "Bulleted list":
+  - button "Code":
+  - textbox:
+    - paragraph: "Log an internal note… @ to mention, # for a record"
+  - button "Log":
+    - generic: Log
+  - generic: Only people who can see this record
+  - generic: group
+  - generic: No followers
+  - button "Follow":
+    - generic: Follow
+  - button "Followers":
+  - generic: attach_file
+  - generic: Files 0
+  - button "Add":
+    - generic: Add
+  - separator
+  - button "All":
+    - generic: All
+  - button "Messages":
+    - generic: Messages
+  - button "Notes":
+    - generic: Notes
+  - button "Activities":
+    - generic: Activities
+  - button "Changes":
+    - generic: Changes
+  - button "Files":
+    - generic: Files
+  - generic: Search the timeline
+  - textbox "Search the timeline"
+  - generic: search
+  - list:
+    - generic: Just now
+    - generic: sticky_note_2
+    - heading "Review Contact administrator Review Contact administrator · Note Actions" [level=6]:
+      - generic "Review Contact administrator":
+        - generic: RA
+      - generic: Review Contact administrator · Note
+      - button "Actions":
+    - paragraph: UIReview note must survive directory merge.
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

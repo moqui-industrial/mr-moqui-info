@@ -1,0 +1,69 @@
+2026-11-10 04:58:02.783  INFO   [main] host::test_client  LABEL_TEMPLATE_OPTIONS ["Product · 50 × 30 mm","Shipping · 100 × 60 mm"]
+ProductsFollowupLabels > both approved local label layouts render exact page sizes and retain decoded identifier context  FAILED (32.17s)  boss-products-ui-review-evidence/test/client/ProductsFollowupLabels.spec.js:12
+
+Failures:
+
+FAILED ProductsFollowupLabels > both approved local label layouts render exact page sizes and retain decoded identifier context
+    [error in expect at boss-products-ui-review-evidence/test/client/ProductsFollowupLabels.spec.js:12]
+    Error: click page.getByRole("option", { name: "Product 50 × 30 mm", exact: true }): no element matches within 30s at http://127.0.0.1:57820/qapps/Products/Units/Labels
+    page text: menu
+    Products
+    arrow_drop_down
+    Units & barcodes
+    /
+    Labels
+    search
+    Search
+    ⌘K
+    add
+    today
+    chat
+    notifications
+    mail
+    forum
+    phone_missed
+    CR
+    Units
+    Packaging
+    Labels
+    Product labels
+    
+    Labels encode existing product or pack identifiers. Prepare a selection, review the decoded result, then render or print it.
+    
+    Product IDs
+    Existing identifier type
+    arrow_drop_down
+    Copies per product
+    Approved template
+    Product · 50 × 30 mm
+    arrow_drop_down
+    Symbology
+    auto
+    arrow_drop_down
+    Include selling price
+    No
+    arrow_drop_down
+    Price currency
+    Prepare labels
+    Built on MR Moqui 0.1.0
+    Site Map
+    Product · 50 × 30 mm
+    Shipping · 100 × 60 mm
+      at call (native)
+      at host (moqui-test-client.js:7:65)
+      at _host (moqui-test-client.js:246:29)
+      at click (moqui-test-client.js:267:33)
+      at expect$pa (boss-products-ui-review-evidence/test/client/ProductsFollowupLabels.spec.js:12:59)
+      at run (moqui-test-prelude.js:197:41)
+      at <anonymous> (moqui-test-prelude.js:207:12)
+      at <eval> (moqui-test-prelude.js:1:20)
+      attachment: ui-review/2026-11-09-boss-products/followup/labels/failed-both-approved-local-label-layouts-render-exact-page-sizes-and-retain-decoded-ide-1.png
+      attachment: ui-review/2026-11-09-boss-products/followup/labels/failed-both-approved-local-label-layouts-render-exact-page-sizes-and-retain-decoded-ide-1.txt
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 32.34s
+FAILED: regression specs over 15 seconds (move each to acceptance/ or delete it):
+  boss-products-ui-review-evidence/test/client/ProductsFollowupLabels.spec.js (32.33s)
+Feature time by component (serial):
+  boss-products-ui-review-evidence: 32.2s (no test/budget)
+Output: ui-review/2026-11-09-boss-products/followup/labels
+2 test failure(s)

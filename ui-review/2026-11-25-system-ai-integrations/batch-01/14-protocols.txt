@@ -1,0 +1,219 @@
+http://coordinator.localhost:18765/qapps/system/Protocols/Home
+
+Protocols
+Mail relays
+Mail queue
+Server configuration
+Mail and protocols
+
+What this server speaks besides the web: mail, calendars and files for other apps, SSH and Git, chat, calls and phones. Each is turned on in the deployment's configuration; this page says what each is doing. Checked 2026-11-25 05:43.
+
+fact_check
+Configuration and checks
+Ready
+4
+check_circle
+Failing or not trusted
+0
+error
+Off
+8
+toggle_off
+Not in this build
+2
+block
+Protocols
+outbox
+Mail queue
+expand_less
+Protocol
+	
+What it is
+	
+State
+	
+Why, and where
+	
+Known from
+	
+Opens
+
+
+Outgoing mail
+	
+The mail the instance sends through its relays (SMTP)
+	
+Ready
+	
+	
+Configuration
+	
+ Mail relays
+
+
+Mail reception
+	
+The SMTP listener that takes mail for hosted and shared accounts from the edge gateway
+	
+Off
+	
+smtp-server@listen-port is not set
+	
+Startup
+	
+ Configuration and checks
+
+
+Mail accounts
+	
+Personal and shared mailboxes read over IMAP and POP3, with a provider's OAuth sign-in
+	
+Ready
+	
+	
+Configuration
+	
+  
+
+
+Calendars, contacts and files
+	
+CalDAV, CardDAV and WebDAV for desktop and phone apps, on the web address
+	
+Ready
+	
+Listening on tcp 127.0.0.1:18765
+	
+Startup
+	
+ Configuration and checks
+
+
+SSH and SFTP
+	
+The built-in SSH server: SFTP, the terminal client and git over SSH
+	
+Off
+	
+ssh-server@port is not set, or ssh-server@enabled is false
+	
+Startup
+	
+ Configuration and checks
+
+
+Git hosting
+	
+Repositories over HTTPS on the web address (and over SSH, above)
+	
+Ready
+	
+Listening on tcp 127.0.0.1:18765
+	
+Startup
+	
+ Configuration and checks
+
+
+Chat apps
+	
+XMPP for the users' own chat apps
+	
+Off
+	
+xmpp-server@domain is not set
+	
+Startup
+	
+ Configuration and checks
+
+
+Call media
+	
+The media of audio and video calls (WebRTC)
+	
+Off
+	
+media-server@port is not set
+	
+Startup
+	
+ Configuration and checks
+
+
+Call relay
+	
+TURN, for browsers that cannot reach the call media directly
+	
+Off
+	
+call media is not running
+	
+Startup
+	
+ Configuration and checks
+
+
+Phone calls
+	
+SIP trunks and desk phones; the phone system itself is set up in Voice
+	
+Off
+	
+sip-server@port and sip-server@tls-port are not set
+	
+Startup
+	
+ Configuration and checks
+
+
+Call recording
+	
+A call's host may record it; every leg is told
+	
+Off
+	
+calls/recording@enabled is not true
+	
+Startup
+	
+ Configuration and checks
+
+
+Live captions
+	
+Speech to text during a call, by the speech provider
+	
+Off
+	
+calls/captions@enabled is not true
+	
+Startup
+	
+ Configuration and checks
+
+
+Local speech to text
+	
+Captions without a speech provider
+	
+Not in this build
+	
+This build leaves it out (the speech-local feature)
+	
+Build
+	
+  
+
+
+Office documents
+	
+Editing documents in an office suite over WOPI
+	
+Not in this build
+	
+No build has it yet
+	
+Build
+	
+  

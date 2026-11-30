@@ -1,0 +1,141 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Knowledge
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "1"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+    - button "Messages":
+    - button "Missed calls":
+    - button "Review Contact administrator":
+      - generic "Review Contact administrator":
+        - generic: RA
+        - generic "online"
+- main:
+  - generic: Space
+  - generic: W4 disposable knowledge
+  - combobox "Space"
+  - generic: arrow_drop_down
+  - button "Spaces and their settings":
+  - generic: Search pages
+  - textbox "Search pages"
+  - list:
+    - button "W4 disposable knowledge":
+      - generic: home
+      - generic: W4 disposable knowledge
+      - generic: lock
+  - tree:
+    - treeitem "W4 review page" [selected]:
+      - generic: W4 review page
+  - generic: Recent
+  - list:
+    - button "W4 review page W4 disposable knowledge · Opened 5:12 AM":
+      - generic: W4 review page
+      - generic: W4 disposable knowledge · Opened 5:12 AM
+  - separator
+  - list:
+    - button "Reviews":
+      - generic: rate_review
+      - generic: Reviews
+    - button "Spaces":
+      - generic: folder_shared
+      - generic: Spaces
+    - button "My notes":
+      - generic: sticky_note_2
+      - generic: My notes
+  - link "W4 disposable knowledge":
+    - /url: "#"
+  - text: /
+  - generic: W4 shared page
+  - generic: lock
+  - generic: Members only
+  - generic: public
+  - generic: Published 05
+  - generic: visibility
+  - generic: Read only
+  - generic: Changed just now by Joe Developer · version 05 · “Addressed review” · 5 versions
+  - button "History":
+    - generic: History
+  - button "Page actions":
+  - paragraph: Review completion line. Second live Bob line. Bob concurrent contribution.
+  - heading "W4 shared page" [level=1]
+  - paragraph: Joe initial content.
+  - generic: Linked from
+  - button "Collapse Linked from" [expanded]:
+  - separator
+  - generic: No pages link here yet
+  - generic: Tags and records
+  - button "Collapse Tags and records" [expanded]:
+  - separator
+  - generic: No tags
+  - generic: Linked tasks and requests
+  - generic: None yet
+  - generic: Files
+  - button "Collapse Files" [expanded]:
+  - separator
+  - generic: No files on this page
+  - generic: Chatter
+  - generic: Page 100103
+  - button "Discuss in the record chat room":
+    - generic: Discuss
+  - button "Collapse Chatter" [expanded]:
+  - separator
+  - tablist:
+    - tab "Send message":
+      - generic: send
+      - generic: Send message
+    - tab "Log note" [selected]:
+      - generic: edit_note
+      - generic: Log note
+    - tab "Schedule activity":
+      - generic: event_available
+      - generic: Schedule activity
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Link":
+  - button "Bulleted list":
+  - button "Code":
+  - textbox:
+    - paragraph: "Log an internal note… @ to mention, # for a record"
+  - button "Log":
+    - generic: Log
+  - generic: Only people who can see this record
+  - generic: group
+  - generic: No followers
+  - button "Follow":
+    - generic: Follow
+  - button "Followers":
+  - separator
+  - button "All":
+    - generic: All
+  - button "Messages":
+    - generic: Messages
+  - button "Notes":
+    - generic: Notes
+  - button "Activities":
+    - generic: Activities
+  - button "Changes":
+    - generic: Changes
+  - button "Files":
+    - generic: Files
+  - generic: Search the timeline
+  - textbox "Search the timeline"
+  - generic: search
+  - generic: No messages yet
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

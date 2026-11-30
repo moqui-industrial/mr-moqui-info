@@ -1,0 +1,25 @@
+127.0.0.1 - - [27/Nov/2026 00:55:07] "POST /v1/chat/completions HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 00:55:07] "POST /v1/chat/completions HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 00:55:09] "POST /v1/chat/completions HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 00:55:09] "POST /v1/chat/completions HTTP/1.1" 200 -
+Traceback (most recent call last):
+  File "<mr-moqui>/target/urC/review/mcp-model.py", line 50, in <module>
+    self.reply(result)
+    ~~~~~~~~~~^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socketserver.py", line 235, in serve_forever
+    ready = selector.select(poll_interval)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/selectors.py", line 398, in select
+    fd_event_list = self._selector.poll(timeout)
+KeyboardInterrupt
+{"receiver": "review-model", "constitutionMarker": true}
+127.0.0.1 - - [27/Nov/2026 00:57:13] "POST /v1/chat/completions HTTP/1.1" 200 -
+{"receiver": "review-model", "constitutionMarker": true}
+127.0.0.1 - - [27/Nov/2026 00:57:13] "POST /v1/chat/completions HTTP/1.1" 200 -
+{"receiver": "review-model", "constitutionMarker": false}
+127.0.0.1 - - [27/Nov/2026 00:57:14] "POST /v1/chat/completions HTTP/1.1" 200 -
+{"receiver": "review-model", "constitutionMarker": false}
+127.0.0.1 - - [27/Nov/2026 00:57:14] "POST /v1/chat/completions HTTP/1.1" 200 -
+{"receiver": "review-model", "constitutionMarker": false}
+127.0.0.1 - - [27/Nov/2026 00:57:14] "POST /v1/chat/completions HTTP/1.1" 200 -
+{"receiver": "review-model", "constitutionMarker": false}
+127.0.0.1 - - [27/Nov/2026 00:57:14] "POST /v1/chat/completions HTTP/1.1" 200 -

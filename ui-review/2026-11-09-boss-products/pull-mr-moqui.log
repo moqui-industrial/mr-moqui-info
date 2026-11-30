@@ -1,0 +1,584 @@
+From github.com:moqui/mr-moqui
+ * branch              master     -> FETCH_HEAD
+Merge made by the 'ort' strategy.
+ crates/moqui-browser/src/sqlite/tests.rs           |   8 +-
+ crates/moqui-channels/src/lib.rs                   |   2 +-
+ crates/moqui-channels/src/telnyx.rs                |   4 +-
+ crates/moqui-channels/src/tests.rs                 |  22 +-
+ crates/moqui-channels/src/webhook.rs               |   4 +-
+ crates/moqui-collab/Cargo.toml                     |   2 +-
+ crates/moqui-collab/src/lib.rs                     |   8 +-
+ crates/moqui-collab/src/service.rs                 |   2 +-
+ crates/moqui-collab/src/tests.rs                   |  16 +-
+ crates/moqui-core/Cargo.toml                       |   4 +-
+ crates/moqui-core/src/edge/calls.rs                |   6 +-
+ crates/moqui-core/src/edge/delegate_tests.rs       |   4 +-
+ crates/moqui-core/src/edge/mod.rs                  |   2 +-
+ crates/moqui-core/src/edge/setup.rs                |   2 +-
+ crates/moqui-core/src/edge/setup_tests.rs          |   2 +-
+ crates/moqui-core/src/entity/tests.rs              |   2 +-
+ crates/moqui-core/src/l10n_tests.rs                |  17 +-
+ crates/moqui-core/src/notify/message.rs            |   8 +-
+ crates/moqui-core/src/notify/service_tests.rs      |   8 +-
+ crates/moqui-core/src/notify/tests.rs              |   2 +-
+ crates/moqui-core/src/screen/db_form.rs            |   7 +-
+ crates/moqui-core/src/screen/form_tests.rs         |  10 +-
+ crates/moqui-core/src/screen/shell.rs              |   2 +-
+ crates/moqui-core/src/screen/tests.rs              |   2 +-
+ crates/moqui-core/src/screen/tests/saved_finds.rs  |   2 +-
+ crates/moqui-core/src/screen/tests/shell.rs        |  28 +-
+ crates/moqui-core/src/screen/tests/walk.rs         |   2 +-
+ crates/moqui-core/src/screen/token_route.rs        |   2 +-
+ crates/moqui-core/src/script/host/conditions.rs    |   2 +-
+ crates/moqui-core/src/script/host/files.rs         |   2 +-
+ crates/moqui-core/src/script/host/l10n.rs          |   8 +-
+ crates/moqui-core/src/script/host/tools.rs         |  17 +-
+ crates/moqui-core/src/script/host/user.rs          |  12 +-
+ crates/moqui-core/src/script/oxide/convert.rs      |  14 +-
+ crates/moqui-core/src/script/runtime/helpers.rs    |   8 +-
+ crates/moqui-core/src/script/template.rs           |   2 +-
+ .../src/script/testdata/screen/tui/tui-dynamics.js |   2 +-
+ .../moqui-core/src/search/postgres/partitions.rs   |   2 +-
+ crates/moqui-core/src/service/call_media.rs        |  20 +-
+ crates/moqui-core/src/service/call_tests.rs        |   2 +-
+ crates/moqui-core/src/service/chat.rs              |   4 +-
+ crates/moqui-core/src/service/chat_bridge.rs       |   6 +-
+ crates/moqui-core/src/service/chat_bridge_tests.rs |   4 +-
+ crates/moqui-core/src/service/chat_keys.rs         |   2 +-
+ crates/moqui-core/src/service/chat_link.rs         |   2 +-
+ crates/moqui-core/src/service/chat_migrate.rs      |   2 +-
+ crates/moqui-core/src/service/chat_tests.rs        |  12 +-
+ crates/moqui-core/src/service/content.rs           |   2 +-
+ crates/moqui-core/src/service/define_tests.rs      |  20 +-
+ crates/moqui-core/src/service/eca_tests.rs         |  20 +-
+ crates/moqui-core/src/service/edge.rs              |   2 +-
+ crates/moqui-core/src/service/edge_claims.rs       |   2 +-
+ crates/moqui-core/src/service/email_eca_tests.rs   |   4 +-
+ crates/moqui-core/src/service/fence_tests.rs       |   2 +-
+ crates/moqui-core/src/service/images_tests.rs      |   8 +-
+ crates/moqui-core/src/service/inline_tests.rs      |   4 +-
+ crates/moqui-core/src/service/jobs.rs              |   2 +-
+ crates/moqui-core/src/service/recent_auth.rs       |   2 +-
+ crates/moqui-core/src/service/rest_tests.rs        |   2 +-
+ crates/moqui-core/src/service/schedule_tests.rs    |  18 +-
+ .../moqui-core/src/service/script_ports_tests.rs   |  60 ++--
+ crates/moqui-core/src/service/security_checks.rs   |   2 +-
+ crates/moqui-core/src/service/shell.rs             |  16 +-
+ crates/moqui-core/src/service/sip_credential.rs    |   2 +-
+ crates/moqui-core/src/service/speech.rs            |   2 +-
+ crates/moqui-core/src/service/spreadsheet.rs       |   2 +-
+ crates/moqui-core/src/service/tools/tests.rs       |  12 +-
+ crates/moqui-core/src/service/user_keys.rs         |   4 +-
+ .../src/service/validate_parameter_tests.rs        |   4 +-
+ crates/moqui-core/src/service/web_push.rs          |   4 +-
+ crates/moqui-core/src/user/authz.rs                |   2 +-
+ crates/moqui-core/src/user/login.rs                |   4 +-
+ crates/moqui-core/src/user/login_tests.rs          |   2 +-
+ crates/moqui-core/src/user/preference.rs           |   2 +-
+ crates/moqui-core/src/user/session_tests.rs        |   2 +-
+ crates/moqui-dav/Cargo.toml                        |   2 +-
+ crates/moqui-dav/src/dav/files.rs                  |   2 +-
+ crates/moqui-dav/src/dav/tests.rs                  |  14 +-
+ crates/moqui-dav/src/elfinder.rs                   |   4 +-
+ crates/moqui-dav/src/elfinder/tests.rs             |   2 +-
+ crates/moqui-dav/src/lib.rs                        |   8 +-
+ crates/moqui-dav/src/service.rs                    |   2 +-
+ crates/moqui-db/src/dialect.rs                     |   2 +-
+ crates/moqui-db/src/model/condition.rs             |   2 +-
+ crates/moqui-db/src/model/tests.rs                 |   9 +-
+ crates/moqui-db/src/sql/condition.rs               |  14 +-
+ crates/moqui-db/src/sql/tests.rs                   |   8 +-
+ crates/moqui-devkit/Cargo.toml                     |   2 +-
+ crates/moqui-devkit/src/deploy/services.rs         |   2 +-
+ crates/moqui-devkit/src/lib.rs                     |   4 +-
+ crates/moqui-devkit/src/service.rs                 |   2 +-
+ crates/moqui-devkit/src/service_tests.rs           |   4 +-
+ crates/moqui-devkit/src/testkit/run.rs             |   2 +-
+ crates/moqui-devkit/src/tests.rs                   |   4 +-
+ crates/moqui-devkit/src/typegen/ts.rs              |  10 +-
+ crates/moqui-entity/src/entity/dbresource.rs       |   2 +-
+ crates/moqui-entity/src/entity/document.rs         |  18 +-
+ crates/moqui-entity/src/entity/find.rs             |   2 +-
+ crates/moqui-entity/src/entity/load_feed/loader.rs |   2 +-
+ crates/moqui-entity/src/entity/params.rs           |   6 +-
+ crates/moqui-entity/src/entity/search_form.rs      |   2 +-
+ crates/moqui-entity/src/entity/sequence.rs         |   2 +-
+ crates/moqui-entity/src/entity/sim_step.rs         |   2 +-
+ crates/moqui-entity/src/entity/tests.rs            |   2 +-
+ crates/moqui-entity/src/entity/value.rs            |   2 +-
+ crates/moqui-entity/src/hooks.rs                   |   4 +-
+ crates/moqui-entity/src/period.rs                  |  12 +-
+ crates/moqui-entity/src/resource/blob.rs           |   4 +-
+ crates/moqui-git/Cargo.toml                        |   2 +-
+ crates/moqui-git/src/browse.rs                     |   2 +-
+ crates/moqui-git/src/db.rs                         |   4 +-
+ crates/moqui-git/src/gc.rs                         |   8 +-
+ crates/moqui-git/src/hosting.rs                    |   2 +-
+ crates/moqui-git/src/lib.rs                        |   8 +-
+ crates/moqui-git/src/rules.rs                      |   2 +-
+ crates/moqui-git/src/server/hosting_tests.rs       | 150 +++++-----
+ crates/moqui-git/src/server/mod.rs                 |   7 +-
+ crates/moqui-git/src/server/tests.rs               |   4 +-
+ crates/moqui-git/src/service/elfinder_tests.rs     |   6 +-
+ crates/moqui-git/src/service/files_tests.rs        |  24 +-
+ crates/moqui-git/src/service/hosting.rs            |   2 +-
+ crates/moqui-git/src/service/mod.rs                |   4 +-
+ crates/moqui-git/src/service/script_ports_tests.rs |  40 +--
+ crates/moqui-git/src/service/wiki_tests.rs         |  20 +-
+ crates/moqui-git/src/tests.rs                      |   6 +-
+ crates/moqui-host/src/edge_link/dial.rs            |   2 +-
+ crates/moqui-host/src/edge_link/mod.rs             |   2 +-
+ crates/moqui-host/src/edge_link_off.rs             |   2 +-
+ crates/moqui-host/src/notws.rs                     |   2 +-
+ crates/moqui-host/src/notws/rtc.rs                 |  14 +-
+ crates/moqui-host/src/rtc/captions.rs              |   6 +-
+ crates/moqui-host/src/rtc/driver.rs                |   4 +-
+ crates/moqui-host/src/rtc/mod.rs                   |   2 +-
+ crates/moqui-host/src/rtc/recorder.rs              |   6 +-
+ crates/moqui-host/src/sip/audio.rs                 |   2 +-
+ crates/moqui-host/src/sip/edge.rs                  |   4 +-
+ crates/moqui-host/src/sip/ivr.rs                   |   8 +-
+ crates/moqui-host/src/sip/mod.rs                   |  14 +-
+ crates/moqui-host/src/sip/phones.rs                |  10 +-
+ crates/moqui-host/src/sip/voicemail.rs             |   8 +-
+ crates/moqui-host/tests/common/mod.rs              |   4 +-
+ crates/moqui-host/tests/gate3_browser.rs           |   2 +-
+ crates/moqui-host/tests/it/chat_actors.rs          |   8 +-
+ crates/moqui-host/tests/it/collab.rs               |   4 +-
+ crates/moqui-host/tests/it/component_deploy.rs     |   2 +-
+ crates/moqui-host/tests/it/database_external.rs    |   4 +-
+ crates/moqui-host/tests/it/database_jobs.rs        |   2 +-
+ crates/moqui-host/tests/it/devaide.rs              |  58 +++-
+ crates/moqui-host/tests/it/edge_allinone.rs        |  70 ++---
+ crates/moqui-host/tests/it/edge_call.rs            |  16 +-
+ crates/moqui-host/tests/it/edge_chat.rs            |   8 +-
+ crates/moqui-host/tests/it/edge_link.rs            |   2 +-
+ crates/moqui-host/tests/it/edge_mail.rs            |  16 +-
+ crates/moqui-host/tests/it/edge_pass.rs            |   6 +-
+ crates/moqui-host/tests/it/edge_setup.rs           |  58 ++--
+ crates/moqui-host/tests/it/edge_sip.rs             |  18 +-
+ crates/moqui-host/tests/it/edge_web.rs             |   2 +-
+ crates/moqui-host/tests/it/edge_work.rs            |   6 +-
+ crates/moqui-host/tests/it/edge_xmpp.rs            |   4 +-
+ crates/moqui-host/tests/it/etl_runs.rs             |   4 +-
+ crates/moqui-host/tests/it/git_hosting.rs          |  10 +-
+ crates/moqui-host/tests/it/git_resources.rs        |   2 +-
+ crates/moqui-host/tests/it/git_storage.rs          |   8 +-
+ crates/moqui-host/tests/it/llm.rs                  |   7 +-
+ crates/moqui-host/tests/it/lock_then_insert.rs     |  14 +-
+ crates/moqui-host/tests/it/monitor_edge.rs         |   8 +-
+ crates/moqui-host/tests/it/notws.rs                |   6 +-
+ crates/moqui-host/tests/it/rtc.rs                  |  57 ++--
+ crates/moqui-host/tests/it/rtc/cascade.rs          |   6 +-
+ crates/moqui-host/tests/it/sim_steps.rs            |  10 +-
+ crates/moqui-host/tests/it/sip.rs                  |  76 ++---
+ crates/moqui-host/tests/it/smtp.rs                 |  10 +-
+ crates/moqui-host/tests/it/ssh.rs                  |   4 +-
+ crates/moqui-host/tests/it/tool_components.rs      |   2 +-
+ crates/moqui-host/tests/it/tools_services.rs       |   2 +-
+ crates/moqui-host/tests/it/xmpp.rs                 |   8 +-
+ crates/moqui-host/tests/tx_cache_speed.rs          |  20 +-
+ crates/moqui-lib/src/object_tests.rs               |   8 +-
+ crates/moqui-llm/src/a2a/ops.rs                    |   2 +-
+ crates/moqui-llm/src/approval/steps.rs             |   2 +-
+ crates/moqui-llm/src/chat.rs                       |   2 +-
+ crates/moqui-llm/src/members_tests.rs              |  30 +-
+ crates/moqui-mail/src/client_tests.rs              |  12 +-
+ crates/moqui-mail/src/edge_dns.rs                  |   2 +-
+ crates/moqui-mail/src/export.rs                    |   2 +-
+ crates/moqui-mail/src/export_tests.rs              |   8 +-
+ crates/moqui-mail/src/implementation_tests.rs      |  30 +-
+ crates/moqui-mail/src/import.rs                    |   2 +-
+ crates/moqui-mail/src/inbound.rs                   |   2 +-
+ crates/moqui-mail/src/lib.rs                       |   8 +-
+ crates/moqui-mail/src/mx_tests.rs                  |   2 +-
+ crates/moqui-mail/src/oauth.rs                     |   2 +-
+ crates/moqui-mail/src/oauth_tests.rs               |  12 +-
+ crates/moqui-mail/src/senders_tests.rs             |   6 +-
+ crates/moqui-mail/src/settings_tests.rs            |  10 +-
+ crates/moqui-mail/src/sync.rs                      |   2 +-
+ crates/moqui-mail/src/sync_tests.rs                |  10 +-
+ crates/moqui-report/src/alert.rs                   |   2 +-
+ crates/moqui-report/src/schedule.rs                |   2 +-
+ crates/moqui-rtc/Cargo.toml                        |   2 +-
+ crates/moqui-rtc/src/lib.rs                        |   2 +-
+ crates/moqui-sip/Cargo.toml                        |   2 +-
+ crates/moqui-sip/src/lib.rs                        |   2 +-
+ crates/moqui-tools/Cargo.toml                      |   2 +-
+ crates/moqui-tools/src/etl/mod.rs                  |   2 +-
+ crates/moqui-tools/src/etl/service.rs              |   4 +-
+ crates/moqui-tools/src/grid_service.rs             |   2 +-
+ crates/moqui-tools/src/jobs.rs                     |   2 +-
+ crates/moqui-tools/src/lib.rs                      |   2 +-
+ crates/moqui-tools/src/service.rs                  |   2 +-
+ crates/moqui-tools/src/sql_service.rs              |   2 +-
+ crates/moqui-xmpp/Cargo.toml                       |   2 +-
+ crates/moqui-xmpp/src/backend.rs                   |  86 +++---
+ docs/Build-Test.md                                 |  10 +-
+ docs/Run-Deploy.md                                 |   2 +-
+ docs/ai/Assist.md                                  |   2 +-
+ docs/data/Revision-Management.md                   |  16 +-
+ docs/dev/Practices-Rust.md                         |   6 +-
+ docs/interfaces/Call-Recording.md                  |   2 +-
+ docs/interfaces/Chat-Bridges.md                    |   4 +-
+ docs/interfaces/Chat-Keys.md                       |   4 +-
+ docs/interfaces/Git-Hosting.md                     |  10 +-
+ docs/interfaces/Mail-OAuth.md                      |   2 +-
+ docs/interfaces/SIP.md                             |   8 +-
+ docs/interfaces/SMS.md                             |   2 +-
+ docs/interfaces/Sync.md                            |   4 +-
+ docs/interfaces/Voicemail.md                       |   2 +-
+ docs/interfaces/WebRTC.md                          |   6 +-
+ docs/interfaces/XMPP.md                            |   4 +-
+ docs/logic/Services.md                             |   8 +-
+ docs/security/Attack-Surface.md                    |  14 +-
+ docs/security/Recent-Auth.md                       |   2 +-
+ docs/tools/Comms.md                                |  12 +-
+ docs/tools/Component-Deploy.md                     |   2 +-
+ docs/tools/Database.md                             |   2 +-
+ docs/tools/Monitoring.md                           |   2 +-
+ docs/ui/Qvt-Client.md                              |  24 +-
+ plans/Comms-Framework.md                           |  19 +-
+ plans/Edge-Node.md                                 |   6 +-
+ plans/High-Level-Review.md                         |   2 +-
+ plans/LLM-A2A-Assist.md                            |   4 +-
+ plans/Parity-Diffs.md                              |   2 +-
+ plans/design-dev-aide.md                           |   6 +-
+ runtime/base-component/basic-comms/MoquiConf.xml   |   4 +-
+ .../basic-comms/screen/BasicComms/Calls.xml        |  80 +++---
+ .../screen/BasicComms/Calls/CallTui.xml            |  10 +-
+ .../screen/BasicComms/Calls/DialerTui.xml          |   4 +-
+ .../screen/BasicComms/Calls/History.xml            |  58 ++--
+ .../basic-comms/screen/BasicComms/Calls/Queues.xml |   6 +-
+ .../screen/BasicComms/Calls/Recordings.xml         |   8 +-
+ .../screen/BasicComms/Calls/RecordingsTui.xml      |   6 +-
+ .../screen/BasicComms/Calls/Voicemail.xml          |  22 +-
+ .../screen/BasicComms/Calls/VoicemailTui.xml       |  12 +-
+ .../basic-comms/screen/BasicComms/Chat.xml         |  64 ++---
+ .../basic-comms/screen/BasicComms/ChatTui.xml      |   8 +-
+ .../screen/BasicComms/Inbox/Compose.xml            |   4 +-
+ .../basic-comms/screen/BasicComms/Inbox/Mail.xml   |  12 +-
+ .../screen/BasicComms/Inbox/MessageDetail.xml      |   6 +-
+ .../screen/BasicComms/Settings/CallHandling.xml    |   8 +-
+ .../screen/BasicComms/Settings/CallHandlingTui.xml |  20 +-
+ .../screen/BasicComms/Settings/ChatApps.xml        |   4 +-
+ .../screen/BasicComms/Settings/Devices.xml         |  12 +-
+ .../screen/BasicComms/Settings/DevicesTui.xml      |  10 +-
+ .../screen/BasicComms/Settings/Identities.xml      |   4 +-
+ .../BasicComms/Settings/MailAccounts/Account.xml   |  20 +-
+ .../BasicComms/Settings/MailAccounts/Add/Test.xml  |   2 +-
+ .../BasicComms/Settings/MailAccounts/SignIn.xml    |   4 +-
+ .../Settings/MailAccounts/SyncProgress.xml         |   2 +-
+ .../screen/BasicComms/Settings/OutOfOffice.xml     |   8 +-
+ .../screen/BasicComms/Settings/Phone.xml           |  16 +-
+ .../screen/BasicComms/Settings/PhoneDevices.xml    |  10 +-
+ .../screen/BasicComms/Settings/PhoneDevicesTui.xml |  10 +-
+ .../screen/BasicComms/Settings/PhoneTui.xml        |  12 +-
+ .../screen/BasicComms/Settings/Rules.xml           |  10 +-
+ .../screen/BasicComms/Settings/RulesTui.xml        |   4 +-
+ .../screen/BasicComms/Settings/TextBlocks.xml      |   2 +-
+ .../basic-comms/screen/CallGuest.xml               |  28 +-
+ .../basic-comms/screen/System/ChatBridges.xml      |  12 +-
+ .../basic-comms/screen/System/Voice.xml            |   4 +-
+ .../basic-comms/screen/System/Voice/CallerIds.xml  |   8 +-
+ .../basic-comms/screen/System/Voice/Emergency.xml  |   8 +-
+ .../basic-comms/screen/System/Voice/Fraud.xml      |  10 +-
+ .../basic-comms/screen/System/Voice/IvrMenus.xml   |  18 +-
+ .../basic-comms/screen/System/Voice/Numbers.xml    |  16 +-
+ .../basic-comms/screen/System/Voice/Phones.xml     |   6 +-
+ .../basic-comms/screen/System/Voice/Queues.xml     |  18 +-
+ .../basic-comms/screen/System/Voice/RingGroups.xml |  12 +-
+ .../basic-comms/screen/System/Voice/Schedules.xml  |  12 +-
+ .../basic-comms/screen/System/Voice/Status.xml     |   4 +-
+ .../basic-comms/screen/System/Voice/Trunks.xml     |   8 +-
+ .../service/org/moqui/comms/ChatScreenServices.xml |  68 ++---
+ .../service/org/moqui/comms/CommsHomeServices.xml  |   8 +-
+ .../service/org/moqui/comms/ComposeServices.xml    |  42 +--
+ .../service/org/moqui/comms/FilePickerServices.xml |  10 +-
+ .../service/org/moqui/comms/InboxServices.xml      |  42 +--
+ .../org/moqui/comms/MailSettingsServices.xml       | 138 ++++-----
+ .../service/org/moqui/comms/ProviderInterfaces.xml |   6 +-
+ .../basic-comms/template/DialerTransitions.xml     |   6 +-
+ .../basic-comms/template/UploadTransitions.xml     |   6 +-
+ .../basic-comms/template/VoiceTransitions.xml      |   2 +-
+ .../basic-comms/test/BasicComms.spec.js            |  32 +--
+ .../basic-comms/test/BasicCommsBridges.spec.js     |  12 +-
+ .../basic-comms/test/BasicCommsCalls.spec.js       |  10 +-
+ .../basic-comms/test/BasicCommsChatChanges.spec.js |  10 +-
+ .../basic-comms/test/BasicCommsComposeRef.spec.js  |   2 +-
+ .../basic-comms/test/BasicCommsEncrypted.spec.js   |   8 +-
+ .../basic-comms/test/BasicCommsFiles.spec.js       |   8 +-
+ .../basic-comms/test/BasicCommsSync.spec.js        |   4 +-
+ .../basic-comms/test/BasicCommsTexts.spec.js       |   2 +-
+ .../basic-comms/test/CryptoClientFixtures.spec.js  |   4 +-
+ .../framework/conf/MoquiDefaultConf.xml            | 156 +++++------
+ .../framework/data/CallSetupData.xml               |  12 +-
+ .../framework/data/ChatBridgeSetupData.xml         |   4 +-
+ .../framework/data/ChatKeySetupData.xml            |   4 +-
+ .../framework/data/ChatSetupData.xml               |  10 +-
+ .../framework/data/DatabaseSetupData.xml           |   6 +-
+ .../framework/data/DevToolsSecurityData.xml        |   2 +-
+ .../framework/data/EdgeSetupData.xml               |  64 ++---
+ .../framework/data/MoquiSetupData.xml              |  34 +--
+ .../framework/data/SecurityTypeData.xml            |   6 +-
+ .../framework/data/TelemetryData.xml               |   8 +-
+ .../framework/data/VoiceSetupData.xml              |   6 +-
+ .../framework/data/XmppSecurityData.xml            |   6 +-
+ .../framework/data/XmppSetupData.xml               |   4 +-
+ .../framework/entity/BasicEntities.xml             |   8 +-
+ .../framework/entity/CallEntities.xml              |   4 +-
+ .../framework/entity/ChatEntities.xml              |   6 +-
+ .../framework/entity/ChatKeyEntities.xml           |   2 +-
+ .../framework/entity/DatabaseEntities.xml          |   4 +-
+ .../framework/entity/EdgeEntities.xml              |   4 +-
+ .../framework/entity/Email.eecas.xml               |   6 +-
+ .../framework/entity/ResourceEntities.xml          |  16 +-
+ .../framework/entity/ScreenEntities.xml            |   4 +-
+ .../framework/entity/SecurityEntities.xml          |   2 +-
+ .../framework/entity/ServerEntities.xml            |  16 +-
+ .../framework/entity/VoiceEntities.xml             |  10 +-
+ .../framework/entity/XmppEntities.xml              |   2 +-
+ .../framework/screen/NotificationDigestEmail.xml   |   2 +-
+ .../framework/service/EdgeClaims.secas.xml         |  24 +-
+ .../framework/service/Files.secas.xml              |  10 +-
+ .../framework/service/Git.gitecas.xml              |   4 +-
+ runtime/base-component/framework/service/README.md |  26 ++
+ .../framework/service/org/moqui/EmailServices.xml  |   2 +-
+ .../framework/service/org/moqui/SmsServices.xml    |   4 +-
+ .../framework/service/org/moqui/admin/Identity.js  |   2 +-
+ .../moqui/{impl => call}/CallCaptionServices.xml   |  10 +-
+ .../org/moqui/{impl => call}/CallCaptions.js       |  10 +-
+ .../org/moqui/{impl => call}/CallHandling.js       |  10 +-
+ .../moqui/{impl => call}/CallHandlingServices.xml  |  50 ++--
+ .../org/moqui/{impl => call}/CallQueueServices.xml |  22 +-
+ .../service/org/moqui/{impl => call}/CallQueues.js |  10 +-
+ .../moqui/{impl => call}/CallRecordingServices.xml |  40 +--
+ .../org/moqui/{impl => call}/CallRecordings.js     |  20 +-
+ .../org/moqui/{impl => call}/CallServices.xml      |  74 ++---
+ .../moqui/{impl => call}/CallTransferServices.xml  |  16 +-
+ .../org/moqui/{impl => call}/CallTransfers.js      |  14 +-
+ .../service/org/moqui/{impl => call}/Calls.js      |  70 ++---
+ .../service/org/moqui/{impl => call}/Ivr.js        |  12 +-
+ .../org/moqui/{impl => call}/IvrServices.xml       |  20 +-
+ .../org/moqui/{impl => call}/SipDeviceServices.xml |  20 +-
+ .../service/org/moqui/{impl => call}/SipDevices.js |  16 +-
+ .../service/org/moqui/{impl => call}/Sms.js        |  32 +--
+ .../org/moqui/{impl => call}/SmsServices.xml       |  16 +-
+ .../org/moqui/{impl => call}/SpeechServices.xml    |   0
+ .../service/org/moqui/{impl => call}/Voice.js      |  18 +-
+ .../org/moqui/{impl => call}/VoiceServices.xml     |  68 ++---
+ .../service/org/moqui/{impl => call}/Voicemail.js  |  34 +--
+ .../org/moqui/{impl => call}/VoicemailServices.xml |  56 ++--
+ .../moqui/{impl => chat}/ChatBridgeServices.xml    |  54 ++--
+ .../org/moqui/{impl => chat}/ChatKeyServices.xml   |  52 ++--
+ .../service/org/moqui/{impl => chat}/ChatKeys.js   |  14 +-
+ .../org/moqui/{impl => chat}/ChatServices.xml      | 312 ++++++++++-----------
+ .../org/moqui/{impl => chat}/XmppServices.xml      |  34 +--
+ .../org/moqui/{impl => dev}/ComponentServices.xml  |   0
+ .../org/moqui/{impl => dev}/DatabaseServices.xml   |   0
+ .../org/moqui/{impl => dev}/DevToolsServices.xml   |   0
+ .../org/moqui/{impl => dev}/EtlServices.xml        |   4 +-
+ .../org/moqui/{impl => dev}/InstanceServices.xml   |  58 ++--
+ .../org/moqui/{impl => dev}/SimServices.xml        |   0
+ .../moqui/{impl => edge}/ClientSyncServices.xml    |   6 +-
+ .../org/moqui/{impl => edge}/EdgeServices.xml      |   2 +-
+ .../org/moqui/{impl => ext}/GoogleServices.xml     |   0
+ .../org/moqui/{impl => git}/GitReviewServices.xml  |  66 ++---
+ .../org/moqui/{impl => git}/GitServices.xml        |  12 +-
+ .../service/org/moqui/impl/ImageServices.xml       |  14 +-
+ .../service/org/moqui/impl/PrintServices.xml       |   4 +-
+ .../service/org/moqui/impl/ScreenServices.xml      |   2 +-
+ .../service/org/moqui/impl/UserServices.xml        |  10 +-
+ .../moqui/{impl => mail}/EmailClientServices.xml   | 240 ++++++++--------
+ .../org/moqui/{impl => mail}/EmailServices.xml     |  14 +-
+ .../moqui/{impl => monitor}/TelemetryServices.xml  |   0
+ .../framework/service/org/moqui/public/Account.js  |   2 +-
+ .../moqui/{impl => resource}/CollabServices.xml    |   0
+ .../org/moqui/{impl => resource}/DavServices.xml   |   0
+ .../moqui/{impl => resource}/ElFinderServices.xml  |   0
+ .../org/moqui/{impl => resource}/FileServices.xml  | 162 +++++------
+ .../moqui/{impl => resource}/ResourceServices.xml  |   0
+ .../{impl => resource}/SpreadsheetServices.xml     |   0
+ .../org/moqui/{impl => resource}/WikiServices.xml  | 226 +++++++--------
+ .../service/org/moqui/search/SearchServices.xml    |   4 +-
+ .../org/moqui/{impl => sso}/RecentAuthServices.xml |   0
+ .../moqui/{impl => ui}/NotificationServices.xml    |   8 +-
+ .../org/moqui/{impl => ui}/ShellServices.xml       |   0
+ .../org/moqui/{impl => ui}/StatusServices.xml      |   4 +-
+ .../service/org/moqui/{impl => ui}/UnitPolicy.js   |   0
+ .../org/moqui/{impl => ui}/UnitServices.xml        |  10 +-
+ .../framework/template/screen/ScreenHtml.js        |   2 +-
+ .../framework/template/screen/ScreenQvt.js         |   4 +-
+ .../framework/template/screen/ScreenTui.js         |   6 +-
+ .../framework/test/CallCaptions.spec.js            |  18 +-
+ .../framework/test/CallEncryption.spec.js          |  42 +--
+ .../framework/test/CallHandling.spec.js            |  22 +-
+ .../framework/test/CallQueue.spec.js               |  26 +-
+ .../framework/test/CallRecording.spec.js           |  20 +-
+ .../base-component/framework/test/Calls.spec.js    |  28 +-
+ .../framework/test/ChatKeyBackup.spec.js           |   8 +-
+ .../base-component/framework/test/ChatKeys.spec.js |  38 +--
+ .../base-component/framework/test/DataGrid.spec.js |   2 +-
+ .../framework/test/EdgeVoice.spec.js               |  60 ++--
+ runtime/base-component/framework/test/Ivr.spec.js  |  24 +-
+ .../framework/test/PushDevice.spec.js              |   8 +-
+ .../framework/test/QueryStats.spec.js              |   2 +-
+ .../framework/test/RecentAuth.spec.js              |   4 +-
+ .../framework/test/ResourceOwners.spec.js          |   4 +-
+ .../test/ResourceSearchExclusions.spec.js          |   4 +-
+ .../framework/test/RingGroup.spec.js               |  50 ++--
+ .../framework/test/SipDevice.spec.js               |  62 ++--
+ .../framework/test/SqlServices.spec.js             |   2 +-
+ .../base-component/framework/test/Transfer.spec.js |  58 ++--
+ .../base-component/framework/test/Units.spec.js    |   2 +-
+ .../base-component/framework/test/Voice.spec.js    |  26 +-
+ .../framework/test/Voicemail.spec.js               |  18 +-
+ .../base-component/framework/test/WebPush.spec.js  |  10 +-
+ .../framework/test/XmppServices.spec.js            |   8 +-
+ .../framework/xsd/entity-definition-3.xsd          |   2 +-
+ .../base-component/framework/xsd/moqui-conf-3.xsd  |  27 +-
+ .../framework/xsd/service-definition-3.xsd         |   6 +-
+ .../base-component/framework/xsd/xml-actions-3.xsd |   2 +-
+ .../base-component/framework/xsd/xml-screen-3.xsd  |   4 +-
+ .../tools/acceptance/EtlLoad.spec.js               |   2 +-
+ .../tools/data/MonitoringSecurityData.xml          |   4 +-
+ .../base-component/tools/screen/Monitor/Checks.xml |   4 +-
+ .../tools/screen/Monitor/Sources.xml               |   2 +-
+ .../tools/screen/System/Components.xml             |  24 +-
+ .../tools/screen/System/Conf/Changes.xml           |  10 +-
+ .../tools/screen/System/Conf/Edit.xml              |   6 +-
+ .../tools/screen/System/Conf/EditTui.xml           |   4 +-
+ .../tools/screen/System/Conf/View.xml              |   6 +-
+ .../tools/screen/System/EdgeClients.xml            |  24 +-
+ .../tools/screen/System/EdgeNode.xml               |   2 +-
+ .../tools/screen/System/EdgeNode/Pair/Apply.xml    |  10 +-
+ .../tools/screen/System/EdgeNode/Pair/Connect.xml  |   6 +-
+ .../tools/screen/System/EdgeNode/Pair/Discover.xml |   8 +-
+ .../tools/screen/System/EdgeNode/Pair/EdgeUrl.xml  |   6 +-
+ .../tools/screen/System/EdgeNode/Pair/Test.xml     |   6 +-
+ .../tools/screen/System/EdgeNode/Status.xml        |  14 +-
+ .../screen/System/Instance/InstanceDetail.xml      |  18 +-
+ .../tools/screen/System/Instance/InstanceList.xml  |  22 +-
+ .../screen/System/Resource/GitRepositoryDetail.xml |  24 +-
+ .../screen/System/Resource/GitRepositoryList.xml   |   4 +-
+ runtime/base-component/tools/screen/Tools/Data.xml |   2 +-
+ .../tools/screen/Tools/Data/Grid.xml               |  22 +-
+ .../tools/screen/Tools/Data/Load.xml               |   2 +-
+ .../tools/screen/Tools/Data/Snapshots.xml          |   4 +-
+ .../base-component/tools/screen/Tools/Database.xml |   2 +-
+ .../tools/screen/Tools/Database/Activity.xml       |   8 +-
+ .../tools/screen/Tools/Database/Connections.xml    |   8 +-
+ .../tools/screen/Tools/Database/JobDetail.xml      |   8 +-
+ .../tools/screen/Tools/Database/JobDetailTui.xml   |   8 +-
+ .../tools/screen/Tools/Database/Jobs.xml           |   6 +-
+ .../tools/screen/Tools/Database/Overview.xml       |  10 +-
+ .../tools/screen/Tools/Database/Queries.xml        |   8 +-
+ .../tools/screen/Tools/Database/Settings.xml       |   4 +-
+ .../tools/screen/Tools/Database/Tables.xml         |  10 +-
+ runtime/base-component/tools/screen/Tools/Etl.xml  |  28 +-
+ .../tools/screen/Tools/Etl/Mapping.xml             |   2 +-
+ .../tools/screen/Tools/Etl/Mappings.xml            |   4 +-
+ .../base-component/tools/screen/Tools/Etl/Run.xml  |   6 +-
+ .../base-component/tools/screen/Tools/Etl/Runs.xml |   2 +-
+ .../tools/screen/Tools/Etl/ValueMaps.xml           |   4 +-
+ .../base-component/tools/screen/Tools/Schema.xml   |   2 +-
+ .../tools/screen/Tools/Schema/Entity.xml           |   2 +-
+ .../tools/screen/Tools/Schema/IndexesKeys.xml      |   8 +-
+ runtime/base-component/tools/screen/Tools/Sql.qvue |   2 +-
+ runtime/base-component/tools/screen/Tools/Sql.xml  |  26 +-
+ .../base-component/tools/screen/Tools/SqlTui.xml   |   6 +-
+ .../tools/screen/Tools/dashboard.xml               |   2 +-
+ .../base-component/tools/service/moqui.rest.xml    |  26 +-
+ .../service/moqui/tools/DatabaseLoadServices.xml   |   4 +-
+ .../tools/template/DatabaseParts.xml               |   6 +-
+ .../base-component/tools/test/ConfReload.spec.js   |   6 +-
+ runtime/base-component/tools/test/ConfView.spec.js |   2 +-
+ runtime/base-component/tools/test/Etl.spec.js      |   4 +-
+ runtime/base-component/tools/test/LoadWrap.spec.js |   2 +-
+ .../webroot/screen/includes/QvtConfig.js           |   4 +-
+ runtime/base-component/webroot/screen/webroot.xml  |  34 +--
+ .../webroot/screen/webroot/ChatKeys.xml            |  48 ++--
+ .../webroot/screen/webroot/ReAuth.xml              |   8 +-
+ .../webroot/screen/webroot/WebPush.xml             |   8 +-
+ .../base-component/webroot/screen/webroot/apps.xml |   6 +-
+ .../webroot/screen/webroot/emailOAuth.xml          |   4 +-
+ .../webroot/screen/webroot/js/MoquiLib.js          |   2 +-
+ .../webroot/screen/webroot/js/WebrootChat.js       |   2 +-
+ .../webroot/screen/webroot/js/WebrootReAuth.js     |   2 +-
+ .../webroot/screen/webroot/js/WebrootVue.qvt.js    |   4 +-
+ .../webroot/screen/webroot/qapps.xml               |   8 +-
+ .../webroot/template/screen/BasicTransitions.xml   |   4 +-
+ .../test/client/WebrootVue.qvt.markdown.spec.js    |   4 +-
+ .../webroot/test/client/pages/WebrootSql.page.js   |   2 +-
+ runtime/conf/MoquiEdgeConf.xml                     |   4 +-
+ runtime/dev-component/demo/test/Demo.spec.js       |   2 +-
+ .../dev-aide/data/DevAideSecurityData.xml          |   2 +-
+ .../dev-component/dev-aide/screen/DevAide/Home.xml |   2 +-
+ .../dev-aide/screen/DevAide/Repositories.xml       |   2 +-
+ .../dev-aide/screen/DevAide/Workspace.xml          |   8 +-
+ .../dev-aide/test/ArtifactIndex.spec.js            |   2 +-
+ .../example/acceptance/Gallery.spec.js             |   2 +-
+ .../example/screen/Gallery/Editor.xml              |  14 +-
+ .../dev-component/example/screen/PublicLink.xml    |   4 +-
+ runtime/dev-component/example/test/Chat.spec.js    |   4 +-
+ runtime/dev-component/example/test/Files.spec.js   |   4 +-
+ .../dev-component/example/test/GitHosting.spec.js  |   6 +-
+ .../dev-component/example/test/MailClient.spec.js  |   4 +-
+ runtime/dev-component/example/test/Wiki.spec.js    |   6 +-
+ 524 files changed, 3435 insertions(+), 3352 deletions(-)
+ create mode 100644 runtime/base-component/framework/service/README.md
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/CallCaptionServices.xml (96%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/CallCaptions.js (96%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/CallHandling.js (99%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/CallHandlingServices.xml (93%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/CallQueueServices.xml (92%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/CallQueues.js (98%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/CallRecordingServices.xml (94%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/CallRecordings.js (98%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/CallServices.xml (94%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/CallTransferServices.xml (93%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/CallTransfers.js (98%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/Calls.js (98%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/Ivr.js (98%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/IvrServices.xml (92%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/SipDeviceServices.xml (96%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/SipDevices.js (98%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/Sms.js (96%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/SmsServices.xml (94%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/SpeechServices.xml (100%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/Voice.js (99%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/VoiceServices.xml (94%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/Voicemail.js (97%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => call}/VoicemailServices.xml (93%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => chat}/ChatBridgeServices.xml (97%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => chat}/ChatKeyServices.xml (94%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => chat}/ChatKeys.js (99%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => chat}/ChatServices.xml (96%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => chat}/XmppServices.xml (97%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => dev}/ComponentServices.xml (100%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => dev}/DatabaseServices.xml (100%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => dev}/DevToolsServices.xml (100%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => dev}/EtlServices.xml (98%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => dev}/InstanceServices.xml (94%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => dev}/SimServices.xml (100%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => edge}/ClientSyncServices.xml (99%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => edge}/EdgeServices.xml (99%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => ext}/GoogleServices.xml (100%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => git}/GitReviewServices.xml (93%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => git}/GitServices.xml (98%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => mail}/EmailClientServices.xml (98%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => mail}/EmailServices.xml (97%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => monitor}/TelemetryServices.xml (100%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => resource}/CollabServices.xml (100%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => resource}/DavServices.xml (100%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => resource}/ElFinderServices.xml (100%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => resource}/FileServices.xml (95%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => resource}/ResourceServices.xml (100%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => resource}/SpreadsheetServices.xml (100%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => resource}/WikiServices.xml (94%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => sso}/RecentAuthServices.xml (100%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => ui}/NotificationServices.xml (99%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => ui}/ShellServices.xml (100%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => ui}/StatusServices.xml (98%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => ui}/UnitPolicy.js (100%)
+ rename runtime/base-component/framework/service/org/moqui/{impl => ui}/UnitServices.xml (95%)

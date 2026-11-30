@@ -1,0 +1,151 @@
+Waves 4–8 source and local fixture map — wave2_review
+Read-only preparation. No product defects are claimed by this map. No tests,
+builds, runtime commands, fixture writes or external sends were performed.
+Coordinator owns browser activity, runtime lifecycle and all test execution.
+
+Wave 4 ownership and focused regressions
+
+DC-11 Files: screen/Commons/Files.{xml,qvue}, FilesTui.xml and Files/{Drives,
+DriveSettings,Shares}.xml. App shaping/access: service/ironstone/commons/
+DriveServices.xml. Files.xml exposes folder/detail/versions/diff/preview/download,
+uploadCheck/upload, saveText/newFolder/rename/moveCopy, trash/restore,
+restoreVersion and share/revokeShare/answerShare. Storage/version/share/token
+rules belong in framework service/org/moqui/impl/FileServices.xml. Record drives
+and record attachments also use Shared/RecordFiles.{xml,qvue}, Mantle record
+access/content services, and framework file services. Focused BOSS specs: Files,
+FileShares, Shared/RecordFiles; generic picker rules: basic-comms/BasicCommsFiles.
+Retest another mounted record consumer if the shared attachment screen changes.
+
+DC-12 PublicShare: screen/PublicShare.{xml,qvue,tui.json}, token-route s in
+MoquiConf.xml. Framework FileServices owns check#PublicShareToken, share#Resource,
+revoke#Share and anonymous public upload/download scope. BOSS PublicShare.spec.js
+already checks malformed/expired/revoked/password grants, folder/zip/file access,
+upload-only links, filename conflicts and uploader attribution. Browser review
+must still establish anonymous shell, wrong-password recovery, actual bytes and
+direct-operation refusal after revocation. Do not store raw newly issued link
+tokens or passwords in broad evidence; use share IDs/redacted links.
+
+DC-13 Knowledge: screen/Commons/Knowledge.{xml,qvue}, KnowledgeTui.xml and
+Knowledge/{Spaces,SpaceDetail,Review}.xml. App service: KnowledgeServices.xml;
+WikiServices owns wiki storage, versions, restrictions, reviews and publication.
+CollabServices owns co-edited document persistence. m-coedit in webroot's
+WebrootVue.qvt.js uses Yjs through the notification socket. The browser selects
+co-edit only while editing an existing page with notificationClient available;
+fallback is the existing Markdown editor. Focused BOSS: Knowledge,
+KnowledgeReview. Generic co-edit client regression: WebrootVue.qvt.coedit page.
+Other consumers: CustomerService Knowledge, Projects knowledge, Shared/PageDetail.
+
+DC-14 Notes: screen/Commons/Notes.{xml,qvue}, NotesTui.xml plus QuickCreate note.
+KnowledgeServices create#Note calls WikiServices.ensure#UserNotesSpace on first
+use, then creates a private page. Notes.qvue has 2500ms idle save in text fallback,
+dirty-state/flush/unload handling; co-edit persistence is distinct, and named
+version saves call the existing saveNote path. Focused BOSS: Notes, QuickCreate.
+Compare persisted resource/version and reopened content, not only toast/status.
+
+Existing Wave 4 data (already loaded by normal demo data)
+
+- FilesDemoServices.load#FilesDemo: John personal Documents/Pictures/Projects/
+  Office move with text, image, CSV and versions/trash. BOSS_DEMO_TEAM is a 50MB
+  Team drive: John owner, Joe edit, Bob view. BOSS_DEMO_WEB is DB-backed Git
+  repository DRIVE_BOSS_DEMO_WEB with two commits. BOSS_RECORDS presents authorized
+  business-record folders and existing BOSS_DEMO_REQUEST content revisions.
+- Share IDs BOSS_DEMO_LINK_PHOTOS, BOSS_DEMO_LINK_DROP, BOSS_DEMO_LINK_PLAN cover
+  password folder-read, upload-only folder and plain file-read. Existing person
+  shares cover pending acceptance and Joe edit. Prefer new UIReview disposable
+  items/shares for destructive/revocation steps instead of consuming baselines.
+- KnowledgeDemoServices.load#KnowledgeDemo: BOSSKB Team handbook, John admin/Joe
+  editor/Bob reader; Policies/Security is restricted from Joe; BOSSLEAD Leadership
+  is member-only (John/Bob). BOSSENG Engineering notes uses DB Git WIKI_BOSSENG.
+  Release process has published02/draft03 and BOSS_DEMO_WPR_RELEASE waiting review.
+- John and Joe already have NOTES_* demo spaces. For the first-use Notes activity,
+  first check the existing commons.review.other (BOSS_UI_OTHER_STAFF) actor has no
+  NOTES_BOSS_UI_OTHER_STAFF space; it is a suitable ordinary BOSS user if absent.
+  Do not delete an actor's existing notes to fabricate a fresh state.
+
+Minimal disposable additions through existing services/UI only
+
+- DriveServices.create#SharedDrive accepts driveName, storage=folder|gitDb|gitLocal,
+  memberUserIds and memberPermissionEnumId; use Joe/Bob IDs ORG_ZIZI_JD/ORG_ZIZI_BD.
+  FileServices.create#Drive has the lower-level storage/member contract. Keep local
+  paths under the isolated runtime, never source/workspace roots; no mirror needed.
+- DriveServices.create#TextFile and upload#Files, or Files/newFolder/saveText/upload
+  transitions, create small namespaced content. FileServices.share#Resource takes
+  driveId/path plus recipient or isLink=Y, RspView|RspEdit|RspUpload, optional expiry
+  and password; returned token exists only once. New link upload requires a folder.
+- KnowledgeServices.create#Space accepts storage=db|gitdb|gitlocal and restrictions.
+  Space IDs must be 3–8 characters, start with a letter; UIRDB/UIRGIT are valid
+  examples. store#SpaceMember grants existing users chosen view/update/admin rights.
+  Create/save/request#Review/decide#Review/publish#Version already exist; use new
+  UIReview pages and preserve demo review pairs for before-state observations.
+- KnowledgeServices.create#Note is the first-use fixture; the UI Quick Note path
+  is preferable for DC-14. Never seed a private space for the actor before that step.
+
+Waves 5–6 deterministic local Comms prerequisites
+
+Owner boundary: BasicComms owns generic Mail/Compose/Chat/Calls screens and services
+under runtime/base-component/basic-comms. BOSS mounts them under /qapps/Comms with
+screen-extend and providers in Comms.xml and service/ironstone/comms. Generic fixes
+there also affect desktop-bundled variants; parent owns required golden/build work.
+
+Mail demo: MailDemoServices.load#MailDemo gives John BOSS_DEMO_MAIL_ACCT (no server),
+identity BOSS_DEMO_MAIL_IDENT, Inbox/Drafts/Sent/Archive/Spam/Trash/Clients/Receipts,
+Bob Acme thread ACME1–3, HTML newsletter with remote-image metadata, invitation,
+draft/scheduled/sent mail and local attachment. Internal events have BOSS_DEMO_MAIL_
+prefix. BOSS_DEMO_MBX_OFFICE is public with John owner/Joe+Bob members; private
+BOSS_DEMO_MBX_LEAD has John owner and Joe pending request. MailSettingsDemo adds
+BOSS_DEMO_MAIL_SUPPORT, shared John manager/Joe send+read/Bob read, deliberately
+failed sign-in on non-existent demo IMAP/SMTP names; plus rules/OOO/text blocks.
+Reloading these demo loaders resets their rows: never reload after starting review
+messages or membership changes unless intentionally resetting the entire scenario.
+
+Safe outbound fixture: retain mail_capture_sends=true on the review process and
+verify MailCapture is enabled before any browser Send. Compose.spec.js creates a
+separate hosted account through EmailClientServices.create#EmailAccount with an
+SMTP target 127.0.0.1:1 and capture intercepting it; this has a real send/Outbox
+result with no external connection. A demo account without a server alone does
+not establish this outbound fixture. Capture bytes/recipients/attachments after
+the after-commit send settles; ES_READY is pending, not sent. Use a new UIReview
+address/account and existing identity service, not production sender credentials.
+
+Mail setup: hosted/gateway delivery can complete without remote credentials.
+MailAccounts.spec.js covers it and a deliberate remote setup on 127.0.0.1:1 for
+fast, real connection refusal. Import a disposable .eml through
+Settings/MailAccounts/Account/importMail for deterministic inbound MIME/HTML and
+attachments (requires imap feature); this does not prove external protocol sync.
+Do not invent OAuth providers: missing-provider and cancelled sign-in are valid
+review outcomes. Focused BOSS: MailAccounts, MailSignIn, MailSettings, Compose,
+Inbox, InboxMailboxes, CommsHome. Generic BasicComms: BasicCommsInbox,
+BasicCommsComposeRef, BasicCommsFiles and targeted offline shell specs as relevant.
+
+Chat demo: ChatDemoServices.load#ChatDemo supplies BOSS_DEMO_CHAT_JOE direct John/Joe,
+BOB direct, GENERAL public all3 with thread/reactions, TEAM private all3 with unread
+mention, LEADS private John/Bob excludesJoe, REQUEST linked to BOSS_DEMO_REQUEST,
+RANDOM public Bob/Joe browsable byJohn. All are internal, with attachment and
+pending/unread examples. New review messages/polls use existing ChatServices/
+ChatScreenServices; no bridge/provider required. Focused BOSS: Chat, ChatPanel,
+ChatSettings; framework: BasicCommsChat, BasicCommsChatChanges, BasicCommsEncrypted.
+Encryption/device evidence must use actual browser-generated device keys, not
+fabricated server key rows. Existing CryptoClientFixtures only supplies a private
+room; it does not establish working crypto or verified devices by itself.
+
+RTC: needs a binary with rtc, real configured media server (rtc_media_port=0 picks
+a free UDP port; rtc_media_host=127.0.0.1 default) and reachable notification socket.
+basic-comms/test/MoquiConf.xml sets that media property for its own tests; BOSS-only
+review serve must receive equivalent explicit configuration from the lifecycle
+owner. Inspect Calls/capabilities for supported/configured/active before claiming
+an actual call. Fake CallMediaNode rows in BasicCommsCalls/CallTarget rule tests
+are not browser-media fixtures and must not be used as proof of working RTC.
+John/Joe existing BOSS actors can call locally; CallClientFixtures provides
+calls.client.b/c with BOSS membership if extra actors are needed, and
+CryptoClientFixtures supplies their private room. Existing acceptance/client
+CallFlow/CallGuestFlow/EncryptedCallFlow/EncryptedChatFlow document two-browser
+fake-camera/microphone setup and expected media stats. They are reference
+workflows; do not run acceptance suites implicitly. Native IAB media permissions
+and device capabilities still require actual observation; record limits honestly.
+Guest links use CallServices.create#CallLink and the existing /call/<token> lobby.
+No PSTN, external bridge, paid caption or external SMTP/OAuth provider is necessary.
+
+Next boundary: user-authorized Waves4–8 permit only focused/local checks while
+working. Full suites wait until the end of Wave8. Findings begin DC-UI-019 and need
+coordinator reproduction/assignment before product edits. This map is source
+preparation, not a coverage pass or a fixture installation.

@@ -1,0 +1,59 @@
+[
+  {
+    "stage": "framework-final-repaired",
+    "command": [
+      "./moq",
+      "test-framework",
+      "--nobuild"
+    ],
+    "exit": 0
+  },
+  {
+    "stage": "cargo-lint-final-identities",
+    "command": [
+      "cargo",
+      "lint"
+    ],
+    "exit": 0
+  },
+  {
+    "stage": "cargo-lint-min-final",
+    "command": [
+      "cargo",
+      "lint-min"
+    ],
+    "exit": 0
+  },
+  {
+    "stage": "calendar-final-geometry-focused",
+    "command": [
+      "./moq",
+      "test",
+      "mr-boss",
+      "--nobuild",
+      "--spec",
+      "Calendar"
+    ],
+    "exit": 0
+  },
+  {
+    "stage": "screen-lint-final",
+    "command": [
+      "./moq",
+      "run",
+      "--nobuild",
+      "lint",
+      "--screens"
+    ],
+    "exit": 0
+  },
+  {
+    "stage": "apps-batch-4-final",
+    "command": [
+      "./moq",
+      "test-apps",
+      "--nobuild"
+    ],
+    "exit": 0
+  }
+]

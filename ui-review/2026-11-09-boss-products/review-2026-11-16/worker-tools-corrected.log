@@ -1,0 +1,10 @@
+2026-11-16 20:00:29.717  WARN   [main] host::test_client  PURCHASED ESTIMATE {"current":["Total 80.00 USD · unit estimate 8.00","Complete estimate"],"afterStatus":200,"totalAfter":"Total 80.00 USD · unit estimate 8.00","save":1,"problems":[]}
+ProductsPurchasedCostReceipt > purchased estimate totals remain a preview  PASSED (2.48s)
+2026-11-16 20:00:32.692  WARN   [main] host::test_client  PACK AND UNITS {"start":200,"result":["Product BOSS_PRD_OWN; pack BOSS_PRD_PACK; contained 12 OTH_ea"],"space":[390,960,375],"editUnits":0,"adminUnits":1,"problems":[]}
+ProductsToolsReceipt > scan pack with keyboard and compare global units controls  PASSED (2.87s)
+2026-11-16 20:00:37.040  WARN   [main] host::test_client  TRANSLATION {"id":"BOSS_PRD_VIRT","original":true,"afterSource":true,"persisted":true,"reviewed":true,"readerCanTranslate":0,"problems":[]}
+ProductsToolsReceipt > Unicode translation and reader read after persistence  PASSED (4.35s)
+
+3 features: 3 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 10.00s
+Feature time by component (serial):
+  boss-products-repeat-probes: 9.7s (no test/budget)

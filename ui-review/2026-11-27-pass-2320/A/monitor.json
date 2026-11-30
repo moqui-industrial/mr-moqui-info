@@ -1,0 +1,352 @@
+{
+  "healthAndMonitor": {
+    "views": [
+      {
+        "w": 1920,
+        "h": 1080,
+        "dark": false,
+        "focus": "<button class=\"q-btn q-btn-item non-selectable no-outline q-btn--flat q-btn--round q-btn--actionable q-focusable q-hoverable q-btn--dense\" tabindex=\"0\" type=\"bu",
+        "horizontal": false,
+        "links": [
+          [
+            "",
+            "/qapps/system/Monitor/Overview"
+          ]
+        ],
+        "readiness": [
+          "Jobs",
+          "No job run failed in the last day",
+          "Telemetry",
+          "Local telemetry has been exported",
+          "No Geo data import's last run failed"
+        ]
+      },
+      {
+        "w": 1920,
+        "h": 1080,
+        "dark": true,
+        "focus": "<button class=\"q-btn q-btn-item non-selectable no-outline q-btn--flat q-btn--round q-btn--actionable q-focusable q-hoverable q-btn--dense\" tabindex=\"0\" type=\"bu",
+        "horizontal": false,
+        "links": [
+          [
+            "",
+            "/qapps/system/Monitor/Overview"
+          ]
+        ],
+        "readiness": [
+          "Jobs",
+          "No job run failed in the last day",
+          "Telemetry",
+          "Local telemetry has been exported",
+          "No Geo data import's last run failed"
+        ]
+      },
+      {
+        "w": 1280,
+        "h": 900,
+        "dark": false,
+        "focus": "<button class=\"q-btn q-btn-item non-selectable no-outline q-btn--flat q-btn--round q-btn--actionable q-focusable q-hoverable q-btn--dense\" tabindex=\"0\" type=\"bu",
+        "horizontal": false,
+        "links": [
+          [
+            "",
+            "/qapps/system/Monitor/Overview"
+          ]
+        ],
+        "readiness": [
+          "Jobs",
+          "No job run failed in the last day",
+          "Telemetry",
+          "Local telemetry has been exported",
+          "No Geo data import's last run failed"
+        ]
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "dark": true,
+        "focus": "<button class=\"q-btn q-btn-item non-selectable no-outline q-btn--flat q-btn--round q-btn--actionable q-focusable q-hoverable q-btn--dense\" tabindex=\"0\" type=\"bu",
+        "horizontal": false,
+        "links": [
+          [
+            "",
+            "/qapps/system/Monitor/Overview"
+          ]
+        ],
+        "readiness": [
+          "Jobs",
+          "No job run failed in the last day",
+          "Telemetry",
+          "Local telemetry has been exported",
+          "No Geo data import's last run failed"
+        ]
+      }
+    ],
+    "destination": null,
+    "current": "/qapps/system/Operations/Health"
+  },
+  "overrideStart": {
+    "time": 1795761634695,
+    "baseline": {
+      "attribute": "requests-per-minute",
+      "choices": [],
+      "effective": "600",
+      "group": "receiver",
+      "key": "telemetry/receiver@requests-per-minute",
+      "name": "Requests per minute",
+      "onDisk": "600",
+      "override": null,
+      "source": "default",
+      "subject": ""
+    },
+    "changed": {
+      "errors": null,
+      "messages": null,
+      "status": null
+    }
+  },
+  "keyCreation": {
+    "marker": "reviewA-1795761634695",
+    "keyIds": [
+      "6ce97d9d9154789323db0e0671e7b4a22f8653bde81ad600c19bddbe0e6c3df1",
+      "17038908f7329297e383454868a88e2edfba354cdf08ff3d56a6f671daaa4e71"
+    ]
+  },
+  "knownSignals": {
+    "producer": [
+      17,
+      43
+    ],
+    "receipts": [
+      200,
+      200
+    ],
+    "window1": [
+      {
+        "body": "reviewA-1795761634695.gauge",
+        "metric": 17,
+        "fields": {
+          "aggregation": "gauge",
+          "attributes": {},
+          "bounds": [],
+          "bucket_end": "2026-11-27T06:33:35.269Z",
+          "bucket_start": "2026-11-27T06:33:00Z",
+          "buckets": [],
+          "count": 1,
+          "granularity": "minute",
+          "last": 17,
+          "last_time": "2026-11-27T06:33:35.269Z",
+          "max": 17,
+          "min": 17,
+          "name": "reviewA-1795761634695.gauge",
+          "resource": {
+            "service.instance.id": "reviewA",
+            "service.name": "reviewA-1795761634695",
+            "service.version": "A1"
+          },
+          "series_fingerprint": "e6cf5d1d0d788ad4a278170ba03df4b37a0f78070535f4160f65a9d6c3cbd72d",
+          "service.instance.id": "reviewA",
+          "service.name": "reviewA-1795761634695",
+          "service.version": "A1",
+          "source.id": "6ce97d9d9154789323db0e0671e7b4a22f8653bde81ad600c19bddbe0e6c3df1",
+          "source.name": "reviewA-1795761634695-one",
+          "sum": 17,
+          "unit": "1"
+        }
+      },
+      {
+        "body": "reviewA-1795761634695.gauge",
+        "metric": 43,
+        "fields": {
+          "aggregation": "gauge",
+          "attributes": {},
+          "bounds": [],
+          "bucket_end": "2026-11-27T06:40:35.269Z",
+          "bucket_start": "2026-11-27T06:40:00Z",
+          "buckets": [],
+          "count": 1,
+          "granularity": "minute",
+          "last": 43,
+          "last_time": "2026-11-27T06:40:35.269Z",
+          "max": 43,
+          "min": 43,
+          "name": "reviewA-1795761634695.gauge",
+          "resource": {
+            "service.instance.id": "reviewA",
+            "service.name": "reviewA-1795761634695",
+            "service.version": "A1"
+          },
+          "series_fingerprint": "e6cf5d1d0d788ad4a278170ba03df4b37a0f78070535f4160f65a9d6c3cbd72d",
+          "service.instance.id": "reviewA",
+          "service.name": "reviewA-1795761634695",
+          "service.version": "A1",
+          "source.id": "6ce97d9d9154789323db0e0671e7b4a22f8653bde81ad600c19bddbe0e6c3df1",
+          "source.name": "reviewA-1795761634695-one",
+          "sum": 43,
+          "unit": "1"
+        }
+      }
+    ],
+    "window2": [
+      {
+        "body": "reviewA-1795761634695.gauge",
+        "metric": 43,
+        "fields": {
+          "aggregation": "gauge",
+          "attributes": {},
+          "bounds": [],
+          "bucket_end": "2026-11-27T06:40:35.269Z",
+          "bucket_start": "2026-11-27T06:40:00Z",
+          "buckets": [],
+          "count": 1,
+          "granularity": "minute",
+          "last": 43,
+          "last_time": "2026-11-27T06:40:35.269Z",
+          "max": 43,
+          "min": 43,
+          "name": "reviewA-1795761634695.gauge",
+          "resource": {
+            "service.instance.id": "reviewA",
+            "service.name": "reviewA-1795761634695",
+            "service.version": "A1"
+          },
+          "series_fingerprint": "e6cf5d1d0d788ad4a278170ba03df4b37a0f78070535f4160f65a9d6c3cbd72d",
+          "service.instance.id": "reviewA",
+          "service.name": "reviewA-1795761634695",
+          "service.version": "A1",
+          "source.id": "6ce97d9d9154789323db0e0671e7b4a22f8653bde81ad600c19bddbe0e6c3df1",
+          "source.name": "reviewA-1795761634695-one",
+          "sum": 43,
+          "unit": "1"
+        }
+      }
+    ],
+    "logs": [
+      {
+        "body": "review-a recurring",
+        "metric": null,
+        "fields": null
+      },
+      {
+        "body": "review-a recurring",
+        "metric": null,
+        "fields": null
+      },
+      {
+        "body": "review-a control",
+        "metric": null,
+        "fields": null
+      }
+    ]
+  },
+  "keyRevocation": {
+    "rev": {
+      "errors": null,
+      "messages": null,
+      "status": null
+    },
+    "denied": 401,
+    "accepted": 200,
+    "records": [
+      {
+        "body": "review-a recurring",
+        "metric": null,
+        "fields": null
+      },
+      {
+        "body": "review-a recurring",
+        "metric": null,
+        "fields": null
+      },
+      {
+        "body": "review-a control",
+        "metric": null,
+        "fields": null
+      },
+      {
+        "body": "a-control",
+        "metric": null,
+        "fields": null
+      }
+    ]
+  },
+  "errors": {
+    "matched": [
+      "review-a control",
+      "review-a recurring"
+    ],
+    "links": [
+      {
+        "label": "a-control",
+        "url": "/qapps/system/Monitor/ErrorDetail?fingerprint=7b82eed52413a38f1134990f0832e056cc40beb94b34b2644be686f6b5c3cf62&from=now-15m&thru=now"
+      },
+      {
+        "label": "review-a control",
+        "url": "/qapps/system/Monitor/ErrorDetail?fingerprint=b1cd0c0781a206e717c15e1e1f6c3454316dc3ec93e65773e01e6ba5657f7518&from=now-15m&thru=now"
+      },
+      {
+        "label": "review-a recurring",
+        "url": "/qapps/system/Monitor/ErrorDetail?fingerprint=a15040bbecc8b595c5b39a3fcc95765cd54dfdcdbeb3fb7cca253ace0303bf90&from=now-15m&thru=now"
+      },
+      {
+        "label": "response body dropped before completion",
+        "url": "/qapps/system/Monitor/ErrorDetail?fingerprint=c7066c63752b1e8b49f1ef00878828bb6709bd1619f967e87ea55e0e9bfd3654&from=now-15m&thru=now"
+      },
+      {
+        "label": "From address is empty for EmailTemplate ACCOUNT_SIGN_IN",
+        "url": "/qapps/system/Monitor/ErrorDetail?fingerprint=1bb21abdab578bf5af960a25a9a062d9151f2a1a7975a815a999b3a6b95d47a3&from=now-15m&thru=now"
+      },
+      {
+        "label": "error",
+        "url": "/qapps/system/Monitor/ErrorDetail?fingerprint=5c58f00df2a8e2a066d6a9cb91159c6a16b8006d50e2c8cf8b51a41c15df96e9&from=now-15m&thru=now"
+      }
+    ]
+  },
+  "checkLifecycle": {
+    "create": {
+      "errors": null,
+      "messages": null,
+      "status": null
+    },
+    "failed": {
+      "errors": null,
+      "messages": "Check reviewA_local failed, trace e5a6fcdfe0e42fe0cdf2579eea2f7f79",
+      "status": null
+    },
+    "healthy": {
+      "errors": null,
+      "messages": "Check reviewA_local passed, trace 6a50bf6053442a3f53c85664ac5ba8f0",
+      "status": null
+    },
+    "before": [
+      "reviewA_local",
+      "failed",
+      "HTTP 503 (expected 200)"
+    ],
+    "after": [
+      "Scrape targets are Prometheus-text endpoints read into otel_metrics. Synthetic checks are HTTP requests, each recorded as a trace that is kept whatever the sample ratio. Jobs run each minute and take each target or check whose interval has passed. A failure is shown on its row and does not stop the others. A target or check reaches loopback and private addresses only with Private network Yes (on a production instance; elsewhere also when it is empty), which needs the MONITOR_PRIVATE_NETWORK permission; link-local and cloud metadata addresses are never reached.",
+      "reviewA_local",
+      "HTTP 200 in 4 ms",
+      "6a50bf6053442a3f53c85664ac5ba8f0"
+    ],
+    "links": [
+      "/apps/system/Monitor/TraceDetail",
+      "/apps/system/Monitor/TraceDetail?traceId=6a50bf6053442a3f53c85664ac5ba8f0&from=now-7d"
+    ],
+    "detail": [
+      "Required parameter missing (traceId)"
+    ]
+  },
+  "cleanup": {
+    "check": {
+      "errors": null,
+      "messages": null,
+      "status": null
+    },
+    "key": {
+      "errors": null,
+      "messages": null,
+      "status": null
+    }
+  }
+}

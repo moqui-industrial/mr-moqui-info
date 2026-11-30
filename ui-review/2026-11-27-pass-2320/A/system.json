@@ -1,0 +1,258 @@
+{
+  "account": {
+    "lookup": [
+      {
+        "userId": "100000",
+        "username": "sec.view.only",
+        "disabled": "N"
+      }
+    ],
+    "before": [
+      {
+        "userId": "100000",
+        "disabled": "N",
+        "disabledDateTime": null
+      }
+    ],
+    "disable": {
+      "errors": null,
+      "message": "",
+      "keys": [
+        "screenPathList",
+        "screenParameters",
+        "screenUrl",
+        "currentParameters"
+      ]
+    },
+    "disabled": [
+      {
+        "userId": "100000",
+        "disabled": "Y",
+        "disabledDateTime": null
+      }
+    ],
+    "active": {
+      "path": "/Login",
+      "login": true,
+      "text": "Login\nReset Password\nChange Password\nSign in\nTest Login (John Doe)"
+    },
+    "fresh": {
+      "path": "/Login",
+      "login": true,
+      "text": "×\nThe username or password is not valid\nLogin\nReset Password\nChange Password\nSign in\nTest Login (John Doe)"
+    },
+    "restore": {
+      "errors": null,
+      "message": "",
+      "keys": [
+        "screenPathList",
+        "screenParameters",
+        "screenUrl",
+        "currentParameters"
+      ]
+    },
+    "after": [
+      {
+        "userId": "100000",
+        "disabled": "N",
+        "disabledDateTime": null
+      }
+    ],
+    "restoredLogin": {
+      "path": "/",
+      "login": false
+    },
+    "audit": []
+  },
+  "instanceLocale": {
+    "initial": {
+      "settingKey": "instance.defaultLocale",
+      "title": "Default locale",
+      "description": "The language and formats shown for a person who has chosen none; a person's own locale wins",
+      "settingGroup": "Presentation",
+      "valueType": "locale",
+      "allowedValues": [],
+      "minValue": null,
+      "maxValue": null,
+      "defaultValue": "en_US",
+      "value": "en_US",
+      "masked": false,
+      "valueSet": true,
+      "source": "configuration",
+      "sourceText": "Deployment configuration",
+      "propertyName": "instance@default-locale",
+      "confAttribute": null,
+      "editable": true,
+      "canEdit": true,
+      "managePermission": null,
+      "restartRequired": false,
+      "operatorNote": "",
+      "revision": "",
+      "changedByUserId": null,
+      "changedByName": null,
+      "changedDate": null,
+      "changeReason": null
+    },
+    "store": {
+      "errors": null,
+      "message": "Saved",
+      "keys": [
+        "screenPathList",
+        "screenParameters",
+        "screenUrl",
+        "messageInfos",
+        "currentParameters",
+        "messages"
+      ]
+    },
+    "read": {
+      "settingKey": "instance.defaultLocale",
+      "title": "Default locale",
+      "description": "The language and formats shown for a person who has chosen none; a person's own locale wins",
+      "settingGroup": "Presentation",
+      "valueType": "locale",
+      "allowedValues": [],
+      "minValue": null,
+      "maxValue": null,
+      "defaultValue": "en_US",
+      "value": "fr",
+      "masked": false,
+      "valueSet": true,
+      "source": "preference",
+      "sourceText": "Instance preference",
+      "propertyName": "instance@default-locale",
+      "confAttribute": null,
+      "editable": true,
+      "canEdit": true,
+      "managePermission": null,
+      "restartRequired": false,
+      "operatorNote": "",
+      "revision": "1795761861447",
+      "changedByUserId": "EX_JOHN_DOE",
+      "changedByName": "John Doe",
+      "changedDate": "2026-11-27T06:44:21.449Z",
+      "changeReason": "local review A"
+    },
+    "secondBrowser": [
+      "Default locale",
+      "fr",
+      "John Doe · 2026-11-27 00:44 · local review A",
+      "Default locale",
+      "fr",
+      "Server default locale"
+    ],
+    "restore": {
+      "errors": null,
+      "message": "Saved",
+      "keys": [
+        "screenPathList",
+        "screenParameters",
+        "screenUrl",
+        "messageInfos",
+        "currentParameters",
+        "messages"
+      ]
+    },
+    "restored": {
+      "settingKey": "instance.defaultLocale",
+      "title": "Default locale",
+      "description": "The language and formats shown for a person who has chosen none; a person's own locale wins",
+      "settingGroup": "Presentation",
+      "valueType": "locale",
+      "allowedValues": [],
+      "minValue": null,
+      "maxValue": null,
+      "defaultValue": "en_US",
+      "value": "en_US",
+      "masked": false,
+      "valueSet": true,
+      "source": "configuration",
+      "sourceText": "Deployment configuration",
+      "propertyName": "instance@default-locale",
+      "confAttribute": null,
+      "editable": true,
+      "canEdit": true,
+      "managePermission": null,
+      "restartRequired": false,
+      "operatorNote": "",
+      "revision": "",
+      "changedByUserId": null,
+      "changedByName": null,
+      "changedDate": null,
+      "changeReason": null
+    }
+  },
+  "cache": {
+    "before": [],
+    "warmed": [],
+    "clear": {
+      "errors": null,
+      "message": "Cleared cache entity.definition",
+      "keys": [
+        "screenPathList",
+        "screenParameters",
+        "screenUrl",
+        "messageInfos",
+        "currentParameters",
+        "messages"
+      ]
+    },
+    "after": []
+  },
+  "configuration": {
+    "invalid": [
+      "Configuration",
+      "The conf files do not merge: end tag </moqui-conf> does not match <telemetry>: end tag </moqui-conf> does not match <telemetry> (<mr-moqui>/target/urA/Review.xml:1:352)"
+    ],
+    "valid": [
+      "Configuration",
+      "The conf files against the running conf: 1 change(s), 0 can be live, 1 need a restart",
+      "sample-ratio",
+      "restart",
+      "pending-restart"
+    ],
+    "applied": {
+      "errors": null,
+      "message": "Conf reloaded: 0 change(s) live, 1 waiting for a restart",
+      "keys": [
+        "screenPathList",
+        "screenParameters",
+        "screenUrl",
+        "messageInfos",
+        "currentParameters",
+        "messages"
+      ]
+    },
+    "after": [
+      "Configuration",
+      "The conf files against the running conf: 1 change(s), 0 can be live, 1 need a restart",
+      "sample-ratio",
+      "restart",
+      "pending-restart",
+      "Waiting for a Restart",
+      "Restart Now",
+      "sample-ratio"
+    ],
+    "reader": [],
+    "restore": {
+      "errors": null,
+      "message": "Conf reloaded: 0 change(s) live, 0 waiting for a restart",
+      "keys": [
+        "screenPathList",
+        "screenParameters",
+        "screenUrl",
+        "messageInfos",
+        "currentParameters",
+        "messages"
+      ]
+    },
+    "final": [
+      "Configuration",
+      "The conf files against the running conf: 0 change(s), 0 can be live, 0 need a restart",
+      "The conf files and the running conf are the same."
+    ]
+  },
+  "readiness": {
+    "error": "Error: Object"
+  }
+}

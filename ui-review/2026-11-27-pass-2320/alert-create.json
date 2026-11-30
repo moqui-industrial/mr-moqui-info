@@ -1,0 +1,150 @@
+{
+  "smtp": {
+    "emailTemplateId": "REPORT_ALERT"
+  },
+  "page": "Application \nDashboards \nAlert rule\n×\nAlert saved\nReview sales threshold\n\nrdr-sales · fires when above 1 · tells Its owner\n\nNot evaluated yet\nscience Test\nbolt Evaluate now\npause Pause\ndelete Delete\nAll alerts\nReading and condition\nName\nQuery\n\nThe query below uses the same authorized report query pipeline as dashboard panels.\n\nMeasure\nOf each series\nLatest value\nHighest\nLowest\nAverage\nTotal\nCount\nChange\n95th percentile\nEvaluated every (seconds)\nFires when it is\nAbove\nBelow\nInside a range\nOutside a range\nThreshold\nRange from\nRange to\nRecovers at\nPending seconds\nKeep firing seconds\nEvaluation\nActive\nPaused\nSeries label fields\nVersion note\nRouting labels (JSON)\nSave\nAudience\n Change audience\n\nTells its owner alone, in the app.\n\nShared notification and quieting settings\n\nLink reusable silences or mute timings to this rule.\n\nShared item\nUse shared item\n\nNo shared items are linked.\n\nOne-off silences\n Add silence\n\nNo one-off silence has been added here.\n\nRecurring mute timings\n Add mute timing\n\nNo recurring mute timing has been added here.\n\nState\n\nThe state of each series as its owner reads it. No data and Error mean the health is not known, never Normal.\n\nNot evaluated yet.\n\nDeliveries\n\nEach recipient was told separately; this is the last outcome of each. A failed notification is tried again at the next evaluation.\n\nNobody has been told yet.\n\nBuilt on MR Moqui 0.1.0\n\nSite Map",
+  "path": "/apps/dashboards/AlertRule?definitionId=ur-sales-alert",
+  "forms": [
+    [
+      "/apps/dashboards/AlertRule/evaluate",
+      [
+        [
+          "definitionId",
+          "ur-sales-alert",
+          null
+        ]
+      ]
+    ],
+    [
+      "/apps/dashboards/AlertRule/pauseAlert",
+      [
+        [
+          "definitionId",
+          "ur-sales-alert",
+          null
+        ],
+        [
+          "paused",
+          "true",
+          null
+        ]
+      ]
+    ],
+    [
+      "/apps/dashboards/AlertRule/storeAudience",
+      [
+        [
+          "moquiFormName",
+          "AlertAudience",
+          null
+        ],
+        [
+          "definitionId",
+          "ur-sales-alert",
+          null
+        ],
+        [
+          "expectedVersion",
+          "1",
+          null
+        ],
+        [
+          "audienceKind",
+          "personal",
+          null
+        ],
+        [
+          "audienceKind",
+          "group",
+          null
+        ],
+        [
+          "recipientUserIds",
+          "",
+          []
+        ],
+        [
+          "recipientUserIds_op",
+          "in",
+          null
+        ],
+        [
+          "recipientGroupIds",
+          "",
+          [
+            [
+              "RDA_GROUP",
+              "Report audience spec RDA_GROUP"
+            ],
+            [
+              "RDA_SENDERS",
+              "Report audience spec RDA_SENDERS"
+            ],
+            [
+              "RDA_TEAM",
+              "Report audience spec RDA_TEAM"
+            ],
+            [
+              "RDR_A",
+              "Report drill spec RDR_A"
+            ],
+            [
+              "RDR_READER",
+              "Report drill spec RDR_READER"
+            ]
+          ]
+        ],
+        [
+          "recipientGroupIds_op",
+          "in",
+          null
+        ],
+        [
+          "userGroupId",
+          "",
+          [
+            [
+              "",
+              ""
+            ],
+            [
+              "RDA_GROUP",
+              "Report audience spec RDA_GROUP"
+            ],
+            [
+              "RDA_SENDERS",
+              "Report audience spec RDA_SENDERS"
+            ],
+            [
+              "RDA_TEAM",
+              "Report audience spec RDA_TEAM"
+            ],
+            [
+              "RDR_A",
+              "Report drill spec RDR_A"
+            ],
+            [
+              "RDR_READER",
+              "Report drill spec RDR_READER"
+            ]
+          ]
+        ],
+        [
+          "emailChannel",
+          "N",
+          null
+        ],
+        [
+          "emailChannel",
+          "Y",
+          null
+        ],
+        [
+          "save",
+          "save",
+          null
+        ]
+      ]
+    ]
+  ]
+}

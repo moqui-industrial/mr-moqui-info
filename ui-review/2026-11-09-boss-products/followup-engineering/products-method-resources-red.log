@@ -1,0 +1,23 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 04:59:12.549  WARN   [main] host::test_cmd::fixture  Restoring the test database from <tmp>/products-ui-review-5shvyfpx/save/test-949f89b65c868811/moqui.dump
+2026-11-10 04:59:19.106  WARN   [main] host::test_cmd::fixture  Restored in 6.6s
+ProductsMethods > routing resource summaries distinguish current drafts from retained releases and respect time visibility  FAILED (1.17s)  mr-boss/test/Products/ProductsMethods.spec.js:112
+
+Failures:
+
+FAILED ProductsMethods > routing resource summaries distinguish current drafts from retained releases and respect time visibility
+    [error in then at mr-boss/test/Products/ProductsMethods.spec.js:112]
+    TypeError: cannot read property 'includes' of undefined
+      at <anonymous> (mr-boss/test/Products/ProductsMethods.spec.js:112:116)
+      at <anonymous> (moqui-test-prelude.js:364:25)
+      at then$pa (mr-boss/test/Products/ProductsMethods.spec.js:112:13)
+      at run (moqui-test-prelude.js:197:41)
+      at <anonymous> (moqui-test-prelude.js:206:12)
+      at <eval> (moqui-test-prelude.js:1:20)
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 2 specs in 8.60s
+
+Feature time by component (serial):
+  mr-boss: 1.2s of 264s
+1 test failure(s)

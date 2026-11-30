@@ -1,0 +1,94 @@
+path /apps/Commons/Settings/Preferences
+title Commons ▸ Settings ▸ Preferences
+focus check Appearance.darkMode "Theme"
+overlay none
+ Commons ▸ Settings ▸ Preferences                                           T4 N2 E1 M1 O4 U3  joe.developer  Mon 02:14
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Commons               │ Preferences
+     Home                │ ┌─ Appearance ─────────────────────────────────────────────────────────────────────────────┐
+     Contacts            │ │ Theme . . : [[[x] Dark mode]]                                                                │
+     Calendar            │ │ App menu  : [x] Keep it open                                                             │
+     Tasks               │ │ Density . : (•) Comfortable  ( ) Compact                                                 │
+     Requests            │ │ Start in  : [           ▾]                                                               │
+     Files               │ │ < Save >                                                                                 │
+     Knowledge           │ │ Dark mode, the menu and density apply when saved; the app to start in applies the next   │
+     Notes               │ │ time you open the apps. For the color scheme, fonts, text sizes and the rest, open       │
+     Notifications       │ │ Appearance in the account menu.                                                          │
+     Settings            │ └──────────────────────────────────────────────────────────────────────────────────────────┘
+ ▾ Home                  │ ┌─ Calendar ───────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Opens in . . . . . : [Week       ▾]                                                      │
+                         │ │ Week starts on . . : [Sunday     ▾]                                                      │
+                         │ │ Working days . . . : [x] Mon  [x] Tue  [x] Wed  [x] Thu  [x] Fri  [ ] Sat  [ ] Sun       │
+                         │ │ Work starts  . . . : [09:00_____________]                                                │
+                         │ │ Work ends  . . . . : [17:00_____________]                                                │
+                         │ │ A new event lasts  : [1 hour     ▾]                                                      │
+                         │ │ Remind me  . . . . : [10 minutes before ▾]                                               │
+                         │ │ New events go in . : [Joe Developer            ▾]                                        │
+                         │ │ Show Declined  . . : [ ] Show the events I declined                                      │
+                         │ │ Show Week Numbers  : [ ] Show week numbers                                               │
+                         │ │ < Save >                                                                                 │
+                         │ │ Your time zone is on your Account; the calendar shows every time in it.                  │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Mail ───────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Reading pane  . . . : (•) On the right                                                   │
+                         │ │                       ( ) Below the list                                                 │
+                         │ │                       ( ) Off: open a message on its own                                 │
+                         │ │ Conversation view . : (•) Threads  ( ) Messages                                          │
+                         │ │ Mark a message read : [As soon as it opens ▾]                                            │
+                         │ │ Undo send . . . . . : [10 seconds        ▾]                                              │
+                         │ │ Archive Opens Next  : [x] After archive or delete, open the next conversation            │
+                         │ │ Pictures in mail  . : (•) Ask first (senders can tell when you read their mail)          │
+                         │ │                       ( ) Always show them                                               │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────
+ Theme
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+format json
+look
+path /apps/Commons/Settings/Preferences
+title Commons ▸ Settings ▸ Preferences
+focus check Appearance.darkMode "Theme"
+overlay none
+ Commons ▸ Settings ▸ Preferences                                           T4 N2 E1 M1 O4 U3  joe.developer  Mon 02:14
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Commons               │ Preferences
+     Home                │ ┌─ Appearance ─────────────────────────────────────────────────────────────────────────────┐
+     Contacts            │ │ Theme . . : [[[x] Dark mode]]                                                                │
+     Calendar            │ │ App menu  : [x] Keep it open                                                             │
+     Tasks               │ │ Density . : (•) Comfortable  ( ) Compact                                                 │
+     Requests            │ │ Start in  : [           ▾]                                                               │
+     Files               │ │ < Save >                                                                                 │
+     Knowledge           │ │ Dark mode, the menu and density apply when saved; the app to start in applies the next   │
+     Notes               │ │ time you open the apps. For the color scheme, fonts, text sizes and the rest, open       │
+     Notifications       │ │ Appearance in the account menu.                                                          │
+     Settings            │ └──────────────────────────────────────────────────────────────────────────────────────────┘
+ ▾ Home                  │ ┌─ Calendar ───────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Opens in . . . . . : [Week       ▾]                                                      │
+                         │ │ Week starts on . . : [Sunday     ▾]                                                      │
+                         │ │ Working days . . . : [x] Mon  [x] Tue  [x] Wed  [x] Thu  [x] Fri  [ ] Sat  [ ] Sun       │
+                         │ │ Work starts  . . . : [09:00_____________]                                                │
+                         │ │ Work ends  . . . . : [17:00_____________]                                                │
+                         │ │ A new event lasts  : [1 hour     ▾]                                                      │
+                         │ │ Remind me  . . . . : [10 minutes before ▾]                                               │
+                         │ │ New events go in . : [Joe Developer            ▾]                                        │
+                         │ │ Show Declined  . . : [ ] Show the events I declined                                      │
+                         │ │ Show Week Numbers  : [ ] Show week numbers                                               │
+                         │ │ < Save >                                                                                 │
+                         │ │ Your time zone is on your Account; the calendar shows every time in it.                  │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Mail ───────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Reading pane  . . . : (•) On the right                                                   │
+                         │ │                       ( ) Below the list                                                 │
+                         │ │                       ( ) Off: open a message on its own                                 │
+                         │ │ Conversation view . : (•) Threads  ( ) Messages                                          │
+                         │ │ Mark a message read : [As soon as it opens ▾]                                            │
+                         │ │ Undo send . . . . . : [10 seconds        ▾]                                              │
+                         │ │ Archive Opens Next  : [x] After archive or delete, open the next conversation            │
+                         │ │ Pictures in mail  . : (•) Ask first (senders can tell when you read their mail)          │
+                         │ │                       ( ) Always show them                                               │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────
+ Theme
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+{"elements":[{"focused":true,"id":"Appearance.darkMode","kind":"check","label":"Theme","n":1,"value":"Y"},{"focused":false,"id":"Appearance.leftOpen","kind":"check","label":"App menu","n":2,"value":"Y"},{"focused":false,"id":"Appearance.density","kind":"radio","label":"Density","n":3,"value":"comfortable"},{"focused":false,"id":"Appearance.startApp","kind":"drop-down","label":"Start in","n":4,"value":""},{"focused":false,"id":"Appearance.saveButton","kind":"button","label":"Save","n":5,"writes":true},{"focused":false,"id":"CalendarDefaults.view","kind":"drop-down","label":"Opens in","n":6,"value":"week"},{"focused":false,"id":"CalendarDefaults.weekStart","kind":"drop-down","label":"Week starts on","n":7,"value":"0"},{"focused":false,"id":"CalendarDefaults.workDays","kind":"check","label":"Working days","n":8,"value":"1,2,3,4,5"},{"focused":false,"id":"CalendarDefaults.workStart","kind":"text","label":"Work starts","n":9,"value":"09:00"},{"focused":false,"id":"CalendarDefaults.workEnd","kind":"text","label":"Work ends","n":10,"value":"17:00"},{"focused":false,"id":"CalendarDefaults.defaultDuration","kind":"drop-down","label":"A new event lasts","n":11,"value":"60"},{"focused":false,"id":"CalendarDefaults.defaultReminder","kind":"drop-down","label":"Remind me","n":12,"value":"10"},{"focused":false,"id":"CalendarDefaults.defaultCalendarId","kind":"drop-down","label":"New events go in","n":13,"value":"BOSS_DEMO_CAL_JOE"},{"focused":false,"id":"CalendarDefaults.showDeclined","kind":"check","label":"Show Declined","n":14,"value":"N"},{"focused":false,"id":"CalendarDefaults.showWeekNumbers","kind":"check","label":"Show Week Numbers","n":15,"value":"N"},{"focused":false,"id":"CalendarDefaults.saveButton","kind":"button","label":"Save","n":16,"writes":true},{"focused":false,"id":"MailDefaults.readingPane","kind":"radio","label":"Reading pane","n":17,"value":"right"},{"focused":false,"id":"MailDefaults.conversationView","kind":"radio","label":"Conversation view","n":18,"value":"threads"},{"focused":false,"id":"MailDefaults.markReadSeconds","kind":"drop-down","label":"Mark a message read","n":19,"value":"0"},{"focused":false,"id":"MailDefaults.undoSeconds","kind":"drop-down","label":"Undo send","n":20,"value":"10"},{"focused":false,"id":"MailDefaults.archiveOpensNext","kind":"check","label":"Archive Opens Next","n":21,"value":"Y"},{"focused":false,"id":"MailDefaults.remoteImages","kind":"radio","label":"Pictures in mail","n":22,"value":"ask"},{"focused":false,"id":"MailDefaults.defaultAccountId","kind":"drop-down","label":"Default account","n":23,"value":""},{"focused":false,"id":"MailDefaults.signaturePlacement","kind":"radio","label":"Signature","n":24,"value":"above"},{"focused":false,"id":"MailDefaults.swipeLeft","kind":"drop-down","label":"Swipe left","n":25,"value":"archive"},{"focused":false,"id":"MailDefaults.swipeRight","kind":"drop-down","label":"Swipe right","n":26,"value":"read"},{"focused":false,"id":"MailDefaults.saveButton","kind":"button","label":"Save","n":27,"writes":true},{"focused":false,"id":"Keymap","kind":"list","label":"Keymap","n":28,"rows":16}],"focus":{"id":"Appearance.darkMode","kind":"check","label":"Theme"},"message":"","messageError":false,"ok":true,"overlay":null,"parameters":{},"path":"/apps/Commons/Settings/Preferences","reason":null,"screen":[" Commons ▸ Settings ▸ Preferences                                           T4 N2 E1 M1 O4 U3  joe.developer  Mon 02:14","─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────"," ▾ Commons               │ Preferences","     Home                │ ┌─ Appearance ─────────────────────────────────────────────────────────────────────────────┐","     Contacts            │ │ Theme . . : [[[x] Dark mode]]                                                                │","     Calendar            │ │ App menu  : [x] Keep it open                                                             │","     Tasks               │ │ Density . : (•) Comfortable  ( ) Compact                                                 │","     Requests            │ │ Start in  : [           ▾]                                                               │","     Files               │ │ < Save >                                                                                 │","     Knowledge           │ │ Dark mode, the menu and density apply when saved; the app to start in applies the next   │","     Notes               │ │ time you open the apps. For the color scheme, fonts, text sizes and the rest, open       │","     Notifications       │ │ Appearance in the account menu.                                                          │","     Settings            │ └──────────────────────────────────────────────────────────────────────────────────────────┘"," ▾ Home                  │ ┌─ Calendar ───────────────────────────────────────────────────────────────────────────────┐","                         │ │ Opens in . . . . . : [Week       ▾]                                                      │","                         │ │ Week starts on . . : [Sunday     ▾]                                                      │","                         │ │ Working days . . . : [x] Mon  [x] Tue  [x] Wed  [x] Thu  [x] Fri  [ ] Sat  [ ] Sun       │","                         │ │ Work starts  . . . : [09:00_____________]                                                │","                         │ │ Work ends  . . . . : [17:00_____________]                                                │","                         │ │ A new event lasts  : [1 hour     ▾]                                                      │","                         │ │ Remind me  . . . . : [10 minutes before ▾]                                               │","                         │ │ New events go in . : [Joe Developer            ▾]                                        │","                         │ │ Show Declined  . . : [ ] Show the events I declined                                      │","                         │ │ Show Week Numbers  : [ ] Show week numbers                                               │","                         │ │ < Save >                                                                                 │","                         │ │ Your time zone is on your Account; the calendar shows every time in it.                  │","                         │ └──────────────────────────────────────────────────────────────────────────────────────────┘","                         │ ┌─ Mail ───────────────────────────────────────────────────────────────────────────────────┐","                         │ │ Reading pane  . . . : (•) On the right                                                   │","                         │ │                       ( ) Below the list                                                 │","                         │ │                       ( ) Off: open a message on its own                                 │","                         │ │ Conversation view . : (•) Threads  ( ) Messages                                          │","                         │ │ Mark a message read : [As soon as it opens ▾]                                            │","                         │ │ Undo send . . . . . : [10 seconds        ▾]                                              │","                         │ │ Archive Opens Next  : [x] After archive or delete, open the next conversation            │","                         │ │ Pictures in mail  . : (•) Ask first (senders can tell when you read their mail)          │","                         │ │                       ( ) Always show them                                               │","─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────"," Theme"," F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create"],"title":"Commons ▸ Settings ▸ Preferences"}
+

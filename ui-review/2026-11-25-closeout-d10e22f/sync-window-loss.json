@@ -1,0 +1,118 @@
+{
+  "peerBefore": {
+    "data": [],
+    "errors": null
+  },
+  "source": {
+    "data": [
+      {
+        "exampleId": "RR_SYNC_SAMPLE",
+        "exampleTypeEnumId": null,
+        "statusId": null,
+        "exampleName": "November isolated sync sample",
+        "description": "Single closed interval",
+        "exampleSize": null,
+        "exampleDate": null,
+        "exampleEndDate": null,
+        "allDay": null,
+        "lastUpdatedStamp": "1795655569640",
+        "_stamp": "2026-11-26T01:12:49.64Z"
+      }
+    ],
+    "errors": null
+  },
+  "historyBefore": {
+    "data": [
+      {
+        "entitySyncId": "RR_SYNC_ONE",
+        "startDate": "1795655240096",
+        "finishDate": "1795655240107",
+        "statusId": "EsComplete",
+        "exclusiveFromTime": "1795655179530",
+        "inclusiveThruTime": "1795655239530",
+        "recordsStored": 0,
+        "toRemoveDeleted": null,
+        "toRemoveAlreadyDeleted": null,
+        "runningTimeMillis": 11,
+        "errorMessage": null,
+        "lastUpdatedStamp": "1795655240096",
+        "_stamp": "2026-11-26T01:07:20.096Z"
+      },
+      {
+        "entitySyncId": "RR_SYNC_ONE",
+        "startDate": "1795655449700",
+        "finishDate": "1795655449702",
+        "statusId": "EsComplete",
+        "exclusiveFromTime": "1795655239530",
+        "inclusiveThruTime": "1795655479530",
+        "recordsStored": 0,
+        "toRemoveDeleted": null,
+        "toRemoveAlreadyDeleted": null,
+        "runningTimeMillis": 2,
+        "errorMessage": null,
+        "lastUpdatedStamp": "1795655449700",
+        "_stamp": "2026-11-26T01:10:49.7Z"
+      }
+    ],
+    "errors": null
+  },
+  "failedRun": [
+    200,
+    "{ }"
+  ],
+  "requests": [],
+  "peerAfterFailedRun": {
+    "data": [],
+    "errors": null
+  },
+  "historyAfterFailedRun": {
+    "data": [
+      {
+        "entitySyncId": "RR_SYNC_ONE",
+        "startDate": "1795655240096",
+        "finishDate": "1795655240107",
+        "statusId": "EsComplete",
+        "exclusiveFromTime": "1795655179530",
+        "inclusiveThruTime": "1795655239530",
+        "recordsStored": 0,
+        "toRemoveDeleted": null,
+        "toRemoveAlreadyDeleted": null,
+        "runningTimeMillis": 11,
+        "errorMessage": null,
+        "lastUpdatedStamp": "1795655240096",
+        "_stamp": "2026-11-26T01:07:20.096Z"
+      },
+      {
+        "entitySyncId": "RR_SYNC_ONE",
+        "startDate": "1795655449700",
+        "finishDate": "1795655449702",
+        "statusId": "EsComplete",
+        "exclusiveFromTime": "1795655239530",
+        "inclusiveThruTime": "1795655479530",
+        "recordsStored": 0,
+        "toRemoveDeleted": null,
+        "toRemoveAlreadyDeleted": null,
+        "runningTimeMillis": 2,
+        "errorMessage": null,
+        "lastUpdatedStamp": "1795655449700",
+        "_stamp": "2026-11-26T01:10:49.7Z"
+      },
+      {
+        "entitySyncId": "RR_SYNC_ONE",
+        "startDate": "1795655571804",
+        "finishDate": "1795655571806",
+        "statusId": "EsComplete",
+        "exclusiveFromTime": "1795655479530",
+        "inclusiveThruTime": "1795655599530",
+        "recordsStored": 0,
+        "toRemoveDeleted": null,
+        "toRemoveAlreadyDeleted": null,
+        "runningTimeMillis": 2,
+        "errorMessage": null,
+        "lastUpdatedStamp": "1795655571804",
+        "_stamp": "2026-11-26T01:12:51.804Z"
+      }
+    ],
+    "errors": null
+  }
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="moquiSessionToken" content="c9c70fa8ddbf49c8ff3c73b209ff3956a592a91c">
+<meta name="moqui-notify" content="/notws">
+
+
+<title>Products - Inventory valuation</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1976d2">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Moqui">
+<link rel="apple-touch-icon" href="/images/pwa-icon-192.png">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/libs/fontawesome/css/font-awesome.min.css?v=1a1c3c5dbe6">
+<link rel="stylesheet" href="/libs/material-symbols/outlined.css?v=1a1c3c5dbe6">
+<link rel="stylesheet" href="/css/moqui-html.css?v=1a1c3c5dbe6">
+<script src="/js/moqui-html.js?v=1a1c3c5dbe6"></script>
+</head>
+<body class="dev InventoryValuation">
+<!-- BEGIN screen[@location=component://webroot/screen/webroot/apps.xml].widgets -->
+<!-- BEGIN screen[@location=component://webroot/screen/webroot/apps.xml].widgets -->
+<div id="top"><!-- BEGIN render-mode.text[@location=component://webroot/screen/includes/navbar.html.fancy][@template=true] --><header><nav class="navbar">
+<a class="brand" href="/apps/AppList"><img src="/images/MoquiLogoSmall.png" alt="Home"></a>
+
+<button type="button" class="nav-toggle" data-nav-toggle aria-label="Toggle navigation"><i class="fa fa-bars"></i></button>
+<div id="navbar-buttons">
+<ul id="header-menus"></ul>
+<div id="navbar-menu-crumbs"></div>
+<a class="current" href="/apps/Products/InventoryValuation?appRoot=Products&amp;productId=BOSS_PRD_PACK&amp;productStandardCostId=100051">Inventory valuation</a>
+<span class="spacer"></span>
+<details id="history-menu" class="menu"><summary title="History"><i class="fa fa-list"></i></summary><ul>
+<li><a href="/apps/Products/Home"><i class="fa fa-link"></i> Home</a></li>
+</ul></details>
+<button type="button" data-theme-toggle data-pref-url="/apps/setPreference" title="Switch Dark/Light"><i class="fa fa-adjust"></i></button>
+<a class="logout" data-btn="danger" href="/Login/logout" title="Logout Catalog Inventory accountant"><i class="fa fa-power-off"></i></a>
+</div>
+</nav></header>
+<!-- END   render-mode.text[@location=component://webroot/screen/includes/navbar.html.fancy][@template=true] --><details id="header-menu" class="menu" data-move-to="header-menus"><summary>Application <i class="fa fa-chevron-right"></i></summary><ul><li><a href="/apps/Commons/Home"><span class="material-symbols-outlined icon" aria-hidden="true">hub</span> Commons</a></li><li><a href="/apps/Comms/Inbox/Mail"><span class="material-symbols-outlined icon" aria-hidden="true">forum</span> Comms</a></li><li><a href="/apps/Products/Home"><span class="material-symbols-outlined icon" aria-hidden="true">inventory_2</span> Products</a></li></ul></details>
+</div>
+<!-- END   screen[@location=component://webroot/screen/webroot/apps.xml].widgets -->
+<div id="content"><div class="inner"><!-- BEGIN screen[@location=component://webroot/screen/webroot/apps.xml].widgets -->
+<!-- BEGIN render-mode.text[@location=component://webroot/screen/includes/Messages.html.fancy][@template=true] --><!-- END   render-mode.text[@location=component://webroot/screen/includes/Messages.html.fancy][@template=true] --><!-- END   screen[@location=component://webroot/screen/webroot/apps.xml].widgets -->
+<!-- BEGIN screen[@location=component://mr-boss/screen/Products.xml].widgets -->
+<details id="products-panel" class="menu" data-move-to="header-menus"><summary>Products <i class="fa fa-chevron-right"></i></summary><ul><li><a href="/apps/Products/Home"><span class="material-symbols-outlined icon" aria-hidden="true">dashboard</span> Home</a></li><li><a href="/apps/Products/Products/List"><span class="material-symbols-outlined icon" aria-hidden="true">inventory</span> Products</a></li><li><a href="/apps/Products/Categories/List"><span class="material-symbols-outlined icon" aria-hidden="true">category</span> Categories</a></li><li><a href="/apps/Products/Features/List"><span class="material-symbols-outlined icon" aria-hidden="true">style</span> Features</a></li><li><a href="/apps/Products/Prices/List"><span class="material-symbols-outlined icon" aria-hidden="true">sell</span> Pricing &amp; costs</a></li><li><a href="/apps/Products/Documents/Index"><span class="material-symbols-outlined icon" aria-hidden="true">inventory_2</span> Documents</a></li><li><a href="/apps/Products/Units/Index"><span class="material-symbols-outlined icon" aria-hidden="true">straighten</span> Units &amp; barcodes</a></li></ul></details>
+<!-- BEGIN screen[@location=component://mr-boss/screen/Shared/InventoryValuation.xml].widgets -->
+<!-- BEGIN screen[@location=component://mr-boss/screen/Shared/InventoryValuation.xml].widgets -->
+<!-- END   screen[@location=component://mr-boss/screen/Shared/InventoryValuation.xml].widgets -->
+<!-- BEGIN screen[@location=component://mr-boss/screen/Shared/InventoryValuation.xml].widgets -->
+<h5>Inventory revaluation</h5>
+<!-- END   screen[@location=component://mr-boss/screen/Shared/InventoryValuation.xml].widgets -->
+<!-- BEGIN screen[@location=component://mr-boss/screen/Shared/InventoryValuation.xml].widgets -->
+<h6>Approved estimate 100051 · BOSS_PRD_PACK</h6>
+<p>Review the current owned stock position. Posting records a value adjustment and its ledger entries.</p>
+<button type="button" id="ValuationAdjustmentDialog-button" data-dialog="ValuationAdjustmentDialog" data-btn="primary" title="Preview revaluation" aria-label="Preview revaluation"><i class="fa fa-share"></i> Preview revaluation</button><dialog id="ValuationAdjustmentDialog" class="container-dialog" style="--w:640px"><header><h4>Preview revaluation</h4><button type="button" class="close" data-close aria-label="Close">&times;</button></header><div class="body">
+<!-- BEGIN form-single[@name=ValuationAdjustment] -->
+<form name="ValuationAdjustment" id="ValuationAdjustment" method="post" action="/apps/Products/InventoryValuation/preview"><input type="hidden" name="moquiFormName" value="ValuationAdjustment"><input type="hidden" name="moquiSessionToken" value="c9c70fa8ddbf49c8ff3c73b209ff3956a592a91c"><fieldset><input type="hidden" name="productStandardCostId" id="ValuationAdjustment_productStandardCostId" value="100051">
+<input type="hidden" name="organizationPartyId" id="ValuationAdjustment_organizationPartyId" value="ORG_ZIZI_SERVICES">
+<input type="hidden" name="productId" id="ValuationAdjustment_productId" value="BOSS_PRD_PACK">
+<div class="field"><label for="ValuationAdjustment_facilityId">Facility</label><div class="widget"><select name="facilityId" id="ValuationAdjustment_facilityId"><option value=""></option><option value="BOSS_DEMO_SITE">Main office</option><option value="BOSS_DEMO_ROOM_MAPLE">Maple meeting room</option><option value="BOSS_DEMO_ROOM_BOARD">Board room</option><option value="BOSS_MFG_SVC_PLANT">Services assembly plant</option><option value="BOSS_MFG_SVC_LINE">Services kit line</option><option value="BOSS_PRD_WH">Services stock warehouse</option><option value="PRD_UI_KIT_FAC">Review kit warehouse</option></select></div></div>
+<div class="field"><label for="ValuationAdjustment_eventDate">Effective date</label><div class="widget"><input type="datetime-local" name="eventDate" id="ValuationAdjustment_eventDate" value="" step="300" title="Blank means now"></div></div>
+<div class="field"><label for="ValuationAdjustment_changeReason">Reason</label><div class="widget"><textarea name="changeReason" id="ValuationAdjustment_changeReason" rows="3" data-wide></textarea></div></div>
+<div class="field" data-submit><span class="label"></span><div class="widget"><button type="submit" name="submitButton" value="submitButton" id="ValuationAdjustment_submitButton" data-btn="primary">Preview owned inventory</button></div></div>
+</fieldset></form>
+<!-- END   form-single[@name=ValuationAdjustment] -->
+</div></dialog>
+<!-- END   screen[@location=component://mr-boss/screen/Shared/InventoryValuation.xml].widgets -->
+<!-- END   screen[@location=component://mr-boss/screen/Shared/InventoryValuation.xml].widgets -->
+<!-- END   screen[@location=component://mr-boss/screen/Products.xml].widgets -->
+</div>
+</div>
+<!-- BEGIN screen[@location=component://webroot/screen/webroot/apps.xml].widgets -->
+<div id="footer"><!-- BEGIN render-mode.text[inline][@template=true] -->                <div id="apps-footer-content">
+                        <p><a href="https://www.moqui.org/" target="_blank">Built on MR Moqui 0.1.0</a></p>
+                        <p><a href="/apps/ScreenTree">Site Map</a></p>
+                </div><!-- END   render-mode.text[inline][@template=true] --></div>
+<!-- END   screen[@location=component://webroot/screen/webroot/apps.xml].widgets -->
+<!-- END   screen[@location=component://webroot/screen/webroot/apps.xml].widgets -->
+
+</body>
+</html>

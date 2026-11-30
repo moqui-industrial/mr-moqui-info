@@ -1,0 +1,313 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - generic: Terminal UI
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "T Terminal UI":
+      - /url: /qapps/Terminal
+      - generic: T
+      - generic: Terminal UI
+    - link "Commons":
+      - /url: /qapps/Commons/Home
+      - generic: hub
+      - generic: Commons
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - textbox "Terminal input" [active]
+  - generic: Commons ▸ Settings ▸ Calendars
+  - generic: Today 4 Email 1 Messages 1 Overdue 3 Updates 3 joe.developer Sun 20:12
+  - generic: ─────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  - generic: ▾ Commons
+  - generic: │
+  - generic: Calendars
+  - generic: Home
+  - generic: │
+  - generic: "[ New calendar… ]"
+  - generic: "[ Subscribe… ]"
+  - generic: "[ Import .ics… ]"
+  - generic: Contacts
+  - generic: │
+  - generic: ┌─
+  - generic: My calendars and calendars shared with me
+  - generic: ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  - generic: Calendar
+  - generic: │
+  - generic: │
+  - generic: Calendar / Kind
+  - generic: Shared with / You
+  - generic: Export
+  - generic: │
+  - generic: Tasks
+  - generic: │
+  - generic: │
+  - generic: ──────────────────────────────────────────────────────────────────────────────────────────────────
+  - generic: │
+  - generic: Requests
+  - generic: │
+  - generic: │
+  - generic: Joe Developer Default
+  - generic: John Doe
+  - generic: "[1]Export as …"
+  - generic: │
+  - generic: Files
+  - generic: │
+  - generic: │
+  - generic: Personal
+  - generic: Yours
+  - generic: │
+  - generic: Knowledge
+  - generic: │
+  - generic: │
+  - generic: Review shared calendar
+  - generic: Bob Developer, Review Contact administr…
+  - generic: "[2]Export as …"
+  - generic: │
+  - generic: Notes
+  - generic: │
+  - generic: │
+  - generic: Personal
+  - generic: Yours
+  - generic: │
+  - generic: Notifications
+  - generic: │
+  - generic: │
+  - generic: UIReview access calendar
+  - generic: Only you
+  - generic: "[3]Export as …"
+  - generic: │
+  - generic: Settings
+  - generic: │
+  - generic: │
+  - generic: Personal
+  - generic: Yours
+  - generic: │
+  - generic: ▾ Home
+  - generic: │
+  - generic: │
+  - generic: Review read-only calendar
+  - generic: See all details
+  - generic: "[4]Export as …"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Personal · Review Contact administrator
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Team
+  - generic: Make changes
+  - generic: "[5]Export as …"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Shared · Ziziwork Services
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Rows 1–5 of 5 · Page 1/1
+  - generic: │
+  - generic: │
+  - generic: └───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: ┌─
+  - generic: Joe Developer
+  - generic: ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  - generic: │
+  - generic: │
+  - generic: "[ Edit Joe Developer… ]"
+  - generic: "[ Share Joe Developer… ]"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Joe Developer Default
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Personal
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Shared with
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Who
+  - generic: May
+  - generic: Unshare
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: ────────────────────────────────────────
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: John Doe
+  - generic: See all details
+  - generic: "[6]Stop sha…"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Rows 1–1 of 1 · Page 1/1
+  - generic: │
+  - generic: │
+  - generic: └───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: ┌─
+  - generic: Review shared calendar
+  - generic: ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  - generic: │
+  - generic: │
+  - generic: "[ Edit Review shared calendar… ]"
+  - generic: "[ Share Review shared calendar… ]"
+  - generic: "[7]Delete"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Review shared calendar
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Personal
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Shared with
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Who
+  - generic: May
+  - generic: Unshare
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: ────────────────────────────────────────────────────────────
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Bob Developer
+  - generic: Make changes
+  - generic: "[8]Stop sha…"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Review Contact administrator
+  - generic: See all details
+  - generic: "[9]Stop sha…"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Rows 1–2 of 2 · Page 1/1
+  - generic: │
+  - generic: │
+  - generic: └───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: ┌─
+  - generic: UIReview access calendar
+  - generic: ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  - generic: │
+  - generic: │
+  - generic: "[ Edit UIReview access calendar… ]"
+  - generic: "[ Share UIReview access calendar… ]"
+  - generic: "[10]Delete"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: UIReview access calendar
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Personal
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Disposable calendar-only access and revocation review.
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: "Not shared: only you see it."
+  - generic: │
+  - generic: │
+  - generic: └───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: ┌─
+  - generic: Subscriptions
+  - generic: ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  - generic: │
+  - generic: │
+  - generic: Calendar / Address
+  - generic: Last read / Read
+  - generic: Status / Fetch Error
+  - generic: Actions
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: ───────────────────────────────────────────────────────────────────
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: No rows match
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Rows 0 of 0
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: No subscriptions · Subscribe to a holiday list, a school or a team calendar by its address
+  - generic: │
+  - generic: │
+  - generic: └───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: ┌─
+  - generic: Phones and desktop apps (CalDAV)
+  - generic: ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  - generic: │
+  - generic: │
+  - generic: A phone or a calendar app logged in with your username joe.developer and an app password (Settings, Sync) finds all of these from http://localhost:18090/dav/,
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: with your tasks as a Tasks list. An app that asks for one calendar takes its address.
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Calendar
+  - generic: CalDAV address
+  - generic: On the device
+  - generic: │
+  - generic: ─────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  - generic: "F1=Help F3=Back F5=Refresh F9=Menu Esc=Cancel #=Number links Ctrl+Q=Quit Ctrl+K=Go to F6=Create Alt+P=Mouse"
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

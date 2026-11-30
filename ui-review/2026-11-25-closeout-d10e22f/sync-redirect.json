@@ -1,0 +1,19 @@
+{
+  "peerBefore": [
+    403,
+    "{\n  \"errorCode\" : 403,\n  \"errors\" : \"User EX_JOHN_DOE is not authorized for AT_ENTITY [moqui.example.Example] action view\"\n}"
+  ],
+  "failedRun": [
+    200,
+    "{ }"
+  ],
+  "requests": [],
+  "peerAfterFailedRun": [
+    403,
+    "{\n  \"errorCode\" : 403,\n  \"errors\" : \"User EX_JOHN_DOE is not authorized for AT_ENTITY [moqui.example.Example] action view\"\n}"
+  ],
+  "historyAfterFailedRun": [
+    403,
+    "{\n  \"errorCode\" : 403,\n  \"errors\" : \"User EX_JOHN_DOE is not authorized for AT_ENTITY [moqui.entity.sync.EntitySyncHistory] action view\"\n}"
+  ]
+}

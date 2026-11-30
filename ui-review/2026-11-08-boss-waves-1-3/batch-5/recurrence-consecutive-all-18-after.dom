@@ -1,0 +1,259 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Calendar":
+      - text: Calendar
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Event
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons
+      - generic: hub
+      - generic: Commons
+    - link "Home":
+      - /url: /qapps/Commons/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Contacts":
+      - /url: /qapps/Commons/Contacts/List
+      - generic: contacts
+      - generic: Contacts
+    - link "Calendar":
+      - /url: /qapps/Commons/Calendar
+      - generic: calendar_month
+      - generic: Calendar
+    - link "Event":
+      - /url: /qapps/Commons/Calendar/EventDetail?tab=overview&workEffortId=100043
+      - generic: calendar_month
+      - generic: Event
+    - link "Rooms and equipment":
+      - /url: /qapps/Commons/Calendar/Schedules
+      - generic: meeting_room
+      - generic: Rooms and equipment
+    - link "Tasks":
+      - /url: /qapps/Commons/Tasks/List
+      - generic: task_alt
+      - generic: Tasks
+    - link "Requests":
+      - /url: /qapps/Commons/Requests/List
+      - generic: support
+      - generic: Requests
+    - link "Files":
+      - /url: /qapps/Commons/Files
+      - generic: folder
+      - generic: Files
+    - link "Knowledge":
+      - /url: /qapps/Commons/Knowledge
+      - generic: menu_book
+      - generic: Knowledge
+    - link "Notes":
+      - /url: /qapps/Commons/Notes
+      - generic: sticky_note_2
+      - generic: Notes
+    - link "Notifications":
+      - /url: /qapps/Commons/Notifications
+      - generic: notifications
+      - generic: Notifications
+    - link "Settings":
+      - /url: /qapps/Commons/Settings/Index
+      - generic: settings
+      - generic: Settings
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - link "Calendar":
+    - /url: /qapps/Commons/Calendar
+    - generic: arrow_back
+    - text: Calendar
+  - heading "UIReview calendar-only event" [level=5]
+  - generic: Event 100043 · Time zone US/Eastern
+  - generic: UIReview access calendar
+  - generic: Planned
+  - generic: repeat
+  - generic: Repeats
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - button "Cancel event":
+    - generic: Cancel event
+  - generic: When
+  - text: From Sun, Nov 15, 2026 · 6:00 PM – 7:00 PM
+  - generic: Daily, 1 time
+  - generic: Organizer
+  - generic: Joe Developer (you)
+  - generic: Your answer
+  - generic: You are going
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Attendees":
+      - generic: Attendees
+    - tab "Reminders":
+      - generic: Reminders
+    - tab "Files":
+      - generic: Files
+    - tab "Chatter":
+      - generic: Chatter
+  - separator
+  - generic: When
+  - button "Collapse When" [expanded]:
+  - separator
+  - generic: Title
+  - textbox "Title": UIReview calendar-only event
+  - checkbox "All day":
+    - generic: All day
+  - button "Choose date for Starts":
+  - generic: Starts
+  - textbox "Starts": 2026-11-15
+  - generic: At
+  - textbox "At": 18:00
+  - button "Choose time for At":
+  - button "Choose date for Ends":
+  - generic: Ends
+  - textbox "Ends": 2026-11-15
+  - generic: At
+  - textbox "At": 19:00
+  - button "Choose time for At":
+  - generic: Change
+  - radiogroup:
+    - radio "This event":
+      - generic: This event
+    - radio "This and following":
+      - generic: This and following
+    - radio "All events" [checked]:
+      - generic: All events
+  - button "Save":
+    - generic: Save
+  - paragraph: Times are in your time zone, US/Eastern; all-day events end on their last day.
+  - generic: Repeat
+  - button "Collapse Repeat" [expanded]:
+  - separator
+  - paragraph: Daily, 1 time
+  - generic: Repeats
+  - generic: Daily
+  - combobox "Repeats"
+  - generic: arrow_drop_down
+  - generic: Every
+  - spinbutton "Every": "1"
+  - generic: On (weekly)
+  - checkbox "Mon":
+    - generic: Mon
+  - checkbox "Tue":
+    - generic: Tue
+  - checkbox "Wed":
+    - generic: Wed
+  - checkbox "Thu":
+    - generic: Thu
+  - checkbox "Fri":
+    - generic: Fri
+  - checkbox "Sat":
+    - generic: Sat
+  - checkbox "Sun":
+    - generic: Sun
+  - generic: Monthly on
+  - radiogroup:
+    - radio "The same day" [checked]:
+      - generic: The same day
+    - radio "The same weekday":
+      - generic: The same weekday
+    - radio "The last weekday":
+      - generic: The last weekday
+  - generic: Ends
+  - radiogroup:
+    - radio "Never":
+      - generic: Never
+    - radio "On a day":
+      - generic: On a day
+    - radio "After a number of times" [checked]:
+      - generic: After a number of times
+  - button "Choose date for Last day":
+  - generic: Last day
+  - textbox "Last day": ____-__-__
+  - generic: Times
+  - spinbutton "Times": "1"
+  - button "Save repeat":
+    - generic: Save repeat
+  - paragraph: A changed repeat applies to the whole series.
+  - generic: Where
+  - button "Collapse Where" [expanded]:
+  - separator
+  - generic: Location
+  - textbox "Location"
+  - generic: Video call link
+  - textbox "Video call link"
+  - button "Save":
+    - generic: Save
+  - generic: Book a room
+  - combobox "Book a room"
+  - generic: arrow_drop_down
+  - button "Book":
+    - generic: meeting_room
+    - text: Book
+  - generic: Book equipment
+  - combobox "Book equipment"
+  - generic: arrow_drop_down
+  - button "Book":
+    - generic: devices
+    - text: Book
+  - paragraph: A room or equipment with an approver waits for the approval; the others are booked at once.
+  - generic: Details
+  - button "Collapse Details" [expanded]:
+  - separator
+  - generic: Description
+  - textbox "Description"
+  - generic: Calendar
+  - generic: UIReview access calendar
+  - combobox "Calendar"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Who sees it
+  - combobox "Who sees it"
+  - generic: arrow_drop_down
+  - button "Save":
+    - generic: Save
+  - generic: Linked records
+  - paragraph: Not on any record yet
+  - generic: Link to a record (an id or a name)
+  - combobox "Link to a record (an id or a name)"
+  - generic: arrow_drop_down
+  - button "Link":
+    - generic: Link
+  - text: "Log an internal note… @ to mention, # for a record"
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

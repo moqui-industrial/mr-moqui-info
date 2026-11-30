@@ -1,0 +1,237 @@
+Browser tab: 1, Title: "Settings - Work item types", URL: "http://projects-manager.localhost:8090/qapps/Projects/Settings/WorkItemTypes".
+1 AXWebArea Settings - Work item types, URL: projects-manager.localhost:8090/qapps/Projects/Settings/WorkItemTypes
+	2 container
+		3 toolbar
+			4 button Menu
+			5 button Description: All applications, ID: m-launcher
+			6 button (collapsed) Projects, ID: m-app-screens, Secondary Actions: Expand
+			7 container m-breadcrumbs
+				8 button (collapsed) Settings, Secondary Actions: Expand
+				9 text /
+				169 text Work item types
+			10 button Description: Search, ID: m-search
+				11 text Search
+				12 text ⌘K
+			13 button (collapsed) Description: Create, ID: m-quick-create-menu, Secondary Actions: Expand
+			14 button Description: Today, ID: m-counter-today
+				170 text 3
+			15 button Description: Chat, ID: m-counter-chat
+				171 text 4
+			16 button Description: Notifications, ID: m-counter-notifications
+				172 text 13
+			17 button Description: Mail, ID: m-counter-email
+				173 text 8
+			18 button Description: Messages, ID: m-counter-messages
+				174 text 3
+			19 button Description: Missed calls, ID: m-counter-calls
+			20 button (collapsed) Description: John Doe, ID: m-account, Secondary Actions: Expand
+				21 container John Doe
+					22 text JD
+			23 button (collapsed) Description: Assist, ID: m-assist-button, Secondary Actions: Expand
+		24 container
+			175 heading Work item types, Value: 5
+				176 text Work item types
+			177 button New type
+				178 text New type
+			179 text The types the projects offer, in this order, in quick create and the work item lists; a project may choose its own in its settings.
+			180 container
+				181 text Types
+				182 button (expanded) Description: Collapse Types, Secondary Actions: Collapse
+			183 container TypeList_table
+				184 container
+					185 container Type
+						186 text Type
+					187 container Order
+						188 text Order
+					189 container Offered
+						190 text Offered
+				191 container
+					192 container Task
+						193 text Task
+					194 container 1
+						195 text 1
+					196 button Stop offering
+						197 text Stop offering
+					198 container   Down
+						199 container
+							200 button Down, ID: TypeList_move_0_changeType_button
+								201 text Down
+					202 container Icon
+						203 button Icon
+							204 text Icon
+				205 container
+					206 container Bug Fix
+						207 text Bug Fix
+					208 container 2
+						209 text 2
+					210 button Stop offering
+						211 text Stop offering
+					212 container Up Down
+						213 container
+							214 button Up, ID: TypeList_move_1_changeType_button
+								215 text Up
+							216 button Down, ID: TypeList_move_1_changeType_button
+								217 text Down
+					218 container Icon
+						219 button Icon
+							220 text Icon
+				221 container
+					222 container New Feature
+						223 text New Feature
+					224 container 3
+						225 text 3
+					226 button Stop offering
+						227 text Stop offering
+					228 container Up Down
+						229 container
+							230 button Up, ID: TypeList_move_2_changeType_button
+								231 text Up
+							232 button Down, ID: TypeList_move_2_changeType_button
+								233 text Down
+					234 container Icon
+						235 button Icon
+							236 text Icon
+				237 container
+					238 container Feature Enhancement
+						239 text Feature Enhancement
+					240 container 4
+						241 text 4
+					242 button Stop offering
+						243 text Stop offering
+					244 container Up Down
+						245 container
+							246 button Up, ID: TypeList_move_3_changeType_button
+								247 text Up
+							248 button Down, ID: TypeList_move_3_changeType_button
+								249 text Down
+					250 container Icon
+						251 button Icon
+							252 text Icon
+				253 container
+					254 container Document
+						255 text Document
+					256 container 5
+						257 text 5
+					258 button Stop offering
+						259 text Stop offering
+					260 container Up Down
+						261 container
+							262 button Up, ID: TypeList_move_4_changeType_button
+								263 text Up
+							264 button Down, ID: TypeList_move_4_changeType_button
+								265 text Down
+					266 container Icon
+						267 button Icon
+							268 text Icon
+				269 container
+					270 container Support
+						271 text Support
+					272 container 6
+						273 text 6
+					274 button Stop offering
+						275 text Stop offering
+					276 container Up Down
+						277 container
+							278 button Up, ID: TypeList_move_5_changeType_button
+								279 text Up
+							280 button Down, ID: TypeList_move_5_changeType_button
+								281 text Down
+					282 container Icon
+						283 button Icon
+							284 text Icon
+				285 container
+					286 container Research
+						287 text Research
+					288 container 7
+						289 text 7
+					290 button Stop offering
+						291 text Stop offering
+					292 container Up  
+						293 container
+							294 button Up, ID: TypeList_move_6_changeType_button
+								295 text Up
+					296 container Icon
+						297 button Icon
+							298 text Icon
+				299 container
+					300 container Deployment
+						301 text Deployment
+					302 button Offer
+						303 text Offer
+					304 container Icon
+						305 button Icon
+							306 text Icon
+				307 container
+					308 container Development
+						309 text Development
+					310 button Offer
+						311 text Offer
+					312 container Icon
+						313 button Icon
+							314 text Icon
+				315 container
+					316 container Feature Test
+						317 text Feature Test
+					318 button Offer
+						319 text Offer
+					320 container Icon
+						321 button Icon
+							322 text Icon
+		165 container footer
+			166 link Description: Built on MR Moqui 0.1.0, Value: moqui.org/
+			167 link Description: Site Map, Value: projects-manager.localhost:8090/qapps/ScreenTree
+	390 container
+		391 text Work item
+		392 button Close dialog
+		393 container m-quick-create-body
+			394 container
+				395 container
+					396 text Project Acme customer portal (ACME)
+					397 combo box (collapsed, settable) Description: Project, ID: QuickWorkItem_rootWorkEffortId, Secondary Actions: Expand
+				398 container
+					399 text Type
+					400 QuickWorkItem_purposeEnumId
+						401 radio button Description: Task, Value: 1
+							402 text Task
+						403 radio button Description: Bug Fix, Value: 0
+							404 text Bug Fix
+						405 radio button Description: New Feature, Value: 0
+							406 text New Feature
+						407 radio button Description: Feature Enhancement, Value: 0
+							408 text Feature Enhancement
+						409 radio button Description: Document, Value: 0
+							410 text Document
+						411 radio button Description: Support, Value: 0
+							412 text Support
+						413 radio button Description: Research, Value: 0
+							414 text Research
+				415 container
+					416 text Title
+					417 text field (settable) Description: Title, ID: QuickWorkItem_workEffortName
+				444 container
+					445 text Assignee (empty: unassigned)
+					446 combo box (collapsed, settable) Description: Assignee (empty: unassigned), ID: QuickWorkItem_assignToPartyId, Secondary Actions: Expand
+				422 container
+					423 checkbox Description: Assign to me, Value: 0
+						424 text Assign to me
+				425 container
+					426 text Priority
+					427 QuickWorkItem_priority
+						428 radio button Description: High, Value: 0
+							429 text High
+						430 radio button Description: Normal, Value: 1
+							431 text Normal
+						432 radio button Description: Low, Value: 0
+							433 text Low
+				434 container
+					435 button (collapsed) Description: Choose date for Due, Secondary Actions: Expand
+					436 text Due
+					437 text field (settable) Description: Due, Value: ____-__-__, ID: QuickWorkItem_estimatedCompletionDate
+				438 container
+					439 text Sprint (empty: the backlog)
+					440 combo box (collapsed, settable) Description: Sprint (empty: the backlog), ID: QuickWorkItem_sprintWorkEffortId, Secondary Actions: Expand
+				441 button Create, ID: QuickWorkItem_createButton
+					442 text Create
+			443 link Description: More options, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?rootWorkEffortId=ACME
+
+The focused UI element is 417 text field (settable) Description: Title, ID: QuickWorkItem_workEffortName

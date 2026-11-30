@@ -1,0 +1,16 @@
+2026-11-10 03:26:16.008  WARN   [main] host::test_client  [{"kind":"dropDown","options":[{"label":"Asset (Good)","value":"PtAsset"},{"label":"Asset Use","value":"PtAssetUse"},{"label":"Configurable Good","value":"PtConfigurable"},{"label":"Digital (download)","value":"PtDigital"},{"label":"Digital and Asset","value":"PtDigitalAsset"},{"label":"Facility Use","value":"PtFacilityUse"},{"label":"Pick Assembly","value":"PtPickAssembly"},{"label":"Service","value":"PtService"},{"label":"Virtual (with variants)","value":"PtVirtual"}],"value":""}]
+CatalogTwinType > the terminal setup shows the resolved nonvirtual product type  FAILED (0.34s)  products-catalog-resume/test/client/CatalogTwinType.spec.js:9
+
+Failures:
+
+FAILED CatalogTwinType > the terminal setup shows the resolved nonvirtual product type
+    [assertion in expect at products-catalog-resume/test/client/CatalogTwinType.spec.js:9]
+    Assertion failed: assert.equal
+    
+    actual:   ""
+    expected: "PtAsset"
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 0.36s
+Feature time by component (serial):
+  products-catalog-resume: 0.3s (no test/budget)
+1 test failure(s)

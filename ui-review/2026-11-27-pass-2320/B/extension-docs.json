@@ -1,0 +1,31 @@
+{
+  "fixture": "<tmp>/urB-author-xHyi7F",
+  "upstreamBefore": "26966ccb55fe5063391502cf8aa69eb6ab82a8a65879c5ae5afab4822171ef4d",
+  "edited": "<entities><extend-entity entity-name=\"WalkEntry\" package=\"review.urb\">\n        <field name=\"extraNote\" type=\"text-short\"/>\n    </extend-entity></entities>",
+  "savedHash": "3411b71e6d21d5452b9e23aa3c3d2ac747766ebe39924563a3b9dd02a52b0bdd",
+  "disk": "<entities><extend-entity entity-name=\"WalkEntry\" package=\"review.urb\">\n        <field name=\"extraNote\" type=\"text-short\"/>\n    </extend-entity></entities>",
+  "upstreamAfter": "26966ccb55fe5063391502cf8aa69eb6ab82a8a65879c5ae5afab4822171ef4d",
+  "exported": {
+    "http": 200,
+    "notices": "\n\n\n\n\n\n\n\nExport docs\n\n\n DocExport\n dev\n Workspace\n Settings\n AppList\n qapps\n\n\n\n\n\nApplication forum Commsapps Gallerydashboard Dashboardscode Dev AIDEmap Mapsdevices Systemterminal Tools\n\n×Exported 6 docs to urB-author-xHyi7F/reviewdocs: 6 written, 0 unchanged, 0 removed\nDev Aide home Homefolder_code Workspacefolder_data Repositoriesbrick Artifactsschema Entitiesbolt Servicesweb Screensrule ECA Rulesswap_vert Datachecklist Taskssettings Settings\nSearchReferencesCustomizationsBrowserDocsExport docsArtifacts \nWrite the docs into a directory of a repository. Only the docs that changed are written; "
+  },
+  "docs": [
+    "README.md",
+    "entity/README.md",
+    "entity/review/urb/README.md",
+    "entity/review/urb/WalkEntry.md",
+    "entity/review/urb/WalkJoined.md",
+    "entity/review/urb/WalkKind.md"
+  ],
+  "diagram": [
+    "| `kindId` | `id` |  |  |  |  |",
+    "| one | [WalkKind](WalkKind.md) |  | `kindId` |  |",
+    "erDiagram",
+    "        id kindId FK",
+    "    WalkKind {",
+    "    WalkEntry }o--|| WalkKind : \"\"",
+    "flowchart LR",
+    "        uses_1_1[\"WalkKind\"]",
+    "| [WalkKind](WalkKind.md) | `review.urb.WalkKind` | relationship |"
+  ]
+}

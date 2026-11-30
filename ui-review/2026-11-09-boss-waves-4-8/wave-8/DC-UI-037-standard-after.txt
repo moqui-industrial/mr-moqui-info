@@ -1,0 +1,366 @@
+- banner:
+  - navigation:
+    - link "Home":
+      - /url: /apps/AppList
+      - img "Home"
+    - text: 
+    - list:
+      - generic "Application ":
+        - text: Application
+        - generic: 
+      - generic "Commons ":
+        - text: Commons
+        - generic: 
+    - link "Preferences":
+      - /url: /apps/Commons/Settings/Preferences
+    - generic "":
+      - generic: 
+    - text:                         
+    - button "":
+      - generic: 
+    - link "":
+      - /url: /Login/logout
+      - generic: 
+- alert:
+  - button "Close": ×
+  - text: Appearance saved
+- heading "Preferences" [level=5]
+- heading "Appearance" [level=5]
+- generic: Theme
+- checkbox "Dark mode"
+- text: Dark mode
+- generic: App menu
+- checkbox "Keep it open" [checked]
+- text: Keep it open
+- generic: Density
+- radio "Comfortable" [checked]
+- text: Comfortable
+- radio "Compact"
+- text: Compact
+- generic: Start in
+- combobox "Start in":
+  - option [selected]
+  - option "Commons"
+  - option "Comms"
+  - option "Projects"
+- button "Save"
+- paragraph: Dark mode, the menu and density apply when saved; the app to start in applies the next time you open the apps. For the color scheme, fonts, text sizes and the rest, open Appearance in the account menu.
+- heading "Calendar" [level=5]
+- generic: Opens in
+- combobox "Opens in":
+  - option "Day"
+  - option "Work week"
+  - option "Week" [selected]
+  - option "Month"
+  - option "Agenda"
+- generic: Week starts on
+- combobox "Week starts on":
+  - option "Sunday" [selected]
+  - option "Monday"
+  - option "Saturday"
+- generic: Working days
+- checkbox "Mon" [checked]
+- text: Mon
+- checkbox "Tue" [checked]
+- text: Tue
+- checkbox "Wed" [checked]
+- text: Wed
+- checkbox "Thu" [checked]
+- text: Thu
+- checkbox "Fri" [checked]
+- text: Fri
+- checkbox "Sat"
+- text: Sat
+- checkbox "Sun"
+- text: Sun
+- generic: Work starts
+- textbox "Work starts": 09:00
+- generic: Work ends
+- textbox "Work ends": 17:00
+- generic: A new event lasts
+- combobox "A new event lasts":
+  - option "15 minutes"
+  - option "30 minutes"
+  - option "45 minutes"
+  - option "1 hour" [selected]
+  - option "1½ hours"
+  - option "2 hours"
+- generic: Remind me
+- combobox "Remind me":
+  - option
+  - option "At the start"
+  - option "5 minutes before"
+  - option "10 minutes before" [selected]
+  - option "15 minutes before"
+  - option "30 minutes before"
+  - option "1 hour before"
+  - option "1 day before"
+- generic: New events go in
+- combobox "New events go in":
+  - option "Joe Developer" [selected]
+  - option "Review shared calendar"
+  - option "UIReview access calendar"
+- checkbox "Show the events I declined"
+- text: Show the events I declined
+- checkbox "Show week numbers"
+- text: Show week numbers
+- button "Save"
+- paragraph: Your time zone is on your Account; the calendar shows every time in it.
+- heading "Mail" [level=5]
+- generic: Reading pane
+- radio "On the right" [checked]
+- text: On the right
+- radio "Below the list"
+- text: Below the list
+- 'radio "Off: open a message on its own"'
+- text: "Off: open a message on its own"
+- generic: Conversation view
+- radio "Threads" [checked]
+- text: Threads
+- radio "Messages"
+- text: Messages
+- generic: Mark a message read
+- combobox "Mark a message read":
+  - option "As soon as it opens" [selected]
+  - option "After 2 seconds"
+  - option "After 5 seconds"
+  - option "After 10 seconds"
+  - option "After 30 seconds"
+- generic: Undo send
+- combobox "Undo send":
+  - 'option "Off: send at once"'
+  - option "5 seconds"
+  - option "10 seconds" [selected]
+  - option "20 seconds"
+  - option "30 seconds"
+- checkbox "After archive or delete, open the next conversation" [checked]
+- text: After archive or delete, open the next conversation
+- generic: Pictures in mail
+- radio "Ask first (senders can tell when you read their mail)" [checked]
+- text: Ask first (senders can tell when you read their mail)
+- radio "Always show them"
+- text: Always show them
+- generic: Default account
+- combobox "Default account":
+  - option [selected]
+  - option "Support"
+  - option "Wave 5 local review mail"
+- generic: Signature
+- radio "Above the quote" [checked]
+- text: Above the quote
+- radio "Below the quote"
+- text: Below the quote
+- generic: Swipe left
+- combobox "Swipe left":
+  - option "Archive" [selected]
+  - option "Delete"
+  - option "Mark read"
+  - option "Mark unread"
+  - option "Flag"
+  - option "Report spam"
+- generic: Swipe right
+- combobox "Swipe right":
+  - option "Archive"
+  - option "Delete"
+  - option "Mark read" [selected]
+  - option "Mark unread"
+  - option "Flag"
+  - option "Report spam"
+- button "Save"
+- paragraph: Accounts, signatures, rules and the automatic reply are in Comms settings.
+- heading "Keyboard shortcuts" [level=5]
+- paragraph: Keys like Mod+K (Ctrl, or Cmd on a Mac), Ctrl+Shift+A, ? or a chord such as g c. A changed key applies when the next page loads; ? shows the keys on now.
+- table:
+  - rowgroup:
+    - row "Action From Keys":
+      - columnheader "Action":
+        - generic: Action
+      - columnheader "From":
+        - generic: From
+      - columnheader "Keys":
+        - generic: Keys
+      - columnheader
+      - columnheader
+  - rowgroup:
+    - row "Search and go to (the palette) Shell Mod+K Save Default":
+      - cell "Search and go to (the palette)":
+        - generic: Search and go to (the palette)
+      - cell "Shell":
+        - generic: Shell
+      - cell "Mod+K":
+        - textbox: Mod+K
+      - cell "Save":
+        - button "Save"
+      - cell "Default":
+        - generic: Default
+    - row "Close the tray panel Shell Esc Save Default":
+      - cell "Close the tray panel":
+        - generic: Close the tray panel
+      - cell "Shell":
+        - generic: Shell
+      - cell "Esc":
+        - textbox: Esc
+      - cell "Save":
+        - button "Save"
+      - cell "Default":
+        - generic: Default
+    - row "Keyboard shortcuts Shell ? Save Default":
+      - cell "Keyboard shortcuts":
+        - generic: Keyboard shortcuts
+      - cell "Shell":
+        - generic: Shell
+      - cell "?":
+        - textbox: "?"
+      - cell "Save":
+        - button "Save"
+      - cell "Default":
+        - generic: Default
+    - row "Create in the current app Shell c Save Default":
+      - cell "Create in the current app":
+        - generic: Create in the current app
+      - cell "Shell":
+        - generic: Shell
+      - cell "c":
+        - textbox: c
+      - cell "Save":
+        - button "Save"
+      - cell "Default":
+        - generic: Default
+    - row "Commons home Commons g h Save Default":
+      - cell "Commons home":
+        - generic: Commons home
+      - cell "Commons":
+        - generic: Commons
+      - cell "g h":
+        - textbox: g h
+      - cell "Save":
+        - button "Save"
+      - cell "Default":
+        - generic: Default
+    - row "Contacts Commons g c Save Default":
+      - cell "Contacts":
+        - generic: Contacts
+      - cell "Commons":
+        - generic: Commons
+      - cell "g c":
+        - textbox: g c
+      - cell "Save":
+        - button "Save"
+      - cell "Default":
+        - generic: Default
+    - row "Tasks Commons g k Save Default":
+      - cell "Tasks":
+        - generic: Tasks
+      - cell "Commons":
+        - generic: Commons
+      - cell "g k":
+        - textbox: g k
+      - cell "Save":
+        - button "Save"
+      - cell "Default":
+        - generic: Default
+    - row "Calendar Commons g l Save Default":
+      - cell "Calendar":
+        - generic: Calendar
+      - cell "Commons":
+        - generic: Commons
+      - cell "g l":
+        - textbox: g l
+      - cell "Save":
+        - button "Save"
+      - cell "Default":
+        - generic: Default
+    - row "Files Commons g f Save Default":
+      - cell "Files":
+        - generic: Files
+      - cell "Commons":
+        - generic: Commons
+      - cell "g f":
+        - textbox: g f
+      - cell "Save":
+        - button "Save"
+      - cell "Default":
+        - generic: Default
+    - row "Notes Commons g n Save Default":
+      - cell "Notes":
+        - generic: Notes
+      - cell "Commons":
+        - generic: Commons
+      - cell "g n":
+        - textbox: g n
+      - cell "Save":
+        - button "Save"
+      - cell "Default":
+        - generic: Default
+    - row "Inbox Comms g i Save Default":
+      - cell "Inbox":
+        - generic: Inbox
+      - cell "Comms":
+        - generic: Comms
+      - cell "g i":
+        - textbox: g i
+      - cell "Save":
+        - button "Save"
+      - cell "Default":
+        - generic: Default
+    - row "Work items Projects g w Save Default":
+      - cell "Work items":
+        - generic: Work items
+      - cell "Projects":
+        - generic: Projects
+      - cell "g w":
+        - textbox: g w
+      - cell "Save":
+        - button "Save"
+      - cell "Default":
+        - generic: Default
+    - row "Backlog Projects g b Save Default":
+      - cell "Backlog":
+        - generic: Backlog
+      - cell "Projects":
+        - generic: Projects
+      - cell "g b":
+        - textbox: g b
+      - cell "Save":
+        - button "Save"
+      - cell "Default":
+        - generic: Default
+    - row "Requests Projects g r Save Default":
+      - cell "Requests":
+        - generic: Requests
+      - cell "Projects":
+        - generic: Projects
+      - cell "g r":
+        - textbox: g r
+      - cell "Save":
+        - button "Save"
+      - cell "Default":
+        - generic: Default
+    - row "Code Projects g o Save Default":
+      - cell "Code":
+        - generic: Code
+      - cell "Projects":
+        - generic: Projects
+      - cell "g o":
+        - textbox: g o
+      - cell "Save":
+        - button "Save"
+      - cell "Default":
+        - generic: Default
+    - row "My time Projects g t Save Default":
+      - cell "My time":
+        - generic: My time
+      - cell "Projects":
+        - generic: Projects
+      - cell "g t":
+        - textbox: g t
+      - cell "Save":
+        - button "Save"
+      - cell "Default":
+        - generic: Default
+- paragraph:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+- paragraph:
+  - link "Site Map":
+    - /url: /apps/ScreenTree

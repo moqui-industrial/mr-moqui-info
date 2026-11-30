@@ -1,0 +1,67 @@
+{
+  "boundedStatement": {
+    "runtime": [
+      "active",
+      "Timeout: PgSleep",
+      "active"
+    ],
+    "provider": {
+      "blockingChains": [],
+      "sessions": []
+    },
+    "query": {
+      "cancelled": false,
+      "results": [
+        {
+          "seq": 1,
+          "sql": "select pg_sleep(5), 17 as review_a_slow",
+          "givesRows": true,
+          "columns": [
+            "pg_sleep",
+            "review_a_slow"
+          ],
+          "records": [
+            [
+              "",
+              17
+            ]
+          ],
+          "limitReached": false,
+          "rowsAffected": null,
+          "durationMs": 5007,
+          "error": null,
+          "rerunnable": true,
+          "skipped": false,
+          "rolledBack": false,
+          "auditId": "100101"
+        }
+      ],
+      "rolledBack": false,
+      "runId": "dfc82f6610f34cb4a10fda555a61dcaa",
+      "timedOut": false,
+      "errors": null
+    },
+    "after": [],
+    "statements": [
+      "Not available: pg_stat_statements is not loaded: turn on the datasource's pg-stat-statements and restart"
+    ]
+  },
+  "audit": {
+    "admin": [
+      "Changes",
+      "Changes",
+      "Who changed what, when and why, for the records registered as administrative evidence: what belongs to the whole instance, and what belongs to an organization within those you administer. A credential, and any value not registered to be shown, reads as not shown. Prepared 2026-11-27 01:03 by john.doe.",
+      "What changed",
+      "Changed by",
+      "What changed",
+      "Setting: instance.defaultLocale",
+      "restore review A",
+      "Setting: instance.defaultLocale",
+      "local review A"
+    ],
+    "reader": [
+      "Changes",
+      "Changes"
+    ]
+  }
+}

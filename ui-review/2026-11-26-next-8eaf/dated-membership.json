@@ -1,0 +1,66 @@
+{
+  "gates": [
+    "Review: Review capability",
+    "Custom: Review team",
+    "Custom: Review team",
+    "Review team",
+    "Review NEXT_ROWSNEXT_ROWS",
+    "Review TOOLS_APPTOOLS_APP",
+    "Review NEXT_ROWSLauncher",
+    "NEXT_ROWS",
+    "Review team",
+    "Review TOOLS_APPLauncher",
+    "TOOLS_APP",
+    "Review team",
+    "Review team",
+    "Review team",
+    "Review team"
+  ],
+  "created": [
+    null,
+    null,
+    1795747074302,
+    1795747086302,
+    null
+  ],
+  "window": [
+    "2026-11-27T02:37:54.302Z",
+    "2026-11-27T02:38:06.302Z"
+  ],
+  "before": {
+    "time": "2026-11-27T02:37:51.786Z",
+    "rows": "Error: User 100027 is not authorized for AT_SERVICE [org.moqui.dev.DatabaseServices.get#DatabaseList] action view",
+    "page": [],
+    "review": [
+      "1 group(s) as of 2026-11-26 20:37; prepared 2026-11-26 20:37 by john.doe. App gates are shown as they are now.",
+      "Calls Client B",
+      "calls.client.b"
+    ]
+  },
+  "during": {
+    "time": "2026-11-27T02:37:57.271Z",
+    "rows": [
+      [
+        "NEXT_ALLOWED"
+      ]
+    ],
+    "page": [],
+    "review": [
+      "1 group(s) as of 2026-11-26 20:37; prepared 2026-11-26 20:37 by john.doe. App gates are shown as they are now.",
+      "Calls Client B",
+      "calls.client.b",
+      "Calls Client C",
+      "calls.client.c"
+    ]
+  },
+  "after": {
+    "time": "2026-11-27T02:38:08.277Z",
+    "rows": "Error: User 100027 is not authorized for AT_SERVICE [org.moqui.dev.DatabaseServices.get#DatabaseList] action view",
+    "page": [],
+    "review": [
+      "1 group(s) as of 2026-11-26 20:38; prepared 2026-11-26 20:38 by john.doe. App gates are shown as they are now.",
+      "Calls Client B",
+      "calls.client.b"
+    ]
+  }
+}

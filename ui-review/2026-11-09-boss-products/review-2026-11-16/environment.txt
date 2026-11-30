@@ -1,0 +1,18 @@
+Review date 2026-11-16, America/Chicago; setup started about 13:51 CST.
+Source revisions at review
+Framework bb13e02ef1dd02bb30a8caec9bbdced60d673c4c
+mr-boss 0868fda8625dc75a1a591c761631dec9d3b3bf9e
+mr-mantle 5591ebb3f56805603e94b039d6208b9efd080504
+mr-pass c75657c4c950d6972f53a91238b3093970d4e9d7
+Executable <mr-moqui>/target/release/moqui
+SHA-256 07ad7a92f8ee725ad3e3bb7da1d65fedf68f0fdea49371e415a0d35501bc6f2c
+Repo-local Maximal release with embedded Postgres, RTC, test-client and PDF.
+macOS blocked sandboxed initdb shared memory. Host execution used scratch paths only.
+Bootstrap directories /tmp/boss-rereview-vbb2jucu
+Base set framework, webroot, tools, basic-comms. Test fixtures loaded seed, initial and local demo data.
+No copied working database or .env. Served fixtures keep mail in memory. Jobs were enabled at 60 second intervals in the served test configuration.
+Chrome for PDF and separate local headless browser profiles. No LLM model, no external delivery or TURN.
+Products BOSS/Mantle. Fresh ephemeral scratch runtime /tmp/mt-7362-ee556d8.
+Review http://127.0.0.1:57942. Terminal SSH 52900.
+Roles include catalog.edit, catalog.reader, catalog.admin, catalog.price.edit, catalog.price.read, catalog.supplier.price.edit, catalog.stock.plan, catalog.cost.estimate, catalog.cost.approve, catalog.cost.gl, catalog.method.walk, commerce.services, sales.rep, sales.agreement and maintenance planners.
+BOSS without PASS logged a missing website starter during Commerce demo loading. The tested catalog, Sales and Commerce shared price routes and named Products fixtures were available.

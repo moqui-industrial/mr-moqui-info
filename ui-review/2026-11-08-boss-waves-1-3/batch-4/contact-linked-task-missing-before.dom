@@ -1,0 +1,78 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Contacts":
+      - text: Contacts
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Contact
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "1"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+    - button "Messages":
+    - button "Missed calls":
+    - button "Review Contact administrator":
+      - generic "Review Contact administrator":
+        - generic: RA
+        - generic "online"
+- main:
+  - link "Contacts":
+    - /url: /qapps/Commons/Contacts/List?partyId=100233
+    - generic: arrow_back
+    - text: Contacts
+  - generic "UIReview-Patricia Quinn":
+    - generic: UQ
+  - heading "UIReview-Patricia Quinn" [level=5]
+  - button "Star":
+    - generic: star_border
+  - generic: Person · 100233 · Sales Contact
+  - link "Email":
+    - /url: /qapps/Comms/Inbox/Compose?to=ui-review.merge.one%40example.invalid&recordEntity=mantle.party.Party&recordId=100233
+    - button "Email":
+      - generic: Email
+  - button "New event":
+    - generic: New event
+  - button "New task":
+    - generic: New task
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - tablist:
+    - tab "Overview":
+      - generic: Overview
+    - tab "Calendar":
+      - generic: Calendar
+    - tab "Tasks" [selected]:
+      - generic: Tasks
+    - tab "Requests":
+      - generic: Requests
+    - tab "Files":
+      - generic: Files
+    - tab "Consent":
+      - generic: Consent
+  - separator
+  - generic: Tasks
+  - button "Collapse Tasks" [expanded]:
+  - separator
+  - generic: Task
+  - generic: Status
+  - generic: Due
+  - generic: Role
+  - paragraph: No tasks with UIReview-Patricia Quinn
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

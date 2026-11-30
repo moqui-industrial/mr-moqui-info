@@ -1,0 +1,92 @@
+{
+  "panel": [
+    "Attach",
+    "Files",
+    "Files (2)",
+    "Upload",
+    "team-calendar.png",
+    "calendar-options.txt"
+  ],
+  "initial": {
+    "status": 200,
+    "result": {
+      "createdList": [
+        {
+          "fileName": "pass-2320.txt",
+          "contentId": "100000"
+        }
+      ],
+      "failedList": [],
+      "messageInfos": [
+        {
+          "type": "success",
+          "message": "Added pass-2320.txt to Request Set up the shared team calendar"
+        }
+      ]
+    }
+  },
+  "original": [
+    200,
+    "text/plain",
+    "review original bytes",
+    21
+  ],
+  "changed": {
+    "status": 200,
+    "result": {
+      "versionName": null,
+      "messageInfos": [
+        {
+          "type": "success",
+          "message": "A new version of pass-2320.txt"
+        }
+      ]
+    }
+  },
+  "notes": [
+    [
+      "02",
+      "review replacement"
+    ],
+    [
+      "01",
+      null
+    ]
+  ],
+  "replaced": [
+    200,
+    "text/plain",
+    "review replacement bytes",
+    24
+  ],
+  "previous": [
+    200,
+    "text/plain",
+    "review original bytes",
+    21
+  ],
+  "restore": {
+    "messageInfos": [
+      {
+        "type": "success",
+        "message": "Version 01 of pass-2320.txt restored"
+      }
+    ]
+  },
+  "restored": [
+    200,
+    "text/plain",
+    "review original bytes",
+    21
+  ],
+  "removed": {
+    "messageInfos": [
+      {
+        "type": "success",
+        "message": "Removed pass-2320.txt"
+      }
+    ]
+  },
+  "absent": true,
+  "repoProject": "{\"linkList\":[{\"fromDate\":1795761704055,\"lastUpdatedStamp\":1795761703949,\"repositoryId\":\"ur-project-review\",\"thruDate\":null,\"workEffortId\":\"BOSS_DEMO_PROJECT\"}],\"projectIdList\":[\"BOSS_DEMO_PROJECT\"]}"
+}

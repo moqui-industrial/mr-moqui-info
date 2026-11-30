@@ -1,0 +1,7 @@
+2026-11-10 04:03:24.406  INFO   [main] host::test_client  RESTORED_VARIANT_SETTINGS {"services":{"batchLimit":1000,"copyFields":["description","productClassEnumId","amountUomId","salesAllowed","purchaseAllowed","requireInventory","chargeShipping","taxable","returnable"],"copyCategoryMembers":false,"identifierPattern":"{base}_{features}"},"retail":{"batchLimit":1000,"copyFields":["description","productClassEnumId","amountUomId","salesAllowed","purchaseAllowed","requireInventory","chargeShipping","taxable","returnable"],"copyCategoryMembers":false,"identifierPattern":"{base}_{features}"},"servicesFromDate":"1794283404351"}
+ProductsRestoreVariantSettings > restore Services variant batch limit to original1000 and verify Retail remains1000  PASSED (0.18s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.21s
+Feature time by component (serial):
+  boss-products-ui-review-evidence: 0.2s (no test/budget)
+Output: ui-review/2026-11-09-boss-products/final-variant-settings-restored

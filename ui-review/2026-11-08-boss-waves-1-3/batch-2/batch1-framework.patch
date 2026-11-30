@@ -1,0 +1,523 @@
+diff --git a/crates/moqui-core/src/screen/tests/tui.rs b/crates/moqui-core/src/screen/tests/tui.rs
+index fc92d256..7dece7f1 100644
+--- a/crates/moqui-core/src/screen/tests/tui.rs
++++ b/crates/moqui-core/src/screen/tests/tui.rs
+@@ -344,6 +344,8 @@ fn links_keep_their_parameters_and_options_send_fixed_and_dependent_ones() {
+         "params",
+         r#"<screen require-authentication="false"><actions><script>
+             rows = [{enumId:'E1'}, {enumId:'E2'}]
++            assignee = 'EX_JOHN_DOE'
++            assigneeName = 'John Doe'
+         </script></actions><widgets>
+             <link url="/apps/Detail" url-type="plain" text="Open"><parameter name="enumId" value="E0"/></link>
+             <link url="/apps/Views" url-type="plain" text="Board" parameter-map="{view:'board'}"/>
+@@ -354,6 +356,9 @@ fn links_keep_their_parameters_and_options_send_fixed_and_dependent_ones() {
+             </form-list>
+             <form-single name="Geo">
+                 <field name="country"><default-field><text-line/></default-field></field>
++                <field name="assignee"><default-field title="Assignee"><drop-down current-description="${assigneeName}">
++                    <dynamic-options transition="/apps/people" server-search="true" min-length="1"/>
++                </drop-down></default-field></field>
+                 <field name="state"><default-field><drop-down>
+                     <dynamic-options transition="/apps/states" value-field="geoId" label-field="geoName"
+                             parameter-map="{geoTypeEnumId:'GEOT_STATE'}">
+@@ -396,6 +401,15 @@ fn links_keep_their_parameters_and_options_send_fixed_and_dependent_ones() {
+         json!({"geoTypeEnumId": "GEOT_STATE", "_valueField": "geoId", "_labelField": "geoName"})
+     );
+     assert!(!state["w"]["optionsUrl"].as_str().unwrap().contains('?'), "{state:?}");
++    let assignee = nodes(&doc)
++        .into_iter()
++        .find(|node| node.get("name").and_then(Json::as_str) == Some("assignee"))
++        .unwrap();
++    assert_eq!(assignee["w"]["value"], json!("EX_JOHN_DOE"));
++    assert_eq!(
++        assignee["w"]["options"],
++        json!([{ "value": "EX_JOHN_DOE", "label": "John Doe" }])
++    );
+     let model = moqui_tui::ScreenModel::from_json(&output.body_text()).unwrap_or_else(|err| panic!("{err}"));
+     assert_eq!(model.v, 1);
+ }
+diff --git a/crates/moqui-core/src/script/testdata/screen/tui/tui-depends.js b/crates/moqui-core/src/script/testdata/screen/tui/tui-depends.js
+index 9d56e9c1..0dba3692 100644
+--- a/crates/moqui-core/src/script/testdata/screen/tui/tui-depends.js
++++ b/crates/moqui-core/src/script/testdata/screen/tui/tui-depends.js
+@@ -71,8 +71,12 @@ $emit((() => {
+             const $value = String(sri.getFieldValueString({"name":"drop-down","attrs":{},"parent":{"name":"default-field","attrs":{"title":"State"},"parent":{"name":"field","attrs":{"name":"stateGeoId"},"parent":{"name":"form-single","attrs":{"name":"Find","transition":"search"},"parent":{"name":"widgets","attrs":{}}}}}}) || "" || "");
+             let $label = $value;
+             if ($value) {
+-                const $found = sri.getFieldTransitionValue("getGeoCountryStates", {"name":"dynamic-options","attrs":{"transition":"getGeoCountryStates","value-field":"geoId","label-field":"geoName"},"children":[{"name":"depends-on","attrs":{"field":"countryGeoId"}}],"parent":{"name":"drop-down","attrs":{},"parent":{"name":"default-field","attrs":{"title":"State"},"parent":{"name":"field","attrs":{"name":"stateGeoId"},"parent":{"name":"form-single","attrs":{"name":"Find","transition":"search"},"parent":{"name":"widgets","attrs":{}}}}}}}, $value, "geoName", false);
+-                if ($found) $label = String($found);
++                const $description = "";
++                if ($description) $label = String($description);
++                else {
++                    const $found = sri.getFieldTransitionValue("getGeoCountryStates", {"name":"dynamic-options","attrs":{"transition":"getGeoCountryStates","value-field":"geoId","label-field":"geoName"},"children":[{"name":"depends-on","attrs":{"field":"countryGeoId"}}],"parent":{"name":"drop-down","attrs":{},"parent":{"name":"default-field","attrs":{"title":"State"},"parent":{"name":"field","attrs":{"name":"stateGeoId"},"parent":{"name":"form-single","attrs":{"name":"Find","transition":"search"},"parent":{"name":"widgets","attrs":{}}}}}}}, $value, "geoName", false);
++                    if ($found) $label = String($found);
++                }
+             }
+             const $w = $withRemote({kind:"dropDown",value:$value,options:$value ? [{value:$value,label:$label}] : []}, $remote(sri.makeUrlByType("getGeoCountryStates", "transition", {"name":"dynamic-options","attrs":{"transition":"getGeoCountryStates","value-field":"geoId","label-field":"geoName"},"children":[{"name":"depends-on","attrs":{"field":"countryGeoId"}}],"parent":{"name":"drop-down","attrs":{},"parent":{"name":"default-field","attrs":{"title":"State"},"parent":{"name":"field","attrs":{"name":"stateGeoId"},"parent":{"name":"form-single","attrs":{"name":"Find","transition":"search"},"parent":{"name":"widgets","attrs":{}}}}}}}, "false"), {"countryGeoId":"countryGeoId"}), "optionsUrl", "optionsParameters");
+             $w.optionsParameters = Object.assign({}, $w.optionsParameters || {}, {"_valueField":"geoId","_labelField":"geoName"});
+diff --git a/crates/moqui-devkit/src/testkit/tests.rs b/crates/moqui-devkit/src/testkit/tests.rs
+index cd098ad5..03116a73 100644
+--- a/crates/moqui-devkit/src/testkit/tests.rs
++++ b/crates/moqui-devkit/src/testkit/tests.rs
+@@ -837,7 +837,7 @@ fn template_specs_run_with_no_entity_facade() {
+     let _entered = context.enter();
+     for (name, count) in [
+         ("ScreenHtml", 14),
+-        ("ScreenQvt", 16),
++        ("ScreenQvt", 17),
+         ("DatePeriod", 6),
+         ("FieldTitle", 6),
+     ] {
+diff --git a/crates/moqui-host/src/tui.rs b/crates/moqui-host/src/tui.rs
+index 4cf8233e..fffd6c9d 100644
+--- a/crates/moqui-host/src/tui.rs
++++ b/crates/moqui-host/src/tui.rs
+@@ -1030,7 +1030,9 @@ fn shell_values(data: &serde_json::Value, shell: &mut ShellInfo) {
+         ] {
+             for item in list(providers.and_then(|providers| providers.get(key))) {
+                 let url = json_field(&item, "url");
+-                if url.is_empty() {
++                // ShellAction carries no record context, so a record-required creation has no usable form here.
++                let needs_record = item.get("requiresRecord").and_then(serde_json::Value::as_bool) == Some(true);
++                if url.is_empty() || (key == "quickCreate" && needs_record) {
+                     continue;
+                 }
+                 out.push(ShellAction {
+@@ -1164,57 +1166,5 @@ fn split_segments(path: &str) -> Vec<&str> {
+ }
+ 
+ #[cfg(test)]
+-mod tests {
+-    use super::*;
+-
+-    #[test]
+-    fn a_redirect_location_keeps_what_follows_its_host() {
+-        assert_eq!(
+-            local_path("https://erp.example.com/qapps/Order?id=1"),
+-            "/qapps/Order?id=1"
+-        );
+-        assert_eq!(local_path("https://erp.example.com"), "/");
+-        assert_eq!(local_path("/qapps/Order"), "/qapps/Order");
+-    }
+-
+-    #[test]
+-    fn a_relative_url_drops_the_last_segment_before_dot_dot() {
+-        assert_eq!(resolve_url("/apps/gallery/List", "../Detail"), "/apps/Detail");
+-        assert_eq!(
+-            resolve_url("/apps/gallery/Wizard/Options", "../Contact?contactId=1"),
+-            "/apps/gallery/Contact?contactId=1"
+-        );
+-        assert_eq!(
+-            resolve_url("/apps/gallery/List", "/apps/gallery/Detail?enumId=A"),
+-            "/apps/gallery/Detail?enumId=A"
+-        );
+-        assert_eq!(
+-            resolve_url("/apps/gallery/List?pageIndex=1", "detail"),
+-            "/apps/gallery/detail"
+-        );
+-        assert_eq!(resolve_url("/apps/gallery/List", "./Detail"), "/apps/gallery/Detail");
+-    }
+-
+-    #[test]
+-    fn a_failed_transition_is_never_a_navigation_and_keeps_its_errors() {
+-        let output = |status: u16, body: &str| RenderOutput {
+-            status,
+-            headers: Vec::new(),
+-            body: body.as_bytes().to_vec(),
+-        };
+-        let failed = outcome_from(&output(
+-            500,
+-            r#"{"errorCode":500,"errors":"Party is locked","screenUrl":"/x"}"#,
+-        ))
+-        .unwrap();
+-        assert!(failed.screen_url.is_empty());
+-        assert_eq!(failed.messages.errors, ["Party is locked"]);
+-        assert!(matches!(outcome_from(&output(401, "{}")), Err(LinkError::Auth(_))));
+-        let saved = outcome_from(&output(200, r#"{"messages":"Saved","screenUrl":"/y"}"#)).unwrap();
+-        assert_eq!(saved.messages.info, ["Saved"]);
+-        assert_eq!(saved.screen_url, "/y");
+-        let repost = screen_repost("/apps/x?a=%C3%A9&b=100%", &BTreeMap::new());
+-        assert_eq!(repost.parameters.get("a").map(String::as_str), Some("é"));
+-        assert_eq!(repost.parameters.get("b").map(String::as_str), Some("100%"));
+-    }
+-}
++#[path = "tui_tests.rs"]
++mod tests;
+diff --git a/docs/dev/UI-Review.md b/docs/dev/UI-Review.md
+index 45b209aa..878bde0e 100644
+--- a/docs/dev/UI-Review.md
++++ b/docs/dev/UI-Review.md
+@@ -51,6 +51,12 @@ The test runner owns its scratch database and prints its actual path. Keep this
+ stopped cleanly. The linked component directories are source: all Dev AIDE write activities must target separate
+ fixture sites, never these links. Choose other free listener ports if local configuration enables secondary services.
+ 
++For a review that survives binary restarts, stop a `--keep` fixture runner and its database, then move the entire kept
++runtime to a stable review path outside the runner's `/tmp/mt-<pid>-*` namespace before serving it with `--db existing`.
++Retain its configuration, `.env`, resources and bootstrap directory targeted by symlinks. A retained scratch path
++still names its original process: later fixture cleanup can stop its Postgres after that process exits, even when
++the keep marker preserves its files. Keep the fixture `--spec` explicit when restarting the served runner.
++
+ Use a unique hostname as well as a separate port for independent browser reviewers (for example
+ `review.localhost:8090` and `terminal-review.localhost:8091`). Cookies are not isolated by port. One coordinator owns
+ server lifecycle and shared files. Use separate disposable repositories and a local remote for Dev AIDE writing and
+diff --git a/runtime/base-component/framework/template/screen/ScreenQvtStatic.js b/runtime/base-component/framework/template/screen/ScreenQvtStatic.js
+index 562bcf2a..f508357c 100644
+--- a/runtime/base-component/framework/template/screen/ScreenQvtStatic.js
++++ b/runtime/base-component/framework/template/screen/ScreenQvtStatic.js
+@@ -791,7 +791,16 @@
+             }, idAttrs(n));
+             labelAttr(n, out);
+             tipOf(n, out);
++            const none = at(n, "no-current-selected-key") ? exp(at(n, "no-current-selected-key"), n, "no-current-selected-key", false) : "''";
++            const current = "$mq.cur(" + baseValue(field, "") + "," + multiple + "," + none + ")";
+             out[":options"] = optionsExpr(n);
++            // As in the server-merged renderer, a selected remote value can supply its authorized label
++            // before the user searches. Keep an existing option's label authoritative.
++            if (!multiple && at(n, "current-description")) {
++                const description = exp(at(n, "current-description"), n, "current-description", false);
++                out[":options"] = "((options,current,label)=>current&&!options.some(option=>$mq.str(option.value)===current)?" +
++                    "[{value:current,label:label||current}].concat(options):options)(" + out[":options"] + "," + current + "," + description + ")";
++            }
+             if (dyn) {
+                 const info = remote(dyn, at(dyn, "transition"));
+                 Object.assign(out, {
+@@ -802,8 +811,6 @@
+                 });
+                 if (!out["options-load-init"]) delete out["options-load-init"];
+             }
+-            const none = at(n, "no-current-selected-key") ? exp(at(n, "no-current-selected-key"), n, "no-current-selected-key", false) : "''";
+-            const current = "$mq.cur(" + baseValue(field, "") + "," + multiple + "," + none + ")";
+             Object.assign(out, st.inForm ? { "v-model": fieldRef(name) } : { ":model-value": current });
+             let body = "<m-drop-down" + A(out) + ">";
+             if (at(n, "show-not") === "true") {
+diff --git a/runtime/base-component/framework/template/screen/ScreenTui.js b/runtime/base-component/framework/template/screen/ScreenTui.js
+index 5c2e10d8..926380a5 100644
+--- a/runtime/base-component/framework/template/screen/ScreenTui.js
++++ b/runtime/base-component/framework/template/screen/ScreenTui.js
+@@ -341,8 +341,12 @@ ${kind === "check" ? "" : `        if ($value && !$options.some(($opt) => $opt.v
+             const $value = String(${valueCall(widget)} || "");
+             let $label = $value;
+             if ($value) {
+-                const $found = sri.getFieldTransitionValue(${jsString(attr(dynamic, "transition") || "")}, ${S.nodeLit(dynamic, true)}, $value, ${jsString(labelField)}, false);
+-                if ($found) $label = String($found);
++                const $description = ${attr(widget, "current-description") ? `ec.resource.expand(${jsString(attr(widget, "current-description"))}, "")` : '""'};
++                if ($description) $label = String($description);
++                else {
++                    const $found = sri.getFieldTransitionValue(${jsString(attr(dynamic, "transition") || "")}, ${S.nodeLit(dynamic, true)}, $value, ${jsString(labelField)}, false);
++                    if ($found) $label = String($found);
++                }
+             }
+             const $w = $withRemote({kind:"dropDown",value:$value,options:$value ? [{value:$value,label:$label}] : []}, ${remoteExpr(dynamic, attr(dynamic, "transition"))}, "optionsUrl", "optionsParameters");
+             ${extra.map((line) => line + "\n            ").join("")}return $w;
+diff --git a/runtime/base-component/framework/test/ScreenQvt.spec.js b/runtime/base-component/framework/test/ScreenQvt.spec.js
+index c51d1db7..2716721b 100644
+--- a/runtime/base-component/framework/test/ScreenQvt.spec.js
++++ b/runtime/base-component/framework/test/ScreenQvt.spec.js
+@@ -75,6 +75,41 @@ function dialog(html, id) {
+     return html.match(new RegExp('<m-container-dialog id="' + id + '"[^>]*>([\\s\\S]*?)</m-container-dialog>'))?.[1];
+ }
+ 
++feature('server-static remote choices preserve the current description before searching', { expect() { (function () {
++    const T = readModule('../TemplateSupport.js');
++    const module = readModule('ScreenQvtStatic.js')(T, readModule('ScreenSupport.js')(T));
++    const optionsFor = (value, fixed, multiple) => {
++        let html = '';
++        const form = { name: 'form-single', attrs: { name: 'QuickTask' }, children: [] };
++        const field = { name: 'field', attrs: { name: 'assignToPartyId', from: 'myPartyId' }, parent: form, children: [] };
++        const sub = { name: 'default-field', attrs: { title: 'Assignee' }, parent: field, children: [] };
++        const widget = { name: 'drop-down', attrs: { 'current-description': '${myName}', 'allow-multiple': String(!!multiple) },
++            parent: sub, children: [] };
++        if (fixed) widget.children.push({ name: 'option', attrs: { key: 'EX_JOHN_DOE', text: 'Existing authorized name' }, children: [], parent: widget });
++        widget.children.push({ name: 'dynamic-options', attrs: { transition: 'searchPeople', 'server-search': 'true', 'min-length': '1' }, children: [], parent: widget });
++        sub.children.push(widget);
++        field.children.push(sub);
++        form.children.push(field);
++        const context = { sri: { write: text => { html += text; }, staticCheck() {},
++            staticUrl: () => ({ path: '/qapps/Commons/QuickCreate/searchPeople', parameters: [] }) } };
++        runInContext(module.runtime, context);
++        context.$mqQvtS.widgetFns['drop-down'](widget);
++        const encoded = html.match(/:options="([^"]*)"/)[1];
++        const expression = encoded.replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
++        return runInContext('(' + expression + ')', {
++            $scope: {}, myPartyId: value, myName: 'John Doe',
++            $mq: { cur: (current, many, fallback) => current || fallback, str: current => current == null ? '' : String(current) },
++            ec: { l10n: { localize: text => text }, resource: {
++                expandNoL10n: (pattern, expressions) => pattern.replace(/\$\{([^}]+)\}/g, (_, key) => expressions[key]())
++            } }
++        });
++    };
++    assert.deepEqual(optionsFor('EX_JOHN_DOE', false, false), [{ value: 'EX_JOHN_DOE', label: 'John Doe' }]);
++    assert.deepEqual(optionsFor('EX_JOHN_DOE', true, false), [{ value: 'EX_JOHN_DOE', label: 'Existing authorized name' }]);
++    assert.deepEqual(optionsFor('', false, false), []);
++    assert.deepEqual(optionsFor('EX_JOHN_DOE', false, true), []);
++})(); } });
++
+ feature('sortable headers separate title and sort links with whitespace like Java', { expect() { (function () {
+     const html = renderList({ headerColumns: [
+         { name: 'projectId', title: () => 'Project <ID>', orderBy: 'true' },
+diff --git a/runtime/base-component/webroot/screen/webroot/js/WebrootVue.qvt.js b/runtime/base-component/webroot/screen/webroot/js/WebrootVue.qvt.js
+index 1d38502c..e2e26d8f 100644
+--- a/runtime/base-component/webroot/screen/webroot/js/WebrootVue.qvt.js
++++ b/runtime/base-component/webroot/screen/webroot/js/WebrootVue.qvt.js
+@@ -2152,24 +2152,29 @@
+                 });
+             },
+             handleResponse(resp) {
+-                let notified = false;
++                let rest = null;
+                 // the step form of a wizard: the wizard goes where the answer says (docs/ui/Qvt-Client.md, Wizard and stack panels)
+                 const wizard = this.mWizard && this.mWizard.isStepForm(this) ? this.mWizard : null;
+                 if (resp && moqui.isPlainObject(resp)) {
+-                    const rest = moqui.placeFieldErrors(this, resp);
+-                    notified = moqui.notifyMessages(rest.messageInfos, rest.errors, rest.validationErrors);
+-                    if (wizard) notified = true;
+-                    else if (resp.screenUrl && resp.screenUrl.length > 0) this.$root.setUrl(resp.screenUrl);
+-                    else if (resp.redirectUrl && resp.redirectUrl.length > 0) root.location.href = resp.redirectUrl;
++                    rest = moqui.placeFieldErrors(this, resp);
++                    if (!wizard && resp.screenUrl && resp.screenUrl.length > 0) this.$root.setUrl(resp.screenUrl);
++                    else if (!wizard && resp.redirectUrl && resp.redirectUrl.length > 0) root.location.href = resp.redirectUrl;
+                 // an empty answer is a transition's type="none" response; other text that is not JSON is worth a warning
+                 } else if (resp) console.warn("m-form non-JSON response");
++                let hidden;
+                 if (this.submitHideId && this.submitHideId.length > 0) this.$root.hideContainer(this.submitHideId);
+-                else if (this.mSubmitHide && !moqui.responseHasErrors(resp)) this.mSubmitHide.hide();
++                else if (this.mSubmitHide && !moqui.responseHasErrors(resp)) hidden = this.mSubmitHide.hide();
+                 if (this.submitReloadId && this.submitReloadId.length > 0) this.$root.reloadContainer(this.submitReloadId);
+-                if (this.submitMessage && this.submitMessage.length) {
+-                    notify(Object.assign({}, moqui.notifyOpts, { message: this.submitMessage }));
+-                    addNotify(this.submitMessage, "success");
+-                } else if (!notified) notify(Object.assign({}, moqui.notifyOpts, { message: "Submit successful" }));
++                const showMessages = () => {
++                    const notified = rest && moqui.notifyMessages(rest.messageInfos, rest.errors, rest.validationErrors);
++                    if (this.submitMessage && this.submitMessage.length) {
++                        notify(Object.assign({}, moqui.notifyOpts, { message: this.submitMessage }));
++                        addNotify(this.submitMessage, "success");
++                    } else if (!notified && !wizard) notify(Object.assign({}, moqui.notifyOpts, { message: "Submit successful" }));
++                };
++                // A closing modal still owns its focus and hit targets. Offer actionable success messages once it is gone.
++                if (hidden && typeof hidden.then === "function") hidden.then(showMessages);
++                else showMessages();
+                 if (wizard) wizard.stepAnswered(this, resp);
+                 if (!moqui.responseHasErrors(resp)) this.$emit("submitted", resp);
+                 moqui.formAnswered(this, { ok: !moqui.responseHasErrors(resp), json: moqui.isPlainObject(resp) ? resp : null, status: 200 });
+@@ -9004,14 +9009,20 @@
+     // takes when it has no submit-hide-id of its own); it is also the container m-quick-create while open.
+     component("m-shell-quick-create", {
+         name: "mShellQuickCreate",
++        data() { return { isShown: false, hideResolvers: [] }; },
+         provide() { return { mSubmitHide: this }; },
+         template:
+-            '<m-dialog :model-value="$root.quickCreateShow" @update:model-value="$root.quickCreateShow = $event" id="m-quick-create" :title="$root.quickCreateTitle" width="560" @on-show="onShow">' +
++            '<m-dialog :model-value="$root.quickCreateShow" @update:model-value="$root.quickCreateShow = $event" id="m-quick-create" :title="$root.quickCreateTitle" width="560" @on-show="onShow" @on-hide="onHide">' +
+                 '<m-dynamic-container v-if="$root.quickCreateShow && $root.quickCreateUrl" id="m-quick-create-body" :url="$root.quickCreateUrl"></m-dynamic-container>' +
+             '</m-dialog>',
+         methods: {
+-            onShow() { this.$root.addContainer("m-quick-create", this); },
+-            hide() { this.$root.quickCreateShow = false; },
++            onShow() { this.isShown = true; this.$root.addContainer("m-quick-create", this); },
++            onHide() { this.isShown = false; this.hideResolvers.splice(0).forEach((resolve) => resolve()); },
++            hide() {
++                const waiting = this.$root.quickCreateShow || this.isShown;
++                this.$root.quickCreateShow = false;
++                return waiting ? new Promise((resolve) => { this.hideResolvers.push(resolve); }) : Promise.resolve();
++            },
+             reload() { const url = this.$root.quickCreateUrl; this.$root.quickCreateUrl = ""; this.$nextTick(() => { this.$root.quickCreateUrl = url; }); },
+             load(url) { this.$root.quickCreateUrl = url; }
+         }
+diff --git a/runtime/base-component/webroot/screen/webroot/js/WebrootVue.qvt.render.js b/runtime/base-component/webroot/screen/webroot/js/WebrootVue.qvt.render.js
+index 4ac5ce6c..27f88b72 100644
+--- a/runtime/base-component/webroot/screen/webroot/js/WebrootVue.qvt.render.js
++++ b/runtime/base-component/webroot/screen/webroot/js/WebrootVue.qvt.render.js
+@@ -8894,7 +8894,7 @@
+               }, 8, ["model-value", "onUpdate:modelValue", "onShow", "onHide"]))
+             }
+         } },
+-        "m-shell-quick-create": { hash: "9b22e439", make: function (Vue) {
++        "m-shell-quick-create": { hash: "dca2cdd9", make: function (Vue) {
+             const { resolveComponent: _resolveComponent, openBlock: _openBlock, createBlock: _createBlock, createCommentVNode: _createCommentVNode, withCtx: _withCtx } = Vue
+ 
+             return function render(_ctx, _cache) {
+@@ -8907,7 +8907,8 @@
+                 id: "m-quick-create",
+                 title: _ctx.$root.quickCreateTitle,
+                 width: "560",
+-                onOnShow: _ctx.onShow
++                onOnShow: _ctx.onShow,
++                onOnHide: _ctx.onHide
+               }, {
+                 default: _withCtx(() => [
+                   (_ctx.$root.quickCreateShow && _ctx.$root.quickCreateUrl)
+@@ -8919,7 +8920,7 @@
+                     : _createCommentVNode("", true)
+                 ]),
+                 _: 1
+-              }, 8, ["model-value", "onUpdate:modelValue", "title", "onOnShow"]))
++              }, 8, ["model-value", "onUpdate:modelValue", "title", "onOnShow", "onOnHide"]))
+             }
+         } },
+         "m-shell-tray": { hash: "613fab4f", make: function (Vue) {
+diff --git a/runtime/base-component/webroot/test/client/WebrootVue.qvt.spec.js b/runtime/base-component/webroot/test/client/WebrootVue.qvt.spec.js
+index 445dbba8..f6f7cd66 100644
+--- a/runtime/base-component/webroot/test/client/WebrootVue.qvt.spec.js
++++ b/runtime/base-component/webroot/test/client/WebrootVue.qvt.spec.js
+@@ -55,6 +55,62 @@ feature("Material confirmations cancel cleanly and approve the original validate
+     },
+ })
+ 
++feature("quick-create success links wait for modal hide and refusals keep the draft open", {
++    expect() {
++        const page = browser.newPage()
++        page.setContent(`<!doctype html><html><head><link rel="stylesheet" href="/libs/quasar/quasar.prod.css"></head><body><div id="app">
++            <m-form ref="noteForm" action="/quick-note" :fields-initial="{noteText:''}" @submitted="submitted++" v-slot="form">
++                <m-text-line id="note-body" name="noteText" label="Note" v-model="form.fields.noteText"></m-text-line>
++                <q-btn id="save-note" type="submit" label="Save"></q-btn>
++            </m-form></div><script src="/libs/vue/vue.global.prod.js"></script><script src="/libs/quasar/quasar.umd.prod.js"></script>
++            <script src="/js/MoquiLib.js"></script><script src="/js/WebrootVue.qvt.js"></script><script>
++            window.saves=[];window.routes=[];window.answered=0;
++            const realFetch=window.fetch;window.fetch=async(url,init)=>{
++                if(String(url)==='/quick-note'){saves.push(Object.fromEntries(init.body.entries()));return new Response(JSON.stringify({
++                    messageInfos:[{message:'Note saved',type:'success',link:'/qapps/Commons/Notes?wikiPageId=review-note'}]
++                }),{status:200});}return realFetch(url,init);
++            };
++            const closeMethods=moqui.qvt.components['m-shell-quick-create'].methods;
++            const app=Vue.createApp({data(){return {appRootPath:'',moquiSessionToken:'fixture-token',loading:0,quickCreateShow:true,submitted:0};},
++                provide(){return {mSubmitHide:{hide:()=>closeMethods.hide.call(window.closeFrame)}};},
++                methods:{getCsrfToken(){},addNotify(){},setUrl(url){routes.push(url);}}});
++            app.use(Quasar,{plugins:moqui.qvt.quasarPlugins(Quasar)});app.config.globalProperties.moqui=moqui;
++            ['m-form','m-text-line'].forEach(name=>app.component(name,moqui.qvt.components[name]));
++            window.vm=moqui.webrootVue=app.mount('#app');
++            window.closeFrame={$root:vm,isShown:true,hideResolvers:[]};
++            window.finishHide=()=>closeMethods.onHide.call(closeFrame);
++            moqui.onFormAnswer(()=>answered++);
++            </script></body></html>`)
++        page.waitFor(() => window.vm && document.querySelector('#save-note'))
++        page.locator('#note-body').fill('Submitted note')
++        page.locator('#save-note').click()
++        page.waitFor(() => saves.length === 1 && vm.submitted === 1 && !vm.quickCreateShow)
++        assert.equal(page.locator('.q-notification').count(), 0, 'Open is not offered while the modal still owns focus and hit targets')
++        assert.deepEqual(page.evaluate(() => saves), [{noteText:'Submitted note',moquiSessionToken:'fixture-token'}])
++        assert.equal(page.evaluate(() => answered), 1)
++        page.locator('#note-body').fill('Further draft edits')
++        page.evaluate(() => {finishHide();return true})
++        page.waitFor(() => document.querySelector('.q-notification button'))
++        assert.equal(page.evaluate(() => vm.$refs.noteForm.fields.noteText), 'Further draft edits')
++        page.locator('.q-notification button').click()
++        page.waitFor(() => routes.length === 1)
++        assert.deepEqual(page.evaluate(() => routes), ['/qapps/Commons/Notes?wikiPageId=review-note'])
++        page.evaluate(() => {finishHide();return true})
++        assert.equal(page.evaluate(() => vm.submitted), 1)
++        assert.equal(page.evaluate(() => saves.length), 1)
++        page.evaluate(() => {
++            vm.quickCreateShow=true;closeFrame.isShown=true;vm.$refs.noteForm.answerTold=false;
++            vm.$refs.noteForm.handleResponse({errors:['Save refused']});return true;
++        })
++        page.waitFor(() => Array.from(document.querySelectorAll('.q-notification')).some(node => node.textContent.includes('Save refused')))
++        assert.equal(page.evaluate(() => vm.quickCreateShow), true)
++        assert.equal(page.evaluate(() => closeFrame.hideResolvers.length), 0)
++        assert.equal(page.evaluate(() => vm.$refs.noteForm.fields.noteText), 'Further draft edits')
++        assert.equal(page.evaluate(() => vm.submitted), 1)
++        assert.equal(page.evaluate(() => saves.length), 1)
++    },
++})
++
+ feature("find controls name their field and keyboard actions retain the other filters", {
+     expect() {
+         const page = browser.newPage()
+diff --git a/crates/moqui-host/src/tui_tests.rs b/crates/moqui-host/src/tui_tests.rs
+new file mode 100644
+index 00000000..7c7141ff
+--- /dev/null
++++ b/crates/moqui-host/src/tui_tests.rs
+@@ -0,0 +1,91 @@
++/*
++ * This software is in the public domain under CC0 1.0 Universal plus a
++ * Grant of Patent License.
++ *
++ * To the extent possible under law, the author(s) have dedicated all
++ * copyright and related and neighboring rights to this software to the
++ * public domain worldwide. This software is distributed without any
++ * warranty.
++ *
++ * You should have received a copy of the CC0 Public Domain Dedication
++ * along with this software (see the LICENSE.md file). If not, see
++ * <http://creativecommons.org/publicdomain/zero/1.0/>.
++ */
++
++use super::*;
++
++#[test]
++fn context_free_quick_create_leaves_out_record_required_actions() {
++    let data = serde_json::json!({"apps": [{"title": "Commons", "path": "/qapps/Commons", "providers": {
++        "quickCreate": [
++            {"label": "Task", "url": "/qapps/Commons/QuickCreate?kind=task", "requiresRecord": false},
++            {"label": "Activity", "url": "/qapps/Commons/QuickCreate?kind=activity", "requiresRecord": true},
++            {"label": "Note", "url": "/qapps/Commons/QuickCreate?kind=note"}
++        ]
++    }}]});
++    let mut shell = ShellInfo::default();
++    shell_values(&data, &mut shell);
++    let choices: Vec<(&str, &str)> = shell
++        .quick_create
++        .iter()
++        .map(|action| (action.label.as_str(), action.url.as_str()))
++        .collect();
++    assert_eq!(
++        choices,
++        [
++            ("Task", "/qapps/Commons/QuickCreate?kind=task"),
++            ("Note", "/qapps/Commons/QuickCreate?kind=note")
++        ]
++    );
++}
++
++#[test]
++fn a_redirect_location_keeps_what_follows_its_host() {
++    assert_eq!(
++        local_path("https://erp.example.com/qapps/Order?id=1"),
++        "/qapps/Order?id=1"
++    );
++    assert_eq!(local_path("https://erp.example.com"), "/");
++    assert_eq!(local_path("/qapps/Order"), "/qapps/Order");
++}
++
++#[test]
++fn a_relative_url_drops_the_last_segment_before_dot_dot() {
++    assert_eq!(resolve_url("/apps/gallery/List", "../Detail"), "/apps/Detail");
++    assert_eq!(
++        resolve_url("/apps/gallery/Wizard/Options", "../Contact?contactId=1"),
++        "/apps/gallery/Contact?contactId=1"
++    );
++    assert_eq!(
++        resolve_url("/apps/gallery/List", "/apps/gallery/Detail?enumId=A"),
++        "/apps/gallery/Detail?enumId=A"
++    );
++    assert_eq!(
++        resolve_url("/apps/gallery/List?pageIndex=1", "detail"),
++        "/apps/gallery/detail"
++    );
++    assert_eq!(resolve_url("/apps/gallery/List", "./Detail"), "/apps/gallery/Detail");
++}
++
++#[test]
++fn a_failed_transition_is_never_a_navigation_and_keeps_its_errors() {
++    let output = |status: u16, body: &str| RenderOutput {
++        status,
++        headers: Vec::new(),
++        body: body.as_bytes().to_vec(),
++    };
++    let failed = outcome_from(&output(
++        500,
++        r#"{"errorCode":500,"errors":"Party is locked","screenUrl":"/x"}"#,
++    ))
++    .unwrap();
++    assert!(failed.screen_url.is_empty());
++    assert_eq!(failed.messages.errors, ["Party is locked"]);
++    assert!(matches!(outcome_from(&output(401, "{}")), Err(LinkError::Auth(_))));
++    let saved = outcome_from(&output(200, r#"{"messages":"Saved","screenUrl":"/y"}"#)).unwrap();
++    assert_eq!(saved.messages.info, ["Saved"]);
++    assert_eq!(saved.screen_url, "/y");
++    let repost = screen_repost("/apps/x?a=%C3%A9&b=100%", &BTreeMap::new());
++    assert_eq!(repost.parameters.get("a").map(String::as_str), Some("é"));
++    assert_eq!(repost.parameters.get("b").map(String::as_str), Some("100%"));
++}

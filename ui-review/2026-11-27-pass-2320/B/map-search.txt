@@ -1,0 +1,15 @@
+2026-11-27 06:51:17.790  WARN   [main] host::test_cmd::fixture  Loading the test database (all data types) in /tmp/mt-18881-2ec461b0
+2026-11-27 06:51:18.811  WARN   [main] core::service::mail_capture  email-client@capture-sends is true: sends are kept in memory and not delivered
+2026-11-27 06:51:22.547  WARN   [main] host::test_cmd::fixture  Loaded in 4.8s
+2026-11-27 06:51:22.827  WARN   [main] core::service::mail_capture  email-client@capture-sends is true: sends are kept in memory and not delivered
+MapsWalkFixtures > the Maps walks' users, adapter, record layer and saved view are there  PASSED (0.00s)
+MapsTerminalWalk > Browse in the terminal: the map component, its places, the cut said and the attribution  PASSED (0.45s)
+MapsTerminalWalk > LocalMap in the terminal: the record's place and Choose location, saved through the adapter from typed numbers  PASSED (0.07s)
+2026-11-27 06:51:23.992  WARN   [main] core::screen::screen_test  Exception in render of apps/maps/Configuration: Error: User MAPS_WALK_USER is not authorized for AT_XML_SCREEN [component://tools/screen/Maps/Configuration.xml] action view: Maps configuration needs the user's own MAPS_ADMIN grant
+                                                                |     at <anonymous> (eval_script:5:42)
+                                                                |     at <eval> (eval_script:12:3)
+                                                                |     at generated line 5: const refusal = new Error('User ' + (ec.user.userId || '[No User]') + ' is not authorized for AT_XML_SCREEN'
+                                                                |     after // worded and marked as the framework's own refusal of an artifact (403 in a request)
+MapsTerminalWalk > Saved views, Preferences and Configuration in the terminal  PASSED (0.37s)
+
+4 features: 4 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 6.68s

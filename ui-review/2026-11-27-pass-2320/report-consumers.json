@@ -1,0 +1,217 @@
+{
+  "rda.equal": {
+    "delivery": "Application \nDashboards \nReport delivery\nAudience board\n\nRun 2026-11-27 06:48 · CSV\n\ndescription Open my report\ndownload Export status\nReceived reports\nYour delivery\n\nSent on 2026-11-27 06:48\n\nOpen my report renders it again for you with what you may read now; what was sent is not kept here.\n\nBuilt on MR Moqui 0.1.0\n\nSite Map",
+    "links": [
+      [
+        "description Open my report",
+        "/apps/dashboards/ReportDelivery/ownReportFile?occurrenceId=100000&deliveryId=100000"
+      ]
+    ],
+    "download": [
+      [
+        "Records.csv",
+        "data:text/csv;base64,ImNvdW50IiwicmVnaW9uIg0KIjIiLCJub3J0aCINCiIxIiwiZWFzdCINCiIxIiwic291dGgiDQoNCg=="
+      ]
+    ]
+  },
+  "rda.french": {
+    "delivery": "Application \nDashboards \nReport delivery\nAudience board\n\nRun 2026-11-27 06:48 · CSV\n\ndescription Open my report\ndownload Export status\nReceived reports\nYour delivery\n\nSent on 2026-11-27 06:48\n\nOpen my report renders it again for you with what you may read now; what was sent is not kept here.\n\nBuilt on MR Moqui 0.1.0\n\nSite Map",
+    "links": [
+      [
+        "description Open my report",
+        "/apps/dashboards/ReportDelivery/ownReportFile?occurrenceId=100000&deliveryId=100001"
+      ]
+    ],
+    "download": [
+      [
+        "Records.csv",
+        "data:text/csv;base64,ImNvdW50IiwicmVnaW9uIg0KIjIiLCJub3J0aCINCiIxIiwiZWFzdCINCiIxIiwic291dGgiDQoNCg=="
+      ]
+    ]
+  },
+  "rda.other": {
+    "delivery": "Application \nDashboards \nReport delivery\nDelivery not available\n\nThis delivery does not exist or is not yours to see.\n\nBack to scheduled reports\n\nBuilt on MR Moqui 0.1.0\n\nSite Map",
+    "links": []
+  },
+  "pause": "e both empty to send it to you alone.\n\n\nPeople\nGroupsReport audience spec RDA_GROUPReport audience spec RDA_SENDERSReport audience spec RDA_TEAMReport drill spec RDR_AReport drill spec RDR_READER\nSave recipients\n\n\nSent to each of these separately, one message each.\n2 of 2 may receive it; at most 50 recipients.\nRecipientKind\n\nrda.equalPerson\nrda.frenchPerson\n\nPersonHowResult\n\nrda.equalNamedMay receive it\nrda.frenchNamedMay receive it\n\n\n\n\nYour previewDownload as CSV\nThis is the report as you read it now. Every recipient is checked to read the same before each delivery.\nRecordscountregion2north1east1south\nRunsRunHowStateRecipients\n\n2026-11-27 06:48Sent nowComplete2 sent\n\n\n\n\n                \n                        Built on MR Moqui 0.1.0\n                        Site Map\n                \n\n\n\n\n\n",
+  "paused": true,
+  "alertForm": [
+    [
+      "/apps/dashboards/AlertRule/storeAlert",
+      [
+        [
+          "moquiFormName",
+          "AlertBasis",
+          null
+        ],
+        [
+          "title",
+          "",
+          null
+        ],
+        [
+          "ruleId",
+          "",
+          null
+        ],
+        [
+          "queryIndex",
+          "",
+          null
+        ],
+        [
+          "queryJson",
+          "{\n  \"datasetId\": \"otel_metrics\",\n  \"from\": \"now-5m\",\n  \"thru\": \"now\",\n  \"metricGranularity\": \"auto\",\n  \"aggregations\": []\n}",
+          null
+        ],
+        [
+          "valueField",
+          "",
+          null
+        ],
+        [
+          "reduce",
+          "last",
+          [
+            [
+              "last",
+              "Latest value"
+            ],
+            [
+              "max",
+              "Highest"
+            ],
+            [
+              "min",
+              "Lowest"
+            ],
+            [
+              "mean",
+              "Average"
+            ],
+            [
+              "sum",
+              "Total"
+            ],
+            [
+              "count",
+              "Count"
+            ]
+          ]
+        ],
+        [
+          "intervalSeconds",
+          "60",
+          null
+        ],
+        [
+          "conditionType",
+          "above",
+          [
+            [
+              "above",
+              "Above"
+            ],
+            [
+              "below",
+              "Below"
+            ],
+            [
+              "within",
+              "Inside a range"
+            ],
+            [
+              "outside",
+              "Outside a range"
+            ]
+          ]
+        ],
+        [
+          "threshold",
+          "0",
+          null
+        ],
+        [
+          "minimum",
+          "0",
+          null
+        ],
+        [
+          "maximum",
+          "0",
+          null
+        ],
+        [
+          "recoveryThreshold",
+          "",
+          null
+        ],
+        [
+          "pendingSeconds",
+          "0",
+          null
+        ],
+        [
+          "keepFiringSeconds",
+          "0",
+          null
+        ],
+        [
+          "paused",
+          "N",
+          [
+            [
+              "N",
+              "Active"
+            ],
+            [
+              "Y",
+              "Paused"
+            ]
+          ]
+        ],
+        [
+          "labelFields",
+          "",
+          null
+        ],
+        [
+          "note",
+          "",
+          null
+        ],
+        [
+          "labelsJson",
+          "{}",
+          null
+        ],
+        [
+          "save",
+          "save",
+          null
+        ],
+        [
+          "definitionId",
+          "",
+          null
+        ],
+        [
+          "dashboardId",
+          "",
+          null
+        ],
+        [
+          "panelId",
+          "",
+          null
+        ],
+        [
+          "expectedVersion",
+          "",
+          null
+        ]
+      ]
+    ]
+  ],
+  "alertEntry": "Application \nDashboards \nAlert rule\nNew alert rule\n\nA new rule\n\nNew\nAll alerts\nReading and condition\n\nSave the rule before saying whom it tells. No data and Error never count as healthy.\n\nName\nRule ID\nQuery\n\nThe query below uses the same authorized report query pipeline as dashboard panels.\n\nMeasure\nOf each series\nLatest value\nHighest\nLowest\nAverage\nTotal\nCount\nChange\n95th percentile\nEvaluated every (seconds)\nFires when it is\nAbove\nBelow\nInside a range\nOutside a range\nThreshold\nRange from\nRange to\nRecovers at\nPending seconds\nKeep firing seconds\nEvaluation\nActive\nPaused\nSeries label fields\nVersion note\nRouting labels (JSON)\nCreate alert\n\nBuilt on MR Moqui 0.1.0\n\nSite Map"
+}

@@ -1,0 +1,70 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - generic: Chat
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "1"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+    - button "Messages":
+    - button "Missed calls":
+    - button "Review Other staff":
+      - generic "Review Other staff":
+        - generic: RS
+        - generic "online"
+- main:
+  - button "My status":
+    - generic "Review Other staff":
+      - generic: RS
+      - generic "online"
+    - generic: Chat
+    - generic: Online
+    - generic: expand_more
+  - button "New message or room":
+  - generic: Find a room or person
+  - textbox "Find a room or person"
+  - button "All":
+    - generic: All
+  - button "Unread":
+    - generic: Unread
+  - button "Mentions":
+    - generic: Mentions
+  - button "Direct":
+    - generic: Direct
+  - button "Rooms":
+    - generic: Rooms
+  - button "Records":
+    - generic: Records
+  - separator
+  - list
+  - generic: forum
+  - generic: Start a conversation
+  - generic: Message a colleague, or make a room for a team or a topic.
+  - button "New direct message":
+    - generic: New direct message
+  - button "Browse rooms":
+    - generic: Browse rooms
+  - separator
+  - separator
+  - generic: lock
+  - generic: This conversation is not available
+  - generic: It does not exist, or you are not in it.
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- alert:
+  - generic: Chat room 100051 not found
+  - button "X":
+    - generic: X

@@ -1,0 +1,64 @@
+{
+  "link": "/apps/BasicComms/Calls/Voicemail?voicemailId=100000",
+  "before": [
+    {
+      "url": "http://127.0.0.1:19931/apps/BasicComms/Calls/Voicemail/audio?voicemailId=100000&inline=true",
+      "time": 0,
+      "paused": true,
+      "ready": 4,
+      "duration": 5.6465
+    }
+  ],
+  "play1": [
+    {
+      "url": "http://127.0.0.1:19931/apps/BasicComms/Calls/Voicemail/audio?voicemailId=100000&inline=true",
+      "time": 0.174375,
+      "paused": false,
+      "ready": 4,
+      "duration": 5.6465
+    }
+  ],
+  "play2": [
+    {
+      "url": "http://127.0.0.1:19931/apps/BasicComms/Calls/Voicemail/audio?voicemailId=100000&inline=true",
+      "time": 0.781755,
+      "paused": false,
+      "ready": 4,
+      "duration": 5.6465
+    }
+  ],
+  "permitted": [
+    200,
+    "audio/ogg",
+    17540,
+    [
+      79,
+      103,
+      103,
+      83
+    ]
+  ],
+  "after": [
+    "Heard\n\t\n+15557770901\n\t\n\t\nNov 26, 8:27 PM\n\t\n2 min 0 s\n\t\n\t\nplay_arrow Play markunread Mark unheard delete Delete",
+    "Heard\n\t\n+15557770901\n\t\n\t\nNov 26, 8:26 PM\n\t\n6 s\n\t\n\t\nplay_arrow Play markunread Mark unheard delete Delete"
+  ],
+  "row": [
+    [
+      "100000",
+      "100003",
+      "NEXT_BOX",
+      "+15557770901",
+      null
+    ]
+  ],
+  "denied": [
+    200,
+    "application/json",
+    3,
+    [
+      123,
+      32,
+      125
+    ]
+  ]
+}

@@ -1,0 +1,10 @@
+2026-11-10 03:51:03.951  WARN   [main] host::test_client  Price list cancellation/stale/fresh recovery 100102 scoped only to UI_PRICE_RECOVERY_LIST_mwa5k8om
+PriceListRecoveryAfter > current draft publication cancels safely, refuses a stale scope, and publishes the freshly reviewed rules  PASSED (14.98s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 15.26s
+FAILED: regression specs over 15 seconds (move each to acceptance/ or delete it):
+  products-catalog-resume/test/client/PriceListRecoveryAfter.spec.js (15.22s)
+Feature time by component (serial):
+  products-catalog-resume: 15.0s (no test/budget)
+Output: /tmp/products-catalog-resume/list-recovery-after
+1 test failure(s)

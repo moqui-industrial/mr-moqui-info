@@ -1,0 +1,34 @@
+{
+  "created": {
+    "id": "100000"
+  },
+  "client": {
+    "found": true
+  },
+  "allowed": {
+    "status": 200,
+    "text": "Local review fixture response.",
+    "usage": {
+      "completion_tokens": 4,
+      "prompt_tokens": 4,
+      "total_tokens": 8
+    }
+  },
+  "usage": [
+    "Client c-review-granted",
+    "c-review-granted",
+    "Tokens a Day",
+    "c-pass-model",
+    "4",
+    "4"
+  ],
+  "disabled": {
+    "status": 403,
+    "error": "client_not_allowed"
+  },
+  "revoked": {},
+  "afterRevoke": {
+    "status": 401,
+    "error": "invalid_api_key"
+  }
+}

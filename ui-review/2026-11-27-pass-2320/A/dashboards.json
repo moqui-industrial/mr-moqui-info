@@ -1,0 +1,163 @@
+{
+  "playlistAndBookmark": {
+    "ReviewAFirst": {
+      "errors": null,
+      "messages": null,
+      "http": null,
+      "screen": "/apps/dashboards/Definition?definitionId=ReviewAFirst&definitionType=dashboard"
+    },
+    "ReviewASecond": {
+      "errors": null,
+      "messages": null,
+      "http": null,
+      "screen": "/apps/dashboards/Definition?definitionId=ReviewASecond&definitionType=dashboard"
+    },
+    "share": [
+      {
+        "errors": null,
+        "messages": "Shared",
+        "http": null,
+        "screen": "/apps/dashboards/Dashboard?definitionId=ReviewAFirst"
+      },
+      {
+        "errors": null,
+        "messages": "Shared",
+        "http": null,
+        "screen": "/apps/dashboards/Dashboard?definitionId=ReviewASecond"
+      }
+    ],
+    "created": {
+      "errors": null,
+      "messages": null,
+      "http": null,
+      "screen": "/apps/dashboards/Playlist?definitionId=ReviewAList"
+    },
+    "listShare": {
+      "errors": "Share only with a group you belong to",
+      "messages": null,
+      "http": 500
+    },
+    "before": {
+      "visible": [
+        "View not permitted for path [\"apps\", \"dashboards\", \"Playlist\"]"
+      ],
+      "buttons": [],
+      "frames": [
+        {
+          "keys": [
+            "errorCode",
+            "errors"
+          ],
+          "summary": "{\"errorCode\":403,\"errors\":\"User RDA_EQUAL is not authorized for AT_XML_SCREEN_TRANS [component://tools/screen/Dashboards/Playlist.xml/data] action view\"}"
+        },
+        {
+          "keys": [
+            "errorCode",
+            "errors"
+          ],
+          "summary": "{\"errorCode\":403,\"errors\":\"User RDA_EQUAL is not authorized for AT_XML_SCREEN_TRANS [component://tools/screen/Dashboards/Playlist.xml/data] action view\"}"
+        }
+      ]
+    },
+    "bookmarkBefore": [],
+    "revoked": {
+      "errors": null,
+      "messages": "Made private",
+      "http": null,
+      "screen": "/apps/dashboards/Dashboard?definitionId=ReviewASecond"
+    },
+    "after": {
+      "visible": [
+        "View not permitted for path [\"apps\", \"dashboards\", \"Playlist\"]"
+      ],
+      "buttons": [],
+      "frames": [
+        {
+          "keys": [
+            "errorCode",
+            "errors"
+          ],
+          "summary": "{\"errorCode\":403,\"errors\":\"User RDA_EQUAL is not authorized for AT_XML_SCREEN_TRANS [component://tools/screen/Dashboards/Playlist.xml/data] action view\"}"
+        },
+        {
+          "keys": [
+            "errorCode",
+            "errors"
+          ],
+          "summary": "{\"errorCode\":403,\"errors\":\"User RDA_EQUAL is not authorized for AT_XML_SCREEN_TRANS [component://tools/screen/Dashboards/Playlist.xml/data] action view\"}"
+        }
+      ]
+    },
+    "bookmarkAfter": [],
+    "owner": [
+      "Review A second"
+    ],
+    "remove": [
+      {
+        "errors": null,
+        "messages": null,
+        "http": null,
+        "screen": "/apps/dashboards/Home"
+      },
+      {
+        "errors": null,
+        "messages": null,
+        "http": null,
+        "screen": "/apps/dashboards/Home"
+      },
+      {
+        "errors": null,
+        "messages": null,
+        "http": null,
+        "screen": "/apps/dashboards/Home"
+      }
+    ]
+  },
+  "savedSearch": {
+    "created": {
+      "errors": null,
+      "messages": null,
+      "http": null,
+      "screen": "/apps/dashboards/Explore?datasetId=otel_logs&from=now-1h&queryString=service.name%3A%22reviewA%22&savedSearchId=ReviewASearch&thru=now"
+    },
+    "owner": [
+      "search",
+      "Search",
+      "Saved search",
+      "Review A search",
+      "Open saved search",
+      "service.name:\"reviewA\"",
+      "Pinned filters and query history are stored in this browser for this user and dataset. Search applies the filters.",
+      "Search",
+      "Save search / add to dashboard"
+    ],
+    "reader": [
+      "search",
+      "Search"
+    ],
+    "badField": [
+      "Query and filters",
+      "Query",
+      "Choose a query",
+      "review_missing_field_x:\"match\"",
+      "Clear query history",
+      "Pinned filters and query history are stored in this browser for this user and dataset. Search applies the filters."
+    ],
+    "recovered": [
+      "otel_logs",
+      "Query and filters",
+      "Query",
+      "Choose a query",
+      "Clear query history",
+      "Pinned filters and query history are stored in this browser for this user and dataset. Search applies the filters.",
+      "Documents over time: The first or last time bucket covers only part of its interval",
+      "Documents over time"
+    ],
+    "cleanup": {
+      "errors": null,
+      "messages": null,
+      "http": null,
+      "screen": "/apps/dashboards/Home"
+    }
+  }
+}

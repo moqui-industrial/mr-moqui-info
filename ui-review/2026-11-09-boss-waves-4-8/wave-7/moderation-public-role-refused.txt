@@ -1,0 +1,22 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Notify History":
+    - button "Wave7 Public Moderator":
+      - generic "Wave7 Public Moderator":
+        - generic: WM
+        - generic "online"
+- main
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- alert:
+  - generic: View not permitted for path ["apps", "Comms", "Moderation", "Queue"]
+  - button "X":
+    - generic: X

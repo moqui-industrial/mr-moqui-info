@@ -1,0 +1,24 @@
+2026-11-10 03:55:53.666  WARN   [main] host::test_client  Price explanation package keys activeOrgId,appRoot,customerPartyId,defaultOrganizationPartyId,direction,filterOrgIds,footer_scripts,footer_stylesheets,html_scripts,html_stylesheets,mqDisable_252a1ee180c88962,mqDisable_26f558878bb9d76c,mqDisable_5de3643af6f40978,mqExtra_PriceContext,organizationPartyId,priceListId,priceResult,priceUomId,pricingAccess,pricingOptions,printBase,productId,quantity,quantityUomId,sharedLinks,sharedMountContext,supplierNeeded,userOrgIds,userOrgList,vendorPartyId
+2026-11-10 03:55:54.227  WARN   [main] host::test_client  Actual approved margin UI {"marginAmount":"7.25","marginPercent":"53.7037","price":"13.5","priceUomId":"USD","standardCostAmount":"6.25"}
+ApprovedMarginReview > approved standard margin uses current price arithmetic while sales-only response omits all cost fields  FAILED (7.47s)  products-catalog-resume/test/client/ApprovedMarginReview.spec.js:42
+
+Failures:
+
+FAILED ApprovedMarginReview > approved standard margin uses current price arithmetic while sales-only response omits all cost fields
+    [assertion in expect at products-catalog-resume/test/client/ApprovedMarginReview.spec.js:42]
+    Assertion failed: assert.equal
+    
+    actual:   false
+    expected: true
+      attachment: /tmp/products-catalog-resume/margin-review/failed-approved-standard-margin-uses-current-price-arithmetic-while-sales-only-response-1.png
+      attachment: /tmp/products-catalog-resume/margin-review/failed-approved-standard-margin-uses-current-price-arithmetic-while-sales-only-response-1.txt
+      attachment: /tmp/products-catalog-resume/margin-review/failed-approved-standard-margin-uses-current-price-arithmetic-while-sales-only-response-2.png
+      attachment: /tmp/products-catalog-resume/margin-review/failed-approved-standard-margin-uses-current-price-arithmetic-while-sales-only-response-2.txt
+      attachment: /tmp/products-catalog-resume/margin-review/failed-approved-standard-margin-uses-current-price-arithmetic-while-sales-only-response-3.png
+      attachment: /tmp/products-catalog-resume/margin-review/failed-approved-standard-margin-uses-current-price-arithmetic-while-sales-only-response-3.txt
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 7.69s
+Feature time by component (serial):
+  products-catalog-resume: 7.5s (no test/budget)
+Output: /tmp/products-catalog-resume/margin-review
+1 test failure(s)

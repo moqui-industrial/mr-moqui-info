@@ -1,0 +1,35 @@
+{
+  "checkedUTC": "2026-11-27T07:17:45.605366+00:00",
+  "checkout": "23204bf61",
+  "runtimes": {
+    "server": {
+      "databaseRemoved": true,
+      "path": "/tmp/mt-12095-2257ea78",
+      "served": "http://127.0.0.1:20150"
+    },
+    "chain-server": {
+      "databaseRemoved": true,
+      "path": "/tmp/mt-17928-7fde60",
+      "served": "http://127.0.0.1:20159"
+    },
+    "plus": {
+      "databaseRemoved": true,
+      "path": "/tmp/mt-20218-19ce27c8",
+      "served": "http://127.0.0.1:20158"
+    },
+    "voice": {
+      "databaseRemoved": true,
+      "path": "/tmp/mt-23487-2c793930",
+      "served": "http://127.0.0.1:20164"
+    }
+  },
+  "privateProfilesAndKeysRemoved": 29,
+  "cleanup": [
+    "Owner unblocked the inbound sender; shared-mail delegate was removed again after the reader checks.",
+    "Temporary tool policy and model feature bindings removed. Instance Constitution returned to original SHA256. Trigger paused. MCP server and remote A2A disabled, review skill retired.",
+    "Gateway disabled and AI app password revoked. SIP caller-ID grant revoked, user outbound setting disabled, device deleted, queue agent logged out and removed, trunk disabled. Bridge mapping ended and bridge disabled.",
+    "All four test servers returned process exit 0. Local SIP, POP/SMTP, MCP, A2A, mock model and bridge peers stopped. Private Chrome/TUI profiles and generated test CA/private keys removed."
+  ],
+  "portRange": "20150\u201320179",
+  "listeningTcpOrBoundUdp": []
+}

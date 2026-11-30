@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.Billing" tests="6" failures="1" errors="0" skipped="5" time="5.979">
+  <properties><property name="file" value="mr-boss/test/Projects/Billing.spec.js"/></properties>
+  <testcase name="the demo: SUPP is unbilled for Brightwater, on Home and SUPP&apos;s header too; its draft invoice bills Joe&apos;s approved week, 40 h at 140 in a line, with the 10 entries behind it; Home&apos;s blocks" classname="mr-boss.Billing" time="5.749"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-boss/test/Projects/Billing.spec.js:102]
+Condition not satisfied:
+
+queueReset?.list == &quot;all&quot; &amp;&amp; !queueReset.rootWorkEffortId &amp;&amp; !queueReset.clientPartyId
+|                |        |  ||          |                |
+&quot;all&quot;            true     |  ||          &quot;SUPP&quot;           false
+                          |  |{&quot;clientPartyId&quot;:&quot;BOSS_DEMO_BRIGHTWATER&quot;,&quot;list&quot;:&quot;all&quot;,&quot;rootWorkEffortId&quot;:&quot;SUPP&quot;}
+                          |  false
+                          false
+</failure></testcase>
+  <testcase name="the invoice dialog refuses nothing selected, and a project with no client; joe.developer may not invoice or see what is unbilled" classname="mr-boss.Billing" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+  <testcase name="a draft&apos;s header edited: Net 15 moves the due date; a line removed frees its time; the invoice cancelled frees the rest" classname="mr-boss.Billing" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+  <testcase name="a rate edited (amount and thru) and ended; ended rates are listed on asking" classname="mr-boss.Billing" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+  <testcase name="the billing settings saved and shown again" classname="mr-boss.Billing" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+  <testcase name="a narrow project billing editor sends only a linked visible invoice without general invoice read authority" classname="mr-boss.Billing" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+</testsuite>

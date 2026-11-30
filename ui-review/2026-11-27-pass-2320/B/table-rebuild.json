@@ -1,0 +1,88 @@
+{
+  "before": [
+    [
+      "E1",
+      "K1",
+      "Seed entry",
+      null
+    ]
+  ],
+  "convert": {
+    "status": 500,
+    "json": {
+      "errors": "no SQL type for text-short on postgres"
+    }
+  },
+  "converted": [
+    [
+      "text"
+    ]
+  ],
+  "copy": {
+    "plan": [
+      "UPDATE \"walk_entry\" SET \"extra_note\" = \"urb_old_note\"",
+      "ALTER TABLE \"walk_entry\" DROP COLUMN \"urb_old_note\""
+    ],
+    "ran": [
+      "UPDATE \"walk_entry\" SET \"extra_note\" = \"urb_old_note\"",
+      "ALTER TABLE \"walk_entry\" DROP COLUMN \"urb_old_note\""
+    ]
+  },
+  "afterCopy": [
+    [
+      "E1",
+      "Seed entry",
+      "copied review note"
+    ]
+  ],
+  "recreate": {
+    "plan": [
+      "DROP TABLE \"walk_entry\"",
+      "CREATE TABLE \"walk_entry\" (\"entry_id\" VARCHAR(40) NOT NULL, \"kind_id\" VARCHAR(40), \"label\" VARCHAR(63), \"extra_note\" VARCHAR(63), \"last_updated_stamp\" TIMESTAMP, CONSTRAINT \"pk_walk_entry\" PRIMARY KEY (\"entry_id\"))"
+    ],
+    "ran": [
+      "DROP TABLE \"walk_entry\"",
+      "CREATE TABLE \"walk_entry\" (\"entry_id\" VARCHAR(40) NOT NULL, \"kind_id\" VARCHAR(40), \"label\" VARCHAR(63), \"extra_note\" VARCHAR(63), \"last_updated_stamp\" TIMESTAMP, CONSTRAINT \"pk_walk_entry\" PRIMARY KEY (\"entry_id\"))"
+    ]
+  },
+  "newRows": [
+    [
+      0
+    ]
+  ],
+  "restored": [
+    [
+      "E1",
+      "K1",
+      "Seed entry",
+      null
+    ]
+  ],
+  "table": {
+    "columns": [
+      {
+        "name": "entry_id",
+        "sqlType": "character varying"
+      },
+      {
+        "name": "kind_id",
+        "sqlType": "character varying"
+      },
+      {
+        "name": "label",
+        "sqlType": "character varying"
+      },
+      {
+        "name": "extra_note",
+        "sqlType": "character varying"
+      },
+      {
+        "name": "last_updated_stamp",
+        "sqlType": "timestamp without time zone"
+      }
+    ],
+    "exists": true,
+    "extraColumns": [],
+    "missingColumns": []
+  }
+}

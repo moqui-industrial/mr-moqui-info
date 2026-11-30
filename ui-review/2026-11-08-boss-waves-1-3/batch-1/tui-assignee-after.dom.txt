@@ -1,0 +1,213 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - generic: Terminal UI
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "5"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - textbox "Terminal input" [active]
+  - generic: Commons ▸ Home
+  - generic: Today 5 Notif 2 Approvals 2 Email 1 Overdue 3 Updates 1 joe.developer Sun 16:29
+  - generic: ─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  - generic: ▾ Commons
+  - generic: │
+  - generic: Good afternoon, Joe
+  - generic: ▶ Home
+  - generic: │
+  - generic: Sunday, Nov 8
+  - generic: Contacts
+  - generic: │
+  - generic: ┌─
+  - generic: Get started
+  - generic: ────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  - generic: Calendar
+  - generic: │
+  - generic: ┃
+  - generic: Dismiss all
+  - generic: │
+  - generic: Tasks
+  - generic: │
+  - generic: ┃
+  - generic: Add a mail account
+  - generic: │
+  - generic: Requests
+  - generic: │
+  - generic: ┃
+  - generic: Read and send your email here
+  - generic: │
+  - generic: Files
+  - generic: │
+  - generic: ┃
+  - generic: Done
+  - generic: "[ Dismiss ]"
+  - generic: │
+  - generic: Knowledge
+  - generic: │
+  - generic: ┃
+  - generic: Import contacts
+  - generic: │
+  - generic: Notes
+  - generic: │
+  - generic: ┃
+  - generic: From a vCard or CSV file, Google or Outlook
+  - generic: │
+  - generic: Notifications
+  - generic: │
+  - generic: ┃
+  - generic: Done
+  - generic: "[ Dismiss ]"
+  - generic: │
+  - generic: Settings
+  - generic: │
+  - generic: ┃
+  - generic: Connect a calendar
+  - generic: │
+  - generic: ▾ Home
+  - generic: │
+  - generic: ┃
+  - generic: Subscribe to a calendar you already use
+  - generic: │
+  - generic: │
+  - generic: ┃
+  - generic: Don
+  - generic: ┌─
+  - generic: Task
+  - generic: ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  - generic: │
+  - generic: │
+  - generic: ┃
+  - generic: Ins
+  - generic: │
+  - generic: "* Task ."
+  - generic: ":"
+  - generic: "["
+  - generic: _______________________________________]
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: ┃
+  - generic: Ope
+  - generic: │
+  - generic: Due . . .
+  - generic: ":"
+  - generic: "[2026-11-08________]"
+  - generic: Assignee
+  - generic: ":"
+  - generic: "[Joe Developer ▾]"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: ┃
+  - generic: Don
+  - generic: │
+  - generic: Priority
+  - generic: ":"
+  - generic: ( ) High
+  - generic: (•) Normal
+  - generic: ( ) Low
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: └────│
+  - generic: Notes . .
+  - generic: ":"
+  - generic: │
+  - generic: │─────┘
+  - generic: │
+  - generic: ┌─
+  - generic: To
+  - generic: │
+  - generic: │
+  - generic: │─────┐
+  - generic: │
+  - generic: │
+  - generic: Exp
+  - generic: │
+  - generic: < Create >
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Ove
+  - generic: │
+  - generic: More options
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Tas
+  - generic: └───────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Frozen banana menu page
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Overdue since Fri
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Task
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Drag to re-parent
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Overdue since Fri
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Task
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Compare the calendar options for the team
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Due 6:00 PM
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Task
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Review shared task — assign, comment and complete
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Due 6:21 PM
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Request BOSS_UI_REQUEST · Review shared request — respond and collaborate
+  - generic: │
+  - generic: ─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  - generic: Task
+  - generic: "F1=Help Alt+Enter=Save F3=Back F5=Refresh F9=Menu Esc=Cancel #=Number links Ctrl+Q=Quit Ctrl+K=Go to F6=Create Alt+P=Mouse"
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

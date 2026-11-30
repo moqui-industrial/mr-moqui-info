@@ -1,0 +1,261 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Projects":
+      - text: Projects
+      - generic: arrow_drop_down
+    - button "Requests":
+      - text: Requests
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Request
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "2"
+    - button "Chat":
+    - button "Notifications":
+      - status: "1"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Bob Developer":
+      - generic "Bob Developer":
+        - generic: BD
+        - generic "online"
+- main:
+  - link "Requests":
+    - /url: /qapps/Projects/Requests/List
+    - generic: arrow_back
+    - text: Requests
+  - generic: BOSS_UI_REQUEST
+  - heading "Review shared request — respond and collaborate" [level=5]
+  - generic: category
+  - generic: Support
+  - generic: check
+  - generic: Draft
+  - generic: chevron_right
+  - generic: check
+  - generic: Submitted
+  - generic: chevron_right
+  - generic: check
+  - generic: Reviewed
+  - generic: chevron_right
+  - generic: In Progress
+  - generic: chevron_right
+  - generic: Completed
+  - button "Complete":
+    - generic: Complete
+  - button "Stop Progress (to Submitted)":
+    - generic: Stop Progress (to Submitted)
+  - button "Cancel":
+    - generic: Cancel
+  - generic: Customer
+  - generic: —
+  - generic: Project
+  - generic: None yet
+  - generic: Priority
+  - generic: Normal (5)
+  - generic: Due
+  - generic: —
+  - generic: Assignee
+  - generic "Bob Developer":
+    - generic: BD
+    - generic "online"
+  - text: Bob Developer
+  - generic: Filed by
+  - generic: Joe Developer
+  - generic: Date
+  - generic: Nov 8, 2026 5:41 PM
+  - generic: Channel
+  - generic: App
+  - generic: Work
+  - generic: 1/1 done
+  - button "Comment":
+    - generic: Comment
+  - button "Edit":
+    - generic: Edit
+  - button "Make work item":
+    - generic: Make work item
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Work (1)":
+      - generic: Work (1)
+    - tab "Files":
+      - generic: Files
+  - separator
+  - generic: Request
+  - button "Collapse Request" [expanded]:
+  - separator
+  - paragraph: Disposable review request for two staff users and two addressed demo approvals.
+  - generic: Type
+  - textbox "Type": Support
+  - generic: Status
+  - textbox "Status": In Progress
+  - generic: Priority
+  - textbox "Priority": Normal (5)
+  - generic: Customer
+  - textbox "Customer"
+  - generic: Raised
+  - textbox "Raised": Nov 8, 2026 5:41 PM
+  - generic: Resolution
+  - textbox "Resolution": —
+  - generic: People
+  - button "Collapse People" [expanded]:
+  - separator
+  - link "Joe Developer":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=ORG_ZIZI_JD
+  - generic: Reporter
+  - link "Bob Developer (you)":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=ORG_ZIZI_BD
+  - generic: Assignee
+  - generic: Linked records
+  - button "Collapse Linked records" [expanded]:
+  - separator
+  - paragraph: Not on any record yet
+  - generic: Chatter
+  - generic: Request BOSS_UI_REQUEST
+  - button "Discuss in the record chat room":
+    - generic: Discuss
+  - button "Collapse Chatter" [expanded]:
+  - separator
+  - tablist:
+    - tab "Send message":
+      - generic: send
+      - generic: Send message
+    - tab "Log note" [selected]:
+      - generic: edit_note
+      - generic: Log note
+    - tab "Schedule activity":
+      - generic: event_available
+      - generic: Schedule activity
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Link":
+  - button "Bulleted list":
+  - button "Code":
+  - textbox:
+    - paragraph: "Log an internal note… @ to mention, # for a record"
+  - button "Log":
+    - generic: Log
+  - generic: Only people who can see this record
+  - generic: group
+  - generic: No followers
+  - button "Follow":
+    - generic: Follow
+  - button "Followers":
+  - generic: attach_file
+  - generic: Files 1
+  - button "commons-review-request.txt":
+    - generic: description
+    - generic: commons-review-request.txt
+  - button "Add":
+    - generic: Add
+  - separator
+  - button "All":
+    - generic: All
+  - button "Messages":
+    - generic: Messages
+  - button "Notes":
+    - generic: Notes
+  - button "Activities":
+    - generic: Activities
+  - button "Changes":
+    - generic: Changes
+  - button "Files":
+    - generic: Files
+  - generic: Search the timeline
+  - textbox "Search the timeline"
+  - generic: search
+  - list:
+    - generic: Just now
+    - generic: history
+    - heading "Bob Developer Bob Developer · Change" [level=6]:
+      - generic "Bob Developer":
+        - generic: BD
+      - generic: Bob Developer · Change
+    - generic: Status
+    - generic: Reviewed → In Progress
+    - generic: 1 min ago
+    - generic: history
+    - heading "Bob Developer Bob Developer · Change" [level=6]:
+      - generic "Bob Developer":
+        - generic: BD
+      - generic: Bob Developer · Change
+    - generic: Status
+    - generic: Submitted → Reviewed
+    - generic: 50 min ago
+    - generic: sticky_note_2
+    - heading "Joe Developer Joe Developer · Note Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Note
+      - button "Actions":
+    - generic: Refused
+    - generic: "Refused: Disposable review purchase refuse (Not needed for the disposable UI review.)"
+    - generic: 50 min ago
+    - generic: sticky_note_2
+    - heading "Joe Developer Joe Developer · Note Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Note
+      - button "Actions":
+    - generic: Approved
+    - generic: "Approved: Disposable review purchase approve"
+    - generic: 59 min ago
+    - generic: sticky_note_2
+    - heading "Bob Developer Bob Developer · Note Actions" [level=6]:
+      - generic "Bob Developer":
+        - generic: BD
+      - generic: Bob Developer · Note
+      - button "Actions":
+    - generic: Review note by BOB
+    - generic: Disposable authored note for edit and refusal checks.
+    - generic: 59 min ago
+    - generic: sticky_note_2
+    - heading "Joe Developer Joe Developer · Note Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Note
+      - button "Actions":
+    - generic: Review note by JOE
+    - generic: Disposable authored note for edit and refusal checks.
+    - generic: Today 17:21
+    - generic: attach_file
+    - heading "Joe Developer Joe Developer · File added Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · File added
+      - button "Actions":
+    - link "commons-review-request.txt":
+      - /url: "#"
+    - generic: Commons review local attachment
+    - generic: Today 17:21
+    - generic: history
+    - heading "John Doe John Doe · Change" [level=6]:
+      - generic "John Doe":
+        - generic: JD
+      - generic: John Doe · Change
+    - generic: Status
+    - generic: Set to Submitted
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- alert:
+  - generic: "Started: Review shared request — respond and collaborate"
+  - button "X":
+    - generic: X

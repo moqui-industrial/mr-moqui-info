@@ -1,0 +1,154 @@
+CatalogCloneRecovery > clone cancellation and unused-draft deletion preserve the original product  FAILED (16.83s)  products-catalog-resume/test/client/CatalogCloneRecovery.spec.js:31
+
+Failures:
+
+FAILED CatalogCloneRecovery > clone cancellation and unused-draft deletion preserve the original product
+    [error in expect at products-catalog-resume/test/client/CatalogCloneRecovery.spec.js:31]
+    Error: click page.getByText("Delete unused draft", { exact: true }): no element matches within 8s at http://127.0.0.1:57820/qapps/Products/Products/Product360?appRoot=Products&productId=UI_REVIEW_CLONE_1794279017484
+    page text: menu
+    Products
+    arrow_drop_down
+    Products
+    arrow_drop_down
+    /
+    Product
+    /
+    Summary
+    search
+    Search
+    ⌘K
+    add
+    today
+    chat
+    notifications
+    mail
+    forum
+    phone_missed
+    CE
+    UI_REVIEW_CLONE_1794279017484
+    Review disposable clone UI_REVIEW_CLONE_1794279017484
+    
+    Asset (Good) · Ziziwork Services
+    
+    Draft
+    chevron_right
+    Active
+    chevron_right
+    Discontinued
+    chevron_right
+    Obsolete
+    check_circle
+    Activate
+    more_horiz
+    More
+    arrow_drop_down
+    Categories
+    0
+    category
+    Identifiers
+    0
+    barcode
+    Documents
+    0
+    description
+    Summary
+    Variants & features
+    Categories
+    Identifiers
+    Dimensions & units
+    Packaging
+    Documents
+    Stock
+    BOM
+    Associations
+    Parties
+    Connections
+    History
+    chevron_right
+    Product
+    expand_less
+    Name
+    Alias
+    Description
+    Notes
+    Product type
+    Asset (Good)
+    cancel
+    arrow_drop_down
+    Asset type
+    arrow_drop_down
+    Product class
+    arrow_drop_down
+    Asset class
+    arrow_drop_down
+    Stock / amount unit
+    Each/Piece
+    cancel
+    arrow_drop_down
+    Fixed amount
+    Amount required
+    arrow_drop_down
+    Inventory required
+    arrow_drop_down
+    Sales allowed
+    arrow_drop_down
+    Purchases allowed
+    arrow_drop_down
+    event
+    Sales introduction
+    access_time
+    event
+    Sales discontinuation
+    access_time
+    event
+    Support discontinuation
+    access_time
+    Discontinue when unavailable
+    arrow_drop_down
+    Shipping charged
+    arrow_drop_down
+    Taxable
+    arrow_drop_down
+    Returnable
+    arrow_drop_down
+    Save
+    Chatter
+    Product UI_REVIEW_CLONE_1794279017484
+    forum
+    Discuss
+    expand_less
+    send
+    Send message
+    edit_note
+    Log note
+    event_available
+    Schedule activity
+    To (people here)
+    arrow_drop_down
+    Subject
+    Message
+    format_bold
+    format_italic
+    link
+    format_list_bulleted
+    c
+      at call (native)
+      at host (moqui-test-client.js:7:65)
+      at _host (moqui-test-client.js:246:29)
+      at click (moqui-test-client.js:267:33)
+      at <anonymous> (products-catalog-resume/test/client/CatalogCloneRecovery.spec.js:31:115)
+      at <anonymous> (moqui-test-prelude.js:364:25)
+      at expect$pa (products-catalog-resume/test/client/CatalogCloneRecovery.spec.js:31:13)
+      at run (moqui-test-prelude.js:197:41)
+      at <anonymous> (moqui-test-prelude.js:207:12)
+      at <eval> (moqui-test-prelude.js:1:20)
+      attachment: /tmp/products-catalog-resume/clone-evidence/failed-clone-cancellation-and-unused-draft-deletion-preserve-the-original-product-1-5.png
+      attachment: /tmp/products-catalog-resume/clone-evidence/failed-clone-cancellation-and-unused-draft-deletion-preserve-the-original-product-1-5.txt
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 16.99s
+FAILED: regression specs over 15 seconds (move each to acceptance/ or delete it):
+  products-catalog-resume/test/client/CatalogCloneRecovery.spec.js (16.99s)
+Feature time by component (serial):
+  products-catalog-resume: 16.8s (no test/budget)
+Output: /tmp/products-catalog-resume/clone-evidence
+2 test failure(s)

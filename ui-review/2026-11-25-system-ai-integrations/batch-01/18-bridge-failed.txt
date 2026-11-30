@@ -1,0 +1,59 @@
+http://coordinator.localhost:18765/qapps/system/ChatBridges
+Chat bridges
+
+A bridge carries a room's messages to another network: SMS, WhatsApp, XMPP, Matrix and others. When one is not connected its rooms keep their messages, which go out once it is back.
+
+expand_less
+Bridge
+	
+Network
+	
+Status
+	
+Last error
+	
+Rooms
+	
+Deliveries
+	
+
+
+November offline bridge
+	
+Matrix · no adapter in this build
+	
+Not connected · Nov 25, 5:47 AM
+	
+Synthetic offline adapter (Nov 25, 5:47 AM)
+	
+1
+	
+1 failed
+	
+Disable
+ 
+Deliveries that did not go
+expand_less
+Message
+	
+Bridge
+	
+State
+	
+Reason
+	
+Last attempt
+	
+
+
+November bridge fixture #1
+	
+November offline bridge
+	
+Failed
+	
+Synthetic offline adapter
+	
+Nov 25, 5:47 AM · 1 attempt
+	
+Send again

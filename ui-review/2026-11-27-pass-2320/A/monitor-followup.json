@@ -1,0 +1,271 @@
+{
+  "overrideObserved": {
+    "clock": "2026-11-27T06:49:36.281Z",
+    "keys": [
+      "http",
+      "text"
+    ],
+    "screen": [
+      "Requests per minute",
+      "421",
+      "Requests per minute",
+      "421"
+    ]
+  },
+  "symptomReturn": {
+    "detail": [
+      "review-a recurring",
+      "Occurrences: 2"
+    ],
+    "jump": "/qapps/system/Monitor/Logs?queryString=exception.type%3A%22ReviewExample%22&from=2026-11-27T06%3A39%3A35.239Z&thru=2026-11-27T06%3A41%3A35.249Z",
+    "log": [
+      "review-a control",
+      "review-a recurring",
+      "review-a recurring"
+    ],
+    "returned": [
+      "review-a recurring",
+      "Occurrences: 2"
+    ]
+  },
+  "traces": {
+    "failed": {
+      "id": "e5a6fcdfe0e42fe0cdf2579eea2f7f79",
+      "text": [
+        "Trace detail",
+        "Trace e5a6fcdfe0e42fe0cdf2579eea2f7f79",
+        "Logs for this trace",
+        "\"title\": \"check A controlled HTTP peer\",",
+        "\"title\": \"HTTP GET\",",
+        "Flame graph (self time by span path)",
+        "check A controlled HTTP peer\t0.12 ms",
+        "check A controlled HTTP peer;HTTP GET\t31.79 ms"
+      ]
+    },
+    "healthy": {
+      "id": "6a50bf6053442a3f53c85664ac5ba8f0",
+      "text": [
+        "Trace detail",
+        "Trace 6a50bf6053442a3f53c85664ac5ba8f0",
+        "Logs for this trace",
+        "\"title\": \"check A controlled HTTP peer\",",
+        "\"title\": \"HTTP GET\",",
+        "Flame graph (self time by span path)",
+        "check A controlled HTTP peer\t0.10 ms",
+        "check A controlled HTTP peer;HTTP GET\t4.26 ms"
+      ]
+    }
+  },
+  "metricWindows": [
+    {
+      "opts": {
+        "from": "2026-11-27T06:32:29.695Z",
+        "thru": "2026-11-27T06:34:39.695Z",
+        "metricName": "reviewA-1795761634695.gauge",
+        "metricStat": "last",
+        "queryString": "name:\"reviewA-1795761634695.gauge\"",
+        "datasetId": "otel_metrics"
+      },
+      "chart": [
+        [
+          {
+            "label": "value",
+            "data": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              17,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ],
+        [
+          {
+            "label": "count",
+            "data": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      ],
+      "frame": [],
+      "buttons": [
+        [
+          "CSV",
+          "",
+          "Export reviewA-1795761634695.gauge · last as CSV",
+          null
+        ],
+        [
+          "CSV",
+          "",
+          "Export Documents over time as CSV",
+          null
+        ],
+        [
+          "download\nExport\narrow_drop_down",
+          "",
+          "Expand \"Export\"",
+          null
+        ]
+      ],
+      "known": [
+        [
+          "reviewA-1795761634695.gauge",
+          17
+        ]
+      ]
+    },
+    {
+      "opts": {
+        "from": "2026-11-27T06:39:29.695Z",
+        "thru": "2026-11-27T06:41:39.695Z",
+        "metricName": "reviewA-1795761634695.gauge",
+        "metricStat": "last",
+        "queryString": "name:\"reviewA-1795761634695.gauge\"",
+        "datasetId": "otel_metrics"
+      },
+      "chart": [
+        [
+          {
+            "label": "value",
+            "data": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              43,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        ],
+        [
+          {
+            "label": "count",
+            "data": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      ],
+      "frame": [],
+      "buttons": [
+        [
+          "CSV",
+          "",
+          "Export reviewA-1795761634695.gauge · last as CSV",
+          null
+        ],
+        [
+          "CSV",
+          "",
+          "Export Documents over time as CSV",
+          null
+        ],
+        [
+          "download\nExport\narrow_drop_down",
+          "",
+          "Expand \"Export\"",
+          null
+        ]
+      ],
+      "known": [
+        [
+          "reviewA-1795761634695.gauge",
+          43
+        ]
+      ]
+    }
+  ]
+}

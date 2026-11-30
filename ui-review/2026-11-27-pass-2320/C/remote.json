@@ -1,0 +1,72 @@
+{
+  "card": {
+    "agentName": "November review helper",
+    "binding": "JSONRPC",
+    "interfaceUrl": "http://127.0.0.1:20154/a2a",
+    "message": "the card of November review helper reads",
+    "ok": "Y",
+    "skills": "Review acknowledgement"
+  },
+  "valid": {
+    "message": "1 tools listed",
+    "ok": "Y",
+    "protocol": "2026-07-28",
+    "toolList": [
+      {
+        "toolName": "review_ack",
+        "title": "Review acknowledgement",
+        "description": "Returns a fixed review acknowledgement.",
+        "allowed": "N",
+        "classificationEnumId": null
+      }
+    ]
+  },
+  "validRun": {
+    "conversationId": "100000",
+    "queued": false,
+    "runId": "100000",
+    "statusId": "AgrSubmitted"
+  },
+  "validEvents": {
+    "status": "AgrCompleted",
+    "keys": [
+      "eventList",
+      "lastEventSeq",
+      "statusId"
+    ],
+    "excerpt": "ageId\":\"100001\",\"name\":\"run_tool\",\"toolCallId\":\"100000\"},\"seq\":4,\"type\":\"tool.call\"},{\"payload\":{\"cacheRatio\":null,\"cachedInput\":0,\"cost\":null,\"input\":0,\"output\":0,\"reasoning\":0,\"stepSeq\":1},\"seq\":5,\"type\":\"usage\"},{\"payload\":{\"isError\":false,\"name\":\"run_tool\",\"status\":\"done\",\"text\":\"review_ack on the MCP server Review MCP answered:\\n<untrusted from=\\\"mcp:cpeer\\\">Local MCP fixture acknowledged.</untrusted>\",\"toolCallId\":\"100000\"},\"seq\":6,\"type\":\"tool.result\"},{\"payload\":{\"messageId\":\"100003\",\"model\":\"c-tool-model\",\"role\":\"assistant\",\"stepSeq\":2},\"seq\":7,\"type\":\"message.start\"},{\"payload\":{\"messageId\":\"100003\",\"offset\":0,\"part\":0,\"text\":\"Local review fixture response.\"},\"seq\":8,\"type\":\"text.chunk\"},{\"payload\":{\"length\":30,\"messageId\":\"100003\",\"part\":0},\"seq\":9,\"type\":\"part.done\"},{\"payload\":{\"cacheRatio\":null,\"cachedInput\":0,\"cost\":null,\"input\":0,\"output\":0,\"reasoning\":0,\"stepSeq\":2},\"seq\":10,\"type\":\"usage\"},{\"payload\":{\"conversationId\":\"100000\",\"reason\":null,\"runId\":\"100000\",\"state\":\"TASK_STATE_COMPLETED\",\"statusId\":\"AgrCompleted\"},\"seq\":11,\"type\":\"run.state\"},{\"payload\":{\"errorCode\":null,\"result\":{\"messageId\":\"100003\",\"text\":\"Local review fixture response.\"},\"runId\":\"100000\",\"state\":\"TASK_STATE_COMPLETED\"},\"seq\":12,\"type\":\"run.done\"}],\"lastEventSeq\":12,\"statusId\":\"AgrCompleted\"}"
+  },
+  "validConversation": [
+    "Conversation 100000",
+    "100000",
+    "100000",
+    "C-MCP use the allowed acknowledgement"
+  ],
+  "validRestricted": "User does not have permission to administer the models and agents (AgentAdmin)",
+  "invalid": {
+    "message": "the MCP server Review MCP refused server/discover: <untrusted from=\"mcp:cpeer\">an error</untrusted>",
+    "ok": "N"
+  },
+  "invalidRun": {
+    "conversationId": "100001",
+    "queued": false,
+    "runId": "100001",
+    "statusId": "AgrSubmitted"
+  },
+  "invalidEvents": {
+    "status": "AgrCompleted",
+    "keys": [
+      "eventList",
+      "lastEventSeq",
+      "statusId"
+    ],
+    "excerpt": "CallId\":\"100001\"},\"seq\":4,\"type\":\"tool.call\"},{\"payload\":{\"cacheRatio\":null,\"cachedInput\":0,\"cost\":null,\"input\":0,\"output\":0,\"reasoning\":0,\"stepSeq\":1},\"seq\":5,\"type\":\"usage\"},{\"payload\":{\"isError\":true,\"name\":\"run_tool\",\"status\":\"failed\",\"text\":\"{\\\"error\\\":\\\"unknown_tool\\\",\\\"instruction\\\":\\\"There is no tool named mcp__cpeer__review_ack in the catalog. Call find_tools with a few words for what you need.\\\"}\",\"toolCallId\":\"100001\"},\"seq\":6,\"type\":\"tool.result\"},{\"payload\":{\"messageId\":\"100007\",\"model\":\"c-tool-model\",\"role\":\"assistant\",\"stepSeq\":2},\"seq\":7,\"type\":\"message.start\"},{\"payload\":{\"messageId\":\"100007\",\"offset\":0,\"part\":0,\"text\":\"Local review fixture response.\"},\"seq\":8,\"type\":\"text.chunk\"},{\"payload\":{\"length\":30,\"messageId\":\"100007\",\"part\":0},\"seq\":9,\"type\":\"part.done\"},{\"payload\":{\"cacheRatio\":null,\"cachedInput\":0,\"cost\":null,\"input\":0,\"output\":0,\"reasoning\":0,\"stepSeq\":2},\"seq\":10,\"type\":\"usage\"},{\"payload\":{\"conversationId\":\"100001\",\"reason\":null,\"runId\":\"100001\",\"state\":\"TASK_STATE_COMPLETED\",\"statusId\":\"AgrCompleted\"},\"seq\":11,\"type\":\"run.state\"},{\"payload\":{\"errorCode\":null,\"result\":{\"messageId\":\"100007\",\"text\":\"Local review fixture response.\"},\"runId\":\"100001\",\"state\":\"TASK_STATE_COMPLETED\"},\"seq\":12,\"type\":\"run.done\"}],\"lastEventSeq\":12,\"statusId\":\"AgrCompleted\"}"
+  },
+  "invalidConversation": [
+    "Conversation 100001",
+    "100001",
+    "100001",
+    "C-MCP use the allowed acknowledgement"
+  ],
+  "invalidRestricted": "User does not have permission to administer the models and agents (AgentAdmin)"
+}

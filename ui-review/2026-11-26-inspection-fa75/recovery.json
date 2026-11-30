@@ -1,0 +1,37 @@
+{
+  "corrected": {
+    "key": "transfer-9af5f2204653cad5b70ac0d83ad3d9a0",
+    "applied": 1,
+    "failed": 0
+  },
+  "importRead": [
+    "1 rows · 1 applied · 0 need attention",
+    "original: Inspection fa75 token ${name}; locale: eo; localized: Saluton ${name}",
+    "Original: Inspection fa75 token ${name}; Locale: eo; Translation: Saluton ${name}",
+    "Translation saved · eo: Inspection fa75 token ${name}"
+  ],
+  "original": [
+    [
+      "Inspection fa75",
+      "eo",
+      "Saluton"
+    ]
+  ],
+  "etl100002": [
+    "refresh Refresh download Error file replay Run again from row 0 edit Mapping",
+    "Loaded (committed)",
+    "Rows with errors",
+    "Errors",
+    "The value [bad] is not valid for type Long for field moqui.test.TestEntity.testNumberInteger"
+  ],
+  "etl100003": [
+    "Loaded (committed)",
+    "Rows with errors",
+    "Errors",
+    "No errors."
+  ],
+  "auditRefusal": [
+    "Access Forbidden (403)",
+    "User sec.none.only is not authorized for View on Screen component://tools/screen/System/Audit/AuditChanges.xml"
+  ]
+}

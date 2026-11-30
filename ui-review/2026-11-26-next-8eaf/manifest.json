@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-26 America/Chicago",
+  "checkout": "8eaf230b3ed91f7246daf7a45a59f220fc19b046",
+  "binary": "target/debug/moqui",
+  "binarySha256": "82caf80ae63170fb3568fb8006a982d1228311c08287082e13234fa809bbead6",
+  "features": [
+    "maximal",
+    "devtools"
+  ],
+  "components": [
+    "framework",
+    "tools",
+    "webroot",
+    "basic-comms",
+    "dev-aide",
+    "disposable copy of example"
+  ],
+  "actors": [
+    "john.doe",
+    "calls.client.b",
+    "calls.client.c"
+  ],
+  "modes": "Chrome Standard and Material. Browser media devices were synthetic. No new viewport or terminal samples.",
+  "ports": {
+    "loopbackHttp": 19931,
+    "loopbackSip": 19936,
+    "loopbackPeerSip": 19937,
+    "loopbackPeerRtp": 19938
+  },
+  "fixtureRuns": [
+    {
+      "batch": "run",
+      "temporaryDatabaseRemoved": true,
+      "fixtureResult": "22 features: 22 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 5.48s"
+    },
+    {
+      "batch": "team",
+      "temporaryDatabaseRemoved": true,
+      "fixtureResult": "23 features: 23 passed, 0 failed, 0 ignored, 0 skipped; 3 specs in 5.46s"
+    },
+    {
+      "batch": "media",
+      "temporaryDatabaseRemoved": true,
+      "fixtureResult": "23 features: 23 passed, 0 failed, 0 ignored, 0 skipped; 3 specs in 5.50s"
+    },
+    {
+      "batch": "phone",
+      "temporaryDatabaseRemoved": true,
+      "fixtureResult": "24 features: 24 passed, 0 failed, 0 ignored, 0 skipped; 4 specs in 5.55s"
+    },
+    {
+      "batch": "book",
+      "temporaryDatabaseRemoved": true,
+      "fixtureResult": "23 features: 23 passed, 0 failed, 0 ignored, 0 skipped; 3 specs in 5.48s"
+    },
+    {
+      "batch": "wrap",
+      "temporaryDatabaseRemoved": true,
+      "fixtureResult": "23 features: 23 passed, 0 failed, 0 ignored, 0 skipped; 3 specs in 5.34s"
+    }
+  ],
+  "notes": [
+    "Numeric call IDs in media and phone are local to their separate databases.",
+    "team.json is a preliminary framework-entity probe. scope-and-versions.json records the application-entity check.",
+    "The end-user dashboard stale-save result was captured from the submitted form.",
+    "An initial phone fixture setup failed because the fallback mailbox did not exist. The corrected phone fixture passed before the recorded call walks."
+  ],
+  "cleanup": "Row bindings removed, dated membership expired, Do Not Disturb restored, worker constraint validated. Disposable servers and phone peer stopped. lsof returned no listener for the named ports. All six successful fixture database directories were absent.",
+  "receipts": {
+    "calls.json": "ebb0618d8ece2244936db043ac45b1933fcd6daf63cda5a6c894dbb5309d243c",
+    "check-selection.json": "98201aa7ef65c08be054027ffb482cdb27311f06963e39e216738186f7442ac1",
+    "dated-membership.json": "4844b505f78041e46c7bdd389cc9730773875b652318aff92caa20862807c6eb",
+    "files.json": "ce5e09a5116090b620f0d00b784b4aca7f038acf441c8b649cb30013decf4d2a",
+    "handling.json": "145e8571435c7830ac6d2d4ffdb32233db8afa2a704efb5ef3524f613cc8d76b",
+    "library-preview.json": "24e6e51ac0efc96e456bf959bace57ae88a6e3d7300fdc8839a1af2d61d6bdb0",
+    "load-inputs.json": "b864f5b5b8cb1ec7a54e631cab33f0012233288dd45591412e24227034863a7c",
+    "load.json": "6ab757b2c1b62ac5b464a6e899db3aa62c7bdcb3a4f5688a76b70549290cc42c",
+    "loader-messages.txt": "aa0fbda7e7c60a3148c72fc631ae382426aabfc711671af7b67b0f4ebfcdb37c",
+    "phone-attended.json": "51d5c46a14bab7a8bbf25f9eb683c98f03099564cab5ada9ea1b57add73e53fd",
+    "phone-blind.json": "9406de0e0a0e657e845c9badc9fa15ae3043a3bf05f60a08887dc361cb802b76",
+    "phone-queue.json": "b750f7f56beef52e66bd4042288725c49b8bfb1700787f3666801bb91a5f4ff8",
+    "play-100000.json": "98b2f70df3169bd7f9689c32c146e37ae804bb40b850328234b80e5a12eeaa45",
+    "registered-rule.json": "90e58b46f3501f8c35610f0106e14c43e52c4748cd517023eb39e7b96e66820b",
+    "scope-and-versions.json": "91911182670bed7c51bf4b1db2aa0c26116759de507b9b40a36aef023d9b1e17",
+    "sip.jsonl": "89cd57984f0b8d25b15ffe170bda1caf9bf1eafcf819a6cb1a2ac6c1a8e7577c",
+    "team.json": "4f5cb129444f53840a8028708c3c7531b897583140ed700e4afecec62f7cf848",
+    "voicemail.json": "6638b2bc813951a436fabe6143dfff7c16855ef984b7c5dd6d668b709bf67583",
+    "workbook.json": "f6663ee1f8886682d7bd88bd44e5615eb78c88dedd58fc46df872c63a2985e2a",
+    "worker-and-check.json": "559ecace878e877682cc05a40af95c5e778ca5c055093e643e119add4d6d1634",
+    "worker-recovery.json": "a64b4694a4e409529fab2ce7c77d48f7e0e27c6d816c13f0d9b24bad1077561d"
+  }
+}

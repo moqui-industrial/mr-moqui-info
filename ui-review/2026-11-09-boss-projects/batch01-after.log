@@ -1,0 +1,15 @@
+kill: 20520: No such process
+NewProject > the wizard's steps render: Start with the templates; the later steps ask for Start first without a project  PASSED (0.85s)
+2026-11-09 19:29:37.595  ERROR  [main] core::context::message  The key IRON is taken
+NewProject > Start makes the project in planning, the user its project manager, General, the key from the name; a template brings its tree and settings  PASSED (0.18s)
+NewProject > Team adds a member  PASSED (0.07s)
+NewProject > Modules saves the modules, the flow, a repository in the database and a documentation space  PASSED (0.15s)
+NewProject > Money saves the billing basis and the budgets and adds a rate; Review lists everything and Create opens the project  PASSED (0.13s)
+ProjectsHome > a manager's Home: the counters with the projects at risk, my work items, the recent changes and the projects I manage  PASSED (0.41s)
+ProjectsHome > a team member's Home has the team's counters, the work assigned to him and the projects he is on  PASSED (0.14s)
+ProjectsHome > a user on no project sees the first-run card  PASSED (0.16s)
+
+8 features: 8 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 8.64s
+
+Feature time by component (serial):
+  mr-boss: 2.1s of 264s

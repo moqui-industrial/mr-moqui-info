@@ -1,0 +1,219 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - button "Settings":
+      - text: Settings
+      - generic: arrow_drop_down
+    - generic: /
+    - button "Mail accounts":
+      - text: Mail accounts
+      - generic: arrow_drop_down
+    - generic: /
+    - link "Add an account":
+      - /url: /qapps/Comms/Settings/MailAccounts/Add?emailAccountId=100102
+    - generic: /
+    - generic: Test
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons/Home
+      - generic: hub
+      - generic: Commons
+    - link "Comms":
+      - /url: /qapps/Comms
+      - generic: forum
+      - generic: Comms
+    - link "Home":
+      - /url: /qapps/Comms/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Inbox":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: mail
+      - generic: Inbox
+    - link "Chat":
+      - /url: /qapps/Comms/Chat
+      - generic: chat
+      - generic: Chat
+    - link "Calls":
+      - /url: /qapps/Comms/Calls/History
+      - generic: call
+      - generic: Calls
+    - link "Consent":
+      - /url: /qapps/Comms/Consent/List
+      - generic: verified_user
+      - generic: Consent
+    - link "Moderation":
+      - /url: /qapps/Comms/Moderation/Queue
+      - generic: gavel
+      - generic: Moderation
+    - link "Settings":
+      - /url: /qapps/Comms/Settings
+      - generic: settings
+      - generic: Settings
+    - link "Mail accounts":
+      - /url: /qapps/Comms/Settings/MailAccounts
+      - generic: alternate_email
+      - generic: Mail accounts
+    - link "Add an account":
+      - /url: /qapps/Comms/Settings/MailAccounts/Add?emailAccountId=100102
+      - generic: alternate_email
+      - generic: Add an account
+    - link "Address":
+      - /url: /qapps/Comms/Settings/MailAccounts/Add/Address?accountKindEnumId=EakExternal&delivery=server&displayName=Joe+Developer&emailAccountId=100102&emailAddress=remote.wave5.review%40example.invalid
+      - generic: contact_mail
+      - generic: Address
+    - link "Connect":
+      - /url: /qapps/Comms/Settings/MailAccounts/Add/Connect?accountKindEnumId=EakExternal&delivery=server&displayName=Joe+Developer&emailAccountId=100102&emailAddress=remote.wave5.review%40example.invalid&mailUsername=wave5.fixture&smtpHost=127.0.0.1&smtpPort=18125&smtpSecurity=none&source=saved&storeHost=127.0.0.1&storeKind=imap&storePort=18143&storeSecurity=starttls
+      - generic: link
+      - generic: Connect
+    - link "Test":
+      - /url: /qapps/Comms/Settings/MailAccounts/Add/Test?emailAccountId=100102&accountKindEnumId=EakExternal&delivery=server&displayName=Joe+Developer&emailAddress=remote.wave5.review%40example.invalid&mailUsername=wave5.fixture&smtpHost=127.0.0.1&smtpPort=18125&smtpSecurity=none&source=saved&storeHost=127.0.0.1&storeKind=imap&storePort=18143&storeSecurity=starttls
+      - generic: network_check
+      - generic: Test
+    - link "Options":
+      - /url: /qapps/Comms/Settings/MailAccounts/Add/Options?emailAccountId=100102
+      - generic: tune
+      - generic: Options
+    - link "Finish":
+      - /url: /qapps/Comms/Settings/MailAccounts/Add/Finish?emailAccountId=100102
+      - generic: check_circle
+      - generic: Finish
+    - link "Identities and signatures":
+      - /url: /qapps/Comms/Settings/Identities
+      - generic: person
+      - generic: Identities and signatures
+    - link "Rules":
+      - /url: /qapps/Comms/Settings/Rules
+      - generic: rule
+      - generic: Rules
+    - link "Out of office":
+      - /url: /qapps/Comms/Settings/OutOfOffice?emailAccountId=100102
+      - generic: do_not_disturb_on
+      - generic: Out of office
+    - link "Text blocks":
+      - /url: /qapps/Comms/Settings/TextBlocks
+      - generic: text_snippet
+      - generic: Text blocks
+    - link "Chat":
+      - /url: /qapps/Comms/Settings/Chat
+      - generic: chat
+      - generic: Chat
+    - link "Calls":
+      - /url: /qapps/Comms/Settings/Calls
+      - generic: call
+      - generic: Calls
+    - link "Phone":
+      - /url: /qapps/Comms/Settings/Phone
+      - generic: voicemail
+      - generic: Phone
+    - link "Desk and soft phones":
+      - /url: /qapps/Comms/Settings/PhoneDevices
+      - generic: deskphone
+      - generic: Desk and soft phones
+    - link "Call handling":
+      - /url: /qapps/Comms/Settings/CallHandling
+      - generic: phone_forwarded
+      - generic: Call handling
+    - link "My devices":
+      - /url: /qapps/Comms/Settings/Devices
+      - generic: devices
+      - generic: My devices
+    - link "Chat apps":
+      - /url: /qapps/Comms/Settings/ChatApps
+      - generic: forum
+      - generic: Chat apps
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - heading "Add a mail account" [level=5]
+  - link "Mail accounts":
+    - /url: /qapps/Comms/Settings/MailAccounts/List
+    - button "Mail accounts":
+      - generic: mail
+      - generic: Mail accounts
+  - button "Address":
+    - generic: check
+    - generic: Address
+  - button "Connect":
+    - generic: check
+    - generic: Connect
+  - generic: edit
+  - generic: Test
+  - generic: tune
+  - generic: Options
+  - generic: check_circle
+  - generic: Finish
+  - generic: It works
+  - button "Send a test message":
+    - generic: send
+    - text: Send a test message
+  - link "Test again":
+    - /url: /qapps/Comms/Settings/MailAccounts/Add/Test?emailAccountId=100102
+    - button "Test again":
+      - generic: refresh
+      - text: Test again
+  - button "Collapse It works" [expanded]:
+  - separator
+  - list:
+    - generic: check_circle
+    - generic: Sending mail (SMTP)
+    - generic: Connected to 127.0.0.1:18125 and signed in as wave5.fixture
+    - generic: check_circle
+    - generic: "Receiving mail: signing in"
+    - generic: Signed in to IMAP 127.0.0.1:18143
+    - generic: check_circle
+    - generic: "Receiving mail: the folders"
+    - generic: Found 6 folders
+  - paragraph: Everything works.
+  - generic: Folders
+  - button "Collapse Folders" [expanded]:
+  - separator
+  - paragraph: How the server's folders show here. 6 folders on the server
+  - generic: Inbox
+  - generic: INBOX
+  - generic: Sent
+  - generic: Sent Mail
+  - generic: Drafts
+  - generic: Drafts
+  - generic: Spam
+  - generic: Junk
+  - generic: Trash
+  - generic: Trash
+  - generic: Archive
+  - generic: Archive
+  - button "Back":
+    - generic: Back
+  - button "Next":
+    - generic: Next
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

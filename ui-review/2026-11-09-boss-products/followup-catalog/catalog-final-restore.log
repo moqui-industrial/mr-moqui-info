@@ -1,0 +1,9 @@
+2026-11-10 05:36:11.098  WARN   [main] host::test_client  Cleaned exact pre-normalization pending operation variants-mwa8i5qt-yok3xcv1 to4existing0created0pending; no new products.
+2026-11-10 05:36:11.299  WARN   [main] host::test_client  Existing orderByField=-lastUpdatedStamp returned 9 followup rows in descending stamp order. Earlier actual header/menu observation found no sort control or selected-only export option; these are capability limits, not added features.
+2026-11-10 05:36:11.741  WARN   [main] host::test_client  Cleared only review-created BOSS_PRD_CATALOG_EDIT screen.user.page.size; current unparameterized pageSize25. Initial row presence/value was not captured, so this restores the documented default rather than claiming exact prior-row restoration. Owner column already default restored. Services batchLimit1000 and isolated actor grant verified.
+CatalogFinalRestore > existing modified ordering is descending and review-created catalog page-size preference is cleared to the default  PASSED (1.27s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 1.29s
+Feature time by component (serial):
+  products-followup-catalog: 1.3s (no test/budget)
+Output: /tmp/products-followup-catalog/catalog-final-restore

@@ -1,0 +1,194 @@
+ProductsPriceFixtures > the sample sale is available to scoped transaction statistics  PASSED (0.02s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 1.53s
+2026-11-10 05:10:18.586  WARN   [moqui-http] moqui_llm::run::pool  the agent pool runs 2 of the 8 concurrent runs llm-facade limits max-concurrent-runs asks for: the connection pool has room for no more beside the request and service workers
+Serving http://127.0.0.1:57820 (Ctrl-C to stop)
+2026-11-10 05:11:37.594  ERROR  [moqui-request-4] core::service::call  Service mantle.product.LabelServices.get#ProductLabelResource failed: Error: Render the label PDF first
+                                                                     |     at resource (component://mr-mantle/service/mantle/product/Labels.js:313:54)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:3:107)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:4:42)
+                                                                     |     at <eval> (eval_script:9:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('resource',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.LabelServices.get#ProductLabelResource service=mantle.product.LabelServices.get#ProductLabelResource
+2026-11-10 05:11:37.595  ERROR  [moqui-request-4] core::context::message  Error: Render the label PDF first
+2026-11-10 05:11:37.595  WARN   [moqui-request-4] moqui_entity::transaction::manager  Error: Render the label PDF first
+                                                                                    |     at resource (component://mr-mantle/service/mantle/product/Labels.js:313:54)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:3:107)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:4:42)
+                                                                                    |     at <eval> (eval_script:9:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('resource',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.LabelServices.get#ProductLabelResource callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:11:37.739  ERROR  [moqui-request-4] core::service::call  Service mantle.product.LabelServices.get#ProductLabelResource failed: Error: Open your own label selection
+                                                                     |     at job (component://mr-mantle/service/mantle/product/Labels.js:190:84)
+                                                                     |     at resource (component://mr-mantle/service/mantle/product/Labels.js:312:18)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:3:107)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:4:42)
+                                                                     |     at <eval> (eval_script:9:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('resource',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.LabelServices.get#ProductLabelResource service=mantle.product.LabelServices.get#ProductLabelResource
+2026-11-10 05:11:37.739  ERROR  [moqui-request-4] core::context::message  Error: Open your own label selection
+2026-11-10 05:11:37.739  WARN   [moqui-request-4] moqui_entity::transaction::manager  Error: Open your own label selection
+                                                                                    |     at job (component://mr-mantle/service/mantle/product/Labels.js:190:84)
+                                                                                    |     at resource (component://mr-mantle/service/mantle/product/Labels.js:312:18)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:3:107)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:4:42)
+                                                                                    |     at <eval> (eval_script:9:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('resource',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.LabelServices.get#ProductLabelResource callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:11:37.760  ERROR  [moqui-request-7] core::service::call  Service mantle.product.LabelServices.get#ProductLabelPrint failed: Error: Open your own label selection
+                                                                     |     at job (component://mr-mantle/service/mantle/product/Labels.js:190:84)
+                                                                     |     at printable (component://mr-mantle/service/mantle/product/Labels.js:305:18)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-183-9.generated.js:3:107)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-183-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:4:42)
+                                                                     |     at <eval> (eval_script:9:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('printable',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.LabelServices.get#ProductLabelPrint service=mantle.product.LabelServices.get#ProductLabelPrint
+2026-11-10 05:11:37.761  ERROR  [moqui-request-7] core::context::message  Error: Open your own label selection
+2026-11-10 05:11:37.761  WARN   [moqui-request-7] moqui_entity::transaction::manager  Error: Open your own label selection
+                                                                                    |     at job (component://mr-mantle/service/mantle/product/Labels.js:190:84)
+                                                                                    |     at printable (component://mr-mantle/service/mantle/product/Labels.js:305:18)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-183-9.generated.js:3:107)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-183-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:4:42)
+                                                                                    |     at <eval> (eval_script:9:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('printable',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.LabelServices.get#ProductLabelPrint callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:11:41.003  ERROR  [moqui-request-1] core::context::message  Folder not found
+2026-11-10 05:11:41.003  WARN   [moqui-request-1] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:11:41.004  WARN   [moqui-request-1] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:11:41.004  ERROR  [moqui-request-2] core::context::message  Folder not found
+2026-11-10 05:11:41.005  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:11:41.005  WARN   [moqui-request-2] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:11:42.260  ERROR  [moqui-request-7] core::context::message  Folder not found
+2026-11-10 05:11:42.261  WARN   [moqui-request-7] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:11:42.261  WARN   [moqui-request-7] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:11:42.285  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-10 05:11:42.286  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:11:42.286  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:11:56.004  ERROR  [moqui-request-3] core::service::call  Service ironstone.products.VariantServices.create#VariantProducts failed: Error: Selection exceeds the interactive limit; submit a durable batch
+                                                                     |     at generate (component://mr-boss/service/ironstone/products/Variants.js:138:24)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Variants.js:324:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:146)
+                                                                     |     at <eval> (eval_script:11:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Variants.js').execute('generate',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.VariantServices.create#VariantProducts service=ironstone.products.VariantServices.create#VariantProducts
+2026-11-10 05:11:56.004  ERROR  [moqui-request-3] core::context::message  Error: Selection exceeds the interactive limit; submit a durable batch
+2026-11-10 05:11:56.004  WARN   [moqui-request-3] moqui_entity::transaction::manager  Error: Selection exceeds the interactive limit; submit a durable batch
+                                                                                    |     at generate (component://mr-boss/service/ironstone/products/Variants.js:138:24)
+                                                                                    |     at execute (component://mr-boss/service/ironstone/products/Variants.js:324:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:3:111)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:146)
+                                                                                    |     at <eval> (eval_script:11:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Variants.js').execute('generate',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service ironstone.products.VariantServices.create#VariantProducts callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:11:56.094  ERROR  [moqui-request-6] core::service::call  Service ironstone.products.VariantServices.create#VariantProducts failed: Error: Preview the selection before generating
+                                                                     |     at generate (component://mr-boss/service/ironstone/products/Variants.js:136:44)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Variants.js:324:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:146)
+                                                                     |     at <eval> (eval_script:11:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Variants.js').execute('generate',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.VariantServices.create#VariantProducts service=ironstone.products.VariantServices.create#VariantProducts
+2026-11-10 05:11:56.094  ERROR  [moqui-request-6] core::context::message  Error: Preview the selection before generating
+2026-11-10 05:11:56.095  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error: Preview the selection before generating
+                                                                                    |     at generate (component://mr-boss/service/ironstone/products/Variants.js:136:44)
+                                                                                    |     at execute (component://mr-boss/service/ironstone/products/Variants.js:324:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:3:111)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:146)
+                                                                                    |     at <eval> (eval_script:11:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Variants.js').execute('generate',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service ironstone.products.VariantServices.create#VariantProducts callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:11:56.104  ERROR  [moqui-request-0] core::service::call  Service ironstone.products.VariantServices.get#VariantBatch failed: Error: Variant operation is not available
+                                                                     |     at operation (component://mr-boss/service/ironstone/products/Variants.js:157:66)
+                                                                     |     at getBatch (component://mr-boss/service/ironstone/products/Variants.js:162:25)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Variants.js:324:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-127-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-127-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:140)
+                                                                     |     at <eval> (eval_script:11:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Variants.js').execute('getBatch',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.VariantServices.get#VariantBatch service=ironstone.products.VariantServices.get#VariantBatch
+2026-11-10 05:11:56.104  ERROR  [moqui-request-0] core::context::message  Error: Variant operation is not available
+2026-11-10 05:11:56.105  WARN   [moqui-request-0] moqui_entity::transaction::manager  Error: Variant operation is not available
+                                                                                    |     at operation (component://mr-boss/service/ironstone/products/Variants.js:157:66)
+                                                                                    |     at getBatch (component://mr-boss/service/ironstone/products/Variants.js:162:25)
+                                                                                    |     at execute (component://mr-boss/service/ironstone/products/Variants.js:324:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-127-9.generated.js:3:111)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-127-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:140)
+                                                                                    |     at <eval> (eval_script:11:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Variants.js').execute('getBatch',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service ironstone.products.VariantServices.get#VariantBatch callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:12:17.731  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:12:17.731  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:12:17.733  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100409 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:13:11.161  WARN   [moqui-request-1] core::context::factory  artifact authorization failed stack=AT_XML_SCREEN:component://mr-boss/screen/Products/Products/VariantBuilder.xml:view, AT_XML_SCREEN:component://mr-boss/screen/Products/Products.xml:view, AT_XML_SCREEN:component://mr-boss/screen/Products.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot/apps.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot.xml:view
+2026-11-10 05:13:17.704  ERROR  [moqui-request-6] core::service::call  Service ironstone.products.CatalogServices.find#Products failed: Error: Narrow product export to at most 200 matching products
+                                                                     |     at findProducts (component://mr-boss/service/ironstone/products/Catalog.js:653:28)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:3:110)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:14:137)
+                                                                     |     at <eval> (eval_script:33:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('findProducts', context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.CatalogServices.find#Products service=ironstone.products.CatalogServices.find#Products
+2026-11-10 05:13:17.704  ERROR  [moqui-request-6] core::context::message  Error: Narrow product export to at most 200 matching products
+2026-11-10 05:13:17.783  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:13:17.783  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:13:17.784  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100410 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:14:17.841  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:14:17.841  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:14:17.842  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100413 errors=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:17:18.143  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:17:18.143  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:17:18.144  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100418 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:18:18.309  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:18:18.309  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:18:18.311  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100420 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:19:18.475  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:19:18.475  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:19:18.476  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100423 errors=no service named org.moqui.impl.CallServices.expire#Calls
+Stopped

@@ -1,0 +1,232 @@
+{
+  "rows": [],
+  "text": "menu\nTools\narrow_drop_down\nData\narrow_drop_down\n/\nLoad\nsearch\nadd\nchat\nmail\nphone_missed\nnotifications\nJD\nauto_awesome\nTimeout Seconds\nDummy FKs?\nUse Try Insert?\nHide No Action Files?\nDrop foreign keys first and create them after\nkeyboard_arrow_down\nBy Data Types\nTypes\nComponents\nkeyboard_arrow_down\nResource Location\nkeyboard_arrow_down\nXML Text\nkeyboard_arrow_down\nJSON Text\nkeyboard_arrow_down\nCSV Text\nCheck Data\nImport Data - Create Only\nImport Data - Create or Update\n100\narrow_drop_down\n1-3 / 3\nmore_vert\n\t\nEntity\nPrimary Key\n\t\nNot Found\nPk Complete\n\t\nField\n\t\nCheck/File Value\nDb Value\n\t\nLocation\n\n\n\t\nreview.NextLoadItem\n{\"loadId\":\"NEXT_WRAP\"}\n\t\nfalse\ntrue\n\t\nunits\n\t\n7\n1\n\t\nxmlText\n\n\n\t\nreview.NextLoadItem\n{\"loadId\":\"NEXT_CHOSEN\"}\n\t\ntrue\ntrue\n\t\n\t\n\t\nxmlText\n\n\n\t\nreview.NextLoadItem\n{\"loadId\":null}\n\t\ntrue\nfalse\n\t\n\t\n\t\nxmlText\n100\narrow_drop_down\n1-3 / 3\nBuilt on MR Moqui 0.1.0\nSite Map",
+  "widgets": [
+    [
+      "DIV",
+      "q-checkbox cursor-pointer no-outline row inline no-wrap items-center q-checkbox--dense",
+      "Use Try Insert?",
+      "<div class=\"q-checkbox cursor-pointer no-outline row inline no-wrap items-center q-checkbox--dense\" tabindex=\"0\" role=\"c"
+    ],
+    [
+      "INPUT",
+      "hidden q-checkbox__native absolute q-ma-none q-pa-none",
+      "",
+      "<input class=\"hidden q-checkbox__native absolute q-ma-none q-pa-none\" type=\"checkbox\" name=\"useTryInsert\" value=\"true\">"
+    ],
+    [
+      "DIV",
+      "q-checkbox cursor-pointer no-outline row inline no-wrap items-center q-checkbox--dense",
+      "Hide No Action Files?",
+      "<div class=\"q-checkbox cursor-pointer no-outline row inline no-wrap items-center q-checkbox--dense\" tabindex=\"0\" role=\"c"
+    ],
+    [
+      "INPUT",
+      "hidden q-checkbox__native absolute q-ma-none q-pa-none",
+      "",
+      "<input class=\"hidden q-checkbox__native absolute q-ma-none q-pa-none\" type=\"checkbox\" name=\"hideNoActionFiles\" value=\"tr"
+    ],
+    [
+      "DIV",
+      "q-checkbox cursor-pointer no-outline row inline no-wrap items-center q-checkbox--dense",
+      "Drop foreign keys first and create them after",
+      "<div class=\"q-checkbox cursor-pointer no-outline row inline no-wrap items-center q-checkbox--dense\" tabindex=\"0\" role=\"c"
+    ],
+    [
+      "INPUT",
+      "hidden q-checkbox__native absolute q-ma-none q-pa-none",
+      "",
+      "<input class=\"hidden q-checkbox__native absolute q-ma-none q-pa-none\" type=\"checkbox\" name=\"wrapForeignKeys\" value=\"true"
+    ],
+    [
+      "DIV",
+      "q-checkbox cursor-pointer no-outline row inline no-wrap items-center q-checkbox--dense",
+      "",
+      "<div class=\"q-checkbox cursor-pointer no-outline row inline no-wrap items-center q-checkbox--dense\" tabindex=\"0\" role=\"c"
+    ],
+    [
+      "INPUT",
+      "hidden q-checkbox__native absolute q-ma-none q-pa-none",
+      "",
+      "<input class=\"hidden q-checkbox__native absolute q-ma-none q-pa-none\" type=\"checkbox\">"
+    ],
+    [
+      "DIV",
+      "q-checkbox cursor-pointer no-outline row inline no-wrap items-center q-checkbox--dense",
+      "",
+      "<div class=\"q-checkbox cursor-pointer no-outline row inline no-wrap items-center q-checkbox--dense\" tabindex=\"0\" role=\"c"
+    ],
+    [
+      "INPUT",
+      "hidden q-checkbox__native absolute q-ma-none q-pa-none",
+      "",
+      "<input class=\"hidden q-checkbox__native absolute q-ma-none q-pa-none\" type=\"checkbox\">"
+    ],
+    [
+      "DIV",
+      "q-checkbox cursor-pointer no-outline row inline no-wrap items-center q-checkbox--dense",
+      "",
+      "<div class=\"q-checkbox cursor-pointer no-outline row inline no-wrap items-center q-checkbox--dense\" tabindex=\"0\" role=\"c"
+    ],
+    [
+      "INPUT",
+      "hidden q-checkbox__native absolute q-ma-none q-pa-none",
+      "",
+      "<input class=\"hidden q-checkbox__native absolute q-ma-none q-pa-none\" type=\"checkbox\">"
+    ],
+    [
+      "DIV",
+      "q-checkbox cursor-pointer no-outline row inline no-wrap items-center q-checkbox--dense",
+      "",
+      "<div class=\"q-checkbox cursor-pointer no-outline row inline no-wrap items-center q-checkbox--dense\" tabindex=\"0\" role=\"c"
+    ],
+    [
+      "INPUT",
+      "hidden q-checkbox__native absolute q-ma-none q-pa-none",
+      "",
+      "<input class=\"hidden q-checkbox__native absolute q-ma-none q-pa-none\" type=\"checkbox\">"
+    ]
+  ],
+  "buttons": [
+    "Import Data - Create or Update"
+  ],
+  "checked": 2,
+  "selectedTools": [
+    [
+      "menu",
+      "Menu",
+      null
+    ],
+    [
+      "",
+      "All applications",
+      null
+    ],
+    [
+      "Tools\narrow_drop_down",
+      null,
+      null
+    ],
+    [
+      "Data\narrow_drop_down",
+      null,
+      null
+    ],
+    [
+      "search",
+      "Search",
+      null
+    ],
+    [
+      "add",
+      "Create",
+      null
+    ],
+    [
+      "chat",
+      "Chat",
+      null
+    ],
+    [
+      "mail",
+      "Mail",
+      null
+    ],
+    [
+      "phone_missed",
+      "Missed calls",
+      null
+    ],
+    [
+      "notifications",
+      "Notify History",
+      null
+    ],
+    [
+      "JD",
+      "John Doe",
+      null
+    ],
+    [
+      "auto_awesome",
+      "Assist",
+      null
+    ],
+    [
+      "keyboard_arrow_down\nBy Data Types",
+      "Collapse \"By Data Types\"",
+      null
+    ],
+    [
+      "keyboard_arrow_down\nResource Location",
+      "Expand \"Resource Location\"",
+      null
+    ],
+    [
+      "keyboard_arrow_down\nXML Text",
+      "Expand \"XML Text\"",
+      null
+    ],
+    [
+      "keyboard_arrow_down\nJSON Text",
+      "Expand \"JSON Text\"",
+      null
+    ],
+    [
+      "keyboard_arrow_down\nCSV Text",
+      "Expand \"CSV Text\"",
+      null
+    ],
+    [
+      "Check Data",
+      null,
+      null
+    ],
+    [
+      "Import Data - Create Only",
+      null,
+      null
+    ],
+    [
+      "Import Data - Create or Update",
+      null,
+      null
+    ],
+    [
+      "100\narrow_drop_down",
+      "Expand \"100\"",
+      null
+    ],
+    [
+      "more_vert",
+      "Row Actions",
+      null
+    ],
+    [
+      "100\narrow_drop_down",
+      "Expand \"100\"",
+      null
+    ]
+  ],
+  "selectedText": "tifications\nJD\nauto_awesome\nTimeout Seconds\nDummy FKs?\nUse Try Insert?\nHide No Action Files?\nDrop foreign keys first and create them after\nkeyboard_arrow_down\nBy Data Types\nTypes\nComponents\nkeyboard_arrow_down\nResource Location\nkeyboard_arrow_down\nXML Text\nkeyboard_arrow_down\nJSON Text\nkeyboard_arrow_down\nCSV Text\nCheck Data\nImport Data - Create Only\nImport Data - Create or Update\n100\narrow_drop_down\n1-3 / 3\nmore_vert\n\t\nEntity\nPrimary Key\n\t\nNot Found\nPk Complete\n\t\nField\n\t\nCheck/File Value\nDb Value\n\t\nLocation\n\n\n\t\nreview.NextLoadItem\n{\"loadId\":\"NEXT_WRAP\"}\n\t\nfalse\ntrue\n\t\nunits\n\t\n7\n1\n\t\nxmlText\n\n\n\t\nreview.NextLoadItem\n{\"loadId\":\"NEXT_CHOSEN\"}\n\t\ntrue\ntrue\n\t\n\t\n\t\nxmlText\n\n\n\t\nreview.NextLoadItem\n{\"loadId\":null}\n\t\ntrue\nfalse\n\t\n\t\n\t\nxmlText\n100\narrow_drop_down\n1-3 / 3\nBuilt on MR Moqui 0.1.0\nSite Map",
+  "menu": "Update Fields to Check/File Value and Create Missing Records",
+  "apply": true,
+  "after": [
+    [
+      [
+        "NEXT_WRAP",
+        7
+      ]
+    ],
+    [
+      [
+        "NEXT_CHOSEN",
+        8
+      ]
+    ]
+  ],
+  "result": [
+    "Pk Complete",
+    "Updated 3 fields"
+  ]
+}

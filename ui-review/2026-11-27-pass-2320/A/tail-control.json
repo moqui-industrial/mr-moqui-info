@@ -1,0 +1,41 @@
+{
+  "Short": {
+    "actor": "john.doe",
+    "service": "example.UiTailControls.run#Short",
+    "errors": "Review A short tail control failure",
+    "at": "2026-11-27T07:09:02.122Z",
+    "trace": "7ec3f02bb6f472b4770c083386532dd5",
+    "retained": 16,
+    "numbers": {
+      "sql UNSET": 4,
+      "example.UiTailControls.fail#Short ERROR": 1,
+      "example.UiTailControls.run#Short ERROR": 1,
+      "transaction UNSET": 2,
+      "example.UiTail.ok#ReviewChild UNSET": 1,
+      "component://tools/screen/Tools/Service.xml ERROR": 1,
+      "component://tools/screen/Tools.xml ERROR": 1,
+      "component://tools/screen/Tools/Service/ServiceRun.xml ERROR": 1,
+      "component://webroot/screen/webroot/apps.xml ERROR": 1,
+      "component://tools/screen/Tools/Service/ServiceRun.xml/runJson ERROR": 1,
+      "component://webroot/screen/webroot.xml ERROR": 1,
+      "POST ERROR": 1
+    },
+    "visible": {
+      "detail": true,
+      "failedChild": true,
+      "regularChild": true
+    }
+  },
+  "ShortThrow": {
+    "actor": "john.doe",
+    "service": "example.UiTailControls.run#ShortThrow",
+    "errors": "",
+    "at": "2026-11-27T07:09:03.386Z"
+  },
+  "LongThrow": {
+    "actor": "john.doe",
+    "service": "example.UiTailControls.run#LongThrow",
+    "errors": "",
+    "at": "2026-11-27T07:09:20.693Z"
+  }
+}

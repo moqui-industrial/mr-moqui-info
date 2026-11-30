@@ -1,0 +1,158 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 03:50:50.298  WARN   [main] host::test_cmd::fixture  Restoring the test database from <tmp>/products-ui-review-5shvyfpx/save/test-949f89b65c868811/moqui.dump
+2026-11-10 03:51:05.483  WARN   [main] host::test_cmd::fixture  Restored in 15.2s
+ProductsDocuments > document "Documents" renders in "qvt" using the same guarded typed content  PASSED (1.87s)
+ProductsDocuments > document "Documents" renders in "html" using the same guarded typed content  PASSED (0.91s)
+ProductsDocuments > document "Documents" renders in "tui" using the same guarded typed content  PASSED (0.20s)
+ProductsDocuments > document "DocumentDetail" renders in "qvt" using the same guarded typed content  PASSED (0.06s)
+ProductsDocuments > document "DocumentDetail" renders in "html" using the same guarded typed content  PASSED (0.18s)
+ProductsDocuments > document "DocumentDetail" renders in "tui" using the same guarded typed content  PASSED (0.16s)
+ProductsDocuments > document "Translations" renders in "qvt" using the same guarded typed content  PASSED (0.06s)
+ProductsDocuments > document "Translations" renders in "html" using the same guarded typed content  PASSED (0.21s)
+ProductsDocuments > document "Translations" renders in "tui" using the same guarded typed content  PASSED (0.18s)
+ProductsDocuments > document "Products/Product360/Documents" renders in "qvt" using the same guarded typed content  PASSED (0.51s)
+ProductsDocuments > document "Products/Product360/Documents" renders in "html" using the same guarded typed content  PASSED (0.44s)
+ProductsDocuments > document "Products/Product360/Documents" renders in "tui" using the same guarded typed content  PASSED (0.37s)
+ProductsDocuments > document "Categories/CategoryDetail/Content" renders in "qvt" using the same guarded typed content  PASSED (0.39s)
+ProductsDocuments > document "Categories/CategoryDetail/Content" renders in "html" using the same guarded typed content  PASSED (0.45s)
+ProductsDocuments > document "Categories/CategoryDetail/Content" renders in "tui" using the same guarded typed content  PASSED (0.41s)
+2026-11-10 03:51:12.846  ERROR  [main] core::script::host::logger  Catalog content DEMO_1_1_DL omitted: Error: Catalog content owner is not available
+2026-11-10 03:51:12.848  ERROR  [main] core::script::host::logger  Catalog content DEMO_1_1_IS_1 omitted: Error: Catalog content owner is not available
+2026-11-10 03:51:12.850  ERROR  [main] core::script::host::logger  Catalog content DEMO_1_1_IS_2 omitted: Error: Catalog content owner is not available
+2026-11-10 03:51:12.852  ERROR  [main] core::script::host::logger  Catalog content DEMO_1_1_IS_3 omitted: Error: Catalog content owner is not available
+2026-11-10 03:51:12.984  ERROR  [main] core::service::call  Service mantle.product.ContentServices.store#CatalogContent failed: Error: Catalog content edit authority is required
+                                                          |     at access (component://mr-mantle/service/mantle/product/Content.js:58:24)
+                                                          |     at store (component://mr-mantle/service/mantle/product/Content.js:314:29)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/Content.js:587:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-224-9.generated.js:3:108)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-224-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Content.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ContentServices.store#CatalogContent service=mantle.product.ContentServices.store#CatalogContent
+2026-11-10 03:51:12.984  ERROR  [main] core::context::message  Error: Catalog content edit authority is required
+2026-11-10 03:51:13.036  ERROR  [main] core::service::call  Service mantle.product.ContentServices.find#CatalogContents failed: Error: Catalog content owner is not available
+                                                          |     at access (component://mr-mantle/service/mantle/product/Content.js:61:24)
+                                                          |     at list (component://mr-mantle/service/mantle/product/Content.js:227:21)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/Content.js:587:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-74-9.generated.js:3:108)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-74-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Documents.js:6:44)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Documents.js:65:23)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Documents.js:149:31)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Documents.js:159:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/DocumentServices.xml#actions-97-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/DocumentServices.xml#actions-97-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Content.js').execute('list',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ContentServices.find#CatalogContents service=mantle.product.ContentServices.find#CatalogContents
+2026-11-10 03:51:13.036  ERROR  [main] core::context::message  Error: Catalog content owner is not available
+2026-11-10 03:51:13.037  ERROR  [main] core::service::call  Service ironstone.products.DocumentServices.get#DocumentContext failed: Error: Error: Catalog content owner is not available
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:7:47)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Documents.js:6:44)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Documents.js:65:23)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Documents.js:149:31)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Documents.js:159:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/DocumentServices.xml#actions-97-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/DocumentServices.xml#actions-97-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Documents.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.DocumentServices.get#DocumentContext service=ironstone.products.DocumentServices.get#DocumentContext
+2026-11-10 03:51:13.037  ERROR  [main] core::context::message  Error: Error: Catalog content owner is not available
+ProductsDocuments > document readers can preview their content while editor writes and foreign owners remain guarded  PASSED (0.27s)
+2026-11-10 03:51:13.207  ERROR  [main] core::service::call  Service mantle.product.ContentServices.get#CatalogContentResource failed: Error: Catalog content owner is not available
+                                                          |     at access (component://mr-mantle/service/mantle/product/Content.js:61:24)
+                                                          |     at get (component://mr-mantle/service/mantle/product/Content.js:106:21)
+                                                          |     at resource (component://mr-mantle/service/mantle/product/Content.js:421:25)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/Content.js:587:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-374-9.generated.js:3:108)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-374-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:4:42)
+                                                          |     at <eval> (eval_script:10:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Content.js').execute('resource',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ContentServices.get#CatalogContentResource service=mantle.product.ContentServices.get#CatalogContentResource
+2026-11-10 03:51:13.207  ERROR  [main] core::context::message  Error: Catalog content owner is not available
+2026-11-10 03:51:13.207  WARN   [main] moqui_entity::transaction::manager  Error: Catalog content owner is not available
+                                                                         |     at access (component://mr-mantle/service/mantle/product/Content.js:61:24)
+                                                                         |     at get (component://mr-mantle/service/mantle/product/Content.js:106:21)
+                                                                         |     at resource (component://mr-mantle/service/mantle/product/Content.js:421:25)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/Content.js:587:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-374-9.generated.js:3:108)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-374-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at <anonymous> (eval_script:4:42)
+                                                                         |     at <eval> (eval_script:10:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Content.js').execute('resource',context))
+                                                                         |     after // begin inline script
+                                                                         |     in service mantle.product.ContentServices.get#CatalogContentResource callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 03:51:13.207  WARN   [main] core::screen::screen_test  Error messages from DocumentDetail/download: Error: Catalog content owner is not available
+2026-11-10 03:51:13.259  ERROR  [main] core::service::call  Service mantle.product.ContentServices.get#CatalogContentResource failed: Error: Catalog document is not available
+                                                          |     at get (component://mr-mantle/service/mantle/product/Content.js:104:30)
+                                                          |     at resource (component://mr-mantle/service/mantle/product/Content.js:421:25)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/Content.js:587:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-374-9.generated.js:3:108)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-374-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:4:42)
+                                                          |     at <eval> (eval_script:10:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Content.js').execute('resource',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ContentServices.get#CatalogContentResource service=mantle.product.ContentServices.get#CatalogContentResource
+2026-11-10 03:51:13.259  ERROR  [main] core::context::message  Error: Catalog document is not available
+2026-11-10 03:51:13.259  WARN   [main] moqui_entity::transaction::manager  Error: Catalog document is not available
+                                                                         |     at get (component://mr-mantle/service/mantle/product/Content.js:104:30)
+                                                                         |     at resource (component://mr-mantle/service/mantle/product/Content.js:421:25)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/Content.js:587:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-374-9.generated.js:3:108)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-374-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at <anonymous> (eval_script:4:42)
+                                                                         |     at <eval> (eval_script:10:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Content.js').execute('resource',context))
+                                                                         |     after // begin inline script
+                                                                         |     in service mantle.product.ContentServices.get#CatalogContentResource callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 03:51:13.260  WARN   [main] core::screen::screen_test  Error messages from DocumentDetail/download: Error: Catalog document is not available
+2026-11-10 03:51:13.316  ERROR  [main] core::service::call  Service mantle.product.ContentServices.get#CatalogContentResource failed: Error: Content version is not available
+                                                          |     at resource (component://mr-mantle/service/mantle/product/Content.js:433:82)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/Content.js:587:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-374-9.generated.js:3:108)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-374-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:4:42)
+                                                          |     at <eval> (eval_script:10:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Content.js').execute('resource',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.ContentServices.get#CatalogContentResource service=mantle.product.ContentServices.get#CatalogContentResource
+2026-11-10 03:51:13.316  ERROR  [main] core::context::message  Error: Content version is not available
+2026-11-10 03:51:13.317  WARN   [main] moqui_entity::transaction::manager  Error: Content version is not available
+                                                                         |     at resource (component://mr-mantle/service/mantle/product/Content.js:433:82)
+                                                                         |     at execute (component://mr-mantle/service/mantle/product/Content.js:587:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-374-9.generated.js:3:108)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-374-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at <anonymous> (eval_script:4:42)
+                                                                         |     at <eval> (eval_script:10:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Content.js').execute('resource',context))
+                                                                         |     after // begin inline script
+                                                                         |     in service mantle.product.ContentServices.get#CatalogContentResource callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 03:51:13.317  WARN   [main] core::screen::screen_test  Error messages from DocumentDetail/download: Error: Content version is not available
+ProductsDocuments > document downloads name denied and missing resources instead of returning empty success  PASSED (0.28s)
+ProductsDocuments > document language choices and the suggested target include only readable catalog owners  PASSED (0.44s)
+2026-11-10 03:51:13.845  ERROR  [main] core::script::host::logger  Catalog content DEMO_1_1_DL omitted: Error: Catalog content owner is not available
+2026-11-10 03:51:13.847  ERROR  [main] core::script::host::logger  Catalog content DEMO_1_1_IS_1 omitted: Error: Catalog content owner is not available
+2026-11-10 03:51:13.849  ERROR  [main] core::script::host::logger  Catalog content DEMO_1_1_IS_2 omitted: Error: Catalog content owner is not available
+2026-11-10 03:51:13.852  ERROR  [main] core::script::host::logger  Catalog content DEMO_1_1_IS_3 omitted: Error: Catalog content owner is not available
+2026-11-10 03:51:13.869  ERROR  [main] core::script::host::logger  Catalog content 100001 omitted: Error: Catalog content owner is not available
+2026-11-10 03:51:13.875  ERROR  [main] core::script::host::logger  Catalog content 100003 omitted: Error: Catalog content owner is not available
+ProductsDocuments > the app content and translation wrappers use native optimistic revisions and retained conflict drafts  PASSED (0.27s)
+2026-11-10 03:51:14.319  WARN   [main] core::context::factory  artifact authorization failed stack=
+ProductsDocuments > raw typed content, conflict drafts and their audit rows retain the catalog owner boundary  PASSED (0.29s)
+
+20 features: 20 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 24.81s
+
+Feature time by component (serial):
+  mr-boss: 8.0s of 264s

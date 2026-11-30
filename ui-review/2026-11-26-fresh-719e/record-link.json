@@ -1,0 +1,53 @@
+{
+  "owner": {
+    "page": "/qapps/maps/LocalMap",
+    "params": "?adapterKey=MAPS_WALK_ADAPTER&recordKey=%7B%22recordId%22%3A%22LOCATED%22%7D",
+    "related": [
+      "/apps/gallery/Detail?enumId=RELATED"
+    ],
+    "record": true
+  },
+  "config": [
+    "profileId",
+    "center",
+    "zoom",
+    "profile",
+    "layers",
+    "recordLayers",
+    "points",
+    "fallbacks",
+    "layerErrors",
+    "externalRequests"
+  ],
+  "dom": "<div id=\"LocalMapRecordLinkList\" class=\"row q-gutter-sm q-mt-xs\"><a href=\"/apps/gallery/Detail?enumId=RELATED\" class=\"m-link-text\"><i aria-hidden=\"true\" class=\"q-icon notranslate material-symbols-outlined on-left\" style=\"font-size: 24px;\"><span aria-hidden=\"true\">open_in_new</span></i> Spec related</a></div>",
+  "actualLinks": [
+    [
+      "open_in_new\n Spec related",
+      "/apps/gallery/Detail?enumId=RELATED"
+    ]
+  ],
+  "destination": {
+    "path": "/qapps/gallery/Detail",
+    "params": "?enumId=RELATED",
+    "found": true
+  },
+  "back": {
+    "page": "/qapps/maps/LocalMap",
+    "params": "?adapterKey=MAPS_WALK_ADAPTER&recordKey=%7B%22recordId%22%3A%22LOCATED%22%7D",
+    "related": [
+      "/apps/gallery/Detail?enumId=RELATED"
+    ],
+    "record": true
+  },
+  "reader": {
+    "page": "/qapps/maps/LocalMap",
+    "params": "?adapterKey=MAPS_WALK_ADAPTER&recordKey=%7B%22recordId%22%3A%22LOCATED%22%7D",
+    "related": [],
+    "record": true
+  },
+  "direct": {
+    "page": "/qapps/gallery/Detail",
+    "record": false,
+    "tail": "menu\nsearch\nSearch\n⌘K\nnotifications\nMM\n \nBuilt on MR Moqui 0.1.0\nSite Map\nwarning\nView not permitted for path [\"apps\", \"gallery\", \"Detail\"]\nX"
+  }
+}

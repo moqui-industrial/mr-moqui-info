@@ -1,0 +1,124 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - button "Calls":
+      - text: Calls
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Queues
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons/Home
+      - generic: hub
+      - generic: Commons
+    - link "Comms":
+      - /url: /qapps/Comms
+      - generic: forum
+      - generic: Comms
+    - link "Home":
+      - /url: /qapps/Comms/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Inbox":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: mail
+      - generic: Inbox
+    - link "Chat":
+      - /url: /qapps/Comms/Chat
+      - generic: chat
+      - generic: Chat
+    - link "Calls":
+      - /url: /qapps/Comms/Calls
+      - generic: call
+      - generic: Calls
+    - link "Calls":
+      - /url: /qapps/Comms/Calls/History
+      - generic: call
+      - generic: Calls
+    - link "Dialer":
+      - /url: /qapps/Comms/Calls/Dialer
+      - generic: dialpad
+      - generic: Dialer
+    - link "Recordings":
+      - /url: /qapps/Comms/Calls/Recordings
+      - generic: radio_button_checked
+      - generic: Recordings
+    - link "Queues":
+      - /url: /qapps/Comms/Calls/Queues
+      - generic: support_agent
+      - generic: Queues
+    - link "Consent":
+      - /url: /qapps/Comms/Consent/List
+      - generic: verified_user
+      - generic: Consent
+    - link "Moderation":
+      - /url: /qapps/Comms/Moderation/Queue
+      - generic: gavel
+      - generic: Moderation
+    - link "Settings":
+      - /url: /qapps/Comms/Settings/Index
+      - generic: settings
+      - generic: Settings
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - heading "My queues" [level=6]
+  - button "Log in to all":
+    - generic: login
+    - text: Log in to all
+  - button "Log out of all":
+    - generic: logout
+    - text: Log out of all
+  - button "Collapse section" [expanded]:
+  - separator
+  - generic: Queue
+  - generic: You
+  - generic: Waiting
+  - generic: Agents free
+  - generic: UIReview Wave6 local support
+  - generic: Paused
+  - generic: "0"
+  - generic: 0 of 1
+  - button "Resume":
+    - generic: Resume
+  - button "Log out":
+    - generic: Log out
+- alert:
+  - generic: call
+  - generic: "You are in a call: Joe Developer"
+  - button "Return to the call":
+    - generic: Return to the call
+  - button "Leave":
+    - generic: Leave
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

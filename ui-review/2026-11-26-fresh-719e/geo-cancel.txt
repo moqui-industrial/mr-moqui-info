@@ -1,0 +1,3 @@
+GeoDataImportCancel > a running import cancelled between batches keeps the batches it committed, retires nothing and clears the lookup cache  PASSED (1.87s)
+GeoDataImportCancel > a rerun of the cancelled scope completes, and only then retires what the new edition lacks  PASSED (9.66s)
+2 features: 2 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 22.20s

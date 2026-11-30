@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.ProjectsHome" tests="3" failures="1" errors="0" skipped="0" time="0.615">
+  <properties><property name="file" value="mr-boss/test/Projects/ProjectsHome.spec.js"/></properties>
+  <testcase name="a manager&apos;s Home: the counters with the projects at risk, my work items, the recent changes and the projects I manage" classname="mr-boss.ProjectsHome" time="0.375"></testcase>
+  <testcase name="a team member&apos;s Home has the team&apos;s counters, the work assigned to him and the projects he is on" classname="mr-boss.ProjectsHome" time="0.109"></testcase>
+  <testcase name="a user on no project sees the first-run card" classname="mr-boss.ProjectsHome" time="0.107"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-boss/test/Projects/ProjectsHome.spec.js:92]
+Condition not satisfied:
+
+home.failedParts.length == 0
+|    |           |      |
+|    |           1      false
+|    [&quot;projects&quot;]
+{&quot;isManager&quot;:false,&quot;counts&quot;:{&quot;myOpen&quot;:0,&quot;dueWeek&quot;:0,&quot;overdue&quot;:0,&quot;reviewsWaiting&quot;:0,&quot;hoursWeek&quot;:0,...
+</failure></testcase>
+</testsuite>

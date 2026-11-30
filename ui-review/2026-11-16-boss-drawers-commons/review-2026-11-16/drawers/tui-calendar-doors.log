@@ -1,0 +1,33 @@
+focus link AppListAppCommons "Commons"
+path /apps/Commons/CalendarTui
+focus link widgets/container/link[0] "Earlier"
+   Mon, Nov 16 10:00 – 10:30 Team sync                         Maple meeting room Repeats
+               13:00 – 14:00 Release planning                  Maple meeting room Invitation
+   Tue, Nov 24 15:00 – 15:30 Team sync                         Maple meeting room Repeats
+path /apps/Commons/CalendarTui
+focus list CalendarTuiAgenda "CalendarTuiAgenda"
+message Found "Team sync"
+ ▌ Mon, Nov 16 10:00 – 10:30 Team sync                         Maple meeting room Repeats
+               13:00 – 14:00 Release planning                  Maple meeting room Invitation
+   Tue, Nov 24 15:00 – 15:30 Team sync                         Maple meeting room Repeats
+ Found "Team sync"
+path /apps/Commons/Calendar/EventDetail?instanceStart=2026-11-16 10:00&workEffortId=BOSS_DEMO_EV_SYNC
+focus link widgets/container[0]/link "Calendar"
+ Team sync
+ │ Title . : [Team sync_______________________________]      │ │ Weekly on Monday                                          │
+path /apps/Commons/CalendarTui
+focus link widgets/container/link[0] "Earlier"
+   Mon, Nov 16 10:00 – 10:30 Team sync                         Maple meeting room Repeats
+               13:00 – 14:00 Release planning                  Maple meeting room Invitation
+   Tue, Nov 24 15:00 – 15:30 Team sync                         Maple meeting room Repeats
+path /apps/Commons/CalendarTui
+focus list CalendarTuiAgenda "CalendarTuiAgenda"
+message Found "Release planning"
+   Mon, Nov 16 10:00 – 10:30 Team sync                         Maple meeting room Repeats
+ ▌             13:00 – 14:00 Release planning                  Maple meeting room Invitation
+   Tue, Nov 24 15:00 – 15:30 Team sync                         Maple meeting room Repeats
+ Found "Release planning"
+path /apps/Commons/Calendar/EventDetail?workEffortId=BOSS_DEMO_EV_PLANNING
+focus link widgets/container[0]/link "Calendar"
+ Release planning
+ Event: Release planning

@@ -1,0 +1,33 @@
+{
+  "call": "100000",
+  "answer": true,
+  "inbound": [
+    [
+      "audio",
+      65
+    ]
+  ],
+  "record": [
+    null,
+    null,
+    "100000"
+  ],
+  "stop": [
+    null,
+    null
+  ],
+  "transfer": [
+    null,
+    "noPhone",
+    "Only a phone call's outside party is transferred: add the person to the call instead"
+  ],
+  "historyc": [],
+  "historyb": [
+    "Answered\n\t\nJohn Doe\n\t\nAudio\n\t\nNov 27, 2:15 AM\n\t\n5 s\n\t\ncall Call back"
+  ],
+  "historya": [
+    "Placed\n\t\nCalls Client B\n\t\nAudio\n\t\nNov 26, 8:15 PM\n\t\n5 s\n\t\ncall Call back"
+  ],
+  "view": "menu\nComms\narrow_drop_down\nCalls\narrow_drop_down\n/\nRecordings\nsearch\nadd\nchat\nmail\nphone_missed\nnotifications\nJD\nauto_awesome\nRecordings\nrefresh\nRefresh\nCall recordings you may play: yours, and those of calls you host.\nradio_button_checked\nJohn Doe, Calls Client B\nNov 26, 8:16 PM · 3 s · Done\ndelete\nBuilt on MR Moqui 0.1.0\nSite Map",
+  "elements": []
+}

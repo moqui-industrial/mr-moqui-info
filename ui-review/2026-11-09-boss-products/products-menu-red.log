@@ -1,0 +1,38 @@
+   Compiling aws-lc-sys v0.46.0
+   Compiling aws-lc-rs v1.18.2
+   Compiling quickjs-oxide-regexp v0.4.1 (https://github.com/moqui/quickjs-oxide?rev=f873d7e7ce9b6fe211805fcf8ba63c56b73e0384#f873d7e7)
+   Compiling moqui-core v0.1.0 (<mr-moqui>/crates/moqui-core)
+   Compiling quickjs-oxide-core v0.4.1 (https://github.com/moqui/quickjs-oxide?rev=f873d7e7ce9b6fe211805fcf8ba63c56b73e0384#f873d7e7)
+   Compiling quickjs-oxide v0.4.1 (https://github.com/moqui/quickjs-oxide?rev=f873d7e7ce9b6fe211805fcf8ba63c56b73e0384#f873d7e7)
+   Compiling rustls-webpki v0.103.16
+   Compiling rustls v0.23.46
+   Compiling rcgen v0.14.10
+   Compiling tokio-rustls v0.26.6
+   Compiling rustls-platform-verifier v0.7.1
+   Compiling hyper-rustls v0.27.10
+   Compiling reqwest v0.13.5
+   Compiling moqui-lib v0.1.0 (<mr-moqui>/crates/moqui-lib)
+   Compiling moqui-db v0.1.0 (<mr-moqui>/crates/moqui-db)
+   Compiling moqui-tui v0.1.0 (<mr-moqui>/crates/moqui-tui)
+   Compiling moqui-entity v0.1.0 (<mr-moqui>/crates/moqui-entity)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 41s
+     Running unittests src/lib.rs (target/debug/deps/moqui_core-4c681bcd802199d6)
+
+running 1 test
+test screen::tests::menu::menu_entries_honor_child_conditions_in_the_requested_parents_context ... FAILED
+
+failures:
+
+---- screen::tests::menu::menu_entries_honor_child_conditions_in_the_requested_parents_context stdout ----
+
+thread 'screen::tests::menu::menu_entries_honor_child_conditions_in_the_requested_parents_context' (5746942) panicked at crates/moqui-core/src/screen/tests/menu.rs:230:13:
+Excluded: [{"hasTabMenu":false,"image":null,"imageType":null,"name":"App","path":"/App","pathWithParams":"/App","renderModes":["all"],"subscreens":[{"active":true,"image":null,"imageType":null,"menuInclude":true,"name":"Record","path":"/App/Record","pathWithParams":"/App/Record/Open?kind=asset","title":"Record"}],"title":"App"},{"hasTabMenu":false,"image":null,"imageType":null,"name":"Record","path":"/App/Record","pathWithParams":"/App/Record?kind=asset","renderModes":["all"],"subscreens":[{"active":true,"image":null,"imageType":null,"menuInclude":true,"name":"Open","path":"/App/Record/Open","pathWithParams":"/App/Record/Open?kind=asset","title":"Current record"},{"image":null,"imageType":null,"menuInclude":true,"name":"Broken","path":"/App/Record/Broken","pathWithParams":"/App/Record/Broken?kind=asset","title":"Broken"},{"image":null,"imageType":null,"menuInclude":true,"name":"Excluded","path":"/App/Record/Excluded","pathWithParams":"/App/Record/Excluded?kind=asset","title":"Excluded"},{"image":null,"imageType":null,"menuInclude":true,"name":"OnlyAssets","path":"/App/Record/OnlyAssets","pathWithParams":"/App/Record/OnlyAssets?kind=asset","title":"Only Assets"}],"title":"Record"},{"extActions":[],"extPanels":[],"extraPathList":[],"image":null,"imageType":null,"name":"Open","path":"/App/Record/Open","pathWithParams":"/App/Record/Open?kind=asset","renderModes":["all"],"savedFinds":[],"screenDocList":[],"title":"Current record"}]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    screen::tests::menu::menu_entries_honor_child_conditions_in_the_requested_parents_context
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 1644 filtered out; finished in 0.17s
+
+error: test failed, to rerun pass `-p moqui-core --lib`

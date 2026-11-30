@@ -1,0 +1,65 @@
+{
+  "original": {
+    "id": "OPP-1001",
+    "title": "Acme Co. warehouse expansion",
+    "amount": 120000,
+    "owner": "JD",
+    "stage": "qualify",
+    "next": "Call tomorrow 10:00"
+  },
+  "moved": [
+    [
+      "OPP-1001",
+      "qualify"
+    ],
+    [
+      "OPP-1001",
+      "qualify"
+    ]
+  ],
+  "create": {
+    "screenPathList": [
+      "apps",
+      "gallery",
+      "Calendar"
+    ],
+    "screenParameters": {},
+    "screenUrl": "/apps/gallery/Calendar",
+    "messageInfos": [
+      {
+        "message": "Would create event B calendar from null to null (nothing is written in the gallery)",
+        "type": "info"
+      }
+    ],
+    "currentParameters": {
+      "endDate": "2026-11-12T12:00",
+      "eventDate": "2026-11-12",
+      "startDate": "2026-11-12T11:00",
+      "title": "B calendar"
+    },
+    "messages": "Would create event B calendar from null to null (nothing is written in the gallery)"
+  },
+  "calendar": [
+    13,
+    13,
+    13
+  ],
+  "newTitle": false,
+  "handheld": {
+    "size": [
+      390,
+      844
+    ],
+    "fields": [
+      [
+        "ScanAnything_itemId",
+        "Scan or type"
+      ],
+      [
+        "PutAway_binId",
+        "Scan a bin"
+      ]
+    ],
+    "camera": []
+  }
+}

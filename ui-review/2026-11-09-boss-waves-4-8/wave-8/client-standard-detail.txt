@@ -1,0 +1,105 @@
+- banner:
+  - navigation:
+    - link "Home":
+      - /url: /apps/AppList
+      - img "Home"
+    - text: 
+    - list:
+      - generic "Application ":
+        - text: Application
+        - generic: 
+      - generic "Projects ":
+        - text: Projects
+        - generic: 
+    - link "Work item":
+      - /url: /apps/Projects/WorkItems/WorkItemDetail?workEffortId=ACME-1
+    - generic "":
+      - generic: 
+    - text:             
+    - button "":
+      - generic: 
+    - link "":
+      - /url: /Login/logout
+      - generic: 
+- heading "Customer sign-in" [level=5]
+- generic: ✓ In Planning
+- generic: ›
+- generic: ✓ Approved
+- generic: ›
+- generic: In Progress
+- generic: ›
+- generic: Complete
+- heading "Description" [level=5]
+- paragraph: No description
+- heading "Details" [level=5]
+- table:
+  - rowgroup:
+    - row "Type New Feature":
+      - cell "Type":
+        - generic: Type
+      - cell "New Feature":
+        - generic: New Feature
+    - row "Status In Progress":
+      - cell "Status":
+        - generic: Status
+      - cell "In Progress":
+        - generic: In Progress
+    - row "Priority 2":
+      - cell "Priority":
+        - generic: Priority
+      - cell "2":
+        - generic: "2"
+    - row "Project Acme customer portal":
+      - cell "Project":
+        - generic: Project
+      - cell "Acme customer portal":
+        - generic: Acme customer portal
+    - row "Milestone Go live":
+      - cell "Milestone":
+        - generic: Milestone
+      - cell "Go live":
+        - generic: Go live
+    - row "Due 2026-10-30":
+      - cell "Due":
+        - generic: Due
+      - cell "2026-10-30":
+        - generic: 2026-10-30
+    - row "Estimate 24 h (32 h with sub-items)":
+      - cell "Estimate":
+        - generic: Estimate
+      - cell "24 h (32 h with sub-items)":
+        - generic: 24 h (32 h with sub-items)
+    - row "Remaining 0 h (0 h with sub-items)":
+      - cell "Remaining":
+        - generic: Remaining
+      - cell "0 h (0 h with sub-items)":
+        - generic: 0 h (0 h with sub-items)
+    - row "% complete 100%":
+      - cell "% complete":
+        - generic: "% complete"
+      - cell "100%":
+        - generic: 100%
+    - row "Visibility General (public access)":
+      - cell "Visibility":
+        - generic: Visibility
+      - cell "General (public access)":
+        - generic: General (public access)
+- heading "Labels" [level=5]
+- paragraph: No labels
+- heading "Linked records" [level=5]
+- paragraph: Not on a record
+- heading "People" [level=5]
+- table:
+  - rowgroup:
+    - row "John Doe Owner":
+      - cell "John Doe":
+        - generic: John Doe
+      - cell "Owner":
+        - generic: Owner
+      - cell
+- paragraph:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+- paragraph:
+  - link "Site Map":
+    - /url: /apps/ScreenTree

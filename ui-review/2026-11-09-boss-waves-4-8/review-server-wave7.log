@@ -1,0 +1,423 @@
+2026-11-09 06:36:20.295  INFO   [moqui-http] host  Initializing Moqui Framework, runtime directory <tmp>/boss-ui-review-data, framework directory <mr-moqui>/runtime/base-component/framework
+2026-11-09 06:36:20.295  INFO   [moqui-http] host  Built as moqui 0.1.0 (debug): axum, channels, cluster-tls, collab, dav, devkit, devtools, edge, embedded-postgres, git, http, image, imap, inbound-smtp, llm, mysql, pdf, postgres, print, rtc, sip, smtp, ssh, sso, telemetry, test-client, tools, tui, web-push, xlsx, xmpp
+2026-11-09 06:36:20.295  INFO   [moqui-http] core::context::factory  Initializing Moqui Framework version 0.1.0
+                                                                   |  - runtime directory: <tmp>/boss-ui-review-data
+                                                                   |  - framework directory: <mr-moqui>/runtime/base-component/framework
+2026-11-09 06:36:20.300  INFO   [moqui-http] core::context::conf  Merging runtime conf <tmp>/boss-ui-review-data/conf/MoquiDevConf.xml
+2026-11-09 06:36:20.301  INFO   [moqui-http] core::context::factory  Merged configuration in 5ms
+2026-11-09 06:36:20.301  INFO   [moqui-http] core::context::component  Added component framework          at <mr-moqui>/runtime/base-component/framework
+2026-11-09 06:36:20.301  INFO   [moqui-http] core::context::component  Added component basic-comms        at <tmp>/boss-ui-review-data/base-component/basic-comms
+2026-11-09 06:36:20.302  INFO   [moqui-http] core::context::component  Added component tools              at <tmp>/boss-ui-review-data/base-component/tools
+2026-11-09 06:36:20.302  INFO   [moqui-http] core::context::component  Added component webroot            at <tmp>/boss-ui-review-data/base-component/webroot
+2026-11-09 06:36:20.302  INFO   [moqui-http] core::context::component  Skipping component directory <tmp>/boss-ui-review-data/mantle, not found
+2026-11-09 06:36:20.302  INFO   [moqui-http] core::context::component  Added component boss-ui-review-capture at <tmp>/boss-ui-review-data/component/boss-ui-review-capture
+2026-11-09 06:36:20.302  INFO   [moqui-http] core::context::component  Added component mr-boss            at <tmp>/boss-ui-review-data/component/mr-boss
+2026-11-09 06:36:20.302  INFO   [moqui-http] core::context::component  Added component mr-mantle          at <tmp>/boss-ui-review-data/component/mr-mantle
+2026-11-09 06:36:20.302  INFO   [moqui-http] core::context::component  Added component mr-pass            at <tmp>/boss-ui-review-data/component/mr-pass
+2026-11-09 06:36:20.302  INFO   [moqui-http] core::context::component  Skipping component directory <tmp>/boss-ui-review-data/ecomponent, not found
+2026-11-09 06:36:20.303  INFO   [moqui-http] core::context::component  Skipping component <tmp>/boss-ui-review-data/dev-component/demo, its component.xml has disabled=true
+2026-11-09 06:36:20.303  INFO   [moqui-http] core::context::component  Added component dev-aide           at <tmp>/boss-ui-review-data/dev-component/dev-aide
+2026-11-09 06:36:20.303  INFO   [moqui-http] core::context::component  Added component example            at <tmp>/boss-ui-review-data/dev-component/example
+2026-11-09 06:36:20.303  INFO   [moqui-http] core::context::component  Added component @component@        at <tmp>/boss-ui-review-data/dev-component/site
+2026-11-09 06:36:20.303  INFO   [moqui-http] core::context::component  Skipping component <tmp>/boss-ui-review-data/dev-component/template, its component.xml has disabled=true
+2026-11-09 06:36:20.303  INFO   [moqui-http] core::context::component  Skipping component directory <tmp>/boss-ui-review-data/deployed-component, not found
+2026-11-09 06:36:20.303  INFO   [moqui-http] core::context::component  Components after depends-on sort: framework, basic-comms, tools, webroot, boss-ui-review-capture, mr-mantle, mr-boss, mr-pass, dev-aide, example, @component@
+2026-11-09 06:36:20.303  INFO   [moqui-http] core::context::component  Loaded components restricted to instance purpose dev: dev-aide, example, @component@
+2026-11-09 06:36:20.303  INFO   [moqui-http] core::context::factory  Discovered 11 components in 2ms
+2026-11-09 06:36:20.307  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/base-component/basic-comms/MoquiConf.xml
+2026-11-09 06:36:20.308  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/base-component/tools/MoquiConf.xml
+2026-11-09 06:36:20.308  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/component/mr-mantle/MoquiConf.xml
+2026-11-09 06:36:20.308  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/component/mr-boss/MoquiConf.xml
+2026-11-09 06:36:20.309  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/dev-component/dev-aide/MoquiConf.xml
+2026-11-09 06:36:20.309  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/dev-component/example/MoquiConf.xml
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property instance_purpose from default with value [dev]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property default_locale from default with value [en_US]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property default_time_zone from default with value [UTC]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property database_time_zone from default with value [UTC]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Found property webapp_http_bind with value [127.0.0.1]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Found property webapp_http_port with value [18090]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property webapp_https_enabled from default with value [false]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property telemetry_enabled from default with value [true]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property telemetry_sample_ratio from default with value [0]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Found property webapp_https_listen_port with value [off]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property webapp_http2 from default with value [true]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property webapp_allow_origins from default with value [*]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property webapp_handle_cors from default with value [true]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property webapp_status_ips from default with value [127.0.0.1]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property webapp_dev_marker_color from default with value [#2196f3]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property webapp_require_session_token from default with value [true]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property webapp_upload_executable_allow from default with value [false]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property webapp_max_upload from default with value [2147483648]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property webapp_upload_idle_timeout from default with value [60]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property ssh_port from default with value [2222]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property ssh_host from default with value [127.0.0.1]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Found secret property ssh_host_key
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Found secret property git_lfs_token_key
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property smtp_listen_host from default with value [127.0.0.1]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property mail_dkim_selector from default with value [moqui]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property mail_delivery_retry_seconds from default with value [300]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property mail_delivery_days from default with value [5]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property mail_change_keep_days from default with value [30]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property client_request_keep_days from default with value [30]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property client_upload_expire_hours from default with value [24]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property client_upload_min_chunk_bytes from default with value [262144]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property client_upload_max_count from default with value [20]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property client_upload_max_mb from default with value [100]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property chat_server_name from default with value [localhost]
+2026-11-09 06:36:20.311  INFO   [moqui-http] core::context::factory  Setting property chat_to_device_retention_days from default with value [30]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Found secret property chat_store_key_secret
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Found property rtc_media_port with value [0]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Found property rtc_media_host with value [127.0.0.1]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property call_ring_seconds from default with value [45]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property call_captions_enabled from default with value [false]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property call_captions_provider from default with value [llm]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property call_captions_chunk_seconds from default with value [5]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property call_captions_queue from default with value [6]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property call_captions_workers from default with value [2]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property call_captions_timeout_seconds from default with value [20]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property call_captions_store from default with value [false]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property turn_relay_ports from default with value [49152-65535]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Found secret property turn_auth_secret
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property turn_credential_hours from default with value [4]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property turn_max_allocations from default with value [1000]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property turn_max_kbps from default with value [4000]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Found property call_recording_enabled with value [true]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property call_recording_ack_required from default with value [false]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property call_recording_policy_revision from default with value [1]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property call_recording_retention_days from default with value [90]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property call_recording_queue_frames from default with value [4096]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property call_recording_segment_mb from default with value [64]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property call_recording_segment_minutes from default with value [30]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property call_recording_max_mb from default with value [2048]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property sip_host from default with value [127.0.0.1]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property sip_rtp_ports from default with value [20000-20999]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property sip_request_rate from default with value [20]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property sip_request_burst from default with value [100]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property sip_max_transactions from default with value [2000]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property sip_max_connections from default with value [500]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property sip_max_connections_per_source from default with value [100]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property channels_webhooks_enabled from default with value [false]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property channels_webhook_max_bytes from default with value [262144]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Found secret property channels_media_key
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property channels_media_minutes from default with value [60]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property sip_registrar_enabled from default with value [false]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property sip_registrar_min_expires from default with value [60]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property sip_registrar_max_expires from default with value [3600]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property sip_registrar_default_expires from default with value [600]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property sip_registrar_nat_expires from default with value [60]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property xmpp_host from default with value [0.0.0.0]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property xmpp_websocket_enabled from default with value [false]
+2026-11-09 06:36:20.312  INFO   [moqui-http] core::context::factory  Setting property xmpp_upload_max_bytes from default with value [20971520]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Found secret property xmpp_upload_secret
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property xmpp_resume_seconds from default with value [300]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property xmpp_fast_token_days from default with value [14]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property xmpp_upload_seconds from default with value [300]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property xmpp_turn_enabled from default with value [false]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property xmpp_turn_per_hour from default with value [30]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Found secret property xmpp_scram_decoy_key
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property voicemail_max_seconds from default with value [120]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property voicemail_trash_days from default with value [30]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property voicemail_transcribe from default with value [false]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property voicemail_pin_min_digits from default with value [6]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property call_queue_tick_seconds from default with value [5]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property call_transfer_ring_seconds from default with value [30]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property entity_ds_db_conf from default with value [h2]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property entity_ds_host from default with value [127.0.0.1]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property entity_ds_database from default with value [moqui]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property entity_ds_url from default with value [jdbc:h2:/db/h2/moqui;lock_timeout=30000]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property entity_ds_user from default with value [sa]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting secret property entity_ds_password from default
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Found secret property entity_ds_crypt_pass
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting secret property entity_ds_crypt_pass_old from default
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property content_ds_database from default with value [moqui_content]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Found secret property session_cookie_key
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Found secret property web_push_vapid_key
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property web_push_subject from default with value [mailto:admin@localhost]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Found secret property edge_link_key
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property entity_add_missing_runtime from default with value [false]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property entity_add_missing_startup from default with value [true]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property entity_lock_track from default with value [true]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property entity_statement_timeout from default with value [false]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property entity_tx_cache from default with value [true]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property screen_tx_cache from default with value [true]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property script_module_cache from default with value [true]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property entity_empty_db_load from default with value [all]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property entity_on_start_load_types from default with value [none]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property entity_ds_c1_disabled from default with value [true]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property entity_ds_c1_db_conf from default with value [mysql]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property scheduled_job_check_time from default with value [60]
+2026-11-09 06:36:20.313  INFO   [moqui-http] core::context::factory  Setting property search_backend from default with value [postgres]
+2026-11-09 06:36:20.314  INFO   [moqui-http] core::context::factory  Setting property elasticsearch_url from default with value [http://127.0.0.1:9200]
+2026-11-09 06:36:20.314  INFO   [moqui-http] core::context::factory  Found property opensearch_run with value [false]
+2026-11-09 06:36:20.314  INFO   [moqui-http] core::context::factory  Setting property moqui_log_level from default with value [info]
+2026-11-09 06:36:20.314  INFO   [moqui-http] core::context::factory  Setting property moqui_log_color from default with value [auto]
+2026-11-09 06:36:20.314  INFO   [moqui-http] core::context::factory  Setting property moqui_log_dir from default with value [runtime://log]
+2026-11-09 06:36:20.314  INFO   [moqui-http] core::context::factory  Setting property llm_openai_url from default with value [http://127.0.0.1:1234]
+2026-11-09 06:36:20.314  INFO   [moqui-http] core::context::factory  Setting property llm_log_content from default with value [false]
+2026-11-09 06:36:20.314  INFO   [moqui-http] core::context::factory  Setting property a2a_enabled from default with value [false]
+2026-11-09 06:36:20.314  INFO   [moqui-http] core::context::factory  Setting property mcp_enabled from default with value [false]
+2026-11-09 06:36:20.314  INFO   [moqui-http] core::context::factory  Setting property llm_gateway_enabled from default with value [false]
+2026-11-09 06:36:20.314  INFO   [moqui-http] core::context::factory  Setting property kibana_host from default with value [127.0.0.1]
+2026-11-09 06:36:20.314  INFO   [moqui-http] core::context::factory  Setting property kibana_port from default with value [5601]
+2026-11-09 06:36:20.314  INFO   [moqui-http] core::context::factory  Setting property comms_app_root from default with value [/qapps/Comms]
+2026-11-09 06:36:20.314  INFO   [moqui-http] core::context::factory  Found secret property cluster_tls_cert
+2026-11-09 06:36:20.314  INFO   [moqui-http] core::context::factory  Found secret property cluster_tls_key
+2026-11-09 06:36:20.314  INFO   [moqui-http] host::port_check  Ports available: 18090, 8444, 2222
+2026-11-09 06:36:20.316  INFO   [moqui-http] core::l10n  Default time zone UTC
+2026-11-09 06:36:20.316  INFO   [moqui-http] core::context::factory  Resource Facade initialized
+2026-11-09 06:36:20.316  INFO   [moqui-http] core::context::cache  Initialized 36 caches
+2026-11-09 06:36:20.316  INFO   [moqui-http] core::context::factory  Cache Facade initialized
+2026-11-09 06:36:20.320  INFO   [moqui-http] core::context::factory  Execution Context Factory initialized in 0.025 seconds runtime=<tmp>/boss-ui-review-data framework=<mr-moqui>/runtime/base-component/framework
+2026-11-09 06:36:20.323  INFO   [moqui-http] moqui_report::definitions  shipped alert rules are templates and are not evaluated; save a copy to enable one file=<tmp>/boss-ui-review-data/component/mr-mantle/report/mantle-sales-daily-floor.json definition=mantle-sales-daily-floor
+2026-11-09 06:36:20.323  INFO   [moqui-http] moqui_report::definitions  shipped alert rules are templates and are not evaluated; save a copy to enable one file=<tmp>/boss-ui-review-data/component/mr-boss/report/boss-commerce-checkout-failures.json definition=boss-commerce-checkout-failures
+2026-11-09 06:36:20.323  INFO   [moqui-http] moqui_report::definitions  shipped alert rules are templates and are not evaluated; save a copy to enable one file=<tmp>/boss-ui-review-data/component/mr-boss/report/boss-commerce-feed-build-failures.json definition=boss-commerce-feed-build-failures
+2026-11-09 06:36:20.324  INFO   [moqui-http] moqui_report::definitions  shipped alert rules are templates and are not evaluated; save a copy to enable one file=<tmp>/boss-ui-review-data/component/mr-boss/report/boss-commerce-payment-unresolved.json definition=boss-commerce-payment-unresolved
+2026-11-09 06:36:20.324  INFO   [moqui-http] moqui_report::definitions  shipped alert rules are templates and are not evaluated; save a copy to enable one file=<tmp>/boss-ui-review-data/component/mr-boss/report/boss-service-sla-breach.json definition=boss-service-sla-breach
+2026-11-09 06:36:20.326  INFO   [moqui-http] host  Writing log files moqui.log and moqui-error.log in <tmp>/boss-ui-review-data/log
+2026-11-09 06:36:20.327  INFO   [moqui-http] host::chromium  Chromium for PDF: found a common install location at /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+2026-11-09 06:36:20.327  INFO   [moqui-http] host::chromium  Chromium for PDF: using /Applications/Google Chrome.app/Contents/MacOS/Google Chrome from a common install location
+2026-11-09 06:36:20.327  INFO   [moqui-http] host  Opening DataSource transactional, database postgres, max pool 80, cluster directory <tmp>/boss-ui-review-data/db/embedded
+2026-11-09 06:36:20.470  INFO   [moqui-http] moqui_drivers::pgwire  postgres NOTICE: extension "pg_stat_statements" already exists, skipping
+2026-11-09 06:36:20.470  INFO   [moqui-http] moqui_drivers::entity_db  pg_stat_statements is installed for datasource transactional
+2026-11-09 06:36:20.470  INFO   [moqui-http] host  DataSource transactional opened in 0.143 seconds
+2026-11-09 06:36:20.484  INFO   [moqui-http] moqui_drivers::pgwire  postgres NOTICE: extension "pg_stat_statements" already exists, skipping
+2026-11-09 06:36:20.484  INFO   [moqui-http] moqui_drivers::entity_db  pg_stat_statements is installed for datasource content
+2026-11-09 06:36:20.484  INFO   [moqui-http] moqui_drivers::entity_facade  Opened datasource content, database moqui_content of the embedded cluster
+2026-11-09 06:36:20.484  INFO   [moqui-http] moqui_drivers::entity_facade  Datasource logging uses org.moqui.impl.entity.elastic.ElasticDatasourceFactory, which this port does not serve; its entities use the transactional group
+2026-11-09 06:36:20.485  INFO   [moqui-http] moqui_entity::entity::facade  Loading entity definitions from <mr-moqui>/runtime/base-component/framework/entity, <tmp>/boss-ui-review-data/component/mr-mantle/entity, <tmp>/boss-ui-review-data/component/mr-boss/entity, <tmp>/boss-ui-review-data/dev-component/dev-aide/entity, <tmp>/boss-ui-review-data/dev-component/example/entity, <tmp>/boss-ui-review-data/dev-component/site/entity
+2026-11-09 06:36:20.747  INFO   [moqui-http] moqui_entity::entity::facade  Loaded 1487 entity definitions (390 view-entities) in 263ms
+2026-11-09 06:36:20.748  INFO   [moqui-http] moqui_entity::entity::facade  Created 2883 automatic reverse relationships
+2026-11-09 06:36:20.749  INFO   [moqui-http] host  Entity Facade initialized in 0.279 seconds
+2026-11-09 06:36:20.754  INFO   [moqui-http] moqui_drivers::pgwire  postgres NOTICE: schema "search" already exists, skipping
+2026-11-09 06:36:20.754  INFO   [moqui-http] moqui_drivers::pgwire  postgres NOTICE: extension "pg_trgm" already exists, skipping
+2026-11-09 06:36:20.754  INFO   [moqui-http] moqui_drivers::pgwire  postgres NOTICE: relation "document_index" already exists, skipping
+2026-11-09 06:36:20.754  INFO   [moqui-http] host  Search attached, data feeds and logs can index documents
+2026-11-09 06:36:20.766  INFO   [moqui-http] moqui_entity::entity::load_feed::eca  Loaded 62 Entity ECA rules from 18 .eecas.xml files, 0 rules have no id
+2026-11-09 06:36:20.780  INFO   [moqui-http] example::example_tool  ExampleTool init, greeting Hello
+2026-11-09 06:36:21.060  INFO   [moqui-http] host  Service definitions registered in 0.236 seconds
+2026-11-09 06:36:21.815  INFO   [moqui-http] core::service::eca_rules  Loaded 114 Service ECA rules from 29 .secas.xml files, 0 rules have no id, 114 SECA rules active, 0 skipped for an undefined service, in 755ms
+2026-11-09 06:36:21.815  INFO   [moqui-http] core::service::eca_rules  Loaded [2] Email ECA rules from 2 .emecas.xml files
+2026-11-09 06:36:21.816  INFO   [moqui-http] core::service::eca_rules  Loaded [8] git ECA rules from 2 .gitecas.xml files, 0 skipped
+2026-11-09 06:36:21.816  INFO   [moqui-http] host  114 Service ECA rules are active
+2026-11-09 06:36:21.945  INFO   [moqui-http] host  Checking tables for 1096 framework entities
+2026-11-09 06:36:21.948  INFO   [moqui-http] moqui_entity::entity::meta  Checking tables for entities in groups [content, transactional]
+2026-11-09 06:36:21.962  INFO   [moqui-http] moqui_entity::entity::meta  Checked 9 entities in group content in 0.014 seconds: 0 tables created, 9 already existed, 0 columns added, 0 indexes, 0 full-text indexes, 0 foreign keys, 0 errors
+2026-11-09 06:36:22.069  INFO   [moqui-http] moqui_entity::entity::meta  Checked 1087 entities in group transactional in 0.106 seconds: 0 tables created, 1087 already existed, 0 columns added, 0 indexes, 0 full-text indexes, 0 foreign keys, 0 errors
+2026-11-09 06:36:22.071  INFO   [moqui-http] moqui_entity::entity::meta  No tables needed to be created
+2026-11-09 06:36:22.071  INFO   [moqui-http] moqui_entity::entity::meta  Checked tables for all entities in 0.122 seconds
+2026-11-09 06:36:22.073  INFO   [moqui-http] host  Found 2944 Enumeration records, NOT loading empty-db-load data types (all); use the load command with types or components to load more
+2026-11-09 06:36:22.073  INFO   [moqui-http] host  Data load of 0 records finished in 0.002 seconds
+2026-11-09 06:36:22.074  INFO   [moqui-http] host  Loaded 0 records; enumeration 2944; user group permission 514
+2026-11-09 06:36:22.074  INFO   [moqui-http] host  Table check and empty-db load finished in 1.252 seconds
+2026-11-09 06:36:22.075  INFO   [moqui-http] host  Request pool started
+2026-11-09 06:36:22.076  INFO   [moqui-http] host::ssh::server  SSH server listening on 127.0.0.1:2222
+2026-11-09 06:36:22.076  INFO   [moqui-http] host  SSH server started
+2026-11-09 06:36:22.087  INFO   [moqui-http] moqui_llm::skills::sync  skills synced: 0 added, 0 changed, 39 unchanged, 0 retired, 0 problems
+2026-11-09 06:36:22.090  WARN   [moqui-http] moqui_llm::run::pool  the agent pool runs 2 of the 8 concurrent runs llm-facade limits max-concurrent-runs asks for: the connection pool has room for no more beside the request and service workers
+2026-11-09 06:36:22.093  INFO   [moqui-http] host  Cluster notify listener not started, not configured
+2026-11-09 06:36:22.093  INFO   [moqui-http] host  Cluster, cluster edge listener and notification WebSocket push initialized
+2026-11-09 06:36:22.093  INFO   [moqui-http] host  Integrations installed: SSH client, SSO, IPP
+2026-11-09 06:36:22.093  INFO   [moqui-http] host::rtc  Call media started on 127.0.0.1:63532, advertised as 127.0.0.1:63532
+2026-11-09 06:36:22.093  INFO   [moqui-http] host::sip  Not starting SIP, sip_port and sip_tls_port are not set
+2026-11-09 06:36:22.094  INFO   [moqui-http] host  Not starting the SMTP listener, smtp_listen_port is not set
+2026-11-09 06:36:22.094  INFO   [moqui-http] host  Moqui Framework initialized in 1.800 seconds
+2026-11-09 06:36:23.182  INFO   [moqui-http] moqui_devkit::watch  Dev reload: watching 582 directories of 11 components in 1087 ms; a changed file reloads what it defines
+2026-11-09 06:36:23.182  INFO   [moqui-http] host::guard  Web protection per client is off (no trusted-proxies and enabled is not true); global limits apply
+2026-11-09 06:36:23.183  INFO   [moqui-http] host::http  Listening for HTTP on 127.0.0.1:18090 and cluster on 0.0.0.0:8444; routes /health, /metrics, /dav, /notws, /termws, /git and the webapp's servlets; 2.889 seconds since start
+Listening on 127.0.0.1:18090
+2026-11-09 06:36:23.183  INFO   [tokio-rt-worker] host::grpc_listen  gRPC listener (OTLP/gRPC receiver) on 127.0.0.1:4317
+2026-11-09 06:36:23.525  WARN   [artifact-index] moqui_entity::entity::exec  slow statement sql=SELECT "artifact_id" AS "artifactId", "artifact_kind" AS "artifactKind", "artifact_name" AS "artifactName", "short_name" AS "shortName", "file_path" AS "filePath", "summary", "parent_artifact_id" AS "parentArtifactId", "origin" FROM "dev_artifact" duration_ms=300
+2026-11-09 06:36:24.846  INFO   [artifact-index] moqui_devkit::index  Artifact index built in 1633 ms: 3479 files (174 read, 3309 unchanged, 0 removed, 0 stale), 1746 artifacts and 323 references written
+2026-11-09 06:36:30.162  INFO   [moqui-request-7] moqui_entity::entity::meta  Checking tables for entities in groups [content, transactional]
+2026-11-09 06:36:30.231  INFO   [moqui-request-7] moqui_entity::entity::meta  Checked 1 entities in group transactional in 0.069 seconds: 0 tables created, 1 already existed, 0 columns added, 0 indexes, 0 full-text indexes, 0 foreign keys, 0 errors
+2026-11-09 06:36:30.234  INFO   [moqui-request-7] moqui_entity::entity::meta  Checked 3 entities in group content in 0.003 seconds: 0 tables created, 3 already existed, 0 columns added, 0 indexes, 0 full-text indexes, 0 foreign keys, 0 errors
+2026-11-09 06:36:30.235  INFO   [moqui-request-7] moqui_entity::entity::meta  No tables needed to be created
+2026-11-09 06:36:30.235  INFO   [moqui-request-7] moqui_entity::entity::meta  Checked tables for all entities in 0.073 seconds
+2026-11-09 06:36:32.547  ERROR  [moqui-request-2] core::context::message  Email account 100102 not found
+2026-11-09 06:36:32.549  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error running service mantle.party.CommunicationServices.find#InboxThreads (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 06:36:32.550  ERROR  [moqui-request-2] core::service::shell  inbox-source provider boss.internal (ironstone.comms.InboxServices.get#InboxSource) failed; left out: Email account 100102 not found
+2026-11-09 06:36:32.550  ERROR  [moqui-request-2] core::context::message  Email account 100102 not found
+2026-11-09 06:36:32.550  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error running service org.moqui.comms.InboxServices.run#Operation (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 06:37:18.650  INFO   [moqui-request-7] core::context::message  Decision recorded
+2026-11-09 06:37:38.845  INFO   [moqui-request-4] core::context::message  Decision recorded
+2026-11-09 06:38:12.989  ERROR  [moqui-request-6] core::service::call  Service mantle.forum.ModerationServices.decide#Review failed: Error: Review has ended
+                                                                     |     at fail (component://mr-mantle/service/mantle/forum/ForumCore.js:44:24)
+                                                                     |     at <anonymous> (component://mr-mantle/service/mantle/forum/ForumModeration.js:334:17)
+                                                                     |     at execute (component://mr-mantle/service/mantle/forum/Forum.js:5564:9)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/forum/ModerationServices.xml#actions-55-5.generated.js:3:95)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/forum/ModerationServices.xml#actions-55-5.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/comms/ModerationServices.xml#actions-101-9.generated.js:10:157)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/comms/ModerationServices.xml#actions-101-9.generated.js:13:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:111)
+                                                                     |     at <eval> (eval_script:10:3)
+                                                                     |     at generated line 3: result = ec.resource.script("component://mr-mantle/service/mantle/forum/Forum.js").execute("decideReview", input)
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.forum.ModerationServices.decide#Review service=mantle.forum.ModerationServices.decide#Review
+2026-11-09 06:38:12.989  ERROR  [moqui-request-6] core::context::message  Error: Review has ended
+2026-11-09 06:38:12.989  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error: Review has ended
+                                                                                    |     at fail (component://mr-mantle/service/mantle/forum/ForumCore.js:44:24)
+                                                                                    |     at <anonymous> (component://mr-mantle/service/mantle/forum/ForumModeration.js:334:17)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/forum/Forum.js:5564:9)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/forum/ModerationServices.xml#actions-55-5.generated.js:3:95)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/forum/ModerationServices.xml#actions-55-5.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/comms/ModerationServices.xml#actions-101-9.generated.js:10:157)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/comms/ModerationServices.xml#actions-101-9.generated.js:13:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:111)
+                                                                                    |     at <eval> (eval_script:10:3)
+                                                                                    |     at generated line 3: result = ec.resource.script("component://mr-mantle/service/mantle/forum/Forum.js").execute("decideReview", input)
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.forum.ModerationServices.decide#Review callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-09 06:38:13.567  WARN   [moqui-request-0] core::context::factory  artifact authorization failed stack=AT_XML_SCREEN:component://basic-comms/screen/BasicComms/Calls.xml:view, AT_XML_SCREEN:component://mr-boss/screen/Comms.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot/apps.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot.xml:view
+2026-11-09 06:38:13.567  WARN   [moqui-request-2] core::context::factory  artifact authorization failed stack=AT_XML_SCREEN:component://mr-boss/screen/Commons/Settings/Account.xml:view, AT_XML_SCREEN:component://mr-boss/screen/Commons/Settings.xml:view, AT_XML_SCREEN:component://mr-boss/screen/Commons.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot/apps.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot.xml:view
+2026-11-09 06:38:20.519  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101071
+2026-11-09 06:38:20.525  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=101072
+2026-11-09 06:39:20.632  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101073
+2026-11-09 06:39:20.639  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=101074
+2026-11-09 06:39:39.622  INFO   [moqui-request-6] core::context::message  Consent recorded
+2026-11-09 06:39:51.503  INFO   [dev-reload] moqui_devkit::watch  Dev reload: ModerationServices.xml (service file reloaded: 8 services); Queue.xml (screen: read again on next use); Review.xml (screen: read again on next use); CommsModeration.spec.js (script: read again on next use) in 240 ms
+2026-11-09 06:39:57.518  INFO   [moqui-request-5] core::context::message  Consent recorded
+2026-11-09 06:40:20.651  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101075
+2026-11-09 06:40:20.654  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=101076
+2026-11-09 06:41:20.709  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101077
+2026-11-09 06:41:20.716  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=101078
+2026-11-09 06:42:20.758  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101079
+2026-11-09 06:42:20.766  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101080
+2026-11-09 06:43:20.967  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101081
+2026-11-09 06:43:20.971  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101082
+2026-11-09 06:44:20.997  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101083
+2026-11-09 06:44:21.001  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101084
+2026-11-09 06:45:21.058  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101085
+2026-11-09 06:45:21.059  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=101086
+2026-11-09 06:46:21.313  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101087
+2026-11-09 06:46:21.316  INFO   [moqui-scheduler] core::service::jobs  submitted job job=autoApprove_OrdersDelayed run=101088
+2026-11-09 06:47:21.343  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101089
+2026-11-09 06:47:21.347  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=101090
+2026-11-09 06:48:21.590  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101091
+2026-11-09 06:48:21.594  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101092
+2026-11-09 06:49:21.622  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101093
+2026-11-09 06:49:21.627  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101094
+2026-11-09 06:50:21.657  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101095
+2026-11-09 06:50:21.660  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=101096
+2026-11-09 06:51:21.925  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101097
+2026-11-09 06:51:21.932  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=101098
+2026-11-09 06:52:22.140  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101099
+2026-11-09 06:52:22.147  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101100
+2026-11-09 06:53:22.383  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101101
+2026-11-09 06:53:22.390  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101102
+2026-11-09 06:54:22.557  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101103
+2026-11-09 06:54:22.564  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101104
+2026-11-09 06:55:22.604  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101105
+2026-11-09 06:55:22.608  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=101106
+2026-11-09 06:56:22.807  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101107
+2026-11-09 06:56:22.814  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=101108
+2026-11-09 06:57:23.056  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101109
+2026-11-09 06:57:23.064  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101110
+2026-11-09 06:58:23.221  INFO   [moqui-scheduler] core::service::jobs  submitted job job=BOSS_UI_W5_CAPTURE run=101111
+2026-11-09 06:58:23.228  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101112
+2026-11-09 06:59:23.330  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101113
+2026-11-09 06:59:23.334  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101114
+2026-11-09 07:00:23.403  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=101115
+2026-11-09 07:00:23.406  INFO   [moqui-scheduler] core::service::jobs  submitted job job=autoApprove_OrdersDelayed run=101116
+2026-11-09 07:01:23.481  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=101117
+2026-11-09 07:01:23.486  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101118
+2026-11-09 07:02:23.613  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101119
+2026-11-09 07:02:23.617  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101120
+2026-11-09 07:03:23.726  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101121
+2026-11-09 07:03:23.731  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101122
+2026-11-09 07:04:23.877  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101123
+2026-11-09 07:04:23.880  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101124
+2026-11-09 07:05:24.111  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=101125
+2026-11-09 07:05:24.117  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=101126
+2026-11-09 07:06:24.227  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101127
+2026-11-09 07:06:24.241  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101128
+2026-11-09 07:07:24.292  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101129
+2026-11-09 07:07:24.296  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101130
+2026-11-09 07:08:24.530  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101131
+2026-11-09 07:08:24.533  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101132
+2026-11-09 07:09:24.727  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101133
+2026-11-09 07:09:24.740  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101134
+2026-11-09 07:10:24.916  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=101135
+2026-11-09 07:10:24.919  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=101136
+2026-11-09 07:11:24.972  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101137
+2026-11-09 07:11:24.973  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101138
+2026-11-09 07:12:24.993  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101139
+2026-11-09 07:12:24.997  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101140
+2026-11-09 07:13:14.482  INFO   [dev-reload] moqui_devkit::watch  Dev reload: CommsModeration.spec.js (script: read again on next use) in 57 ms
+2026-11-09 07:13:25.067  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101141
+2026-11-09 07:13:25.069  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101142
+2026-11-09 07:14:25.320  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101143
+2026-11-09 07:14:25.323  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101144
+2026-11-09 07:15:25.335  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=101145
+2026-11-09 07:15:25.337  INFO   [moqui-scheduler] core::service::jobs  submitted job job=autoApprove_OrdersDelayed run=101146
+2026-11-09 07:16:25.530  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=101147
+2026-11-09 07:16:25.532  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101148
+2026-11-09 07:17:24.685  INFO   [moqui-request-1] core::context::message  Saved
+2026-11-09 07:17:25.709  INFO   [moqui-scheduler] core::service::jobs  submitted job job=clean_DriveTempFiles_hourly run=101149
+2026-11-09 07:17:25.717  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101150
+2026-11-09 07:17:47.852  INFO   [moqui-request-3] core::context::message  Saved
+2026-11-09 07:18:25.776  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101151
+2026-11-09 07:18:25.778  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101152
+2026-11-09 07:18:59.617  INFO   [moqui-request-7] core::script::host::logger  No fields were different for contact info ORG_ZIZI_JD_EM, not updating.
+2026-11-09 07:18:59.618  INFO   [moqui-request-7] core::context::message  Account saved
+2026-11-09 07:19:25.879  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101153
+2026-11-09 07:19:25.880  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101154
+2026-11-09 07:19:59.141  INFO   [moqui-request-6] core::script::host::logger  No fields were different for contact info ORG_ZIZI_JD_EM, not updating.
+2026-11-09 07:19:59.142  INFO   [moqui-request-6] core::context::message  Account saved
+2026-11-09 07:20:17.992  INFO   [moqui-request-0] core::script::host::logger  No fields were different for contact info ORG_ZIZI_JD_EM, not updating.
+2026-11-09 07:20:17.992  INFO   [moqui-request-0] core::context::message  Account saved
+2026-11-09 07:20:25.914  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=101155
+2026-11-09 07:20:25.918  INFO   [moqui-scheduler] core::service::jobs  submitted job job=close_ResolvedCases run=101156
+2026-11-09 07:21:26.005  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=101157
+2026-11-09 07:21:26.007  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101158
+2026-11-09 07:22:06.975  INFO   [moqui-request-2] core::script::host::logger  No fields were different for contact info ORG_ZIZI_JD_EM, not updating.
+2026-11-09 07:22:06.976  INFO   [moqui-request-2] core::context::message  Account saved
+2026-11-09 07:22:15.520  INFO   [moqui-request-4] core::script::host::logger  No fields were different for contact info ORG_ZIZI_JD_EM, not updating.
+2026-11-09 07:22:15.521  INFO   [moqui-request-4] core::context::message  Account saved
+2026-11-09 07:22:26.111  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101159
+2026-11-09 07:22:26.115  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101160
+2026-11-09 07:22:29.288  INFO   [dev-reload] moqui_devkit::watch  Dev reload: Notifications.xml (screen reloaded: 3 cached screens dropped); WebrootVue.qvt.css (open pages reload); WebrootVue.qvt.js (open pages reload) in 50 ms
+2026-11-09 07:22:52.910  INFO   [dev-reload] moqui_devkit::watch  Dev reload: WebrootVue.qvt.spec.js (open pages reload) in 1 ms
+2026-11-09 07:23:26.203  INFO   [moqui-scheduler] core::service::jobs  submitted job job=clean_ClientUploads_hourly run=101161
+2026-11-09 07:23:26.213  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101162
+2026-11-09 07:23:29.715  INFO   [dev-reload] moqui_devkit::watch  Dev reload: WebrootVue.qvt.spec.js (open pages reload) in 0 ms
+2026-11-09 07:24:26.465  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101163
+2026-11-09 07:24:26.469  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101164
+2026-11-09 07:25:20.156  INFO   [dev-reload] moqui_devkit::watch  Dev reload: PartyServices.xml (service file reloaded: 39 services); PartyAccounts.spec.js (script: read again on next use) in 266 ms
+2026-11-09 07:25:26.597  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=101165
+2026-11-09 07:25:26.603  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=101166
+2026-11-09 07:26:26.685  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101167
+2026-11-09 07:26:26.694  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101168
+2026-11-09 07:27:26.702  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101169
+2026-11-09 07:27:26.705  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101170
+2026-11-09 07:28:26.791  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101171
+2026-11-09 07:28:26.804  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101172
+2026-11-09 07:29:26.867  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101173
+2026-11-09 07:29:26.869  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101174
+2026-11-09 07:30:26.914  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=101175
+2026-11-09 07:30:26.917  INFO   [moqui-scheduler] core::service::jobs  submitted job job=autoApprove_OrdersDelayed run=101176
+2026-11-09 07:31:26.981  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=101177
+2026-11-09 07:31:26.984  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101178
+2026-11-09 07:32:27.147  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101179
+2026-11-09 07:32:27.162  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101180
+2026-11-09 07:33:27.211  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101181
+2026-11-09 07:33:27.213  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101182
+2026-11-09 07:34:27.248  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101183
+2026-11-09 07:34:27.251  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101184
+2026-11-09 07:35:27.335  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=101185
+2026-11-09 07:35:27.342  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=101186
+2026-11-09 07:36:27.390  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101187
+2026-11-09 07:36:27.394  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101188
+2026-11-09 07:37:24.181  INFO   [moqui-request-3] core::context::message  Photo saved
+2026-11-09 07:37:27.590  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101189
+2026-11-09 07:37:27.593  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101190
+2026-11-09 07:38:16.616  INFO   [dev-reload] moqui_devkit::watch  Dev reload: WebrootVue.qvt.render.js (open pages reload) in 0 ms
+2026-11-09 07:38:27.792  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=101191
+2026-11-09 07:38:27.794  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=101192
+2026-11-09 07:38:52.763  INFO   [moqui-http] host  HTTP listener stopped, shutting down
+2026-11-09 07:38:52.764  INFO   [moqui-http] host  Sessions flushed
+2026-11-09 07:38:52.769  INFO   [moqui-rtc-media] host::rtc::driver  Call media stopped
+2026-11-09 07:38:53.188  INFO   [moqui-http] example::example_tool  ExampleTool destroy, counter at 0

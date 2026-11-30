@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="moquiSessionToken" content="3c52d976aaaf9f6bedfb3f0d1400ea4e8ea5a20f">
+<meta name="moqui-notify" content="/notws">
+
+
+<title>Error - Internal Error</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1976d2">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Moqui">
+<link rel="apple-touch-icon" href="/images/pwa-icon-192.png">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/libs/fontawesome/css/font-awesome.min.css?v=1a1c3e9016f">
+<link rel="stylesheet" href="/libs/material-symbols/outlined.css?v=1a1c3e9016f">
+<link rel="stylesheet" href="/css/moqui-html.css?v=1a1c3e9016f">
+<script src="/js/moqui-html.js?v=1a1c3e9016f"></script>
+</head>
+<body class="dev InternalError">
+<!-- BEGIN screen[@location=component://webroot/screen/webroot/error.xml].widgets -->
+<div class="inner"><!-- BEGIN screen[@location=component://webroot/screen/webroot/error/InternalError.xml].widgets -->
+<!-- BEGIN render-mode.text[inline][@template=true] --><main class="error-page">
+                <h1><i class="fa fa-exclamation-circle text-danger"></i> Internal Server Error (500)</h1>
+                <p class="text-danger">Error: Chromium exited before it listened: exit status: 1</p>
+                <p class="actions">
+                <a data-btn="primary" data-size="lg" href="/qapps">Go Home</a>
+                <a data-btn="primary" data-size="lg" href="#" data-history-back>Go Back</a>
+                <a data-btn="primary" data-size="lg" href="#ErrorDetail" data-dialog="ErrorDetail">See Detail</a>
+            </p>
+            </main>
+            <dialog id="ErrorDetail" style="--w:900px"><header><h4>Error Detail</h4><button type="button" class="close" data-close aria-label="Close">&times;</button></header><div class="body">
+<pre>
+Error: Chromium exited before it listened: exit status: 1
+at Error: Chromium exited before it listened: exit status: 1
+at     at xslFoTransform (native)
+at     at &lt;anonymous&gt; (eval_script:8:68)
+at     at &lt;eval&gt; (eval_script:11:3)
+at     at generated line 8: if(outputFormat===&#39;pdf&#39;){const bytes=ec.resource.xslFoTransform(effectiveOutput.printHtml,null,null,&#39;application/pdf&#39;);ec.web.response.setContentType(&#39;application/pdf&#39;);ec.web.response.setHeader(&#39;Content-Disposition&#39;,&#39;attachment; filename=&quot;Effective-prices.pdf&quot;&#39;);ec.web.response.getOutputStream().write(bytes)}else ec.web.sendTextResponse(effectiveOutput.printHtml,&#39;text/html&#39;,null)
+at     after // begin inline script
+</pre>
+            </div></dialog>
+<!-- END   render-mode.text[inline][@template=true] --><!-- END   screen[@location=component://webroot/screen/webroot/error/InternalError.xml].widgets -->
+</div>
+<!-- END   screen[@location=component://webroot/screen/webroot/error.xml].widgets -->
+
+</body>
+</html>

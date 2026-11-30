@@ -1,0 +1,225 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Search":
+    - button "Create":
+    - button "Today, Chat, Notifications":
+      - status: "5"
+    - separator
+    - button "Mail":
+      - status: "2"
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - heading "Contacts" [level=5]
+  - button "New contact":
+    - generic: New contact
+  - link "Import":
+    - /url: /qapps/Commons/Contacts/Import/Source
+    - button "Import":
+      - generic: upload_file
+      - text: Import
+  - link "Print":
+    - /url: /apps/Commons/Contacts/List?renderMode=html-print&find=Y&scope=all
+    - button "Print":
+      - generic: print
+      - text: Print
+  - button "Contacts":
+    - generic: Contacts
+  - generic "UIReview Private Person":
+    - generic: UP
+  - heading "UIReview Private Person" [level=5]
+  - button "Star":
+    - generic: star_border
+  - generic: Person · 100051
+  - link "Email":
+    - /url: /qapps/Comms/Inbox/Compose?to=uireview.private%40example.invalid&recordEntity=mantle.party.Party&recordId=100051
+    - button "Email":
+      - generic: Email
+  - button "New event":
+    - generic: New event
+  - button "New task":
+    - generic: New task
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - alert:
+    - generic: lock
+    - generic: Private · in My Contacts · Link it to a directory party to share it with your organization.
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Activity":
+      - generic: Activity
+    - tab "Calendar":
+      - generic: Calendar
+    - tab "Tasks":
+      - generic: Tasks
+    - tab "Requests":
+      - generic: Requests
+    - tab "Files":
+      - generic: Files
+    - tab "Consent":
+      - generic: Consent
+    - generic: chevron_left
+    - generic: chevron_right
+  - separator
+  - generic: Name
+  - button "Edit":
+    - generic: Edit
+  - button "Collapse Name" [expanded]:
+  - separator
+  - generic: Full name
+  - textbox "Full name": UIReview Private Person
+  - generic: Contact info
+  - link:
+    - /url: /qapps/Commons/Contacts?partyId=100051&tab=overview&showExpired=Y
+  - button "Add":
+    - generic: Add
+  - button "Collapse Contact info" [expanded]:
+  - separator
+  - link "uireview.private@example.invalid":
+    - /url: mailto:uireview.private@example.invalid
+  - generic: Email · Primary Address
+  - button:
+  - button "Remove":
+    - generic: delete
+  - link "+1 555 010-0299":
+    - /url: tel:+15550100299
+  - generic: Phone · Primary
+  - button:
+  - button "Remove":
+    - generic: delete
+  - generic: Addresses
+  - button "Add":
+    - generic: Add
+  - button "Collapse Addresses" [expanded]:
+  - separator
+  - paragraph: No address yet
+  - generic: Organization and title
+  - button "Add":
+    - generic: Add
+  - button "Collapse Organization and title" [expanded]:
+  - separator
+  - paragraph: No organization
+  - generic: Relationships
+  - button "Add":
+    - generic: Add
+  - button "Collapse Relationships" [expanded]:
+  - separator
+  - paragraph: No relationships
+  - generic: Books and groups
+  - button "Collapse Books and groups" [expanded]:
+  - separator
+  - generic: My Contacts
+  - button "Remove from the book":
+    - generic: bookmark_remove
+  - generic: Notes
+  - button "Collapse Notes" [expanded]:
+  - separator
+  - generic: New note
+  - textbox "New note"
+  - button "Add note":
+    - generic: Add note
+  - paragraph: No notes
+- tablist:
+  - tab "Today" [selected]:
+    - generic: today
+    - generic: Today
+    - status: "5"
+  - tab "Chat":
+    - generic: chat
+    - generic: Chat
+  - tab "Alerts":
+    - generic: notifications
+    - generic: Alerts
+  - tab "Call":
+    - generic: dialpad
+    - generic: Call
+  - generic: chevron_right
+- button:
+- separator
+- generic: Today
+- generic: Sunday, Nov 8
+- generic: Overdue
+- status: "3"
+- list:
+  - generic: task_alt
+  - link "Expand and collapse rows":
+    - /url: /qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-3
+  - generic: Overdue since Nov 2
+  - button "Complete Expand and collapse rows":
+    - generic: check
+  - button "Snooze Expand and collapse rows to tomorrow 9:00":
+    - generic: snooze
+  - button:
+  - generic: task_alt
+  - link "Frozen banana menu page":
+    - /url: /qapps/Projects/WorkItems/WorkItemDetail?workEffortId=BLUTH-1
+  - generic: Overdue since Fri
+  - button "Complete Frozen banana menu page":
+    - generic: check
+  - button "Snooze Frozen banana menu page to tomorrow 9:00":
+    - generic: snooze
+  - button:
+  - generic: task_alt
+  - link "Drag to re-parent":
+    - /url: /qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-4
+  - generic: Overdue since Fri
+  - button "Complete Drag to re-parent":
+    - generic: check
+  - button "Snooze Drag to re-parent to tomorrow 9:00":
+    - generic: snooze
+  - button:
+- generic: Due today
+- status: "2"
+- list:
+  - generic: task_alt
+  - link "Compare the calendar options for the team":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TODAY_DUE
+  - generic: Due 6:00 PM·with John Doe
+  - button "Complete Compare the calendar options for the team":
+    - generic: check
+  - button "Snooze Compare the calendar options for the team to tomorrow 9:00":
+    - generic: snooze
+  - button:
+  - generic: groups
+  - link "Calendar setup review":
+    - /url: /qapps/Commons/Calendar/EventDetail?workEffortId=BOSS_DEMO_TODAY_MEETING
+  - generic: Now, until 7:00 PM·with John Doe
+  - button "Snooze Calendar setup review to tomorrow 9:00":
+    - generic: snooze
+- generic: Add a task for today
+- textbox "Add a task for today"
+- button "Add":
+  - generic: add
+  - text: Add
+- generic: Projects
+- status: "2"
+- list:
+  - generic: schedule_send
+  - link "Submit your week of Oct 12 (23 h)":
+    - /url: /qapps/Projects/Time/MyTime?weekDate=2026-10-12
+  - text: Not submitted·
+  - link "Week of Oct 12":
+    - /url: /qapps/Projects/Time/TimesheetDetail?timesheetId=100005
+  - generic: schedule_send
+  - link "Submit your week of Nov 2 (37.5 h)":
+    - /url: /qapps/Projects/Time/MyTime?weekDate=2026-11-02
+  - text: Week ends·
+  - link "Week of Nov 2":
+    - /url: /qapps/Projects/Time/TimesheetDetail?timesheetId=100003
+- button "Add activity on this record":
+  - generic: Add activity on this record
+- link "Open in Commons":
+  - /url: /qapps/Commons/Home
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- tooltip "Today, Chat, Notifications"

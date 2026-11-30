@@ -1,0 +1,100 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Search":
+    - button "Create":
+    - button "Today, Chat, Notifications":
+      - status: "4"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - link "Tasks":
+    - /url: /qapps/Commons/Tasks/List
+    - generic: arrow_back
+    - text: Tasks
+  - heading "Review shared task — assign, comment and complete" [level=5]
+  - generic: Task BOSS_UI_TASK · Task
+  - generic: In Planning
+  - generic: chevron_right
+  - generic: In Progress
+  - generic: chevron_right
+  - generic: Complete
+  - button "Begin":
+    - generic: Begin
+  - button "Complete":
+    - generic: Complete
+  - button "Cancel":
+    - generic: Cancel
+  - generic: Due
+  - generic: Today 6:41 PM
+  - generic: Priority
+  - generic: "5"
+  - generic: Assignees
+  - generic "Bob Developer":
+    - generic: BD
+  - text: Bob Developer
+  - generic "Joe Developer":
+    - generic: JD
+    - generic "online"
+  - text: Joe Developer
+  - button "Reassign":
+    - generic: Reassign
+  - button "Set due":
+    - generic: Set due
+  - button "Add to Today":
+    - generic: today
+    - text: Add to Today
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Sub-tasks":
+      - generic: Sub-tasks
+    - tab "Time":
+      - generic: Time
+    - tab "Files":
+      - generic: Files
+    - tab "Chatter":
+      - generic: Chatter
+    - generic: chevron_left
+    - generic: chevron_right
+  - separator
+  - generic: Details
+  - button "Edit":
+    - generic: Edit
+  - button "Collapse Details" [expanded]:
+  - separator
+  - paragraph: Disposable Commons review work; safe to edit and complete.
+  - generic: Status
+  - textbox "Status": In Planning
+  - generic: Purpose
+  - textbox "Purpose": Task
+  - generic: Linked records
+  - button "Collapse Linked records" [expanded]:
+  - separator
+  - generic: People
+  - button "Collapse People" [expanded]:
+  - separator
+  - generic: Joe Developer (you)
+  - generic: Owner
+  - generic: Bob Developer
+  - generic: Assignee
+  - generic: Assigned
+  - generic: Joe Developer (you)
+  - generic: Assignee
+  - generic: Assigned
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- progressbar

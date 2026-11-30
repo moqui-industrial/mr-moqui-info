@@ -1,0 +1,122 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Quick create
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "6"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - generic: link
+  - generic: Linked to BOSS_UI_OTHER_TASK
+  - generic: Type
+  - radiogroup:
+    - radio "Call" [checked]:
+      - generic: Call
+    - radio "Email":
+      - generic: Email
+    - radio "To-do":
+      - generic: To-do
+    - radio "Meeting":
+      - generic: Meeting
+  - generic: Summary
+  - textbox "Summary": UI review denied activity
+  - button "Choose date for When":
+  - generic: When
+  - textbox "When": 2026-11-09 14:00
+  - button "Choose time for When":
+  - generic: Assignee
+  - generic: Joe Developer
+  - combobox "Assignee"
+  - generic: arrow_drop_down
+  - button "Schedule":
+    - generic: Schedule
+- tablist:
+  - tab "Today":
+    - generic: today
+    - generic: Today
+    - status: "6"
+  - tab "Chat":
+    - generic: chat
+    - generic: Chat
+  - tab "Alerts" [selected]:
+    - generic: notifications
+    - generic: Alerts
+    - status: "2"
+  - tab "Call":
+    - generic: dialpad
+    - generic: Call
+- button:
+- separator
+- link "Notifications · 2":
+  - /url: /qapps/Commons/Panel/Notifications?inboxEnumId=NinNotifications
+  - button "Notifications · 2":
+    - generic: Notifications · 2
+- link "Updates · 1":
+  - /url: /qapps/Commons/Panel/Notifications?inboxEnumId=NinUpdates
+  - button "Updates · 1":
+    - generic: Updates · 1
+- button:
+  - generic: done_all
+- link:
+  - /url: /qapps/Commons/Settings/Notifications
+  - generic: settings
+- link "Approval · 2":
+  - /url: /qapps/Commons/Panel/Notifications?inboxEnumId=NinNotifications&reasonEnumId=NrApproval
+  - button "Approval · 2":
+    - generic: Approval · 2
+- link "Commons · 2":
+  - /url: /qapps/Commons/Panel/Notifications?inboxEnumId=NinNotifications&appName=Commons
+  - button "Commons · 2":
+    - generic: apps
+    - text: Commons · 2
+- generic: Approvals waiting
+- status: "2"
+- list:
+  - generic: how_to_reg
+  - button "Review purchase to refuse":
+    - generic: Review purchase to refuse
+  - generic: Bob Developer · Disposable review purchase refuse · 3 min ago
+  - button "Approve":
+    - generic: check
+    - text: Approve
+  - button "Refuse":
+    - generic: Refuse
+  - generic: how_to_reg
+  - button "Review purchase to approve":
+    - generic: Review purchase to approve
+  - generic: Bob Developer · Disposable review purchase approve · 3 min ago
+  - button "Approve":
+    - generic: check
+    - text: Approve
+  - button "Refuse":
+    - generic: Refuse
+- link "Open in Commons":
+  - /url: /qapps/Commons/Notifications?inboxEnumId=NinNotifications
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- alert:
+  - generic: Work Effort BOSS_UI_OTHER_TASK not found
+  - button "X":
+    - generic: X

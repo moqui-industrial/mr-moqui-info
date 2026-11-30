@@ -1,0 +1,4 @@
+{"case": "document byte pair", "own": [200, 95, "Services catalog sample: typed product documentation, separate from generic record attachments."], "missing": [500, "application/json", true], "other": [500, "application/json", "{\n  \"errors\" : \"Error: Catalog content owner is not available\"\n}"]}
+{"case": "labels review", "codes": ["BOSS_PACK_12", "BOSS_SAMPLE"], "dimensions": [390, 844, 375]}
+{"case": "labels download", "owner": [200, "application/pdf", 47005, true], "other": [500, "application/json", false]}
+{"case": "labels printable", "owner": [200, "text/html;charset=UTF-8", 14569, false], "other": [500, "application/json", false]}

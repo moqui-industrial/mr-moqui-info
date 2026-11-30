@@ -1,0 +1,222 @@
+Projects shared terminal corrections: focused verification
+
+Framework causes and bounded changes
+- PR-UI-010: ScreenTui list cells preserve links, labels and conditional POST actions nested in containers.
+- PR-UI-011: actual Content-Disposition attachments remain bytes; navigation preserves the current page/history/focus.
+  The local --agent CLI drains downloads through the existing safe writer, with explicit success/failure feedback.
+- PR-UI-013: successful transitions and F5 refresh cached record-header levels; ordinary tab navigation keeps the cache.
+- PR-UI-014: F10 includes the focused visible row's POST/write links, preserving their confirmation and existing row dialogs.
+- Canonical Material /qapps navigation becomes /apps only at the terminal Level request boundary.
+  Explicit browser opening, external URLs, POST/JSON/Raw calls and other local mounts remain distinct.
+
+Commands and outcomes
+CARGO_BUILD_JOBS=4 cargo test -p moqui-tui --test shell --test agent
+  PASS: shell 14/14; agent 11/11. Includes query-preserving mount normalization, explicit browser/external cases,
+  row R2 confirmation/cancel/identity with no duplicate dialog, record-header write/F5 refresh, and download callback
+  exact bytes/once-only delivery/save failure. No browser or application journey is inferred.
+
+CARGO_BUILD_JOBS=4 cargo test -p moqui-core --lib screen::tests::tui::render_modes_choose_the_last_typed_match_before_fallbacks_and_keep_tui_conversion -- --exact
+  PASS: 1/1, final conditional grouped-action fixture included. The nonholder row has Read only and no action node.
+
+CARGO_BUILD_JOBS=4 cargo test -p moqui-host --lib tui::tests::a_navigation_attachment_keeps_the_screen_and_saves_the_original_bytes -- --exact
+  PASS: 1/1. Invalid UTF-8 binary bytes, attached JSON navigation-looking content, HTTP403 refusal, unchanged current page/history/focus.
+
+CARGO_BUILD_JOBS=4 ./moq build --debug -- -j4
+  PASS: debug binary built; release binary unchanged.
+  Linker warning only: __eh_frame exceeds compact-unwind table encoding size. No compile/test failure.
+
+Additional focused Print correction
+CARGO_BUILD_JOBS=4 cargo test -p moqui-tui --test shell app_links_use_the_terminal_mount_but_explicit_browser_opening_keeps_the_material_address -- --exact
+  PASS: 1/1. Explicit renderMode=html-print opens its original browser URL, preserving filters/current terminal page
+  and issuing no Level request; other navigation cases in the same feature still pass. Independent review clear.
+
+Actual terminal and transport evidence is separate in code-tui-observations.json and code-tui-retest.json.
+After the coordinator's debug restart, actual nested README.md/value.js names, exact README download bytes (68B),
+canonical MR Changes navigation and F10 thread Reopen all passed. Other reviewers observed refreshed project headers,
+Team/Allocations actions, Calendar/Request/Docs navigation, CSV and XLSX downloads in their actual terminal sessions.
+The later Print correction still awaits actual retest after the next restart.
+
+Remaining named acceptance command
+MOQUI_RUNTIME=<tmp>/boss-projects-bootstrap-2tdhjbcj mail_capture_sends=true target/debug/moqui test mr-boss --acceptance --spec ProjectsServerStatic,ProjectsTui --db fresh --junit <tmp>/projects-code-final-acceptance --log-level warn
+  PASS: 8/8, 0 skipped, 2 specs, 66.79s including38.4s fresh fixture load. ProjectsServerStatic18.17s,
+  ProjectsTui7features. Fresh /tmp/mt-44113-6e27b50 auto removed; retained review runtime was not used.
+
+Actual Git fixtures and content
+- Actual TUI branch review-code-terminal-check -> 1c3fbb80dcc0db2459f45bacf49f7189f69640f3; Git ls-remote confirms.
+- Actual TUI ReleaseDetail PRPLAN01-REL-1 creates annotated review-code/v1.0.0 tag; tag object f0239eca7b72472cb29928ef17e63c70ee2b2ead.
+- Actual browser Git Docs save fetched over Git HTTP: main dd1d88b99bba2ffad57989401644c80fdf0262ff,
+  subject Review Git-backed Docs persistence. docs/PRCODE01/Git saved review.md has expected heading and exact body.
+- Admin UI export <tmp>/review-code-export.git: 4objects; Git show README bytes match source.
+  Separate review-code-admin import: 4objects, head1c3fbb8. Dry collection/check8objects noerrors.
+- review-code-mirror file:// export fixture initial/manual fetch succeed; missing source produces visible error,
+  restoration/manual fetch succeeds. Background fetch interval then cleared via actual form.
+- review-code-admin archive confirmation cancelled, then archive/read-only Files observed and unarchive restored.
+- Joe Settings direct read shows maintainers-only notice and no admin controls. No direct mutation denial inferred.
+- PR23 organization branch pattern temporarily review-code/<KEY>-<n>-<words>, consumed in PRPLAN01 inherited settings;
+  IRON override remains IRON-<n>-<words> and IRON-1 create-branch preview remains IRON-1-work-items. Preview cancelled.
+  Organization original pattern restored, and PRPLAN01 consuming form returns original. No actual branch created there.
+
+Full application/framework gates remain deferred until the end of the review, as the user directed.
+
+Local reviewed commits integrated by coordinator
+- Framework shared terminal fixes/docs: 9ff43d2e.
+- Shared tonal label contrast: 87c3cd7c (coordinator-owned browser/CSS work).
+- BOSS scoped work counters: 2ea31374 (planning worker; independent code/settings review).
+- BOSS merge-conflict wording: 54006f92 (code/settings; independent planning review; MergeRequests6/6,2.2sfeatures).
+
+Actual authorized Code continuation (code-tui-continuation.json)
+- MR100051/!1: Joe requests changes, then approves1of1; John confirms merge. Immediate Merged header,
+  commitd029b46509db54c1fa71b36aedaf0395c92d2ccc. Real Git HTTP fetch verifies value.js2 plus Git Docs body,
+  with parentsdd1d88b99bba2ffad57989401644c80fdf0262ff and2b8f9f441130e8f9e7960a9c3a9e02cf672319d3.
+- Second MR100102/!2: new disposable review-code-status commit a75313b; Draft, Ready, Close, Reopen each confirmed,
+  with immediate matching header. It remainsOpen: automatic review rejected an extra cleanup re-close before execution.
+  The exact stated rejection reason was not retained; the earlier beyond-final-state explanation was a paraphrase.
+  No mutation occurred after that rejection.
+- Temporary Joe SSH key: actual Git SSH read and push newreview-code-ssh-transport succeed; UI removal succeeds;
+  same key then refused (Git128/publickey denied). Private/public key and own known-hosts files removed locally.
+- First temporary1-dayHTTPS token: created row but remote terminal never displayed one-time value; revoked via UI.
+  No token secret was captured or written to evidence. This led to the confirmed session-cookie followup below.
+
+Cookie and explicit-key-authority followup (new finding, after9ff43d2e)
+- Before core HTTP test: validPOST401(Session token missing), revokedkeyGET200, other-userkeyGET200,
+  cookie-onlyGET200. After: validPOST200, revokedGET401, mismatchGET401; cookie-only remains200.
+  Final same feature also checksapi_key precedence over conflictingBasic and revokes the actually used key before401.
+- CARGO_BUILD_JOBS=4 cargo test -p moqui-core --lib screen::tests::explicit_keys_revalidate_with_a_cookie_without_using_ambient_authority -- --exact
+  PASS1/1,0.18s; final6-status assertion [200,401,401,200,401,200].
+- Before real fakeHTTP redirect test: one-time value absent because response cookies were dropped.
+- CARGO_BUILD_JOBS=4 cargo test -p moqui-host --lib tui_remote::tests -- --nocapture
+  PASS5/5,0.02s. Standard in-memory cookie jar; redirect session, domain/path, remoteSecure/expiry, device key and2FA.
+  Loopback HTTP has the standard jar's trustworthy-origin exception; Secure behavior is tested against remoteHTTP/HTTPS.
+- CARGO_BUILD_JOBS=4 ./moq build --debug -- -j4
+  PASS1m49s, release untouched. Actual one-time token use/revoke retest remains pending coordinator restart.
+- Uses reqwestcookies feature scoped tohost dependency; lock addscookie0.18.2,cookie_store0.22.1,
+  psl-types2.0.11,publicsuffix2.3.0. All declareMIT/Apache-2.0 licensing. No session cookies persist to disk.
+- Coordinator independently reviewed authentication/transport source; final peer review attributed to coordinator,
+  not planning worker (who explicitly did not review latestcookie delta).
+- A rustfmt module traversal reformatted7unrelated children. Verified each equalled exactrustfmt(HEAD) output, then
+  restored all7toHEAD; only reserved cookie/authfiles anddocs remain in this followup.
+
+Final actual code and settings outcomes (code-tui-final.json; code-settings-final.json)
+- Cookie followup committed8f050b61: final actual Joe1-dayGit token displays one-time value, Git HTTP read and new
+  review-code-token-transport branch push succeed. UI revoke then same credential Git128 denied with helpers/prompts
+  disabled. SSH transport had the same read/push/revoke/denial result. Joe SSHkeys0/tokens0 at cleanup. Token secret
+  remained memory-only and was removed; evidence redacts it. Manager/Joe terminal keys forgotten locally.
+- Inline browser metadata committedeb5fdee3, app Download attributes8ff471bd: final actual README native Download
+  saved exact68B matching Git bytes; Raw emits Open in browser for the original revision URL and keeps Files open.
+  Independent time reviewer confirmed inline estimate row opens browser without JSON parse failure.
+- Explicit html-print actual terminal action emits Open in browser for original filtered print URL and retains page;
+  coordinator owns actual browser/output inspection. No PDF-engine success inferred from the handoff.
+- Webhook outcome committed6e715048: authorized local /ok returns200+Delivered; /fail returns503+Test delivery failed,
+  and persisted history Retrying. Own local receiver verified ping repository identity and HMAC on both. Both hooks
+  deleted to Webhooks0; receiver stopped/no listener62867. Coordinator restored runtime-only private-network exception.
+  Before correction503 incorrectly said Ping delivered(503); focused existing hosting test failed before, passes1/1
+  after0.46s. No public provider was contacted.
+- Conditional cell sections committeda90af8c3: existing macro test extended in the same render, two rows and true/false
+  section/action/error branches. Before7vs9links failed; after1/1pass0.06s. Debug build39.90s. Independent root review clear.
+  Actual TypeList Research Offer/Stop offering correctly affects QuickCreate radio; reopened icon retains changed Test,
+  then icon restored Research and offered list restored original6. Second consumer Time.WorkTypeList General Office
+  Offer affects QuickTime dropdown, Stop offering removes it; original8worktypes restored. This confirms both live
+  branches and row identity, separately from macro fixture.
+- PR23 time policy futureY->N: tomorrow QuickTime submit refused 'Time is not logged on future days' and retained date,
+  hours/comment; no entry created. Original complete policy restored, including futureY and needItemN.
+- PR23 Default workflow InPlanning->InProgress renamed Begin->Review begin; PRCODE01-1 header consumes Review begin;
+  restored Begin and reopened header confirms. Invalid self-transition refused with selected values retained.
+- PR23 disposable label source100051 applied PRCODE01-1; merge into destination100052 confirms1item moved and task
+  shows destination only. Association removed, remaining destination deleted; original4labels restored.
+- PR23 disposable request category saved, reopened Intake parent selector lists its name; delete confirmed, original
+  3categories restored. Projects NewRequest/SharedRequestDetail have no category selector by authored design, so no
+  request category assignment consumer claimed. No extra CustomerService journey added.
+- Only new retained settings consumer is disposable taskPRCODE01-1 Review settings consumer; original config restored.
+
+Coverage limits for final ledger reconciliation
+- MR100102 remains Open per authorized Draft/Ready/Close/Reopen final state; auto-review rejected an extra cleanup
+  re-close, so it was retained. No need to alter mergedMR100051. No linked-work completion, changed-head/conflict/
+  external-CI/outdated-thread recovery was observed live in this code fixture. Focused regression/acceptance coverage
+  must be labeled separately. Source archive action absent from current native Files UI; actual raw/native file,
+  branch/tag, import/export, archive/unarchive and mirror success/failure were exercised.
+- No live malformed/duplicate SSHkey or expired-token journey, removed-project-role protected push, or authenticated
+  direct-admin POST denial is claimed. Joe admin controls were absent on direct Settings read.
+- Real native-browser200percent zoom was explicitly user-deferred; root owns browser/Standard/embedded-terminal
+  coverage. No second-staff Docs notification/review continuation or release status transition is claimed here.
+
+PR-UI-036 merged Material checkbox defaults
+- Coordinator actual browser: ACME repository-sharing checkbox N->checked->Save twice reports success but remainsN.
+- Source: ScreenQvt.addValue initialized soleYcheck from persistedN as ['N']; q-option-group addsY preservingN,
+  m-form submits both. Server-static and standalone checkbox paths already filter unavailable values.
+- Bounded merged generator fix filters initial checked values to available option keys, preserving all-checked and
+  valid multi-choice values. No BOSS service coercion or permissions changed. Independent coordinator review clear.
+- Existing real fields fixture/golden extended on same render. Before ['N']/['A','Z','B'] fails; after []/['A','B']
+  passes, and existingY/all-checked retained. Core exact feature1/1pass0.17s, final withoutgoldenupdate also1/1pass.
+- Existing mounted checkbox feature now exercises actual m-check+m-form: toggled flag posts oneY, untouchedY staysY,
+  validA/B posts both; toggling flags off leaves no staleN/Y. Focused existing feature1/1pass5.34s(spec6.54s),0skip.
+- Full debug WebrootVue.qvt offline run34/34functional featuresPASS but overallFAIL due15s specbudget23.14s.
+  No baseline attribution proved and no budget raised. Coordinator final release framework gate decides currentstatus.
+- Incremental debug build43.57sPASS, existing linker unwind-size warning only; release untouched. Actual browser
+  sharing and secondconsumer retests are coordinator-owned after coordinated restart.
+- Coordinator actual newdebug retestPASS: ACME shareRepositoriesN->Y save/reload checked; Sheldon Code lists
+  acme-portal, reads README in read-only view without Settings/NewMR; restoredN then sameclient directrepoURL
+  refused Notavailable. Secondconsumer SettingsTime futureY->N save/reload unchecked->Y save/reload checked;
+  otherflags and workingdays1..5 retained. All bounded preferences restored. These are browser observations by
+  coordinator, separate from the focused generated-template/mounted-component regressions above.
+
+PR-UI-037 static row controls inside sections
+- Coordinator retained browser AX twice shows every Time.WorkTypeList Offer/Stop offering disabled, while sibling
+  Up/Down, NewWorkType and policySave enabled for JohnADMIN. Time server-static=qvt has no authored disablecondition.
+- Sourceconfirmed: ScreenQvtStatic renderNode emits nested section controls with mqDisable_key!==false; row_extras_of
+  only projected direct field children, so nested keys missing and failclosed disabled. Direct Up/Down keys existed.
+- Bounded statics.rs recursion now follows original assembledMNodes through containers/action-free sections, choosing
+  activewidgets/fail-widgets via existing expression/XMLCondition checks. Existing transition permissions unchanged.
+  Unsupported sectionactions keep controls unavailable and log; nestedform/iterate scope support not added. Nonsecurity
+  wrapper failures log and continue independent cells; security errors still propagate.
+- Same existing DisabledRowsavailabilityfeature extended, no extra render. Meaningful before fails exactcachedtemplate
+  nestedtrue key absent(None vsSome false),0.18s. Final after1/1PASS0.17s covers rowAallowed/rowBdenied exactkeys,
+  attribute true/fail and XMLcompare branches, containerancestry, inactivekeyabsence and unscopedaction exclusion/noLEAK.
+- Three owned files: screen/statics.rs, screen/tests/statics.rs, existing Static/Static/Disabled.xml. Own diff--check clean.
+  Independent review/debugbuild/actualbrowserretest and finalrelease/frameworkgates are coordinator checkpoints.
+- Coordinator independent source review clear. Final complete statics namespace, without UPDATE_GOLDEN:38/38PASS,
+  0skip,1.17s. No generated expectation changes from this batch. Incremental debug build22.50sPASS (existing linker
+  unwind-size warning only). Coordinator owns actualbrowser followup and fullgates.
+- `CARGO_BUILD_JOBS=4 cargo clippy -p moqui-core --all-targets -- -D warnings`:PASS exit0,36.84s.
+
+Final core memory test-isolation followup
+- Final full-framework Cargo phase observed two unchanged memory-test assumptions fail under concurrency:
+  global fragmented-shed delta2 vs1, and cache stress TLSruntime identity changed. Engine fragmentation is deliberately
+  wallclock-timed(5schecks), while the shed counter is process-global. Focused before memorynamespace5/5PASS1.24s.
+- Approved correction is cfg(test) only: a TLS RAIIguard suppresses fragmentation drops solely during cache-bound
+  stress and restorespriorvalue onDrop. Pressure/OOM policy remains active; ptridentity/live20MiB assertions retained.
+  Fragmented-runtime test allows additional globalcounter increments while450survivors/ownmarkerundefined/freshmath/
+  reserved8MiB continue to prove its own drop. No production behavior or budget changed. Root+timeagent sourceclear.
+- Literal fullcore command: CARGO_BUILD_JOBS=4 cargo test -p moqui-core --lib
+  Correct-permission defaultparallel runPASS1636/0failed/4ignored,52.81s,exit0.
+  Log:<tmp>/projects-review-memory-core-after-network.log
+  First sandbox attemptPASSmemory5 but13unrelatedlocalHTTPfixturebind failuresOperationNotPermitted(1623/13/4),
+  retained separately:<tmp>/projects-review-memory-core-after.log. This is not recorded as a functional pass.
+- Literal focused after: CARGO_BUILD_JOBS=4 cargo test -p moqui-core --lib script::oxide::memory_tests:: -- --nocapture
+  PASS5/5,0ignored,1.21s,exit0. Log:<tmp>/projects-review-memory-focused-after.log
+- Local lint command: CARGO_BUILD_JOBS=4 cargo clippy -p moqui-core --all-targets -- -D warnings
+  PASSexit0,6.55s. Log:<tmp>/projects-review-memory-clippy-after.log
+- Exactly engine.rs+memory_tests.rs,20insertions/1deletion; unrelated formatterhunks removed before checks. No release
+  rebuild requested for cfg(test)-only change; coordinator owns final full-framework gate reconciliation.
+
+Closing framework edge/SIP fixture readiness followup
+- Full default workspace integration saw one existing all-in-one SIP case fail at sip.rs83: the trunk got noREGISTER
+  (isolatedchild9.41s). The shared helper serves bothtrunks, so the log does not establish whichbranch failed.
+- Existing exact allfeatures binary before change:
+  CARGO_BUILD_JOBS=4 target/debug/deps/it-cbd341dc489c3361 edge_allinone::own_numbers_and_phones_stay_on_the_server_and_the_nodes_go_to_it --exact --nocapture
+  PASS1/1,10.95s. Log:<tmp>/projects-review-edge-register-focused.log
+- Read-only order evidence: SIP host spawns engine and own-registration thread separately(sip/mod.rs563/573), first
+  heartbeatasync(register_loop599–610). Childready does not waitforheartbeat. Voice.js188/233/1092 reloads onlylive
+  SipNode targets. EdgeLink Work.start740 spawns localrowkeeper935 before statusLinked743, without awaiting rowwrite.
+  Bothtrunks use the childengine but lookupits reloadtarget in distinct child/localDBs. This proves a latent readiness
+  window; it does not prove which originalREGISTER missed.
+- One fixture file adds16lines: nativegetVoiceStatus exactserver.node/livebool readiness waits before bothtrunkstores,
+  existing5sboundedwaithelper, unchanged5sREGISTERdeadline/allscenarioassertions. No production behavior/budget change.
+  Root+timeagent independent source reviews clear; diff--checkclean.
+- Focused after literalcommand(requiredpermissionsforlocalPG/UDP):
+  CARGO_BUILD_JOBS=4 cargo test -p moqui-host --test it edge_allinone::own_numbers_and_phones_stay_on_the_server_and_the_nodes_go_to_it -- --exact --nocapture
+  PASS1/1,0ignored,10.48s(child10.47s). Cargo compiled defaultMaximal graphvariant in1m16s; no releasebuild.
+  Log:<tmp>/projects-review-edge-register-after.log
+- Local lint literalcommand:
+  CARGO_BUILD_JOBS=4 cargo clippy -p moqui-host --test it -- -D warnings
+  PASSexit0,1m03s. Log:<tmp>/projects-review-edge-register-clippy.log
+- Coordinator owns fixturecommit and final complete framework rerun; no other checks or sourceedits pending here.

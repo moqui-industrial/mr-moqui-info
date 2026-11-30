@@ -1,0 +1,6 @@
+2026-11-10 03:52:12.798  INFO   [main] host::test_client  {"freshTranslationHidden":{"markReviewed":"false","targetText":"Nom français café 日本語"},"currentSourceRevision":"2b7c649783d98e0947430e85220b6c203ba7e3a6fc31a26c51f05554cbf89746"}
+2026-11-10 03:52:15.086  INFO   [main] host::test_client  {"productId":"UI_REC_1794282729178_6aljc","sourceId":"100104","targetId":"100105","staleDraftPreserved":true,"targetLocale":"fr","clearedText":""}
+ContentToolsRecovery > translation stale source preserves draft, then Unicode save and explicit clear keep the selected locale  PASSED (5.96s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 6.25s
+Output: /tmp/products-review-native/out/translation-recovery

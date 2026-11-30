@@ -1,0 +1,74 @@
+{
+  "host": {
+    "link": "100002",
+    "session": "100002",
+    "leg": "100004"
+  },
+  "joined": {
+    "admission": "waiting",
+    "reason": null
+  },
+  "waiting": {
+    "admission": "waiting",
+    "callStatus": "active",
+    "people": [],
+    "recording": null
+  },
+  "fields": [
+    "reasonCode",
+    "errors",
+    "call"
+  ],
+  "participantFields": [
+    "callSessionId",
+    "stage",
+    "stageRevision",
+    "shareModeEnumId",
+    "kind",
+    "status",
+    "revision",
+    "chatRoomId",
+    "video",
+    "startedByUserId",
+    "startedByName",
+    "startedDate",
+    "ringExpireDate",
+    "answeredDate",
+    "endedDate",
+    "endReason",
+    "encryptionMode",
+    "e2ee",
+    "direct",
+    "participants",
+    "myLegId",
+    "myLegStatus",
+    "transfer",
+    "url"
+  ],
+  "participants": [
+    {
+      "callParticipantId": "100004",
+      "displayName": "John Doe",
+      "admission": "admitted"
+    },
+    {
+      "callParticipantId": "100005",
+      "displayName": "C review visitor",
+      "admission": "waiting"
+    }
+  ],
+  "denied": true,
+  "after": {
+    "admission": "gone",
+    "callStatus": null,
+    "people": [],
+    "recording": null
+  },
+  "expire": {
+    "callLinkId": "100002"
+  },
+  "expired": {
+    "errors": "This link has expired or was not found."
+  },
+  "expiredPage": "Link not available\n\nThis link has expired or was not found.\n\nAsk the person who shared it for a new link."
+}

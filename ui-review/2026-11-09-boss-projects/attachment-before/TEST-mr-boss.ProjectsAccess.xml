@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.ProjectsAccess" tests="1" failures="1" errors="0" skipped="0" time="1.622">
+  <properties><property name="file" value="mr-boss/test/Projects/ProjectsAccess.spec.js"/></properties>
+  <testcase name="a client&apos;s request files exclude internal and unclassified content from lists and direct downloads" classname="mr-boss.ProjectsAccess" time="0.577"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-boss/test/Projects/ProjectsAccess.spec.js:742]
+Condition not satisfied:
+
+client.list.json.fileList.length == 1
+|      |    |    |        |      |
+|      |    |    |        3      false
+|      |    |    [{&quot;contentKey&quot;:&quot;{\&quot;requestContentId\&quot;:\&quot;BOSS_TEST_CLIENT_FILE_INTERNAL\&quot;}&quot;,&quot;fileName&quot;:&quot;projects-c...
+|      |    {&quot;visible&quot;:true,&quot;record&quot;:{&quot;title&quot;:&quot;Export the portal&apos;s users to a spreadsheet&quot;,&quot;typeLabel&quot;:&quot;Reque...
+|      {&quot;status&quot;:200,&quot;errors&quot;:&quot;&quot;,&quot;output&quot;:&quot;{\n  \&quot;visible\&quot; : true,\n  \&quot;record\&quot; : {\n    \&quot;title\&quot; : \...
+{&quot;list&quot;:{&quot;status&quot;:200,&quot;errors&quot;:&quot;&quot;,&quot;output&quot;:&quot;{\n  \&quot;visible\&quot; : true,\n  \&quot;record\&quot; : {\n    \&quot;tit...
+</failure></testcase>
+</testsuite>

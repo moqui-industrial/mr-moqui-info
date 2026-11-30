@@ -1,0 +1,879 @@
+## Step 217: AUDIT ordinary manager own synthetic employee-time worker input absent
+
+```text
+go /apps/Projects/Time/TimeEntries/EditEntry?timeEntryId=100051
+elements
+path /apps/Projects/Time/TimeEntries/EditEntry?timeEntryId=100051
+title Projects ▸ Time ▸ TimeEntries ▸ Time entry
+focus text RatesForm.clientHourRate "Client rate (an hour)"
+overlay none
+ Projects ▸ Time ▸ TimeEntries ▸ Time entry                                                                                           Updates 3  projects.review.manager  Mon 15:53
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Time entries
+     Home                │ [ Print ]  [ Import ]  [ My time ]  [ Log time… ]
+     Projects            │ [ This week ]
+     Work items          │ [ Last week ]
+     Requests            │ [ This month ]
+     Code                │ [ Unbilled ]
+     Time                │ [ Not on a work item ]
+     Resources           │ [ All ]
+     Billing             │ ┌─ This week · 3 entries ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │       Edit            Day / Person            Work item / Project                      Hours / Break Work type / Billable                           ▸│
+     Settings            │ │ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────                           │
+ ▾ Home                  │ │   [ ] [ Sym o edit… ] Wed, Nov 11 15:00–17:00 PRTIME01-1 PRTIME task for terminal time 2             Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   [ ] [ Sym o edit… ] Tue, Nov 10 15:00–16:15 PRTIME01-1 PRTIME task for terminal time 1.25          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   [ ] [ Sym o edit… ] Mon, Nov 9 20:47–20:49  PRTIME01-1 PRTIME task for terminal time 0.02          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   Rows 1–3 of 3 · Page 1/1   Find: List = thisWeek                                                                                                   │
+                         │ │ [ Move… ]  [ Work type… ]                                                                                                                            │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ ┃ Its week is submitted: return or reopen it to change the time                                                                                        │
+                         │ ┃ Joe Developer · Mon, Oct 12 · 2.5 h · PRTIME01-1 PRTIME task for terminal time                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Rates ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Set by hand, the rates stay as given; Find again takes them from the rates of the project, person and work type.                                     │
+                         │ │ The worker rate of an employee is their pay, set by payroll.                                                                                         │
+                         │ │ Client rate (an hour)  : [[[150]] [[____]]]                                                                                                                  │
+                         │ │ < Save rates >                                                                                                                                       │
+                         │ │ Find again                                                                                                                                           │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Client rate (an hour)
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+ #1 link      widgets/container[0]/link[0] Print
+ #2 link      widgets/container[0]/link[1] Import
+ #3 link      widgets/container[0]/link[2] My time
+ #4 dialog    LogTimeDialog                Log time
+ #5 link      widgets/link                 This week
+ #6 link      fail-widgets/link            Last week
+ #7 link      fail-widgets/link~2          This month
+ #8 link      fail-widgets/link~3          Unbilled
+ #9 link      fail-widgets/link~4          Not on a work item
+ #10 link      fail-widgets/link~5          All
+ #11 list      TimeEntryList                TimeEntryList (3 rows) [find: do Find]
+ #12 dialog    TimeEntryList.action0        Move the selected entries to a work item
+ #13 dialog    TimeEntryList.action1        Work type of the selected entries
+>#14 text      RatesForm.clientHourRate     Client rate (an hour) = "150"
+ #15 button    RatesForm.submitButton       Save rates
+ #16 link      widgets/container-box/box-body/link Find again
+--- ok
+
+```
+
+## Step 218: AUDIT separate payroll identity offered worker70 edit on same synthetic entry
+
+```text
+go /apps/Projects/Time/TimeEntries/EditEntry?timeEntryId=100051
+elements
+path /apps/Projects/Time/TimeEntries/EditEntry?timeEntryId=100051
+title Projects ▸ Time ▸ TimeEntries ▸ Time entry
+focus text RatesForm.clientHourRate "Client rate (an hour)"
+overlay none
+ Projects ▸ Time ▸ TimeEntries ▸ Time entry                                                                                                      projects.review.payroll  Mon 15:53
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Time entries
+     Home                │ [ Print ]  [ Import ]  [ My time ]  [ Log time… ]
+     Projects            │ [ This week ]
+     Work items          │ [ Last week ]
+     Requests            │ [ This month ]
+     Code                │ [ Unbilled ]
+     Time                │ [ Not on a work item ]
+     Resources           │ [ All ]
+     Billing             │ ┌─ This week · 3 entries ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │       Edit            Day / Person            Work item / Project                      Hours / Break Work type / Billable                           ▸│
+     Settings            │ │ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────                           │
+ ▾ Home                  │ │   [ ] [ Sym o edit… ] Wed, Nov 11 15:00–17:00 PRTIME01-1 PRTIME task for terminal time 2             Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Tue, Nov 10 15:00–16:15 PRTIME01-1 PRTIME task for terminal time 1.25          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Mon, Nov 9 20:47–20:49  PRTIME01-1 PRTIME task for terminal time 0.02          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   Rows 1–3 of 3 · Page 1/1   Find: List = thisWeek                                                                                                   │
+                         │ │ [ Move… ]  [ Work type… ]                                                                                                                            │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ ┃ Its week is submitted: return or reopen it to change the time                                                                                        │
+                         │ ┃ Joe Developer · Mon, Oct 12 · 2.5 h · PRTIME01-1 PRTIME task for terminal time                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Rates ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Set by hand, the rates stay as given; Find again takes them from the rates of the project, person and work type.                                     │
+                         │ │ Client rate (an hour)  : [[[150]] [[____]]]                                       Worker rate (an hour)  : [      70]                                        │
+                         │ │ < Save rates >                                                                                                                                       │
+                         │ │ Find again                                                                                                                                           │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Client rate (an hour)
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+ #1 link      widgets/container[0]/link[0] Print
+ #2 link      widgets/container[0]/link[1] Import
+ #3 link      widgets/container[0]/link[2] My time
+ #4 dialog    LogTimeDialog                Log time
+ #5 link      widgets/link                 This week
+ #6 link      fail-widgets/link            Last week
+ #7 link      fail-widgets/link~2          This month
+ #8 link      fail-widgets/link~3          Unbilled
+ #9 link      fail-widgets/link~4          Not on a work item
+ #10 link      fail-widgets/link~5          All
+ #11 list      TimeEntryList                TimeEntryList (3 rows) [find: do Find]
+ #12 dialog    TimeEntryList.action0        Move the selected entries to a work item
+ #13 dialog    TimeEntryList.action1        Work type of the selected entries
+>#14 text      RatesForm.clientHourRate     Client rate (an hour) = "150"
+ #15 text      RatesForm.vendorHourRate     Worker rate (an hour) = "70"
+ #16 button    RatesForm.submitButton       Save rates
+ #17 link      widgets/container-box/box-body/link Find again
+--- ok
+
+```
+
+## Step 219: AUDIT authorized payroll changes own synthetic time worker70to71 and fresh readback
+
+```text
+set Worker rate (an hour) 71
+do Save rates
+go /apps/Projects/Time/TimeEntries/EditEntry?timeEntryId=100051
+key F5
+elements
+path /apps/Projects/Time/TimeEntries/EditEntry?timeEntryId=100051
+title Projects ▸ Time ▸ TimeEntries ▸ Time entry
+focus text RatesForm.vendorHourRate "Worker rate (an hour)"
+overlay none
+ Projects ▸ Time ▸ TimeEntries ▸ Time entry                                                                                                      projects.review.payroll  Mon 15:53
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Time entries
+     Home                │ [ Print ]  [ Import ]  [ My time ]  [ Log time… ]
+     Projects            │ [ This week ]
+     Work items          │ [ Last week ]
+     Requests            │ [ This month ]
+     Code                │ [ Unbilled ]
+     Time                │ [ Not on a work item ]
+     Resources           │ [ All ]
+     Billing             │ ┌─ This week · 3 entries ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │       Edit            Day / Person            Work item / Project                      Hours / Break Work type / Billable                           ▸│
+     Settings            │ │ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────                           │
+ ▾ Home                  │ │   [ ] [ Sym o edit… ] Wed, Nov 11 15:00–17:00 PRTIME01-1 PRTIME task for terminal time 2             Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Tue, Nov 10 15:00–16:15 PRTIME01-1 PRTIME task for terminal time 1.25          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Mon, Nov 9 20:47–20:49  PRTIME01-1 PRTIME task for terminal time 0.02          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   Rows 1–3 of 3 · Page 1/1   Find: List = thisWeek                                                                                                   │
+                         │ │ [ Move… ]  [ Work type… ]                                                                                                                            │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ ┃ Its week is submitted: return or reopen it to change the time                                                                                        │
+                         │ ┃ Joe Developer · Mon, Oct 12 · 2.5 h · PRTIME01-1 PRTIME task for terminal time                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Rates ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Set by hand, the rates stay as given; Find again takes them from the rates of the project, person and work type.                                     │
+                         │ │ Client rate (an hour)  : [     150]                                       Worker rate (an hour)  : [[[71]] [[_____]]]•                                       │
+                         │ │ < Save rates >                                                                                                                                       │
+                         │ │ Find again                                                                                                                                           │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Worker rate (an hour)
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Projects/Time/TimeEntries?workEffortId=
+title Projects ▸ Time ▸ Time entries
+focus link widgets/container[0]/link[0] "Print"
+overlay none
+message Rates saved
+ Projects ▸ Time ▸ Time entries                                                                                                                  projects.review.payroll  Mon 15:53
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Time entries
+     Home                │ [[[ Print ]]]  [ Import ]  [ My time ]  [ Log time… ]
+     Projects            │ [ This week ]
+     Work items          │ [ Last week ]
+     Requests            │ [ This month ]
+     Code                │ [ Unbilled ]
+     Time                │ [ Not on a work item ]
+     Resources           │ [ All ]
+     Billing             │ ┌─ This week · 3 entries ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │       Edit            Day / Person            Work item / Project                      Hours / Break Work type / Billable                           ▸│
+     Settings            │ │ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────                           │
+ ▾ Home                  │ │   [ ] [ Sym o edit… ] Wed, Nov 11 15:00–17:00 PRTIME01-1 PRTIME task for terminal time 2             Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Tue, Nov 10 15:00–16:15 PRTIME01-1 PRTIME task for terminal time 1.25          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Mon, Nov 9 20:47–20:49  PRTIME01-1 PRTIME task for terminal time 0.02          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   Rows 1–3 of 3 · Page 1/1   Find: List = thisWeek                                                                                                   │
+                         │ │ [ Move… ]  [ Work type… ]                                                                                                                            │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Rates saved
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Projects/Time/TimeEntries/EditEntry?timeEntryId=100051
+title Projects ▸ Time ▸ TimeEntries ▸ Time entry
+focus text RatesForm.clientHourRate "Client rate (an hour)"
+overlay none
+ Projects ▸ Time ▸ TimeEntries ▸ Time entry                                                                                                      projects.review.payroll  Mon 15:53
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Time entries
+     Home                │ [ Print ]  [ Import ]  [ My time ]  [ Log time… ]
+     Projects            │ [ This week ]
+     Work items          │ [ Last week ]
+     Requests            │ [ This month ]
+     Code                │ [ Unbilled ]
+     Time                │ [ Not on a work item ]
+     Resources           │ [ All ]
+     Billing             │ ┌─ This week · 3 entries ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │       Edit            Day / Person            Work item / Project                      Hours / Break Work type / Billable                           ▸│
+     Settings            │ │ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────                           │
+ ▾ Home                  │ │   [ ] [ Sym o edit… ] Wed, Nov 11 15:00–17:00 PRTIME01-1 PRTIME task for terminal time 2             Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Tue, Nov 10 15:00–16:15 PRTIME01-1 PRTIME task for terminal time 1.25          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Mon, Nov 9 20:47–20:49  PRTIME01-1 PRTIME task for terminal time 0.02          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   Rows 1–3 of 3 · Page 1/1   Find: List = thisWeek                                                                                                   │
+                         │ │ [ Move… ]  [ Work type… ]                                                                                                                            │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ ┃ Its week is submitted: return or reopen it to change the time                                                                                        │
+                         │ ┃ Joe Developer · Mon, Oct 12 · 2.5 h · PRTIME01-1 PRTIME task for terminal time                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Rates ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Set by hand, the rates stay as given; Find again takes them from the rates of the project, person and work type.                                     │
+                         │ │ Client rate (an hour)  : [[[150]] [[____]]]                                       Worker rate (an hour)  : [      71]                                        │
+                         │ │ < Save rates >                                                                                                                                       │
+                         │ │ Find again                                                                                                                                           │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Client rate (an hour)
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Projects/Time/TimeEntries/EditEntry?timeEntryId=100051
+title Projects ▸ Time ▸ TimeEntries ▸ Time entry
+focus text RatesForm.clientHourRate "Client rate (an hour)"
+overlay none
+ Projects ▸ Time ▸ TimeEntries ▸ Time entry                                                                                                      projects.review.payroll  Mon 15:53
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Time entries
+     Home                │ [ Print ]  [ Import ]  [ My time ]  [ Log time… ]
+     Projects            │ [ This week ]
+     Work items          │ [ Last week ]
+     Requests            │ [ This month ]
+     Code                │ [ Unbilled ]
+     Time                │ [ Not on a work item ]
+     Resources           │ [ All ]
+     Billing             │ ┌─ This week · 3 entries ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │       Edit            Day / Person            Work item / Project                      Hours / Break Work type / Billable                           ▸│
+     Settings            │ │ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────                           │
+ ▾ Home                  │ │   [ ] [ Sym o edit… ] Wed, Nov 11 15:00–17:00 PRTIME01-1 PRTIME task for terminal time 2             Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Tue, Nov 10 15:00–16:15 PRTIME01-1 PRTIME task for terminal time 1.25          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Mon, Nov 9 20:47–20:49  PRTIME01-1 PRTIME task for terminal time 0.02          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   Rows 1–3 of 3 · Page 1/1   Find: List = thisWeek                                                                                                   │
+                         │ │ [ Move… ]  [ Work type… ]                                                                                                                            │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ ┃ Its week is submitted: return or reopen it to change the time                                                                                        │
+                         │ ┃ Joe Developer · Mon, Oct 12 · 2.5 h · PRTIME01-1 PRTIME task for terminal time                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Rates ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Set by hand, the rates stay as given; Find again takes them from the rates of the project, person and work type.                                     │
+                         │ │ Client rate (an hour)  : [[[150]] [[____]]]                                       Worker rate (an hour)  : [      71]                                        │
+                         │ │ < Save rates >                                                                                                                                       │
+                         │ │ Find again                                                                                                                                           │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Client rate (an hour)
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+ #1 link      widgets/container[0]/link[0] Print
+ #2 link      widgets/container[0]/link[1] Import
+ #3 link      widgets/container[0]/link[2] My time
+ #4 dialog    LogTimeDialog                Log time
+ #5 link      widgets/link                 This week
+ #6 link      fail-widgets/link            Last week
+ #7 link      fail-widgets/link~2          This month
+ #8 link      fail-widgets/link~3          Unbilled
+ #9 link      fail-widgets/link~4          Not on a work item
+ #10 link      fail-widgets/link~5          All
+ #11 list      TimeEntryList                TimeEntryList (3 rows) [find: do Find]
+ #12 dialog    TimeEntryList.action0        Move the selected entries to a work item
+ #13 dialog    TimeEntryList.action1        Work type of the selected entries
+>#14 text      RatesForm.clientHourRate     Client rate (an hour) = "150"
+ #15 text      RatesForm.vendorHourRate     Worker rate (an hour) = "71"
+ #16 button    RatesForm.submitButton       Save rates
+ #17 link      widgets/container-box/box-body/link Find again
+--- ok
+
+```
+
+## Step 220: AUDIT manager still cannot see or edit changed worker71 on same source
+
+```text
+key F5
+elements
+path /apps/Projects/Time/TimeEntries/EditEntry?timeEntryId=100051
+title Projects ▸ Time ▸ TimeEntries ▸ Time entry
+focus text RatesForm.clientHourRate "Client rate (an hour)"
+overlay none
+ Projects ▸ Time ▸ TimeEntries ▸ Time entry                                                                                           Updates 3  projects.review.manager  Mon 15:53
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Time entries
+     Home                │ [ Print ]  [ Import ]  [ My time ]  [ Log time… ]
+     Projects            │ [ This week ]
+     Work items          │ [ Last week ]
+     Requests            │ [ This month ]
+     Code                │ [ Unbilled ]
+     Time                │ [ Not on a work item ]
+     Resources           │ [ All ]
+     Billing             │ ┌─ This week · 3 entries ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │       Edit            Day / Person            Work item / Project                      Hours / Break Work type / Billable                           ▸│
+     Settings            │ │ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────                           │
+ ▾ Home                  │ │   [ ] [ Sym o edit… ] Wed, Nov 11 15:00–17:00 PRTIME01-1 PRTIME task for terminal time 2             Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   [ ] [ Sym o edit… ] Tue, Nov 10 15:00–16:15 PRTIME01-1 PRTIME task for terminal time 1.25          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   [ ] [ Sym o edit… ] Mon, Nov 9 20:47–20:49  PRTIME01-1 PRTIME task for terminal time 0.02          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   Rows 1–3 of 3 · Page 1/1   Find: List = thisWeek                                                                                                   │
+                         │ │ [ Move… ]  [ Work type… ]                                                                                                                            │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ ┃ Its week is submitted: return or reopen it to change the time                                                                                        │
+                         │ ┃ Joe Developer · Mon, Oct 12 · 2.5 h · PRTIME01-1 PRTIME task for terminal time                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Rates ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Set by hand, the rates stay as given; Find again takes them from the rates of the project, person and work type.                                     │
+                         │ │ The worker rate of an employee is their pay, set by payroll.                                                                                         │
+                         │ │ Client rate (an hour)  : [[[150]] [[____]]]                                                                                                                  │
+                         │ │ < Save rates >                                                                                                                                       │
+                         │ │ Find again                                                                                                                                           │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Client rate (an hour)
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+ #1 link      widgets/container[0]/link[0] Print
+ #2 link      widgets/container[0]/link[1] Import
+ #3 link      widgets/container[0]/link[2] My time
+ #4 dialog    LogTimeDialog                Log time
+ #5 link      widgets/link                 This week
+ #6 link      fail-widgets/link            Last week
+ #7 link      fail-widgets/link~2          This month
+ #8 link      fail-widgets/link~3          Unbilled
+ #9 link      fail-widgets/link~4          Not on a work item
+ #10 link      fail-widgets/link~5          All
+ #11 list      TimeEntryList                TimeEntryList (3 rows) [find: do Find]
+ #12 dialog    TimeEntryList.action0        Move the selected entries to a work item
+ #13 dialog    TimeEntryList.action1        Work type of the selected entries
+>#14 text      RatesForm.clientHourRate     Client rate (an hour) = "150"
+ #15 button    RatesForm.submitButton       Save rates
+ #16 link      widgets/container-box/box-body/link Find again
+--- ok
+
+```
+
+## Step 221: AUDIT manager allowed client-only Save omits inaccessible worker rate
+
+```text
+do Save rates
+path /apps/Projects/Time/TimeEntries?workEffortId=
+title Projects ▸ Time ▸ Time entries
+focus link widgets/container[0]/link[0] "Print"
+overlay none
+message Rates saved
+ Projects ▸ Time ▸ Time entries                                                                                                       Updates 3  projects.review.manager  Mon 15:54
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Time entries
+     Home                │ [[[ Print ]]]  [ Import ]  [ My time ]  [ Log time… ]
+     Projects            │ [ This week ]
+     Work items          │ [ Last week ]
+     Requests            │ [ This month ]
+     Code                │ [ Unbilled ]
+     Time                │ [ Not on a work item ]
+     Resources           │ [ All ]
+     Billing             │ ┌─ This week · 3 entries ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │       Edit            Day / Person            Work item / Project                      Hours / Break Work type / Billable                           ▸│
+     Settings            │ │ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────                           │
+ ▾ Home                  │ │   [ ] [ Sym o edit… ] Wed, Nov 11 15:00–17:00 PRTIME01-1 PRTIME task for terminal time 2             Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   [ ] [ Sym o edit… ] Tue, Nov 10 15:00–16:15 PRTIME01-1 PRTIME task for terminal time 1.25          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   [ ] [ Sym o edit… ] Mon, Nov 9 20:47–20:49  PRTIME01-1 PRTIME task for terminal time 0.02          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   Rows 1–3 of 3 · Page 1/1   Find: List = thisWeek                                                                                                   │
+                         │ │ [ Move… ]  [ Work type… ]                                                                                                                            │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Rates saved
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+
+```
+
+## Step 222: AUDIT payroll confirms manager Save preserves71 then restores70 with fresh readback
+
+```text
+key F5
+elements
+set Worker rate (an hour) 70
+do Save rates
+go /apps/Projects/Time/TimeEntries/EditEntry?timeEntryId=100051
+key F5
+elements
+path /apps/Projects/Time/TimeEntries/EditEntry?timeEntryId=100051
+title Projects ▸ Time ▸ TimeEntries ▸ Time entry
+focus text RatesForm.clientHourRate "Client rate (an hour)"
+overlay none
+ Projects ▸ Time ▸ TimeEntries ▸ Time entry                                                                                                      projects.review.payroll  Mon 15:54
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Time entries
+     Home                │ [ Print ]  [ Import ]  [ My time ]  [ Log time… ]
+     Projects            │ [ This week ]
+     Work items          │ [ Last week ]
+     Requests            │ [ This month ]
+     Code                │ [ Unbilled ]
+     Time                │ [ Not on a work item ]
+     Resources           │ [ All ]
+     Billing             │ ┌─ This week · 3 entries ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │       Edit            Day / Person            Work item / Project                      Hours / Break Work type / Billable                           ▸│
+     Settings            │ │ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────                           │
+ ▾ Home                  │ │   [ ] [ Sym o edit… ] Wed, Nov 11 15:00–17:00 PRTIME01-1 PRTIME task for terminal time 2             Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Tue, Nov 10 15:00–16:15 PRTIME01-1 PRTIME task for terminal time 1.25          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Mon, Nov 9 20:47–20:49  PRTIME01-1 PRTIME task for terminal time 0.02          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   Rows 1–3 of 3 · Page 1/1   Find: List = thisWeek                                                                                                   │
+                         │ │ [ Move… ]  [ Work type… ]                                                                                                                            │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ ┃ Its week is submitted: return or reopen it to change the time                                                                                        │
+                         │ ┃ Joe Developer · Mon, Oct 12 · 2.5 h · PRTIME01-1 PRTIME task for terminal time                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Rates ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Set by hand, the rates stay as given; Find again takes them from the rates of the project, person and work type.                                     │
+                         │ │ Client rate (an hour)  : [[[150]] [[____]]]                                       Worker rate (an hour)  : [      71]                                        │
+                         │ │ < Save rates >                                                                                                                                       │
+                         │ │ Find again                                                                                                                                           │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Client rate (an hour)
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+ #1 link      widgets/container[0]/link[0] Print
+ #2 link      widgets/container[0]/link[1] Import
+ #3 link      widgets/container[0]/link[2] My time
+ #4 dialog    LogTimeDialog                Log time
+ #5 link      widgets/link                 This week
+ #6 link      fail-widgets/link            Last week
+ #7 link      fail-widgets/link~2          This month
+ #8 link      fail-widgets/link~3          Unbilled
+ #9 link      fail-widgets/link~4          Not on a work item
+ #10 link      fail-widgets/link~5          All
+ #11 list      TimeEntryList                TimeEntryList (3 rows) [find: do Find]
+ #12 dialog    TimeEntryList.action0        Move the selected entries to a work item
+ #13 dialog    TimeEntryList.action1        Work type of the selected entries
+>#14 text      RatesForm.clientHourRate     Client rate (an hour) = "150"
+ #15 text      RatesForm.vendorHourRate     Worker rate (an hour) = "71"
+ #16 button    RatesForm.submitButton       Save rates
+ #17 link      widgets/container-box/box-body/link Find again
+--- ok
+path /apps/Projects/Time/TimeEntries/EditEntry?timeEntryId=100051
+title Projects ▸ Time ▸ TimeEntries ▸ Time entry
+focus text RatesForm.vendorHourRate "Worker rate (an hour)"
+overlay none
+ Projects ▸ Time ▸ TimeEntries ▸ Time entry                                                                                                      projects.review.payroll  Mon 15:54
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Time entries
+     Home                │ [ Print ]  [ Import ]  [ My time ]  [ Log time… ]
+     Projects            │ [ This week ]
+     Work items          │ [ Last week ]
+     Requests            │ [ This month ]
+     Code                │ [ Unbilled ]
+     Time                │ [ Not on a work item ]
+     Resources           │ [ All ]
+     Billing             │ ┌─ This week · 3 entries ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │       Edit            Day / Person            Work item / Project                      Hours / Break Work type / Billable                           ▸│
+     Settings            │ │ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────                           │
+ ▾ Home                  │ │   [ ] [ Sym o edit… ] Wed, Nov 11 15:00–17:00 PRTIME01-1 PRTIME task for terminal time 2             Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Tue, Nov 10 15:00–16:15 PRTIME01-1 PRTIME task for terminal time 1.25          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Mon, Nov 9 20:47–20:49  PRTIME01-1 PRTIME task for terminal time 0.02          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   Rows 1–3 of 3 · Page 1/1   Find: List = thisWeek                                                                                                   │
+                         │ │ [ Move… ]  [ Work type… ]                                                                                                                            │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ ┃ Its week is submitted: return or reopen it to change the time                                                                                        │
+                         │ ┃ Joe Developer · Mon, Oct 12 · 2.5 h · PRTIME01-1 PRTIME task for terminal time                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Rates ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Set by hand, the rates stay as given; Find again takes them from the rates of the project, person and work type.                                     │
+                         │ │ Client rate (an hour)  : [     150]                                       Worker rate (an hour)  : [[[70]] [[_____]]]•                                       │
+                         │ │ < Save rates >                                                                                                                                       │
+                         │ │ Find again                                                                                                                                           │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Worker rate (an hour)
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Projects/Time/TimeEntries?workEffortId=
+title Projects ▸ Time ▸ Time entries
+focus link widgets/container[0]/link[0] "Print"
+overlay none
+message Rates saved
+ Projects ▸ Time ▸ Time entries                                                                                                                  projects.review.payroll  Mon 15:54
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Time entries
+     Home                │ [[[ Print ]]]  [ Import ]  [ My time ]  [ Log time… ]
+     Projects            │ [ This week ]
+     Work items          │ [ Last week ]
+     Requests            │ [ This month ]
+     Code                │ [ Unbilled ]
+     Time                │ [ Not on a work item ]
+     Resources           │ [ All ]
+     Billing             │ ┌─ This week · 3 entries ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │       Edit            Day / Person            Work item / Project                      Hours / Break Work type / Billable                           ▸│
+     Settings            │ │ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────                           │
+ ▾ Home                  │ │   [ ] [ Sym o edit… ] Wed, Nov 11 15:00–17:00 PRTIME01-1 PRTIME task for terminal time 2             Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Tue, Nov 10 15:00–16:15 PRTIME01-1 PRTIME task for terminal time 1.25          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Mon, Nov 9 20:47–20:49  PRTIME01-1 PRTIME task for terminal time 0.02          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   Rows 1–3 of 3 · Page 1/1   Find: List = thisWeek                                                                                                   │
+                         │ │ [ Move… ]  [ Work type… ]                                                                                                                            │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Rates saved
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Projects/Time/TimeEntries/EditEntry?timeEntryId=100051
+title Projects ▸ Time ▸ TimeEntries ▸ Time entry
+focus text RatesForm.clientHourRate "Client rate (an hour)"
+overlay none
+ Projects ▸ Time ▸ TimeEntries ▸ Time entry                                                                                                      projects.review.payroll  Mon 15:54
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Time entries
+     Home                │ [ Print ]  [ Import ]  [ My time ]  [ Log time… ]
+     Projects            │ [ This week ]
+     Work items          │ [ Last week ]
+     Requests            │ [ This month ]
+     Code                │ [ Unbilled ]
+     Time                │ [ Not on a work item ]
+     Resources           │ [ All ]
+     Billing             │ ┌─ This week · 3 entries ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │       Edit            Day / Person            Work item / Project                      Hours / Break Work type / Billable                           ▸│
+     Settings            │ │ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────                           │
+ ▾ Home                  │ │   [ ] [ Sym o edit… ] Wed, Nov 11 15:00–17:00 PRTIME01-1 PRTIME task for terminal time 2             Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Tue, Nov 10 15:00–16:15 PRTIME01-1 PRTIME task for terminal time 1.25          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Mon, Nov 9 20:47–20:49  PRTIME01-1 PRTIME task for terminal time 0.02          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   Rows 1–3 of 3 · Page 1/1   Find: List = thisWeek                                                                                                   │
+                         │ │ [ Move… ]  [ Work type… ]                                                                                                                            │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ ┃ Its week is submitted: return or reopen it to change the time                                                                                        │
+                         │ ┃ Joe Developer · Mon, Oct 12 · 2.5 h · PRTIME01-1 PRTIME task for terminal time                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Rates ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Set by hand, the rates stay as given; Find again takes them from the rates of the project, person and work type.                                     │
+                         │ │ Client rate (an hour)  : [[[150]] [[____]]]                                       Worker rate (an hour)  : [      70]                                        │
+                         │ │ < Save rates >                                                                                                                                       │
+                         │ │ Find again                                                                                                                                           │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Client rate (an hour)
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Projects/Time/TimeEntries/EditEntry?timeEntryId=100051
+title Projects ▸ Time ▸ TimeEntries ▸ Time entry
+focus text RatesForm.clientHourRate "Client rate (an hour)"
+overlay none
+ Projects ▸ Time ▸ TimeEntries ▸ Time entry                                                                                                      projects.review.payroll  Mon 15:54
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Time entries
+     Home                │ [ Print ]  [ Import ]  [ My time ]  [ Log time… ]
+     Projects            │ [ This week ]
+     Work items          │ [ Last week ]
+     Requests            │ [ This month ]
+     Code                │ [ Unbilled ]
+     Time                │ [ Not on a work item ]
+     Resources           │ [ All ]
+     Billing             │ ┌─ This week · 3 entries ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │       Edit            Day / Person            Work item / Project                      Hours / Break Work type / Billable                           ▸│
+     Settings            │ │ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────                           │
+ ▾ Home                  │ │   [ ] [ Sym o edit… ] Wed, Nov 11 15:00–17:00 PRTIME01-1 PRTIME task for terminal time 2             Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Tue, Nov 10 15:00–16:15 PRTIME01-1 PRTIME task for terminal time 1.25          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │                                                                                                                                                      │
+                         │ │                                                                                                                                                      │
+                         │ │   [ ] [ Sym o edit… ] Mon, Nov 9 20:47–20:49  PRTIME01-1 PRTIME task for terminal time 0.02          Billable                                        │
+                         │ │                       Joe Developer           PRTIME terminal review                                                                                 │
+                         │ │   Rows 1–3 of 3 · Page 1/1   Find: List = thisWeek                                                                                                   │
+                         │ │ [ Move… ]  [ Work type… ]                                                                                                                            │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ ┃ Its week is submitted: return or reopen it to change the time                                                                                        │
+                         │ ┃ Joe Developer · Mon, Oct 12 · 2.5 h · PRTIME01-1 PRTIME task for terminal time                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Rates ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Set by hand, the rates stay as given; Find again takes them from the rates of the project, person and work type.                                     │
+                         │ │ Client rate (an hour)  : [[[150]] [[____]]]                                       Worker rate (an hour)  : [      70]                                        │
+                         │ │ < Save rates >                                                                                                                                       │
+                         │ │ Find again                                                                                                                                           │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Client rate (an hour)
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+ #1 link      widgets/container[0]/link[0] Print
+ #2 link      widgets/container[0]/link[1] Import
+ #3 link      widgets/container[0]/link[2] My time
+ #4 dialog    LogTimeDialog                Log time
+ #5 link      widgets/link                 This week
+ #6 link      fail-widgets/link            Last week
+ #7 link      fail-widgets/link~2          This month
+ #8 link      fail-widgets/link~3          Unbilled
+ #9 link      fail-widgets/link~4          Not on a work item
+ #10 link      fail-widgets/link~5          All
+ #11 list      TimeEntryList                TimeEntryList (3 rows) [find: do Find]
+ #12 dialog    TimeEntryList.action0        Move the selected entries to a work item
+ #13 dialog    TimeEntryList.action1        Work type of the selected entries
+>#14 text      RatesForm.clientHourRate     Client rate (an hour) = "150"
+ #15 text      RatesForm.vendorHourRate     Worker rate (an hour) = "70"
+ #16 button    RatesForm.submitButton       Save rates
+ #17 link      widgets/container-box/box-body/link Find again
+--- ok
+
+```
+

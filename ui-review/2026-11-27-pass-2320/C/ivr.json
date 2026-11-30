@@ -1,0 +1,117 @@
+{
+  "schedule": {
+    "commsScheduleId": "100000"
+  },
+  "rule": {
+    "ruleSeqId": "01"
+  },
+  "open": {
+    "dayOfWeek": 5,
+    "localDate": "2026-11-27",
+    "localMinutes": 427,
+    "open": true
+  },
+  "queue": {
+    "callQueueId": "100000"
+  },
+  "agent": {},
+  "in": {
+    "queueList": [
+      {
+        "callQueueId": "100000",
+        "queueName": "C local queue",
+        "userId": "EX_JOHN_DOE",
+        "userName": "John Doe",
+        "sequenceNum": 10,
+        "loggedIn": true,
+        "paused": false,
+        "wrapUpUntil": null,
+        "state": "available",
+        "lastCallEnd": null,
+        "waitingCount": 0,
+        "longestWaitSeconds": 0,
+        "agentsLoggedIn": 1,
+        "agentsAvailable": 1
+      }
+    ]
+  },
+  "menu": {
+    "ivrMenuId": "100000"
+  },
+  "route": {
+    "phoneNumber": "+12025550144"
+  },
+  "recipient": {
+    "id": "100001",
+    "status": "active",
+    "keys": [
+      "callSessionId",
+      "stage",
+      "stageRevision",
+      "shareModeEnumId",
+      "kind",
+      "status",
+      "revision",
+      "chatRoomId",
+      "video",
+      "startedByUserId",
+      "startedByName",
+      "startedDate",
+      "ringExpireDate",
+      "answeredDate",
+      "endedDate",
+      "endReason",
+      "encryptionMode",
+      "e2ee",
+      "direct",
+      "participants",
+      "myLegId",
+      "myLegStatus",
+      "transfer",
+      "url"
+    ]
+  },
+  "answer": {
+    "reason": null,
+    "err": null,
+    "session": "100001",
+    "status": "active"
+  },
+  "peer": {
+    "responses": [
+      "SIP/2.0 100 Trying",
+      "SIP/2.0 180 Ringing",
+      "SIP/2.0 200 OK"
+    ],
+    "answered": true,
+    "session": "a5e0951864bb494cb8f8b0e5a1457d8a"
+  },
+  "history": [
+    "+12025550141",
+    "All Missed Placed Answered voicemail Voicemail radio_button_checked Recordings",
+    "Answered",
+    "+12025550143",
+    "Placed",
+    "+12025550142"
+  ],
+  "out": {
+    "queueList": [
+      {
+        "callQueueId": "100000",
+        "queueName": "C local queue",
+        "userId": "EX_JOHN_DOE",
+        "userName": "John Doe",
+        "sequenceNum": 10,
+        "loggedIn": false,
+        "paused": false,
+        "wrapUpUntil": 1795763304639,
+        "state": "out",
+        "lastCallEnd": 1795763274639,
+        "waitingCount": 0,
+        "longestWaitSeconds": 0,
+        "agentsLoggedIn": 0,
+        "agentsAvailable": 0
+      }
+    ]
+  }
+}

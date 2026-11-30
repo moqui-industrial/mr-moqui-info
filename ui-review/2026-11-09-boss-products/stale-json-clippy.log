@@ -1,0 +1,15 @@
+    Checking moqui-db v0.1.0 (<mr-moqui>/crates/moqui-db)
+   Compiling moqui-core v0.1.0 (<mr-moqui>/crates/moqui-core)
+    Checking moqui-tui v0.1.0 (<mr-moqui>/crates/moqui-tui)
+    Checking moqui-entity v0.1.0 (<mr-moqui>/crates/moqui-entity)
+error: this lint expectation is unfulfilled
+   --> crates/moqui-tui/src/forms.rs:732:14
+    |
+732 |     #[expect(clippy::too_many_arguments)]
+    |              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `-D unfulfilled-lint-expectations` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(unfulfilled_lint_expectations)]`
+
+error: could not compile `moqui-tui` (lib) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...

@@ -1,0 +1,223 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - button "Settings":
+      - text: Settings
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Identities and signatures
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons/Home
+      - generic: hub
+      - generic: Commons
+    - link "Comms":
+      - /url: /qapps/Comms
+      - generic: forum
+      - generic: Comms
+    - link "Home":
+      - /url: /qapps/Comms/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Inbox":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: mail
+      - generic: Inbox
+    - link "Chat":
+      - /url: /qapps/Comms/Chat
+      - generic: chat
+      - generic: Chat
+    - link "Calls":
+      - /url: /qapps/Comms/Calls/History
+      - generic: call
+      - generic: Calls
+    - link "Consent":
+      - /url: /qapps/Comms/Consent/List
+      - generic: verified_user
+      - generic: Consent
+    - link "Moderation":
+      - /url: /qapps/Comms/Moderation/Queue
+      - generic: gavel
+      - generic: Moderation
+    - link "Settings":
+      - /url: /qapps/Comms/Settings
+      - generic: settings
+      - generic: Settings
+    - link "Mail accounts":
+      - /url: /qapps/Comms/Settings/MailAccounts/List
+      - generic: alternate_email
+      - generic: Mail accounts
+    - link "Identities and signatures":
+      - /url: /qapps/Comms/Settings/Identities
+      - generic: person
+      - generic: Identities and signatures
+    - link "Rules":
+      - /url: /qapps/Comms/Settings/Rules
+      - generic: rule
+      - generic: Rules
+    - link "Out of office":
+      - /url: /qapps/Comms/Settings/OutOfOffice
+      - generic: do_not_disturb_on
+      - generic: Out of office
+    - link "Text blocks":
+      - /url: /qapps/Comms/Settings/TextBlocks
+      - generic: text_snippet
+      - generic: Text blocks
+    - link "Chat":
+      - /url: /qapps/Comms/Settings/Chat
+      - generic: chat
+      - generic: Chat
+    - link "Calls":
+      - /url: /qapps/Comms/Settings/Calls
+      - generic: call
+      - generic: Calls
+    - link "Phone":
+      - /url: /qapps/Comms/Settings/Phone
+      - generic: voicemail
+      - generic: Phone
+    - link "Desk and soft phones":
+      - /url: /qapps/Comms/Settings/PhoneDevices
+      - generic: deskphone
+      - generic: Desk and soft phones
+    - link "Call handling":
+      - /url: /qapps/Comms/Settings/CallHandling
+      - generic: phone_forwarded
+      - generic: Call handling
+    - link "My devices":
+      - /url: /qapps/Comms/Settings/Devices
+      - generic: devices
+      - generic: My devices
+    - link "Chat apps":
+      - /url: /qapps/Comms/Settings/ChatApps
+      - generic: forum
+      - generic: Chat apps
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - heading "Identities and signatures" [level=5]
+  - paragraph: The name and address people see on the mail you send, the address their replies go to, and your signature. Add an address only when your provider lets the account send as it (an alias).
+  - generic: Support
+  - button "Collapse Support" [expanded]:
+  - separator
+  - paragraph: support@ziziwork.example · managed by its owner
+  - generic: Sends as
+  - generic: Replies go to
+  - generic: Signature
+  - generic: In replies
+  - generic: Ziziwork Support <support@ziziwork.example>
+  - generic: Default
+  - generic: Ziziwork Support · (555) 010-0199 · Monday to Friday, 8 to 6
+  - generic: above the quote
+  - generic: Wave 5 local review mail
+  - button "Add an identity":
+    - generic: Add an identity
+  - button "Collapse Wave 5 local review mail" [expanded]:
+  - separator
+  - paragraph: joe.wave5.review@example.invalid
+  - generic: Sends as
+  - generic: Replies go to
+  - generic: Signature
+  - generic: In replies
+  - generic: Joe Developer review <joe.wave5.review@example.invalid>
+  - generic: Default
+  - generic: joe.reply.review@example.invalid
+  - generic: Wave 5 disposable review signature.
+  - generic: above the quote
+  - button "Edit":
+    - generic: Edit
+  - generic: Wave 5 loopback remote
+  - button "Add an identity":
+    - generic: Add an identity
+  - button "Collapse Wave 5 loopback remote" [expanded]:
+  - separator
+  - paragraph: remote.wave5.review@example.invalid
+  - generic: Sends as
+  - generic: Replies go to
+  - generic: Signature
+  - generic: In replies
+  - generic: Joe Developer <remote.wave5.review@example.invalid>
+  - generic: Default
+  - generic: No signature
+  - generic: below the quote
+  - button "Edit":
+    - generic: Edit
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- dialog:
+  - generic: Edit Joe Developer review <joe.wave5.review@example.invalid>
+  - button "Close dialog":
+  - separator
+  - generic: Name
+  - textbox "Name": Joe Developer review
+  - generic: Address
+  - textbox "Address": <redacted>
+  - generic: Replies go to
+  - textbox "Replies go to": <redacted>
+  - generic: Signature
+  - button "Expand \"Paragraph\"":
+    - generic: Paragraph
+    - generic: arrow_drop_down
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Strikethrough":
+  - separator
+  - button "Bulleted list":
+  - button "Numbered list":
+  - separator
+  - button "Link":
+  - button "Image":
+  - button "Table":
+    - generic: arrow_drop_down
+  - button "Code":
+  - button "Code block":
+  - button "Quote":
+  - separator
+  - button "Undo":
+  - button "Redo":
+  - separator
+  - button "Plain text":
+  - textbox "Signature":
+    - paragraph: Wave 5 disposable review signature.
+  - generic: In a reply, the signature goes
+  - radiogroup:
+    - radio "Below the quoted message":
+      - generic: Below the quoted message
+    - radio "Above the quoted message" [checked]:
+      - generic: Above the quoted message
+  - checkbox "Also on replies and forwards" [checked]:
+    - generic: Also on replies and forwards
+  - checkbox "The default for new mail" [checked]:
+    - generic: The default for new mail
+  - button "Save":
+    - generic: Save

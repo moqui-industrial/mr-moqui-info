@@ -1,0 +1,101 @@
+{
+  "controls": [
+    [
+      "refresh\nRefresh",
+      null
+    ],
+    [
+      "delete",
+      "Delete"
+    ],
+    [
+      "play_arrow",
+      "Play"
+    ]
+  ],
+  "media": [
+    [
+      "",
+      0,
+      null
+    ],
+    [
+      "",
+      0,
+      null
+    ],
+    [
+      "",
+      0,
+      null
+    ]
+  ],
+  "play1": [
+    [
+      "",
+      0,
+      true,
+      0,
+      null
+    ],
+    [
+      "",
+      0,
+      true,
+      0,
+      null
+    ],
+    [
+      "",
+      0,
+      true,
+      0,
+      null
+    ]
+  ],
+  "play2": [
+    [
+      "http://127.0.0.1:19931/apps/BasicComms/Calls/Recordings/recordingFile?callRecordingSegmentId=100000&inline=true",
+      4,
+      false,
+      0.835866,
+      null
+    ],
+    [
+      "http://127.0.0.1:19931/apps/BasicComms/Calls/Recordings/recordingFile?callRecordingSegmentId=100001&inline=true",
+      4,
+      false,
+      0.819896,
+      null
+    ],
+    [
+      "http://127.0.0.1:19931/apps/BasicComms/Calls/Recordings/recordingFile?callRecordingSegmentId=100002&inline=true",
+      4,
+      false,
+      0.765915,
+      null
+    ]
+  ],
+  "owner": {
+    "status": 200,
+    "type": "audio/ogg",
+    "size": 7724,
+    "head": [
+      79,
+      103,
+      103,
+      83
+    ]
+  },
+  "denied": {
+    "status": 200,
+    "type": "application/json",
+    "size": 3,
+    "head": [
+      123,
+      32,
+      125
+    ]
+  },
+  "memberList": true
+}

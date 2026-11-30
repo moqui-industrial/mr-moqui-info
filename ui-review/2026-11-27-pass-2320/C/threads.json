@@ -1,0 +1,254 @@
+{
+  "atEntry": [
+    {
+      "folder": "EfkInbox",
+      "count": 1,
+      "flag": false,
+      "subject": "C pass inbound before"
+    },
+    {
+      "folder": "EfkInbox",
+      "count": 1,
+      "flag": false,
+      "subject": "C pass inbound before"
+    }
+  ],
+  "before": {
+    "status": 200,
+    "type": "message/rfc822;charset=UTF-8",
+    "bytes": 854,
+    "subject": true,
+    "payload": true,
+    "hash": "7544b14bbc839c6116b4c11ec9210cf86ec7c73229b3a6fec7ae5f2255ba82cb"
+  },
+  "read": {
+    "result": {
+      "updatedCount": 1,
+      "failedList": [],
+      "doneKeys": [
+        "email:100003"
+      ],
+      "duplicate": false
+    },
+    "owner": {
+      "folder": "EfkInbox",
+      "count": 0,
+      "flag": false,
+      "subject": "C pass inbound before"
+    },
+    "delegate": {
+      "folder": "EfkInbox",
+      "count": 0,
+      "flag": false,
+      "subject": "C pass inbound before"
+    }
+  },
+  "unread": {
+    "result": {
+      "updatedCount": 1,
+      "failedList": [],
+      "doneKeys": [
+        "email:100003"
+      ],
+      "duplicate": false
+    },
+    "owner": {
+      "folder": "EfkInbox",
+      "count": 1,
+      "flag": false,
+      "subject": "C pass inbound before"
+    },
+    "delegate": {
+      "folder": "EfkInbox",
+      "count": 1,
+      "flag": false,
+      "subject": "C pass inbound before"
+    }
+  },
+  "flag": {
+    "result": {
+      "updatedCount": 1,
+      "failedList": [],
+      "doneKeys": [
+        "email:100003"
+      ],
+      "duplicate": false
+    },
+    "owner": {
+      "folder": "EfkInbox",
+      "count": 1,
+      "flag": true,
+      "subject": "C pass inbound before"
+    },
+    "delegate": {
+      "folder": "EfkInbox",
+      "count": 1,
+      "flag": true,
+      "subject": "C pass inbound before"
+    }
+  },
+  "unflag": {
+    "result": {
+      "updatedCount": 1,
+      "failedList": [],
+      "doneKeys": [
+        "email:100003"
+      ],
+      "duplicate": false
+    },
+    "owner": {
+      "folder": "EfkInbox",
+      "count": 1,
+      "flag": false,
+      "subject": "C pass inbound before"
+    },
+    "delegate": {
+      "folder": "EfkInbox",
+      "count": 1,
+      "flag": false,
+      "subject": "C pass inbound before"
+    }
+  },
+  "archive": {
+    "result": {
+      "updatedCount": 1,
+      "failedList": [],
+      "doneKeys": [
+        "email:100003"
+      ],
+      "duplicate": false
+    },
+    "owner": {
+      "folder": "EfkArchive",
+      "count": 1,
+      "flag": false,
+      "subject": "C pass inbound before"
+    },
+    "delegate": {
+      "folder": "EfkArchive",
+      "count": 1,
+      "flag": false,
+      "subject": "C pass inbound before"
+    }
+  },
+  "unarchive": {
+    "result": {
+      "updatedCount": 1,
+      "failedList": [],
+      "doneKeys": [
+        "email:100003"
+      ],
+      "duplicate": false
+    },
+    "owner": {
+      "folder": "EfkInbox",
+      "count": 1,
+      "flag": false,
+      "subject": "C pass inbound before"
+    },
+    "delegate": {
+      "folder": "EfkInbox",
+      "count": 1,
+      "flag": false,
+      "subject": "C pass inbound before"
+    }
+  },
+  "snooze": {
+    "result": {
+      "updatedCount": 1,
+      "failedList": [],
+      "doneKeys": [
+        "email:100003"
+      ],
+      "duplicate": false
+    },
+    "owner": {
+      "folder": "EfkInbox",
+      "count": 1,
+      "flag": false,
+      "subject": "C pass inbound before"
+    },
+    "delegate": {
+      "folder": "EfkInbox",
+      "count": 1,
+      "flag": false,
+      "subject": "C pass inbound before"
+    }
+  },
+  "unsnooze": {
+    "result": {
+      "updatedCount": 1,
+      "failedList": [],
+      "doneKeys": [
+        "email:100003"
+      ],
+      "duplicate": false
+    },
+    "owner": {
+      "folder": "EfkInbox",
+      "count": 1,
+      "flag": false,
+      "subject": "C pass inbound before"
+    },
+    "delegate": {
+      "folder": "EfkInbox",
+      "count": 1,
+      "flag": false,
+      "subject": "C pass inbound before"
+    }
+  },
+  "trash": {
+    "result": {
+      "updatedCount": 1,
+      "failedList": [],
+      "doneKeys": [
+        "email:100003"
+      ],
+      "duplicate": false
+    },
+    "owner": {
+      "folder": "EfkTrash",
+      "count": 1,
+      "flag": false,
+      "subject": "C pass inbound before"
+    },
+    "delegate": {
+      "folder": "EfkTrash",
+      "count": 1,
+      "flag": false,
+      "subject": "C pass inbound before"
+    }
+  },
+  "after": {
+    "status": 200,
+    "type": "message/rfc822;charset=UTF-8",
+    "bytes": 854,
+    "subject": true,
+    "payload": true,
+    "hash": "153d0b4744d7ae189052501a09e80c5d2b95ab8f2c4a13094538541665a351b5"
+  },
+  "delegate": {
+    "status": 200,
+    "type": "message/rfc822;charset=UTF-8",
+    "bytes": 854,
+    "subject": true,
+    "payload": true,
+    "hash": "0ead33ad3efe1f0c2e847e2269753272f7a054ecb93e3c3500b2f0186438a59b"
+  },
+  "revoked": {
+    "status": 500,
+    "type": "application/json",
+    "bytes": 49,
+    "subject": false,
+    "payload": false,
+    "hash": "d4ec57d82f76811d86fa5895f52df5a19d6b4732864a1cf597b5995571acc30d"
+  },
+  "holder": {
+    "status": 200,
+    "type": "message/rfc822;charset=UTF-8",
+    "bytes": 854,
+    "subject": true,
+    "payload": true,
+    "hash": "6d6729da71cce9339a6517e384c4620fffb61399b9b083c540512fcd56ddf1ae"
+  }
+}

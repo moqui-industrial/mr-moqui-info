@@ -1,0 +1,7 @@
+2026-11-10 04:46:31.509  WARN   [main] host::test_client  Dimension identity FOLLOWUP_CAT_DIM_mwa7jssj [{"id":"100001","segment":null,"value":"111"},{"id":"100002","segment":null,"value":"222"}]
+DimensionsIdentity > two dimension dialogs save their own row ids and survive reload  PASSED (3.92s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 4.08s
+Feature time by component (serial):
+  products-followup-catalog: 3.9s (no test/budget)
+Output: /tmp/products-followup-catalog/dimensions-final

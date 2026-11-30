@@ -1,0 +1,235 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Tasks":
+      - text: Tasks
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Work item
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+      - status: "4"
+    - button "Notifications":
+      - status: "8"
+    - separator
+    - button "Mail":
+      - status: "5"
+    - button "Messages":
+      - status: "3"
+    - button "Missed calls":
+    - button "John Doe":
+      - generic "John Doe":
+        - generic: JD
+        - generic "online"
+    - button "Assist":
+- main:
+  - link "Tasks":
+    - /url: /qapps/Commons/Tasks/List
+    - generic: arrow_back
+    - text: Tasks
+  - heading "UI review linked call" [level=5]
+  - generic: Task 100013 · Phone Call
+  - generic: In Planning
+  - generic: chevron_right
+  - generic: In Progress
+  - generic: chevron_right
+  - generic: Complete
+  - button "Begin":
+    - generic: Begin
+  - button "Complete":
+    - generic: Complete
+  - button "Cancel":
+    - generic: Cancel
+  - generic: Due
+  - generic: Nov 9 2:00 PM
+  - generic: Priority
+  - generic: "5"
+  - generic: Assignees
+  - generic "John Doe":
+    - generic: JD
+    - generic "online"
+  - text: John Doe
+  - button "Reassign":
+    - generic: Reassign
+  - button "Set due":
+    - generic: Set due
+  - button "Add to Today":
+    - generic: today
+    - text: Add to Today
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Sub-tasks":
+      - generic: Sub-tasks
+    - tab "Time":
+      - generic: Time
+    - tab "Files":
+      - generic: Files
+  - separator
+  - generic: Details
+  - button "Edit":
+    - generic: Edit
+  - button "Collapse Details" [expanded]:
+  - separator
+  - paragraph: No description
+  - generic: Status
+  - textbox "Status": In Planning
+  - generic: Purpose
+  - textbox "Purpose": Phone Call
+  - generic: Linked records
+  - button "Collapse Linked records" [expanded]:
+  - separator
+  - generic: support
+  - link "UI review contact-linked request":
+    - /url: /qapps/Commons/Requests/RequestDetail?requestId=100011
+  - generic: Request · 100011
+  - generic: Type Support
+  - generic: Priority 5
+  - generic: Submitted
+  - generic: People
+  - button "Collapse People" [expanded]:
+  - separator
+  - generic: John Doe (you)
+  - generic: Owner
+  - generic: John Doe (you)
+  - generic: Assignee
+  - generic: Assigned
+  - generic: Chatter
+  - generic: Task 100013
+  - button "Discuss in the record chat room":
+    - generic: Discuss
+  - button "Collapse Chatter" [expanded]:
+  - separator
+  - tablist:
+    - tab "Send message":
+      - generic: send
+      - generic: Send message
+    - tab "Log note" [selected]:
+      - generic: edit_note
+      - generic: Log note
+    - tab "Schedule activity":
+      - generic: event_available
+      - generic: Schedule activity
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Link":
+  - button "Bulleted list":
+  - button "Code":
+  - textbox:
+    - paragraph: "Log an internal note… @ to mention, # for a record"
+  - button "Log":
+    - generic: Log
+  - generic: Only people who can see this record
+  - generic: group
+  - generic: No followers
+  - button "Follow":
+    - generic: Follow
+  - button "Followers":
+  - generic: attach_file
+  - generic: Files 0
+  - button "Add":
+    - generic: Add
+  - separator
+  - button "All":
+    - generic: All
+  - button "Messages":
+    - generic: Messages
+  - button "Notes":
+    - generic: Notes
+  - button "Activities":
+    - generic: Activities
+  - button "Changes":
+    - generic: Changes
+  - button "Files":
+    - generic: Files
+  - generic: Search the timeline
+  - textbox "Search the timeline"
+  - generic: search
+  - list:
+    - generic: Just now
+    - generic: history
+    - heading "John Doe John Doe · Change" [level=6]:
+      - generic "John Doe":
+        - generic: JD
+      - generic: John Doe · Change
+    - generic: Status
+    - generic: Set to In Planning
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- dialog:
+  - generic: Email
+  - button "Close dialog":
+  - separator
+  - generic: From
+  - generic: John Doe <john.doe@moqui.org>
+  - combobox "John Doe <john.doe@moqui.org>"
+  - generic: arrow_drop_down
+  - generic: To
+  - generic: Recipients
+  - combobox "Recipients"
+  - generic: arrow_drop_down
+  - button "Cc":
+    - generic: Cc
+  - button "Bcc":
+    - generic: Bcc
+  - generic: Subject
+  - textbox "Subject"
+  - generic: task_alt
+  - generic: File on Task UI review linked call
+  - button "Remove":
+    - generic: cancel
+  - button "Expand \"Paragraph\"":
+    - generic: Paragraph
+    - generic: arrow_drop_down
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Strikethrough":
+  - separator
+  - button "Bulleted list":
+  - button "Numbered list":
+  - separator
+  - button "Link":
+  - button "Image":
+  - button "Table":
+    - generic: arrow_drop_down
+  - button "Code":
+  - button "Code block":
+  - button "Quote":
+  - separator
+  - button "Undo":
+  - button "Redo":
+  - separator
+  - button "Plain text":
+  - textbox:
+    - paragraph
+    - paragraph
+    - paragraph: "--"
+    - paragraph:
+      - text: John Doe
+      - text: Ziziwork Industries · (555) 010-0100
+  - button "Send":
+    - generic: Send
+  - button "Expand \"Send\"":
+    - generic: arrow_drop_down
+  - button "Attach files":
+  - button "Attach from Files":
+  - button "Text blocks":
+  - button "Discard":

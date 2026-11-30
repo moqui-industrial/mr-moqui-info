@@ -1,0 +1,21 @@
+{
+  "initial": {
+    "route": "/qapps/dev/Entities/Edit?artifact=entity%3Areview.urb.WalkEntry&tab=table",
+    "text": "\ncurrency-amount\ncurrency-precise\ntext-indicator\ntext-short\ntext-medium\ntext-intermediate\ntext-long\ntext-very-long\ntext-fts\nbinary-very-long\n\t\t\t\t\t\nno\nyes\nupdate\n\t\t\t\t\nlock\n example\t\nadd\ndelete\n\n\ndrag_indicator\n\tlabel \nText\n\t\nid\nid-long\ndate\ntime\ndate-time\nnumber-integer\nnumber-decimal\nnumber-float\ncurrency-amount\ncurrency-precise\ntext-indicator\ntext-short\ntext-medium\ntext-intermediate\ntext-long\ntext-very-long\ntext-fts\nbinary-very-long\n\t\t\t\t\t\nno\nyes\nupdate\n\t\t\t\t\nlock\n example\t\nadd\ndelete\n\n\ndrag_indicator\n\textraNote \nText\n\t\nid\nid-long\ndate\ntime\ndate-time\nnumber-integer\nnumber-decimal\nnumber-float\ncurrency-amount\ncurrency-precise\ntext-indicator\ntext-short\ntext-medium\ntext-intermediate\ntext-long\ntext-very-long\ntext-fts\nbinary-very-long\n\t\t\t\t\t\nno\nyes\nupdate\n\t\t\t\t\nlock\n example\t\nadd\ndelete\n\n\ndrag_indicator\n\tlastUpdatedStamp \nDate\n\t\nid\nid-long\ndate\ntime\ndate-time\nnumber-integer\nnumber-decimal\nnumber-float\ncurrency-amount\ncurrency-precise\ntext-indicator\ntext-short\ntext-medium\ntext-intermediate\ntext-long\ntext-very-long\ntext-fts\nbinary-very-long\n\t\t\t\t\t\nno\nyes\nupdate\n\t\t\t\t\t\nadd\ndelete\nLn 6, Col 1 · LF · UTF-8\n⎇ master\nBuilt on MR Moqui 0.1.0\nSite Map"
+  },
+  "action": "Change a column's type…\narrow_drop_down",
+  "fields": [
+    "entryId →",
+    "kindId →",
+    "label →",
+    "extraNote →",
+    "lastUpdatedStamp →"
+  ],
+  "selected": true,
+  "result": {
+    "text": "menu\nDev AIDE\narrow_drop_down\nEntities\narrow_drop_down\n/\nEdit\nsearch\nSearch\n⌘K\nadd\nchat\nmail\nphone_missed\nnotifications\nJD\nauto_awesome\nlock\nReviewWalk.xml\nmr-moqui-base\ncode\nOpen in Workspace\nmr-moqui-base › target/urB/components/dev/example/entity/ReviewWalk.xml\n!\nlock\nexample is upstream: extend it in a site component (Home: Create one)\nText\nEntity\nsave\nSave\nreview.urb.WalkEntry\narrow_drop_down\ntable\nWalkEntry\nreview.urb\nlock\nexample\nextension\nexample\nAttributes\narrow_drop_down\nUpstream and read only: create a site component on Home to extend it\nFields 5\nRelationships 1\nIncoming 0\nIndexes 1\nEECA rules 0\nTable\nDoc\nThe table matches the fields.\nChange a column's type…\narrow_drop_down\nDrop and create the table…\nColumn\tSQL type\nentry_id\tcharacter varying\nkind_id\tcharacter varying\nlabel\tcharacter varying\nextra_note\tcharacter varying\nlast_updated_stamp\ttimestamp without time zone\nData 1 rowsOpen in Data Grid\nentryId\textraNote\tkindId\tlabel\tlastUpdatedStamp\nE1\t\tK1\tSeed entry\t\nLn 6, Col 1 · LF · UTF-8\n⎇ master\nBuilt on MR Moqui 0.1.0\nSite Map\nwarning\nno SQL type for text-short on postgres\nX",
+    "notices": [
+      "warning\nno SQL type for text-short on postgres\nX"
+    ]
+  }
+}

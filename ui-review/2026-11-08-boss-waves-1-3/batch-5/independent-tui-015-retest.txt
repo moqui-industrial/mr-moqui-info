@@ -1,0 +1,36 @@
+Independent DC-UI-015 retest against coordinator's rebuilt live TUI
+
+Reviewed batch-4/contacts-tui-unique-links-after.dom and .jpg. The list
+now renders contact names and distinguishing information, with [30]Alex
+Rivera, [31]Ana Designer, [32]Bob Acme and successive distinct numbers.
+This differs from both the original checkbox-only capture and the interim
+duplicate-ID capture in which every row was [30].
+
+Reviewed batch-4/contacts-tui-open-ana-after.dom: selected record is Ana
+Designer, Person · EX_PRJ_ANA · Employee, Assignee. The coordinator's
+31+Enter interaction therefore reached the named row's correct record.
+
+Reviewed batch-4/contacts-tui-open-bob-after.dom: selected record is Bob
+Acme, Person · ORG_ACME_BA · Client Billing Rep, Assignee. Its list retains
+[31]Ana and [32]Bob. The second independently addressed destination is
+different and correct, rather than every link resolving the last row.
+
+The screenshots retain narrow-column truncation and explicit browser-only
+ContactRecord notices. These are not evidence of full terminal feature
+parity or a reason to reopen the corrected row-name/identity reproduction.
+
+Reviewed calendar-settings-tui-names-after.dom and .jpg. Its five overview
+rows now show Joe Developer Default, Review shared calendar, UIReview
+access calendar, Review read-only calendar and Team, alongside their
+kind/ownership/sharing information. Each has a distinct Export number1–5.
+The screenshot is readable and matches the named per-calendar sections.
+This corrects the prior overview's missing names rather than relying on
+the lower sections to distinguish the calendars.
+
+Disposition: DC-UI-015's observed name/identity defects pass independent
+review of the rebuilt live TUI captures. Two real numbered Contacts
+destinations and all five Calendar Settings overview names are verified.
+Coordinator reports the focused native Rust regression passed; the final
+complete framework gate remains a separate pending coordinator check.
+
+No tests, builds, runtime commands or source changes for this review.

@@ -1,0 +1,226 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Tasks":
+      - text: Tasks
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Work item
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "6"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - link "Tasks":
+    - /url: /qapps/Commons/Tasks/List
+    - generic: arrow_back
+    - text: Tasks
+  - heading "UI review TUI task" [level=5]
+  - generic: Task 100011 · Task
+  - generic: In Planning
+  - generic: chevron_right
+  - generic: In Progress
+  - generic: chevron_right
+  - generic: Complete
+  - button "Begin":
+    - generic: Begin
+  - button "Complete":
+    - generic: Complete
+  - button "Cancel":
+    - generic: Cancel
+  - generic: Due
+  - generic: Today
+  - generic: Priority
+  - generic: "5"
+  - generic: Assignees
+  - generic "Joe Developer":
+    - generic: JD
+    - generic "online"
+  - text: Joe Developer
+  - generic: Today
+  - generic: today
+  - text: On your Today
+  - button "Reassign":
+    - generic: Reassign
+  - button "Set due":
+    - generic: Set due
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Sub-tasks":
+      - generic: Sub-tasks
+    - tab "Time":
+      - generic: Time
+    - tab "Files":
+      - generic: Files
+    - tab "Chatter":
+      - generic: Chatter
+  - separator
+  - generic: Details
+  - button "Edit":
+    - generic: Edit
+  - button "Collapse Details" [expanded]:
+  - separator
+  - paragraph: No description
+  - generic: Status
+  - textbox "Status": In Planning
+  - generic: Purpose
+  - textbox "Purpose": Task
+  - generic: Linked records
+  - button "Collapse Linked records" [expanded]:
+  - separator
+  - paragraph: Not on a record. A task made from a record (a request, a contact, an order) shows it here.
+  - generic: People
+  - button "Collapse People" [expanded]:
+  - separator
+  - generic: Joe Developer (you)
+  - generic: Owner
+  - generic: Joe Developer (you)
+  - generic: Assignee
+  - generic: Assigned
+  - text: "Log an internal note… @ to mention, # for a record"
+- tablist:
+  - tab "Today" [selected]:
+    - generic: today
+    - generic: Today
+    - status: "6"
+  - tab "Chat":
+    - generic: chat
+    - generic: Chat
+  - tab "Alerts":
+    - generic: notifications
+    - generic: Alerts
+    - status: "2"
+  - tab "Call":
+    - generic: dialpad
+    - generic: Call
+- button:
+- separator
+- generic: Today
+- generic: Sunday, Nov 8
+- button "2 approvals waiting":
+  - generic: 2 approvals waiting
+- generic: Overdue
+- status: "3"
+- list:
+  - generic: task_alt
+  - link "Expand and collapse rows":
+    - /url: /qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-3
+  - generic: Overdue since Nov 2
+  - button:
+    - generic: check
+  - button:
+    - generic: snooze
+  - button:
+  - generic: task_alt
+  - link "Frozen banana menu page":
+    - /url: /qapps/Projects/WorkItems/WorkItemDetail?workEffortId=BLUTH-1
+  - generic: Overdue since Fri
+  - button:
+    - generic: check
+  - button:
+    - generic: snooze
+  - button:
+  - generic: task_alt
+  - link "Drag to re-parent":
+    - /url: /qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-4
+  - generic: Overdue since Fri
+  - button:
+    - generic: check
+  - button:
+    - generic: snooze
+  - button:
+- generic: Due today
+- status: "3"
+- list:
+  - generic: task_alt
+  - link "UI review TUI task":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=100011
+  - generic: Today
+  - button:
+    - generic: check
+  - button:
+    - generic: snooze
+  - button:
+  - generic: task_alt
+  - link "Compare the calendar options for the team":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TODAY_DUE
+  - generic: Due 6:00 PM·with John Doe
+  - button:
+    - generic: check
+  - button:
+    - generic: snooze
+  - button:
+  - generic: task_alt
+  - link "Review shared task — assign, comment and complete":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_UI_TASK
+  - text: Due 6:21 PM·
+  - link "Request BOSS_UI_REQUEST · Review shared request — respond and collaborate":
+    - /url: /qapps/Commons/Requests/RequestDetail?requestId=BOSS_UI_REQUEST
+  - text: ·with Bob Developer
+  - button:
+    - generic: check
+  - button:
+    - generic: snooze
+  - button:
+- generic: Add a task for today
+- textbox "Add a task for today"
+- button "Add":
+  - generic: add
+  - text: Add
+- generic: Later today
+- status: "1"
+- list:
+  - generic: groups
+  - link "Calendar setup review":
+    - /url: /qapps/Commons/Calendar/EventDetail?workEffortId=BOSS_DEMO_TODAY_MEETING
+  - generic: 6:30 PM – 7:00 PM·with John Doe
+  - button:
+    - generic: snooze
+- generic: Projects
+- status: "2"
+- list:
+  - generic: schedule_send
+  - link "Submit your week of Oct 12 (23 h)":
+    - /url: /qapps/Projects/Time/MyTime?weekDate=2026-10-12
+  - text: Not submitted·
+  - link "Week of Oct 12":
+    - /url: /qapps/Projects/Time/TimesheetDetail?timesheetId=100005
+  - generic: schedule_send
+  - link "Submit your week of Nov 2 (37.5 h)":
+    - /url: /qapps/Projects/Time/MyTime?weekDate=2026-11-02
+  - text: Week ends·
+  - link "Week of Nov 2":
+    - /url: /qapps/Projects/Time/TimesheetDetail?timesheetId=100003
+- button "Add activity on this record":
+  - generic: Add activity on this record
+- link "Open in Commons":
+  - /url: /qapps/Commons/Home
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- tooltip "Today"

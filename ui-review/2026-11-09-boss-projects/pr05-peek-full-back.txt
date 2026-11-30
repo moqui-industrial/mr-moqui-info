@@ -1,0 +1,226 @@
+Browser tab: 1, Title: "Work items - Work items (all, RVQUICK, RVQUICK-4)", URL: "http://projects-manager.localhost:8090/qapps/Projects/WorkItems/List?rootWorkEffortId=RVQUICK&list=all&peekId=RVQUICK-4".
+1 AXWebArea Work items - Work items (all, RVQUICK, RVQUICK-4), URL: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?rootWorkEffortId=RVQUICK&list=all&peekId=RVQUICK-4
+	2 container
+		3 toolbar
+			4 button Menu
+			5 button Description: All applications, ID: m-launcher
+			21 button (collapsed) Projects, ID: m-app-screens, Secondary Actions: Expand
+			36 text Work items
+			10 button Description: Search, ID: m-search
+				11 text Search
+				12 text ⌘K
+			23 button (collapsed) Description: Create, ID: m-quick-create-menu, Secondary Actions: Expand
+			24 button Description: Today, ID: m-counter-today
+				25 text 3
+			26 button Description: Chat, ID: m-counter-chat
+				27 text 4
+			28 button Description: Notifications, ID: m-counter-notifications
+				29 text 13
+			30 button Description: Mail, ID: m-counter-email
+				31 text 8
+			32 button Description: Messages, ID: m-counter-messages
+				33 text 3
+			34 button Description: Missed calls, ID: m-counter-calls
+			14 button (collapsed) Description: John Doe, ID: m-account, Secondary Actions: Expand
+				15 container John Doe
+					16 text JD
+			17 button (collapsed) Description: Assist, ID: m-assist-button, Secondary Actions: Expand
+		35 container
+			37 heading Work items, Value: 5
+				38 text Work items
+			39 button New work item
+			40 link Description: Open · 3, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=open&rootWorkEffortId=RVQUICK
+			41 link Description: Assigned to me · 1, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=mine&rootWorkEffortId=RVQUICK
+			42 link Description: Reported by me · 3, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=reported&rootWorkEffortId=RVQUICK
+			43 link Description: Watching · 1, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=watching&rootWorkEffortId=RVQUICK
+			44 link Description: Unassigned · 2, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=unassigned&rootWorkEffortId=RVQUICK
+			45 link Description: Due this week · 0, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=week&rootWorkEffortId=RVQUICK
+			46 link Description: Overdue · 0, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=overdue&rootWorkEffortId=RVQUICK
+			47 link Description: Recently changed · 4, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=recent&rootWorkEffortId=RVQUICK
+			48 link Description: Done · 1, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=done&rootWorkEffortId=RVQUICK
+			49 link Description: All · 4, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=all&rootWorkEffortId=RVQUICK
+			50 link Description: Clear filters, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=all
+			51 container
+				52 text All · 4 3 h estimated · 3 h remaining · 0 h actual
+				53 button (expanded) Description: Collapse All · 4, Secondary Actions: Collapse
+			54 container
+				55 container
+					56 container
+						57 text Type Task
+						58 combo box (collapsed, settable) Description: Type, ID: NewWorkItem_purposeEnumId, Secondary Actions: Expand
+					59 container
+						60 text Add a work item
+						61 text field (settable) Description: Add a work item, ID: NewWorkItem_workEffortName
+					62 container
+						63 text Assignee
+						64 combo box (collapsed, settable) Description: Assignee, ID: NewWorkItem_assignToPartyId, Secondary Actions: Expand
+					65 button Add, ID: NewWorkItem_addButton
+						66 text Add
+				67 container WorkItemList_views
+					68 button (collapsed) Description: Expand "Group by: Assignee", Secondary Actions: Expand
+					69 checkbox Peek, Value: 1
+					70 container
+						71 checkbox Description: List, Value: 0
+						72 checkbox Description: Board, Value: 1
+						73 checkbox Description: Calendar, Value: 0
+						74 checkbox Description: Tree, Value: 0
+					75 container
+						76 container
+							77 button Find Options
+								78 text Find Options
+							79 button Columns
+								80 text Columns
+							81 button Saved Finds
+								82 text Saved Finds
+							83 button (collapsed) Description: Expand "Export", Secondary Actions: Expand
+							84 text 1-4 / 4 Project: Review quick project (RVQUICK)
+							85 button Reset filters to default
+						86 text John Doe 2 0
+						87 link Description: Browser public intake review ↻, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=RVQUICK-1, ID: WorkItemList_workEffortName_c0_workItemDetail
+						88 text 5
+						89 text Key
+						90 link Description: RVQUICK-1, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=RVQUICK-1, ID: WorkItemList_workEffortId_c0_workItemDetail
+						91 text Assignee
+						92 text John Doe
+						93 text Due Nov 16
+						94 link Description: Browser public intake review ↻, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=RVQUICK-3, ID: WorkItemList_workEffortName_c1_workItemDetail
+						95 text 5
+						96 text Key
+						97 link Description: RVQUICK-3, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=RVQUICK-3, ID: WorkItemList_workEffortId_c1_workItemDetail
+						98 text Assignee
+						99 text John Doe
+						100 text Due
+						101 text Dec 16
+						102 text None 2 3
+						103 link Description: Browser imported parent, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=RVQUICK-4, ID: WorkItemList_workEffortName_c2_workItemDetail
+						104 text 5
+						105 text Key
+						106 link Description: RVQUICK-4, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=RVQUICK-4, ID: WorkItemList_workEffortId_c2_workItemDetail
+						107 text Assignee
+						108 text Due
+						109 text —
+						110 link Description: Browser imported child, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=RVQUICK-5, ID: WorkItemList_workEffortName_c3_workItemDetail
+						111 text 5
+						112 text Key
+						113 link Description: RVQUICK-5, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=RVQUICK-5, ID: WorkItemList_workEffortId_c3_workItemDetail
+						114 text Assignee
+						115 text Due
+						116 text —
+					117 container
+						118 button Open full
+						119 button
+						120 container mlv3_peek
+							121 text RVQUICK-4
+							122 heading Browser imported parent, Value: 5
+								123 text Browser imported parent
+							124 container WorkItemStatusBar
+								125 text In Planning
+								126 text Approved
+								127 text In Progress
+								128 text Complete
+								129 button Approve
+								130 button Begin
+								131 button Complete
+								132 button Cancel
+							133 text Assignees
+							134 text Unassigned
+							135 text Due
+							136 text No due date
+							137 text Priority
+							138 text 5
+							139 text Estimate
+							140 text 2 h
+							141 text With sub-items
+							142 text 3 h · 0/1 done
+							143 text Labels
+							144 text review-ui
+							145 button Start timer
+							146 button Assign to me
+							147 button Edit
+								148 text Edit
+							149 container
+								150 text Description
+								151 button (expanded) Description: Collapse Description, Secondary Actions: Collapse
+								152 text No description
+							153 container
+								154 text Sub-items · 0/1 done
+								155 button (expanded) Description: Collapse Sub-items · 0/1 done, Secondary Actions: Collapse
+								156 container PeekSubItemList_table
+									157 container
+										158 container Key
+											159 text Key
+										160 container Title
+											161 text Title
+										162 container Status
+											163 text Status
+										164 container Est. (with sub-items)
+											165 text Est. (with sub-items)
+									166 container
+										167 container RVQUICK-5
+											168 link Description: RVQUICK-5, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=RVQUICK-5, ID: PeekSubItemList_workEffortId_0_${url}
+										169 container Browser imported child
+											170 text Browser imported child
+										171 container In Planning
+											172 text In Planning
+										173 container 1
+											174 text 1
+							175 container
+								176 text Chatter
+								177 text Task RVQUICK-4
+								178 button Discuss in the record chat room
+								179 button (expanded) Description: Collapse Chatter, Secondary Actions: Collapse
+								180 tab group
+									181 container
+										182 tab (selectable, settable, boolean) Send message, Value: 0
+Send message
+										183 tab (selected, settable, boolean) Log note, Value: 1
+Log note
+										184 tab (selectable, settable, boolean) Schedule activity, Value: 0
+Schedule activity
+								185 container
+									186 container
+										187 button Bold
+										188 button Italic
+										189 button Link
+										190 button Bulleted list
+										191 button Code
+										192 text entry area (settable) 
+
+											193 container
+												194 text Log an internal note… @ to mention, # for a record
+									195 button Log
+									196 text Only people who can see this record
+								197 text No followers
+								198 button Follow
+								199 button (collapsed) Description: Followers, Secondary Actions: Expand
+								200 text Files 0
+								201 button Add
+								202 button All
+									203 text All
+								204 button Messages
+									205 text Messages
+								206 button Notes
+									207 text Notes
+								208 button Activities
+									209 text Activities
+								210 button Changes
+									211 text Changes
+								212 button Files
+									213 text Files
+								214 container
+									215 text Search the timeline
+									216 text field (settable) Description: Search the timeline, ID: f_49832ff5-ec8b-427a-967d-93f46dc99711
+								217 content list
+									218 container
+										219 text TODAY 14:23
+										220 heading John Doe John Doe · Change, Value: 6
+											221 container John Doe
+												222 text JD
+											223 container
+												224 text John Doe  · Change
+										225 text Status Set to In Planning
+		18 container footer
+			19 link Description: Built on MR Moqui 0.1.0, Value: moqui.org/
+			20 link Description: Site Map, Value: projects-manager.localhost:8090/qapps/ScreenTree
+
+The focused UI element is 61 text field (settable) Description: Add a work item, ID: NewWorkItem_workEffortName

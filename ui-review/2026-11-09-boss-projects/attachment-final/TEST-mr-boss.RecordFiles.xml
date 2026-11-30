@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.RecordFiles" tests="11" failures="0" errors="0" skipped="0" time="0.217">
+  <properties><property name="file" value="mr-boss/test/Shared/RecordFiles.spec.js"/></properties>
+  <testcase name="the demo request&apos;s files list with their type, size and who added them, and the upload&apos;s type options" classname="mr-boss.RecordFiles" time="0.027"></testcase>
+  <testcase name="an upload to the request goes through create#RequestContent, two files at once" classname="mr-boss.RecordFiles" time="0.023"></testcase>
+  <testcase name="an upload to the task goes through create#WorkEffortContent" classname="mr-boss.RecordFiles" time="0.016"></testcase>
+  <testcase name="download answers the file; inline only for a picture or a PDF" classname="mr-boss.RecordFiles" time="0.021"></testcase>
+  <testcase name="remove takes the file&apos;s row and the file away" classname="mr-boss.RecordFiles" time="0.004"></testcase>
+  <testcase name="a record type without a content entity takes no file, with a clear error" classname="mr-boss.RecordFiles" time="0.003"></testcase>
+  <testcase name="a record the user may not see shows no files and takes none" classname="mr-boss.RecordFiles" time="0.008"></testcase>
+  <testcase name="the request&apos;s folder in the records drive: each file&apos;s place there, the folder&apos;s other files, a file&apos;s versions" classname="mr-boss.RecordFiles" time="0.016"></testcase>
+  <testcase name="a new version of a record&apos;s file with its note, a past one restored, a past one downloaded" classname="mr-boss.RecordFiles" time="0.027"></testcase>
+  <testcase name="Add from Files: a copy of a drive file on the record, with its content row" classname="mr-boss.RecordFiles" time="0.009"></testcase>
+  <testcase name="the record folder&apos;s versions and files: refused outside the record&apos;s folder" classname="mr-boss.RecordFiles" time="0.003"></testcase>
+</testsuite>

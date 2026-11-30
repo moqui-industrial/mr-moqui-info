@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.SprintWalk" tests="5" failures="0" errors="0" skipped="0" time="1.304">
+  <properties><property name="file" value="mr-boss/acceptance/Projects/SprintWalk.spec.js"/></properties>
+  <testcase name="the Backlog tab ranks without sprints until the manager turns them on; joe may not" classname="mr-boss.SprintWalk" time="0.173"></testcase>
+  <testcase name="joe ranks the backlog: one item to the top, then a ticked pair after another as one" classname="mr-boss.SprintWalk" time="0.133"></testcase>
+  <testcase name="joe makes Sprint 1, plans three items into it by a drag and starts it; a second start is refused while it runs" classname="mr-boss.SprintWalk" time="0.255"></testcase>
+  <testcase name="the team finishes two items and puts one in through the work item&apos;s Edit, a scope change with who made it" classname="mr-boss.SprintWalk" time="0.219"></testcase>
+  <testcase name="joe completes Sprint 1: the open items are carried over to Sprint 2, which SprintDetail and the report show" classname="mr-boss.SprintWalk" time="0.464"></testcase>
+</testsuite>

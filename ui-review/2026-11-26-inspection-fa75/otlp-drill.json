@@ -1,0 +1,57 @@
+{
+  "ingest": {
+    "marker": "browser-otlp-dc16538bc0564af099016100922527c8",
+    "statuses": [
+      {
+        "signal": "traces",
+        "format": "json",
+        "status": 200
+      },
+      {
+        "signal": "traces",
+        "format": "protobuf",
+        "status": 200
+      },
+      {
+        "signal": "logs",
+        "format": "json",
+        "status": 200
+      },
+      {
+        "signal": "logs",
+        "format": "protobuf",
+        "status": 200
+      },
+      {
+        "signal": "metrics",
+        "format": "json",
+        "status": 200
+      },
+      {
+        "signal": "metrics",
+        "format": "protobuf",
+        "status": 200
+      }
+    ],
+    "counts": {
+      "otel_spans": 2,
+      "otel_logs": 2,
+      "otel_metrics": 3
+    }
+  },
+  "control": "select",
+  "filter": "/qapps/system/Monitor/Services?from=now-1h&thru=now&var-service=browser-otlp-dc16538bc0564af099016100922527c8",
+  "result": [
+    "browser-otlp-dc16538bc0564af099016100922527c8",
+    "browser-otlp-dc16538bc0564af099016100922527c8.json",
+    "browser-otlp-dc16538bc0564af099016100922527c8",
+    "4000.00 ms",
+    "e1e1e1e1e1e1e1e1e1e1e1e1e1e1e101"
+  ],
+  "detail": [
+    "Trace e1e1e1e1e1e1e1e1e1e1e1e1e1e1e101",
+    "\"title\": \"browser-otlp-dc16538bc0564af099016100922527c8.json\",",
+    "\"text\": \"UNSET · 4000.00 ms · a1a1a1a1a1a1a101\",",
+    "browser-otlp-dc16538bc0564af099016100922527c8.json\t4,000 ms"
+  ]
+}

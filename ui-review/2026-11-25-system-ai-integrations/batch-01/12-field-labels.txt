@@ -1,0 +1,96 @@
+http://coordinator.localhost:18765/qapps/system/Integrations/ConnectionDetail?adapterKey=remote&connectionKey=RR_UI_REMOTE
+  - textbox "Value": Round local connection
+  - textbox "Value"
+  - textbox "Value"
+  - combobox "Value"
+  - textbox "Value"
+  - textbox "Value"
+  - textbox "Value"
+Connection
+Connections
+Message types
+System messages
+Round local connection
+
+RR_UI_REMOTE · Remote system
+
+Disabled until a test passes
+network_check
+Test
+Configuration
+expand_less
+
+Changing a setting marked endpoint needs every secret entered again: otherwise the stored secrets are cleared. Either way the connection is disabled until a test of it passes. A secret is never shown: leave it empty to keep the stored one.
+
+Setting
+	
+Value
+	
+Note
+
+
+Name
+	
+Value
+	
+
+
+Address (endpoint)
+	
+Value
+	
+Where messages are posted: an https URL
+
+
+User (endpoint)
+	
+Value
+	
+
+
+Sign-in when sending (endpoint)
+	
+Value
+arrow_drop_down
+	
+How a message sent is signed in or signed; empty is as received messages are verified, else user and password
+
+
+Signature header (endpoint)
+	
+Value
+	
+
+
+Usage
+	
+Value
+	
+Production or test, as the remote's standard codes it (P or T)
+
+
+Password or token
+	
+	
+None is stored.
+
+
+Shared secret
+	
+	
+None is stored. Signs messages sent, when no other secret for sending is given
+
+
+Shared secret for sending
+	
+	
+None is stored. Only when it differs from the one received messages are verified by
+
+
+Reason
+	
+Value
+	
+Kept in the audit log beside the change
+
+

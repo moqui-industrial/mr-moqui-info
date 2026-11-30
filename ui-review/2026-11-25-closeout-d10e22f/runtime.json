@@ -1,0 +1,50 @@
+{
+  "checkout": "d10e22fde7b0105a5676cc39dc4ad76bcf38568b",
+  "binary": "target/release/moqui",
+  "sha256": "c9276909e4292bcd8083f88c5576bd1b4a52983c1f9d5156623ad2f90b05a193",
+  "version": "moqui 0.1.0 (maximal): axum, calc, channels, cluster-tls, collab, dav, devkit, devtools, edge, embedded-postgres, git, http, image, imap, inbound-smtp, instances, llm, mysql, pdf, postgres, print, rtc, sip, smtp, ssh, sso, telemetry, test-client, tools, tui, vault, web-push, xlsx, xmpp",
+  "started": "2026-11-25T19:00:54.877637-06:00",
+  "bootstrap": "target/ur26",
+  "bind": "127.0.0.1:19864",
+  "components": [
+    "framework",
+    "webroot",
+    "basic-comms",
+    "tools",
+    "dev-aide",
+    "example"
+  ],
+  "binary_provenance": "Existing maximal release binary. Embedded files differed from the checkout. The server used on-disk components. The source checkout hash is not an attestation of the executable build.",
+  "time_zone": "America/Chicago",
+  "lanes": {
+    "19864/tcp": "primary and receiving database",
+    "19865/tcp": "local synthetic A2A and MCP",
+    "19866/tcp": "independent source, Dev AIDE site and hosted Git peer",
+    "19867/tcp": "controlled single-request redirect",
+    "19868/tcp": "RTC web fixture",
+    "19869/udp": "local media"
+  },
+  "actors": [
+    "john.doe",
+    "review.report.author",
+    "review.report.reader",
+    "review.report.recipient",
+    "review.report.distributor",
+    "review.dev.viewer",
+    "calls.client.b",
+    "anonymous guest"
+  ],
+  "fixtures": [
+    "copied framework components and round-review-app/site",
+    "RdrFixture RDR_E1 through RDR_E5",
+    "DEVA_SEED_01",
+    "RR_SYNC_SAMPLE",
+    "example-wiki",
+    "review-hosted",
+    "closeout-status",
+    "review/readme"
+  ],
+  "client": "Headless Chrome, native downloads, browser accessibility tree, live TUI",
+  "cleanup": "All three test servers reported Stopped. Fresh databases and their scoped grants, settings, keys, jobs and call links were ephemeral. TCP ports 19864\u201319868 and UDP 19869 had no listener on inspection. Review TUI credential forgotten and browser profiles removed.",
+  "ended": "2026-11-25T19:38:07.903995-06:00"
+}

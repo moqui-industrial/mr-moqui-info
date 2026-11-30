@@ -1,0 +1,27 @@
+Framework gate prerequisite: cumulative search-replica fallback assertion
+
+framework-final-identities.log reports one host integration failure at
+search_replica.rs97: primary_fallbacks was4, expected0. This is a counter,
+not a document count. The N1 and fresh N2 document assertions had passed.
+
+The test creates its own independent primary and standby clusters. The
+Postgres search backend increments a cumulative AtomicU64 for each replica
+SQL failure that reroutes to the primary, including eventual reads. A
+search issues count and select separately. Index DDL is initially written
+only to the primary; before its replay, two startup searches can each
+fallback twice, explaining4. The initial N1 polling can return the primary's
+correct document before the standby's schema is ready. This is a timing
+race in the fixture expectation, unrelated to UI edits or ServiceJobs.
+
+Only crates/moqui-host/tests/it/search_replica.rs changed: capture the
+counter after the initial N1 assertion, then require N2's fresh read to add
+zero fallbacks and the paused-replica N3 fresh read to add exactly one.
+All data, lag, resume and aggregation assertions and all timings/budgets
+remain unchanged. No production search behavior changed.
+
+The coordinator's isolated command was still compiling dependencies when
+the correction was applied. Its subsequent result must be described as a
+focused run of this corrected test, not an unmodified retry. Coordinator
+owns that run and the final complete framework gate. This agent only
+formatted the assigned file and checked its diff, without running tests,
+builds, runtime processes or DB commands.

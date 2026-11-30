@@ -1,0 +1,392 @@
+Browser tab: 1, Title: "Projects - Home", URL: "http://projects-manager.localhost:8090/qapps/Projects/Home".
+1 AXWebArea Projects - Home, URL: projects-manager.localhost:8090/qapps/Projects/Home
+	2 container
+		3 toolbar
+			4 button Menu
+			5 button Description: All applications, ID: m-launcher
+			381 button (collapsed) Projects, ID: m-app-screens, Secondary Actions: Expand
+			382 text Home
+			10 button Description: Search, ID: m-search
+				11 text Search
+				12 text ⌘K
+			383 button (collapsed) Description: Create, ID: m-quick-create-menu, Secondary Actions: Expand
+			384 button Description: Today, ID: m-counter-today
+				385 text 3
+			386 button Description: Chat, ID: m-counter-chat
+				387 text 4
+			388 button Description: Notifications, ID: m-counter-notifications
+				389 text 13
+			390 button Description: Mail, ID: m-counter-email
+				391 text 8
+			392 button Description: Messages, ID: m-counter-messages
+				393 text 3
+			394 button Description: Missed calls, ID: m-counter-calls
+			14 button (collapsed) Description: John Doe, ID: m-account, Secondary Actions: Expand
+				15 container John Doe
+					16 text JD
+			17 button (collapsed) Description: Assist, ID: m-assist-button, Secondary Actions: Expand
+		18 container
+			19 heading Good afternoon, John, Value: 4
+				20 text Good afternoon, John
+			21 text Monday, November 9
+			22 link Description: SUPP-1 Answer the support queue, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=SUPP-1
+			23 text IronStone support desk · since 12:34 PM · Triage of the new tickets
+			24 text 3:32
+			25 button Stop
+			26 link Description: My time, Value: projects-manager.localhost:8090/qapps/Projects/Time/MyTime
+			27 link Description: My open items 9, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=mine
+			28 link Description: Due this week 3, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?assigneePartyId=EX_JOHN_DOE&list=week
+			29 link Description: Overdue 0, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?assigneePartyId=EX_JOHN_DOE&list=overdue
+			30 link Description: Reviews waiting 1, Value: projects-manager.localhost:8090/qapps/Projects/Code/MergeRequests?list=waiting
+			31 link Description: My hours 0.5 / 40 h, Value: projects-manager.localhost:8090/qapps/Projects/Time/MyTime
+			32 link Description: Approve time 1, Value: projects-manager.localhost:8090/qapps/Projects/Time/Timesheets?list=toApprove
+			33 link Description: Allocation requests 2, Value: projects-manager.localhost:8090/qapps/Projects/Resources/Allocations?list=requested
+			34 link Description: Unbilled $15,245.00, Value: projects-manager.localhost:8090/qapps/Projects/Billing/Unbilled
+			35 link Description: At risk 2, Value: projects-manager.localhost:8090/qapps/Projects/Projects/List?list=atRisk
+			36 link Description: Milestones 0, Value: projects-manager.localhost:8090/qapps/Projects/Projects/Roadmap
+			37 container
+				38 text My work items
+				39 link Description: All my work items, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/List?list=mine
+				40 button (expanded) Description: Collapse My work items, Secondary Actions: Collapse
+			41 container
+				42 text 2 done · 9 open
+				43 progress indicator 0.18000000715255737
+				44 text 18%
+				45 container MyWorkItems_table
+					46 container
+						47 container BOSS_DEMO_TASK_PLAN
+							48 link Description: BOSS_DEMO_TASK_PLAN, ID: MyWorkItems_workEffortId_0_workItemDetail, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=BOSS_DEMO_TASK_PLAN
+						49 container Plan the office move Office move
+							50 link Description: Plan the office move, ID: MyWorkItems_workEffortName_0_workItemDetail, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=BOSS_DEMO_TASK_PLAN
+							51 text Office move
+						52 container In Progress
+							53 text In Progress
+						54 container Nov 14
+							55 text Nov 14
+						56 container Start timer
+							57 button Description: Start timer, ID: MyWorkItems_startTimer_0_startTimer_button
+					58 container
+						59 container BOSS_DEMO_SUB_MOVERS
+							60 link Description: BOSS_DEMO_SUB_MOVERS, ID: MyWorkItems_workEffortId_1_workItemDetail, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=BOSS_DEMO_SUB_MOVERS
+						61 container Get quotes from two movers Office move
+							62 link Description: Get quotes from two movers, ID: MyWorkItems_workEffortName_1_workItemDetail, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=BOSS_DEMO_SUB_MOVERS
+							63 text Office move
+						64 container In Planning
+							65 text In Planning
+						66 container Nov 12
+							67 text Nov 12
+						68 container Start timer
+							69 button Description: Start timer, ID: MyWorkItems_startTimer_1_startTimer_button
+					70 container
+						71 container 100011
+							72 link Description: 100011, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=100011, ID: MyWorkItems_workEffortId_2_workItemDetail
+						73 container Terminal planned task (copy) Terminal clone project
+							74 link Description: Terminal planned task (copy), Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=100011, ID: MyWorkItems_workEffortName_2_workItemDetail
+							75 text Terminal clone project
+						76 container In Planning
+							77 text In Planning
+						78 container Start timer
+							79 button Description: Start timer, ID: MyWorkItems_startTimer_2_startTimer_button
+					80 container
+						81 container PRPLAN02-1
+							82 link Description: PRPLAN02-1, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=PRPLAN02-1, ID: MyWorkItems_workEffortId_3_workItemDetail
+						83 container Terminal planned task Terminal clone project
+							84 link Description: Terminal planned task, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=PRPLAN02-1, ID: MyWorkItems_workEffortName_3_workItemDetail
+							85 text Terminal clone project
+						86 container In Planning
+							87 text In Planning
+						88 container Start timer
+							89 button Description: Start timer, ID: MyWorkItems_startTimer_3_startTimer_button
+					90 container
+						91 container PRPLAN01-1
+							92 link Description: PRPLAN01-1, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=PRPLAN01-1, ID: MyWorkItems_workEffortId_4_workItemDetail
+						93 container Terminal planned task Planning terminal review
+							94 link Description: Terminal planned task, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=PRPLAN01-1, ID: MyWorkItems_workEffortName_4_workItemDetail
+							95 text Planning terminal review
+						96 container In Progress
+							97 text In Progress
+						98 container Nov 12
+							99 text Nov 12
+						100 container Start timer
+							101 button Description: Start timer, ID: MyWorkItems_startTimer_4_startTimer_button
+					102 container
+						103 container RVQUICK-3
+							104 link Description: RVQUICK-3, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=RVQUICK-3, ID: MyWorkItems_workEffortId_5_workItemDetail
+						105 container Browser public intake review Review quick project
+							106 link Description: Browser public intake review, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=RVQUICK-3, ID: MyWorkItems_workEffortName_5_workItemDetail
+							107 text Review quick project
+						108 container In Planning
+							109 text In Planning
+						110 container Dec 16
+							111 text Dec 16
+						112 container Start timer
+							113 button Description: Start timer, ID: MyWorkItems_startTimer_5_startTimer_button
+					114 container
+						115 container HIRE-1
+							116 link Description: HIRE-1, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=HIRE-1, ID: MyWorkItems_workEffortId_6_workItemDetail
+						117 container List the roles for next year Hiring plan 2027
+							118 link Description: List the roles for next year, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=HIRE-1, ID: MyWorkItems_workEffortName_6_workItemDetail
+							119 text Hiring plan 2027
+						120 container In Planning
+							121 text In Planning
+						122 container Start timer
+							123 button Description: Start timer, ID: MyWorkItems_startTimer_6_startTimer_button
+					124 container
+						125 container PRPLAN04-1
+							126 link Description: PRPLAN04-1, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=PRPLAN04-1, ID: MyWorkItems_workEffortId_7_workItemDetail
+						127 container Terminal planned task Terminal project from template
+							128 link Description: Terminal planned task, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=PRPLAN04-1, ID: MyWorkItems_workEffortName_7_workItemDetail
+							129 text Terminal project from template
+						130 container In Planning
+							131 text In Planning
+						132 container Start timer
+							133 button Description: Start timer, ID: MyWorkItems_startTimer_7_startTimer_button
+					134 container
+						135 container SUPP-3
+							136 link Description: SUPP-3, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=SUPP-3, ID: MyWorkItems_workEffortId_8_workItemDetail
+						137 container Monthly maintenance report IronStone support desk
+							138 link Description: Monthly maintenance report, Value: projects-manager.localhost:8090/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=SUPP-3, ID: MyWorkItems_workEffortName_8_workItemDetail
+							139 text IronStone support desk
+						140 container In Progress
+							141 text In Progress
+						142 container Start timer
+							143 button Description: Start timer, ID: MyWorkItems_startTimer_8_startTimer_button
+			144 container
+				145 text Reviews waiting on me
+				146 link Description: All merge requests, Value: projects-manager.localhost:8090/qapps/Projects/Code/MergeRequests?list=waiting
+				147 button (expanded) Description: Collapse Reviews waiting on me, Secondary Actions: Collapse
+			148 container
+				149 container !1 Expand and collapse rows (IRON-3) iron · Joe Developer · IRON-3-expand-collapse → main
+					150 link Description: !1 Expand and collapse rows (IRON-3), Value: projects-manager.localhost:8090/qapps/Projects/Code/MergeRequestDetail?mergeRequestId=100000, ID: ReviewsWaitingList_title_0_/qapps/Projects/Code/MergeRequestDetail
+					151 text iron · Joe Developer · IRON-3-expand-collapse → main
+				152 container Passed
+					153 text Passed
+				154 container Nov 9, 2026
+					155 text Nov 9, 2026
+			156 container
+				157 text Approvals
+				158 link Description: All timesheets to approve, Value: projects-manager.localhost:8090/qapps/Projects/Time/Timesheets?list=toApprove
+				159 link Description: Allocations, Value: projects-manager.localhost:8090/qapps/Projects/Resources/Allocations?list=requested
+				160 button (expanded) Description: Collapse Approvals, Secondary Actions: Collapse
+			161 container HomeApprovals_table
+				162 container
+					163 container Joe Developer Timesheet · Nov 2 – Nov 8, 2026
+						164 link Description: Joe Developer, Value: projects-manager.localhost:8090/qapps/Projects/Time/TimesheetDetail?timesheetId=100001, ID: HomeApprovals_personName_0_${url}
+						165 text Timesheet · Nov 2 – Nov 8, 2026
+					166 container 38 h
+						167 text 38 h
+					168 container Nov 9
+						169 text Nov 9
+				170 container
+					171 container UI Designer (UI design) Allocation · Acme customer portal · Nov 23, 2026 – Jan 15, 2027
+						172 link Description: UI Designer (UI design), Value: projects-manager.localhost:8090/qapps/Projects/Resources/Allocations?list=requested, ID: HomeApprovals_personName_1_${url}
+						173 text Allocation · Acme customer portal · Nov 23, 2026 – Jan 15, 2027
+					174 container 20 h / week
+						175 text 20 h / week
+					176 container Nov 9
+						177 text Nov 9
+				178 container
+					179 container Bob Developer Allocation · Acme customer portal · Nov 30, 2026 – Jan 8, 2027
+						180 link Description: Bob Developer, Value: projects-manager.localhost:8090/qapps/Projects/Resources/Allocations?list=requested, ID: HomeApprovals_personName_2_${url}
+						181 text Allocation · Acme customer portal · Nov 30, 2026 – Jan 8, 2027
+					182 container 8 h / week
+						183 text 8 h / week
+					184 container Nov 9
+						185 text Nov 9
+			186 container
+				187 text Projects I manage
+				188 link Description: All projects, Value: projects-manager.localhost:8090/qapps/Projects/Projects/List
+				189 button (expanded) Description: Collapse Projects I manage, Secondary Actions: Collapse
+			190 container MyProjects_table
+				191 container
+					192 container Acme customer portal ACME · Go live · Dec 4
+						193 container
+							194 link Description: Acme customer portal, Value: projects-manager.localhost:8090/qapps/Projects/Projects/ProjectDetail?workEffortId=ACME
+							195 text ACME · Go live · Dec 4
+					196 container At Risk In Progress
+						197 text At Risk
+						198 text In Progress
+					199 container 14% · 1/7 · 6 open 0.14
+						200 text 14% · 1/7 · 6 open
+						201 progress indicator 0.14000000059604645
+				202 container
+					203 container IronStone Projects IRON · Beta · Dec 18
+						204 container
+							205 link Description: IronStone Projects, Value: projects-manager.localhost:8090/qapps/Projects/Projects/ProjectDetail?workEffortId=IRON
+							206 text IRON · Beta · Dec 18
+					207 container On Track In Progress
+						208 text On Track
+						209 text In Progress
+					210 container 21% · 3/14 · 11 open 0.21
+						211 text 21% · 3/14 · 11 open
+						212 progress indicator 0.20999999344348907
+				213 container
+					214 container Acme mobile app ACMEAPP
+						215 container
+							216 link Description: Acme mobile app, Value: projects-manager.localhost:8090/qapps/Projects/Projects/ProjectDetail?workEffortId=ACMEAPP
+							217 text ACMEAPP
+					218 container In Planning
+						219 text In Planning
+					220 container — · 0 open 0
+						221 text — · 0 open
+						222 progress indicator 0
+				223 container
+					224 container Bluth banana stand site BLUTH
+						225 container
+							226 link Description: Bluth banana stand site, Value: projects-manager.localhost:8090/qapps/Projects/Projects/ProjectDetail?workEffortId=BLUTH
+							227 text BLUTH
+					228 container In Progress
+						229 text In Progress
+					230 container 0% · 0/2 · 2 open 0
+						231 text 0% · 0/2 · 2 open
+						232 progress indicator 0
+				233 container
+					234 container IronStone support desk SUPP
+						235 container
+							236 link Description: IronStone support desk, Value: projects-manager.localhost:8090/qapps/Projects/Projects/ProjectDetail?workEffortId=SUPP
+							237 text SUPP
+					238 container In Progress
+						239 text In Progress
+					240 container 0% · 0/3 · 3 open 0
+						241 text 0% · 0/3 · 3 open
+						242 progress indicator 0
+				243 container
+					244 container Hiring plan 2027 HIRE
+						245 container
+							246 link Description: Hiring plan 2027, Value: projects-manager.localhost:8090/qapps/Projects/Projects/ProjectDetail?workEffortId=HIRE
+							247 text HIRE
+					248 container In Planning
+						249 text In Planning
+					250 container 0% · 0/1 · 1 open 0
+						251 text 0% · 0/1 · 1 open
+						252 progress indicator 0
+				253 container
+					254 container PRTIME terminal review PRTIME01
+						255 container
+							256 link Description: PRTIME terminal review, Value: projects-manager.localhost:8090/qapps/Projects/Projects/ProjectDetail?workEffortId=PRTIME01
+							257 text PRTIME01
+					258 container In Planning
+						259 text In Planning
+					260 container 0% · 0/1 · 1 open 0
+						261 text 0% · 0/1 · 1 open
+						262 progress indicator 0
+				263 container
+					264 container Terminal project from template PRPLAN04
+						265 container
+							266 link Description: Terminal project from template, Value: …
+							267 text PRPLAN04
+					268 container On Track In Planning
+						269 text On Track
+						270 text In Planning
+					271 container 0% · 0/4 · 4 open 0
+						272 text 0% · 0/4 · 4 open
+						273 progress indicator 0
+				274 container
+					275 container Code and Git Docs review PRCODE01
+						276 container
+							277 link Description: Code and Git Docs review, Value: …
+							278 text PRCODE01
+					279 container In Planning
+						280 text In Planning
+					281 container 0% · 0/1 · 1 open 0
+						282 text 0% · 0/1 · 1 open
+						283 progress indicator 0
+				284 container
+					285 container Office move BOSS_DEMO_PROJECT
+						286 container
+							287 link Description: Office move, Value: …
+							288 text BOSS_DEMO_PROJECT
+					289 container In Progress
+						290 text In Progress
+					291 container 25% · 1/4 · 3 open 0.25
+						292 text 25% · 1/4 · 3 open
+						293 progress indicator 0.25
+				294 container
+					295 container Review quick project RVQUICK
+						296 container
+							297 link Description: Review quick project, Value: …
+							298 text RVQUICK
+					299 container In Planning
+						300 text In Planning
+					301 container 25% · 1/4 · 3 open 0.25
+						302 text 25% · 1/4 · 3 open
+						303 progress indicator 0.25
+				304 container
+					305 container Review wizard project RVWIZ
+						306 container
+							307 link Description: Review wizard project, Value: …
+							308 text RVWIZ
+					309 container In Planning
+						310 text In Planning
+					311 container — · 0 open 0
+						312 text — · 0 open
+						313 progress indicator 0
+			314 container
+				315 text Hours by project · last four weeks
+				316 button Table
+					317 text Table
+				318 link Description: Time report, Value: …
+				319 button (expanded) Description: Collapse Hours by project · last four weeks, Secondary Actions: Collapse
+			320 container
+				321 text Unbilled by client
+				322 button Table
+					323 text Table
+				324 link Description: Unbilled, Value: …
+				325 button (expanded) Description: Collapse Unbilled by client, Secondary Actions: Collapse
+			326 container
+				327 text Shortcuts
+				328 button (expanded) Description: Collapse Shortcuts, Secondary Actions: Collapse
+			329 container
+				330 button New work item
+				331 button Log time
+				332 link Description: My time, Value: …
+				333 link Description: New project, Value: …
+			334 container
+				335 text Recently changed in my projects
+				336 button (expanded) Description: Collapse Recently changed in my projects, Secondary Actions: Collapse
+			337 container RecentChanges_table
+				338 container ACME-3Commit 32ba114e in acme-portal Acme customer portal · Joe Developer · Nov 9, 1:21 PM
+					339 link Description: ACME-3, Value: …, ID: RecentChanges_title_0_${url}
+					340 text Commit 32ba114e in acme-portal
+					341 text Acme customer portal · Joe Developer · Nov 9, 1:21 PM
+				342 container ACME-1Commit 899b581a in acme-portal Acme customer portal · Joe Developer · Nov 9, 1:21 PM
+					343 link Description: ACME-1, Value: …, ID: RecentChanges_title_1_${url}
+					344 text Commit 899b581a in acme-portal
+					345 text Acme customer portal · Joe Developer · Nov 9, 1:21 PM
+				346 container IRON-7Commit 2083654b in iron IronStone Projects · Bob Developer · Nov 9, 1:21 PM
+					347 link Description: IRON-7, Value: …, ID: RecentChanges_title_2_${url}
+					348 text Commit 2083654b in iron
+					349 text IronStone Projects · Bob Developer · Nov 9, 1:21 PM
+				350 container IRON-3Commit 33474ebf in iron IronStone Projects · Joe Developer · Nov 9, 1:21 PM
+					351 link Description: IRON-3, Value: …, ID: RecentChanges_title_3_${url}
+					352 text Commit 33474ebf in iron
+					353 text IronStone Projects · Joe Developer · Nov 9, 1:21 PM
+				354 container IRON-5Commit 44579f13 in iron IronStone Projects · John Doe · Nov 9, 1:21 PM
+					355 link Description: IRON-5, Value: …, ID: RecentChanges_title_4_${url}
+					356 text Commit 44579f13 in iron
+					357 text IronStone Projects · John Doe · Nov 9, 1:21 PM
+				358 container IRON-3Commit 636c56fc in iron IronStone Projects · Joe Developer · Nov 9, 1:21 PM
+					359 link Description: IRON-3, Value: …, ID: RecentChanges_title_5_${url}
+					360 text Commit 636c56fc in iron
+					361 text IronStone Projects · Joe Developer · Nov 9, 1:21 PM
+				362 container IRON-2Commit 78fc230d in iron IronStone Projects · Joe Developer · Nov 9, 1:21 PM
+					363 link Description: IRON-2, Value: …, ID: RecentChanges_title_6_${url}
+					364 text Commit 78fc230d in iron
+					365 text IronStone Projects · Joe Developer · Nov 9, 1:21 PM
+				366 container IRON-3Commit dbcc7da2 in iron IronStone Projects · Joe Developer · Nov 9, 1:21 PM
+					367 link Description: IRON-3, Value: …, ID: RecentChanges_title_7_${url}
+					368 text Commit dbcc7da2 in iron
+					369 text IronStone Projects · Joe Developer · Nov 9, 1:21 PM
+				370 container ACME-1Message Acme customer portal · John Doe · Oct 19, 9:30 AM
+					371 link Description: ACME-1, Value: …, ID: RecentChanges_title_8_${url}
+					372 text Message
+					373 text Acme customer portal · John Doe · Oct 19, 9:30 AM
+				374 container ACME-1Note Acme customer portal · John Doe · Oct 19, 9:00 AM
+					375 link Description: ACME-1, Value: …, ID: RecentChanges_title_9_${url}
+					376 text Note
+					377 text Acme customer portal · John Doe · Oct 19, 9:00 AM
+		378 container footer
+			379 link Description: Built on MR Moqui 0.1.0, Value: moqui.org/
+			380 link Description: Site Map, Value: …
+
+The focused UI element is 1 AXWebArea Projects - Home, URL: projects-manager.localhost:8090/qapps/Projects/Home

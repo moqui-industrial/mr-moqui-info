@@ -1,0 +1,337 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Settings":
+      - text: Settings
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Notifications
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons
+      - generic: hub
+      - generic: Commons
+    - link "Home":
+      - /url: /qapps/Commons/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Contacts":
+      - /url: /qapps/Commons/Contacts/List
+      - generic: contacts
+      - generic: Contacts
+    - link "Calendar":
+      - /url: /qapps/Commons/Calendar
+      - generic: calendar_month
+      - generic: Calendar
+    - link "Tasks":
+      - /url: /qapps/Commons/Tasks/List
+      - generic: task_alt
+      - generic: Tasks
+    - link "Requests":
+      - /url: /qapps/Commons/Requests/List
+      - generic: support
+      - generic: Requests
+    - link "Files":
+      - /url: /qapps/Commons/Files
+      - generic: folder
+      - generic: Files
+    - link "Knowledge":
+      - /url: /qapps/Commons/Knowledge
+      - generic: menu_book
+      - generic: Knowledge
+    - link "Notes":
+      - /url: /qapps/Commons/Notes
+      - generic: sticky_note_2
+      - generic: Notes
+    - link "Notifications":
+      - /url: /qapps/Commons/Notifications
+      - generic: notifications
+      - generic: Notifications
+    - link "Settings":
+      - /url: /qapps/Commons/Settings
+      - generic: settings
+      - generic: Settings
+    - link "Account":
+      - /url: /qapps/Commons/Settings/Account
+      - generic: manage_accounts
+      - generic: Account
+    - link "Preferences":
+      - /url: /qapps/Commons/Settings/Preferences
+      - generic: tune
+      - generic: Preferences
+    - link "Notifications":
+      - /url: /qapps/Commons/Settings/Notifications
+      - generic: notifications
+      - generic: Notifications
+    - link "Contact books":
+      - /url: /qapps/Commons/Settings/ContactBooks
+      - generic: contacts
+      - generic: Contact books
+    - link "Calendars":
+      - /url: /qapps/Commons/Settings/Calendars
+      - generic: calendar_month
+      - generic: Calendars
+    - link "Sync":
+      - /url: /qapps/Commons/Settings/Sync
+      - generic: sync
+      - generic: Sync
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - heading "Notification settings" [level=5]
+  - link "Notifications":
+    - /url: /qapps/Commons/Notifications
+    - generic: notifications
+    - text: Notifications
+  - paragraph: Mentions, assignments, approvals and reminders come to the Notifications inbox, which the header counts; record updates and system messages come to Updates. A daily digest sends what you have not read in one email, at the hour you choose, in your time zone.
+  - generic: Daily digest
+  - button "Collapse Daily digest" [expanded]:
+  - separator
+  - generic: Send the digest at
+  - generic: 07:00
+  - combobox "Send the digest at"
+  - generic: arrow_drop_down
+  - button "Save":
+    - generic: Save
+  - generic: Notifications inbox
+  - button "Collapse Notifications inbox" [expanded]:
+  - separator
+  - generic: Topic
+  - generic: In app
+  - generic: Email
+  - generic: Daily digest
+  - generic: Agent Inbox
+  - checkbox [checked]:
+  - generic: No email
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Agent Run
+  - checkbox [checked]:
+  - generic: No email
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Allocation to Approve
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Commit Check Failed
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Dev AIDE reload
+  - checkbox:
+  - generic: No email
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Event Invitation
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: File Shared with You
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Mentioned in a Chat Room
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Mentioned on a Record
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Merge Request Review Requested
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Missing Time Reminder
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: New Mail
+  - checkbox [checked]:
+  - generic: No email
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: New Request to Triage
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Page to Review
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Purchase Approval (demo)
+  - checkbox [checked]:
+  - generic: No email
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Review of Your Page
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Task or Event Reminder
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Timesheet Returned
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Timesheet to Approve
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Work Item Assigned to You
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Updates inbox
+  - button "Collapse Updates inbox" [expanded]:
+  - separator
+  - generic: Topic
+  - generic: In app
+  - generic: Email
+  - generic: Daily digest
+  - generic: Activity on a Followed Record
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Allocation Decided
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Answer to an Event Invitation
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Index DataFeed Documents Completed
+  - checkbox [checked]:
+  - generic: No email
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Merge Request Update
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: New voicemail
+  - checkbox:
+  - generic: No email
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Payroll Period Process Pay Completed
+  - checkbox [checked]:
+  - generic: No email
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: "Phone alert: a blocked SIP source or an emergency call"
+  - checkbox:
+  - generic: No email
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Project Status Update
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Release Notes Published
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Request Update
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+  - generic: Timesheet Approved
+  - checkbox [checked]:
+  - checkbox:
+  - checkbox:
+  - button "Save":
+    - generic: Save
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

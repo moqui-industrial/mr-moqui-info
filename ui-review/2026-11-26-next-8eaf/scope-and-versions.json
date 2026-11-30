@@ -1,0 +1,126 @@
+{
+  "before": [
+    [
+      [
+        "NEXT_ALLOWED"
+      ]
+    ],
+    [
+      [
+        "NEXT_OTHER"
+      ]
+    ]
+  ],
+  "binds": [
+    "NEXT_AUTH_1",
+    "NEXT_AUTH_2"
+  ],
+  "boundList": [
+    "First of two review rows",
+    "First of two review rowsNEXT_SCOPE",
+    "First of two review rowsNEXT_SCOPE",
+    "First of two review rows",
+    "NEXT_SCOPE"
+  ],
+  "bound": [
+    [
+      [
+        "NEXT_ALLOWED"
+      ]
+    ],
+    []
+  ],
+  "unbound": [
+    [
+      [
+        "NEXT_ALLOWED"
+      ]
+    ],
+    [
+      [
+        "NEXT_OTHER"
+      ]
+    ]
+  ],
+  "create": 200,
+  "first": {
+    "title": "Review team original",
+    "version": "1",
+    "text": [
+      "Version note",
+      "Save version",
+      "Version",
+      "Compare version"
+    ]
+  },
+  "firstReader": {
+    "title": "Dashboards - Dashboard",
+    "lines": [
+      "Review team original",
+      "Change markers are unavailable for this viewer"
+    ]
+  },
+  "edit": 200,
+  "revised": {
+    "title": "Review team revised",
+    "version": "2",
+    "text": [
+      "Version note",
+      "Save version",
+      "Version",
+      "Compare version"
+    ]
+  },
+  "revisedReader": {
+    "title": "Dashboards - Dashboard",
+    "lines": [
+      "Review team revised",
+      "Change markers are unavailable for this viewer"
+    ]
+  },
+  "stalePage": "definition changed since it was read; reload before saving",
+  "afterStale": {
+    "title": "Review team revised",
+    "version": "2",
+    "text": [
+      "Version note",
+      "Save version",
+      "Version",
+      "Compare version"
+    ]
+  },
+  "restored": {
+    "title": "Review team original",
+    "version": "3",
+    "text": [
+      "Version note",
+      "Save version",
+      "Version",
+      "Restored version"
+    ]
+  },
+  "restoredReader": {
+    "title": "Dashboards - Dashboard",
+    "lines": [
+      "Review team original",
+      "Change markers are unavailable for this viewer"
+    ]
+  },
+  "unshare": 200,
+  "finalReader": {
+    "title": "Dashboards - Dashboard",
+    "lines": [
+      "Error rendering screen [component://tools/screen/Dashboards/Dashboard.xml]: Error: cannot read property 'title' of undefined at <anonymous> (eval_script:7:53) at <eval> (eval_script:110:3) at renderSubscreen (native) at subscreensPanel (eval_script:883:36) at <anonymous> (eval_script:13:19) at renderSubscreen (native) at <anonymous> (eval_script:18:20) at renderSubscreen (native) at <anonymous> (eval_script:14:31) at <eval> (eval_script:17:5) at writeInlineText (native) at <anonymous> (eval_script:17:24) at generated line 7: dashboardTitle = ec.l10n.localize(definition.title || \"\") after // The mount (template/ReportMount.js): its default range and its links."
+    ]
+  },
+  "ownerAfter": {
+    "title": "Review team original",
+    "version": "4",
+    "text": [
+      "Version note",
+      "Save version",
+      "Version",
+      "Restored version"
+    ]
+  }
+}

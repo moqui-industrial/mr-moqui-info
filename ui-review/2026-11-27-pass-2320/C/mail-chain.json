@@ -1,0 +1,94 @@
+{
+  "saved": {
+    "id": "100000",
+    "body": false,
+    "duplicate": false,
+    "stamp": 1795761642491
+  },
+  "savedKeys": [
+    "emailMessageId",
+    "rootEmailMessageId",
+    "duplicate",
+    "draftStamp",
+    "conflict",
+    "compose"
+  ],
+  "recovered": {
+    "id": "100000",
+    "subject": "C pass recovered once",
+    "body": true,
+    "from": "identity:100000",
+    "stamp": 1795761642491
+  },
+  "sent": {
+    "id": "100000",
+    "body": false,
+    "sent": false,
+    "duplicate": false
+  },
+  "retry": {
+    "id": "100000",
+    "body": false,
+    "sent": true,
+    "duplicate": true
+  },
+  "deliveries": {
+    "evidence": {
+      "list": [
+        {
+          "subject": "C pass recovered once",
+          "from": "chain@review.invalid",
+          "to": [
+            "recipient@review.invalid"
+          ],
+          "cc": [],
+          "recipientCount": 1,
+          "body": true
+        }
+      ]
+    }
+  },
+  "open": {
+    "id": "100001",
+    "body": false,
+    "duplicate": false,
+    "stamp": 1795761645027
+  },
+  "remove": {
+    "status": 200,
+    "form": true
+  },
+  "after": {
+    "body": false,
+    "reason": "Choose a mail account to send from"
+  },
+  "refusal": {
+    "body": false,
+    "reason": "Choose a mail account to send from",
+    "keys": [
+      "errors"
+    ]
+  },
+  "owner": {
+    "id": "100002",
+    "body": false,
+    "duplicate": false,
+    "stamp": 1795761645722
+  },
+  "finalCapture": {
+    "evidence": {
+      "list": [
+        {
+          "subject": "C pass recovered once",
+          "from": "chain@review.invalid",
+          "to": [
+            "recipient@review.invalid"
+          ],
+          "cc": [],
+          "recipientCount": 1,
+          "body": true
+        }
+      ]
+    }
+  }
+}

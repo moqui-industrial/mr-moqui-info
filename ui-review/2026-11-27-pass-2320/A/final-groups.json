@@ -1,0 +1,404 @@
+{
+  "fileAndView": {
+    "upload": {
+      "fileName": "ReviewA.csv",
+      "location": "dbresource://moqui/database/upload/EX_JOHN_DOE/mwymkhdvb9tgrq/ReviewA.csv",
+      "uploadId": "mwymkhdvb9tgrq",
+      "errors": null
+    },
+    "grid": [
+      {
+        "name": "Alpha",
+        "qty": "17"
+      },
+      {
+        "name": "Beta",
+        "qty": "43"
+      }
+    ],
+    "opened": {
+      "keys": [
+        "canRedo",
+        "canUndo",
+        "charts",
+        "definitionId",
+        "evaluateMs",
+        "functions",
+        "maxDataRows",
+        "members",
+        "memoryBytes",
+        "roomId",
+        "seq",
+        "shared",
+        "sheets",
+        "title",
+        "truncated",
+        "unsaved",
+        "version",
+        "errors"
+      ],
+      "roomId": "r18ebd463ee9606d85",
+      "errors": null
+    },
+    "cells": {
+      "seq": 0,
+      "peers": [],
+      "row": 1,
+      "column": 1,
+      "width": 1,
+      "height": 1,
+      "styles": [
+        {
+          "style": {
+            "num_fmt": "general",
+            "fill": {},
+            "font": {
+              "b": true,
+              "sz": 12,
+              "name": "Inter",
+              "family": 2,
+              "scheme": "minor"
+            },
+            "border": {},
+            "quote_prefix": false
+          },
+          "icon": null,
+          "data_bar": null,
+          "rating": null
+        }
+      ],
+      "style_indices": [
+        0
+      ],
+      "texts": [
+        {
+          "row": 1,
+          "column": 1,
+          "text": "name",
+          "cell_type": 2
+        }
+      ],
+      "fills": [
+        {
+          "row": 1,
+          "column": 1,
+          "width": 1,
+          "color": ""
+        }
+      ]
+    },
+    "close": {
+      "errors": null,
+      "message": null,
+      "http": null,
+      "screen": null
+    },
+    "bad": {
+      "errors": "no file at dbresource://moqui/database/upload/EX_JOHN_DOE/mwymkhdvb9tgrq/ReviewA.csv.missing"
+    },
+    "view": {
+      "sample": {
+        "description": "A link",
+        "description2": "SMS Spam Rule Type",
+        "enumId": "SsrLink"
+      },
+      "errors": null,
+      "rowCount": 2
+    },
+    "export": {
+      "contentType": "text/csv",
+      "fileName": "UiReviewViewA.csv",
+      "location": "runtime://tmp/grid-export/EX_JOHN_DOE/f67a8f6e59d349f8a0ff3dd141b81aa8/UiReviewViewA.csv",
+      "rowCount": 1,
+      "truncated": false,
+      "errors": null
+    },
+    "csv": "enumId,description,description2\nSsrLink,A link,SMS Spam Rule Type\n"
+  },
+  "snapshot": {
+    "ReviewA-valid.zip": {
+      "upload": {
+        "errors": null,
+        "message": "Uploaded snapshot ReviewA-valid.zip",
+        "http": null,
+        "screen": "/apps/tools/Data/Snapshots"
+      },
+      "request": {
+        "errors": null,
+        "message": "Started Import Entity Data Snapshot ReviewA-valid.zip (Job ID 100027)",
+        "http": null,
+        "screen": "/apps/tools/Data/Snapshots"
+      },
+      "completed": [
+        {
+          "jobRunId": "100027",
+          "jobName": "ImportEntityDataSnapshot",
+          "hasError": "N",
+          "endTime": "1795762402183",
+          "errors": "",
+          "messages": ""
+        }
+      ],
+      "runDetail": [
+        "Job run",
+        "Job run",
+        "Job runs",
+        "ImportEntityDataSnapshot",
+        "ImportEntityDataSnapshot",
+        "The run as it is stored: its parameters, results, messages and errors whole.",
+        "Error recorded",
+        "Errors"
+      ],
+      "grid": [
+        {
+          "enumId": "REVIEW_SNAPSHOT_A",
+          "description": "Reviewer A snapshot"
+        }
+      ],
+      "delete": {
+        "errors": null,
+        "message": null,
+        "http": null,
+        "screen": "/apps/tools/Data/Snapshots"
+      }
+    },
+    "ReviewA-invalid.zip": {
+      "upload": {
+        "errors": null,
+        "message": "Uploaded snapshot ReviewA-invalid.zip",
+        "http": null,
+        "screen": "/apps/tools/Data/Snapshots"
+      },
+      "request": {
+        "errors": null,
+        "message": "Started Import Entity Data Snapshot ReviewA-invalid.zip (Job ID 100028)",
+        "http": null,
+        "screen": "/apps/tools/Data/Snapshots"
+      },
+      "completed": [
+        {
+          "jobRunId": "100028",
+          "jobName": "ImportEntityDataSnapshot",
+          "hasError": "N",
+          "endTime": "1795762403678",
+          "errors": "",
+          "messages": ""
+        }
+      ],
+      "runDetail": [
+        "Job run",
+        "Job run",
+        "Job runs",
+        "ImportEntityDataSnapshot",
+        "ImportEntityDataSnapshot",
+        "The run as it is stored: its parameters, results, messages and errors whole.",
+        "Error recorded",
+        "Errors"
+      ],
+      "grid": [
+        {
+          "enumId": "REVIEW_SNAPSHOT_A",
+          "description": "Reviewer A snapshot"
+        }
+      ],
+      "delete": {
+        "errors": null,
+        "message": null,
+        "http": null,
+        "screen": "/apps/tools/Data/Snapshots"
+      }
+    },
+    "health": [
+      "No job run failed in the last day",
+      "Telemetry",
+      "The local exporter recorded telemetry loss"
+    ],
+    "healthLinks": [
+      [
+        "",
+        "/qapps/system/Monitor/Overview"
+      ],
+      [
+        "",
+        "/qapps/system/Operations/JobRuns"
+      ],
+      [
+        "build\nFix",
+        "/qapps/system/Monitor/Sources"
+      ]
+    ]
+  },
+  "loadAccess": {
+    "reader": {
+      "errors": "User 100000 is not authorized for AT_XML_SCREEN_TRANS [component://tools/screen/Tools/Load/NewRun.xml/start] action all",
+      "message": null,
+      "http": 403,
+      "screen": null
+    },
+    "holder": {
+      "errors": null,
+      "message": null,
+      "http": null,
+      "screen": "/apps/tools/Load/Run?runId=20261127-065325-11027",
+      "params": {
+        "runId": "20261127-065325-11027"
+      }
+    },
+    "result": {
+      "status": "completed",
+      "running": false,
+      "keys": [
+        "runId",
+        "found",
+        "running",
+        "status",
+        "stopping",
+        "script",
+        "scriptTitle",
+        "label",
+        "user",
+        "importedUser",
+        "imported",
+        "target",
+        "targetKind",
+        "insecure",
+        "start",
+        "end",
+        "startText",
+        "endText",
+        "stopReason",
+        "totals",
+        "series",
+        "names",
+        "errorSamples",
+        "generator",
+        "passed",
+        "thresholds",
+        "server",
+        "targets",
+        "hasRate",
+        "errors"
+      ],
+      "result": "{\"runId\":\"20261127-065325-11027\",\"found\":true,\"running\":false,\"status\":\"completed\",\"stopping\":false,\"script\":\"component://tools/test/load/ServiceCall.load.js\",\"scriptTitle\":\"\",\"label\":\"Review A equivalent\",\"user\":\"john.doe\",\"importedUser\":\"\",\"imported\":false,\"target\":\"http://localhost:20110\",\"targetKind\":\"service\",\"insecure\":false,\"start\":\"2026-11-27T06:53:25.764281Z\",\"end\":\"2026-11-27T06:53:25.89618Z\",\"startText\":\"2026-11-27 00:53:25\",\"endText\":\"2026-11-27 00:53:25\",\"stopReason\":\"\",\"totals\":{\"users\":1,\"activeUsers\":0,\"requests\":2,\"iterations\":2,\"rps\":18,\"errors\":0,\"errorRate\":0,\"dropped\":0,\"p50\":0.627,\"p95\":5.279,\"p99\":5.279,\"duration\":0.111"
+    },
+    "cleanup": {
+      "errors": null,
+      "message": null,
+      "http": null,
+      "screen": null
+    }
+  },
+  "cachePressure": {
+    "before": "entity.record.list.moqui.server.InstanceSetting 3 3 31 4 0 0 0 0 0 10000 (LRU) Clear Built on MR Moqui 0.1.0 Site Map",
+    "afterReads": "entity.record.list.moqui.server.InstanceSetting 3 3 31 4 0 0 0 0 0 10000 (LRU) Clear Built on MR Moqui 0.1.0 Site Map",
+    "clear": {
+      "errors": null,
+      "message": "Cleared cache entity.record.list.moqui.server.InstanceSetting",
+      "http": null,
+      "screen": "/apps/system/Cache/CacheList"
+    },
+    "afterClear": "entity.record.list.moqui.server.InstanceSetting 0 3 31 4 0 0 0 0 0 10000 (LRU) Clear Built on MR Moqui 0.1.0 Site Map"
+  },
+  "confLive": {
+    "before": [
+      "Changes",
+      "Changes",
+      "Apply Changes",
+      "http-host",
+      "review-a.localhost"
+    ],
+    "apply": {
+      "errors": null,
+      "message": "Conf reloaded: 1 change(s) live, 0 waiting for a restart",
+      "http": null,
+      "screen": "/apps/system/Conf/Changes"
+    },
+    "consumer": [
+      "ROOT__http_host\",\"name\":\"http-host\",\"source\":{\"file\":7,\"line\":1},\"value\":\"review-a.localhost\"},{\"class\":\"restart\",\"env\":\"moqui_conf__webapp_list__webapp__WEBROOT__https_port\",\"name\":\"https-port\",\"reason\":\"a listene"
+    ],
+    "after": [
+      "Changes",
+      "Changes",
+      "The conf files and the running conf are the same."
+    ],
+    "restore": {
+      "errors": null,
+      "message": "Conf reloaded: 1 change(s) live, 0 waiting for a restart",
+      "http": null,
+      "screen": "/apps/system/Conf/Changes"
+    },
+    "final": [
+      "Changes",
+      "Changes",
+      "The conf files and the running conf are the same."
+    ],
+    "consumerAfter": []
+  },
+  "gitResource": {
+    "create": {
+      "errors": null,
+      "message": null,
+      "http": null,
+      "screen": "/apps/system/Resource/GitRepositoryDetail?repositoryId=review_a_local"
+    },
+    "init": {
+      "errors": null,
+      "message": "git repository review_a_local is kept in the database; nothing to create",
+      "http": null,
+      "screen": "/apps/system/Resource/GitRepositoryDetail?repositoryId=review_a_local"
+    },
+    "Review A revised": {
+      "original": [
+        {
+          "repositoryId": "review_a_local",
+          "repositoryKind": "db",
+          "description": "Review A initial",
+          "lastUpdatedStamp": "1795762411522"
+        }
+      ],
+      "update": {
+        "errors": null,
+        "message": null,
+        "http": null,
+        "screen": "/apps/system/Resource/GitRepositoryDetail?repositoryId=review_a_local"
+      },
+      "saved": [
+        {
+          "repositoryId": "review_a_local",
+          "repositoryKind": "db",
+          "description": "Review A revised",
+          "lastUpdatedStamp": "1795762411550"
+        }
+      ]
+    },
+    "Review A initial": {
+      "original": [
+        {
+          "repositoryId": "review_a_local",
+          "repositoryKind": "db",
+          "description": "Review A revised",
+          "lastUpdatedStamp": "1795762411550"
+        }
+      ],
+      "update": {
+        "errors": null,
+        "message": null,
+        "http": null,
+        "screen": "/apps/system/Resource/GitRepositoryDetail?repositoryId=review_a_local"
+      },
+      "saved": [
+        {
+          "repositoryId": "review_a_local",
+          "repositoryKind": "db",
+          "description": "Review A initial",
+          "lastUpdatedStamp": "1795762411566"
+        }
+      ]
+    },
+    "screen": [
+      "Branch",
+      "git clone http://127.0.0.1:20110/git/review_a_local.git",
+      "Branches and Tags"
+    ]
+  }
+}

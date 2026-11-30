@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title></title>
+<style>
+@page letter-portrait { size: 8.5in 11in; margin: 0.25in; }
+@page letter-landscape { size: 11in 8.5in; margin: 0.25in; }
+@page legal-portrait { size: 8.5in 14in; margin: 0.25in; }
+@page legal-landscape { size: 14in 8.5in; margin: 0.25in; }
+@page tabloid-portrait { size: 11in 17in; margin: 0.25in; }
+@page tabloid-landscape { size: 17in 11in; margin: 0.25in; }
+@page a4-portrait { size: 210mm 297mm; margin: 15mm; }
+@page a4-landscape { size: 297mm 210mm; margin: 15mm; }
+@page a3-portrait { size: 297mm 420mm; margin: 15mm; }
+@page a3-landscape { size: 420mm 297mm; margin: 15mm; }
+@page { size: 8.5in 11in; margin: 0.25in; @bottom-center { content: "- " counter(page) " -"; font-size: 8pt; } }
+body { font-family: Helvetica, Arial, sans-serif; font-size: 9pt; margin: 0; }
+table { border-collapse: collapse; table-layout: fixed; width: 100%; }
+td, th { padding: 2pt; vertical-align: top; overflow-wrap: anywhere; }
+table.form-list thead { display: table-header-group; border-bottom: thin solid black; }
+table.form-list tr { break-inside: avoid; page-break-inside: avoid; }
+table.form-list tbody tr:nth-child(odd) { background-color: #EEEEEE; }
+table.form-list th { font-weight: bold; text-align: left; }
+.field-title { width: 20%; text-align: right; font-weight: bold; }
+.field-value { width: 80%; }
+.field-wide { width: 100%; }
+.box-header { font-size: 12pt; font-weight: bold; }
+.group-title { font-weight: bold; }
+table.panel { border: 1px solid black; }
+.page-break-before { break-before: page; page-break-before: always; }
+.page-break-after { break-after: page; page-break-after: always; }
+.no-break { break-inside: avoid; page-break-inside: avoid; }
+a { color: blue; }
+.dashboard { margin: 4pt 0; }
+.html-view { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0 0 6pt; }
+.number-card { display: inline-block; vertical-align: top; min-width: 90pt; margin: 0 6pt 6pt 0; padding: 4pt 6pt; border: thin solid #999999; break-inside: avoid; }
+.number-card-title { font-size: 7pt; text-transform: uppercase; letter-spacing: 0.5pt; }
+.number-card-value { font-size: 14pt; font-weight: bold; }
+.nav-card { margin: 0 0 2pt 0; break-inside: avoid; }
+.nav-card-title { font-weight: bold; }
+</style></head>
+<body class="letter-portrait">
+<div id="top"></div>
+<div id="content"><div class="inner"><!-- BEGIN render-mode.text[inline][@template=true] --><div class="box-header">Joe Developer · Nov 9 – 15, 2026</div><p style="color:#555">Timesheet · November 16, 2026</p><table class="field"><tr><td class="field-title">Status</td><td class="field-value">Approved by John Doe · Nov 16, 2:36 PM</td></tr><tr><td class="field-title">Hours</td><td class="field-value">38</td></tr><tr><td class="field-title">Billable</td><td class="field-value">34</td></tr><tr><td class="field-title">Working hours</td><td class="field-value">40</td></tr><tr><td class="field-title">Difference</td><td class="field-value">-2</td></tr></table><div class="group-title" style="margin-top:8pt">Entries by day</div><table class="list"><tr><th>Day</th><th>From–to</th><th>Work item</th><th>Project</th><th>Hours</th><th>Work type</th><th>Billable</th><th>Comment</th></tr><tr><td>Monday, Nov 9</td><td></td><td></td><td></td><td>8</td><td></td><td></td><td></td></tr><tr><td></td><td>9:00 AM–1:00 PM</td><td>SUPP-1 Answer the support queue</td><td>IronStone support desk</td><td>4</td><td>Support</td><td>Billable</td><td>Disposable correction with extra context</td></tr><tr><td></td><td>12:00 PM–4:00 PM</td><td>SUPP-2 Upgrade the client servers</td><td>IronStone support desk</td><td>4</td><td>Support</td><td>Billable</td><td>Upgraded the client servers</td></tr><tr><td>Tuesday, Nov 10</td><td></td><td></td><td></td><td>8</td><td></td><td></td><td></td></tr><tr><td></td><td>8:00 AM–12:00 PM</td><td>SUPP-1 Answer the support queue</td><td>IronStone support desk</td><td>4</td><td>Support</td><td>Billable</td><td>The support queue</td></tr><tr><td></td><td>12:00 PM–4:00 PM</td><td>SUPP-2 Upgrade the client servers</td><td>IronStone support desk</td><td>4</td><td>Support</td><td>Billable</td><td>Upgraded the client servers</td></tr><tr><td>Wednesday, Nov 11</td><td></td><td></td><td></td><td>8</td><td></td><td></td><td></td></tr><tr><td></td><td>8:00 AM–12:00 PM</td><td>SUPP-1 Answer the support queue</td><td>IronStone support desk</td><td>4</td><td>Support</td><td>Billable</td><td>Training a new customer on Projects</td></tr><tr><td></td><td>12:00 PM–4:00 PM</td><td>SUPP-2 Upgrade the client servers</td><td>IronStone support desk</td><td>4</td><td>Support</td><td>Not billable</td><td>Upgraded the client servers</td></tr><tr><td>Thursday, Nov 12</td><td></td><td></td><td></td><td>8</td><td></td><td></td><td></td></tr><tr><td></td><td>8:00 AM–12:00 PM</td><td>SUPP-1 Answer the support queue</td><td>IronStone support desk</td><td>4</td><td>Support</td><td>Billable</td><td>The support queue</td></tr><tr><td></td><td>12:00 PM–4:00 PM</td><td>SUPP-2 Upgrade the client servers</td><td>IronStone support desk</td><td>4</td><td>Support</td><td>Billable</td><td>Upgraded the client servers</td></tr><tr><td>Friday, Nov 13</td><td></td><td></td><td></td><td>6</td><td></td><td></td><td></td></tr><tr><td></td><td>8:00 AM–10:00 AM</td><td>SUPP-1 Answer the support queue</td><td>IronStone support desk</td><td>2</td><td>Support</td><td>Billable</td><td>The support queue</td></tr><tr><td></td><td>12:00 PM–4:00 PM</td><td>SUPP-2 Upgrade the client servers</td><td>IronStone support desk</td><td>4</td><td>Support</td><td>Billable</td><td>Upgraded the client servers</td></tr></table><div class="group-title" style="margin-top:8pt">By project</div><table class="list"><tr><th>Project</th><th>Work item</th><th>Hours</th><th>Billable</th></tr><tr><td>IronStone support desk</td><td>SUPP-1 Answer the support queue</td><td>18</td><td>18</td></tr><tr><td>IronStone support desk</td><td>SUPP-2 Upgrade the client servers</td><td>20</td><td>16</td></tr></table><div class="group-title" style="margin-top:8pt">Flags</div><p style="color:#555">None</p><table class="field" style="margin-top:24pt"><tr><td class="field-title">Signed</td><td class="field-value">______________________________</td><td class="field-title">Approved</td><td class="field-value">______________________________</td></tr></table><!-- END   render-mode.text[inline][@template=true] --></div>
+</div>
+<div id="footer"></div>
+</body></html>

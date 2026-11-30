@@ -1,0 +1,108 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Tasks":
+      - text: Tasks
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Work item
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "6"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - link "Tasks":
+    - /url: /qapps/Commons/Tasks/List
+    - generic: arrow_back
+    - text: Tasks
+  - heading "UI review TUI task" [level=5]
+  - generic: Task 100011 · Task
+  - generic: In Planning
+  - generic: chevron_right
+  - generic: In Progress
+  - generic: chevron_right
+  - generic: Complete
+  - button "Begin":
+    - generic: Begin
+  - button "Complete":
+    - generic: Complete
+  - button "Cancel":
+    - generic: Cancel
+  - generic: Due
+  - generic: Today
+  - generic: Priority
+  - generic: "5"
+  - generic: Assignees
+  - generic "Joe Developer":
+    - generic: JD
+    - generic "online"
+  - text: Joe Developer
+  - generic: Today
+  - generic: today
+  - text: On your Today
+  - button "Reassign":
+    - generic: Reassign
+  - button "Set due":
+    - generic: Set due
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Sub-tasks":
+      - generic: Sub-tasks
+    - tab "Time":
+      - generic: Time
+    - tab "Files":
+      - generic: Files
+    - tab "Chatter":
+      - generic: Chatter
+  - separator
+  - generic: Details
+  - button "Edit":
+    - generic: Edit
+  - button "Collapse Details" [expanded]:
+  - separator
+  - paragraph: No description
+  - generic: Status
+  - textbox "Status": In Planning
+  - generic: Purpose
+  - textbox "Purpose": Task
+  - generic: Linked records
+  - button "Collapse Linked records" [expanded]:
+  - separator
+  - paragraph: Not on a record. A task made from a record (a request, a contact, an order) shows it here.
+  - generic: People
+  - button "Collapse People" [expanded]:
+  - separator
+  - generic: Joe Developer (you)
+  - generic: Owner
+  - generic: Joe Developer (you)
+  - generic: Assignee
+  - generic: Assigned
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- progressbar

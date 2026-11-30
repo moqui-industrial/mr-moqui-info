@@ -1,0 +1,22 @@
+{
+  "runtime": "<tmp>/boss-ui-review-data",
+  "port": 18090,
+  "initialHeads": {
+    "framework": "c7c719fd0c558b233729ba4f2d3ae71ea9773615",
+    "boss": "18d30d9a65600cb24eb6768d3112d5d5b36980f8",
+    "mantle": "da9ed876a423862e107864990557d2f795d74d57",
+    "pass": "df2b9e8cbc69b7f7de36c867d44098fae904d7ba"
+  },
+  "cadence": "focused/local only until full applicable suites at end Wave8",
+  "findingStart": "DC-UI-019",
+  "mailCapture": true,
+  "browser": "built-in IAB, coordinator proxy if child unavailable",
+  "wave5_setup": {
+    "mail_fixture": "Wave 5 local mail review fixtures",
+    "capture_helper_component": "<tmp>/boss-ui-review-data/component/boss-ui-review-capture",
+    "capture_output": "<tmp>/boss-ui-review-data/ui-review-evidence/wave-5-mail-capture",
+    "rtc_media_host": "127.0.0.1",
+    "rtc_media_port": "0",
+    "full_suites": "deferred until end of Wave 8"
+  }
+}

@@ -1,0 +1,21 @@
+2026-11-09 04:52:05.815  WARN   [main] core::context::factory  artifact authorization failed stack=
+CommonsClientFixtures > Wave 5 local mail review fixtures  FAILED (0.94s)  mr-boss/acceptance/Commons/CommonsClientFixtures.spec.js:233
+
+Failures:
+
+FAILED CommonsClientFixtures > Wave 5 local mail review fixtures
+    [error in when at mr-boss/acceptance/Commons/CommonsClientFixtures.spec.js:233]
+    Error: User ORG_ZIZI_JD is not authorized for AT_SERVICE [org.moqui.impl.EmailClientServices.get#EmailAccountAccess] action view
+      at call (native)
+      at <anonymous> (moqui-test-server.js:11:79)
+      at <anonymous> (mr-boss/acceptance/Commons/CommonsClientFixtures.spec.js:233:61)
+      at as (mr-boss/acceptance/Commons/CommonsClientFixtures.spec.js:28:11)
+      at access (mr-boss/acceptance/Commons/CommonsClientFixtures.spec.js:233:40)
+      at when (mr-boss/acceptance/Commons/CommonsClientFixtures.spec.js:234:33)
+      at run (moqui-test-prelude.js:197:41)
+      at <anonymous> (moqui-test-prelude.js:205:12)
+      at <eval> (moqui-test-prelude.js:1:20)
+      Rust: crates/moqui-core/src/user/authz.rs:394:5
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 1.31s
+1 test failure(s)

@@ -1,0 +1,310 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Projects":
+      - text: Projects
+      - generic: arrow_drop_down
+    - button "Projects":
+      - text: Projects
+      - generic: arrow_drop_down
+    - generic: /
+    - link "Project":
+      - /url: /qapps/Projects/Projects/ProjectDetail?workEffortId=IRON
+    - generic: /
+    - button "Plan":
+      - text: Plan
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Calendar
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons/Home
+      - generic: hub
+      - generic: Commons
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects
+      - generic: assignment
+      - generic: Projects
+    - link "Home":
+      - /url: /qapps/Projects/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Projects":
+      - /url: /qapps/Projects/Projects
+      - generic: view_kanban
+      - generic: Projects
+    - link "Project":
+      - /url: /qapps/Projects/Projects/ProjectDetail?workEffortId=IRON
+      - generic: view_kanban
+      - generic: Project
+    - link "Overview":
+      - /url: /qapps/Projects/Projects/ProjectDetail/Overview?workEffortId=IRON
+      - generic: dashboard
+      - generic: Overview
+    - link "Work items":
+      - /url: /qapps/Projects/Projects/ProjectDetail/WorkItems?workEffortId=IRON
+      - generic: view_kanban
+      - generic: Work items
+    - link "Backlog":
+      - /url: /qapps/Projects/Projects/ProjectDetail/Backlog?workEffortId=IRON
+      - generic: view_list
+      - generic: Backlog
+    - link "Plan":
+      - /url: /qapps/Projects/Projects/ProjectDetail/Plan?workEffortId=IRON
+      - generic: view_timeline
+      - generic: Plan
+    - link "Timeline":
+      - /url: /qapps/Projects/Projects/ProjectDetail/Plan/Timeline?workEffortId=IRON
+      - generic: view_timeline
+      - generic: Timeline
+    - link "Calendar":
+      - /url: /qapps/Projects/Projects/ProjectDetail/Plan/Calendar?view=agenda&workEffortId=IRON
+      - generic: calendar_month
+      - generic: Calendar
+    - link "Roadmap":
+      - /url: /qapps/Projects/Projects/ProjectDetail/Roadmap?workEffortId=IRON
+      - generic: travel_explore
+      - generic: Roadmap
+    - link "Requests":
+      - /url: /qapps/Projects/Projects/ProjectDetail/Requests?workEffortId=IRON
+      - generic: view_kanban
+      - generic: Requests
+    - link "Code":
+      - /url: /qapps/Projects/Projects/ProjectDetail/Code?workEffortId=IRON
+      - generic: code
+      - generic: Code
+    - link "Docs":
+      - /url: /qapps/Projects/Projects/ProjectDetail/Docs?workEffortId=IRON
+      - generic: menu_book
+      - generic: Docs
+    - link "Team":
+      - /url: /qapps/Projects/Projects/ProjectDetail/Team?workEffortId=IRON
+      - generic: groups
+      - generic: Team
+    - link "Time":
+      - /url: /qapps/Projects/Projects/ProjectDetail/Time?workEffortId=IRON
+      - generic: edit_note
+      - generic: Time
+    - link "Money":
+      - /url: /qapps/Projects/Projects/ProjectDetail/Money?workEffortId=IRON
+      - generic: account_balance_wallet
+      - generic: Money
+    - link "Files":
+      - /url: /qapps/Projects/Projects/ProjectDetail/Files?workEffortId=IRON
+      - generic: folder
+      - generic: Files
+    - link "Roadmap":
+      - /url: /qapps/Projects/Projects/Roadmap
+      - generic: travel_explore
+      - generic: Roadmap
+    - link "Work items":
+      - /url: /qapps/Projects/WorkItems/List
+      - generic: checklist
+      - generic: Work items
+    - link "Requests":
+      - /url: /qapps/Projects/Requests/List
+      - generic: flag
+      - generic: Requests
+    - link "Code":
+      - /url: /qapps/Projects/Code/Repositories
+      - generic: code
+      - generic: Code
+    - link "Time":
+      - /url: /qapps/Projects/Time/MyTime
+      - generic: work_history
+      - generic: Time
+    - link "Resources":
+      - /url: /qapps/Projects/Resources/TeamPlanner
+      - generic: group_work
+      - generic: Resources
+    - link "Reports":
+      - /url: /qapps/Projects/Reports/Index
+      - generic: table_chart
+      - generic: Reports
+  - button "Collapse the menu":
+- main:
+  - generic: IRON
+  - heading "IronStone Projects" [level=5]
+  - generic: check
+  - generic: In Planning
+  - generic: chevron_right
+  - generic: check
+  - generic: Approved
+  - generic: chevron_right
+  - generic: In Progress
+  - generic: chevron_right
+  - generic: Complete
+  - generic: chevron_right
+  - generic: Closed
+  - generic: monitor_heart
+  - generic: On Track · Oct 19
+  - generic "John Doe":
+    - generic: JD
+    - generic "away"
+  - text: John Doe
+  - generic: Product Development
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - link "Open items 11":
+    - /url: /qapps/Projects/Projects/ProjectDetail/WorkItems?list=open&workEffortId=IRON
+    - generic "Open items"
+    - generic: "11"
+    - generic: checklist
+  - link "Overdue 4":
+    - /url: /qapps/Projects/Projects/ProjectDetail/WorkItems?list=overdue&workEffortId=IRON
+    - generic "Overdue"
+    - generic: "4"
+    - generic: assignment_late
+  - link "Next milestone Beta · Dec 18":
+    - /url: /qapps/Projects/Projects/MilestoneDetail?workEffortId=IRON-MS-1
+    - generic "Next milestone"
+    - generic: Beta · Dec 18
+    - generic: flag_circle
+  - generic "Hours"
+  - generic: 22.5 of 400 h
+  - generic: schedule
+  - tablist:
+    - tab "Overview":
+      - generic: Overview
+    - tab "Work items":
+      - generic: Work items
+    - tab "Backlog":
+      - generic: Backlog
+    - tab "Plan" [selected]:
+      - generic: Plan
+    - tab "Roadmap":
+      - generic: Roadmap
+    - tab "Requests":
+      - generic: Requests
+    - tab "Code":
+      - generic: Code
+    - tab "Docs":
+      - generic: Docs
+    - tab "Team":
+      - generic: Team
+    - tab "Time":
+      - generic: Time
+    - tab "Money":
+      - generic: Money
+    - tab "Files":
+      - generic: Files
+  - separator
+  - button "Timeline":
+    - generic: Timeline
+  - button "Calendar" [pressed]:
+    - generic: Calendar
+  - button "Today":
+    - generic: Today
+  - button "Previous":
+  - button "Next":
+  - generic: Nov 8 – Dec 7, 2026
+  - button "New meeting":
+    - generic: New meeting
+  - button "Day":
+    - generic: Day
+  - button "Work week":
+    - generic: Work week
+  - button "Week":
+    - generic: Week
+  - button "Month":
+    - generic: Month
+  - button "Agenda" [pressed]:
+    - generic: Agenda
+  - generic: Sunday, November 8
+  - generic: Today
+  - list:
+    - button "All day Sprint 3":
+      - generic: All day
+      - generic: sprint
+      - text: Sprint 3
+  - separator
+  - generic: Monday, November 9
+  - list:
+    - button "All day Sprint 3":
+      - generic: All day
+      - generic: sprint
+      - text: Sprint 3
+  - separator
+  - generic: Tuesday, November 10
+  - list:
+    - button "All day Sprint 3":
+      - generic: All day
+      - generic: sprint
+      - text: Sprint 3
+  - separator
+  - generic: Wednesday, November 11
+  - list:
+    - button "All day Sprint 3":
+      - generic: All day
+      - generic: sprint
+      - text: Sprint 3
+  - separator
+  - generic: Thursday, November 12
+  - list:
+    - button "All day Sprint 3":
+      - generic: All day
+      - generic: sprint
+      - text: Sprint 3
+    - button "2:00 PM – 3:00 PM UIReview project calendar consumer":
+      - generic: 2:00 PM – 3:00 PM
+      - generic: UIReview project calendar consumer
+  - separator
+  - generic: Friday, November 13
+  - list:
+    - button "All day Sprint 3":
+      - generic: All day
+      - generic: sprint
+      - text: Sprint 3
+    - button "All day 0.9 · Release":
+      - generic: All day
+      - generic: flag
+      - text: 0.9 · Release
+    - button "All day IRON-2 Work item tree view":
+      - generic: All day
+      - generic: radio_button_unchecked
+      - text: IRON-2 Work item tree view
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- generic: UIReview project calendar consumer
+- generic: Thu, Nov 12, 2026 · 2:00 PM – 3:00 PM
+- button "Close event details":
+- generic: 0 guests
+- generic "Joe Developer":
+  - generic: JD
+  - generic "online"
+- generic: Joe Developer · organizer
+- generic: calendar_month
+- text: Joe Developer
+- button "Delete":
+  - generic: Delete
+- button "Open and edit":
+  - generic: Open and edit

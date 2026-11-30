@@ -1,0 +1,74 @@
+{
+  "testAndRepair": {
+    "reader": {
+      "errors": "User 100000 is not authorized for AT_XML_SCREEN_TRANS [component://tools/screen/Tools/Database/Connections.xml/storeConnection] action all",
+      "messages": null,
+      "http": 403
+    },
+    "save": {
+      "errors": null,
+      "messages": "Connection reviewa_connection saved",
+      "http": null
+    },
+    "test": {
+      "errors": null,
+      "messages": "Not connected: The connection did not open (the server log has the detail)",
+      "http": null
+    },
+    "list": [
+      {
+        "value": "group:transactional",
+        "label": "transactional (postgres)"
+      },
+      {
+        "value": "group:content",
+        "label": "content (postgres)"
+      },
+      {
+        "value": "ext:reviewa_connection",
+        "label": "Review A local Postgres (external)"
+      }
+    ],
+    "query": {
+      "errors": "Not available"
+    },
+    "broken": {
+      "errors": null,
+      "messages": "Connection reviewa_connection saved",
+      "http": null
+    },
+    "failedTest": {
+      "errors": null,
+      "messages": "Not connected: The connection did not open (the server log has the detail)",
+      "http": null
+    },
+    "restored": {
+      "errors": null,
+      "messages": "Connection reviewa_connection saved",
+      "http": null
+    },
+    "retested": {
+      "errors": null,
+      "messages": "Not connected: The connection did not open (the server log has the detail)",
+      "http": null
+    },
+    "retried": {
+      "errors": "Not available"
+    },
+    "delete": {
+      "errors": null,
+      "messages": "Connection deleted",
+      "http": null
+    },
+    "after": [
+      {
+        "value": "group:transactional",
+        "label": "transactional (postgres)"
+      },
+      {
+        "value": "group:content",
+        "label": "content (postgres)"
+      }
+    ]
+  }
+}

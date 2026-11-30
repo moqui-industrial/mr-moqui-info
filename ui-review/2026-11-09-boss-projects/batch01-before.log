@@ -1,0 +1,90 @@
+kill: 20520: No such process
+2026-11-09 19:28:06.971  ERROR  [main] core::service::call  Service mantle.public.ThemeServices.create#ThemeDraft failed: Error: STARTER_UNAVAILABLE: Starter mr-pass/starter is not available
+                                                          |     at refuse (component://mr-mantle/service/mantle/public/Themes.js:89:28)
+                                                          |     at createThemeDraft (component://mr-mantle/service/mantle/public/Themes.js:447:47)
+                                                          |     at execute (component://mr-mantle/service/mantle/public/Themes.js:846:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/public/ThemeServices.xml#actions-31-9.generated.js:2:94)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/public/ThemeServices.xml#actions-31-9.generated.js:8:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-mantle/service/mantle/ledger/EntityLib.js:38:88)
+                                                          |     at ensureTheme (component://mr-boss/service/ironstone/commerce/Demo.js:146:9)
+                                                          |     at runStep (component://mr-boss/service/ironstone/commerce/Demo.js:263:47)
+                                                          |     at <anonymous> (component://mr-boss/service/ironstone/commerce/Demo.js:286:56)
+                                                          |     at asDemoAdministrator (component://mr-boss/service/ironstone/commerce/Demo.js:41:9)
+                                                          |     at execute (component://mr-boss/service/ironstone/commerce/Demo.js:286:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/commerce/DemoServices.xml#actions-39-9.generated.js:3:89)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/commerce/DemoServices.xml#actions-39-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at probe (component://mr-mantle/service/mantle/ledger/EntityLib.js:46:123)
+                                                          |     at load (component://mr-boss/service/ironstone/commerce/Demo.js:159:22)
+                                                          |     at <anonymous> (component://mr-boss/service/ironstone/commerce/Demo.js:286:56)
+                                                          |     at asDemoAdministrator (component://mr-boss/service/ironstone/commerce/Demo.js:41:9)
+                                                          |     at execute (component://mr-boss/service/ironstone/commerce/Demo.js:286:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/commerce/DemoServices.xml#actions-26-9.generated.js:3:29)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/commerce/DemoServices.xml#actions-26-9.generated.js:7:3)
+                                                          |     at generated line 2: out = ec.resource.script('component://mr-mantle/service/mantle/public/Themes.js').execute('createThemeDraft', context);
+                                                          |     in service mantle.public.ThemeServices.create#ThemeDraft service=mantle.public.ThemeServices.create#ThemeDraft
+2026-11-09 19:28:06.971  ERROR  [main] core::context::message  Error: STARTER_UNAVAILABLE: Starter mr-pass/starter is not available
+2026-11-09 19:28:06.971  ERROR  [main] core::service::call  Service ironstone.commerce.DemoServices.run#CommerceDemoStep failed: Error: Error: STARTER_UNAVAILABLE: Starter mr-pass/starter is not available
+                                                          |     at call (component://mr-mantle/service/mantle/ledger/EntityLib.js:39:47)
+                                                          |     at ensureTheme (component://mr-boss/service/ironstone/commerce/Demo.js:146:9)
+                                                          |     at runStep (component://mr-boss/service/ironstone/commerce/Demo.js:263:47)
+                                                          |     at <anonymous> (component://mr-boss/service/ironstone/commerce/Demo.js:286:56)
+                                                          |     at asDemoAdministrator (component://mr-boss/service/ironstone/commerce/Demo.js:41:9)
+                                                          |     at execute (component://mr-boss/service/ironstone/commerce/Demo.js:286:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/commerce/DemoServices.xml#actions-39-9.generated.js:3:89)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/commerce/DemoServices.xml#actions-39-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at probe (component://mr-mantle/service/mantle/ledger/EntityLib.js:46:123)
+                                                          |     at load (component://mr-boss/service/ironstone/commerce/Demo.js:159:22)
+                                                          |     at <anonymous> (component://mr-boss/service/ironstone/commerce/Demo.js:286:56)
+                                                          |     at asDemoAdministrator (component://mr-boss/service/ironstone/commerce/Demo.js:41:9)
+                                                          |     at execute (component://mr-boss/service/ironstone/commerce/Demo.js:286:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/commerce/DemoServices.xml#actions-26-9.generated.js:3:29)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/commerce/DemoServices.xml#actions-26-9.generated.js:7:3)
+                                                          |     at generated line 3: ec.resource.script('component://mr-boss/service/ironstone/commerce/Demo.js').execute('runStep', context)
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.commerce.DemoServices.run#CommerceDemoStep service=ironstone.commerce.DemoServices.run#CommerceDemoStep
+2026-11-09 19:28:06.971  ERROR  [main] core::context::message  Error: Error: STARTER_UNAVAILABLE: Starter mr-pass/starter is not available
+2026-11-09 19:28:06.971  ERROR  [main] core::script::host::logger  Commerce demo site theme was not made: Error: STARTER_UNAVAILABLE: Starter mr-pass/starter is not available
+                                                                 | Error: Error: STARTER_UNAVAILABLE: Starter mr-pass/starter is not available
+NewProject > the wizard's steps render: Start with the templates; the later steps ask for Start first without a project  PASSED (0.22s)
+2026-11-09 19:28:10.199  ERROR  [main] core::context::message  The key IRON is taken
+NewProject > Start makes the project in planning, the user its project manager, General, the key from the name; a template brings its tree and settings  FAILED (0.09s)  mr-boss/test/Projects/NewProject.spec.js:109
+NewProject > Team adds a member  PASSED (0.07s)
+NewProject > Modules saves the modules, the flow, a repository in the database and a documentation space  PASSED (0.11s)
+NewProject > Money saves the billing basis and the budgets and adds a rate; Review lists everything and Create opens the project  PASSED (0.13s)
+ProjectsHome > a manager's Home: the counters with the projects at risk, my work items, the recent changes and the projects I manage  PASSED (0.38s)
+ProjectsHome > a team member's Home has the team's counters, the work assigned to him and the projects he is on  PASSED (0.11s)
+2026-11-09 19:28:11.158  ERROR  [main] core::context::message  Field cannot be empty (field projectList)
+2026-11-09 19:28:11.167  ERROR  [main] core::context::message  Field cannot be empty (field projectList)
+ProjectsHome > a user on no project sees the first-run card  FAILED (0.11s)  mr-boss/test/Projects/ProjectsHome.spec.js:92
+
+Failures:
+
+FAILED NewProject > Start makes the project in planning, the user its project manager, General, the key from the name; a template brings its tree and settings
+    [assertion in then at mr-boss/test/Projects/NewProject.spec.js:109]
+    Condition not satisfied:
+    
+    String(blank.redirect).includes("NewProject/Start")
+    |      |     |         |
+    |      |     |         false
+    |      |     "/apps/Projects/Projects/ProjectDetail?workEffortId=BTBNS"
+    |      {"status":302,"errors":"","output":"","redirect":"/apps/Projects/Projects/ProjectDetail?workEffor...
+    "/apps/Projects/Projects/ProjectDetail?workEffortId=BTBNS"
+
+FAILED ProjectsHome > a user on no project sees the first-run card
+    [assertion in then at mr-boss/test/Projects/ProjectsHome.spec.js:92]
+    Condition not satisfied:
+    
+    home.failedParts.length == 0
+    |    |           |      |
+    |    |           1      false
+    |    ["projects"]
+    {"isManager":false,"counts":{"myOpen":0,"dueWeek":0,"overdue":0,"reviewsWaiting":0,"hoursWeek":0,...
+
+8 features: 6 passed, 2 failed, 0 ignored, 0 skipped; 2 specs in 19.10s
+
+Feature time by component (serial):
+  mr-boss: 1.2s of 264s
+2 test failure(s)

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title></title>
+<style>
+@page letter-portrait { size: 8.5in 11in; margin: 0.25in; }
+@page letter-landscape { size: 11in 8.5in; margin: 0.25in; }
+@page legal-portrait { size: 8.5in 14in; margin: 0.25in; }
+@page legal-landscape { size: 14in 8.5in; margin: 0.25in; }
+@page tabloid-portrait { size: 11in 17in; margin: 0.25in; }
+@page tabloid-landscape { size: 17in 11in; margin: 0.25in; }
+@page a4-portrait { size: 210mm 297mm; margin: 15mm; }
+@page a4-landscape { size: 297mm 210mm; margin: 15mm; }
+@page a3-portrait { size: 297mm 420mm; margin: 15mm; }
+@page a3-landscape { size: 420mm 297mm; margin: 15mm; }
+@page { size: 8.5in 11in; margin: 0.25in; @bottom-center { content: "- " counter(page) " -"; font-size: 8pt; } }
+body { font-family: Helvetica, Arial, sans-serif; font-size: 9pt; margin: 0; }
+table { border-collapse: collapse; table-layout: fixed; width: 100%; }
+td, th { padding: 2pt; vertical-align: top; overflow-wrap: anywhere; }
+table.form-list thead { display: table-header-group; border-bottom: thin solid black; }
+table.form-list tr { break-inside: avoid; page-break-inside: avoid; }
+table.form-list tbody tr:nth-child(odd) { background-color: #EEEEEE; }
+table.form-list th { font-weight: bold; text-align: left; }
+.field-title { width: 20%; text-align: right; font-weight: bold; }
+.field-value { width: 80%; }
+.field-wide { width: 100%; }
+.box-header { font-size: 12pt; font-weight: bold; }
+.group-title { font-weight: bold; }
+table.panel { border: 1px solid black; }
+.page-break-before { break-before: page; page-break-before: always; }
+.page-break-after { break-after: page; page-break-after: always; }
+.no-break { break-inside: avoid; page-break-inside: avoid; }
+a { color: blue; }
+.dashboard { margin: 4pt 0; }
+.html-view { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0 0 6pt; }
+.number-card { display: inline-block; vertical-align: top; min-width: 90pt; margin: 0 6pt 6pt 0; padding: 4pt 6pt; border: thin solid #999999; break-inside: avoid; }
+.number-card-title { font-size: 7pt; text-transform: uppercase; letter-spacing: 0.5pt; }
+.number-card-value { font-size: 14pt; font-weight: bold; }
+.nav-card { margin: 0 0 2pt 0; break-inside: avoid; }
+.nav-card-title { font-weight: bold; }
+</style></head>
+<body class="letter-portrait">
+<div id="top"></div>
+<div id="content"><div class="inner"><div class="row items-center q-mb-sm"><div>Time report</div>
+<div><a href="/apps/Projects/Reports/Time?renderMode=html-print&amp;fromDate=2026-11-01&amp;thruDate=2026-11-16&amp;period=week&amp;criterion1=project&amp;rootWorkEffortId=SUPP">Print</a></div>
+</div>
+<table class="field-row"><tr><td><table class="field"><tr><td class="field-title">From</td><td class="field-value">2026-11-01</td></tr></table>
+</td><td><table class="field"><tr><td class="field-title">Through</td><td class="field-value">2026-11-16</td></tr></table>
+</td><td><table class="field"><tr><td class="field-title">Columns</td><td class="field-value">Weeks</td></tr></table>
+</td><td><table class="field"><tr><td class="field-title">Rows by</td><td class="field-value">Project</td></tr></table>
+</td><td><table class="field"><tr><td class="field-title">Then by</td><td class="field-value"></td></tr></table>
+</td><td><table class="field"><tr><td class="field-title">Then by</td><td class="field-value"></td></tr></table>
+</td></tr></table>
+<table class="field-row"><tr><td><table class="field"><tr><td class="field-title">Project</td><td class="field-value">IronStone support desk (SUPP)</td></tr></table>
+</td><td><table class="field"><tr><td class="field-title">Work item and its sub-items (key)</td><td class="field-value"></td></tr></table>
+</td><td><table class="field"><tr><td class="field-title">Person</td><td class="field-value"></td></tr></table>
+</td><td><table class="field"><tr><td class="field-title">Work type</td><td class="field-value"></td></tr></table>
+</td><td><table class="field"><tr><td class="field-title">Client</td><td class="field-value"></td></tr></table>
+</td><td><table class="field"><tr><td class="field-title">Billable</td><td class="field-value"></td></tr></table>
+</td><td></td></tr></table>
+<div class="dashboard"><div class="number-card"><div class="number-card-title">Hours</div><div class="number-card-value">113.5</div></div>
+<div class="number-card"><div class="number-card-title">Billable hours</div><div class="number-card-value">108.5</div></div>
+<div class="number-card"><div class="number-card-title">Billable share</div><div class="number-card-value">96%</div></div>
+<div class="number-card"><div class="number-card-title">Billable value</div><div class="number-card-value">$15,602.50</div></div>
+</div>
+<div class="box-header"></div>
+<div class="box-header"></div>
+<table class="form-list">
+<colgroup><col style="width:10.23%"><col style="width:10.23%"><col style="width:11.36%"><col style="width:11.36%"><col style="width:11.36%"><col style="width:11.36%"><col style="width:11.36%"><col style="width:11.36%"><col style="width:11.36%"></colgroup>
+<thead><tr><th><div style="text-align:left">Project</div></th><th><div style="text-align:right">Oct 26</div></th><th><div style="text-align:right">Nov 2</div></th><th><div style="text-align:right">Nov 9</div></th><th><div style="text-align:right">Nov 16</div></th><th><div style="text-align:right">Hours</div></th><th><div style="text-align:right">Billable</div></th><th><div style="text-align:right">Not billable</div></th><th><div style="text-align:right">Billable value</div></th></tr></thead>
+<tbody>
+<tr><td><div style="text-align:left">IronStone support desk (SUPP)</div></td><td><div style="text-align:right"></div></td><td><div style="text-align:right">40</div></td><td><div style="text-align:right">70</div></td><td><div style="text-align:right">3.5</div></td><td><div style="text-align:right">113.5</div></td><td><div style="text-align:right">108.5</div></td><td><div style="text-align:right">5</div></td><td><div style="text-align:right">$15,602.50</div></td></tr>
+<tr><td><div style="text-align:left">Total</div></td><td><div style="text-align:right"></div></td><td><div style="text-align:right">40</div></td><td><div style="text-align:right">70</div></td><td><div style="text-align:right">3.5</div></td><td><div style="text-align:right">113.5</div></td><td><div style="text-align:right">108.5</div></td><td><div style="text-align:right">5</div></td><td><div style="text-align:right">$15,602.50</div></td></tr>
+</tbody>
+</table>
+<div>Billable time is any rate type but no charge; its value is the hours at the client rate of each entry (the entry&#39;s own, else its rate).</div>
+</div>
+</div>
+<div id="footer"></div>
+</body></html>

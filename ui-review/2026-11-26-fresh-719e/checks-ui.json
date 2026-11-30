@@ -1,0 +1,43 @@
+{
+  "connected": true,
+  "commits": "Add a bounded failed-test fixture\ne956be6 · Review · 2026-11-26\nfailure",
+  "hostState": {
+    "runs": [
+      {
+        "canUpdate": true,
+        "jobs": [
+          {
+            "hasLog": true,
+            "jobName": "source-check",
+            "jobRunId": "100001",
+            "matrixKey": "",
+            "state": "failure",
+            "statusId": "failure",
+            "testFailedCount": 1
+          }
+        ],
+        "pipelineName": "review",
+        "runNum": "1",
+        "state": "failure",
+        "statusId": "failure"
+      }
+    ],
+    "state": "failure",
+    "statuses": [
+      {
+        "context": "ci/review/source-check",
+        "description": "Failed in 0s",
+        "state": "failure",
+        "url": null
+      }
+    ]
+  },
+  "open": true,
+  "checks": "Checks of e956be65f\nfailure\nRun locally…\nRefresh\nfailure\nci/review/source-check\nFailed in 0s\n#1 review\nfailure\nRe-run\nfailure\nsource-check\n1 failed\nRun locally\nRetry",
+  "openJob": true,
+  "log": "source-check\nReview.txt:2 expected failure: fixed reference mismatch expected fixture failure\nJob source-check of pipeline review at e956be65f152b2491f93bc426635fa0d8a591bb0\n$ Review fixture\nreview-report-recorded\nThe step failed with exit code 1\n",
+  "follow": true,
+  "source": "Review fixture\nExpected failure location\n\n",
+  "retry": true,
+  "after": "Checks of e956be65f\npending\nRun locally…\nRefresh\npending\nci/review/source-check\nQueued\n#1 review\nqueued\nRe-run\nqueued\nsource-check\nRun locally\nRetry"
+}

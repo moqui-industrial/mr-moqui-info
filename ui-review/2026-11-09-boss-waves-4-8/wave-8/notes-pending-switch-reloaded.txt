@@ -1,0 +1,149 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Notes
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Verified Developer":
+      - generic "Joe Verified Developer":
+        - img "Joe Verified Developer"
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons
+      - generic: hub
+      - generic: Commons
+    - link "Home":
+      - /url: /qapps/Commons/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Contacts":
+      - /url: /qapps/Commons/Contacts/List
+      - generic: contacts
+      - generic: Contacts
+    - link "Calendar":
+      - /url: /qapps/Commons/Calendar
+      - generic: calendar_month
+      - generic: Calendar
+    - link "Tasks":
+      - /url: /qapps/Commons/Tasks/List
+      - generic: task_alt
+      - generic: Tasks
+    - link "Requests":
+      - /url: /qapps/Commons/Requests/List
+      - generic: support
+      - generic: Requests
+    - link "Files":
+      - /url: /qapps/Commons/Files
+      - generic: folder
+      - generic: Files
+    - link "Knowledge":
+      - /url: /qapps/Commons/Knowledge?wikiPageId=100153
+      - generic: menu_book
+      - generic: Knowledge
+    - link "Notes":
+      - /url: /qapps/Commons/Notes?wikiPageId=100153
+      - generic: sticky_note_2
+      - generic: Notes
+    - link "Notifications":
+      - /url: /qapps/Commons/Notifications
+      - generic: notifications
+      - generic: Notifications
+    - link "Settings":
+      - /url: /qapps/Commons/Settings/Index
+      - generic: settings
+      - generic: Settings
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - generic: Notes
+  - button "New note":
+    - generic: New note
+  - generic: Search notes
+  - textbox "Search notes"
+  - list:
+    - button "Note 2026-11-08 23.51 Wave 8 pending save note Retained after switching to another private note. 11:51 PM Pin":
+      - generic: Note 2026-11-08 23.51
+      - generic: Wave 8 pending save note Retained after switching to another private note.
+      - generic: 11:51 PM
+      - button "Pin":
+    - button "UI review notification retest Open should work as soon as the success action appears. 2:25 PM Pin":
+      - generic: UI review notification retest
+      - generic: Open should work as soon as the success action appears.
+      - generic: 2:25 PM
+      - button "Pin":
+    - 'button "Conference talk draft Opening: why we moved to IronStone. Nov 3 Pin"':
+      - generic: Conference talk draft
+      - generic: "Opening: why we moved to IronStone."
+      - generic: Nov 3
+      - button "Pin":
+  - generic: Note 2026-11-08 23.51
+  - generic: Saved just now
+  - button "Pin":
+  - button "History":
+    - generic: History
+  - button "Note actions":
+  - generic: Add a tag
+  - textbox "Add a tag"
+  - status:
+    - generic: cloud_done
+    - generic: Up to date
+  - button "Expand \"Paragraph\"":
+    - generic: Paragraph
+    - generic: arrow_drop_down
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Strikethrough":
+  - separator
+  - button "Bulleted list":
+  - button "Numbered list":
+  - separator
+  - button "Link":
+  - button "Image":
+  - button "Table":
+    - generic: arrow_drop_down
+  - button "Code":
+  - button "Code block":
+  - button "Quote":
+  - separator
+  - button "Undo":
+  - button "Redo":
+  - textbox:
+    - paragraph: Wave 8 pending-save note
+    - paragraph: Retained after switching to another private note.
+  - generic: Linked tasks and requests
+  - generic: None yet
+  - generic: Link a task, event or request (id or words)
+  - combobox "Link a task, event or request (id or words)"
+  - generic: arrow_drop_down
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

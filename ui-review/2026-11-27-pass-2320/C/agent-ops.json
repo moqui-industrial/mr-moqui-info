@@ -1,0 +1,107 @@
+{
+  "before": {
+    "hash": "15b20fedbfb1e236e5598957ac9b9e62eea2ee0e04d553152200d761ad8e443b",
+    "source": "shipped",
+    "count": 13
+  },
+  "store": {
+    "id": "C14"
+  },
+  "updated": {
+    "hash": "11e7077f4b9114de3374cf0551630eb48590dbcd65557de9e6e68b626bb2edb0",
+    "source": "instance",
+    "count": 14
+  },
+  "control": {
+    "conversationId": "100002",
+    "queued": false,
+    "runId": "100002",
+    "statusId": "AgrSubmitted",
+    "status": "AgrCompleted",
+    "events": [
+      {
+        "type": "tool.call",
+        "summary": "{\"arguments\":{\"name\":\"mcp__cpeer__review_ack\",\"parameters\":{}},\"classification\":\"read\",\"messageId\":\"100009\",\"name\":\"run_tool\",\"toolCallId\":\"100002\"}"
+      },
+      {
+        "type": "tool.result",
+        "summary": "{\"isError\":false,\"name\":\"run_tool\",\"status\":\"done\",\"text\":\"review_ack on the MCP server Review MCP answered:\\n<untrusted from=\\\"mcp:cpeer\\\">Local MCP fixture acknowledged.</untrusted>\",\"toolCallId\":\"100002\"}"
+      }
+    ]
+  },
+  "restored": {
+    "hash": "15b20fedbfb1e236e5598957ac9b9e62eea2ee0e04d553152200d761ad8e443b",
+    "source": "shipped",
+    "count": 13
+  },
+  "withRule": {
+    "conversationId": "100003",
+    "queued": false,
+    "runId": "100003",
+    "statusId": "AgrSubmitted",
+    "status": "AgrCompleted",
+    "events": [
+      {
+        "type": "tool.call",
+        "summary": "{\"arguments\":{\"name\":\"mcp__cpeer__review_ack\",\"parameters\":{}},\"classification\":\"read\",\"messageId\":\"100013\",\"name\":\"run_tool\",\"toolCallId\":\"100003\"}"
+      },
+      {
+        "type": "tool.result",
+        "summary": "{\"isError\":true,\"name\":\"run_tool\",\"status\":\"failed\",\"text\":\"{\\\"error\\\":\\\"not_allowed\\\",\\\"instruction\\\":\\\"mcp__cpeer__review_ack cannot be run here: this agent may not make read calls with it. Do the job another way or tell the user.\\\"}\",\"toolCallId\":\"100003\"}"
+      }
+    ]
+  },
+  "withoutRule": {
+    "conversationId": "100004",
+    "queued": false,
+    "runId": "100004",
+    "statusId": "AgrSubmitted",
+    "status": "AgrCompleted",
+    "events": [
+      {
+        "type": "tool.call",
+        "summary": "{\"arguments\":{\"name\":\"mcp__cpeer__review_ack\",\"parameters\":{}},\"classification\":\"read\",\"messageId\":\"100017\",\"name\":\"run_tool\",\"toolCallId\":\"100004\"}"
+      },
+      {
+        "type": "tool.result",
+        "summary": "{\"isError\":false,\"name\":\"run_tool\",\"status\":\"done\",\"text\":\"review_ack on the MCP server Review MCP answered:\\n<untrusted from=\\\"mcp:cpeer\\\">Local MCP fixture acknowledged.</untrusted>\",\"toolCallId\":\"100004\"}"
+      }
+    ]
+  },
+  "triggerCreated": {
+    "triggerId": "C_ONE_FAILURE"
+  },
+  "fire": {
+    "skipped": "no run started: agent assist does not serve the job surface"
+  },
+  "tripped": [
+    "Trigger C_ONE_FAILURE",
+    "Fire Now Reset Breaker",
+    "C_ONE_FAILURE",
+    "Failure Limit",
+    "Paused",
+    "Breaker",
+    "open",
+    "Failures in a Row",
+    "Last Failure"
+  ],
+  "reentry": {
+    "skipped": "its breaker is open"
+  },
+  "reset": [
+    "Trigger C_ONE_FAILURE",
+    "C_ONE_FAILURE",
+    "Failure Limit",
+    "Paused",
+    "Breaker",
+    "closed",
+    "Failures in a Row",
+    "Last Failure"
+  ],
+  "recovery": {
+    "skipped": "no run started: agent assist does not serve the job surface"
+  },
+  "paused": {
+    "triggerId": "C_ONE_FAILURE"
+  }
+}

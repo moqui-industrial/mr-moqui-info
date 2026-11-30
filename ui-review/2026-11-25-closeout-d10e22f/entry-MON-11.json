@@ -1,0 +1,18 @@
+{
+  "route": "/qapps/system/Monitor/Recovery",
+  "title": "Monitor - Recovery",
+  "headings": [
+    "Policies",
+    "Adapters",
+    "Newest actions"
+  ],
+  "labels": [
+    "open_in_new\nEmergency stop",
+    "edit\nNew policy",
+    "Collapse Policies",
+    "edit\nNew adapter",
+    "Collapse Adapters",
+    "Collapse Newest actions"
+  ],
+  "visible": "Recovery\n\nAdvisory by default: an action runs only when approved on its incident (MONITOR_RECOVER), or under an automatic policy when telemetry recovery allow-automatic is true. Escalation always runs. No action reverses committed business transactions.\n\nopen_in_new\nEmergency stop\nPolicies\nedit\nNew policy\nexpand_less\nPolicy\n\t\nDescription\n\t\nEnabled\n\t\nService\n\t\nMinimum severity\n\t\nMode\n\t\nSteps\n\t\nAdapter\n\t\n\n\nDEFAULT\n\t\nEscalate major and critical incidents\n\t\nYes\n\t\nAny service\n\t\nmajor\n\t\nadvisory\n\t\nEscalate\n\t\nIN_PROCESS\n\t\nedit\n Edit\nAdapters\nedit\nNew adapter\nexpand_less\nAdapter\n\t\nType\n\t\nDescription\n\t\nURL\n\t\nPrivate addresses\n\t\n\n\nIN_PROCESS\n\t\nin-process\n\t\nActions MR Moqui does itself\n\t\n\t\n\t\nedit\n Edit\n\n\nMANUAL\n\t\nmanual\n\t\nAn operator carries the action out and marks it done\n\t\n\t\n\t\nedit\n Edit\nNewest ac"
+}

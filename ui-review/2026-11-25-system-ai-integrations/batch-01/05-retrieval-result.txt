@@ -1,0 +1,79 @@
+http://coordinator.localhost:18765/qapps/system/Llm/Skills/RetrievalTest?query=blue%20ledger%20pencil&agentId=assist
+Retrieval Test
+expand_less
+Query
+Page
+Agent
+Assist
+arrow_drop_down
+Surface
+arrow_drop_down
+User ID
+Test
+
+11 skills in the index for this user, agent and surface.
+
+Ranked Skills
+expand_less
+#
+	
+Skill
+	
+Title
+	
+Score
+	
+Words
+	
+Meaning
+	
+Strong
+	
+Matched
+	
+Source
+	
+Personal
+
+
+1
+	
+round-review-stationery
+	
+Review stationery
+	
+64
+	
+64
+	
+	
+Y
+	
+phrase, description:blue, description:ledger, description:pencil
+	
+admin
+	
+N
+skill find= answer
+expand_less
+- round-review-stationery: Use when locating the synthetic blue ledger pencil. (procedure)
+Tail of a Later Message
+expand_less
+skills that may fit: round-review-stationery
+
+A conversation leaves out of this line the skills its catalog lists and the ones it loaded.
+
+Catalog of a Conversation That Starts With It
+expand_less
+## Skill catalog
+- openui-lang: Use when no screen shows what the user asked for and a generated view fits: a chart, a dashboard, a batch confirm, several lists. (guide)
+- round-review-stationery: Use when locating the synthetic blue ledger pencil. (procedure)
+- approvals: Use when a write waits for the user's approval, or an approval was rejected, edited in the screen or expired. (reference)
+- create-user-account: Use when the user asks to add a login, a user or a user account for someone. (procedure)
+- data-reads: Use when you count, total or list rows of a screen list or a basic table, or read on in a large result. (guide)
+- dates: Use when a request names a date, a period or a range (last month, this week, 3 days ago) for a find, a field or data. (reference)
+- moqui-coding-agent: Use when you edit a Moqui component's files from a terminal or editor and need them live, checked and extended the right way. (guide)
+- screen-use: Use when you fill a form, pick from a drop-down, open a dialog, filter or page a list, or a screen answer is an error. (guide)
+- search-syntax: Use when a search finds nothing or too much, or you look for a record by its id, a person, a screen or an action. (reference)
+- services: Use when no screen does the job and you look for a service with find_tools, describe it and run it with run_tool. (guide)
+- skill-authoring: Use when the user asks you to write, save or improve a skill, a playbook or a procedure for next time. (guide)

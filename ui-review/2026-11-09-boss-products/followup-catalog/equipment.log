@@ -1,0 +1,7 @@
+2026-11-10 04:46:01.599  WARN   [main] host::test_client  Equipment identity FOLLOWUP_CAT_EQUIP_mwa7j5is [{"lastUpdatedStamp":"1794285959881","lastUpdatedStampText":"2026-11-10 04:45","meterName":"FOLLOWUP_METER_A_EDIT","meterUomId":"LEN_m","productId":"FOLLOWUP_CAT_EQUIP_mwa7j5is","productMeterId":"100000","productMeterTypeId":"PdMtrDistance"},{"lastUpdatedStamp":"1794285960829","lastUpdatedStampText":"2026-11-10 04:46","meterName":"FOLLOWUP_METER_B_EDIT","meterUomId":"OTH_ea","productId":"FOLLOWUP_CAT_EQUIP_mwa7j5is","productMeterId":"100001","productMeterTypeId":"PdMtrUseCount"}]
+EquipmentIdentity > two equipment meter dialogs retain independent targets after saving and reloading  PASSED (4.17s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 4.33s
+Feature time by component (serial):
+  products-followup-catalog: 4.2s (no test/budget)
+Output: /tmp/products-followup-catalog/equipment

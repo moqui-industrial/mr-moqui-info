@@ -1,0 +1,7 @@
+2026-11-10 05:35:22.206  INFO   [main] host::test_client  RENDERER_RECOVERY {"operationKey":"labels-m7V0W19WbZTVohPEqzwJkvtS","inputFingerprint":"5f1de717c64eaf095b679978a2998a1f2cf67cc01f30f56797f27e2cfb299c8a","beforeState":"render-failed","afterState":"rendered","requestUnchanged":true,"jobsBefore":17,"jobsAfter":17,"labelStatus":200,"priceStatus":200}
+ProductsFollowupRendererRecovery > restoring the renderer retries the same retained label job and the same price output request  PASSED (4.29s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 4.47s
+Feature time by component (serial):
+  boss-products-ui-review-evidence: 4.3s (no test/budget)
+Output: ui-review/2026-11-09-boss-products/followup/renderer-recovery

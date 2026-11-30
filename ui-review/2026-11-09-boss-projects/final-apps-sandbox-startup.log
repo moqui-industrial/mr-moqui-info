@@ -1,0 +1,481 @@
+== moqui test (apps)
+Left out the fixture specs their served client suites run: mr-boss/AccountingClientFixtures, mr-boss/AdminClientFixtures, mr-boss/InsightsClientFixtures, mr-marble/ClientAccess, mr-pass/ClientFixtures, mr-pass/PortalFixtures, mr-pass/ShopWalkFixtures (name one with --spec to run it)
+kill: 20520: No such process
+2026-11-09 22:55:14.463  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-70779676edd13d25/moqui.dump
+setup embedded postgres: Command error: stdout=The files belonging to this database system will be owned by user "<user>".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "C.UTF-8".
+The default text search configuration will be set to "english".
+
+Data page checksums are enabled.
+
+creating directory <tmp>/mt-15315-1ae471f8/db/embedded/data ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... sysv
+selecting default "max_connections" ... 20
+selecting default "shared_buffers" ... 400kB
+selecting default time zone ... America/Chicago
+creating configuration files ... ok
+running bootstrap script ... ; stderr=2026-11-09 16:55:15.592 CST [15404] FATAL:  could not create shared memory segment: Operation not permitted
+2026-11-09 16:55:15.592 CST [15404] DETAIL:  Failed system call was shmget(key=238313297, size=56, 03600).
+child process exited with exit code 1
+initdb: removing data directory "<tmp>/mt-15315-1ae471f8/db/embedded/data"
+
+== moqui test-client --serve (apps)
+Starting the server for mr-boss: moqui test mr-boss --spec AccountingClientFixtures,InsightsClientFixtures,AdminClientFixtures --db snapshot --serve 127.0.0.1:0 --ready-file <ready-file>
+ProjectsPlanningResponses setup FAILED: the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+ProjectsDiffState setup FAILED: the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+ProjectsTimeAsync setup FAILED: the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+ProjectsResourcesAsync setup FAILED: the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+AccountingReceivablesWalk setup FAILED: the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+ProductsWalk setup FAILED: the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+WarehouseReceivingWalk setup FAILED: the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+ManufacturingWorkOrdersWalk setup FAILED: the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+PurchasingOrdersWalk setup FAILED: the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+CustomerServiceCasesWalk setup FAILED: the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+CommerceThemesWalk setup FAILED: the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+InsightsDashboardsWalk setup FAILED: the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+AdminUsersWalk setup FAILED: the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+2026-11-09 22:55:16.869  WARN   [main] host::test_client::serve  The server for mr-boss exited with exit status: 1; see runtime/tmp/test-client/20261109-165515-15405/server-1.log
+Starting the server for mr-mantle, mr-marble: moqui test mr-mantle mr-marble --spec AccountingActivities,AssetReservationMultipleThreads,OrderProcureToPayBasicFlow,OrderToCashBasicFlow,OrderToCashTime,ReturnToResponseBasicFlow,WorkPlanToCashBasicFlow,RestApiTests,ClientAccess --db snapshot --serve 127.0.0.1:0 --ready-file <ready-file>
+BrowserSmoke setup FAILED: the server for mr-mantle, mr-marble exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-2.log:
+2026-11-09 22:55:18.301  WARN   [main] host::test_client::serve  The server for mr-mantle, mr-marble exited with exit status: 1; see runtime/tmp/test-client/20261109-165515-15405/server-2.log
+Starting the server for mr-pass: moqui test mr-pass --spec ClientFixtures,PortalFixtures,ShopWalkFixtures --db snapshot --serve 127.0.0.1:0 --ready-file <ready-file>
+PortalHttp setup FAILED: the server for mr-pass exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-3.log:
+ShopCheckoutWalk setup FAILED: the server for mr-pass exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-3.log:
+2026-11-09 22:55:19.523  WARN   [main] host::test_client::serve  The server for mr-pass exited with exit status: 1; see runtime/tmp/test-client/20261109-165515-15405/server-3.log
+
+Failures:
+
+FAILED mr-boss/ProjectsPlanningResponses setup
+    [error in server]
+    the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+      kill: 20520: No such process
+      2026-11-09 22:55:15.686  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-70779676edd13d25/moqui.dump
+      setup embedded postgres: Command error: stdout=The files belonging to this database system will be owned by user "<user>".
+      This user must also own the server process.
+      
+      The database cluster will be initialized with locale "C.UTF-8".
+      The default text search configuration will be set to "english".
+      
+      Data page checksums are enabled.
+      
+      creating directory <tmp>/mt-15423-28572600/db/embedded/data ... ok
+      creating subdirectories ... ok
+      selecting dynamic shared memory implementation ... sysv
+      selecting default "max_connections" ... 20
+      selecting default "shared_buffers" ... 400kB
+      selecting default time zone ... America/Chicago
+      creating configuration files ... ok
+      running bootstrap script ... ; stderr=2026-11-09 16:55:16.816 CST [15486] FATAL:  could not create shared memory segment: Operation not permitted
+      2026-11-09 16:55:16.816 CST [15486] DETAIL:  Failed system call was shmget(key=238313380, size=56, 03600).
+      child process exited with exit code 1
+      initdb: removing data directory "<tmp>/mt-15423-28572600/db/embedded/data"
+      
+
+FAILED mr-boss/ProjectsDiffState setup
+    [error in server]
+    the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+      kill: 20520: No such process
+      2026-11-09 22:55:15.686  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-70779676edd13d25/moqui.dump
+      setup embedded postgres: Command error: stdout=The files belonging to this database system will be owned by user "<user>".
+      This user must also own the server process.
+      
+      The database cluster will be initialized with locale "C.UTF-8".
+      The default text search configuration will be set to "english".
+      
+      Data page checksums are enabled.
+      
+      creating directory <tmp>/mt-15423-28572600/db/embedded/data ... ok
+      creating subdirectories ... ok
+      selecting dynamic shared memory implementation ... sysv
+      selecting default "max_connections" ... 20
+      selecting default "shared_buffers" ... 400kB
+      selecting default time zone ... America/Chicago
+      creating configuration files ... ok
+      running bootstrap script ... ; stderr=2026-11-09 16:55:16.816 CST [15486] FATAL:  could not create shared memory segment: Operation not permitted
+      2026-11-09 16:55:16.816 CST [15486] DETAIL:  Failed system call was shmget(key=238313380, size=56, 03600).
+      child process exited with exit code 1
+      initdb: removing data directory "<tmp>/mt-15423-28572600/db/embedded/data"
+      
+
+FAILED mr-boss/ProjectsTimeAsync setup
+    [error in server]
+    the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+      kill: 20520: No such process
+      2026-11-09 22:55:15.686  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-70779676edd13d25/moqui.dump
+      setup embedded postgres: Command error: stdout=The files belonging to this database system will be owned by user "<user>".
+      This user must also own the server process.
+      
+      The database cluster will be initialized with locale "C.UTF-8".
+      The default text search configuration will be set to "english".
+      
+      Data page checksums are enabled.
+      
+      creating directory <tmp>/mt-15423-28572600/db/embedded/data ... ok
+      creating subdirectories ... ok
+      selecting dynamic shared memory implementation ... sysv
+      selecting default "max_connections" ... 20
+      selecting default "shared_buffers" ... 400kB
+      selecting default time zone ... America/Chicago
+      creating configuration files ... ok
+      running bootstrap script ... ; stderr=2026-11-09 16:55:16.816 CST [15486] FATAL:  could not create shared memory segment: Operation not permitted
+      2026-11-09 16:55:16.816 CST [15486] DETAIL:  Failed system call was shmget(key=238313380, size=56, 03600).
+      child process exited with exit code 1
+      initdb: removing data directory "<tmp>/mt-15423-28572600/db/embedded/data"
+      
+
+FAILED mr-boss/ProjectsResourcesAsync setup
+    [error in server]
+    the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+      kill: 20520: No such process
+      2026-11-09 22:55:15.686  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-70779676edd13d25/moqui.dump
+      setup embedded postgres: Command error: stdout=The files belonging to this database system will be owned by user "<user>".
+      This user must also own the server process.
+      
+      The database cluster will be initialized with locale "C.UTF-8".
+      The default text search configuration will be set to "english".
+      
+      Data page checksums are enabled.
+      
+      creating directory <tmp>/mt-15423-28572600/db/embedded/data ... ok
+      creating subdirectories ... ok
+      selecting dynamic shared memory implementation ... sysv
+      selecting default "max_connections" ... 20
+      selecting default "shared_buffers" ... 400kB
+      selecting default time zone ... America/Chicago
+      creating configuration files ... ok
+      running bootstrap script ... ; stderr=2026-11-09 16:55:16.816 CST [15486] FATAL:  could not create shared memory segment: Operation not permitted
+      2026-11-09 16:55:16.816 CST [15486] DETAIL:  Failed system call was shmget(key=238313380, size=56, 03600).
+      child process exited with exit code 1
+      initdb: removing data directory "<tmp>/mt-15423-28572600/db/embedded/data"
+      
+
+FAILED mr-boss/AccountingReceivablesWalk setup
+    [error in server]
+    the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+      kill: 20520: No such process
+      2026-11-09 22:55:15.686  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-70779676edd13d25/moqui.dump
+      setup embedded postgres: Command error: stdout=The files belonging to this database system will be owned by user "<user>".
+      This user must also own the server process.
+      
+      The database cluster will be initialized with locale "C.UTF-8".
+      The default text search configuration will be set to "english".
+      
+      Data page checksums are enabled.
+      
+      creating directory <tmp>/mt-15423-28572600/db/embedded/data ... ok
+      creating subdirectories ... ok
+      selecting dynamic shared memory implementation ... sysv
+      selecting default "max_connections" ... 20
+      selecting default "shared_buffers" ... 400kB
+      selecting default time zone ... America/Chicago
+      creating configuration files ... ok
+      running bootstrap script ... ; stderr=2026-11-09 16:55:16.816 CST [15486] FATAL:  could not create shared memory segment: Operation not permitted
+      2026-11-09 16:55:16.816 CST [15486] DETAIL:  Failed system call was shmget(key=238313380, size=56, 03600).
+      child process exited with exit code 1
+      initdb: removing data directory "<tmp>/mt-15423-28572600/db/embedded/data"
+      
+
+FAILED mr-boss/ProductsWalk setup
+    [error in server]
+    the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+      kill: 20520: No such process
+      2026-11-09 22:55:15.686  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-70779676edd13d25/moqui.dump
+      setup embedded postgres: Command error: stdout=The files belonging to this database system will be owned by user "<user>".
+      This user must also own the server process.
+      
+      The database cluster will be initialized with locale "C.UTF-8".
+      The default text search configuration will be set to "english".
+      
+      Data page checksums are enabled.
+      
+      creating directory <tmp>/mt-15423-28572600/db/embedded/data ... ok
+      creating subdirectories ... ok
+      selecting dynamic shared memory implementation ... sysv
+      selecting default "max_connections" ... 20
+      selecting default "shared_buffers" ... 400kB
+      selecting default time zone ... America/Chicago
+      creating configuration files ... ok
+      running bootstrap script ... ; stderr=2026-11-09 16:55:16.816 CST [15486] FATAL:  could not create shared memory segment: Operation not permitted
+      2026-11-09 16:55:16.816 CST [15486] DETAIL:  Failed system call was shmget(key=238313380, size=56, 03600).
+      child process exited with exit code 1
+      initdb: removing data directory "<tmp>/mt-15423-28572600/db/embedded/data"
+      
+
+FAILED mr-boss/WarehouseReceivingWalk setup
+    [error in server]
+    the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+      kill: 20520: No such process
+      2026-11-09 22:55:15.686  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-70779676edd13d25/moqui.dump
+      setup embedded postgres: Command error: stdout=The files belonging to this database system will be owned by user "<user>".
+      This user must also own the server process.
+      
+      The database cluster will be initialized with locale "C.UTF-8".
+      The default text search configuration will be set to "english".
+      
+      Data page checksums are enabled.
+      
+      creating directory <tmp>/mt-15423-28572600/db/embedded/data ... ok
+      creating subdirectories ... ok
+      selecting dynamic shared memory implementation ... sysv
+      selecting default "max_connections" ... 20
+      selecting default "shared_buffers" ... 400kB
+      selecting default time zone ... America/Chicago
+      creating configuration files ... ok
+      running bootstrap script ... ; stderr=2026-11-09 16:55:16.816 CST [15486] FATAL:  could not create shared memory segment: Operation not permitted
+      2026-11-09 16:55:16.816 CST [15486] DETAIL:  Failed system call was shmget(key=238313380, size=56, 03600).
+      child process exited with exit code 1
+      initdb: removing data directory "<tmp>/mt-15423-28572600/db/embedded/data"
+      
+
+FAILED mr-boss/ManufacturingWorkOrdersWalk setup
+    [error in server]
+    the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+      kill: 20520: No such process
+      2026-11-09 22:55:15.686  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-70779676edd13d25/moqui.dump
+      setup embedded postgres: Command error: stdout=The files belonging to this database system will be owned by user "<user>".
+      This user must also own the server process.
+      
+      The database cluster will be initialized with locale "C.UTF-8".
+      The default text search configuration will be set to "english".
+      
+      Data page checksums are enabled.
+      
+      creating directory <tmp>/mt-15423-28572600/db/embedded/data ... ok
+      creating subdirectories ... ok
+      selecting dynamic shared memory implementation ... sysv
+      selecting default "max_connections" ... 20
+      selecting default "shared_buffers" ... 400kB
+      selecting default time zone ... America/Chicago
+      creating configuration files ... ok
+      running bootstrap script ... ; stderr=2026-11-09 16:55:16.816 CST [15486] FATAL:  could not create shared memory segment: Operation not permitted
+      2026-11-09 16:55:16.816 CST [15486] DETAIL:  Failed system call was shmget(key=238313380, size=56, 03600).
+      child process exited with exit code 1
+      initdb: removing data directory "<tmp>/mt-15423-28572600/db/embedded/data"
+      
+
+FAILED mr-boss/PurchasingOrdersWalk setup
+    [error in server]
+    the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+      kill: 20520: No such process
+      2026-11-09 22:55:15.686  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-70779676edd13d25/moqui.dump
+      setup embedded postgres: Command error: stdout=The files belonging to this database system will be owned by user "<user>".
+      This user must also own the server process.
+      
+      The database cluster will be initialized with locale "C.UTF-8".
+      The default text search configuration will be set to "english".
+      
+      Data page checksums are enabled.
+      
+      creating directory <tmp>/mt-15423-28572600/db/embedded/data ... ok
+      creating subdirectories ... ok
+      selecting dynamic shared memory implementation ... sysv
+      selecting default "max_connections" ... 20
+      selecting default "shared_buffers" ... 400kB
+      selecting default time zone ... America/Chicago
+      creating configuration files ... ok
+      running bootstrap script ... ; stderr=2026-11-09 16:55:16.816 CST [15486] FATAL:  could not create shared memory segment: Operation not permitted
+      2026-11-09 16:55:16.816 CST [15486] DETAIL:  Failed system call was shmget(key=238313380, size=56, 03600).
+      child process exited with exit code 1
+      initdb: removing data directory "<tmp>/mt-15423-28572600/db/embedded/data"
+      
+
+FAILED mr-boss/CustomerServiceCasesWalk setup
+    [error in server]
+    the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+      kill: 20520: No such process
+      2026-11-09 22:55:15.686  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-70779676edd13d25/moqui.dump
+      setup embedded postgres: Command error: stdout=The files belonging to this database system will be owned by user "<user>".
+      This user must also own the server process.
+      
+      The database cluster will be initialized with locale "C.UTF-8".
+      The default text search configuration will be set to "english".
+      
+      Data page checksums are enabled.
+      
+      creating directory <tmp>/mt-15423-28572600/db/embedded/data ... ok
+      creating subdirectories ... ok
+      selecting dynamic shared memory implementation ... sysv
+      selecting default "max_connections" ... 20
+      selecting default "shared_buffers" ... 400kB
+      selecting default time zone ... America/Chicago
+      creating configuration files ... ok
+      running bootstrap script ... ; stderr=2026-11-09 16:55:16.816 CST [15486] FATAL:  could not create shared memory segment: Operation not permitted
+      2026-11-09 16:55:16.816 CST [15486] DETAIL:  Failed system call was shmget(key=238313380, size=56, 03600).
+      child process exited with exit code 1
+      initdb: removing data directory "<tmp>/mt-15423-28572600/db/embedded/data"
+      
+
+FAILED mr-boss/CommerceThemesWalk setup
+    [error in server]
+    the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+      kill: 20520: No such process
+      2026-11-09 22:55:15.686  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-70779676edd13d25/moqui.dump
+      setup embedded postgres: Command error: stdout=The files belonging to this database system will be owned by user "<user>".
+      This user must also own the server process.
+      
+      The database cluster will be initialized with locale "C.UTF-8".
+      The default text search configuration will be set to "english".
+      
+      Data page checksums are enabled.
+      
+      creating directory <tmp>/mt-15423-28572600/db/embedded/data ... ok
+      creating subdirectories ... ok
+      selecting dynamic shared memory implementation ... sysv
+      selecting default "max_connections" ... 20
+      selecting default "shared_buffers" ... 400kB
+      selecting default time zone ... America/Chicago
+      creating configuration files ... ok
+      running bootstrap script ... ; stderr=2026-11-09 16:55:16.816 CST [15486] FATAL:  could not create shared memory segment: Operation not permitted
+      2026-11-09 16:55:16.816 CST [15486] DETAIL:  Failed system call was shmget(key=238313380, size=56, 03600).
+      child process exited with exit code 1
+      initdb: removing data directory "<tmp>/mt-15423-28572600/db/embedded/data"
+      
+
+FAILED mr-boss/InsightsDashboardsWalk setup
+    [error in server]
+    the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+      kill: 20520: No such process
+      2026-11-09 22:55:15.686  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-70779676edd13d25/moqui.dump
+      setup embedded postgres: Command error: stdout=The files belonging to this database system will be owned by user "<user>".
+      This user must also own the server process.
+      
+      The database cluster will be initialized with locale "C.UTF-8".
+      The default text search configuration will be set to "english".
+      
+      Data page checksums are enabled.
+      
+      creating directory <tmp>/mt-15423-28572600/db/embedded/data ... ok
+      creating subdirectories ... ok
+      selecting dynamic shared memory implementation ... sysv
+      selecting default "max_connections" ... 20
+      selecting default "shared_buffers" ... 400kB
+      selecting default time zone ... America/Chicago
+      creating configuration files ... ok
+      running bootstrap script ... ; stderr=2026-11-09 16:55:16.816 CST [15486] FATAL:  could not create shared memory segment: Operation not permitted
+      2026-11-09 16:55:16.816 CST [15486] DETAIL:  Failed system call was shmget(key=238313380, size=56, 03600).
+      child process exited with exit code 1
+      initdb: removing data directory "<tmp>/mt-15423-28572600/db/embedded/data"
+      
+
+FAILED mr-boss/AdminUsersWalk setup
+    [error in server]
+    the server for mr-boss exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-1.log:
+      kill: 20520: No such process
+      2026-11-09 22:55:15.686  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-70779676edd13d25/moqui.dump
+      setup embedded postgres: Command error: stdout=The files belonging to this database system will be owned by user "<user>".
+      This user must also own the server process.
+      
+      The database cluster will be initialized with locale "C.UTF-8".
+      The default text search configuration will be set to "english".
+      
+      Data page checksums are enabled.
+      
+      creating directory <tmp>/mt-15423-28572600/db/embedded/data ... ok
+      creating subdirectories ... ok
+      selecting dynamic shared memory implementation ... sysv
+      selecting default "max_connections" ... 20
+      selecting default "shared_buffers" ... 400kB
+      selecting default time zone ... America/Chicago
+      creating configuration files ... ok
+      running bootstrap script ... ; stderr=2026-11-09 16:55:16.816 CST [15486] FATAL:  could not create shared memory segment: Operation not permitted
+      2026-11-09 16:55:16.816 CST [15486] DETAIL:  Failed system call was shmget(key=238313380, size=56, 03600).
+      child process exited with exit code 1
+      initdb: removing data directory "<tmp>/mt-15423-28572600/db/embedded/data"
+      
+
+FAILED mr-marble/BrowserSmoke setup
+    [error in server]
+    the server for mr-mantle, mr-marble exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-2.log:
+      kill: 20520: No such process
+      2026-11-09 22:55:17.016  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-70779676edd13d25/moqui.dump
+      setup embedded postgres: Command error: stdout=The files belonging to this database system will be owned by user "<user>".
+      This user must also own the server process.
+      
+      The database cluster will be initialized with locale "C.UTF-8".
+      The default text search configuration will be set to "english".
+      
+      Data page checksums are enabled.
+      
+      creating directory <tmp>/mt-15491-3b61bc88/db/embedded/data ... ok
+      creating subdirectories ... ok
+      selecting dynamic shared memory implementation ... sysv
+      selecting default "max_connections" ... 20
+      selecting default "shared_buffers" ... 400kB
+      selecting default time zone ... America/Chicago
+      creating configuration files ... ok
+      running bootstrap script ... ; stderr=2026-11-09 16:55:18.181 CST [15555] FATAL:  could not create shared memory segment: Operation not permitted
+      2026-11-09 16:55:18.181 CST [15555] DETAIL:  Failed system call was shmget(key=238313461, size=56, 03600).
+      child process exited with exit code 1
+      initdb: removing data directory "<tmp>/mt-15491-3b61bc88/db/embedded/data"
+      
+
+FAILED mr-pass/PortalHttp setup
+    [error in server]
+    the server for mr-pass exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-3.log:
+      kill: 20520: No such process
+      2026-11-09 22:55:18.344  WARN   [main] core::context::component  Excluding component dev-aide (/tmp/mt-15556-14231338/dev-component/dev-aide): it loads only when instance_purpose is dev (its component directory /tmp/mt-15556-14231338/dev-component); this instance is production
+      2026-11-09 22:55:18.344  WARN   [main] core::context::component  Excluding component example (/tmp/mt-15556-14231338/dev-component/example): it loads only when instance_purpose is dev (its component directory /tmp/mt-15556-14231338/dev-component); this instance is production
+      2026-11-09 22:55:18.348  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-6bf04fb0682e9f37/moqui.dump
+      setup embedded postgres: Command error: stdout=The files belonging to this database system will be owned by user "<user>".
+      This user must also own the server process.
+      
+      The database cluster will be initialized with locale "C.UTF-8".
+      The default text search configuration will be set to "english".
+      
+      Data page checksums are enabled.
+      
+      creating directory <tmp>/mt-15556-14231338/db/embedded/data ... ok
+      creating subdirectories ... ok
+      selecting dynamic shared memory implementation ... sysv
+      selecting default "max_connections" ... 20
+      selecting default "shared_buffers" ... 400kB
+      selecting default time zone ... America/Chicago
+      creating configuration files ... ok
+      running bootstrap script ... ; stderr=2026-11-09 16:55:19.514 CST [15618] FATAL:  could not create shared memory segment: Operation not permitted
+      2026-11-09 16:55:19.514 CST [15618] DETAIL:  Failed system call was shmget(key=238313543, size=56, 03600).
+      child process exited with exit code 1
+      initdb: removing data directory "<tmp>/mt-15556-14231338/db/embedded/data"
+      
+
+FAILED mr-pass/ShopCheckoutWalk setup
+    [error in server]
+    the server for mr-pass exited before it served (exit status: 1); the end of runtime/tmp/test-client/20261109-165515-15405/server-3.log:
+      kill: 20520: No such process
+      2026-11-09 22:55:18.344  WARN   [main] core::context::component  Excluding component dev-aide (/tmp/mt-15556-14231338/dev-component/dev-aide): it loads only when instance_purpose is dev (its component directory /tmp/mt-15556-14231338/dev-component); this instance is production
+      2026-11-09 22:55:18.344  WARN   [main] core::context::component  Excluding component example (/tmp/mt-15556-14231338/dev-component/example): it loads only when instance_purpose is dev (its component directory /tmp/mt-15556-14231338/dev-component); this instance is production
+      2026-11-09 22:55:18.348  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-6bf04fb0682e9f37/moqui.dump
+      setup embedded postgres: Command error: stdout=The files belonging to this database system will be owned by user "<user>".
+      This user must also own the server process.
+      
+      The database cluster will be initialized with locale "C.UTF-8".
+      The default text search configuration will be set to "english".
+      
+      Data page checksums are enabled.
+      
+      creating directory <tmp>/mt-15556-14231338/db/embedded/data ... ok
+      creating subdirectories ... ok
+      selecting dynamic shared memory implementation ... sysv
+      selecting default "max_connections" ... 20
+      selecting default "shared_buffers" ... 400kB
+      selecting default time zone ... America/Chicago
+      creating configuration files ... ok
+      running bootstrap script ... ; stderr=2026-11-09 16:55:19.514 CST [15618] FATAL:  could not create shared memory segment: Operation not permitted
+      2026-11-09 16:55:19.514 CST [15618] DETAIL:  Failed system call was shmget(key=238313543, size=56, 03600).
+      child process exited with exit code 1
+      initdb: removing data directory "<tmp>/mt-15556-14231338/db/embedded/data"
+      
+
+0 features: 0 passed, 0 failed, 0 ignored, 0 skipped; 16 specs, 16 spec setup or cleanup failures in 3.88s
+Feature time by component (serial):
+  mr-boss: -0.0s of 57s
+  mr-marble: -0.0s of 9s
+  mr-pass: -0.0s of 9s
+Output: runtime/tmp/test-client/20261109-165515-15405
+16 test failure(s)
+
+test-apps
+  FAILED  moqui test (apps) (exit 1)
+  FAILED  moqui test-client --serve (apps) (exit 1)

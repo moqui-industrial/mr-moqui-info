@@ -1,0 +1,26 @@
+{
+  "kind": "actual-live-MailCapture-entry",
+  "exportedAt": 1794202052950,
+  "qualification": "Captured send envelope/body/headers and attachment names; not raw MIME or attachment bytes.",
+  "message": {
+    "subject": "Re: Wave 5 local HTML and plain review",
+    "fromAddress": "joe.wave5.review@example.invalid",
+    "fromName": "Joe Developer review",
+    "toList": [
+      "\"Fictional Review Sender\" <review.sender@example.invalid>"
+    ],
+    "ccList": [],
+    "bccList": [],
+    "replyToList": [],
+    "body": "<p>Wave 5 reply draft persists and is sent only to the local capture.</p><div class=\"ironstone-quote\"><p>On Sun, Nov 8, 2026 7:00 AM, Fictional Review Sender &lt;review.sender@example.invalid&gt; wrote:</p><blockquote><p>Wave 5 <strong>HTML body</strong>. Fictional review data.</p><img src=\"http://127.0.0.1:1/review-remote.png\" alt=\"Review remote image\"><img src=\"invalid-review-image\"></blockquote></div>",
+    "bodyText": "",
+    "messageId": "<24d13d153ef68f6229efb164@example.invalid>",
+    "inReplyTo": "<boss-ui-wave5-multipart@fixture.example.invalid>",
+    "references": "<boss-ui-wave5-multipart@fixture.example.invalid>",
+    "attachmentNames": [
+      "w4-upload.txt"
+    ],
+    "headers": {},
+    "capturedDate": 1794202029699
+  }
+}

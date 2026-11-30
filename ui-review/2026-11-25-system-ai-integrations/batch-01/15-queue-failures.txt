@@ -1,0 +1,84 @@
+http://coordinator.localhost:18765/qapps/system/Protocols/MailQueue
+Protocols
+Mail relays
+Mail queue
+Server configuration
+Mail queue
+
+What became of the mail this instance sent: what was not sent, what a server refused, and what may or may not have gone. Sent is only what a send succeeded in; what a person reported of an uncertain one is shown as Settled. A message's subject, text and addresses are not shown here.
+
+State
+Needs attention
+arrow_drop_down
+Sent by
+arrow_drop_down
+event
+From
+event
+Before
+Find
+1-2 / 2
+Message
+	
+Time
+	
+Server and template
+	
+Recipients
+	
+Outcome
+	
+What the server said
+	
+Settled by
+	
+Owner
+	
+Next step
+	
+
+
+RR_AI_MAIL_RETRY
+	
+2026-11-25 05:48
+	
+ROUND_REVIEW_SINK · RR_AI_NOTICE
+	
+1
+	
+Not sent
+	
+Synthetic previous SMTP interruption
+	
+	
+ Synthetic recovery mail
+	
+Nothing was sent. It can be sent again.
+	
+send
+Send again
+rule
+Close
+
+
+RR_AI_MAIL_UNSURE
+	
+2026-11-25 05:48
+	
+ROUND_REVIEW_SINK · RR_AI_NOTICE
+	
+1
+	
+May have been sent
+	
+Synthetic previous SMTP interruption
+	
+	
+ Synthetic recovery mail
+	
+The session was lost part way. Look in the mail server's own log before anything is sent again.
+	
+ 
+rule
+Settle
+1-2 / 2

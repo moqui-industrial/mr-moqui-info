@@ -1,0 +1,115 @@
+URL: http://127.0.0.1:57820/qapps/Products/CatalogChecks?runChecks=true&productIds=BOSS_CHK_EMPTY,BOSS_CHK_DUP_A,BOSS_PRD_PACK&checkIds=requiredFields,identifiers,legacyPacks&severity=error
+
+Problems:
+(none)
+
+Text:
+menu
+Products
+arrow_drop_down
+Catalog checks
+search
+Search
+⌘K
+add
+today
+chat
+notifications
+mail
+forum
+phone_missed
+CR
+Catalog checks
+expand_less
+
+Readiness issues include evidence and a suggested correction. Each record is checked independently.
+
+Product IDs
+Organization
+arrow_drop_down
+Checks
+Required fields
+cancel
+Duplicate or invalid identifiers
+cancel
+Legacy pack content
+cancel
+cancel
+arrow_drop_down
+Category
+arrow_drop_down
+Include descendant categories
+No
+arrow_drop_down
+Include discontinued and obsolete products
+No
+arrow_drop_down
+event
+As of
+access_time
+Run catalog checks
+Issues
+expand_less
+
+3 products checked · 4 issues · 2 incomplete products
+
+Product
+	
+Category
+	
+Check
+	
+Severity
+	
+Evidence
+	
+Suggested action
+	
+Retry
+
+
+BOSS_CHK_EMPTY
+	
+ 
+	
+requiredFields
+	
+error
+	
+Required field is empty: productName
+	
+Fill productName
+	
+Retry check
+
+
+BOSS_CHK_EMPTY
+	
+ 
+	
+requiredFields
+	
+error
+	
+Required field is empty: amountUomId
+	
+Fill amountUomId
+	
+Retry check
+
+
+BOSS_CHK_DUP_A
+	
+ 
+	
+identifiers
+	
+error
+	
+PidtSku: Identifier is already assigned to a product
+	
+Review the typed identifier
+	
+Retry check
+Built on MR Moqui 0.1.0
+Site Map

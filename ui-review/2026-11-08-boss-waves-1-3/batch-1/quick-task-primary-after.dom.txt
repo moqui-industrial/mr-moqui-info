@@ -1,0 +1,302 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Home
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "3"
+    - button "Chat":
+      - status: "4"
+    - button "Notifications":
+      - status: "8"
+    - separator
+    - button "Mail":
+      - status: "5"
+    - button "Messages":
+      - status: "3"
+    - button "Missed calls":
+    - button "John Doe":
+      - generic "John Doe":
+        - generic: JD
+        - generic "online"
+    - button "Assist":
+- main:
+  - heading "Good afternoon, John" [level=4]
+  - generic: Sunday, Nov 8
+  - generic: Get started
+  - button "Dismiss all":
+    - generic: Dismiss all
+  - button "Collapse Get started" [expanded]:
+  - separator
+  - list:
+    - generic: mail
+    - link "Add a mail account":
+      - /url: /qapps/Comms/Settings/MailAccounts
+    - generic: Read and send your email here
+    - button "Done":
+      - generic: check
+      - text: Done
+    - button "Dismiss":
+      - generic: Dismiss
+    - generic: contacts
+    - link "Import contacts":
+      - /url: /qapps/Commons/Contacts/Import
+    - generic: From a vCard or CSV file, Google or Outlook
+    - button "Done":
+      - generic: check
+      - text: Done
+    - button "Dismiss":
+      - generic: Dismiss
+    - generic: calendar_month
+    - link "Connect a calendar":
+      - /url: /qapps/Commons/Settings/Calendars
+    - generic: Subscribe to a calendar you already use
+    - button "Done":
+      - generic: check
+      - text: Done
+    - button "Dismiss":
+      - generic: Dismiss
+    - generic: install_mobile
+    - generic: Install on your phone
+    - generic: Open this site on your phone and add it to the home screen
+    - button "Done":
+      - generic: check
+      - text: Done
+    - button "Dismiss":
+      - generic: Dismiss
+  - generic: Today
+  - button "Open Today":
+    - generic: Open Today
+  - button "Collapse Today" [expanded]:
+  - separator
+  - generic: task_alt
+  - link "Send the signed service agreement to Bob Acme":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TODAY_OVERDUE
+  - generic: Overdue since Fri
+  - generic: Bob Acme
+  - generic: call
+  - link "Call Bob Acme about who may see the shared calendar":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TODAY_CALL
+  - generic: Due 11:00 AM
+  - generic: Request BOSS_DEMO_REQUEST · Set up the shared team calendar
+  - generic: task_alt
+  - link "Compare the calendar options for the team":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TODAY_DUE
+  - generic: Due 5:00 PM
+  - generic: Task
+  - generic: groups
+  - link "Calendar setup review":
+    - /url: /qapps/Commons/Calendar/EventDetail?workEffortId=BOSS_DEMO_TODAY_MEETING
+  - generic: 5:30 PM – 6:00 PM
+  - generic: Meeting
+  - generic: support
+  - link "Set up the shared team calendar":
+    - /url: /qapps/Commons/Requests/RequestDetail?requestId=BOSS_DEMO_REQUEST
+  - generic: Response due 4:00 PM
+  - generic: Requests
+  - generic: radio_button_unchecked
+  - link "Order BOSS_ACCT_SO_HELD of Summit Retail is held for credit":
+    - /url: /qapps/Accounting/Records/OrderDetail?orderId=BOSS_ACCT_SO_HELD&organizationPartyId=BOSS_ACCT_ORG
+  - generic: Accounting
+  - generic: timer
+  - link "SUPP-1 Answer the support queue":
+    - /url: /qapps/Projects/WorkItems/WorkItemDetail?workEffortId=SUPP-1
+  - generic: Running since 3:34 PM
+  - generic: IronStone support desk
+  - generic: rate_review
+  - link "!1 Expand and collapse rows (IRON-3)":
+    - /url: /qapps/Projects/Code/MergeRequestDetail?mergeRequestId=100000
+  - generic: iron · Joe Developer
+  - generic: 2 more in Today
+  - link "Tasks today 2":
+    - /url: /qapps/Commons/Tasks/List?list=today
+    - generic "Tasks today"
+    - generic: "2"
+    - generic: task_alt
+  - link "Overdue tasks 7":
+    - /url: /qapps/Commons/Tasks/List?list=overdue
+    - generic "Overdue tasks"
+    - generic: "7"
+    - generic: assignment_late
+  - link "Events today 1":
+    - /url: /qapps/Commons/Calendar
+    - generic "Events today"
+    - generic: "1"
+    - generic: event
+  - link "Notifications 8":
+    - /url: /qapps/Commons/Notifications?viewed=N
+    - generic "Notifications"
+    - generic: "8"
+    - generic: notifications
+  - link "My requests 5":
+    - /url: /qapps/Commons/Requests/List?list=assigned
+    - generic "My requests"
+    - generic: "5"
+    - generic: support
+  - generic: Tasks this week
+  - link "All tasks":
+    - /url: /qapps/Commons/Tasks/List
+  - button "Collapse Tasks this week" [expanded]:
+  - separator
+  - link "Send the signed service agreement to Bob Acme":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TODAY_OVERDUE
+  - generic: Fri Nov 6
+  - link "Call Bob Acme about who may see the shared calendar":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TODAY_CALL
+  - generic: Sun Nov 8
+  - link "Compare the calendar options for the team":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TODAY_DUE
+  - generic: Sun Nov 8
+  - link "Email the customers waiting on an answer":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TASK_EMAIL
+  - generic: Tue Nov 10
+  - link "Renew the domain name":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TASK_WATCH
+  - generic: Tue Nov 10
+  - link "Get quotes from two movers":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_SUB_MOVERS
+  - generic: Wed Nov 11
+  - link "Book the large meeting room":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_EVENT_TODO
+  - generic: Wed Nov 11
+  - link "Review the open support requests":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TASK
+  - generic: Thu Nov 12
+  - link "Plan the office move":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TASK_PLAN
+  - generic: Fri Nov 13
+  - generic: Requests assigned
+  - link "All requests":
+    - /url: /qapps/Commons/Requests/List
+  - button "Collapse Requests assigned" [expanded]:
+  - separator
+  - link "Printer on the second floor jams":
+    - /url: /qapps/Commons/Requests/RequestDetail?requestId=BOSS_DEMO_REQ_ASSIGNED
+  - generic: In Progress
+  - generic: Wed Nov 11 5:00 PM
+  - link "Set up the shared team calendar":
+    - /url: /qapps/Commons/Requests/RequestDetail?requestId=BOSS_DEMO_REQUEST
+  - generic: Submitted
+  - generic: Sun Nov 8 4:00 PM
+  - link "Export the portal's users to a spreadsheet":
+    - /url: /qapps/Commons/Requests/RequestDetail?requestId=BOSS_DEMO_PREQ_ACME1
+  - generic: Reviewed
+  - link "Timesheet export drops the last day of the month":
+    - /url: /qapps/Commons/Requests/RequestDetail?requestId=100000
+  - generic: Submitted
+  - link "Add a dark theme to the request form":
+    - /url: /qapps/Commons/Requests/RequestDetail?requestId=100001
+  - generic: Submitted
+  - generic: Upcoming events
+  - link "Calendar":
+    - /url: /qapps/Commons/Calendar
+  - button "Collapse Upcoming events" [expanded]:
+  - separator
+  - link "Calendar setup review":
+    - /url: /qapps/Commons/Calendar/EventDetail?workEffortId=BOSS_DEMO_TODAY_MEETING
+  - generic: Sun Nov 8 5:30 PM – 6:00 PM
+  - 'link "Client workshop: Acme rollout"':
+    - /url: /qapps/Commons/Calendar/EventDetail?workEffortId=BOSS_DEMO_EV_WORKSHOP
+  - generic: Tue Nov 10 9:00 AM – 11:00 AM
+  - link "Release planning":
+    - /url: /qapps/Commons/Calendar/EventDetail?workEffortId=BOSS_DEMO_EV_PLANNING
+  - generic: Tue Nov 10 1:00 PM – 2:00 PM
+  - link "Office closed for training":
+    - /url: /qapps/Commons/Calendar/EventDetail?workEffortId=BOSS_DEMO_EV_CLOSED
+  - generic: Wed Nov 11 · All day
+  - link "Mary's birthday":
+    - /url: /qapps/Commons/Calendar/EventDetail?workEffortId=BOSS_DEMO_EV_BIRTHDAY
+  - generic: Fri Nov 13 · All day
+  - generic: Shortcuts
+  - button "Collapse Shortcuts" [expanded]:
+  - separator
+  - button "New task":
+    - generic: New task
+  - button "New event":
+    - generic: New event
+  - button "New note":
+    - generic: New note
+  - button "New contact":
+    - generic: New contact
+  - button "Compose email":
+    - generic: Compose email
+  - generic: Recent pages
+  - link "Knowledge":
+    - /url: /qapps/Commons/Knowledge
+  - button "Collapse Recent pages" [expanded]:
+  - separator
+  - link "Thermostat calibration offset":
+    - /url: /qapps/Commons/Knowledge?wikiPageId=100027
+  - generic: Ziziwork Retail service desk notes · 4:21 PM
+  - link "Thermostat temperatura incorrecta":
+    - /url: /qapps/Commons/Knowledge?wikiPageId=100026
+  - generic: Content for Ziziwork Retail · 4:21 PM
+  - link "Thermostat battery replacement":
+    - /url: /qapps/Commons/Knowledge?wikiPageId=100025
+  - generic: Content for Ziziwork Retail · 4:21 PM
+  - link "Replacement filter schedule":
+    - /url: /qapps/Commons/Knowledge?wikiPageId=100024
+  - generic: Content for Ziziwork Retail · 4:21 PM
+  - link "Thermostat reads the wrong temperature":
+    - /url: /qapps/Commons/Knowledge?wikiPageId=100023
+  - generic: Content for Ziziwork Retail · 4:21 PM
+  - generic: Recent files
+  - link "Files":
+    - /url: /qapps/Commons/Files?view=recent
+  - button "Collapse Recent files" [expanded]:
+  - separator
+  - link "beach.png":
+    - /url: /qapps/Commons/Files?drive=100000&path=Pictures&file=Pictures%2Fbeach.png
+  - generic: My files / Pictures · Nov 7
+  - link "Meeting notes.md":
+    - /url: /qapps/Commons/Files?drive=100000&path=Documents&file=Documents%2FMeeting%20notes.md
+  - generic: My files / Documents · Nov 7
+  - link "Plan.md":
+    - /url: /qapps/Commons/Files?drive=100000&path=Projects%2FOffice%20move&file=Projects%2FOffice%20move%2FPlan.md
+  - generic: My files / Projects/Office move · Nov 7
+  - link "Budget 2027.csv":
+    - /url: /qapps/Commons/Files?drive=100000&path=Documents&file=Documents%2FBudget%202027.csv
+  - generic: My files / Documents · Nov 6
+  - link "October.csv":
+    - /url: /qapps/Commons/Files?drive=BOSS_DEMO_TEAM&path=Rotas&file=Rotas%2FOctober.csv
+  - generic: Team / Rotas · Oct 30
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- tooltip "John Doe"
+- dialog:
+  - generic: Task
+  - button "Close dialog":
+  - separator
+  - generic: Task
+  - textbox "Task" [active]
+  - button "Choose date for Due":
+  - generic: Due
+  - textbox "Due": 2026-11-08
+  - generic: Assignee
+  - generic: John Doe
+  - combobox "Assignee"
+  - generic: arrow_drop_down
+  - generic: Priority
+  - radiogroup:
+    - radio "High":
+      - generic: High
+    - radio "Normal" [checked]:
+      - generic: Normal
+    - radio "Low":
+      - generic: Low
+  - generic: Notes
+  - textbox "Notes"
+  - button "Create":
+    - generic: Create
+  - link "More options":
+    - /url: /qapps/Commons/Tasks/List?_openDialog=NewTaskContainer

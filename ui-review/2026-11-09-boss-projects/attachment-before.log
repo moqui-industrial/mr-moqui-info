@@ -1,0 +1,26 @@
+kill: 20520: No such process
+2026-11-09 19:29:09.681  ERROR  [main] core::context::message  Folder not found
+2026-11-09 19:29:09.764  ERROR  [main] core::context::message  Folder not found
+2026-11-09 19:29:09.822  ERROR  [main] core::context::message  Request BOSS_DEMO_PREQ_ACME1 not found
+2026-11-09 19:29:09.861  ERROR  [main] core::context::message  Folder not found
+ProjectsAccess > a client's request files exclude internal and unclassified content from lists and direct downloads  FAILED (0.58s)  mr-boss/test/Projects/ProjectsAccess.spec.js:742
+
+Failures:
+
+FAILED ProjectsAccess > a client's request files exclude internal and unclassified content from lists and direct downloads
+    [assertion in then at mr-boss/test/Projects/ProjectsAccess.spec.js:742]
+    Condition not satisfied:
+    
+    client.list.json.fileList.length == 1
+    |      |    |    |        |      |
+    |      |    |    |        3      false
+    |      |    |    [{"contentKey":"{\"requestContentId\":\"BOSS_TEST_CLIENT_FILE_INTERNAL\"}","fileName":"projects-c...
+    |      |    {"visible":true,"record":{"title":"Export the portal's users to a spreadsheet","typeLabel":"Reque...
+    |      {"status":200,"errors":"","output":"{\n  \"visible\" : true,\n  \"record\" : {\n    \"title\" : \...
+    {"list":{"status":200,"errors":"","output":"{\n  \"visible\" : true,\n  \"record\" : {\n    \"tit...
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 8.03s
+
+Feature time by component (serial):
+  mr-boss: 0.6s of 264s
+1 test failure(s)

@@ -1,0 +1,137 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - generic: App List
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "3"
+    - button "Chat":
+      - status: "4"
+    - button "Notifications":
+      - status: "8"
+    - separator
+    - button "Mail":
+      - status: "5"
+    - button "Messages":
+      - status: "3"
+    - button "Missed calls":
+    - button "John Doe":
+      - generic "John Doe":
+        - generic: JD
+        - generic "online"
+    - button "Assist":
+- main:
+  - generic: IronStone BOSS
+  - generic: Workspace
+  - link "Commons":
+    - /url: /qapps/Commons/Home
+    - generic: hub
+    - generic: Commons
+  - link "Comms":
+    - /url: /qapps/Comms/Inbox/Mail
+    - generic: forum
+    - generic: Comms
+  - generic: Customer-facing
+  - list:
+    - link "Sales":
+      - /url: /qapps/Sales/Home
+      - generic: handshake
+      - generic: Sales
+    - link "Marketing":
+      - /url: /qapps/Marketing/Home
+      - generic: campaign
+      - generic: Marketing
+    - link "Customer Service":
+      - /url: /qapps/CustomerService/Home
+      - generic: support_agent
+      - generic: Customer Service
+    - link "Commerce":
+      - /url: /qapps/Commerce/Home
+      - generic: storefront
+      - generic: Commerce
+  - generic: Supply & Operations
+  - list:
+    - link "Products":
+      - /url: /qapps/Products/Home
+      - generic: inventory_2
+      - generic: Products
+    - link "Purchasing":
+      - /url: /qapps/Purchasing/Home
+      - generic: shopping_cart
+      - generic: Purchasing
+    - link "Warehouse":
+      - /url: /qapps/Warehouse/Home
+      - generic: warehouse
+      - generic: Warehouse
+    - link "Manufacturing":
+      - /url: /qapps/Manufacturing/Home
+      - generic: precision_manufacturing
+      - generic: Manufacturing
+    - link "Maintenance":
+      - /url: /qapps/Maintenance/Home
+      - generic: build
+      - generic: Maintenance
+  - generic: Finance, People & Projects
+  - list:
+    - link "Accounting":
+      - /url: /qapps/Accounting/Home
+      - generic: account_balance
+      - generic: Accounting
+    - link "People":
+      - /url: /qapps/People/Home
+      - generic: groups
+      - generic: People
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - generic: Management
+  - list:
+    - link "Insights":
+      - /url: /qapps/Insights/Home
+      - generic: insights
+      - generic: Insights
+    - link "Admin":
+      - /url: /qapps/Admin/Home
+      - generic: admin_panel_settings
+      - generic: Admin
+  - generic: Other Applications
+  - link "Gallery":
+    - /url: /qapps/gallery
+    - generic: apps
+    - generic: Gallery
+  - link "Dashboards":
+    - /url: /qapps/dashboards
+    - generic: dashboard
+    - generic: Dashboards
+  - link "Dev AIDE":
+    - /url: /qapps/dev
+    - generic: code
+    - generic: Dev AIDE
+  - link "Monitor":
+    - /url: /qapps/monitor
+    - generic: monitoring
+    - generic: Monitor
+  - link "System":
+    - /url: /qapps/system
+    - generic: devices
+    - generic: System
+  - link "Tools":
+    - /url: /qapps/tools
+    - generic: terminal
+    - generic: Tools
+  - generic: Interface
+  - link "Standard":
+    - /url: /apps/AppList
+    - generic: Standard
+  - button "Material":
+    - generic: Material
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

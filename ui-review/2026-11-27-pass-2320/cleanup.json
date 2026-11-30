@@ -1,0 +1,38 @@
+{
+  "asOf": "2026-11-27T01:42:37.423476-06:00",
+  "pinAtClose": "23204bf61b5c6aeffc424523a8f8d59d1b5fdbb8",
+  "coordinatorDisposables": {
+    "target/urD/provider.log": {
+      "databaseRemoved": true,
+      "shutdownConfirmed": true
+    },
+    "target/urM/boot.log": {
+      "databaseRemoved": true,
+      "shutdownConfirmed": true
+    },
+    "target/urM/wiki.log": {
+      "databaseRemoved": true,
+      "shutdownConfirmed": true
+    },
+    "target/urM/wiki-paired.log": {
+      "databaseRemoved": true,
+      "shutdownConfirmed": true
+    }
+  },
+  "allocatedPortCheck": {
+    "ports": "20110-20183",
+    "TCP": "no listeners",
+    "UDP": "no sockets"
+  },
+  "inactiveCoordinatorAndBChromeProfilesRemoved": 53,
+  "settings": [
+    "Temporary Commons request participant removed; file deletion and revoked file panel verified.",
+    "Schedule 100000 and ur-sales-alert paused. Simulation mail template restored before fixture shutdown.",
+    "Fresh Wiki fixture and its scoped reader/grants disappeared with the isolated database."
+  ],
+  "reviewerCleanup": [
+    "A/cleanup.json",
+    "B/cleanup.json",
+    "C/cleanup.json"
+  ]
+}

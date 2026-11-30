@@ -1,0 +1,192 @@
+    Updating crates.io index
+     Locking 1 package to highest compatible version
+ Downgrading tauri-runtime v3.0.0-alpha.5 -> v3.0.0-alpha.4 (available: v3.0.0-alpha.5)
+   Compiling tauri-runtime v3.0.0-alpha.4
+   Compiling cef-dll-sys v154.5.0+154.0.34
+   Compiling str0m v0.24.1
+   Compiling crossterm v0.29.0
+   Compiling postgresql_archive v0.22.0
+   Compiling postgresql_embedded v0.22.0
+   Compiling tauri v3.0.0-alpha.5
+   Compiling moqui-git v0.1.0 (<mr-moqui>/crates/moqui-git)
+   Compiling rxml v0.14.0
+   Compiling turn-server-proto v0.7.3
+   Compiling sqlx v0.9.0
+   Compiling ssh-cipher v0.3.0
+   Compiling moqui-drivers v0.1.0 (<mr-moqui>/crates/moqui-drivers)
+   Compiling dispatch2 v0.3.1
+   Compiling postgresql_commands v0.22.0
+   Compiling mac-notification-sys v0.6.15
+   Compiling smallstr v0.3.1
+   Compiling revue-macros v3.12.0
+   Compiling lettre v0.11.23
+   Compiling revue v3.12.0
+   Compiling moqui-rtc v0.1.0 (<mr-moqui>/crates/moqui-rtc)
+   Compiling mysql v28.0.4
+   Compiling imap v3.0.0-alpha.15
+   Compiling rsipstack v0.7.12
+   Compiling yrs v0.28.0
+   Compiling ssh-key v0.7.0-rc.11
+   Compiling huskarl-crypto-native v0.11.1
+   Compiling mail-auth v0.15.1
+   Compiling moqui-devkit v0.1.0 (<mr-moqui>/crates/moqui-devkit)
+   Compiling minidom v0.19.0
+   Compiling postgres-types v0.2.14
+   Compiling winit-common v0.31.0-beta.3
+   Compiling russh-cryptovec v0.62.0
+   Compiling tauri-plugin-notification v3.0.0-alpha.3
+   Compiling tauri-plugin-updater v3.0.0-alpha.3
+   Compiling enum-primitive-derive v0.3.0
+   Compiling jid v0.12.3
+   Compiling objc2-core-video v0.3.2
+   Compiling camino v1.2.6
+   Compiling tauri-winit v0.31.0-beta.3
+   Compiling enum_dispatch v0.3.13
+   Compiling enum-as-inner v0.7.0
+   Compiling russh-util v0.52.0
+   Compiling delegate v0.13.5
+   Compiling cargo-platform v0.3.3
+   Compiling tauri-runtime-cef v3.0.0-alpha.6
+   Compiling rusqlite v0.41.1
+   Compiling cargo_metadata v0.23.1
+   Compiling russh-sftp v3.0.1
+   Compiling ipp v8.0.0
+   Compiling russh v0.65.0
+   Compiling winit-appkit v0.31.0-beta.3
+   Compiling moqui-xmpp v0.1.0 (<mr-moqui>/crates/moqui-xmpp)
+   Compiling moqui-llm v0.1.0 (<mr-moqui>/crates/moqui-llm)
+   Compiling moqui-mail v0.1.0 (<mr-moqui>/crates/moqui-mail)
+   Compiling huskarl v0.11.10
+   Compiling moqui-sip v0.1.0 (<mr-moqui>/crates/moqui-sip)
+   Compiling moqui-collab v0.1.0 (<mr-moqui>/crates/moqui-collab)
+   Compiling moqui-tui v0.1.0 (<mr-moqui>/crates/moqui-tui)
+   Compiling turn-client-proto v0.7.3
+   Compiling moqui-channels v0.1.0 (<mr-moqui>/crates/moqui-channels)
+   Compiling moqui-dav v0.1.0 (<mr-moqui>/crates/moqui-dav)
+   Compiling moqui-report v0.1.0 (<mr-moqui>/crates/moqui-report)
+   Compiling moqui-tools v0.1.0 (<mr-moqui>/crates/moqui-tools)
+   Compiling objc2-osa-kit v0.3.2
+   Compiling libloading v0.9.0
+   Compiling rfd v0.16.1
+   Compiling cef v154.5.0+154.0.34
+   Compiling osakit v0.3.1
+   Compiling moqui-host v0.1.0 (<mr-moqui>/crates/moqui-host)
+   Compiling notify-rust v4.19.0
+   Compiling moqui-client v0.1.0 (<mr-moqui>/crates/moqui-client)
+   Compiling dirs v6.0.0
+   Compiling moqui-desktop v0.1.0 (<mr-moqui>/crates/moqui-desktop)
+   Compiling objc2-application-services v0.3.2
+   Compiling dioxus-debug-cell v0.1.1
+   Compiling minisign-verify v0.3.0
+   Compiling moqui-client-tauri v0.1.0 (<mr-moqui>/crates/moqui-client-tauri)
+   Compiling keyring v3.6.3
+   Compiling moqui-app v0.1.0 (<mr-moqui>/target/moqui-app)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2m 33s
+     Running unittests src/lib.rs (target/debug/deps/moqui_desktop-ca73f36e56278bf4)
+
+running 90 tests
+test backup::tests::a_dump_is_written_beside_its_name_as_a_partial ... ok
+test backup::tests::a_folder_in_or_around_the_database_is_refused ... ok
+test backup::tests::another_databases_dump_is_not_restored_from ... ok
+test backup::tests::an_app_backup_is_named_outside_the_frameworks_ladder ... ok
+test backup::tests::save_db_and_load_save_take_the_cluster_and_the_dump ... ok
+test backup::tests::the_default_folder_is_in_documents_except_in_a_development_run ... ok
+test backup::tests::the_folder_is_the_chosen_then_the_default_then_the_runtimes ... ok
+test backup::tests::the_last_backup_line_is_in_local_time ... ok
+test backup::tests::the_node_gets_the_schedule_and_the_folder_unless_it_is_the_frameworks ... ok
+test backup::tests::the_settings_are_kept_in_the_config_directory ... ok
+test backup::tests::the_settings_default_to_the_nightly_backup_in_the_default_folder ... ok
+test backup::tests::the_settings_file_reads_back_what_it_keeps ... ok
+test backup::tests::the_stamp_is_read_from_ladder_and_app_backups ... ok
+test backup::tests::the_last_backup_is_the_newest_in_the_folder ... ok
+test bridge::tests::a_comms_root_is_an_app_path_only ... ok
+test bridge::tests::clip_drops_control_characters_and_cuts_at_a_character ... ok
+test bridge::tests::a_notification_link_is_on_the_node_or_none ... ok
+test bridge::tests::downloads_come_from_the_node_or_the_page ... ok
+test bridge::tests::the_camera_and_microphone_are_only_for_the_app_s_own_pages ... ok
+test bridge::tests::only_web_and_call_and_mail_links_off_the_node_open_outside ... ok
+test bridge::tests::the_capability_pattern_is_the_nodes_origin_alone ... ok
+test bridge::tests::the_main_window_is_told_whether_the_user_sees_it ... ok
+test bridge::tests::the_permissions_name_the_commands_of_the_app_manifest ... ok
+test bridge::tests::the_total_counts_whole_numbers_above_zero ... ok
+test bridge::tests::the_tray_shows_the_total_and_presence ... ok
+test bridge::tests::the_capability_resolves_against_the_built_acl_to_the_bridge_commands_only ... ok
+test client::conf::tests::the_repositorys_default_conf_asks ... ok
+test client::conf::tests::no_element_or_no_framework_gives_the_defaults ... ok
+test client::keystore::tests::the_variable_chooses_and_a_development_run_keeps_its_keys_in_a_file ... ok
+test client::conf::tests::the_runtime_conf_wins_over_a_components_and_the_default ... ok
+test client::windows::tests::a_comms_screen_is_kept_for_the_shell_also_signed_out_and_the_rest_opens_in_an_app_window ... ok
+test client::windows::tests::an_app_window_has_the_outbox_but_none_of_the_shells_commands ... ok
+test client::windows::tests::an_app_window_may_have_the_shell_show_a_comms_screen_of_its_own_current_account_only ... ok
+test client::windows::tests::each_window_stays_on_its_origin ... ok
+test client::windows::tests::only_app_windows_open_a_screen_in_the_shell_and_leave_it_the_crypto_device ... ok
+test client::windows::tests::the_comms_screens_the_shell_bundles_are_shown_there_and_the_rest_in_an_app_window ... ok
+test download::tests::a_download_is_renamed_when_whole_and_removed_when_not ... ok
+test download::tests::a_window_s_attachment_or_large_file_is_saved_by_the_host ... ok
+test node::cookies::tests::a_set_cookie_sets_and_an_expired_one_removes ... ok
+test node::cookies::tests::the_cookies_are_kept_across_a_restart_in_a_file_only_the_user_reads ... ok
+test node::scheme::tests::a_page_gets_no_cookie_and_a_redirect_to_the_node_s_address_stays_on_the_scheme ... ok
+test node::scheme::tests::only_a_get_navigation_may_come_from_another_site ... ok
+test node::scheme::tests::only_what_the_host_may_say_is_kept_from_a_page_s_headers ... ok
+test client::tests::the_repository_shell_has_its_page_scripts_and_libraries ... ok
+test node::sidecar::tests::a_node_that_reads_stdin_stops_when_it_closes ... ok
+test node::sidecar::tests::a_node_that_ignores_stdin_gets_sigterm_then_a_kill ... ok
+test node::sidecar::tests::a_sidecar_that_ends_by_itself_fails_with_its_last_lines ... ok
+test node::sidecar::tests::only_a_ready_200_is_ready ... ok
+test node::sidecar::tests::a_sidecar_starts_at_its_listening_line_once_ready_and_stops_with_its_stdin ... ok
+test node::sidecar::tests::the_binary_is_the_variable_then_the_builds_or_beside_the_app ... ok
+test node::sidecar::tests::the_listening_line_gives_the_address ... ok
+test node::sidecar::tests::the_message_has_the_status_and_the_warnings_and_errors_or_the_last_lines ... ok
+test node::sidecar::tests::the_node_gets_the_backup_properties_as_defines ... ok
+test node::sidecar::tests::the_node_gets_the_listen_properties_and_stops_on_stdin_close ... ok
+test node::tests::both_modes_listen_on_loopback_only ... ok
+test node::tests::the_mode_file_round_trips ... ok
+test node::tests::the_mode_is_the_variable_then_the_file_then_in_process ... ok
+test node::tests::the_port_file_round_trips_and_a_bad_one_is_none ... ok
+test node::tests::the_saved_port_is_kept_while_free_and_replaced_when_taken ... ok
+test os::entries::tests::an_appimage_is_the_program_else_the_executable ... ok
+test os::entries::tests::exec_arguments_are_quoted_and_escaped_as_the_spec_says ... ok
+test os::entries::tests::the_entries_exec_the_program ... ok
+test os::entries::tests::the_launch_agent_runs_the_program_at_login ... ok
+test os::entries::tests::xdg_directories_fall_back_to_home ... ok
+test os::first_run::tests::a_paired_node_or_one_that_takes_links_needs_no_pairing ... ok
+test os::first_run::tests::a_qapps_page_on_the_node_is_signed_in_and_the_login_or_wizard_is_not ... ok
+test os::first_run::tests::the_wizard_is_on_the_node ... ok
+test os::instance::tests::a_later_launch_hands_its_links_to_the_first_and_a_stale_socket_is_taken ... ok
+test os::instance::tests::a_launch_message_carries_its_links ... ok
+test os::links::tests::a_call_link_opens_the_dialer_with_the_number ... ok
+test os::links::tests::a_launch_keeps_the_apps_own_sso_link ... ok
+test os::links::tests::a_mail_link_opens_compose_with_its_recipients_subject_and_body ... ok
+test os::links::tests::a_mail_link_takes_to_headers_and_may_have_no_address ... ok
+test os::links::tests::a_named_address_keeps_its_name ... ok
+test os::links::tests::an_empty_comms_root_is_the_default_and_other_schemes_are_not_routed ... ok
+test os::links::tests::links_among_the_arguments_are_those_of_the_schemes ... ok
+test os::tests::the_identifier_name_and_schemes_are_those_of_tauri_conf ... ok
+test runtime_dir::tests::a_bundled_runtime_links_the_read_only_parts_and_keeps_the_rest ... ok
+test runtime_dir::tests::a_directory_in_the_way_of_a_link_is_an_error_naming_it ... ok
+test runtime_dir::tests::moqui_runtime_wins_then_the_repository_runtime_in_a_dev_run_then_one_found ... ok
+test splash::tests::only_the_app_s_own_pages_are_the_splash ... ok
+test splash::tests::the_apps_pages_and_the_node_stay_in_the_window ... ok
+test splash::tests::the_splash_carries_the_message ... ok
+test splash::tests::the_splash_is_on_the_bundles_pages_or_the_dev_server ... ok
+test updates::tests::feed_needs_a_pubkey_and_https_endpoints ... ok
+test updates::tests::item_follows_the_phase ... ok
+test updates::tests::notification_names_the_version_and_the_item ... ok
+test wake::tests::a_tick_in_step_or_a_clock_set_back_is_no_sleep ... ok
+test wake::tests::a_wall_clock_far_ahead_of_the_monotonic_one_is_a_sleep ... ok
+test node::sidecar::tests::readiness_waits_for_health_and_gives_up_on_cancel_or_timeout ... ok
+
+test result: ok. 90 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.13s
+
+     Running unittests src/main.rs (target/debug/deps/moqui_desktop-71bf06b8ee6ba3e2)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests moqui_desktop
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,11 @@
+Observed targeted fixture check, 2026-11-08 21:57 UTC
+Runtime: <tmp>/boss-ui-review-m6x4q4px
+Command: MOQUI_RUNTIME=<tmp>/boss-ui-review-m6x4q4px MOQUI_FRAMEWORK=<tmp>/boss-ui-review-m6x4q4px/base-component/framework MOQUI_CONF=conf/MoquiDevConf.xml mail_capture_sends=true target/release/moqui test mr-boss --acceptance --spec CommonsClientFixtures --log-level error
+Exit code: 0; tool session 17235.
+least-privilege review actors and disposable shared work exist: PASSED (0.46s)
+local attachments and two independently addressed demo approvals are ready: PASSED (0.14s)
+shared calendar roles, a DST recurrence and existing resource fixtures are available: PASSED (0.03s)
+3 features: 3 passed, 0 failed, 0 ignored, 0 skipped; 1 spec in 21.78s including fresh data load.
+Known unrelated data-load error: Commerce theme starter mr-pass/starter unavailable in intentionally BOSS/Mantle-only runtime; data loader continued.
+Fixture corrections preceding pass: direct timestamp fields use Date objects; other-org refusal checks the Commons read-only Chatter data transition with normal authorization.
+After this passing run, approval records gained appName=Commons and actorUserId=ORG_ZIZI_BD; coordinator serve startup reruns the fixture and verifies final form.

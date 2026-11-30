@@ -1,0 +1,262 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Calendar":
+      - text: Calendar
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Event
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "2"
+    - button "Chat":
+    - button "Notifications":
+      - status: "3"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Bob Developer":
+      - generic "Bob Developer":
+        - generic: BD
+        - generic "online"
+- main:
+  - link "Calendar":
+    - /url: /qapps/Commons/Calendar
+    - generic: arrow_back
+    - text: Calendar
+  - heading "UIReview team scheduling" [level=5]
+  - generic: Event 100033 · Time zone US/Eastern
+  - generic: Review shared calendar
+  - generic: Planned
+  - generic: Going?
+  - button "Yes":
+    - generic: check
+    - text: "Yes"
+  - button "Maybe":
+    - generic: help
+    - text: Maybe
+  - button "No":
+    - generic: close
+    - text: "No"
+  - button "With a note":
+    - generic: With a note
+  - button "Send again":
+    - generic: Send again
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - button "Cancel event":
+    - generic: Cancel event
+  - generic: When
+  - generic: Thu, Nov 12, 2026 · 11:00 AM – 12:00 PM
+  - generic: Organizer
+  - generic: Joe Developer
+  - generic: Guests
+  - generic: 1 · 0 yes
+  - generic: Your answer
+  - generic: You might go
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Attendees (1)":
+      - generic: Attendees (1)
+    - tab "Reminders":
+      - generic: Reminders
+    - tab "Files":
+      - generic: Files
+  - separator
+  - generic: When
+  - button "Collapse When" [expanded]:
+  - separator
+  - generic: Title
+  - textbox "Title": UIReview team scheduling
+  - checkbox "All day":
+    - generic: All day
+  - button "Choose date for Starts":
+  - generic: Starts
+  - textbox "Starts": 2026-11-12
+  - generic: At
+  - textbox "At": 11:00
+  - button "Choose time for At":
+  - button "Choose date for Ends":
+  - generic: Ends
+  - textbox "Ends": 2026-11-12
+  - generic: At
+  - textbox "At": 12:00
+  - button "Choose time for At":
+  - checkbox "Send an update to the attendees" [checked]:
+    - generic: Send an update to the attendees
+  - button "Save":
+    - generic: Save
+  - paragraph: Times are in your time zone, US/Eastern; all-day events end on their last day.
+  - generic: Repeat
+  - button "Collapse Repeat" [expanded]:
+  - separator
+  - paragraph: Does not repeat
+  - generic: Repeats
+  - generic: Does not repeat
+  - combobox "Repeats"
+  - generic: arrow_drop_down
+  - generic: Every
+  - spinbutton "Every": "1"
+  - generic: On (weekly)
+  - checkbox "Mon":
+    - generic: Mon
+  - checkbox "Tue":
+    - generic: Tue
+  - checkbox "Wed":
+    - generic: Wed
+  - checkbox "Thu":
+    - generic: Thu
+  - checkbox "Fri":
+    - generic: Fri
+  - checkbox "Sat":
+    - generic: Sat
+  - checkbox "Sun":
+    - generic: Sun
+  - generic: Monthly on
+  - radiogroup:
+    - radio "The same day" [checked]:
+      - generic: The same day
+    - radio "The same weekday":
+      - generic: The same weekday
+    - radio "The last weekday":
+      - generic: The last weekday
+  - generic: Ends
+  - radiogroup:
+    - radio "Never" [checked]:
+      - generic: Never
+    - radio "On a day":
+      - generic: On a day
+    - radio "After a number of times":
+      - generic: After a number of times
+  - button "Choose date for Last day":
+  - generic: Last day
+  - textbox "Last day": ____-__-__
+  - generic: Times
+  - spinbutton "Times"
+  - button "Save repeat":
+    - generic: Save repeat
+  - paragraph: A changed repeat applies to the whole series.
+  - generic: Where
+  - button "Collapse Where" [expanded]:
+  - separator
+  - generic: Location
+  - textbox "Location"
+  - generic: Video call link
+  - textbox "Video call link"
+  - button "Save":
+    - generic: Save
+  - generic: Book a room
+  - combobox "Book a room"
+  - generic: arrow_drop_down
+  - button "Book":
+    - generic: meeting_room
+    - text: Book
+  - generic: Book equipment
+  - combobox "Book equipment"
+  - generic: arrow_drop_down
+  - button "Book":
+    - generic: devices
+    - text: Book
+  - paragraph: A room or equipment with an approver waits for the approval; the others are booked at once.
+  - generic: Details
+  - button "Collapse Details" [expanded]:
+  - separator
+  - generic: Description
+  - textbox "Description"
+  - generic: Calendar
+  - generic: Review shared calendar
+  - combobox "Calendar"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Who sees it
+  - combobox "Who sees it"
+  - generic: arrow_drop_down
+  - button "Save":
+    - generic: Save
+  - generic: Linked records
+  - paragraph: Not on any record yet
+  - generic: Link to a record (an id or a name)
+  - combobox "Link to a record (an id or a name)"
+  - generic: arrow_drop_down
+  - button "Link":
+    - generic: Link
+  - generic: Chatter
+  - generic: Event 100033
+  - button "Discuss in the record chat room":
+    - generic: Discuss
+  - button "Collapse Chatter" [expanded]:
+  - separator
+  - tablist:
+    - tab "Send message":
+      - generic: send
+      - generic: Send message
+    - tab "Log note" [selected]:
+      - generic: edit_note
+      - generic: Log note
+    - tab "Schedule activity":
+      - generic: event_available
+      - generic: Schedule activity
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Link":
+  - button "Bulleted list":
+  - button "Code":
+  - textbox:
+    - paragraph: "Log an internal note… @ to mention, # for a record"
+  - button "Log":
+    - generic: Log
+  - generic: Only people who can see this record
+  - generic: group
+  - generic: No followers
+  - button "Follow":
+    - generic: Follow
+  - button "Followers":
+  - generic: attach_file
+  - generic: Files 0
+  - button "Add":
+    - generic: Add
+  - separator
+  - button "All":
+    - generic: All
+  - button "Messages":
+    - generic: Messages
+  - button "Notes":
+    - generic: Notes
+  - button "Activities":
+    - generic: Activities
+  - button "Changes":
+    - generic: Changes
+  - button "Files":
+    - generic: Files
+  - generic: Search the timeline
+  - textbox "Search the timeline"
+  - generic: search
+  - list:
+    - generic: Today 18:49
+    - generic: history
+    - heading "Joe Developer Joe Developer · Change" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Change
+    - generic: Status
+    - generic: Set to In Planning
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

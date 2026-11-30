@@ -1,0 +1,40 @@
+focus link AppListAppCommons "Commons"
+overlay none
+path /apps/Commons/Contacts/List
+focus link ContactsNew "New contact"
+overlay none
+path /apps/Commons/Contacts/List
+focus list ContactRows "ContactRows"
+overlay none
+message Found "Mary Doe"
+ ▌ [ ] Mary Doe · <demo email> ·  │   No rows match                                                                │
+ Found "Mary Doe"
+path /apps/Commons/Contacts/List?partyId=BOSS_DEMO_PC_MARY
+focus list ContactRows "ContactRows"
+overlay none
+ Show  . : [All contacts           ▾]     Mary Doe
+   [ ] Dana Morales · Advisor · Contoso L │ Full name  : Mary Doe                                                          │
+   [ ] Lee Chen · Plant manager · Fabrika │   12 Elm Street, Springfield, IL 62701, United… [ Change the address… ] Remove │
+path /apps/Commons/CalendarTui
+focus link widgets/container/link[0] "Earlier"
+overlay none
+   Mon, Nov 16 10:00 – 10:30 Team sync                     Maple meeting room Repeats
+   Tue, Nov 24 15:00 – 15:30 Team sync                     Maple meeting room Repeats
+path /apps/Commons/Settings/Calendars
+focus dialog NewCalendarDialog "New calendar"
+overlay none
+ │   John Doe Default           Only you                Export as .ics                                                     │
+ │   Family                     Only you                Export as .ics                                                     │
+ │   Joe Developer              See all details         Export as .ics                                                     │
+ │   Team                       John Doe, Joe Developer Export as .ics                                                     │
+ │ [ Edit Family… ]  [ Share Family… ]  Delete                                                                             │
+path /apps/Commons/Settings/Calendars
+focus list Calendars "Calendars"
+overlay none
+message Found "Family"
+ │   John Doe Default           Only you                Export as .ics                                                     │
+ │ ▌ Family                     Only you                Export as .ics                                                     │
+ │   Joe Developer              See all details         Export as .ics                                                     │
+ │   Team                       John Doe, Joe Developer Export as .ics                                                     │
+ │ [ Edit Family… ]  [ Share Family… ]  Delete                                                                             │
+ #8 dialog    ShareCalendarDialog~2        Share Family

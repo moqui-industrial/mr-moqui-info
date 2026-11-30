@@ -1,0 +1,125 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Requests":
+      - text: Requests
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Request
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+      - status: "4"
+    - button "Notifications":
+      - status: "8"
+    - separator
+    - button "Mail":
+      - status: "5"
+    - button "Messages":
+      - status: "3"
+    - button "Missed calls":
+    - button "John Doe":
+      - generic "John Doe":
+        - generic: JD
+        - generic "online"
+    - button "Assist":
+- main:
+  - link "Requests":
+    - /url: /qapps/Commons/Requests/List
+    - generic: arrow_back
+    - text: Requests
+  - heading "UI review contact-linked request" [level=5]
+  - generic: Request 100011 · Support · raised by John Doe · Nov 8, 2026 4:13 PM
+  - generic: check
+  - generic: Draft
+  - generic: chevron_right
+  - generic: Submitted
+  - generic: chevron_right
+  - generic: Reviewed
+  - generic: chevron_right
+  - generic: In Progress
+  - generic: chevron_right
+  - generic: Completed
+  - button "Cancel":
+    - generic: Cancel
+  - generic: Priority
+  - generic: Normal (5)
+  - generic: Customer
+  - generic "UI Review Contact":
+    - generic: UC
+  - text: UI Review Contact
+  - generic: Assigned
+  - generic: —
+  - generic: Updated
+  - generic: Nov 8, 2026 4:13 PM
+  - button "Comment":
+    - generic: Comment
+  - link "Attach":
+    - /url: /qapps/Commons/Requests/RequestDetail?requestId=100011&tab=files
+    - button "Attach":
+      - generic: attach_file
+      - text: Attach
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Tasks":
+      - generic: Tasks
+    - tab "Files":
+      - generic: Files
+  - separator
+  - generic: Request
+  - button "Collapse Request" [expanded]:
+  - separator
+  - paragraph: Disposable request created from the private review contact.
+  - generic: Type
+  - textbox "Type": Support
+  - generic: Status
+  - textbox "Status": Submitted
+  - generic: Priority
+  - textbox "Priority": Normal (5)
+  - generic: Customer
+  - textbox "Customer": UI Review Contact
+  - generic: Raised
+  - textbox "Raised": Nov 8, 2026 4:13 PM
+  - generic: People
+  - button "Collapse People" [expanded]:
+  - separator
+  - link "UI Review Contact":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=100051
+  - generic: Customer
+  - link "John Doe (you)":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=EX_JOHN_DOE
+  - generic: Reporter
+  - generic: Linked records
+  - button "Collapse Linked records" [expanded]:
+  - separator
+  - button:
+    - generic: link_off
+  - generic: Link to a record (an id or a name)
+  - combobox "Link to a record (an id or a name)"
+  - generic: arrow_drop_down
+  - button "Link":
+    - generic: Link
+  - generic: Chatter
+  - button "Collapse Chatter" [expanded]:
+  - separator
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- alert:
+  - generic: "Request created: UI review contact-linked request"
+  - button "Open":
+    - generic: Open
+  - button "X":
+    - generic: X
+- progressbar

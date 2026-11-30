@@ -1,0 +1,22 @@
+[
+  {
+    "stage": "cargo-lint",
+    "exit_code": 0
+  },
+  {
+    "stage": "cargo-lint-min",
+    "exit_code": 0
+  },
+  {
+    "stage": "test-framework-final",
+    "exit_code": 1
+  },
+  {
+    "stage": "test-apps-final",
+    "exit_code": 0
+  },
+  {
+    "stage": "screen-lint",
+    "exit_code": 0
+  }
+]

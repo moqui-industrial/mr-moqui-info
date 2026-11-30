@@ -1,0 +1,38 @@
+{
+  "editor": {
+    "path": "/qapps/dev/Workspace?rootId=urB-author-xHyi7F&path=script%2FReviewType.js",
+    "visible": [
+      "const name = \"Review\"\nreturn ec.entity.fnd(\"moqui.example.Example\").one()"
+    ]
+  },
+  "live": {
+    "before": [
+      {
+        "line": 2,
+        "column": 18,
+        "severity": "warning",
+        "message": "Property 'fnd' does not exist on type 'MoquiEntityFacade'. Did you mean 'find'?",
+        "rule": "ts2551"
+      }
+    ],
+    "after": [],
+    "files": [
+      "moqui-host.d.ts",
+      "moqui-globals.d.ts",
+      "entities.d.ts",
+      "services.d.ts",
+      "tools.d.ts"
+    ],
+    "hash": "2607ea09b8ff709acd716fd99f02d8ac68411e749d85d4719176b09013e3a9fa",
+    "entry": [
+      [
+        "/devstatic/DevAideTypes.js",
+        2977
+      ],
+      [
+        "/apps/dev/Workspace/typeDeclarations",
+        122286
+      ]
+    ]
+  }
+}

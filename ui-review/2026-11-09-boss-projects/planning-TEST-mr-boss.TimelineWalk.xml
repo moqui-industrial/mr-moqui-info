@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.TimelineWalk" tests="8" failures="0" errors="0" skipped="0" time="1.763">
+  <properties><property name="file" value="mr-boss/acceptance/Projects/TimelineWalk.spec.js"/></properties>
+  <testcase name="IRON&apos;s Plan tab renders its Timeline (the default) and its Calendar, each its component; the terminal lists the timeline" classname="mr-boss.TimelineWalk" time="0.321"></testcase>
+  <testcase name="joe sees IRON&apos;s sprints and items on the timeline with their dependencies, a parent&apos;s span, and the broken one" classname="mr-boss.TimelineWalk" time="0.150"></testcase>
+  <testcase name="joe makes a dependency on the timeline; a loop is refused; bob, not on the project, sees no timeline and makes none" classname="mr-boss.TimelineWalk" time="0.191"></testcase>
+  <testcase name="joe moves Design a day later with Auto-schedule on: Build moves on by business days past the weekend and the lag, keeping its length" classname="mr-boss.TimelineWalk" time="0.126"></testcase>
+  <testcase name="the project&apos;s calendar has its items by due day and the meetings linked to it; a drag moves a due date" classname="mr-boss.TimelineWalk" time="0.223"></testcase>
+  <testcase name="joe removes the dependency on its DependencyForm" classname="mr-boss.TimelineWalk" time="0.078"></testcase>
+  <testcase name="john imports a Jira CSV into the project: the file and the project, the mapping from the Jira preset, the options and the preview" classname="mr-boss.TimelineWalk" time="0.477"></testcase>
+  <testcase name="the import makes the items with their parent, sprints and release; the row without a title fails alone, named; the timeline draws them" classname="mr-boss.TimelineWalk" time="0.148"></testcase>
+</testsuite>

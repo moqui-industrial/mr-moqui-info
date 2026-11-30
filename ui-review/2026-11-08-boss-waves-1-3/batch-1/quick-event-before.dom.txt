@@ -1,0 +1,301 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Tasks
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+      - status: "4"
+    - button "Notifications":
+      - status: "8"
+    - separator
+    - button "Mail":
+      - status: "5"
+    - button "Messages":
+      - status: "3"
+    - button "Missed calls":
+    - button "John Doe":
+      - generic "John Doe":
+        - generic: JD
+        - generic "online"
+    - button "Assist":
+- main:
+  - heading "Tasks" [level=5]
+  - button "New task":
+    - generic: New task
+  - link "All open · 38":
+    - /url: /qapps/Commons/Tasks/List?list=all
+    - button "All open · 38":
+      - generic: checklist
+      - text: All open · 38
+  - link "Today · 3":
+    - /url: /qapps/Commons/Tasks/List?list=today
+    - button "Today · 3":
+      - generic: today
+      - text: Today · 3
+  - link "Next 7 days · 12":
+    - /url: /qapps/Commons/Tasks/List?list=week
+    - button "Next 7 days · 12":
+      - generic: date_range
+      - text: Next 7 days · 12
+  - link "Overdue · 7":
+    - /url: /qapps/Commons/Tasks/List?list=overdue
+    - button "Overdue · 7":
+      - generic: assignment_late
+      - text: Overdue · 7
+  - link "Assigned to me · 12":
+    - /url: /qapps/Commons/Tasks/List?list=assigned
+    - button "Assigned to me · 12":
+      - generic: person
+      - text: Assigned to me · 12
+  - link "Created by me · 36":
+    - /url: /qapps/Commons/Tasks/List?list=created
+    - button "Created by me · 36":
+      - generic: edit_note
+      - text: Created by me · 36
+  - link "Watching · 1":
+    - /url: /qapps/Commons/Tasks/List?list=watching
+    - button "Watching · 1":
+      - generic: visibility
+      - text: Watching · 1
+  - link "Done · 8":
+    - /url: /qapps/Commons/Tasks/List?list=done
+    - button "Done · 8":
+      - generic: task_alt
+      - text: Done · 8
+  - generic: Search
+  - textbox "Search"
+  - generic: Status
+  - combobox "Status"
+  - generic: arrow_drop_down
+  - generic: Purpose
+  - combobox "Purpose"
+  - generic: arrow_drop_down
+  - generic: event
+  - generic: Due
+  - textbox "Due": ____-__-__
+  - button "Choose a period for Due":
+  - button "Use a date range for Due":
+  - button "Clear Due filter":
+  - generic: Project
+  - combobox "Project"
+  - generic: arrow_drop_down
+  - generic: Linked record id
+  - textbox "Linked record id"
+  - button "Find":
+    - generic: search
+    - text: Find
+  - generic: Today · 3
+  - button "Collapse Today · 3" [expanded]:
+  - separator
+  - generic: Add a task
+  - textbox "Add a task"
+  - button "Choose date for Due":
+  - generic: Due
+  - textbox "Due": 2026-11-08
+  - button "Add":
+    - generic: add
+    - text: Add
+  - button "List" [pressed]:
+  - button "Board":
+  - button "Calendar":
+  - generic: 1-3 / 3
+  - checkbox:
+  - button:
+  - text: Task
+  - link "Sort Task ascending":
+    - /url: /qapps/Commons/Tasks/List?list=today&orderByField=workEffortName
+    - generic: arrow_drop_up
+  - link "Sort Task descending":
+    - /url: /qapps/Commons/Tasks/List?list=today&orderByField=-workEffortName
+    - generic: arrow_drop_down
+  - text: Status
+  - link "Sort Status ascending":
+    - /url: /qapps/Commons/Tasks/List?list=today&orderByField=statusId
+    - generic: arrow_drop_up
+  - link "Sort Status descending":
+    - /url: /qapps/Commons/Tasks/List?list=today&orderByField=-statusId
+    - generic: arrow_drop_down
+  - text: Priority
+  - link "Sort Priority ascending":
+    - /url: /qapps/Commons/Tasks/List?list=today&orderByField=priority
+    - generic: arrow_drop_up
+  - link "Sort Priority descending":
+    - /url: /qapps/Commons/Tasks/List?list=today&orderByField=-priority
+    - generic: arrow_drop_down
+  - text: Due
+  - link "Sort Due ascending":
+    - /url: /qapps/Commons/Tasks/List?list=today&orderByField=estimatedCompletionDate
+    - generic: arrow_drop_up
+  - link "Sort Due descending":
+    - /url: /qapps/Commons/Tasks/List?list=today&orderByField=-estimatedCompletionDate
+    - generic: arrow_drop_down
+  - generic: Assignees
+  - generic: Project
+  - generic: Est / rem (h)
+  - checkbox:
+  - button:
+    - generic: radio_button_unchecked
+  - link "UI review root quick task":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=100011
+  - generic: In Planning
+  - generic "Click to edit": "5"
+  - generic "Click to edit": Today
+  - generic: John Doe
+  - checkbox:
+  - button:
+    - generic: radio_button_unchecked
+  - link "Call Bob Acme about who may see the shared calendar":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TODAY_CALL
+  - link "Request · Set up the shared team calendar":
+    - /url: /qapps/Commons/Requests/RequestDetail?requestId=BOSS_DEMO_REQUEST
+  - generic: Approved
+  - generic "Click to edit": "4"
+  - generic "Click to edit": Today 11:00 AM
+  - generic: John Doe
+  - checkbox:
+  - button:
+    - generic: radio_button_unchecked
+  - link "Compare the calendar options for the team":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TODAY_DUE
+  - generic: Approved
+  - generic "Click to edit": "5"
+  - generic "Click to edit": Today 5:00 PM
+  - generic: John Doe, Joe Developer
+  - generic: 2 / 2
+  - generic: 1-3 / 3
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- list:
+  - button "Task":
+    - generic: task_alt
+    - generic: Task
+  - button "Event":
+    - generic: event
+    - generic: Event
+  - button "Note":
+    - generic: sticky_note_2
+    - generic: Note
+  - button "Contact":
+    - generic: person
+    - generic: Contact
+  - button "Request":
+    - generic: support
+    - generic: Request
+  - button "Email":
+    - generic: mail
+    - generic: Email
+  - button "Chat message":
+    - generic: chat
+    - generic: Chat message
+  - button "Case":
+    - generic: support_agent
+    - generic: Case
+  - button "Return":
+    - generic: assignment_return
+    - generic: Return
+  - button "Product":
+    - generic: inventory_2
+    - generic: Product
+  - button "Category":
+    - generic: category
+    - generic: Category
+  - button "Feature":
+    - generic: style
+    - generic: Feature
+  - button "Purchase request":
+    - generic: add_task
+    - generic: Purchase request
+  - button "Purchase order":
+    - generic: receipt_long
+    - generic: Purchase order
+  - button "RFQ":
+    - generic: request_quote
+    - generic: RFQ
+  - button "Receipt":
+    - generic: inbox
+    - generic: Receipt
+  - button "Transfer":
+    - generic: swap_horiz
+    - generic: Transfer
+  - button "Stock request":
+    - generic: playlist_add
+    - generic: Stock request
+  - button "Count":
+    - generic: fact_check
+    - generic: Count
+  - button "Work order":
+    - generic: precision_manufacturing
+    - generic: Work order
+  - button "Downtime report":
+    - generic: report
+    - generic: Downtime report
+  - button "Invoice":
+    - generic: add
+    - generic: Invoice
+  - button "Bill":
+    - generic: add
+    - generic: Bill
+  - button "Payment":
+    - generic: add
+    - generic: Payment
+  - button "Journal entry":
+    - generic: add
+    - generic: Journal entry
+  - button "Work item":
+    - generic: add_task
+    - generic: Work item
+  - button "Log time":
+    - generic: more_time
+    - generic: Log time
+  - button "Project":
+    - generic: create_new_folder
+    - generic: Project
+  - button "Invite users":
+    - generic: person_add
+    - generic: Invite users
+  - button "Gallery note":
+    - generic: note_add
+    - generic: Gallery note
+  - button "Gallery task":
+    - generic: add_task
+    - generic: Gallery task
+- dialog:
+  - generic: Event
+  - button "Close dialog":
+  - separator
+  - generic: Event
+  - textbox "Event" [active]
+  - button "Choose date for Starts":
+  - generic: Starts
+  - textbox "Starts": 2026-11-08 10:30
+  - button "Choose time for Starts":
+  - button "Choose date for Ends":
+  - generic: Ends
+  - textbox "Ends": 2026-11-08 11:30
+  - button "Choose time for Ends":
+  - generic: All day
+  - checkbox "All day":
+    - generic: All day
+  - generic: Calendar
+  - generic: John Doe
+  - combobox "Calendar"
+  - generic: arrow_drop_down
+  - generic: Attendees
+  - combobox "Attendees"
+  - generic: arrow_drop_down
+  - button "Create":
+    - generic: Create
+  - link "More options":
+    - /url: /qapps/Commons/Calendar

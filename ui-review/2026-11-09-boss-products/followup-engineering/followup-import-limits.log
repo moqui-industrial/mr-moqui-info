@@ -1,0 +1,8 @@
+2026-11-10 04:49:34.190  INFO   [main] host::test_client  {"filename":"too-large.csv","namedRefusal":"Import files may contain at most 2 MiB"}
+2026-11-10 04:49:34.664  INFO   [main] host::test_client  {"filename":"too-many.csv","namedRefusal":"Import at most 5000 data rows"}
+2026-11-10 04:49:35.103  INFO   [main] host::test_client  {"filename":"invalid-utf8.csv","namedRefusal":"not valid UTF-8"}
+2026-11-10 04:49:35.869  INFO   [main] host::test_client  {"validUtf8Staged":true,"operationKey":"import-6f6afbb2c00cd5e4f5e712418af93f2e"}
+EngineeringFollowup > import file size row and UTF8 limits refuse named inputs then valid UTF8 stages  PASSED (3.32s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 3.49s
+Output: /tmp/products-review-native/out/followup-import-limits

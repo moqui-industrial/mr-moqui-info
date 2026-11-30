@@ -1,0 +1,31 @@
+2026-11-10 05:07:46.021  INFO   [main] host::test_client  LABEL_PREPARED_RESPONSE {
+                                                        |   "screenPathList" : [ "apps", "Products", "Units", "Labels" ],
+                                                        |   "screenParameters" : {
+                                                        |     "appRoot" : "Products",
+                                                        |     "operationKey" : "labels-oqCwd6ONvY70i0QJ2B0kN1hF"
+                                                        |   },
+                                                        |   "screenUrl" : "/apps/Products/Units/Labels?appRoot=Products&operationKey=labels-oqCwd6ONvY70i0QJ2B0kN1hF",
+                                                        |   "currentParameters" : {
+                                                        |     "copies" : "1",
+                                                        |     "productIds" : "BOSS_PRD_OWN",
+                                                        |     "symbology" : "QR",
+                                                        |     "templateId" : "product-50x30"
+                                                        |   }
+                                                        | }
+2026-11-10 05:07:46.025  INFO   [main] host::test_client  LABEL_UNRENDERED_DOWNLOAD {"operationKey":"labels-oqCwd6ONvY70i0QJ2B0kN1hF","status":200,"text":""}
+ProductsFollowupLabelDownload > an unrendered label job names its unavailable artifact  FAILED (0.05s)  boss-products-ui-review-evidence/test/client/ProductsFollowupLabelDownload.spec.js:10
+
+Failures:
+
+FAILED ProductsFollowupLabelDownload > an unrendered label job names its unavailable artifact
+    [assertion in expect at boss-products-ui-review-evidence/test/client/ProductsFollowupLabelDownload.spec.js:10]
+    Assertion failed: assert.equal
+    
+    actual:   false
+    expected: true
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 0.07s
+Feature time by component (serial):
+  boss-products-ui-review-evidence: 0.1s (no test/budget)
+Output: ui-review/2026-11-09-boss-products/followup/label-download
+1 test failure(s)

@@ -1,0 +1,10 @@
+{
+  "shared": "100032",
+  "view": {
+    "path": "/qapps/system/Llm/Skills/SkillDetail?skillId=100032",
+    "body": "menu\nSystem\narrow_drop_down\nLLM and Agents\narrow_drop_down\n/\nSkills\narrow_drop_down\n/\nSkill\nsearch\nSearch\n⌘K\nadd\nchat\nmail\nphone_missed\nnotifications\nJD\nauto_awesome\nSkill urb-review-checklist\nAll Skills\nRetrieval Test\nLock\nexpand_less\n\nurb review checklist: Use when checking a named review fixture.\n\nNot in effect: another skill of this name counts (none, it is not published or not allowed).\n\nSource user, version 1, 0 uses, risk confirm (only a skill a person wrote lowers a risk), body 44 characters.\n\nSkill\nStatus\nDraft\narrow_drop_down\nSave\nSections\nexpand_less\n\nskill(name) sends the whole body under 6,000 characters, else the text before the first section and these contents; skill(name#section) sends one.\n\nLoad As\n\t\nTitle\n\t\nPurpose\n\t\nCharacters\nRecent Uses\nexpand_less\nUsed\n\t\nSection\n\t\nRun\n\t\nConversation\n\t\nOutcome\nBuilt on MR Moqui 0.1.0\nSite Map",
+    "text": [
+      "---\nname: urb-review-checklist\ntitle: urb review checklist\ndescription: Use when checking a named review fixture.\n---\nRead the fixture and report the stored name."
+    ]
+  }
+}

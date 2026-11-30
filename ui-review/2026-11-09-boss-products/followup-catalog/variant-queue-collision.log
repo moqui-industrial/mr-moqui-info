@@ -1,0 +1,8 @@
+2026-11-10 04:59:49.727  WARN   [main] host::test_client  REPRODUCED overlimit nativeendpoint status=200 body=""
+2026-11-10 04:59:50.408  WARN   [main] host::test_client  Queued variants-mwa80zqm-0ksnhbbp base FOLLOWUP_CAT_VAR_20261110; unrelatedblocker FOLLOWUP_CAT_VAR_20261110_BL_L; nativeprocess2 yields1created1failed2pending. Overlimit4validsets namedrefusal; policycurrently2 pendingrestore1000 afterretry.
+VariantLimitQueue > four valid choices exceed a temporary interactive limit and queue a durable operation with an unrelated id collision  PASSED (4.81s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 4.96s
+Feature time by component (serial):
+  products-followup-catalog: 4.8s (no test/budget)
+Output: /tmp/products-followup-catalog/variant-queue-collision

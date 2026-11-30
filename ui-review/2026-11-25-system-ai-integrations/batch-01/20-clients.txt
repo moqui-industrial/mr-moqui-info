@@ -1,0 +1,9 @@
+http://coordinator.localhost:18765/qapps/system/EdgeClients/Clients
+
+Edge clients
+expand_less
+
+This node takes no links, so no local nodes pair with it. An edge node runs with instance@node-role set to front_edge (conf/edge/MoquiEdgeConf.xml), a front node with front (conf/front/MoquiFrontConf.xml), and a full server that also takes local nodes' links with instance@node-role set to all-in-one (conf/all-in-one/MoquiAllInOneConf.xml). To pair this node with an edge node, use Edge Node.
+
+cloud_sync
+Edge node

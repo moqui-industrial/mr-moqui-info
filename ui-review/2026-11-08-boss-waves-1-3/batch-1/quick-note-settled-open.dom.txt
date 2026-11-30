@@ -1,0 +1,122 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Notes
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+      - status: "4"
+    - button "Notifications":
+      - status: "8"
+    - separator
+    - button "Mail":
+      - status: "5"
+    - button "Messages":
+      - status: "3"
+    - button "Missed calls":
+    - button "John Doe":
+      - generic "John Doe":
+        - generic: JD
+        - generic "online"
+    - button "Assist":
+- main:
+  - generic: Notes
+  - button "New note":
+    - generic: New note
+  - generic: Search notes
+  - textbox "Search notes"
+  - button "All · 6":
+    - generic: All · 6
+  - button "Home · 2":
+    - generic: label
+    - generic: Home · 2
+  - button "Work · 2":
+    - generic: label
+    - generic: Work · 2
+  - list:
+    - 'button "Groceries milk bread coffee beans apples 11:10 AM #Home Unpin"':
+      - generic: Groceries
+      - generic: milk bread coffee beans apples
+      - generic: 11:10 AM
+      - generic: "#Home"
+      - button "Unpin":
+    - 'button "Cabin Wi-Fi Network: lakeside guest. The router is behind the bookshelf. Oct 15 #Home Unpin"':
+      - generic: Cabin Wi-Fi
+      - generic: "Network: lakeside guest. The router is behind the bookshelf."
+      - generic: Oct 15
+      - generic: "#Home"
+      - button "Unpin":
+    - button "UI review quick note settled Disposable note with normal dialog close timing. 4:10 PM Pin":
+      - generic: UI review quick note settled
+      - generic: Disposable note with normal dialog close timing.
+      - generic: 4:10 PM
+      - button "Pin":
+    - button "UI review quick note Disposable private note for the DC 03 creation review. 4:08 PM Pin":
+      - generic: UI review quick note
+      - generic: Disposable private note for the DC 03 creation review.
+      - generic: 4:08 PM
+      - button "Pin":
+    - 'button "Call with Acme Bob Acme wants the calendar sharing before the end of the month. Send him the travel policy wiki:BOSSKB/Policies/Travel for the visit. Send the quote Book the Maple room Nov 4 #Work Pin"':
+      - generic: Call with Acme
+      - generic: Bob Acme wants the calendar sharing before the end of the month. Send him the travel policy wiki:BOSSKB/Policies/Travel for the visit. Send the quote Book the Maple room
+      - generic: Nov 4
+      - generic: "#Work"
+      - button "Pin":
+    - 'button "Ideas for the newsletter A customer story: the Acme rollout Tips: keyboard shortcuts in IronStone Who is new on the team Oct 30 #Work Pin"':
+      - generic: Ideas for the newsletter
+      - generic: "A customer story: the Acme rollout Tips: keyboard shortcuts in IronStone Who is new on the team"
+      - generic: Oct 30
+      - generic: "#Work"
+      - button "Pin":
+  - generic: UI review quick note settled
+  - generic: Saved just now
+  - button:
+  - button "History":
+    - generic: History
+  - button:
+  - generic: Add a tag
+  - textbox "Add a tag"
+  - status:
+    - generic: cloud_done
+    - generic: Up to date
+  - button "Expand \"Paragraph\"":
+    - generic: Paragraph
+    - generic: arrow_drop_down
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Strikethrough":
+  - separator
+  - button "Bulleted list":
+  - button "Numbered list":
+  - separator
+  - button "Link":
+  - button "Image":
+  - button "Table":
+    - generic: arrow_drop_down
+  - button "Code":
+  - button "Code block":
+  - button "Quote":
+  - separator
+  - button "Undo":
+  - button "Redo":
+  - textbox:
+    - paragraph: Disposable note with normal dialog-close timing.
+  - generic: Linked tasks and requests
+  - generic: None yet
+  - generic: Link a task, event or request (id or words)
+  - combobox "Link a task, event or request (id or words)"
+  - generic: arrow_drop_down
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

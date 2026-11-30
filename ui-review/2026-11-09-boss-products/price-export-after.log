@@ -1,0 +1,228 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 02:28:24.452  WARN   [main] host::test_cmd::fixture  Restoring the test database from <tmp>/products-ui-review-5shvyfpx/save/test-68aaf5ac630ac000/moqui.dump
+2026-11-10 02:28:30.814  WARN   [main] host::test_cmd::fixture  Restored in 6.4s
+ProductsFinish > product and taxonomy CSV exports contain the same owner-scoped rows as the catalog  PASSED (1.19s)
+2026-11-10 02:28:32.420  ERROR  [main] core::service::call  Service mantle.product.PriceServices.get#EffectivePriceList failed: Error: The internal pricing party must match the list scope
+                                                          |     at report (component://mr-mantle/service/mantle/product/EffectivePriceList.js:48:28)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-479-9.generated.js:3:118)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-479-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/EffectivePriceList.js').report(context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.PriceServices.get#EffectivePriceList service=mantle.product.PriceServices.get#EffectivePriceList
+2026-11-10 02:28:32.420  ERROR  [main] core::context::message  Error: The internal pricing party must match the list scope
+ProductsFinish > resolved price output and supplier exports keep direction and owner scope  PASSED (0.15s)
+ProductsFinish > dated price and supplier exports retain interval state and omit action controls  PASSED (0.16s)
+2026-11-10 02:28:32.652  ERROR  [main] core::service::call  Service mantle.product.PriceServices.get#EffectivePriceList failed: Error: Price list is not available in your direction and organization
+                                                          |     at guard (component://mr-mantle/service/mantle/product/PriceLists.js:44:24)
+                                                          |     at getList (component://mr-mantle/service/mantle/product/PriceLists.js:60:20)
+                                                          |     at report (component://mr-mantle/service/mantle/product/EffectivePriceList.js:8:34)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-479-9.generated.js:3:118)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-479-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/EffectivePriceList.js').report(context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.PriceServices.get#EffectivePriceList service=mantle.product.PriceServices.get#EffectivePriceList
+2026-11-10 02:28:32.652  ERROR  [main] core::context::message  Error: Price list is not available in your direction and organization
+2026-11-10 02:28:32.656  WARN   [main] core::context::factory  artifact authorization failed stack=
+2026-11-10 02:28:32.661  WARN   [main] core::context::factory  artifact authorization failed stack=
+2026-11-10 02:28:32.663  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#SharedContext failed: Error: Shared catalog context is not available
+                                                          |     at context (component://mr-boss/service/ironstone/products/SharedContext.js:386:48)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/SharedContext.js:422:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:3:116)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Imports.js:13:26)
+                                                          |     at access (component://mr-boss/service/ironstone/products/Imports.js:18:23)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Imports.js:23:25)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Imports.js:184:44)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-86-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-86-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/SharedContext.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#SharedContext service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 02:28:32.663  ERROR  [main] core::context::message  Error: Shared catalog context is not available
+2026-11-10 02:28:32.664  ERROR  [main] core::service::call  Service ironstone.products.ImportServices.get#ImportContext failed: Error: Error: Shared catalog context is not available
+                                                          |     at call (component://mr-boss/service/ironstone/products/Imports.js:14:55)
+                                                          |     at access (component://mr-boss/service/ironstone/products/Imports.js:18:23)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Imports.js:23:25)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Imports.js:184:44)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-86-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-86-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Imports.js').context(context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.ImportServices.get#ImportContext service=ironstone.products.ImportServices.get#ImportContext
+2026-11-10 02:28:32.664  ERROR  [main] core::context::message  Error: Error: Shared catalog context is not available
+ProductsFinish > Products alone refuses financial outputs, posting and unsupported contexts  PASSED (0.08s)
+ProductsFinish > an effective scoped price list prints without its editing controls, and its trace without edit forms  PASSED (0.28s)
+ProductsFinish > resolved list and explanation output render in "tui"  PASSED (0.14s)
+ProductsFinish > resolved list and explanation output render in "qvt"  PASSED (0.06s)
+ProductsSuppliers > one supplier has distinct offers to two buyers, including dimensional quantities and a priced pack  PASSED (0.16s)
+2026-11-10 02:28:33.470  ERROR  [main] core::service::call  Service ironstone.products.SupplierServices.find#SupplierPrices failed: Error: Supplier-price authority is required
+                                                          |     at scope (component://mr-boss/service/ironstone/products/Suppliers.js:19:28)
+                                                          |     at offers (component://mr-boss/service/ironstone/products/Suppliers.js:89:30)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Suppliers.js:241:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-71-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-71-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Suppliers.js').execute('offers',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.SupplierServices.find#SupplierPrices service=ironstone.products.SupplierServices.find#SupplierPrices
+2026-11-10 02:28:33.470  ERROR  [main] core::context::message  Error: Supplier-price authority is required
+2026-11-10 02:28:33.505  ERROR  [main] core::service::call  Service ironstone.products.SupplierServices.find#SupplierPrices failed: Error: Choose an available internal buying organization
+                                                          |     at scope (component://mr-boss/service/ironstone/products/Suppliers.js:25:28)
+                                                          |     at offers (component://mr-boss/service/ironstone/products/Suppliers.js:89:30)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Suppliers.js:241:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-71-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-71-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Suppliers.js').execute('offers',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.SupplierServices.find#SupplierPrices service=ironstone.products.SupplierServices.find#SupplierPrices
+2026-11-10 02:28:33.505  ERROR  [main] core::context::message  Error: Choose an available internal buying organization
+2026-11-10 02:28:33.542  ERROR  [main] core::service::call  Service ironstone.products.SupplierServices.get#SupplierDetail failed: Error: Supplier is not available
+                                                          |     at supplier (component://mr-boss/service/ironstone/products/Suppliers.js:50:36)
+                                                          |     at detail (component://mr-boss/service/ironstone/products/Suppliers.js:212:29)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Suppliers.js:241:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-87-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-87-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Suppliers.js').execute('detail',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.SupplierServices.get#SupplierDetail service=ironstone.products.SupplierServices.get#SupplierDetail
+2026-11-10 02:28:33.542  ERROR  [main] core::context::message  Error: Supplier is not available
+2026-11-10 02:28:33.594  ERROR  [main] core::service::call  Service ironstone.products.SupplierServices.find#SupplierPrices failed: Error: Supplier-price authority is required
+                                                          |     at scope (component://mr-boss/service/ironstone/products/Suppliers.js:19:28)
+                                                          |     at offers (component://mr-boss/service/ironstone/products/Suppliers.js:89:30)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Suppliers.js:241:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-71-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-71-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Suppliers.js').execute('offers',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.SupplierServices.find#SupplierPrices service=ironstone.products.SupplierServices.find#SupplierPrices
+2026-11-10 02:28:33.594  ERROR  [main] core::context::message  Error: Supplier-price authority is required
+2026-11-10 02:28:33.632  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#SharedContext failed: Error: Shared catalog context is not available
+                                                          |     at purchasingContext (component://mr-boss/service/ironstone/products/SharedContext.js:188:24)
+                                                          |     at context (component://mr-boss/service/ironstone/products/SharedContext.js:385:35)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/SharedContext.js:422:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:3:116)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:84:32)
+                                                          |     at access (component://mr-boss/service/ironstone/products/ProductsLib.js:90:45)
+                                                          |     at scope (component://mr-boss/service/ironstone/products/Suppliers.js:15:37)
+                                                          |     at offers (component://mr-boss/service/ironstone/products/Suppliers.js:89:30)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Suppliers.js:241:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-71-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-71-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/SharedContext.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#SharedContext service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 02:28:33.632  ERROR  [main] core::context::message  Error: Shared catalog context is not available
+2026-11-10 02:28:33.632  ERROR  [main] core::service::call  Service ironstone.products.SupplierServices.find#SupplierPrices failed: Error: Error: Shared catalog context is not available
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:85:69)
+                                                          |     at access (component://mr-boss/service/ironstone/products/ProductsLib.js:90:45)
+                                                          |     at scope (component://mr-boss/service/ironstone/products/Suppliers.js:15:37)
+                                                          |     at offers (component://mr-boss/service/ironstone/products/Suppliers.js:89:30)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Suppliers.js:241:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-71-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-71-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Suppliers.js').execute('offers',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.SupplierServices.find#SupplierPrices service=ironstone.products.SupplierServices.find#SupplierPrices
+2026-11-10 02:28:33.632  ERROR  [main] core::context::message  Error: Error: Shared catalog context is not available
+ProductsSuppliers > the supplier grant and buyer scope hold through services and shared mounts with authorization disabled  PASSED (0.22s)
+ProductsSuppliers > supplier price filters and item-code discovery never reveal a private counterpartys offers  PASSED (0.06s)
+2026-11-10 02:28:33.785  ERROR  [main] core::service::call  Service ironstone.products.SupplierServices.store#SupplierPrice failed: Error: Supplier is not available
+                                                          |     at supplier (component://mr-boss/service/ironstone/products/Suppliers.js:50:36)
+                                                          |     at write (component://mr-boss/service/ironstone/products/Suppliers.js:201:17)
+                                                          |     at store (component://mr-boss/service/ironstone/products/Suppliers.js:236:26)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Suppliers.js:241:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-95-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-95-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Suppliers.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.SupplierServices.store#SupplierPrice service=ironstone.products.SupplierServices.store#SupplierPrice
+2026-11-10 02:28:33.785  ERROR  [main] core::context::message  Error: Supplier is not available
+2026-11-10 02:28:33.796  ERROR  [main] core::service::call  Service mantle.product.PriceServices.store#ProductPrice failed: Error: Choose a valid preferredOrderEnumId
+                                                          |     at validate (component://mr-mantle/service/mantle/product/PricePolicy.js:178:28)
+                                                          |     at prepare (component://mr-mantle/service/mantle/product/PricePolicy.js:256:13)
+                                                          |     at store (component://mr-mantle/service/mantle/product/PricePolicy.js:274:29)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PricePolicy.js:402:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-30-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-30-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:84:32)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Prices.js:12:70)
+                                                          |     at store (component://mr-boss/service/ironstone/products/Prices.js:171:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                          |     at price (component://mr-boss/service/ironstone/products/Suppliers.js:11:116)
+                                                          |     at write (component://mr-boss/service/ironstone/products/Suppliers.js:208:9)
+                                                          |     at store (component://mr-boss/service/ironstone/products/Suppliers.js:236:26)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Suppliers.js:241:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-95-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-95-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PricePolicy.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.PriceServices.store#ProductPrice service=mantle.product.PriceServices.store#ProductPrice
+2026-11-10 02:28:33.796  ERROR  [main] core::context::message  Error: Choose a valid preferredOrderEnumId
+2026-11-10 02:28:33.796  ERROR  [main] core::service::call  Service ironstone.products.SupplierServices.store#SupplierPrice failed: Error: Error: Choose a valid preferredOrderEnumId
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:85:69)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Prices.js:12:70)
+                                                          |     at store (component://mr-boss/service/ironstone/products/Prices.js:171:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                          |     at price (component://mr-boss/service/ironstone/products/Suppliers.js:11:116)
+                                                          |     at write (component://mr-boss/service/ironstone/products/Suppliers.js:208:9)
+                                                          |     at store (component://mr-boss/service/ironstone/products/Suppliers.js:236:26)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Suppliers.js:241:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-95-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-95-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Suppliers.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.SupplierServices.store#SupplierPrice service=ironstone.products.SupplierServices.store#SupplierPrice
+2026-11-10 02:28:33.796  ERROR  [main] core::context::message  Error: Error: Choose a valid preferredOrderEnumId
+2026-11-10 02:28:33.816  ERROR  [main] core::service::call  Service ironstone.products.SupplierServices.store#SupplierPrice failed: Error: Supplier-price authority is required
+                                                          |     at scope (component://mr-boss/service/ironstone/products/Suppliers.js:19:28)
+                                                          |     at write (component://mr-boss/service/ironstone/products/Suppliers.js:190:30)
+                                                          |     at store (component://mr-boss/service/ironstone/products/Suppliers.js:236:26)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Suppliers.js:241:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-95-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-95-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Suppliers.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.SupplierServices.store#SupplierPrice service=ironstone.products.SupplierServices.store#SupplierPrice
+2026-11-10 02:28:33.816  ERROR  [main] core::context::message  Error: Supplier-price authority is required
+ProductsSuppliers > supplier writes keep the fixed roles, validate sourcing facts and schedule a new dated native price row  PASSED (0.14s)
+2026-11-10 02:28:34.050  ERROR  [main] core::context::message  Folder not found
+2026-11-10 02:28:34.051  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 02:28:34.051  WARN   [main] core::script::host::logger  Record files of mantle.party.Party BOSS_PRD_SUPPLIER: the records drive: Folder not found
+2026-11-10 02:28:34.054  ERROR  [main] core::context::message  You may not add files to Organization Services Supply
+2026-11-10 02:28:34.054  WARN   [main] moqui_entity::transaction::manager  Error running service ironstone.shared.RecordFilesServices.upload#RecordFile (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+ProductsSuppliers > supplier contact files require contact authority independently of pricing authority  PASSED (0.22s)
+ProductsSuppliers > supplier screen "SupplierPrices/List" renders in "qvt" with the canonical guarded source  PASSED (0.19s)
+ProductsSuppliers > supplier screen "SupplierPrices/List" renders in "html" with the canonical guarded source  PASSED (0.15s)
+ProductsSuppliers > supplier screen "SupplierPrices/List" renders in "tui" with the canonical guarded source  PASSED (0.12s)
+ProductsSuppliers > supplier screen "SupplierPrices/Supplier360" renders in "qvt" with the canonical guarded source  PASSED (0.06s)
+ProductsSuppliers > supplier screen "SupplierPrices/Supplier360" renders in "html" with the canonical guarded source  PASSED (0.13s)
+ProductsSuppliers > supplier screen "SupplierPrices/Supplier360" renders in "tui" with the canonical guarded source  PASSED (0.05s)
+ProductsSuppliers > supplier screen "SupplierPrices/Supplier360/Prices" renders in "qvt" with the canonical guarded source  PASSED (0.05s)
+ProductsSuppliers > supplier screen "SupplierPrices/Supplier360/Prices" renders in "html" with the canonical guarded source  PASSED (0.08s)
+ProductsSuppliers > supplier screen "SupplierPrices/Supplier360/Prices" renders in "tui" with the canonical guarded source  PASSED (0.10s)
+ProductsSuppliers > supplier screen "SupplierPrices/Supplier360/Documents" renders in "qvt" with the canonical guarded source  PASSED (0.04s)
+ProductsSuppliers > supplier screen "SupplierPrices/Supplier360/Documents" renders in "html" with the canonical guarded source  PASSED (0.04s)
+ProductsSuppliers > supplier screen "SupplierPrices/Supplier360/Documents" renders in "tui" with the canonical guarded source  PASSED (0.04s)
+ProductsSuppliers > supplier screen "Products/Product360/Suppliers" renders in "qvt" with the canonical guarded source  PASSED (0.10s)
+ProductsSuppliers > supplier screen "Products/Product360/Suppliers" renders in "html" with the canonical guarded source  PASSED (0.16s)
+ProductsSuppliers > supplier screen "Products/Product360/Suppliers" renders in "tui" with the canonical guarded source  PASSED (0.16s)
+ProductsSuppliers > an offer correction form carries the offer's own change stamp  PASSED (0.14s)
+2026-11-10 02:28:35.721  ERROR  [main] core::service::call  Service mantle.product.PriceServices.apply#PriceChanges failed: Error: Confirm the exact reviewed price-change preview
+                                                          |     at applyChanges (component://mr-mantle/service/mantle/product/PriceChanges.js:224:24)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PriceChanges.js:300:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-534-9.generated.js:3:113)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-534-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PriceChanges.js').execute('applyChanges', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.PriceServices.apply#PriceChanges service=mantle.product.PriceServices.apply#PriceChanges
+2026-11-10 02:28:35.721  ERROR  [main] core::context::message  Error: Confirm the exact reviewed price-change preview
+ProductsSuppliers > a reviewed supplier bulk change pins its buyer and vendor and retries without creating another successor  PASSED (0.06s)
+
+29 features: 29 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 12.03s
+
+Feature time by component (serial):
+  mr-boss: 4.5s of 264s

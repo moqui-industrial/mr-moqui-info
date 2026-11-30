@@ -1,0 +1,54 @@
+   Compiling moqui-core v0.1.0 (<mr-moqui>/crates/moqui-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 6.58s
+     Running unittests src/lib.rs (target/debug/deps/moqui_core-4c681bcd802199d6)
+
+running 46 tests
+test screen::tests::render::a_cached_definition_is_reused_and_reloaded_when_its_file_changes ... ok
+test screen::tests::render::a_json_redirect_holds_the_url_to_this_site_too ... ok
+test screen::tests::render::a_conditional_response_wins_over_the_default_when_its_condition_holds ... ok
+test screen::tests::render::a_redirect_with_no_context_is_still_held_to_this_site ... ok
+test screen::tests::render::a_redirect_location_stays_on_this_site ... ok
+test screen::tests::render::a_save_current_screen_is_where_screen_last_goes ... ok
+test screen::tests::render::a_screen_rendered_by_a_service_cannot_run_as_system ... ok
+test screen::tests::render::a_failed_subscreens_read_is_not_cached_as_no_rows ... ok
+test screen::tests::render::a_screen_that_answers_with_an_absolute_url_redirects_to_its_path ... ok
+test screen::tests::render::a_page_asked_for_before_login_is_where_screen_last_goes_back_to ... ok
+test screen::tests::render::a_screen_with_a_missing_required_parameter_is_skipped_and_reports_an_error ... ok
+test screen::tests::render::a_link_to_a_transition_whose_service_the_user_may_not_call_is_disabled_and_counts_no_hit ... ok
+test screen::tests::render::a_production_500_and_a_failed_section_show_an_error_id_not_the_detail ... ok
+test screen::tests::render::a_field_set_follows_the_xsd_rule ... ok
+test screen::tests::render::a_public_islands_component_makes_no_session ... ok
+test screen::tests::render::a_restricted_host_refuses_the_framework_routes_but_not_the_static_ones ... ok
+test screen::tests::render::a_screen_request_records_the_session_the_visitor_and_the_user ... ok
+test screen::tests::render::a_transition_rejects_the_wrong_method_and_a_missing_required_parameter ... ok
+test screen::tests::render::a_transition_runs_always_actions_but_not_pre_actions_or_screen_actions ... ok
+test screen::tests::render::a_screen_that_requires_authentication_is_401_for_nobody_and_200_for_a_user ... ok
+test screen::tests::render::a_signed_in_user_without_an_allow_record_is_403_on_a_screen ... ok
+test screen::tests::render::a_transition_that_does_not_compile_fails_when_it_runs_not_when_the_screen_loads ... ok
+test screen::tests::render::a_standalone_redirect_stays_on_this_site ... ok
+test screen::tests::render::always_actions_run_before_pre_actions_before_actions_down_the_path ... ok
+test screen::tests::render::an_always_standalone_mode_starts_pre_actions_at_the_third_screen ... ok
+test screen::tests::render::a_status_the_actions_set_before_output_is_the_responses ... ok
+test screen::tests::render::a_timestamp_from_a_path_or_formatted_without_a_pattern_shows_formatted ... ok
+test screen::tests::render::a_transition_condition_disables_its_link_row_by_row ... ok
+test screen::tests::render::a_transition_link_carries_its_service_keys_and_a_failed_condition_disables_it ... ok
+test screen::tests::render::a_transition_runs_its_actions_when_there_is_already_an_error ... ok
+test screen::tests::render::files_are_checked_once_per_interval_and_a_new_subscreen_file_is_seen ... ok
+test screen::tests::render::make_render_fills_parameters_session_and_base_url_from_maps ... ok
+test screen::tests::render::a_transition_runs_its_path_in_one_transaction_and_keeps_the_last_response_that_holds ... ok
+test screen::tests::render::render_bench_form_list_page ... ignored, timing, run by hand
+test screen::tests::render::screen_permission_checks_fail_closed_without_an_execution_context ... ok
+test screen::tests::render::make_render_without_a_socket_sends_status_content_type_and_an_empty_body ... ok
+test screen::tests::render::the_definition_model_holds_what_the_xml_declares ... ok
+test screen::tests::render::the_error_response_is_used_when_the_actions_leave_errors ... ok
+test screen::tests::render::transition_responses_resolve_to_a_redirect_or_nothing ... ok
+test screen::tests::render::a_transition_that_writes_refuses_parameters_in_the_url ... ok
+test screen::tests::render::an_auto_display_field_shows_the_related_entity_description ... ok
+test screen::tests::render::an_unknown_path_is_404_over_http_and_a_not_found_error_from_make_render ... ok
+test screen::tests::render::auto_fields_of_a_view_entity_are_its_aliases ... ok
+test screen::tests::render::failed_json_submits_do_not_save_stale_fields_for_the_next_page ... ok
+test screen::tests::render::failed_redirect_submits_keep_form_inputs_for_the_following_page ... ok
+test screen::tests::render::subscreens_item_rows_mount_screens_and_a_user_group_limits_them ... ok
+
+test result: ok. 45 passed; 0 failed; 1 ignored; 0 measured; 1602 filtered out; finished in 2.04s
+

@@ -1,0 +1,13 @@
+DC-UI-018 independent review and rebuilt live retest
+
+Source: Piece::Row now intersects each child's right edge with the parent clip, restores it after recursive painting, and uses saturating coordinates. Nested rows only narrow their inherited clip. Existing text/underline painting and canvas_area hit rectangles obey that boundary. The regression checks numbered links inside, no text/underline/row hit targets outside, and an adjacent pane still painted after restoration. No protocol or layout-width changes. Independent source review found no blocker.
+
+Compared contacts-tui-unique-links-after.jpg (018 before) with contacts-tui-pane-clipped-after.jpg at the same 1920x1080 light Contacts/Alex state. Before, restored native names/underlines bleed into the right detail pane. After, every visible row/underline ends before the detail boundary; detail Full name, Organization and Relationships remain unobscured. The corresponding DOM retains distinct [30]Alex, [31]Ana and [32]Bob names.
+
+Recovery: contacts-tui-pane-ana-after.dom selects Ana Designer, Person EX_PRJ_ANA; contacts-tui-pane-bob-after.dom selects Bob Acme, Person ORG_ACME_BA. Distinct numbered list navigation still reaches the intended two records after clipping.
+
+Shared TUI consumer: calendar-settings-tui-pane-after.dom/.jpg shows all five named overview rows (Joe Developer Default, Review shared calendar, UIReview access calendar, Review read-only calendar, Team), their kind/share context and distinct Export numbers 1–5. Sections remain readable on the rebuilt painter.
+
+Disposition: the observed 018 paint leak and relevant navigation/shared-consumer recovery pass independent evidence review. Coordinator reports focused paint/hitbox regression passed at 0.00s. The final framework-final-pane.log run covers final 018 source and remains separate from the earlier pre-018 green framework gate; no full-gate result is inferred here. Unsupported ContactRecord browser-only fragments, clipping of long text to its assigned width and remaining mode gaps are preserved.
+
+Reviewed saved coordinator-driven built-in-browser evidence. No browser navigation, runtime mutation, tests, builds or product-source edits by this reviewer.

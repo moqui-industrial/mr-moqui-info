@@ -1,0 +1,291 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Knowledge
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons
+      - generic: hub
+      - generic: Commons
+    - link "Home":
+      - /url: /qapps/Commons/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Contacts":
+      - /url: /qapps/Commons/Contacts/List
+      - generic: contacts
+      - generic: Contacts
+    - link "Calendar":
+      - /url: /qapps/Commons/Calendar
+      - generic: calendar_month
+      - generic: Calendar
+    - link "Tasks":
+      - /url: /qapps/Commons/Tasks/List
+      - generic: task_alt
+      - generic: Tasks
+    - link "Requests":
+      - /url: /qapps/Commons/Requests/List
+      - generic: support
+      - generic: Requests
+    - link "Files":
+      - /url: /qapps/Commons/Files
+      - generic: folder
+      - generic: Files
+    - link "Knowledge":
+      - /url: /qapps/Commons/Knowledge?wikiSpaceId=W4GIT
+      - generic: menu_book
+      - generic: Knowledge
+    - link "Notes":
+      - /url: /qapps/Commons/Notes
+      - generic: sticky_note_2
+      - generic: Notes
+    - link "Notifications":
+      - /url: /qapps/Commons/Notifications
+      - generic: notifications
+      - generic: Notifications
+    - link "Settings":
+      - /url: /qapps/Commons/Settings/Index
+      - generic: settings
+      - generic: Settings
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - generic: Space
+  - generic: W4 scratch Git knowledge
+  - combobox "Space"
+  - generic: arrow_drop_down
+  - button "Spaces and their settings":
+  - generic: Search pages
+  - textbox "Search pages"
+  - button "New page":
+    - generic: New page
+  - list:
+    - button "W4 scratch Git knowledge":
+      - generic: home
+      - generic: W4 scratch Git knowledge
+      - generic: lock
+  - generic: No pages under the home page yet
+  - generic: Recent
+  - list:
+    - button "W4 scratch Git knowledge W4 scratch Git knowledge · Opened 11:51 PM":
+      - generic: W4 scratch Git knowledge
+      - generic: W4 scratch Git knowledge · Opened 11:51 PM
+    - button "W4 review page W4 disposable knowledge · Opened 11:13 PM":
+      - generic: W4 review page
+      - generic: W4 disposable knowledge · Opened 11:13 PM
+    - button "W4 disposable knowledge W4 disposable knowledge · Opened 11:09 PM":
+      - generic: W4 disposable knowledge
+      - generic: W4 disposable knowledge · Opened 11:09 PM
+    - button "Content for Ziziwork Retail Content for Ziziwork Retail · Opened 11:04 PM":
+      - generic: Content for Ziziwork Retail
+      - generic: Content for Ziziwork Retail · Opened 11:04 PM
+    - button "Release process Team handbook · Changed Nov 7":
+      - generic: Release process
+      - generic: Team handbook · Changed Nov 7
+    - button "Build setup Engineering notes · Changed Nov 5":
+      - generic: Build setup
+      - generic: Engineering notes · Changed Nov 5
+  - separator
+  - list:
+    - button "Reviews":
+      - generic: rate_review
+      - generic: Reviews
+    - button "Spaces":
+      - generic: folder_shared
+      - generic: Spaces
+    - button "My notes":
+      - generic: sticky_note_2
+      - generic: My notes
+  - link "W4 scratch Git knowledge":
+    - /url: "#"
+  - text: /
+  - generic: W4 scratch Git knowledge
+  - generic: lock
+  - generic: Members only
+  - generic: edit_note
+  - generic: Draft
+  - generic: Changed 3 min ago by Joe Developer · version 6c6a6186bd · “Git wiki checkpoint” · 3 versions
+  - button "Edit":
+    - generic: Edit
+  - button "History":
+    - generic: History
+  - button "Publish":
+    - generic: Publish
+  - button "Request review":
+    - generic: Request review
+  - button "Page actions":
+  - paragraph: Persistent Git wiki edit.
+  - generic: Linked from
+  - button "Collapse Linked from" [expanded]:
+  - separator
+  - generic: No pages link here yet
+  - generic: Tags and records
+  - button "Collapse Tags and records" [expanded]:
+  - separator
+  - generic: Add a tag
+  - textbox "Add a tag"
+  - button [disabled]:
+  - generic: Linked tasks and requests
+  - generic: None yet
+  - generic: Link a task, event or request (id or words)
+  - combobox "Link a task, event or request (id or words)"
+  - generic: arrow_drop_down
+  - generic: Files
+  - button "Add files":
+    - generic: Add files
+  - button "Collapse Files" [expanded]:
+  - separator
+  - generic: No files on this page
+  - generic: Chatter
+  - generic: Page 100105
+  - button "Discuss in the record chat room":
+    - generic: Discuss
+  - button "Collapse Chatter" [expanded]:
+  - separator
+  - tablist:
+    - tab "Send message":
+      - generic: send
+      - generic: Send message
+    - tab "Log note" [selected]:
+      - generic: edit_note
+      - generic: Log note
+    - tab "Schedule activity":
+      - generic: event_available
+      - generic: Schedule activity
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Link":
+  - button "Bulleted list":
+  - button "Code":
+  - textbox:
+    - paragraph: "Log an internal note… @ to mention, # for a record"
+  - button "Log":
+    - generic: Log
+  - generic: Only people who can see this record
+  - generic: group
+  - generic: No followers
+  - button "Follow":
+    - generic: Follow
+  - button "Followers":
+  - separator
+  - button "All":
+    - generic: All
+  - button "Messages":
+    - generic: Messages
+  - button "Notes":
+    - generic: Notes
+  - button "Activities":
+    - generic: Activities
+  - button "Changes":
+    - generic: Changes
+  - button "Files":
+    - generic: Files
+  - generic: Search the timeline
+  - textbox "Search the timeline"
+  - generic: search
+  - generic: No messages yet
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- dialog:
+  - generic: "History: W4 scratch Git knowledge"
+  - button "Close dialog":
+  - separator
+  - generic: Changes from afa6566643 to 6c6a6186bd
+  - generic: "+1"
+  - generic: −1
+  - button "Close the compare":
+  - table:
+    - rowgroup:
+      - row "afa6566643b319379d64278ab4ffe57d57d14998 6c6a6186bd42fcf96c1574eb360bac6469386776":
+        - columnheader "afa6566643b319379d64278ab4ffe57d57d14998"
+        - columnheader "6c6a6186bd42fcf96c1574eb360bac6469386776"
+        - columnheader
+        - columnheader
+    - rowgroup:
+      - row "@@ -1,3 +1,3 @@":
+        - cell
+        - cell
+        - cell
+        - cell "@@ -1,3 +1,3 @@"
+      - 'row "1 1 # W4 scratch Git knowledge"':
+        - cell "1"
+        - cell "1"
+        - cell
+        - cell "# W4 scratch Git knowledge"
+      - row "2 2":
+        - cell "2"
+        - cell "2"
+        - cell
+        - cell
+      - 'row "3 - The home page of this space: say what the space is for and link to its pages."':
+        - cell "3"
+        - cell
+        - cell "-"
+        - 'cell "The home page of this space: say what the space is for and link to its pages."'
+      - row "3 + Persistent Git wiki edit.":
+        - cell
+        - cell "3"
+        - cell "+"
+        - cell "Persistent Git wiki edit."
+  - generic: 3 commits in git · choose two to compare them
+  - button "Compare the two chosen" [disabled]:
+    - generic: Compare the two chosen
+  - list:
+    - button "Choose to compare":
+    - text: 6c6a6186bd · Nov 8, 2026 11:51 PM · Joe Developer
+    - generic: current
+    - generic: Git wiki checkpoint
+    - button "Changes":
+      - generic: Changes
+    - button "Read":
+      - generic: Read
+    - button "Version actions 6c6a6186bd":
+    - button "Choose to compare":
+    - generic: afa6566643 · Nov 8, 2026 11:50 PM · Joe Developer
+    - generic: New space
+    - button "Changes":
+      - generic: Changes
+    - button "Read":
+      - generic: Read
+    - button "Version actions afa6566643":
+    - button "Choose to compare":
+    - generic: ee7de5cc4d · Nov 8, 2026 11:50 PM · Joe Developer
+    - generic: Create W4GIT.md
+    - button "Read":
+      - generic: Read
+    - button "Version actions ee7de5cc4d":

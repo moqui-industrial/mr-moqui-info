@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.ProjectDetail" tests="8" failures="0" errors="0" skipped="0" time="3.978">
+  <properties><property name="file" value="mr-boss/test/Projects/ProjectDetail.spec.js"/></properties>
+  <testcase name="the header of ACME: its status, health, client, manager and numbers, and in progress the status update is the primary action" classname="mr-boss.ProjectDetail" time="0.446"></testcase>
+  <testcase name="ProjectDetail renders in qvt with its title row, numbers, tabs and the overview&apos;s boxes; the team sees no Settings tab" classname="mr-boss.ProjectDetail" time="1.051"></testcase>
+  <testcase name="the Work items tab is WorkItems with the project fixed, its links absolute, its quick add into the project" classname="mr-boss.ProjectDetail" time="0.707"></testcase>
+  <testcase name="a status update by the manager sets the health, shows on the overview and tells the members" classname="mr-boss.ProjectDetail" time="0.067"></testcase>
+  <testcase name="the primary action moves a project along the Default flow, and a project the user does not manage is refused" classname="mr-boss.ProjectDetail" time="0.074"></testcase>
+  <testcase name="the Team tab: the members with their roles, the client contacts and the allocations; a member added and ended by the manager" classname="mr-boss.ProjectDetail" time="0.265"></testcase>
+  <testcase name="the Settings tab saves the general fields, the modules, the work item settings and the client access; Files and the status report render" classname="mr-boss.ProjectDetail" time="0.451"></testcase>
+  <testcase name="clone and save as template make projects from ACME; an empty project is deleted, one with work items is not" classname="mr-boss.ProjectDetail" time="0.599"></testcase>
+</testsuite>

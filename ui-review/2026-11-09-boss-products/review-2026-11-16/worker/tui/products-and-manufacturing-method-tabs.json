@@ -1,0 +1,1458 @@
+[
+  {
+    "elements": [
+      {
+        "focused": true,
+        "id": "login.username",
+        "kind": "text",
+        "label": "Username",
+        "n": 1,
+        "value": "catalog.method.walk"
+      },
+      {
+        "focused": false,
+        "id": "login.password",
+        "kind": "text",
+        "label": "Password",
+        "n": 2,
+        "value": ""
+      },
+      {
+        "focused": false,
+        "id": "login.code",
+        "kind": "text",
+        "label": "Code",
+        "n": 3,
+        "value": ""
+      },
+      {
+        "focused": false,
+        "id": "login.submit",
+        "kind": "button",
+        "label": "Log in",
+        "n": 4
+      }
+    ],
+    "focus": null,
+    "message": "",
+    "messageError": false,
+    "ok": true,
+    "overlay": "login",
+    "path": "",
+    "reason": null,
+    "screen": [
+      " ≡                                                                                                                                  Mon 13:54",
+      "──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "                                                  ┌─ Log in ──────────────────────────────┐",
+      "                                                  │ > Username . : [catalog.method.walk ] │",
+      "                                                  │   Password . : [                    ] │",
+      "                                                  │   Code . . . : [                    ] │",
+      "                                                  │                                       │",
+      "                                                  │ Enter=Log in  Tab=Next  Esc=Cancel    │",
+      "                                                  └───────────────────────────────────────┘",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────",
+      "",
+      " F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse"
+    ],
+    "title": ""
+  },
+  {
+    "elements": [
+      {
+        "focused": false,
+        "id": "login.username",
+        "kind": "text",
+        "label": "Username",
+        "n": 1,
+        "value": "catalog.method.walk"
+      },
+      {
+        "focused": true,
+        "id": "login.password",
+        "kind": "text",
+        "label": "Password",
+        "n": 2,
+        "value": "•••••"
+      },
+      {
+        "focused": false,
+        "id": "login.code",
+        "kind": "text",
+        "label": "Code",
+        "n": 3,
+        "value": ""
+      },
+      {
+        "focused": false,
+        "id": "login.submit",
+        "kind": "button",
+        "label": "Log in",
+        "n": 4
+      }
+    ],
+    "focus": null,
+    "message": "",
+    "messageError": false,
+    "ok": true,
+    "overlay": "login",
+    "path": "",
+    "reason": null,
+    "screen": [
+      " ≡                                                                                                                                  Mon 13:54",
+      "──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "                                                  ┌─ Log in ──────────────────────────────┐",
+      "                                                  │   Username . : [catalog.method.walk ] │",
+      "                                                  │ > Password . : [•••••               ] │",
+      "                                                  │   Code . . . : [                    ] │",
+      "                                                  │                                       │",
+      "                                                  │ Enter=Log in  Tab=Next  Esc=Cancel    │",
+      "                                                  └───────────────────────────────────────┘",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────",
+      "",
+      " F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse"
+    ],
+    "title": ""
+  },
+  {
+    "elements": [
+      {
+        "focused": true,
+        "id": "AppListAppCommons",
+        "kind": "link",
+        "label": "Commons",
+        "n": 1
+      },
+      {
+        "focused": false,
+        "id": "AppListAppComms",
+        "kind": "link",
+        "label": "Comms",
+        "n": 2
+      },
+      {
+        "focused": false,
+        "id": "AppListAppProducts",
+        "kind": "link",
+        "label": "Products",
+        "n": 3
+      }
+    ],
+    "focus": {
+      "id": "AppListAppCommons",
+      "kind": "link",
+      "label": "Commons"
+    },
+    "message": "",
+    "messageError": false,
+    "ok": true,
+    "overlay": null,
+    "path": "/apps/AppList",
+    "reason": null,
+    "screen": [
+      " ≡ App List                                                                                                    catalog.method.walk  Mon 13:54",
+      "──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────",
+      " IronStone BOSS",
+      " Workspace",
+      " [[[ Commons ]]]  [ Comms ]",
+      " Supply & Operations",
+      " [ Products ]",
+      " You are using the terminal UI; the same apps are in the browser under /apps.",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────",
+      "",
+      " F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse"
+    ],
+    "title": "App List"
+  },
+  {
+    "elements": [
+      {
+        "focused": false,
+        "id": "widgets/container/container[1]/container[1]/button-menu",
+        "kind": "menu",
+        "label": "More",
+        "n": 1
+      },
+      {
+        "focused": false,
+        "id": "widgets/dashboard/number-card[2]",
+        "kind": "link",
+        "label": "2",
+        "n": 2
+      },
+      {
+        "focused": false,
+        "id": "widgets/dashboard/number-card[3]",
+        "kind": "link",
+        "label": "0",
+        "n": 3
+      },
+      {
+        "focused": false,
+        "id": "widgets/dashboard/number-card[4]",
+        "kind": "link",
+        "label": "4",
+        "n": 4
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Summary",
+        "kind": "link",
+        "label": "Summary",
+        "n": 5
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Features",
+        "kind": "link",
+        "label": "Variants & features",
+        "n": 6
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Categories",
+        "kind": "link",
+        "label": "Categories",
+        "n": 7
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Identifiers",
+        "kind": "link",
+        "label": "Identifiers",
+        "n": 8
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Dimensions",
+        "kind": "link",
+        "label": "Dimensions & units",
+        "n": 9
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Packaging",
+        "kind": "link",
+        "label": "Packaging",
+        "n": 10
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Documents",
+        "kind": "link",
+        "label": "Documents",
+        "n": 11
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Prices",
+        "kind": "link",
+        "label": "Prices",
+        "n": 12
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Costs",
+        "kind": "link",
+        "label": "Costs",
+        "n": 13
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Stock",
+        "kind": "link",
+        "label": "Stock",
+        "n": 14
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_BOM",
+        "kind": "link",
+        "label": "BOM",
+        "n": 15
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Associations",
+        "kind": "link",
+        "label": "Associations",
+        "n": 16
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Parties",
+        "kind": "link",
+        "label": "Parties",
+        "n": 17
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Connections",
+        "kind": "link",
+        "label": "Connections",
+        "n": 18
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_History",
+        "kind": "link",
+        "label": "History",
+        "n": 19
+      },
+      {
+        "focused": false,
+        "id": "MethodSelection.productBomId",
+        "kind": "drop-down",
+        "label": "Method",
+        "n": 20,
+        "value": "100000"
+      },
+      {
+        "focused": false,
+        "id": "MethodSelection.asOfDate",
+        "kind": "text",
+        "label": "Review at date",
+        "n": 21,
+        "value": ""
+      },
+      {
+        "focused": false,
+        "id": "MethodSelection.submitButton",
+        "kind": "button",
+        "label": "Show method",
+        "n": 22
+      },
+      {
+        "focused": false,
+        "id": "BomReleaseDialog",
+        "kind": "dialog",
+        "label": "Approve method",
+        "n": 23
+      },
+      {
+        "focused": false,
+        "id": "widgets/button-menu",
+        "kind": "menu",
+        "label": "More",
+        "n": 24
+      },
+      {
+        "focused": true,
+        "id": "ReleasedBomItems",
+        "kind": "list",
+        "label": "ReleasedBomItems",
+        "n": 25,
+        "rows": 3
+      },
+      {
+        "focused": false,
+        "id": "BomItemDialog",
+        "kind": "dialog",
+        "label": "Component draft",
+        "n": 26
+      },
+      {
+        "focused": false,
+        "id": "DraftBomItems",
+        "kind": "list",
+        "label": "DraftBomItems",
+        "n": 27,
+        "rows": 0
+      },
+      {
+        "focused": false,
+        "id": "BomReleaseHistory",
+        "kind": "list",
+        "label": "BomReleaseHistory",
+        "n": 28,
+        "rows": 2
+      },
+      {
+        "focused": false,
+        "id": "BomFiles/RecordFilesTui/RecordFilesTuiList",
+        "kind": "list",
+        "label": "RecordFilesTuiList",
+        "n": 29,
+        "rows": 0
+      },
+      {
+        "focused": false,
+        "id": "BomChatter/ChatterTui/ChatterTuiNote.body",
+        "kind": "text",
+        "label": "Note",
+        "n": 30,
+        "value": ""
+      },
+      {
+        "focused": false,
+        "id": "BomChatter/ChatterTui/ChatterTuiNote.submitButton",
+        "kind": "button",
+        "label": "Log note",
+        "n": 31,
+        "writes": true
+      },
+      {
+        "focused": false,
+        "id": "BomChatter/ChatterTui/ChatterTuiTimeline",
+        "kind": "list",
+        "label": "ChatterTuiTimeline",
+        "n": 32,
+        "rows": 1
+      }
+    ],
+    "focus": {
+      "id": "ReleasedBomItems",
+      "kind": "list",
+      "label": "ReleasedBomItems"
+    },
+    "message": "",
+    "messageError": false,
+    "ok": true,
+    "overlay": null,
+    "path": "/apps/Products/Products/Product360/BOM/Overview",
+    "reason": null,
+    "screen": [
+      " ≡ Products ▸ Product ▸ BOM ▸ Method                                                                           catalog.method.walk  Mon 13:54",
+      "──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────",
+      " DEMO_1_1",
+      " Demo Product One-One",
+      " Asset (Good) · Ziziwork Retail & Wholesale",
+      " ✓ Draft ─ ● Active ─ ○ Discontinued ─ ○ Obsolete",
+      " [ More ▾ ]",
+      " ┌─ Categories ────────────┐ ┌─ Identifiers ───────────┐ ┌─ Documents ─────────────┐",
+      " │ 2                       │ │ 0                       │ │ 4                       │",
+      " └─────────────────────────┘ └─────────────────────────┘ └─────────────────────────┘",
+      " [ Summary ]  [ Variants & features ]  [ Categories ]  [ Identifiers ]  [ Dimensions & units ]  [ Packaging ]  [ Documents ]  [ Prices ]",
+      " [ Costs ]  [ Stock ]  [ BOM ]  [ Associations ]  [ Parties ]  [ Connections ]  [ History ]",
+      " MAIN",
+      " Demo Product One-One",
+      " Base 1 Each/Piece · Routing Sample assembly routing",
+      " Released",
+      " Method  . . . . : [MAIN · Demo Product One-One   ▾]",
+      " Review at date  : [__________________]",
+      " < Show method >",
+      " [ Approve method… ]  [ More ▾ ]",
+      " 1:Compare dates  2:Explosion  [[3:Method]]  4:Routing  5:Where used",
+      " ┌─ Released components and outputs ────────────────────────────────────────────────────────────────────────────────────────────────────────┐",
+      " │   Component             Role    Quantity Unit       Scrap factor Operation Conditions Effective from      Effective until                │",
+      " │ ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────  │",
+      " │ ▌ Demo Sub Assembly Two Consume 2        Each/Piece 0                                 2026-11-16 19:52:11                 Stage change   │",
+      " │   Demo Raw Material 1   Consume 4        Each/Piece 0                                 2026-11-16 19:52:11                 Stage change   │",
+      " │   Demo Sub Assembly One Consume 2        Each/Piece 0                                 2026-11-16 19:52:11                 Stage change   │",
+      " │   Rows 1–3 of 3 · Page 1/1                                                                                                               │",
+      " └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘",
+      " ┌─ Draft changes ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐",
+      " │ [ Add component… ]                                                                                                                       │",
+      " │ Released values and draft edits are separate. Approval starts the dated lines; it does not change stock or released runs.                │",
+      " │   Component Role Quantity Unit Scrap factor Remove Replaces                                                                              │",
+      " │ ─────────────────────────────────────────────────────────────                                                                            │",
+      " │   No rows match                                                                                                                          │",
+      " │   Rows 0 of 0                                                                                                                            │",
+      " └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘",
+      " ┌─ Approval history ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐",
+      " │   Effective from      Approver                     Reason                               Decision                                         │",
+      " │ ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────                    │",
+      " │   2026-11-16 19:52:11 Catalog Method demonstration Second approved demonstration method mrd-caF6qd4w64QXyTpxLRIwXlSR                     │",
+      " │   2026-11-16 19:52:11 Catalog Method demonstration First approved demonstration method  mrd-jWOA9Q4tMUUdshAhCv2-jvuX                     │",
+      " │   Rows 1–2 of 2 · Page 1/1                                                                                                               │",
+      "──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────",
+      "",
+      " F1=Help  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create"
+    ],
+    "title": "Products ▸ Product ▸ BOM ▸ Method"
+  },
+  {
+    "elements": [
+      {
+        "focused": false,
+        "id": "widgets/container/container[1]/container[1]/button-menu",
+        "kind": "menu",
+        "label": "More",
+        "n": 1
+      },
+      {
+        "focused": false,
+        "id": "widgets/dashboard/number-card[2]",
+        "kind": "link",
+        "label": "2",
+        "n": 2
+      },
+      {
+        "focused": false,
+        "id": "widgets/dashboard/number-card[3]",
+        "kind": "link",
+        "label": "0",
+        "n": 3
+      },
+      {
+        "focused": false,
+        "id": "widgets/dashboard/number-card[4]",
+        "kind": "link",
+        "label": "4",
+        "n": 4
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Summary",
+        "kind": "link",
+        "label": "Summary",
+        "n": 5
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Features",
+        "kind": "link",
+        "label": "Variants & features",
+        "n": 6
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Categories",
+        "kind": "link",
+        "label": "Categories",
+        "n": 7
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Identifiers",
+        "kind": "link",
+        "label": "Identifiers",
+        "n": 8
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Dimensions",
+        "kind": "link",
+        "label": "Dimensions & units",
+        "n": 9
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Packaging",
+        "kind": "link",
+        "label": "Packaging",
+        "n": 10
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Documents",
+        "kind": "link",
+        "label": "Documents",
+        "n": 11
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Prices",
+        "kind": "link",
+        "label": "Prices",
+        "n": 12
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Costs",
+        "kind": "link",
+        "label": "Costs",
+        "n": 13
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Stock",
+        "kind": "link",
+        "label": "Stock",
+        "n": 14
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_BOM",
+        "kind": "link",
+        "label": "BOM",
+        "n": 15
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Associations",
+        "kind": "link",
+        "label": "Associations",
+        "n": 16
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Parties",
+        "kind": "link",
+        "label": "Parties",
+        "n": 17
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Connections",
+        "kind": "link",
+        "label": "Connections",
+        "n": 18
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_History",
+        "kind": "link",
+        "label": "History",
+        "n": 19
+      },
+      {
+        "focused": false,
+        "id": "MethodSelection.productBomId",
+        "kind": "drop-down",
+        "label": "Method",
+        "n": 20,
+        "value": "100000"
+      },
+      {
+        "focused": false,
+        "id": "MethodSelection.asOfDate",
+        "kind": "text",
+        "label": "Review at date",
+        "n": 21,
+        "value": ""
+      },
+      {
+        "focused": false,
+        "id": "MethodSelection.submitButton",
+        "kind": "button",
+        "label": "Show method",
+        "n": 22
+      },
+      {
+        "focused": false,
+        "id": "BomReleaseDialog",
+        "kind": "dialog",
+        "label": "Approve method",
+        "n": 23
+      },
+      {
+        "focused": false,
+        "id": "widgets/button-menu",
+        "kind": "menu",
+        "label": "More",
+        "n": 24
+      },
+      {
+        "focused": true,
+        "id": "widgets/container/container[1]/link",
+        "kind": "link",
+        "label": "Print",
+        "n": 25
+      },
+      {
+        "focused": false,
+        "id": "BillOfMaterialsExplosionParameters.asOfDate",
+        "kind": "text",
+        "label": "As of date",
+        "n": 26,
+        "value": "2026-11-16 19:54"
+      },
+      {
+        "focused": false,
+        "id": "BillOfMaterialsExplosionParameters.quantity",
+        "kind": "text",
+        "label": "Required output",
+        "n": 27,
+        "value": "1"
+      },
+      {
+        "focused": false,
+        "id": "BillOfMaterialsExplosionParameters.quantityUomId",
+        "kind": "drop-down",
+        "label": "Output unit",
+        "n": 28,
+        "value": "OTH_ea"
+      },
+      {
+        "focused": false,
+        "id": "BillOfMaterialsExplosionParameters.facilityId",
+        "kind": "drop-down",
+        "label": "Stock facility",
+        "n": 29,
+        "value": ""
+      },
+      {
+        "focused": false,
+        "id": "BillOfMaterialsExplosionParameters.fullBlowThrough",
+        "kind": "drop-down",
+        "label": "Requirements",
+        "n": 30,
+        "value": ""
+      },
+      {
+        "focused": false,
+        "id": "BillOfMaterialsExplosionParameters.submitButton",
+        "kind": "button",
+        "label": "Show report",
+        "n": 31
+      },
+      {
+        "focused": false,
+        "id": "BillOfMaterialsExplosionFindings",
+        "kind": "list",
+        "label": "BillOfMaterialsExplosionFindings",
+        "n": 32,
+        "rows": 0
+      },
+      {
+        "focused": false,
+        "id": "BillOfMaterialsExplosionRows~tree",
+        "kind": "component",
+        "label": "tree",
+        "n": 33
+      },
+      {
+        "focused": false,
+        "id": "ExplosionCostFindings",
+        "kind": "list",
+        "label": "ExplosionCostFindings",
+        "n": 34,
+        "rows": 3
+      },
+      {
+        "focused": false,
+        "id": "widgets/link",
+        "kind": "link",
+        "label": "Roll up estimate",
+        "n": 35
+      }
+    ],
+    "focus": {
+      "id": "widgets/container/container[1]/link",
+      "kind": "link",
+      "label": "Print"
+    },
+    "message": "",
+    "messageError": false,
+    "ok": true,
+    "overlay": null,
+    "path": "/apps/Products/Products/Product360/BOM/BillOfMaterialsExplosion",
+    "reason": null,
+    "screen": [
+      " ≡ Products ▸ Product ▸ BOM ▸ Explosion                                                                        catalog.method.walk  Mon 13:54",
+      "──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────",
+      " DEMO_1_1",
+      " Demo Product One-One",
+      " Asset (Good) · Ziziwork Retail & Wholesale",
+      " ✓ Draft ─ ● Active ─ ○ Discontinued ─ ○ Obsolete",
+      " [ More ▾ ]",
+      " ┌─ Categories ────────────┐ ┌─ Identifiers ───────────┐ ┌─ Documents ─────────────┐",
+      " │ 2                       │ │ 0                       │ │ 4                       │",
+      " └─────────────────────────┘ └─────────────────────────┘ └─────────────────────────┘",
+      " [ Summary ]  [ Variants & features ]  [ Categories ]  [ Identifiers ]  [ Dimensions & units ]  [ Packaging ]  [ Documents ]  [ Prices ]",
+      " [ Costs ]  [ Stock ]  [ BOM ]  [ Associations ]  [ Parties ]  [ Connections ]  [ History ]",
+      " MAIN",
+      " Demo Product One-One",
+      " Base 1 Each/Piece · Routing Sample assembly routing",
+      " Released",
+      " Method  . . . . : [MAIN · Demo Product One-One   ▾]",
+      " Review at date  : [__________________]",
+      " < Show method >",
+      " [ Approve method… ]  [ More ▾ ]",
+      " 1:Compare dates  [[2:Explosion]]  3:Method  4:Routing  5:Where used",
+      " BOM explosion",
+      " [[Print]]",
+      " As of date . . . : [2026-11-16 19:54__]",
+      " Required output  : [1_____________________________]",
+      " Output unit  . . : [Each/Piece ▾]",
+      " Stock facility . : [                                ▾]",
+      " Requirements . . : [                              ▾]",
+      " < Show report >",
+      "",
+      "   Record Finding",
+      " ─────────────────",
+      "   No rows match",
+      "   Rows 0 of 0",
+      " Component     Level  Name            Net  With scrap  Unit        Inventory qua…  Inventory unit  Conversion  Chosen method  Stocked subas…",
+      "   DEMO_SA_2   1      Demo Sub Asse…  2    2           Each/Piece  2               OTH_ea          1                          false",
+      "   DEMO_RM_1   1      Demo Raw Mate…  4    4           Each/Piece  4               OTH_ea          1                          false",
+      "   DEMO_SA_1   1      Demo Sub Asse…  2    2           Each/Piece  2               OTH_ea          1                          false",
+      " Estimated total Unvalued USD",
+      "   Cost input Finding",
+      " ─────────────────────────────────────────────────────",
+      "   DEMO_SA_2  No approved component standard estimate",
+      "   DEMO_RM_1  No approved component standard estimate",
+      "──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────",
+      "",
+      " F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse"
+    ],
+    "title": "Products ▸ Product ▸ BOM ▸ Explosion"
+  },
+  {
+    "elements": [
+      {
+        "focused": true,
+        "id": "widgets/container/container[1]/container[1]/button-menu",
+        "kind": "menu",
+        "label": "More",
+        "n": 1
+      },
+      {
+        "focused": false,
+        "id": "widgets/dashboard/number-card[2]",
+        "kind": "link",
+        "label": "2",
+        "n": 2
+      },
+      {
+        "focused": false,
+        "id": "widgets/dashboard/number-card[3]",
+        "kind": "link",
+        "label": "0",
+        "n": 3
+      },
+      {
+        "focused": false,
+        "id": "widgets/dashboard/number-card[4]",
+        "kind": "link",
+        "label": "4",
+        "n": 4
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Summary",
+        "kind": "link",
+        "label": "Summary",
+        "n": 5
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Features",
+        "kind": "link",
+        "label": "Variants & features",
+        "n": 6
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Categories",
+        "kind": "link",
+        "label": "Categories",
+        "n": 7
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Identifiers",
+        "kind": "link",
+        "label": "Identifiers",
+        "n": 8
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Dimensions",
+        "kind": "link",
+        "label": "Dimensions & units",
+        "n": 9
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Packaging",
+        "kind": "link",
+        "label": "Packaging",
+        "n": 10
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Documents",
+        "kind": "link",
+        "label": "Documents",
+        "n": 11
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Prices",
+        "kind": "link",
+        "label": "Prices",
+        "n": 12
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Costs",
+        "kind": "link",
+        "label": "Costs",
+        "n": 13
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Stock",
+        "kind": "link",
+        "label": "Stock",
+        "n": 14
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_BOM",
+        "kind": "link",
+        "label": "BOM",
+        "n": 15
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Associations",
+        "kind": "link",
+        "label": "Associations",
+        "n": 16
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Parties",
+        "kind": "link",
+        "label": "Parties",
+        "n": 17
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Connections",
+        "kind": "link",
+        "label": "Connections",
+        "n": 18
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_History",
+        "kind": "link",
+        "label": "History",
+        "n": 19
+      },
+      {
+        "focused": false,
+        "id": "MethodSelection.productBomId",
+        "kind": "drop-down",
+        "label": "Method",
+        "n": 20,
+        "value": "100000"
+      },
+      {
+        "focused": false,
+        "id": "MethodSelection.asOfDate",
+        "kind": "text",
+        "label": "Review at date",
+        "n": 21,
+        "value": ""
+      },
+      {
+        "focused": false,
+        "id": "MethodSelection.submitButton",
+        "kind": "button",
+        "label": "Show method",
+        "n": 22
+      },
+      {
+        "focused": false,
+        "id": "BomReleaseDialog",
+        "kind": "dialog",
+        "label": "Approve method",
+        "n": 23
+      },
+      {
+        "focused": false,
+        "id": "widgets/button-menu",
+        "kind": "menu",
+        "label": "More",
+        "n": 24
+      },
+      {
+        "focused": false,
+        "id": "WhereUsedParameters.asOfDate",
+        "kind": "text",
+        "label": "As of date",
+        "n": 25,
+        "value": "2026-11-16 19:54"
+      },
+      {
+        "focused": false,
+        "id": "WhereUsedParameters.submitButton",
+        "kind": "button",
+        "label": "Show report",
+        "n": 26
+      },
+      {
+        "focused": false,
+        "id": "WhereUsedFindings",
+        "kind": "list",
+        "label": "WhereUsedFindings",
+        "n": 27,
+        "rows": 0
+      },
+      {
+        "focused": false,
+        "id": "WhereUsedRows~tree",
+        "kind": "component",
+        "label": "tree",
+        "n": 28
+      }
+    ],
+    "focus": {
+      "id": "widgets/container/container[1]/container[1]/button-menu",
+      "kind": "menu",
+      "label": "More"
+    },
+    "message": "",
+    "messageError": false,
+    "ok": true,
+    "overlay": null,
+    "path": "/apps/Products/Products/Product360/BOM/WhereUsed",
+    "reason": null,
+    "screen": [
+      " ≡ Products ▸ Product ▸ BOM ▸ Where used                                                                       catalog.method.walk  Mon 13:54",
+      "──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────",
+      " DEMO_1_1",
+      " Demo Product One-One",
+      " Asset (Good) · Ziziwork Retail & Wholesale",
+      " ✓ Draft ─ ● Active ─ ○ Discontinued ─ ○ Obsolete",
+      " [[[ More ▾ ]]]",
+      " ┌─ Categories ────────────┐ ┌─ Identifiers ───────────┐ ┌─ Documents ─────────────┐",
+      " │ 2                       │ │ 0                       │ │ 4                       │",
+      " └─────────────────────────┘ └─────────────────────────┘ └─────────────────────────┘",
+      " [ Summary ]  [ Variants & features ]  [ Categories ]  [ Identifiers ]  [ Dimensions & units ]  [ Packaging ]  [ Documents ]  [ Prices ]",
+      " [ Costs ]  [ Stock ]  [ BOM ]  [ Associations ]  [ Parties ]  [ Connections ]  [ History ]",
+      " MAIN",
+      " Demo Product One-One",
+      " Base 1 Each/Piece · Routing Sample assembly routing",
+      " Released",
+      " Method  . . . . : [MAIN · Demo Product One-One   ▾]",
+      " Review at date  : [__________________]",
+      " < Show method >",
+      " [ Approve method… ]  [ More ▾ ]",
+      " 1:Compare dates  2:Explosion  3:Method  4:Routing  [[5:Where used]]",
+      " Where used",
+      " As of date  : [2026-11-16 19:54__]",
+      " < Show report >",
+      "",
+      "   Record Finding",
+      " ─────────────────",
+      "   No rows match",
+      "   Rows 0 of 0",
+      " Parent product                                                                      Level  Usage           Quantity  Unit  Method  Read only",
+      "   DEMO_PA                                                                           1      Kit components  1               100000  true",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────",
+      "",
+      " F1=Help  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse"
+    ],
+    "title": "Products ▸ Product ▸ BOM ▸ Where used"
+  },
+  {
+    "elements": [
+      {
+        "focused": false,
+        "id": "widgets/container/container[1]/container[1]/button-menu",
+        "kind": "menu",
+        "label": "More",
+        "n": 1
+      },
+      {
+        "focused": false,
+        "id": "widgets/dashboard/number-card[2]",
+        "kind": "link",
+        "label": "2",
+        "n": 2
+      },
+      {
+        "focused": false,
+        "id": "widgets/dashboard/number-card[3]",
+        "kind": "link",
+        "label": "0",
+        "n": 3
+      },
+      {
+        "focused": false,
+        "id": "widgets/dashboard/number-card[4]",
+        "kind": "link",
+        "label": "4",
+        "n": 4
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Summary",
+        "kind": "link",
+        "label": "Summary",
+        "n": 5
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Features",
+        "kind": "link",
+        "label": "Variants & features",
+        "n": 6
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Categories",
+        "kind": "link",
+        "label": "Categories",
+        "n": 7
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Identifiers",
+        "kind": "link",
+        "label": "Identifiers",
+        "n": 8
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Dimensions",
+        "kind": "link",
+        "label": "Dimensions & units",
+        "n": 9
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Packaging",
+        "kind": "link",
+        "label": "Packaging",
+        "n": 10
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Documents",
+        "kind": "link",
+        "label": "Documents",
+        "n": 11
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Prices",
+        "kind": "link",
+        "label": "Prices",
+        "n": 12
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Costs",
+        "kind": "link",
+        "label": "Costs",
+        "n": 13
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Stock",
+        "kind": "link",
+        "label": "Stock",
+        "n": 14
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_BOM",
+        "kind": "link",
+        "label": "BOM",
+        "n": 15
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Associations",
+        "kind": "link",
+        "label": "Associations",
+        "n": 16
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Parties",
+        "kind": "link",
+        "label": "Parties",
+        "n": 17
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_Connections",
+        "kind": "link",
+        "label": "Connections",
+        "n": 18
+      },
+      {
+        "focused": false,
+        "id": "ProductTab_History",
+        "kind": "link",
+        "label": "History",
+        "n": 19
+      },
+      {
+        "focused": false,
+        "id": "MethodSelection.productBomId",
+        "kind": "drop-down",
+        "label": "Method",
+        "n": 20,
+        "value": "BOSS_MFG_BOM_PILOT"
+      },
+      {
+        "focused": false,
+        "id": "MethodSelection.asOfDate",
+        "kind": "text",
+        "label": "Review at date",
+        "n": 21,
+        "value": ""
+      },
+      {
+        "focused": false,
+        "id": "MethodSelection.submitButton",
+        "kind": "button",
+        "label": "Show method",
+        "n": 22
+      },
+      {
+        "focused": false,
+        "id": "BomReleaseDialog",
+        "kind": "dialog",
+        "label": "Approve method",
+        "n": 23
+      },
+      {
+        "focused": false,
+        "id": "widgets/button-menu",
+        "kind": "menu",
+        "label": "More",
+        "n": 24
+      },
+      {
+        "focused": true,
+        "id": "RoutingReleaseDialog",
+        "kind": "dialog",
+        "label": "Approve routing",
+        "n": 25
+      },
+      {
+        "focused": false,
+        "id": "widgets/container/container[1]/button-menu",
+        "kind": "menu",
+        "label": "More",
+        "n": 26
+      },
+      {
+        "focused": false,
+        "id": "ReleasedRoutingOperations",
+        "kind": "list",
+        "label": "ReleasedRoutingOperations",
+        "n": 27,
+        "rows": 2
+      },
+      {
+        "focused": false,
+        "id": "RoutingOperationDialog",
+        "kind": "dialog",
+        "label": "Operation draft",
+        "n": 28
+      },
+      {
+        "focused": false,
+        "id": "RoutingResourceDialog",
+        "kind": "dialog",
+        "label": "Resource requirement",
+        "n": 29
+      },
+      {
+        "focused": false,
+        "id": "DraftRoutingOperations",
+        "kind": "list",
+        "label": "DraftRoutingOperations",
+        "n": 30,
+        "rows": 0
+      },
+      {
+        "focused": false,
+        "id": "RoutingConversation/ChatterTui/ChatterTuiNote.body",
+        "kind": "text",
+        "label": "Note",
+        "n": 31,
+        "value": ""
+      },
+      {
+        "focused": false,
+        "id": "RoutingConversation/ChatterTui/ChatterTuiNote.submitButton",
+        "kind": "button",
+        "label": "Log note",
+        "n": 32,
+        "writes": true
+      },
+      {
+        "focused": false,
+        "id": "RoutingConversation/ChatterTui/ChatterTuiTimeline",
+        "kind": "list",
+        "label": "ChatterTuiTimeline",
+        "n": 33,
+        "rows": 0
+      },
+      {
+        "focused": false,
+        "id": "RoutingFiles/RecordFilesTui/RecordFilesTuiList",
+        "kind": "list",
+        "label": "RecordFilesTuiList",
+        "n": 34,
+        "rows": 0
+      }
+    ],
+    "focus": {
+      "id": "RoutingReleaseDialog",
+      "kind": "dialog",
+      "label": "Approve routing"
+    },
+    "message": "",
+    "messageError": false,
+    "ok": true,
+    "overlay": null,
+    "path": "/apps/Products/Products/Product360/BOM/RoutingDetail",
+    "reason": null,
+    "screen": [
+      " ≡ Products ▸ Product ▸ BOM ▸ Routing                                                                          catalog.method.walk  Mon 13:54",
+      "──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────",
+      " DEMO_1_1",
+      " Demo Product One-One",
+      " Asset (Good) · Ziziwork Retail & Wholesale",
+      " ✓ Draft ─ ● Active ─ ○ Discontinued ─ ○ Obsolete",
+      " [ More ▾ ]",
+      " ┌─ Categories ────────────┐ ┌─ Identifiers ───────────┐ ┌─ Documents ─────────────┐",
+      " │ 2                       │ │ 0                       │ │ 4                       │",
+      " └─────────────────────────┘ └─────────────────────────┘ └─────────────────────────┘",
+      " [ Summary ]  [ Variants & features ]  [ Categories ]  [ Identifiers ]  [ Dimensions & units ]  [ Packaging ]  [ Documents ]  [ Prices ]",
+      " [ Costs ]  [ Stock ]  [ BOM ]  [ Associations ]  [ Parties ]  [ Connections ]  [ History ]",
+      " PILOT",
+      " Line A pilot assembly",
+      " Base 1 Each/Piece · Routing Line A assembly",
+      " Released",
+      " Method  . . . . : [PILOT · Line A pilot assembly ▾]",
+      " Review at date  : [__________________]",
+      " < Show method >",
+      " [ Approve method… ]  [ More ▾ ]",
+      " 1:Compare dates  2:Explosion  3:Method  [[4:Routing]]  5:Where used",
+      " Line A assembly",
+      " Routing BOSS_MFG_ROUTING_A · 2 released operations",
+      " Released",
+      " [[[ Approve routing… ]]]  [ More ▾ ]",
+      " ┌─ Released operations ─────────────────────────────────────────────┐ ┌─ Draft operations ─────────────────────────────────────────────────┐",
+      " │   Operation             Name          Sequence Setup Run per batc▸│ │ [ Add operation… ]  [ Add requirement… ]                           │",
+      " │ ──────────────────────────────────────────────────────────────────│ │   Operation Name Setup Run Remove Resources Resource durations     │",
+      " │   BOSS_MFG_ROUTING_A_10 Assemble      10       0.25  0.1          │ │ ────────────────────────────────────────────────────────────────   │",
+      " │   BOSS_MFG_ROUTING_A_20 Test and pack 20       0.1   0.05         │ │   No rows match                                                    │",
+      " │   Rows 1–2 of 2 · Page 1/1                                        │ │   Rows 0 of 0                                                      │",
+      " └───────────────────────────────────────────────────────────────────┘ └────────────────────────────────────────────────────────────────────┘",
+      " ┌─ Notes and files ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐",
+      " │ Task: Line A assembly                                                                                                                    │",
+      " │ ┌─ Log note ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐ │",
+      " │ │ Note  : │                                                                                                                            │ │",
+      " │ │         │                                                                                                                            │ │",
+      " │ │         │                                                                                                                            │ │",
+      " │ │         │                                                                                                                            │ │",
+      " │ │ < Log note >                                                                                                                         │ │",
+      " │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘ │",
+      " │   When Who What Text                                                                                                                     │",
+      " │ ─────────────────────                                                                                                                    │",
+      "──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────",
+      "",
+      " F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse"
+    ],
+    "title": "Products ▸ Product ▸ BOM ▸ Routing"
+  }
+]

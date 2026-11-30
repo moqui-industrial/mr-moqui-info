@@ -1,0 +1,367 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Projects":
+      - text: Projects
+      - generic: arrow_drop_down
+    - button "Work items":
+      - text: Work items
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Work item
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons/Home
+      - generic: hub
+      - generic: Commons
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects
+      - generic: assignment
+      - generic: Projects
+    - link "Home":
+      - /url: /qapps/Projects/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Projects":
+      - /url: /qapps/Projects/Projects/List
+      - generic: view_kanban
+      - generic: Projects
+    - link "Work items":
+      - /url: /qapps/Projects/WorkItems
+      - generic: checklist
+      - generic: Work items
+    - link "Work item":
+      - /url: /qapps/Projects/WorkItems/WorkItemDetail?workEffortId=BOSS_UI_TASK
+      - generic: checklist
+      - generic: Work item
+    - link "Backlog":
+      - /url: /qapps/Projects/WorkItems/Backlog
+      - generic: view_list
+      - generic: Backlog
+    - link "Timeline":
+      - /url: /qapps/Projects/WorkItems/Timeline
+      - generic: view_timeline
+      - generic: Timeline
+    - link "Requests":
+      - /url: /qapps/Projects/Requests/List
+      - generic: flag
+      - generic: Requests
+    - link "Code":
+      - /url: /qapps/Projects/Code/Repositories
+      - generic: code
+      - generic: Code
+    - link "Time":
+      - /url: /qapps/Projects/Time/MyTime
+      - generic: work_history
+      - generic: Time
+    - link "Resources":
+      - /url: /qapps/Projects/Resources/TeamPlanner
+      - generic: group_work
+      - generic: Resources
+    - link "Reports":
+      - /url: /qapps/Projects/Reports/Index
+      - generic: table_chart
+      - generic: Reports
+  - button "Collapse the menu":
+- main:
+  - generic: task_alt
+  - generic: BOSS_UI_TASK
+  - heading "Review shared task — assign, comment and complete" [level=5]
+  - generic: check
+  - generic: In Planning
+  - generic: chevron_right
+  - generic: check
+  - generic: Approved
+  - generic: chevron_right
+  - generic: check
+  - generic: In Progress
+  - generic: chevron_right
+  - generic: Complete
+  - button "Resume":
+    - generic: Resume
+  - button "Close":
+    - generic: Close
+  - generic: Assignees
+  - generic "Bob Developer":
+    - generic: BD
+    - generic "away"
+  - text: Bob Developer
+  - generic "Joe Developer":
+    - generic: JD
+    - generic "online"
+  - text: Joe Developer
+  - generic: Due
+  - generic: Today 6:41 PM
+  - generic: Priority
+  - generic: "5"
+  - generic: Estimate
+  - generic: —
+  - button "Assign to me":
+    - generic: person_raised_hand
+    - text: Assign to me
+  - button "Edit":
+    - generic: Edit
+  - button "Reassign":
+    - generic: Reassign
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Sub-items":
+      - generic: Sub-items
+    - tab "Links":
+      - generic: Links
+    - tab "Time":
+      - generic: Time
+    - tab "Files":
+      - generic: Files
+  - separator
+  - generic: Description
+  - button "Collapse Description" [expanded]:
+  - separator
+  - paragraph: Disposable Commons review work; safe to edit and complete.
+  - generic: Details
+  - button "Collapse Details" [expanded]:
+  - separator
+  - generic: Type
+  - generic: Task
+  - generic: Status
+  - generic: Complete
+  - generic: Resolution
+  - generic: Completed
+  - generic: Priority
+  - generic: "5"
+  - generic: Due
+  - generic: 2026-11-08
+  - generic: Actual
+  - generic: 0 h
+  - generic: Visibility
+  - generic: Work Group (group only access)
+  - generic: Labels
+  - button "Add label":
+    - generic: Add label
+  - button "Collapse Labels" [expanded]:
+  - separator
+  - paragraph: No labels
+  - generic: Requests
+  - button "Collapse Requests" [expanded]:
+  - separator
+  - link "BOSS_UI_REQUEST Review shared request — respond and collaborate":
+    - /url: /qapps/Projects/Requests/RequestDetail?requestId=BOSS_UI_REQUEST
+  - generic: In Progress
+  - generic: Linked records
+  - button "Collapse Linked records" [expanded]:
+  - separator
+  - generic: support
+  - link "Review shared request — respond and collaborate":
+    - /url: /qapps/Commons/Requests/RequestDetail?requestId=BOSS_UI_REQUEST
+  - generic: Request · BOSS_UI_REQUEST
+  - generic: Type Support
+  - generic: Priority 5
+  - generic: In Progress
+  - generic: People
+  - button "Collapse People" [expanded]:
+  - separator
+  - generic: Joe Developer (you)
+  - generic: Owner
+  - generic: Bob Developer
+  - generic: Assignee
+  - generic: Assigned
+  - generic: Joe Developer (you)
+  - generic: Assignee
+  - generic: Assigned
+  - generic: Chatter
+  - generic: Task BOSS_UI_TASK
+  - button "Discuss in the record chat room":
+    - generic: Discuss
+  - button "Collapse Chatter" [expanded]:
+  - separator
+  - tablist:
+    - tab "Send message":
+      - generic: send
+      - generic: Send message
+    - tab "Log note" [selected]:
+      - generic: edit_note
+      - generic: Log note
+    - tab "Schedule activity":
+      - generic: event_available
+      - generic: Schedule activity
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Link":
+  - button "Bulleted list":
+  - button "Code":
+  - textbox:
+    - paragraph: "Log an internal note… @ to mention, # for a record"
+  - button "Log":
+    - generic: Log
+  - generic: Only people who can see this record
+  - generic: group
+  - generic "Bob Developer":
+    - generic: BD
+  - generic: 1 follower
+  - button "Follow":
+    - generic: Follow
+  - button "Followers":
+  - generic: attach_file
+  - generic: Files 2
+  - button "review-upload.txt":
+    - generic: description
+    - generic: review-upload.txt
+  - button "commons-review-task.txt":
+    - generic: description
+    - generic: commons-review-task.txt
+  - button "Add":
+    - generic: Add
+  - separator
+  - button "All":
+    - generic: All
+  - button "Messages":
+    - generic: Messages
+  - button "Notes":
+    - generic: Notes
+  - button "Activities":
+    - generic: Activities
+  - button "Changes":
+    - generic: Changes
+  - button "Files":
+    - generic: Files
+  - generic: Search the timeline
+  - textbox "Search the timeline"
+  - generic: search
+  - list:
+    - generic: Today 18:40
+    - generic: history
+    - heading "Joe Developer Joe Developer · Change" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Change
+    - generic: Status
+    - generic: In Progress → Complete
+    - generic: Today 18:40
+    - generic: history
+    - heading "Joe Developer Joe Developer · Change" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Change
+    - generic: Resolution
+    - generic: WerUnresolved → WerCompleted
+    - generic: Today 18:39
+    - generic: history
+    - heading "Joe Developer Joe Developer · Change" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Change
+    - generic: Status
+    - generic: In Planning → In Progress
+    - generic: Today 18:39
+    - generic: sticky_note_2
+    - heading "Joe Developer Joe Developer · Note Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Note
+      - button "Actions":
+    - generic: "To-do done: UIReview follow-up check"
+    - paragraph: Checked and completed in the disposable review.
+    - generic: Today 18:39
+    - generic: checklist
+    - heading "Joe Developer Joe Developer · To-do done" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · To-do done
+    - generic: UIReview follow-up check
+    - generic: Today 18:39
+    - generic: sticky_note_2
+    - heading "Bob Developer Bob Developer · Note Actions" [level=6]:
+      - generic "Bob Developer":
+        - generic: BD
+      - generic: Bob Developer · Note
+      - button "Actions":
+    - paragraph: Bob confirms the review handoff.
+    - generic: Today 18:37
+    - generic: attach_file
+    - heading "Joe Developer Joe Developer · File added Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · File added
+      - button "Actions":
+    - link "review-upload.txt":
+      - /url: "#"
+    - generic: Disposable cross-user byte check
+    - generic: Today 18:15
+    - generic: sticky_note_2
+    - heading "Joe Developer Joe Developer · Note Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Note
+      - button "Actions":
+    - paragraph: Review handoff @Bob Developer please confirm this disposable review handoff.
+    - generic: Today 17:41
+    - generic: sticky_note_2
+    - heading "Bob Developer Bob Developer · Note Actions" [level=6]:
+      - generic "Bob Developer":
+        - generic: BD
+      - generic: Bob Developer · Note
+      - button "Actions":
+    - generic: Review note by BOB
+    - generic: Disposable authored note for edit and refusal checks.
+    - generic: Today 17:41
+    - generic: sticky_note_2
+    - heading "Joe Developer Joe Developer · Note Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Note
+      - button "Actions":
+    - generic: Review note by JOE
+    - generic: Disposable authored note for edit and refusal checks.
+    - generic: Today 17:21
+    - generic: attach_file
+    - heading "Joe Developer Joe Developer · File added Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · File added
+      - button "Actions":
+    - link "commons-review-task.txt":
+      - /url: "#"
+    - generic: Commons review local attachment
+    - generic: Today 17:21
+    - generic: history
+    - heading "John Doe John Doe · Change" [level=6]:
+      - generic "John Doe":
+        - generic: JD
+      - generic: John Doe · Change
+    - generic: Status
+    - generic: Set to In Planning
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

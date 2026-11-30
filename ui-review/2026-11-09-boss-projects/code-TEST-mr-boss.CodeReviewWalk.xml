@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.CodeReviewWalk" tests="6" failures="0" errors="0" skipped="0" time="1.331">
+  <properties><property name="file" value="mr-boss/acceptance/Projects/CodeReviewWalk.spec.js"/></properties>
+  <testcase name="joe makes a branch for the work item on its Development tab, named by the project&apos;s pattern" classname="mr-boss.CodeReviewWalk" time="0.526"></testcase>
+  <testcase name="joe commits on the branch through the services, as a push would; the commit links itself to the work item" classname="mr-boss.CodeReviewWalk" time="0.162"></testcase>
+  <testcase name="joe opens a merge request from Compare; its Closes line links the item to complete on merge and john is asked to review" classname="mr-boss.CodeReviewWalk" time="0.114"></testcase>
+  <testcase name="john comments on a line of the diff and approves; the merge waits for ci/build" classname="mr-boss.CodeReviewWalk" time="0.061"></testcase>
+  <testcase name="CI posts a passed ci/build on the head; joe may now merge" classname="mr-boss.CodeReviewWalk" time="0.112"></testcase>
+  <testcase name="joe merges with a squash and deletes the branch: the merge request is merged and the work item complete" classname="mr-boss.CodeReviewWalk" time="0.094"></testcase>
+</testsuite>

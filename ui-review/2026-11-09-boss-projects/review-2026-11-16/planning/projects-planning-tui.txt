@@ -1,0 +1,60 @@
+focus none
+overlay login
+focus none
+overlay login
+focus none
+overlay login
+focus link AppListAppCommons "Commons"
+overlay none
+path /apps/Projects/Projects/ProjectDetail/Overview?workEffortId=PRCLOSE
+focus list NextMilestones "NextMilestones"
+overlay none
+ ● In Planning ─ ○ Approved ─ ○ In Progress ─ ○ Complete ─ ○ Closed
+path /apps/Projects/Projects/ProjectDetail/Overview?workEffortId=PRCLOSE
+focus link widgets/link "Approve"
+overlay confirm "Approve: Projects review closed lifecycle?", choices No|Yes, at "No"
+ ● In Planning ─ ○ Approved ─ ○ In Progress ─ ○ Complete ─ ○ Closed
+path /apps/Projects/Projects/ProjectDetail/Overview?workEffortId=PRCLOSE
+focus link widgets/link "Begin"
+overlay none
+message Projects review closed lifecycle is Approved
+ ✓ In Planning ─ ● Approved ─ ○ In Progress ─ ○ Complete ─ ○ Closed
+path /apps/Projects/Projects/ProjectDetail/Overview?workEffortId=PRCLOSE
+focus link widgets/link "Begin"
+overlay none
+message Projects review closed lifecycle is Approved
+ ✓ In Planning ─ ● Approved ─ ○ In Progress ─ ○ Complete ─ ○ Closed
+path /apps/Projects/Projects/ProjectDetail/Plan/CalendarTui?workEffortId=PRTIME26
+focus list ProjectAgenda "ProjectAgenda"
+overlay none
+ ● In Planning ─ ○ Approved ─ ○ In Progress ─ ○ Complete ─ ○ Closed
+   2026-11-21 Work item due PRTIME26-2 Projects review dependent
+path /apps/Projects/Projects/ProjectDetail/Plan/CalendarTui?workEffortId=PRTIME26
+focus list ProjectAgenda "ProjectAgenda"
+overlay none
+message Found "Projects review dependent"
+ ● In Planning ─ ○ Approved ─ ○ In Progress ─ ○ Complete ─ ○ Closed
+ ▌ 2026-11-21 Work item due PRTIME26-2 Projects review dependent
+ Found "Projects review dependent"
+path /apps/Projects/WorkItems/WorkItemDetail?workEffortId=PRTIME26-2
+focus link WorkItemStatusBar.WeApproved "Approve"
+overlay none
+ Projects review dependent
+ ● In Planning ─ ○ Approved ─ ○ In Progress ─ ○ Complete
+ Task: Projects review dependent
+path /apps/Projects/Projects/ProjectDetail/Docs?wikiSpaceId=PRDOC26&workEffortId=PRDOC26
+focus link widgets/link "Approve"
+overlay none
+ ● In Planning ─ ○ Approved ─ ○ In Progress ─ ○ Complete ─ ○ Closed
+ │   Projects review docs note                                                                                                              │
+path /apps/Projects/Projects/ProjectDetail/Docs?wikiSpaceId=PRDOC26&workEffortId=PRDOC26
+focus list KnowledgeTui/KnowledgeTuiChildren "KnowledgeTuiChildren"
+overlay none
+message Found "Projects review docs note"
+ ● In Planning ─ ○ Approved ─ ○ In Progress ─ ○ Complete ─ ○ Closed
+ │ ▌ Projects review docs note                                                                                                              │
+ Found "Projects review docs note"
+path /apps/Projects/Projects/ProjectDetail/Docs?pagePath=Projects review docs note&wikiSpaceId=PRDOC26&workEffortId=PRDOC26
+focus link widgets/link "Approve"
+overlay none
+ ● In Planning ─ ○ Approved ─ ○ In Progress ─ ○ Complete ─ ○ Closed

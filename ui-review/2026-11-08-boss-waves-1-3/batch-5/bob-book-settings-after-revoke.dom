@@ -1,0 +1,61 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Settings":
+      - text: Settings
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Contact books
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "2"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Bob Developer":
+      - generic "Bob Developer":
+        - generic: BD
+        - generic "online"
+- main:
+  - heading "Contact books" [level=5]
+  - button "New book":
+    - generic: New book
+  - generic: Books
+  - button "Collapse Books" [expanded]:
+  - separator
+  - generic: Name
+  - generic: Kind
+  - generic: Contacts
+  - generic: Groups
+  - generic: Shared with
+  - generic: You
+  - paragraph: "No contact books yet · New book, or add a contact: your first one makes your book"
+  - generic: Phones and desktop apps (CardDAV)
+  - button "Collapse Phones and desktop apps (CardDAV)" [expanded]:
+  - separator
+  - paragraph: A phone or a contacts app logged in with your username bob.developer and an app password (Settings, Sync) finds these books from http://bob.localhost:18090/dav/. A contact made or changed on the device is a personal contact of yours; a shared book is read there and changed here.
+  - generic: Book
+  - generic: CardDAV address
+  - generic: On the device
+  - link "Set up a device":
+    - /url: /qapps/Commons/Settings/Sync
+    - generic: sync
+    - text: Set up a device
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

@@ -1,0 +1,5 @@
+2026-11-10 03:15:16.858  INFO   [main] host::test_client  {"actor":"john.doe","evidence":[{"entry":"Admin products.settings","destination":"http://127.0.0.1:57820/qapps/Products/Settings/Index"},{"entry":"Admin catalog-health fix","destination":"http://127.0.0.1:57820/qapps/Products/CatalogChecks"},{"entry":"Insights Products.CostHistory","destination":"http://127.0.0.1:57820/qapps/Products/Prices/CostHistory"}],"reportLinks":[{"href":"/qapps/Products/Home","text":""},{"href":"/qapps/Products/CatalogChecks","text":"Catalog checks"},{"href":"/qapps/Products/Prices/PriceHistory","text":"Price history"},{"href":"/qapps/Products/Prices/CostHistory","text":"Cost history"},{"href":"/qapps/Products/Prices/CostRollup","text":"Cost roll-up"}],"returnMethod":"Explicit navigation to saved origin; one-step browser Back remains unresolved"}
+ReviewProbe > bounded Admin and Insights Products handoffs  PASSED (5.48s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 5.69s
+Output: /tmp/products-review-native/out/handoffs

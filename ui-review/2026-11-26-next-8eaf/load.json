@@ -1,0 +1,98 @@
+{
+  "mixed": {
+    "posts": [
+      "/apps/tools/Data/Load/load"
+    ],
+    "messages": [
+      "Loaded 1 records from [Types: next-review, Components: example]"
+    ]
+  },
+  "afterMix": [
+    [
+      [
+        "NEXT_GOOD",
+        "initial"
+      ]
+    ],
+    [],
+    []
+  ],
+  "cancel": {
+    "posts": [],
+    "messages": []
+  },
+  "afterCancel": [
+    [
+      [
+        "NEXT_GOOD",
+        "initial"
+      ]
+    ],
+    [],
+    []
+  ],
+  "create": {
+    "posts": [
+      "/apps/tools/Data/Load/load"
+    ],
+    "messages": [
+      "Loaded 1 records from [XML Text Box]"
+    ]
+  },
+  "afterCreate": [
+    [
+      [
+        "NEXT_GOOD",
+        "initial"
+      ]
+    ],
+    [],
+    [
+      [
+        "NEXT_NEW",
+        "new"
+      ]
+    ]
+  ],
+  "update": {
+    "posts": [
+      "/apps/tools/Data/Load/load"
+    ],
+    "messages": [
+      "Loaded 2 records from [XML Text Box]"
+    ]
+  },
+  "afterUpdate": [
+    [
+      [
+        "NEXT_GOOD",
+        "changed"
+      ]
+    ],
+    [],
+    [
+      [
+        "NEXT_NEW",
+        "new"
+      ]
+    ]
+  ],
+  "dialogs": [
+    [
+      "Are you sure you want to load data, creating new and updating existing records? If in doubt, cancel this and double check.",
+      true
+    ],
+    [
+      "Are you sure you want to load data, only creating missing records?",
+      false
+    ],
+    [
+      "Are you sure you want to load data, only creating missing records?",
+      true
+    ],
+    [
+      "Are you sure you want to load data, creating new and updating existing records? If in doubt, cancel this and double check.",
+      true
+    ]
+  ]
+}

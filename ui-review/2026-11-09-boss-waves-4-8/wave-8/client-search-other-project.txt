@@ -1,0 +1,111 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Projects":
+      - text: Projects
+      - generic: arrow_drop_down
+    - button "Work items":
+      - text: Work items
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Work item
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Notify History":
+    - button "Sheldon Acme":
+      - generic "Sheldon Acme":
+        - generic: SA
+        - generic "online"
+- main:
+  - link "Acme customer portal":
+    - /url: /qapps/Projects/Projects/ProjectDetail?workEffortId=ACME
+  - generic: new_releases
+  - generic: ACME-1
+  - heading "Customer sign-in" [level=5]
+  - generic: check
+  - generic: In Planning
+  - generic: chevron_right
+  - generic: check
+  - generic: Approved
+  - generic: chevron_right
+  - generic: In Progress
+  - generic: chevron_right
+  - generic: Complete
+  - generic: Assignees
+  - generic: Unassigned
+  - generic: Due
+  - generic: Oct 30 5:00 PM · overdue
+  - generic: Priority
+  - generic: "2"
+  - generic: Estimate
+  - generic: 24 h
+  - generic: With sub-items
+  - generic: 32 h · 1/1 done
+  - generic: Milestone
+  - generic: Go live
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Sub-items":
+      - generic: Sub-items
+    - tab "Messages":
+      - generic: Messages
+  - separator
+  - generic: Description
+  - button "Collapse Description" [expanded]:
+  - separator
+  - paragraph: No description
+  - generic: Details
+  - button "Collapse Details" [expanded]:
+  - separator
+  - generic: Type
+  - generic: New Feature
+  - generic: Status
+  - generic: In Progress
+  - generic: Priority
+  - generic: "2"
+  - generic: Project
+  - generic: Acme customer portal
+  - generic: Milestone
+  - generic: Go live
+  - generic: Due
+  - generic: 2026-10-30
+  - generic: Estimate
+  - generic: 24 h (32 h with sub-items)
+  - generic: Remaining
+  - generic: 0 h (0 h with sub-items)
+  - generic: "% complete"
+  - generic: 100%
+  - generic: Visibility
+  - generic: General (public access)
+  - generic: Labels
+  - button "Collapse Labels" [expanded]:
+  - separator
+  - paragraph: No labels
+  - generic: Linked records
+  - button "Collapse Linked records" [expanded]:
+  - separator
+  - paragraph: Not on a record
+  - generic: People
+  - button "Collapse People" [expanded]:
+  - separator
+  - generic: John Doe
+  - generic: Owner
+  - text: Write a message to the team…
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- dialog:
+  - textbox [active]:
+    - /placeholder: Search screens, records and actions
+    - text: BLUTH-1
+  - generic: search
+  - separator
+  - list:
+    - generic: Nothing found
+  - separator
+  - generic: "↑ ↓ to move, Enter to open, Ctrl+Enter in a new tab · > Actions · : Screens · ! Code"

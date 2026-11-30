@@ -1,0 +1,65 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Search":
+    - button "Create":
+    - button "Today, Chat, Notifications":
+      - status: "4"
+    - separator
+    - button "Mail":
+      - status: "2"
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - heading "Import contacts" [level=5]
+  - link "Contacts":
+    - /url: /qapps/Commons/Contacts/List
+    - button "Contacts":
+      - generic: contacts
+      - generic: Contacts
+  - button "Source":
+    - generic: check
+    - generic: Source
+  - button "Mapping":
+    - generic: check
+    - generic: Mapping
+  - button "Options":
+    - generic: check
+    - generic: Options
+  - button "Preview":
+    - generic: check
+    - generic: Preview
+  - generic: edit
+  - generic: Import
+  - generic: Imported
+  - button "Collapse Imported" [expanded]:
+  - separator
+  - progressbar
+  - generic: Created
+  - textbox "Created": "2"
+  - generic: Updated
+  - textbox "Updated": "0"
+  - generic: Skipped
+  - textbox "Skipped": "0"
+  - generic: Failed
+  - textbox "Failed": "0"
+  - link "Open My Contacts":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=BOSS_DEMO_BOOK_JOE
+    - button "Open My Contacts":
+      - generic: contacts
+      - text: Open My Contacts
+  - link "Import another file":
+    - /url: /qapps/Commons/Contacts/Import/Source?importId=1794184689207-28781&fresh=Y
+    - button "Import another file":
+      - generic: upload_file
+      - text: Import another file
+  - button "Back":
+    - generic: Back
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

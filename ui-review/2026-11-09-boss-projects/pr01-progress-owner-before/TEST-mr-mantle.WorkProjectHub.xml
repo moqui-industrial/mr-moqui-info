@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-mantle.WorkProjectHub" tests="7" failures="1" errors="0" skipped="2" time="1.098">
+  <properties><property name="file" value="mr-mantle/test/work/WorkProjectHub.spec.js"/></properties>
+  <testcase name="a project with a member who has a user, and work items" classname="mr-mantle.WorkProjectHub" time="0.394"></testcase>
+  <testcase name="post#ProjectUpdate puts the update on the project&apos;s Chatter, sets its health and tells the other members" classname="mr-mantle.WorkProjectHub" time="0.035"></testcase>
+  <testcase name="get#ProjectActivity: the status changes, comments and updates of the project, newest first and paged" classname="mr-mantle.WorkProjectHub" time="0.088"></testcase>
+  <testcase name="get#ProjectActivity leaves out a Restricted item for a member who is not its party and does not manage the project" classname="mr-mantle.WorkProjectHub" time="0.087"></testcase>
+  <testcase name="get#ProjectHomeCounts: my open, due this week and overdue items, my hours this week, and the projects at risk and milestones soon I manage" classname="mr-mantle.WorkProjectHub" time="0.419"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-mantle/test/work/WorkProjectHub.spec.js:204]
+Condition not satisfied:
+
+hanaDone.myDoneRecent == hanaBefore.myDoneRecent + 2
+|        |            |  |          |            |
+|        undefined    |  |          undefined    NaN
+|                     |  {&quot;myOpen&quot;:1,&quot;dueWeek&quot;:0,&quot;overdue&quot;:0,&quot;reviewsWaiting&quot;:0,&quot;hoursWeek&quot;:0,&quot;expectedWeek&quot;:40,&quot;timesheet...
+|                     false
+{&quot;myOpen&quot;:2,&quot;dueWeek&quot;:0,&quot;overdue&quot;:0,&quot;reviewsWaiting&quot;:0,&quot;hoursWeek&quot;:0,&quot;expectedWeek&quot;:40,&quot;timesheet...
+</failure></testcase>
+  <testcase name="labels: made with a color, a name the organization has already refused, renamed, merged into another and deleted" classname="mr-mantle.WorkProjectHub" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+  <testcase name="templates: one saved from a project, a blank one, both listed with their counts, and a project made from one is a use" classname="mr-mantle.WorkProjectHub" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+</testsuite>

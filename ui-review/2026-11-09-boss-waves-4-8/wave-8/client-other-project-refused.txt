@@ -1,0 +1,32 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Projects":
+      - text: Projects
+      - generic: arrow_drop_down
+    - button "Work items":
+      - text: Work items
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Work item
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Notify History":
+    - button "Sheldon Acme":
+      - generic "Sheldon Acme":
+        - generic: SA
+        - generic "online"
+- main:
+  - generic: Not available
+  - button "Collapse Not available" [expanded]:
+  - separator
+  - paragraph: "Task BLUTH-1 is not available: it does not exist, or you are not one of its people or organizations."
+  - link "Back to Work items":
+    - /url: /qapps/Projects/WorkItems/List
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

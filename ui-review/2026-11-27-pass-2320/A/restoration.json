@@ -1,0 +1,59 @@
+{
+  "importedRow": {
+    "removed": 1,
+    "remaining": []
+  },
+  "definitionsAndSchedules": {
+    "ReviewASearch": [],
+    "ReviewAFirst": [],
+    "ReviewASecond": [],
+    "ReviewAList": [],
+    "seededSchedules": [
+      {
+        "screenScheduledId": "100000",
+        "reportDefinitionId": "rda-board",
+        "paused": "Y"
+      },
+      {
+        "screenScheduledId": "100001",
+        "reportDefinitionId": "rda-board",
+        "paused": "N"
+      },
+      {
+        "screenScheduledId": "100002",
+        "reportDefinitionId": "rda-board",
+        "paused": "N"
+      },
+      {
+        "screenScheduledId": "100003",
+        "reportDefinitionId": "rda-board",
+        "paused": "N"
+      }
+    ]
+  },
+  "effectiveSettings": {
+    "conf": [
+      "Changes",
+      "Changes",
+      "The conf files and the running conf are the same."
+    ],
+    "originalAccount": [
+      {
+        "username": "sec.view.only",
+        "disabled": "N"
+      }
+    ],
+    "receiver": {
+      "attribute": "requests-per-minute",
+      "choices": [],
+      "effective": "600",
+      "group": "receiver",
+      "key": "telemetry/receiver@requests-per-minute",
+      "name": "Requests per minute",
+      "onDisk": "600",
+      "override": null,
+      "source": "default",
+      "subject": ""
+    }
+  }
+}

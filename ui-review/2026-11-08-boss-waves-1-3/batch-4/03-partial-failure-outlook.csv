@@ -1,0 +1,5 @@
+First Name,Last Name,E-mail Address,Notes
+UIReview-PartialOne,Valid,ui-review.partial.one@example.invalid,Valid row before failures.
+UIReview-BadEmailOne,Refused,not an email address,Genuine invalid email: must fail this row.
+UIReview-BadEmailTwo,Refused,bad@@example.invalid,Genuine invalid email: must fail this row.
+UIReview-PartialTwo,Valid,ui-review.partial.two@example.invalid,Valid row after failures; must still import.

@@ -1,0 +1,1205 @@
+path /apps/AppList
+title App List
+focus link AppListAppBasicComms "Comms"
+overlay none
+ ≡ App List                                                                                         john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ [[[ Comms ]]]  [ Round Review App ]  [ Gallery ]  [ Dashboards ]  [ Dev AIDE ]  [ Maps ]  [ System ]  [ Tools ]
+ You are using the terminal UI; the same apps are in the browser under /apps.
+  (33 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/tools/Sql
+title Tools ▸ SQL
+focus drop-down SqlTui/DatabasePickerForm.db "Database"
+overlay none
+ ≡ Tools ▸ SQL                                                                                      john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Database  : [[[transactional (postgres) ▾]]]
+ < Choose database >
+ SQL
+   1
+ Ln 1, Col 1  sql
+          [ ] Allow changes: list the statements that may change data, then run them on confirmation
+ Limit  : [500__]
+ < Run SQL >
+ Query Results
+  (26 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Database
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+path /apps/tools/Sql
+title Tools ▸ SQL
+focus component SqlTui/SqlText "code"
+overlay none
+ ≡ Tools ▸ SQL                                                                                      john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Database  : [transactional (postgres) ▾]
+ < Choose database >
+ SQL
+   1  [[ ]]
+ Ln 1, Col 1  sql
+          [ ] Allow changes: list the statements that may change data, then run them on confirmation
+ Limit  : [500__]
+ < Run SQL >
+ Query Results
+  (26 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/tools/Sql
+title Tools ▸ SQL
+focus component SqlTui/SqlText "code"
+overlay none
+ ≡ Tools ▸ SQL                                                                                      john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Database  : [transactional (postgres) ▾]
+ < Choose database >
+ SQL
+   1
+   2  [[ ]]
+ Ln 2, Col 1  sql  ●
+          [ ] Allow changes: list the statements that may change data, then run them on confirmation
+ Limit  : [500__]
+ < Run SQL >
+ Query Results
+  (25 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/tools/Sql
+title Tools ▸ SQL
+focus component SqlTui/SqlText "code"
+overlay none
+ ≡ Tools ▸ SQL                                                                                      john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Database  : [transactional (postgres) ▾]
+ < Choose database >
+ SQL
+   1
+   2  SELECT 17 AS review_count[[ ]]
+ Ln 2, Col 26  sql  ●
+          [ ] Allow changes: list the statements that may change data, then run them on confirmation
+ Limit  : [500__]
+ < Run SQL >
+ Query Results
+  (25 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/tools/Sql
+title Tools ▸ SQL
+focus component SqlTui/SqlText "code"
+overlay none
+ ≡ Tools ▸ SQL                                                                                      john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Database  : [transactional (postgres) ▾]
+ < Choose database >
+ SQL
+   1
+   2  SELECT 17 AS review_count[[ ]]
+ Ln 2, Col 26  sql  ●  Tab and Shift+Tab move on now
+          [ ] Allow changes: list the statements that may change data, then run them on confirmation
+ Limit  : [500__]
+ < Run SQL >
+ Query Results
+  (25 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/tools/SqlTui?db=group:transactional&limit=500
+title Tools ▸ SQL
+focus drop-down DatabasePickerForm.db "Database"
+overlay none
+message Saved
+ ≡ Tools ▸ SQL                                                                                      john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Database  : [[[transactional (postgres) ▾]]]
+ < Choose database >
+ Showing all 1 results.
+ SQL
+   1
+   2  SELECT 17 AS review_count
+ Ln 1, Col 1  sql
+          [ ] Allow changes: list the statements that may change data, then run them on confirmation
+ Limit  : [500__]
+ < Run SQL >
+ Query Results
+ Result Set 1
+   review_count
+ ───────────────
+   17
+   Rows 1–1 of 1 · Page 1/1
+  (19 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Saved
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+path /apps/tools/SqlTui?db=group:transactional&limit=500
+title Tools ▸ SQL
+focus drop-down DatabasePickerForm.db "Database"
+overlay none
+message Saved
+ ≡ Tools ▸ SQL                                                                                      john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Database  : [[[transactional (postgres) ▾]]]
+ < Choose database >
+ Showing all 1 results.
+ SQL
+   1
+   2  SELECT 17 AS review_count
+ Ln 1, Col 1  sql
+          [ ] Allow changes: list the statements that may change data, then run them on confirmation
+ Limit  : [500__]
+ < Run SQL >
+ Query Results
+ Result Set 1
+   review_count
+ ───────────────
+   17
+   Rows 1–1 of 1 · Page 1/1
+  (19 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Saved
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+path /apps/tools/Schema/Entities
+title Tools ▸ Schema ▸ Entities
+focus drop-down DatabasePickerForm.db "Database"
+overlay none
+ ≡ Tools ▸ Schema ▸ Entities                                                                        john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ │ Filter Regexp  : [______________________________]                                                                  │
+ │ View Option  . : [                      ▾]                                                                         │
+ │ < Filter >                                                                                                         │
+ │   Package     Entity Name               View  Find Auto Screen Detail                                              │
+ │ ──────────────────────────────────────────────────────────────────────                                             │
+ │   moqui.agent AgentApproval             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentArtifact             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentArtifactPart         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentAuditLog             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentConstitutionSnapshot false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentConversation         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentDataset              false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentDatasetItem          false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentDefinition           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentExperiment           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentExperimentResult     false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentHandoff              false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentInput                false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentLesson               false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMcpServer            false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMcpServerTool        false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMcpUserToken         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMemory               false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMessage              false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMessagePart          false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentPushConfig           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentPushDelivery         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentQuestion             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentRemoteA2a            false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentRemoteTask           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentRun                  false Find Auto Screen Detail                                              │
+ │   Rows 1–26 of 600 · Page 1/24                                                                                     │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Database maintenance ─────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Database  : [[[transactional (postgres) ▾]]]                                                                           │
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Database
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+path /apps/tools/Schema/Entities
+title Tools ▸ Schema ▸ Entities
+focus text FilterForm.filterRegexp "Filter Regexp"
+overlay none
+ ≡ Tools ▸ Schema ▸ Entities                                                                        john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ │ Filter Regexp  : [[[RoundReviewAppItem ___________]]]•                                                                 │
+ │ View Option  . : [                      ▾]                                                                         │
+ │ < Filter >                                                                                                         │
+ │   Package     Entity Name               View  Find Auto Screen Detail                                              │
+ │ ──────────────────────────────────────────────────────────────────────                                             │
+ │   moqui.agent AgentApproval             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentArtifact             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentArtifactPart         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentAuditLog             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentConstitutionSnapshot false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentConversation         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentDataset              false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentDatasetItem          false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentDefinition           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentExperiment           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentExperimentResult     false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentHandoff              false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentInput                false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentLesson               false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMcpServer            false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMcpServerTool        false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMcpUserToken         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMemory               false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMessage              false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentMessagePart          false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentPushConfig           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentPushDelivery         false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentQuestion             false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentRemoteA2a            false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentRemoteTask           false Find Auto Screen Detail                                              │
+ │   moqui.agent AgentRun                  false Find Auto Screen Detail                                              │
+ │   Rows 1–26 of 600 · Page 1/24                                                                                     │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Database maintenance ─────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Database  : [transactional (postgres) ▾]                                                                           │
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Filter Regexp
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+path /apps/tools/Schema/Entities?filterRegexp=RoundReviewAppItem&submitButton=submitButton
+title Tools ▸ Schema ▸ Entities
+focus button FilterForm.submitButton "Filter"
+overlay none
+ ≡ Tools ▸ Schema ▸ Entities                                                                        john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Find entities ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Filter Regexp  : [RoundReviewAppItem____________]                                                                  │
+ │ View Option  . : [                      ▾]                                                                         │
+ │ [[< Filter >]]                                                                                                         │
+ │   Package        Entity Name        View  Find Auto Screen Detail                                                  │
+ │ ──────────────────────────────────────────────────────────────────                                                 │
+ │   roundreviewapp RoundReviewAppItem false Find Auto Screen Detail                                                  │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Database maintenance ─────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Database  : [transactional (postgres) ▾]                                                                           │
+ │ < Choose database >                                                                                                │
+ │ Check Tables creates the missing tables, columns, indexes and foreign keys of the entities on this database, and   │
+ │ lists the statements it ran. It does not change or drop anything.                                                  │
+ │ [ Check tables ]                                                                                                   │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (19 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Filter
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/tools/Schema/Entities?filterRegexp=RoundReviewAppItem&submitButton=submitButton
+title Tools ▸ Schema ▸ Entities
+focus list EntityList "EntityList"
+overlay none
+message Found "RoundReviewAppItem"
+ ≡ Tools ▸ Schema ▸ Entities                                                                        john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Find entities ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Filter Regexp  : [RoundReviewAppItem____________]                                                                  │
+ │ View Option  . : [                      ▾]                                                                         │
+ │ < Filter >                                                                                                         │
+ │   Package        Entity Name        View  Find Auto Screen Detail                                                  │
+ │ ──────────────────────────────────────────────────────────────────                                                 │
+ │ ▌ roundreviewapp RoundReviewAppItem false Find Auto Screen Detail                                                  │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Database maintenance ─────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Database  : [transactional (postgres) ▾]                                                                           │
+ │ < Choose database >                                                                                                │
+ │ Check Tables creates the missing tables, columns, indexes and foreign keys of the entities on this database, and   │
+ │ lists the statements it ran. It does not change or drop anything.                                                  │
+ │ [ Check tables ]                                                                                                   │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (19 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Found "RoundReviewAppItem"
+ F1=Help  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+path /apps/tools/Data/Grid?entityName=RoundReviewAppItem&selectedEntity=roundreviewapp.RoundReviewAppItem
+title Tools ▸ Data ▸ Grid
+focus link GridCalc "Calc: the rows as a workbook"
+overlay none
+ ≡ Tools ▸ Data ▸ Grid                                                                              john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ roundreviewapp.RoundReviewAppItem
+ [[Calc: the rows as a workbook]]
+   Item ID                 Item Name        Description                 Review Note          Last Updated Stamp
+ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   DEVA_SEED_01            Seed review                                  Confirmed seed path! 1795655004222      Edit
+   ROUND_REVIEW_APP_DEMO_1 First demo item  An item from the demo data.                      1795655004245      Edit
+   ROUND_REVIEW_APP_DEMO_2 Second demo item                                                  1795655004245      Edit
+   Rows 1–3 of 3 · Page 1/1
+  (27 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/tools/Data/Grid?entityName=RoundReviewAppItem&selectedEntity=roundreviewapp.RoundReviewAppItem
+title Tools ▸ Data ▸ Grid
+focus link GridCalc "Calc: the rows as a workbook"
+overlay none
+ ≡ Tools ▸ Data ▸ Grid                                                                              john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ roundreviewapp.RoundReviewAppItem
+ [[Calc: the rows as a workbook]]
+   Item ID                 Item Name        Description                 Review Note          Last Updated Stamp
+ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   DEVA_SEED_01            Seed review                                  Confirmed seed path! 1795655004222      Edit
+   ROUND_REVIEW_APP_DEMO_1 First demo item  An item from the demo data.                      1795655004245      Edit
+   ROUND_REVIEW_APP_DEMO_2 Second demo item                                                  1795655004245      Edit
+   Rows 1–3 of 3 · Page 1/1
+  (27 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/gallery/QuickNote
+title Gallery ▸ Gallery note
+focus text GalleryNote.noteText "Note"
+overlay none
+ ≡ Gallery ▸ Gallery note                                                                           john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ A note from the shell's quick create. With a record in the screen context it is linked to it.
+ Note  : │[[ ]]
+         │
+         │
+ < Save >
+  (30 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Note
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+path /apps/gallery/QuickNote
+title Gallery ▸ Gallery note
+focus text GalleryNote.noteText "Note"
+overlay none
+ ≡ Gallery ▸ Gallery note                                                                           john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ A note from the shell's quick create. With a record in the screen context it is linked to it.
+ Note  : │Reviewed via terminal[[ ]]                                                                                     •
+         │
+         │
+ < Save >
+  (30 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Note
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+>#1 text      GalleryNote.noteText         Note = "Reviewed via terminal" [changed]
+ #2 button    GalleryNote.saveButton       Save
+--- ok
+path /apps/gallery/QuickNote
+title Gallery ▸ Gallery note
+focus button GalleryNote.saveButton "Save"
+overlay none
+message Gallery: the note would be saved; nothing is written.
+ ≡ Gallery ▸ Gallery note                                                                           john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ A note from the shell's quick create. With a record in the screen context it is linked to it.
+ Note  : │
+         │
+         │
+ [[< Save >]]
+  (30 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Gallery: the note would be saved; nothing is written.
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/gallery/QuickNote
+title Gallery ▸ Gallery note
+focus button GalleryNote.saveButton "Save"
+overlay none
+message Gallery: the note would be saved; nothing is written.
+ ≡ Gallery ▸ Gallery note                                                                           john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ A note from the shell's quick create. With a record in the screen context it is linked to it.
+ Note  : │
+         │
+         │
+ [[< Save >]]
+  (30 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Gallery: the note would be saved; nothing is written.
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/gallery/RecordFiles
+title Gallery ▸ Files
+focus list RecordFilesList "RecordFilesList"
+overlay none
+ ≡ Gallery ▸ Files                                                                                  john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Files ────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ The files of null null: the gallery's stand-in for an app's shared RecordFiles screen, loaded by the record-files  │
+ │ element under null.                                                                                                │
+ │   File           Kind    Size Added     By                                                                         │
+ │ ─────────────────────────────────────────────────────                                                              │
+ │ ▌ spec-sheet.pdf PDF   240 KB Last week John Doe                                                                   │
+ │   photo.png      Image 1.2 MB Yesterday Ada Lovelace                                                               │
+ │   Rows 1–2 of 2 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (26 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+path /apps/gallery/RecordFiles
+title Gallery ▸ Files
+focus list RecordFilesList "RecordFilesList"
+overlay none
+error "README" is not on this screen
+ ≡ Gallery ▸ Files                                                                                  john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Files ────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ The files of null null: the gallery's stand-in for an app's shared RecordFiles screen, loaded by the record-files  │
+ │ element under null.                                                                                                │
+ │   File           Kind    Size Added     By                                                                         │
+ │ ─────────────────────────────────────────────────────                                                              │
+ │ ▌ spec-sheet.pdf PDF   240 KB Last week John Doe                                                                   │
+ │   photo.png      Image 1.2 MB Yesterday Ada Lovelace                                                               │
+ │   Rows 1–2 of 2 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (26 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ! "README" is not on this screen
+ F1=Help  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- error "README" is not on this screen
+>#1 list      RecordFilesList              RecordFilesList (2 rows)
+--- ok
+path /apps/system/Data/Backups
+title System ▸ Data ▸ Backups
+focus dialog BackupNowDialog "Back up now"
+overlay none
+ ≡ System ▸ Data ▸ Backups                                                                          john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Entity data of the instance itself, in Tools:
+ Data export  Data load  Snapshots
+ 1:Imports  2:Exports  3:Export data  [[4:Backups]]
+ Backups
+ What of this instance's data is backed up and how the last backup went, as its run recorded it. Times are in UTC.
+ A database archive is not the whole instance. The .env file and the field-encryption key are not in it: keep a copy of
+ both with the archives, apart from this server, or an archive cannot be restored to a working instance. Files kept
+ outside the database are not in it either.
+ ┌─ Coverage ─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ [[[ Back up now… ]]]                                                                                                   │
+ │ Database  . . . . : Embedded database, run by this server · Embedded database backup                               │
+ │ Schedule  . . . . : Paused: no backup is made on a       Last run  . . . . : No run yet                            │
+ │                     schedule until an instance                                                                     │
+ │                     administrator resumes the job                                                                  │
+ │ Last success  . . : None recorded                        Archives kept . . : 0 archives                            │
+ │ Off-site mirror . : No off-site mirror: the archives are Retention . . . . : Kept: 7 daily, 5 weekly, 12 monthly   │
+ │                     kept on this server only                                 and every yearly one. An older        │
+ │                                                                              archive is removed by the run that    │
+ │                                                                              passes it.                            │
+ │ Restore verified  : No archive has been verified by a restore here: test a restore on another machine              │
+ │ Not included in an archive                                                                                         │
+ │   Not included                          What that means                                                            │
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────│
+ │   The .env file                         The instance's settings and secrets (.env) are not in an archive.          │
+ │   The field-encryption key              Encrypted fields in an archive cannot be read without the key they were e… │
+ │   Resource files                        Files kept outside the database (the runtime directory's resources and co… │
+ │   External databases and search servers A database or a search server this process does not run itself is backed … │
+ │   Rows 1–4 of 4 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Archives ─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ The archives on this server, newest first. An archive is the whole instance's data: it is not downloaded here, and │
+ │ restoring one is done on the server, with the instance stopped.                                                    │
+ │ No archive yet.                                                                                                    │
+ │   Archive Database Kind Kept as Made Size                                                                          │
+ │ ──────────────────────────────────────────                                                                         │
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/system/Data/Backups
+title System ▸ Data ▸ Backups
+focus text BackupNow.reason "Reason"
+overlay dialog "Back up now"
+ ≡ System ▸ Data ▸ Backups                                                                          john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Entity data of the instance itself, in Tools:
+ Data export  Data load  Snapshots
+ 1:Imports  2:Exports  3:Export data  [[4:Backups]]
+ Backups
+ What of this instance's data is backed up and how the last backup went, as its run recorded it. Times are in UTC.
+ A database archive is not the whole instance. The .env file and the field-encryption key are not in it: keep a copy of
+ both with the archives, apart from this server, or an archive cannot be restored to a working instance. Files kept
+ outside the database are not in it either.
+ ┌─ Coverage ─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ [ Back up now… ]                                                                                                   │
+ │ Database  . . . . : Embedded database, run by this server · Embedded database backup                               │
+ │ Schedule  . . . . : Paused: no backup is made on a       Last run  . . . . : No run yet                            │
+ │                                                                                                                    │
+ │    ┌─ Back up now ────────────────────────────────────────────────────────────────────────────────────────────┐    │
+ │ La │ This backs up the whole instance's database: every organization's data, in one archive, kept on this     │    │
+ │ Of │ server with the others. It runs with the instance's own backup settings; nothing is chosen here. It does │    │
+ │    │ not include the .env file, the field-encryption key or resource files.                                   │    │
+ │    │ At most 3 a day, and 30 minutes apart: each backup moves the kept daily archives along.                  │    │
+ │    │ Reason  : [[[ ___________________________________________________________]]]                                 │    │
+ │ Re │ < Back up the whole instance now >                                                                       │    │
+ │ No └──────────────────────────────────────────────────────────────────────────────────────────────────────────┘    │
+ │                                                                                                                    │
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────│
+ │   The .env file                         The instance's settings and secrets (.env) are not in an archive.          │
+ │   The field-encryption key              Encrypted fields in an archive cannot be read without the key they were e… │
+ │   Resource files                        Files kept outside the database (the runtime directory's resources and co… │
+ │   External databases and search servers A database or a search server this process does not run itself is backed … │
+ │   Rows 1–4 of 4 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Archives ─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ The archives on this server, newest first. An archive is the whole instance's data: it is not downloaded here, and │
+ │ restoring one is done on the server, with the instance stopped.                                                    │
+ │ No archive yet.                                                                                                    │
+ │   Archive Database Kind Kept as Made Size                                                                          │
+ │ ──────────────────────────────────────────                                                                         │
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Reason · Kept in the audit log
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+>#1 text      BackupNow.reason             Reason = ""
+ #2 button    BackupNow.submitButton       Back up the whole instance now
+--- ok
+path /apps/system/Data/Backups
+title System ▸ Data ▸ Backups
+focus link widgets/container/link[0] "Data export"
+overlay none
+ ≡ System ▸ Data ▸ Backups                                                                          john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Entity data of the instance itself, in Tools:
+ [[Data export]]  Data load  Snapshots
+ 1:Imports  2:Exports  3:Export data  [[4:Backups]]
+ Backups
+ What of this instance's data is backed up and how the last backup went, as its run recorded it. Times are in UTC.
+ A database archive is not the whole instance. The .env file and the field-encryption key are not in it: keep a copy of
+ both with the archives, apart from this server, or an archive cannot be restored to a working instance. Files kept
+ outside the database are not in it either.
+ ┌─ Coverage ─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ [ Back up now… ]                                                                                                   │
+ │ Database  . . . . : Embedded database, run by this server · Embedded database backup                               │
+ │ Schedule  . . . . : Paused: no backup is made on a       Last run  . . . . : No run yet                            │
+ │                     schedule until an instance                                                                     │
+ │                     administrator resumes the job                                                                  │
+ │ Last success  . . : None recorded                        Archives kept . . : 0 archives                            │
+ │ Off-site mirror . : No off-site mirror: the archives are Retention . . . . : Kept: 7 daily, 5 weekly, 12 monthly   │
+ │                     kept on this server only                                 and every yearly one. An older        │
+ │                                                                              archive is removed by the run that    │
+ │                                                                              passes it.                            │
+ │ Restore verified  : No archive has been verified by a restore here: test a restore on another machine              │
+ │ Not included in an archive                                                                                         │
+ │   Not included                          What that means                                                            │
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────│
+ │   The .env file                         The instance's settings and secrets (.env) are not in an archive.          │
+ │   The field-encryption key              Encrypted fields in an archive cannot be read without the key they were e… │
+ │   Resource files                        Files kept outside the database (the runtime directory's resources and co… │
+ │   External databases and search servers A database or a search server this process does not run itself is backed … │
+ │   Rows 1–4 of 4 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Archives ─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ The archives on this server, newest first. An archive is the whole instance's data: it is not downloaded here, and │
+ │ restoring one is done on the server, with the instance stopped.                                                    │
+ │ No archive yet.                                                                                                    │
+ │   Archive Database Kind Kept as Made Size                                                                          │
+ │ ──────────────────────────────────────────                                                                         │
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/system/Operations/Jobs
+title System ▸ Operations ▸ Jobs
+focus link widgets/container/container[1]/link "Job runs"
+overlay none
+ ≡ System ▸ Operations ▸ Jobs                                                                       john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ [[1:Jobs]]  2:Job runs  3:Notification topics  4:Health
+ Jobs
+ The work this instance does on a schedule: what runs when, what is failing or late, and what is paused. Times are in
+ America/Chicago, the zone schedules are read in. A job its owner registered may be changed here; the others are their
+ owner's deployment.
+ [[Job runs]]
+ ┌─ Service job scheduler ────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Last check: 2026-11-25 19:18                                                                                       │
+ │ Checks performed: 14 · Jobs run: 28                                                                                │
+ │ At last check: 12 active · 7 paused                                                                                │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ 0 failing · 17 late · 7 paused
+ Failing jobs alert through the shipped alert template “Failing job runs”, once it is copied to an owner.
+ Alerts
+ State  : [All             ▾]
+ Owner  : [               ▾]
+ Name . : [________________________]
+ < Find >
+   Job                                      Owner          Schedule                      State                        ▸
+ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   DatabaseAuditPurge                       Not registered At 03:41.                     Scheduled
+   Delete DatabaseAudit rows older than to…
+   DatabaseLoadWrap                         Not registered No schedule                   No schedule: started by its o…
+   Data load with the foreign keys dropped…
+   ExampleSftpLocal_poll                    Not registered Every 15 minutes.             Paused
+   SFTP Poll Example Local
+   ExportEntityDataSnapshot                 Not registered No schedule                   No schedule: started by its o…
+   Export Entity Data Snapshot
+   GeoDataImport                            Not registered No schedule                   No schedule: started by its o…
+   Import a Geo data set
+   GeoDataRefresh                           Not registered No schedule                   No schedule: started by its o…
+   Refresh the imported Geo data
+   ImportEntityDataSnapshot                 Not registered No schedule                   No schedule: started by its o…
+   Import Entity Data Snapshot
+   IndexDataFeedDocuments                   Not registered No schedule                   No schedule: started by its o…
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/system/Operations/Jobs
+title System ▸ Operations ▸ Jobs
+focus text JobFind.term "Name"
+overlay none
+ ≡ System ▸ Operations ▸ Jobs                                                                       john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ [[1:Jobs]]  2:Job runs  3:Notification topics  4:Health
+ Jobs
+ The work this instance does on a schedule: what runs when, what is failing or late, and what is paused. Times are in
+ America/Chicago, the zone schedules are read in. A job its owner registered may be changed here; the others are their
+ owner's deployment.
+ Job runs
+ ┌─ Service job scheduler ────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Last check: 2026-11-25 19:18                                                                                       │
+ │ Checks performed: 14 · Jobs run: 28                                                                                │
+ │ At last check: 12 active · 7 paused                                                                                │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ 0 failing · 17 late · 7 paused
+ Failing jobs alert through the shipped alert template “Failing job runs”, once it is copied to an owner.
+ Alerts
+ State  : [All             ▾]
+ Owner  : [               ▾]
+ Name . : [[[telemetry ______________]]]•
+ < Find >
+   Job                                      Owner          Schedule                      State                        ▸
+ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   DatabaseAuditPurge                       Not registered At 03:41.                     Scheduled
+   Delete DatabaseAudit rows older than to…
+   DatabaseLoadWrap                         Not registered No schedule                   No schedule: started by its o…
+   Data load with the foreign keys dropped…
+   ExampleSftpLocal_poll                    Not registered Every 15 minutes.             Paused
+   SFTP Poll Example Local
+   ExportEntityDataSnapshot                 Not registered No schedule                   No schedule: started by its o…
+   Export Entity Data Snapshot
+   GeoDataImport                            Not registered No schedule                   No schedule: started by its o…
+   Import a Geo data set
+   GeoDataRefresh                           Not registered No schedule                   No schedule: started by its o…
+   Refresh the imported Geo data
+   ImportEntityDataSnapshot                 Not registered No schedule                   No schedule: started by its o…
+   Import Entity Data Snapshot
+   IndexDataFeedDocuments                   Not registered No schedule                   No schedule: started by its o…
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Name
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+path /apps/system/Operations/Jobs?state=all&submitButton=submitButton&term=telemetry
+title System ▸ Operations ▸ Jobs
+focus button JobFind.submitButton "Find"
+overlay none
+ ≡ System ▸ Operations ▸ Jobs                                                                       john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ [[1:Jobs]]  2:Job runs  3:Notification topics  4:Health
+ Jobs
+ The work this instance does on a schedule: what runs when, what is failing or late, and what is paused. Times are in
+ America/Chicago, the zone schedules are read in. A job its owner registered may be changed here; the others are their
+ owner's deployment.
+ Job runs
+ ┌─ Service job scheduler ────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Last check: 2026-11-25 19:18                                                                                       │
+ │ Checks performed: 14 · Jobs run: 28                                                                                │
+ │ At last check: 12 active · 7 paused                                                                                │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ 0 failing · 2 late · 0 paused
+ Failing jobs alert through the shipped alert template “Failing job runs”, once it is copied to an owner.
+ Alerts
+ State  : [All             ▾]
+ Owner  : [               ▾]
+ Name . : [telemetry_______________]
+ [[< Find >]]
+   Job                                      Owner          Schedule                     State                         ▸
+ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   clean_TelemetryData_daily                Not registered At 02:15.                    Late: due since 2026-11-25 02:…
+   Apply configured telemetry retention
+   rollup_TelemetryMetrics_hourly           Not registered At minute 5 past every hour. Late: due since 2026-11-25 19:…
+   Roll telemetry minute metrics into hour…
+   scrape_TelemetryTargets_minute           Not registered Every minute.                Due: starts at the scheduler's…
+   Scrape Prometheus-text targets whose in…
+   Rows 1–3 of 3 · Page 1/1
+  (8 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Find
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/system/Operations/Jobs?state=all&submitButton=submitButton&term=telemetry
+title System ▸ Operations ▸ Jobs
+focus list JobList "JobList"
+overlay none
+message Found "clean_TelemetryData_daily"
+ ≡ System ▸ Operations ▸ Jobs                                                                       john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ [[1:Jobs]]  2:Job runs  3:Notification topics  4:Health
+ Jobs
+ The work this instance does on a schedule: what runs when, what is failing or late, and what is paused. Times are in
+ America/Chicago, the zone schedules are read in. A job its owner registered may be changed here; the others are their
+ owner's deployment.
+ Job runs
+ ┌─ Service job scheduler ────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Last check: 2026-11-25 19:18                                                                                       │
+ │ Checks performed: 14 · Jobs run: 28                                                                                │
+ │ At last check: 12 active · 7 paused                                                                                │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ 0 failing · 2 late · 0 paused
+ Failing jobs alert through the shipped alert template “Failing job runs”, once it is copied to an owner.
+ Alerts
+ State  : [All             ▾]
+ Owner  : [               ▾]
+ Name . : [telemetry_______________]
+ < Find >
+   Job                                      Owner          Schedule                     State                         ▸
+ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▌ clean_TelemetryData_daily                Not registered At 02:15.                    Late: due since 2026-11-25 02:…
+ ▌ Apply configured telemetry retention
+   rollup_TelemetryMetrics_hourly           Not registered At minute 5 past every hour. Late: due since 2026-11-25 19:…
+   Roll telemetry minute metrics into hour…
+   scrape_TelemetryTargets_minute           Not registered Every minute.                Due: starts at the scheduler's…
+   Scrape Prometheus-text targets whose in…
+   Rows 1–3 of 3 · Page 1/1
+  (8 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Found "clean_TelemetryData_daily"
+ F1=Help  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+path /apps/system/Operations/JobDetail?jobName=clean_TelemetryData_daily
+title System ▸ Operations ▸ Job
+focus link widgets/container/container[2]/link[0] "Runs"
+overlay none
+ ≡ System ▸ Operations ▸ Job                                                                        john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Jobs  2:Job runs  3:Notification topics  4:Health
+ Apply configured telemetry retention
+ clean_TelemetryData_daily
+ Late: due since 2026-11-25 02:15
+ [[Runs]]  Jobs
+ ┌─ Run ──────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Run now: No recovery is registered for this job: it is recovered by its owner, or by an instance administrator     │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Configuration ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │                                                                                                                    │
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────│
+ │   Owner               Not registered                                                                               │
+ │   What it does        Apply configured telemetry retention                                                         │
+ │   Service             org.moqui.monitor.TelemetryServices.clean#TelemetryData (its owner’s: not changed here)      │
+ │   Schedule            At 02:15. (0 15 2 * * ?, in America/Chicago)                                                 │
+ │   Next run            2026-11-26 02:15 (America/Chicago)                                                           │
+ │   Wait after an error 5 minutes                                                                                    │
+ │   Lock expiry         1440 minutes: only then, or when its server is gone, does the scheduler take over the lock … │
+ │   Rows 1–7 of 7 · Page 1/1                                                                                         │
+ │ Its owner registered nothing an administrator changes here: it is its owner's deployment, or an instance           │
+ │ administrator's in Tools.                                                                                          │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Parameters ───────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ It runs with its service's defaults.                                                                               │
+ │   Parameter Value Set by                                                                                           │
+ │ ──────────────────────────                                                                                         │
+ │   No rows match                                                                                                    │
+ │   Rows 0 of 0                                                                                                      │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Notifications ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Nobody is told when its runs end.                                                                                  │
+ │   User Notifications                                                                                               │
+ │ ──────────────────────                                                                                             │
+ │   No rows match                                                                                                    │
+ │   Rows 0 of 0                                                                                                      │
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/system/Operations/JobRuns?jobName=clean_TelemetryData_daily
+title System ▸ Operations ▸ Job runs
+focus link widgets/container/container[1]/link "Jobs"
+overlay none
+ ≡ System ▸ Operations ▸ Job runs                                                                   john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Jobs  [[2:Job runs]]  3:Notification topics  4:Health
+ Job runs
+ What each run of a job came to. Times are in America/Chicago. A run's messages, its results as text and its parameters
+ are not listed here.
+ [[Jobs]]
+ Job . . : [clean_TelemetryData_daily___________]
+ State . : [All                    ▾]
+ From  . : [__________________]
+ Before  : [__________________]
+ < Find >
+ No run matches.
+   Run Job Started Took State Failure Result counts
+ ───────────────────────────────────────────────────
+   No rows match
+   Rows 0 of 0
+  (20 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/system/Operations/JobRuns?jobName=clean_TelemetryData_daily
+title System ▸ Operations ▸ Job runs
+focus link widgets/container/container[1]/link "Jobs"
+overlay none
+ ≡ System ▸ Operations ▸ Job runs                                                                   john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Jobs  [[2:Job runs]]  3:Notification topics  4:Health
+ Job runs
+ What each run of a job came to. Times are in America/Chicago. A run's messages, its results as text and its parameters
+ are not listed here.
+ [[Jobs]]
+ Job . . : [clean_TelemetryData_daily___________]
+ State . : [All                    ▾]
+ From  . : [__________________]
+ Before  : [__________________]
+ < Find >
+ No run matches.
+   Run Job Started Took State Failure Result counts
+ ───────────────────────────────────────────────────
+   No rows match
+   Rows 0 of 0
+  (20 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/system/Operations/Topics
+title System ▸ Operations ▸ Notification topics
+focus text TopicFind.term "Topic"
+overlay none
+ ≡ System ▸ Operations ▸ Notification topics                                                        john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Jobs  2:Job runs  [[3:Notification topics]]  4:Health
+ Notification topics
+ What people are notified about, and how each topic is delivered when a person has chosen nothing. A topic its owner
+ registered may be changed here. Each person's own choices are in their notification settings.
+ Topic  : [[[ _____________________________]]]
+ < Find >
+   Topic                                    Owner          Kind                                     Delivery when a pe▸
+ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   A chat message reminder                  Not registered Private · Notifications                  In app: Yes · Emai…
+   ChatReminder
+   A chat room join request decided         Not registered Private · Notifications                  In app: Yes · Emai…
+   ChatJoinDecision
+   A chat room's text member gets no texts  Not registered Private · Notifications                  In app: Yes · Emai…
+   ChatTextMember
+   A deployment waits for approval or ended Not registered Open · Notifications                     In app: Yes · Emai…
+   GitDeployment
+   A push mirror's pushes fail              Not registered Open · Notifications                     In app: Yes · Emai…
+   GitMirrorFailure
+   A scheduled chat message was not sent    Not registered Private · Notifications                  In app: Yes · Emai…
+   ChatScheduleFailed
+   A vault you are a member of is being re… Not registered Private · Notifications                  In app: Yes · Emai…
+   VaultRecovery
+   Agent Inbox                              Not registered Open · Notifications                     In app: Yes · Emai…
+   AgentInbox
+   Agent Run                                Not registered Open · Notifications                     In app: Yes · Emai…
+   AgentRun
+   Asks to join a chat room                 Not registered Private · Notifications                  In app: Yes · Emai…
+   ChatJoinRequest
+   Data load with foreign keys dropped and… Not registered Private · Updates                        In app: Yes · Emai…
+   DatabaseLoadWrap
+   Database Job                             Not registered Private · Updates                        In app: Yes · Emai…
+   DatabaseJob
+   Dev AIDE reload                          Not registered Open · Notifications                     In app: Yes (not s…
+   DevReload
+   Edge node: a new node took over a pairi… Not registered Private · Updates                        In app: No · Email…
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Topic
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+path /apps/system/Operations/Topics
+title System ▸ Operations ▸ Notification topics
+focus text TopicFind.term "Topic"
+overlay none
+ ≡ System ▸ Operations ▸ Notification topics                                                        john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Jobs  2:Job runs  [[3:Notification topics]]  4:Health
+ Notification topics
+ What people are notified about, and how each topic is delivered when a person has chosen nothing. A topic its owner
+ registered may be changed here. Each person's own choices are in their notification settings.
+ Topic  : [[[ChatMention __________________]]]•
+ < Find >
+   Topic                                    Owner          Kind                                     Delivery when a pe▸
+ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   A chat message reminder                  Not registered Private · Notifications                  In app: Yes · Emai…
+   ChatReminder
+   A chat room join request decided         Not registered Private · Notifications                  In app: Yes · Emai…
+   ChatJoinDecision
+   A chat room's text member gets no texts  Not registered Private · Notifications                  In app: Yes · Emai…
+   ChatTextMember
+   A deployment waits for approval or ended Not registered Open · Notifications                     In app: Yes · Emai…
+   GitDeployment
+   A push mirror's pushes fail              Not registered Open · Notifications                     In app: Yes · Emai…
+   GitMirrorFailure
+   A scheduled chat message was not sent    Not registered Private · Notifications                  In app: Yes · Emai…
+   ChatScheduleFailed
+   A vault you are a member of is being re… Not registered Private · Notifications                  In app: Yes · Emai…
+   VaultRecovery
+   Agent Inbox                              Not registered Open · Notifications                     In app: Yes · Emai…
+   AgentInbox
+   Agent Run                                Not registered Open · Notifications                     In app: Yes · Emai…
+   AgentRun
+   Asks to join a chat room                 Not registered Private · Notifications                  In app: Yes · Emai…
+   ChatJoinRequest
+   Data load with foreign keys dropped and… Not registered Private · Updates                        In app: Yes · Emai…
+   DatabaseLoadWrap
+   Database Job                             Not registered Private · Updates                        In app: Yes · Emai…
+   DatabaseJob
+   Dev AIDE reload                          Not registered Open · Notifications                     In app: Yes (not s…
+   DevReload
+   Edge node: a new node took over a pairi… Not registered Private · Updates                        In app: No · Email…
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Topic
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+path /apps/system/Operations/Topics?submitButton=submitButton&term=ChatMention
+title System ▸ Operations ▸ Notification topics
+focus button TopicFind.submitButton "Find"
+overlay none
+ ≡ System ▸ Operations ▸ Notification topics                                                        john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Jobs  2:Job runs  [[3:Notification topics]]  4:Health
+ Notification topics
+ What people are notified about, and how each topic is delivered when a person has chosen nothing. A topic its owner
+ registered may be changed here. Each person's own choices are in their notification settings.
+ Topic  : [ChatMention___________________]
+ [[< Find >]]
+   Topic                    Owner          Kind                    Delivery when a person chose nothing     Users with▸
+ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   Mentioned in a Chat Room Not registered Private · Notifications In app: Yes · Email: No email template … 0
+   ChatMention
+   Rows 1–1 of 1 · Page 1/1
+  (24 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Find
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/system/Operations/Topics?submitButton=submitButton&term=ChatMention
+title System ▸ Operations ▸ Notification topics
+focus list TopicList "TopicList"
+overlay none
+message Found "ChatMention"
+ ≡ System ▸ Operations ▸ Notification topics                                                        john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Jobs  2:Job runs  [[3:Notification topics]]  4:Health
+ Notification topics
+ What people are notified about, and how each topic is delivered when a person has chosen nothing. A topic its owner
+ registered may be changed here. Each person's own choices are in their notification settings.
+ Topic  : [ChatMention___________________]
+ < Find >
+   Topic                    Owner          Kind                    Delivery when a person chose nothing     Users with▸
+ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▌ Mentioned in a Chat Room Not registered Private · Notifications In app: Yes · Email: No email template … 0
+ ▌ ChatMention
+   Rows 1–1 of 1 · Page 1/1
+  (24 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Found "ChatMention"
+ F1=Help  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+path /apps/system/Operations/TopicDetail?topic=ChatMention
+title System ▸ Operations ▸ Notification topic
+focus link widgets/container/container[1]/link "Topics"
+overlay none
+ ≡ System ▸ Operations ▸ Notification topic                                                         john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Jobs  2:Job runs  3:Notification topics  4:Health
+ Mentioned in a Chat Room
+ ChatMention
+ [[Topics]]
+ ┌─ Delivery defaults ────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │                                                                                                                    │
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────│
+ │   Owner                Not registered                                                                              │
+ │   Kind                 Private: for those a notification is sent to, and a user set to receive every message of t… │
+ │   Users with a setting 0                                                                                           │
+ │   Rows 1–3 of 3 · Page 1/1                                                                                         │
+ │ Its owner registered nothing an administrator changes here.                                                        │
+ │   Setting                         Value                                                                            │
+ │ ───────────────────────────────────────────────────────────                                                        │
+ │   Description                     Mentioned in a Chat Room                                                         │
+ │   Shown as an alert               Yes                                                                              │
+ │   The alert stays until dismissed Not set                                                                          │
+ │   Kept in the notification list   Yes                                                                              │
+ │   In app, by default              Yes                                                                              │
+ │   By email, by default            Not set                                                                          │
+ │   By push, by default             Not set                                                                          │
+ │   In the daily digest, by default Not set                                                                          │
+ │   Rows 1–8 of 8 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Subscriptions ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Its owner registered no audience an administrator subscribes here: each user sets their own in their notification  │
+ │ settings.                                                                                                          │
+ │   User In app Email Digest Every message                                                                           │
+ │ ───────────────────────────────────────────                                                                        │
+ │   No rows match                                                                                                    │
+ │   Rows 0 of 0                                                                                                      │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (3 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/system/Operations/TopicDetail?topic=ChatMention
+title System ▸ Operations ▸ Notification topic
+focus link widgets/container/container[1]/link "Topics"
+overlay none
+ ≡ System ▸ Operations ▸ Notification topic                                                         john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Jobs  2:Job runs  3:Notification topics  4:Health
+ Mentioned in a Chat Room
+ ChatMention
+ [[Topics]]
+ ┌─ Delivery defaults ────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │                                                                                                                    │
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────│
+ │   Owner                Not registered                                                                              │
+ │   Kind                 Private: for those a notification is sent to, and a user set to receive every message of t… │
+ │   Users with a setting 0                                                                                           │
+ │   Rows 1–3 of 3 · Page 1/1                                                                                         │
+ │ Its owner registered nothing an administrator changes here.                                                        │
+ │   Setting                         Value                                                                            │
+ │ ───────────────────────────────────────────────────────────                                                        │
+ │   Description                     Mentioned in a Chat Room                                                         │
+ │   Shown as an alert               Yes                                                                              │
+ │   The alert stays until dismissed Not set                                                                          │
+ │   Kept in the notification list   Yes                                                                              │
+ │   In app, by default              Yes                                                                              │
+ │   By email, by default            Not set                                                                          │
+ │   By push, by default             Not set                                                                          │
+ │   In the daily digest, by default Not set                                                                          │
+ │   Rows 1–8 of 8 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Subscriptions ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Its owner registered no audience an administrator subscribes here: each user sets their own in their notification  │
+ │ settings.                                                                                                          │
+ │   User In app Email Digest Every message                                                                           │
+ │ ───────────────────────────────────────────                                                                        │
+ │   No rows match                                                                                                    │
+ │   Rows 0 of 0                                                                                                      │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (3 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/system/Monitor/Checks
+title System ▸ Monitor ▸ Checks
+focus link widgets/link "Checks dashboard"
+overlay none
+ ≡ System ▸ Monitor ▸ Checks                                                                        john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Pulled telemetry
+ Scrape targets are Prometheus-text endpoints read into otel_metrics. Synthetic checks are HTTP requests, each recorded
+ as a trace that is kept whatever the sample ratio. Jobs run each minute and take each target or check whose interval
+ has passed. A failure is shown on its row and does not stop the others. A target or check reaches loopback and private
+ addresses only with Private network Yes (on a production instance; elsewhere also when it is empty), which needs the
+ MONITOR_PRIVATE_NETWORK permission; link-local and cloud metadata addresses are never reached.
+ [[Checks dashboard]]
+ Synthetic checks
+   Check           Name           URL                             Method         Status       Body contains Every (s) ▸
+ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   closeout-status Local status   http://127.0.0.1:19866/status   GET            200                        60
+   Rows 1–1 of 1 · Page 1/1
+ * Check ID . . . . : [____________________]
+ Name . . . . . . . : [______________________________]
+ URL  . . . . . . . : [____________________________________________________________]
+ Method . . . . . . : [           ▾]
+ Expected status  . : [200_]
+ Body contains  . . : [______________________________]
+ Every (seconds)  . : [60____]
+ Timeout (seconds)  : [10__]
+ Private network  . : [           ▾]
+ < Add check >
+ Scrape targets
+   Target URL Service Every (s) Timeout (s) Enabled Private network Last Result At Metrics
+ ─────────────────────────────────────────────────────────────────────────────────────────────
+   No rows match
+   Rows 0 of 0
+ The bearer token is stored encrypted and never shown; scraped series are tagged source.id scrape:TARGET. The first
+ scrape of a counter or histogram is its baseline, so its data starts with the second scrape.
+ * Target ID  . . . : [____________________]
+ URL  . . . . . . . : [____________________________________________________________]
+ Service name . . . : [______________________________]
+ Every (seconds)  . : [60____]
+ Timeout (seconds)  : [10__]
+ Bearer token . . . : [______________________________]
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/system/Monitor/Checks
+title System ▸ Monitor ▸ Checks
+focus list SyntheticChecks "SyntheticChecks"
+overlay none
+message Found "closeout-status"
+ ≡ System ▸ Monitor ▸ Checks                                                                        john.doe  Wed 19:19
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Pulled telemetry
+ Scrape targets are Prometheus-text endpoints read into otel_metrics. Synthetic checks are HTTP requests, each recorded
+ as a trace that is kept whatever the sample ratio. Jobs run each minute and take each target or check whose interval
+ has passed. A failure is shown on its row and does not stop the others. A target or check reaches loopback and private
+ addresses only with Private network Yes (on a production instance; elsewhere also when it is empty), which needs the
+ MONITOR_PRIVATE_NETWORK permission; link-local and cloud metadata addresses are never reached.
+ Checks dashboard
+ Synthetic checks
+   Check           Name           URL                             Method         Status       Body contains Every (s) ▸
+ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▌ closeout-status Local status   http://127.0.0.1:19866/status   GET            200                        60
+   Rows 1–1 of 1 · Page 1/1
+ * Check ID . . . . : [____________________]
+ Name . . . . . . . : [______________________________]
+ URL  . . . . . . . : [____________________________________________________________]
+ Method . . . . . . : [           ▾]
+ Expected status  . : [200_]
+ Body contains  . . : [______________________________]
+ Every (seconds)  . : [60____]
+ Timeout (seconds)  : [10__]
+ Private network  . : [           ▾]
+ < Add check >
+ Scrape targets
+   Target URL Service Every (s) Timeout (s) Enabled Private network Last Result At Metrics
+ ─────────────────────────────────────────────────────────────────────────────────────────────
+   No rows match
+   Rows 0 of 0
+ The bearer token is stored encrypted and never shown; scraped series are tagged source.id scrape:TARGET. The first
+ scrape of a counter or histogram is its baseline, so its data starts with the second scrape.
+ * Target ID  . . . : [____________________]
+ URL  . . . . . . . : [____________________________________________________________]
+ Service name . . . : [______________________________]
+ Every (seconds)  . : [60____]
+ Timeout (seconds)  : [10__]
+ Bearer token . . . : [______________________________]
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Found "closeout-status"
+ F1=Help  e=Edit row  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links
+--- ok
+ #1 link      widgets/link                 Checks dashboard
+>#2 list      SyntheticChecks              SyntheticChecks (1 rows)
+ #3 text      CreateCheck.checkId          Check ID = "" [required]
+ #4 text      CreateCheck.name             Name = ""
+ #5 text      CreateCheck.url              URL = ""
+ #6 drop-down CreateCheck.method           Method = ""
+ #7 text      CreateCheck.expectStatus     Expected status = "200"
+ #8 text      CreateCheck.expectBodyContains Body contains = ""
+ #9 text      CreateCheck.intervalSeconds  Every (seconds) = "60"
+ #10 text      CreateCheck.timeoutSeconds   Timeout (seconds) = "10"
+ #11 drop-down CreateCheck.allowPrivateNetwork Private network = ""
+ #12 button    CreateCheck.submitButton     Add check
+ #13 list      ScrapeTargets                ScrapeTargets (0 rows)
+ #14 text      CreateTarget.targetId        Target ID = "" [required]
+ #15 text      CreateTarget.url             URL = ""
+ #16 text      CreateTarget.serviceName     Service name = ""
+ #17 text      CreateTarget.intervalSeconds Every (seconds) = "60"
+ #18 text      CreateTarget.timeoutSeconds  Timeout (seconds) = "10"
+ #19 text      CreateTarget.bearerToken     Bearer token = ""
+ #20 drop-down CreateTarget.allowPrivateNetwork Private network = ""
+ #21 button    CreateTarget.submitButton    Add target
+--- ok
+closed
+--- ok

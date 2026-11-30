@@ -1,0 +1,27 @@
+{
+  "screenPathList" : [ "apps", "Warehouse", "Inventory", "Availability", "Locations" ],
+  "screenParameters" : {
+    "appRoot" : "Warehouse",
+    "facilityId" : "PRD_UI_MFG_FAC",
+    "organizationPartyId" : "ORG_ZIZI_RETAIL",
+    "productId" : "PRD_UI_MFG_RM"
+  },
+  "screenUrl" : "/apps/Warehouse/Inventory/Availability/Locations?appRoot=Warehouse&facilityId=PRD_UI_MFG_FAC&organizationPartyId=ORG_ZIZI_RETAIL&productId=PRD_UI_MFG_RM",
+  "messageInfos" : [ {
+    "message" : "Moved 1 from Asset PRD_UI_BOUNDARY_ASSET from REVIEW_FROM  [ : : : : ]  to Asset PRD_UI_BOUNDARY_ASSET REVIEW_TO  [ : : : : ] .",
+    "type" : "info"
+  }, {
+    "message" : "PRD_UI_BOUNDARY_ASSET: moved to REVIEW_TO",
+    "type" : "success"
+  } ],
+  "currentParameters" : {
+    "_requestBodyText" : "{\"assetIdList\":[\"PRD_UI_BOUNDARY_ASSET\"],\"facilityId\":\"PRD_UI_MFG_FAC\",\"operationKey\":\"PRD_UI_WH_MOVE_1794280255478\",\"productId\":\"PRD_UI_MFG_RM\",\"reason\":\"Owning Warehouse guard counterpart\",\"toLocationSeqId\":\"REVIEW_TO\"}",
+    "assetIdList" : "PRD_UI_BOUNDARY_ASSET",
+    "facilityId" : "PRD_UI_MFG_FAC",
+    "operationKey" : "PRD_UI_WH_MOVE_1794280255478",
+    "productId" : "PRD_UI_MFG_RM",
+    "reason" : "Owning Warehouse guard counterpart",
+    "toLocationSeqId" : "REVIEW_TO"
+  },
+  "messages" : "Moved 1 from Asset PRD_UI_BOUNDARY_ASSET from REVIEW_FROM  [ : : : : ]  to Asset PRD_UI_BOUNDARY_ASSET REVIEW_TO  [ : : : : ] .\nPRD_UI_BOUNDARY_ASSET: moved to REVIEW_TO"
+}

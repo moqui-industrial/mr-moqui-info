@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-mantle.WorkManualTimeBilling" tests="2" failures="2" errors="0" skipped="0" time="0.802">
+  <properties><property name="file" value="mr-mantle/test/work/WorkManualTimeBilling.spec.js"/></properties>
+  <testcase name="&quot;worker&quot; grouping links manual-rate sources exactly once and releases them on line removal and cancellation" classname="mr-mantle.WorkManualTimeBilling" time="0.517"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-mantle/test/work/WorkManualTimeBilling.spec.js:78]
+Condition not satisfied:
+
+linked.every(row =&gt; row.invoiceId === created.invoiceId &amp;&amp; row.seq)
+|      |
+|      false
+[{&quot;invoiceId&quot;:null,&quot;seq&quot;:null},{&quot;invoiceId&quot;:null,&quot;seq&quot;:null},{&quot;invoiceId&quot;:null,&quot;seq&quot;:null}]
+</failure></testcase>
+  <testcase name="&quot;all&quot; grouping links manual-rate sources exactly once and releases them on line removal and cancellation" classname="mr-mantle.WorkManualTimeBilling" time="0.064"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-mantle/test/work/WorkManualTimeBilling.spec.js:78]
+Condition not satisfied:
+
+linked.every(row =&gt; row.invoiceId === created.invoiceId &amp;&amp; row.seq)
+|      |
+|      false
+[{&quot;invoiceId&quot;:null,&quot;seq&quot;:null},{&quot;invoiceId&quot;:null,&quot;seq&quot;:null},{&quot;invoiceId&quot;:null,&quot;seq&quot;:null}]
+</failure></testcase>
+</testsuite>

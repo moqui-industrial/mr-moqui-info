@@ -1,0 +1,126 @@
+{
+  "testAndRepair": {
+    "localFixture": {
+      "errors": null,
+      "messages": "Conf reloaded: 1 change(s) live, 0 waiting for a restart",
+      "http": null
+    },
+    "reader": {
+      "errors": "User 100000 is not authorized for AT_XML_SCREEN_TRANS [component://tools/screen/Tools/Database/Connections.xml/storeConnection] action all",
+      "messages": null,
+      "http": 403
+    },
+    "save": {
+      "errors": null,
+      "messages": "Connection reviewa_connection saved",
+      "http": null
+    },
+    "test": {
+      "errors": null,
+      "messages": "Connected: PostgreSQL 18.7 (Debian 18.7-1.pgdg13+5) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+      "http": null
+    },
+    "list": [
+      {
+        "value": "group:transactional",
+        "label": "transactional (postgres)"
+      },
+      {
+        "value": "group:content",
+        "label": "content (postgres)"
+      },
+      {
+        "value": "ext:reviewa_connection",
+        "label": "Review A local Postgres (external)"
+      }
+    ],
+    "query": {
+      "cancelled": false,
+      "results": [
+        {
+          "seq": 1,
+          "sql": "select 17 as review_value",
+          "givesRows": false,
+          "columns": [],
+          "records": [],
+          "limitReached": false,
+          "rowsAffected": null,
+          "durationMs": 3,
+          "error": "a read-only run on this connection needs the role moqui_sql_reader, which the server does not have: its administrator makes it (NOLOGIN, granted pg_read_all_data and pg_monitor)",
+          "rerunnable": false,
+          "skipped": false,
+          "rolledBack": false,
+          "auditId": "100094"
+        }
+      ],
+      "rolledBack": false,
+      "runId": "fdcf53c7586f4666b773c9e59c266d42",
+      "timedOut": false,
+      "errors": null
+    },
+    "broken": {
+      "errors": null,
+      "messages": "Connection reviewa_connection saved",
+      "http": null
+    },
+    "failedTest": {
+      "errors": null,
+      "messages": "Not connected: The connection did not open (the server log has the detail)",
+      "http": null
+    },
+    "restored": {
+      "errors": null,
+      "messages": "Connection reviewa_connection saved",
+      "http": null
+    },
+    "retested": {
+      "errors": null,
+      "messages": "Connected: PostgreSQL 18.7 (Debian 18.7-1.pgdg13+5) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+      "http": null
+    },
+    "retried": {
+      "cancelled": false,
+      "results": [
+        {
+          "seq": 1,
+          "sql": "select 43 as review_value",
+          "givesRows": false,
+          "columns": [],
+          "records": [],
+          "limitReached": false,
+          "rowsAffected": null,
+          "durationMs": 2,
+          "error": "a read-only run on this connection needs the role moqui_sql_reader, which the server does not have: its administrator makes it (NOLOGIN, granted pg_read_all_data and pg_monitor)",
+          "rerunnable": false,
+          "skipped": false,
+          "rolledBack": false,
+          "auditId": "100099"
+        }
+      ],
+      "rolledBack": false,
+      "runId": "61d94d43729c462b84abdef01099fc5d",
+      "timedOut": false,
+      "errors": null
+    },
+    "restoreConf": {
+      "errors": null,
+      "messages": "Conf reloaded: 1 change(s) live, 0 waiting for a restart",
+      "http": null
+    },
+    "delete": {
+      "errors": null,
+      "messages": "Connection deleted",
+      "http": null
+    },
+    "after": [
+      {
+        "value": "group:transactional",
+        "label": "transactional (postgres)"
+      },
+      {
+        "value": "group:content",
+        "label": "content (postgres)"
+      }
+    ]
+  }
+}

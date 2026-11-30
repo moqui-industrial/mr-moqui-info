@@ -1,0 +1,16 @@
+ProductsPriceFixtures > the sample sale is available to scoped transaction statistics  PASSED (0.02s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 1.52s
+2026-11-10 05:11:28.685  WARN   [moqui-http] moqui_llm::run::pool  the agent pool runs 2 of the 8 concurrent runs llm-facade limits max-concurrent-runs asks for: the connection pool has room for no more beside the request and service workers
+Serving http://127.0.0.1:57821 (Ctrl-C to stop)
+2026-11-10 05:11:28.689  ERROR  [tokio-rt-worker] host::grpc_listen  could not bind the gRPC listener (OTLP/gRPC receiver) on 127.0.0.1:4317: Address already in use (os error 48)
+2026-11-10 05:13:27.708  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:13:27.708  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:13:27.709  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100409 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:14:27.719  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:14:27.719  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:14:27.728  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100410 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:17:28.032  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:17:28.032  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:17:28.033  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100417 errors=no service named org.moqui.impl.CallServices.expire#Calls
+Stopped

@@ -1,0 +1,5 @@
+2026-11-10 04:45:54.593  INFO   [main] host::test_client  {"boundaries":[{"tab":"Movements","productsStatus":200,"warehouseStatus":200},{"tab":"Reservations","productsStatus":200,"warehouseStatus":200},{"transition":"choices","nonholderStatus":403,"holderStatus":200,"holderText":"[ {\n  \"value\" : \"ORG_ZIZI_SERVICES\",\n  \"label\" : \"Ziziwork Services\"\n} ]"},{"transition":"reportChoices","nonholderStatus":403,"holderStatus":200,"holderText":"[ {\n  \"value\" : \"BOSS_PRD_WH\",\n  \"label\" : \"Services stock warehouse\"\n} ]"},{"transition":"inventoryChoices","nonholderStatus":403,"holderStatus":200,"holderText":"[ {\n  \"value\" : \"BOSS_PRD_OWN\",\n  \"label\" : \"Services catalog sample · BOSS_PRD_OWN\"\n} ]"}],"repairStatus":500,"unchangedAsset":[{"assetId":"BOSS_COST_STOCK","acquireCost":8,"quantityOnHandTotal":5,"_stamp":"2026-11-10T02:50:52.209Z"}]}
+EngineeringFollowup > direct operational stock tabs and valuation helpers retain their owning authority  PASSED (0.21s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.25s
+Output: /tmp/products-review-native/out/followup-boundaries

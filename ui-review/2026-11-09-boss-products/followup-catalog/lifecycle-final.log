@@ -1,0 +1,10 @@
+2026-11-10 04:49:57.669  WARN   [main] host::test_client  Useddelete 500 masterunchanged; actualopenorder 100051/01 acceptsactive BOSS_PRD_OWN; samevalidquantity/amount obsolete REVIEW_VIRT_3AXIS_BL_REVIEW_FAB_A_L refused {
+                                                        |   "orderId" : "100051",
+                                                        |   "orderPartSeqId" : "01",
+                                                        |   "errors" : "Product REVIEW_VIRT_3AXIS_BL_REVIEW_FAB_A_L (PrdObsolete): Obsolete product"
+                                                        | }
+LifecycleRecovery > used product deletion is refused and obsolete variant cannot be added to a real open sales order  PASSED (0.37s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.39s
+Feature time by component (serial):
+  products-followup-catalog: 0.4s (no test/budget)

@@ -1,0 +1,123 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - button "Inbox":
+      - text: Inbox
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Message
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Verified Developer":
+      - generic "Joe Verified Developer":
+        - img "Joe Verified Developer"
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons/Home
+      - generic: hub
+      - generic: Commons
+    - link "Comms":
+      - /url: /qapps/Comms
+      - generic: forum
+      - generic: Comms
+    - link "Home":
+      - /url: /qapps/Comms/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Inbox":
+      - /url: /qapps/Comms/Inbox
+      - generic: mail
+      - generic: Inbox
+    - link "Message":
+      - /url: /qapps/Comms/Inbox/MessageDetail?communicationEventId=100204
+      - generic: mail
+      - generic: Message
+    - link "Chat":
+      - /url: /qapps/Comms/Chat
+      - generic: chat
+      - generic: Chat
+    - link "Calls":
+      - /url: /qapps/Comms/Calls/History
+      - generic: call
+      - generic: Calls
+    - link "Consent":
+      - /url: /qapps/Comms/Consent/List
+      - generic: verified_user
+      - generic: Consent
+    - link "Moderation":
+      - /url: /qapps/Comms/Moderation/Queue
+      - generic: gavel
+      - generic: Moderation
+    - link "Settings":
+      - /url: /qapps/Comms/Settings/Index
+      - generic: settings
+      - generic: Settings
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - heading "Wave 8 private review room" [level=5]
+  - generic: Joe Verified Developer · Sun, Nov 8, 2026 11:56 PM
+  - generic: Sent
+  - link "Open in Inbox":
+    - /url: /qapps/Comms/Inbox?view=all&thread=internal%3A100204
+    - button "Open in Inbox":
+      - generic: inbox
+      - text: Open in Inbox
+  - link "Reply":
+    - /url: /qapps/Comms/Inbox/Compose?replyToCommEventId=100204
+    - button "Reply":
+      - generic: reply
+      - text: Reply
+  - link "Print":
+    - /url: /apps/Comms/Inbox/MessageDetail?renderMode=html-print&communicationEventId=100204
+    - button "Print":
+      - generic: print
+      - text: Print
+  - button "Link to a record":
+    - generic: Link to a record
+  - generic: Message
+  - button "Collapse Message" [expanded]:
+  - separator
+  - paragraph: "From: Joe Verified Developer"
+  - paragraph: "Date: Sun, Nov 8, 2026 11:56 PM"
+  - paragraph: "Account: Internal"
+  - paragraph: "Type: Chat Message"
+  - iframe:
+    - paragraph: "@Bob Developer Wave 8 private membership check."
+  - generic: Attachments
+  - button "Collapse Attachments" [expanded]:
+  - separator
+  - generic: Filed on
+  - button "Collapse Filed on" [expanded]:
+  - separator
+  - link "Task @Bob Developer Wave 8 private membership check.":
+    - /url: /qapps/Commons/Tasks/TaskDetail?workEffortId=100055
+  - button "Headers and source":
+    - generic: Headers and source
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

@@ -1,0 +1,189 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Tasks
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons
+      - generic: hub
+      - generic: Commons
+    - link "Home":
+      - /url: /qapps/Commons/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Contacts":
+      - /url: /qapps/Commons/Contacts/List
+      - generic: contacts
+      - generic: Contacts
+    - link "Calendar":
+      - /url: /qapps/Commons/Calendar
+      - generic: calendar_month
+      - generic: Calendar
+    - link "Tasks":
+      - /url: /qapps/Commons/Tasks/List?list=assigned&text=Compare+the+calendar&taskListFind=%7B%22list%22%3A%22assigned%22%2C%22text%22%3A%22Compare+the+calendar%22%7D
+      - generic: task_alt
+      - generic: Tasks
+    - link "Requests":
+      - /url: /qapps/Commons/Requests/List
+      - generic: support
+      - generic: Requests
+    - link "Files":
+      - /url: /qapps/Commons/Files
+      - generic: folder
+      - generic: Files
+    - link "Knowledge":
+      - /url: /qapps/Commons/Knowledge
+      - generic: menu_book
+      - generic: Knowledge
+    - link "Notes":
+      - /url: /qapps/Commons/Notes
+      - generic: sticky_note_2
+      - generic: Notes
+    - link "Notifications":
+      - /url: /qapps/Commons/Notifications?text=Compare+the+calendar
+      - generic: notifications
+      - generic: Notifications
+    - link "Settings":
+      - /url: /qapps/Commons/Settings/Index
+      - generic: settings
+      - generic: Settings
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - heading "Tasks" [level=5]
+  - button "New task":
+    - generic: New task
+  - link "All open · 11":
+    - /url: /qapps/Commons/Tasks/List?list=all&text=Compare+the+calendar
+    - button "All open · 11":
+      - generic: checklist
+      - text: All open · 11
+  - link "Today · 1":
+    - /url: /qapps/Commons/Tasks/List?list=today&text=Compare+the+calendar
+    - button "Today · 1":
+      - generic: today
+      - text: Today · 1
+  - link "Next 7 days · 3":
+    - /url: /qapps/Commons/Tasks/List?list=week&text=Compare+the+calendar
+    - button "Next 7 days · 3":
+      - generic: date_range
+      - text: Next 7 days · 3
+  - link "Overdue · 3":
+    - /url: /qapps/Commons/Tasks/List?list=overdue&text=Compare+the+calendar
+    - button "Overdue · 3":
+      - generic: assignment_late
+      - text: Overdue · 3
+  - link "Assigned to me · 10":
+    - /url: /qapps/Commons/Tasks/List?list=assigned&text=Compare+the+calendar
+    - button "Assigned to me · 10":
+      - generic: person
+      - text: Assigned to me · 10
+  - link "Created by me · 2":
+    - /url: /qapps/Commons/Tasks/List?list=created&text=Compare+the+calendar
+    - button "Created by me · 2":
+      - generic: edit_note
+      - text: Created by me · 2
+  - link "Watching · 0":
+    - /url: /qapps/Commons/Tasks/List?list=watching&text=Compare+the+calendar
+    - button "Watching · 0":
+      - generic: visibility
+      - text: Watching · 0
+  - link "Done · 7":
+    - /url: /qapps/Commons/Tasks/List?list=done&text=Compare+the+calendar
+    - button "Done · 7":
+      - generic: task_alt
+      - text: Done · 7
+  - generic: Search
+  - textbox "Search": Compare the calendar
+  - generic: Status
+  - combobox "Status"
+  - generic: arrow_drop_down
+  - generic: Purpose
+  - combobox "Purpose"
+  - generic: arrow_drop_down
+  - generic: event
+  - generic: Due
+  - textbox "Due": ____-__-__
+  - button "Choose a period for Due":
+  - button "Use a date range for Due":
+  - button "Clear Due filter":
+  - generic: Project
+  - combobox "Project"
+  - generic: arrow_drop_down
+  - generic: Linked record id
+  - textbox "Linked record id"
+  - button "Find":
+    - generic: search
+    - text: Find
+  - link "Clear filters":
+    - /url: /qapps/Commons/Tasks/List?list=assigned&text=Compare+the+calendar
+  - generic: Assigned to me · 1
+  - button "Collapse Assigned to me · 1" [expanded]:
+  - separator
+  - generic: Add a task
+  - textbox "Add a task" [active]
+  - button "Choose date for Due":
+  - generic: Due
+  - textbox "Due": ____-__-__
+  - button "Add":
+    - generic: add
+    - text: Add
+  - button "List":
+  - button "Board" [pressed]:
+  - button "Calendar":
+  - generic: In Planning
+  - status: "0"
+  - generic: No cards
+  - generic: Approved
+  - status: "1"
+  - link "Compare the calendar options for the team":
+    - /url: /qapps/Commons/Tasks/TaskDetail?taskListFind=%7B%22list%22%3A%22assigned%22%2C%22text%22%3A%22Compare+the+calendar%22%7D&workEffortId=BOSS_DEMO_TODAY_DUE
+  - generic "Click to edit": "5"
+  - generic: Due
+  - generic "Click to edit": Today 6:00 PM
+  - generic: Assignees
+  - generic: John Doe, Joe Developer
+  - generic: In Progress
+  - status: "0"
+  - generic: No cards
+  - generic: On Hold
+  - status: "0"
+  - generic: No cards
+  - generic: Complete
+  - status: "0"
+  - generic: No cards
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

@@ -1,0 +1,41 @@
+EngineeringFollowup > disposable routing release exposes the retained earlier snapshot in the actual browser  FAILED (5.81s)  products-review-native/acceptance/client/EngineeringFollowup.spec.js:31
+
+Failures:
+
+FAILED EngineeringFollowup > disposable routing release exposes the retained earlier snapshot in the actual browser
+    [assertion in expect at products-review-native/acceptance/client/EngineeringFollowup.spec.js:31]
+    Assertion failed: assert.equal
+    
+    actual:   false
+    expected: true
+    
+    {
+      "screenPathList" : [ "apps", "Products", "Products", "Product360", "BOM", "RoutingDetail" ],
+      "screenParameters" : {
+        "appRoot" : "Products",
+        "asOfDate" : "",
+        "organizationPartyId" : "ORG_ZIZI_RETAIL",
+        "productBomId" : "100104",
+        "productId" : "PRD_UI_MFG_FIN",
+        "workEffortId" : "100055"
+      },
+      "screenUrl" : "/apps/Products/Products/Product360/BOM/RoutingDetail?appRoot=Products&organizationPartyId=ORG_ZIZI_RETAIL&productBomId=100104&productId=PRD_UI_MFG_FIN&workEffortId=100055",
+      "currentParameters" : {
+        "_fileUploadList" : "",
+        "changeReason" : "Bounded real browser release 1794290895954_8yros",
+        "expectedRevision" : "d33efedff187700714e591163a0a772d352dfd36b11cb5a2f35d1616f12d4937",
+        "fromDate" : "",
+        "moquiFormName" : "RoutingRelease",
+        "organizationPartyId" : "ORG_ZIZI_RETAIL",
+        "productBomId" : "100104",
+        "productId" : "PRD_UI_MFG_FIN",
+        "submitButton" : "submitButton",
+        "workEffortId" : "100055"
+      }
+    }
+      attachment: /tmp/products-review-native/out/followup-routing-redirect-before/failed-disposable-routing-release-exposes-the-retained-earlier-snapshot-in-the-actual-b-1-2.png
+      attachment: /tmp/products-review-native/out/followup-routing-redirect-before/failed-disposable-routing-release-exposes-the-retained-earlier-snapshot-in-the-actual-b-1-2.txt
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 6.02s
+Output: /tmp/products-review-native/out/followup-routing-redirect-before
+1 test failure(s)

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="webroot.client.ThemeLayout" tests="1" failures="1" errors="0" skipped="0" time="1.444">
+  <properties><property name="file" value="webroot/acceptance/client/ThemeLayout.spec.js"/></properties>
+  <testcase name="field feedback and selected navigation retain readable text in both themes" classname="webroot.client.ThemeLayout" time="1.254"><failure message="Assertion failed: assert.ok" type="assertion">[assertion in expect at webroot/acceptance/client/ThemeLayout.spec.js:108]
+Assertion failed: assert.ok
+
+value: false
+
+{&quot;dark&quot;:false,&quot;ratio&quot;:2.7420998860305623,&quot;role&quot;:&quot;label-chip&quot;}
+  attachment: runtime/tmp/test-client/20261109-134746-27541/failed-field-feedback-and-selected-navigation-retain-readable-text-in-both-themes-1.png
+  attachment: runtime/tmp/test-client/20261109-134746-27541/failed-field-feedback-and-selected-navigation-retain-readable-text-in-both-themes-1.txt
+</failure><system-out>[[ATTACHMENT|runtime/tmp/test-client/20261109-134746-27541/failed-field-feedback-and-selected-navigation-retain-readable-text-in-both-themes-1.png]]
+[[ATTACHMENT|runtime/tmp/test-client/20261109-134746-27541/failed-field-feedback-and-selected-navigation-retain-readable-text-in-both-themes-1.txt]]
+</system-out></testcase>
+</testsuite>

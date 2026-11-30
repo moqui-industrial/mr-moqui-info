@@ -1,0 +1,311 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - generic: Terminal UI
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "T Terminal UI":
+      - /url: /qapps/Terminal
+      - generic: T
+      - generic: Terminal UI
+    - link "Commons":
+      - /url: /qapps/Commons/Home
+      - generic: hub
+      - generic: Commons
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - textbox "Terminal input" [active]
+  - generic: Commons ▸ Settings ▸ Sync
+  - generic: Today 4 Email 1 Messages 1 Overdue 3 Updates 3 joe.developer Sun 18:54
+  - generic: ─────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  - generic: ▾ Commons
+  - generic: │
+  - generic: Sync
+  - generic: Home
+  - generic: │
+  - generic: "[ New app password… ]"
+  - generic: Contacts
+  - generic: │
+  - generic: "Your phone and desktop apps read and change your calendars, tasks, contacts and files here: the calendar, contacts and files apps the device has, logged in with your"
+  - generic: Calendar
+  - generic: │
+  - generic: username and an app password. An app password works only for sync; it does not open this site, and your second factor stays on your own sign-in.
+  - generic: Tasks
+  - generic: │
+  - generic: ┌─
+  - generic: Devices
+  - generic: ──────────────────────────────────────────────────────────────────────┐
+  - generic: ┌─
+  - generic: Addresses
+  - generic: ────────────────────────────────────────────────────────────────────┐
+  - generic: Requests
+  - generic: │
+  - generic: │
+  - generic: Device or app
+  - generic: Made
+  - generic: Last synced
+  - generic: Revoke
+  - generic: │
+  - generic: │
+  - generic: What
+  - generic: Address
+  - generic: ▸
+  - generic: │
+  - generic: Files
+  - generic: │
+  - generic: │
+  - generic: ────────────────────────────────────────
+  - generic: │
+  - generic: │
+  - generic: ────────────────────────────────────────────────────────────────────────
+  - generic: │
+  - generic: Knowledge
+  - generic: │
+  - generic: │
+  - generic: No rows match
+  - generic: │
+  - generic: │
+  - generic: Server
+  - generic: localhost:18090
+  - generic: │
+  - generic: Notes
+  - generic: │
+  - generic: │
+  - generic: Rows 0 of 0
+  - generic: │
+  - generic: │
+  - generic: Username
+  - generic: joe.developer
+  - generic: │
+  - generic: Notifications
+  - generic: │
+  - generic: │
+  - generic: No devices yet · Make an app password for the first one
+  - generic: │
+  - generic: │
+  - generic: Calendars and tasks (CalDAV)
+  - generic: http://localhost:18090/dav/calendars/jo…
+  - generic: │
+  - generic: Settings
+  - generic: │
+  - generic: └────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: Contacts (CardDAV)
+  - generic: http://localhost:18090/dav/addressbooks…
+  - generic: │
+  - generic: ▾ Home
+  - generic: │
+  - generic: │
+  - generic: Files (WebDAV)
+  - generic: http://localhost:18090/dav/files/joe.de…
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Files (SFTP)
+  - generic: sftp://joe.developer@localhost:2222/
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Rows 1–6 of 6 · Page 1/1
+  - generic: │
+  - generic: │
+  - generic: └────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: Set up a device
+  - generic: │
+  - generic: ┌─
+  - generic: iPhone and iPad
+  - generic: ──────────────────────────────────────────────────────────────┐
+  - generic: ┌─
+  - generic: Mac
+  - generic: ──────────────────────────────────────────────────────────────────────────┐
+  - generic: │
+  - generic: │
+  - generic: "Settings, Calendar (or Contacts), Accounts, Add Account, Other: Add CalDAV"
+  - generic: │
+  - generic: │
+  - generic: "System Settings, Internet Accounts, Add Account, Add Other Account: CalDAV"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: "Account for calendars and reminders, Add CardDAV Account for contacts. Server:"
+  - generic: │
+  - generic: │
+  - generic: account and CardDAV account, type Manual, with joe.developer, an app password
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: "localhost:18090; User Name: joe.developer; Password: an app password. The"
+  - generic: │
+  - generic: │
+  - generic: and the server localhost:18090. Calendar, Reminders and Contacts then show
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: account finds your calendars, tasks (in Reminders) and contact books.
+  - generic: │
+  - generic: │
+  - generic: them.
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: "Files: in the Files app, the menu (…) then Connect to Server, with"
+  - generic: │
+  - generic: │
+  - generic: "Files: in the Finder, Go, Connect to Server (Command-K), with"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: http://localhost:18090/dav/files/joe.developer/.
+  - generic: │
+  - generic: │
+  - generic: http://localhost:18090/dav/files/joe.developer/.
+  - generic: │
+  - generic: │
+  - generic: └────────────────────────────────────────────────────────────────────────────────┘
+  - generic: └────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: ┌─
+  - generic: Android
+  - generic: ──────────────────────────────────────────────────────────────────────┐
+  - generic: ┌─
+  - generic: Windows
+  - generic: ──────────────────────────────────────────────────────────────────────┐
+  - generic: │
+  - generic: │
+  - generic: Install DAVx⁵ (from Google Play or F-Droid), add an account with Login with
+  - generic: │
+  - generic: │
+  - generic: "Files: File Explorer, This PC, Map network drive, Connect to a Web site that"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: "URL and user name: the URL http://localhost:18090/dav/, joe.developer and an"
+  - generic: │
+  - generic: │
+  - generic: you can use to store your documents and pictures, with
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: app password. Pick the calendars, task lists (with jtx Board or Tasks.org) and
+  - generic: │
+  - generic: │
+  - generic: http://localhost:18090/dav/files/joe.developer/, then your username and an app
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: contact books to sync; they show in the phone's own Calendar and Contacts
+  - generic: │
+  - generic: │
+  - generic: password. The server must be reached over HTTPS.
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: apps.
+  - generic: │
+  - generic: │
+  - generic: "Calendars and contacts: Thunderbird (below), or Outlook with a CalDAV"
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: "Files: a file manager with WebDAV (Material Files, Solid Explorer) with"
+  - generic: │
+  - generic: │
+  - generic: synchronizer add-in.
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: http://localhost:18090/dav/files/joe.developer/.
+  - generic: │
+  - generic: └────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: └────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: ┌─
+  - generic: Thunderbird
+  - generic: ──────────────────────────────────────────────────────────────────┐
+  - generic: ┌─
+  - generic: Linux and scripts
+  - generic: ────────────────────────────────────────────────────────────┐
+  - generic: │
+  - generic: │
+  - generic: "Calendar: New Calendar, On the Network, with joe.developer and the location"
+  - generic: │
+  - generic: │
+  - generic: GNOME Online Accounts and KDE accounts take the CalDAV and CardDAV address
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: "http://localhost:18090/dav/; Find Calendars lists them all. Contacts: New"
+  - generic: │
+  - generic: │
+  - generic: http://localhost:18090/dav/. A file manager opens davs:// with the WebDAV
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Address Book, Add CardDAV Address Book, with the same location. Use an app
+  - generic: │
+  - generic: │
+  - generic: address; rclone and other tools take it as a WebDAV remote. SFTP, when it is
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: password when it asks.
+  - generic: │
+  - generic: │
+  - generic: "served: sftp://joe.developer@localhost:2222/, logged in with the app password."
+  - generic: │
+  - generic: │
+  - generic: └────────────────────────────────────────────────────────────────────────────────┘
+  - generic: └────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: ─────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  - generic: "F1=Help F3=Back F5=Refresh F9=Menu Esc=Cancel #=Number links Ctrl+Q=Quit Ctrl+K=Go to F6=Create Alt+P=Mouse"
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

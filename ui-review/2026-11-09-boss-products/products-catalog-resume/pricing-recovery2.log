@@ -1,0 +1,23 @@
+PricingRecovery > owned sales-price invalid range and quantity retain inputs; stale correction refuses then recovers  FAILED (5.79s)  products-catalog-resume/test/client/PricingRecovery.spec.js:53
+
+Failures:
+
+FAILED PricingRecovery > owned sales-price invalid range and quantity retain inputs; stale correction refuses then recovers
+    [error in expect at products-catalog-resume/test/client/PricingRecovery.spec.js:53]
+    Error: value of page.getByRole("dialog").locator("input[name=expectedLastUpdatedStamp]"): no element matches
+      at call (native)
+      at host (moqui-test-client.js:7:65)
+      at _host (moqui-test-client.js:246:29)
+      at value (moqui-test-client.js:277:19)
+      at expect$pa (products-catalog-resume/test/client/PricingRecovery.spec.js:53:84)
+      at run (moqui-test-prelude.js:197:41)
+      at <anonymous> (moqui-test-prelude.js:207:12)
+      at <eval> (moqui-test-prelude.js:1:20)
+      attachment: /tmp/products-catalog-resume/pricing-recovery2/failed-owned-sales-price-invalid-range-and-quantity-retain-inputs_-stale-correction-ref-1.png
+      attachment: /tmp/products-catalog-resume/pricing-recovery2/failed-owned-sales-price-invalid-range-and-quantity-retain-inputs_-stale-correction-ref-1.txt
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 6.02s
+Feature time by component (serial):
+  products-catalog-resume: 5.8s (no test/budget)
+Output: /tmp/products-catalog-resume/pricing-recovery2
+1 test failure(s)

@@ -1,0 +1,102 @@
+{
+  "row": "BOSS_DEMO_TASK_PLAN\n\t\nPlan the office move\n\t\nWeInProgress\n\t\nOffice move\n\t\nSet current\n\t\nBranch",
+  "links": [
+    [
+      "BOSS_DEMO_TASK_PLAN",
+      "/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=BOSS_DEMO_TASK_PLAN"
+    ],
+    [
+      "Office move",
+      "/qapps/Projects/Projects/ProjectDetail?workEffortId=BOSS_DEMO_PROJECT"
+    ]
+  ],
+  "BOSS_DEMO_TASK_PLAN": [],
+  "Office move": [
+    "BOSS_DEMO_PROJECT",
+    "Office move",
+    "Files",
+    "BOSS_DEMO_TASK_PLAN Plan the office move",
+    "Project BOSS_DEMO_PROJECT",
+    "Files 0",
+    "Files"
+  ],
+  "request": "team needs one calendar for meetings and time off, with everyone able to add events.\n\nType\nStatus\nPriority\nCustomer\nRaised\nResponse wanted by\nPeople\nexpand_less\nBob Acme\n\t\nCustomer\n\n\nJohn Doe (you)\n\t\nReporter\n\n\nJohn Doe (you)\n\t\nAssignee\nLinked records\nexpand_less\n\nNot on any record yet\n\nLink to a record (an id or a name)\narrow_drop_down\nLink\nChatter\nRequest BOSS_DEMO_REQUEST\nforum\nDiscuss\nexpand_less\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nedit_note\nLog\nOnly people who can see this record\ngroup\nJD\nJD\n2 followers\nnotifications_off\nUnfollow\ngroup_add\nPlanned activities (1)\ncall\nCall Bob Acme about who may see the shared calendar\nToday 11:00\n·\nJD\nJohn Doe\ncheck\nedit\ncancel\nattach_file\nFiles 2\nimage\nteam-calendar.png\ndescription\ncalendar-options.txt\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\n1 MIN AGO\nhistory\nperson\nSystem · Change\nStatus\nSet to Submitted\nYESTERDAY 16:38\nsticky_note_2\nJD\nJoe Developer · Note\nmore_horiz\nSet up the shared team calendar\n\n@John Doe the meeting rooms are in the calendar now.\n\nYESTERDAY 01:38\nchat\nBD\nBob Developer · Chat → Set up the shared team calendar\nmore_horiz\n\nI can test the room bookings tomorrow.\n\nYESTERDAY 00:44\nchat\nJD\nJohn Doe · Chat → Set up the shared team calendar\nmore_horiz\n\nLet us use this room for the calendar setup.\n\nOCT 15 14:30\nchat\nBA\nBob Acme · Message → John Doe\nmore_horiz\nQuestion about the team calendar\nCan people outside the team see the events on the shared calendar?\nOCT 3 09:40\nattach_file\nJD\nJohn Doe · File added\nmore_horiz\nteam-calendar.png\nHow the shared calendar will look\nOCT 3 09:30\nsticky_note_2\nJD\nJohn Doe · Note\nmore_horiz\n\nConfirmed with Bob: view access for the contractors, and the two meeting rooms as resources.\n\nRoom A, 8 seats\nRoom B, 12 seats\nOCT 2 16:40\nmail\nBA\nBob Acme · Email → John Doe\nReceived\nmore_horiz\nRe: The shared team calendar\nHi John,\n\nYes, view access for the contractors is fine. Please add the two meeting rooms as well.\n\nThanks,\nBob\nmore_horiz\nShow quoted text\nOCT 2 12:00\nattach_file\nJD\nJohn Doe · File added\nmore_horiz\ncalendar-options.txt\nThe three calendar options compared\nOCT 2 11:20\ncall\nJD\nJohn Doe · Call done\nCall Bob Acme about the calendar options\nBob prefers the option with room booking.\nOCT 2 10:15\nsticky_note_2\nJD\nJoe Developer · Note\nmore_horiz\n\nContractors should get view access only. @John Doe, can you confirm that with Bob?\n\nOCT 1 09:05\nhistory\nJD\nJohn Doe · Change\nStatus\nDraft → Submitted\nBuilt on MR Moqui 0.1.0\nSite Map",
+  "buttons": [
+    [
+      "",
+      null,
+      "/qapps/Commons/Calendar"
+    ],
+    [
+      "",
+      null,
+      "/qapps/Commons/Files"
+    ],
+    [
+      "attach_file\nAttach",
+      null,
+      "/qapps/Commons/Requests/RequestDetail?requestId=BOSS_DEMO_REQUEST&tab=files"
+    ],
+    [
+      "attach_file\nAttach",
+      null,
+      null
+    ],
+    [
+      "Files",
+      null,
+      null
+    ],
+    [
+      "expand_less",
+      "Collapse Chatter",
+      null
+    ],
+    [
+      "Call Bob Acme about who may see the shared calendar",
+      null,
+      "/qapps/Commons/Tasks/TaskDetail?workEffortId=BOSS_DEMO_TODAY_CALL"
+    ],
+    [
+      "team-calendar.png",
+      null,
+      "#"
+    ],
+    [
+      "calendar-options.txt",
+      null,
+      "#"
+    ]
+  ],
+  "data": {
+    "visible": true,
+    "canUpload": true,
+    "record": "Set up the shared team calendar",
+    "files": [
+      [
+        "team-calendar.png",
+        "{\"requestContentId\":\"BOSS_DEMO_RC_PICTURE\"}",
+        "request/BOSS_DEMO_REQUEST/content_BOSS_DEMO_RC_PICTURE/team-calendar.png"
+      ],
+      [
+        "calendar-options.txt",
+        "{\"requestContentId\":\"BOSS_DEMO_RC_OPTIONS\"}",
+        "request/BOSS_DEMO_REQUEST/content_BOSS_DEMO_RC_OPTIONS/calendar-options.txt"
+      ]
+    ],
+    "keys": [
+      "visible",
+      "record",
+      "hasContent",
+      "canUpload",
+      "fileList",
+      "fileCount",
+      "typeOptions",
+      "defaultTypeId",
+      "recordsDriveId",
+      "recordFolderPath",
+      "filesUrl",
+      "extraList"
+    ]
+  }
+}

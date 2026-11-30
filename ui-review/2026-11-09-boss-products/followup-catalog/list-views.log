@@ -1,0 +1,7 @@
+2026-11-10 04:51:15.873  WARN   [main] host::test_client  List page1 ["FOLLOWUP_CAT_DIM_mwa7j4xk","FOLLOWUP_CAT_DIM_mwa7jssj"] page2 ["FOLLOWUP_CAT_EQUIP_mwa7j5is","FOLLOWUP_CAT_KIT_mwa7j4no"]; board/list preservepage2; Owner column persistedhidden then defaultrestored. Header has no sort control in actual UI.
+ListViews > Products board and list preserve records, page2 changes rows, and hidden column saves then restores  PASSED (4.57s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 4.71s
+Feature time by component (serial):
+  products-followup-catalog: 4.6s (no test/budget)
+Output: /tmp/products-followup-catalog/list-views

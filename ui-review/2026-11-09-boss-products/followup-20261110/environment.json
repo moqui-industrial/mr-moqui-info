@@ -1,0 +1,110 @@
+{
+  "recordedAt": "2026-11-10T00:49:17.304470-06:00",
+  "timeZone": "America/Chicago",
+  "continuationOf": "../environment.json",
+  "runtime": "/tmp/products-review-paused-68117",
+  "configuration": "/tmp/products-review-paused-68117/conf/MoquiDevConf.xml",
+  "database": "/tmp/products-review-paused-68117/db/embedded/data",
+  "resources": "disposable moqui_content database in retained embedded cluster; managed content uses dbresource://mantle/content",
+  "componentLinks": {
+    "/tmp/products-review-paused-68117/component/mr-boss": "<mr-moqui>/runtime/component/mr-boss",
+    "/tmp/products-review-paused-68117/component/mr-mantle": "<mr-moqui>/runtime/component/mr-mantle",
+    "/tmp/products-review-paused-68117/base-component/basic-comms": "<mr-moqui>/runtime/base-component/basic-comms",
+    "/tmp/products-review-paused-68117/base-component/framework": "<mr-moqui>/runtime/base-component/framework",
+    "/tmp/products-review-paused-68117/base-component/tools": "<mr-moqui>/runtime/base-component/tools",
+    "/tmp/products-review-paused-68117/base-component/webroot": "<mr-moqui>/runtime/base-component/webroot",
+    "/tmp/products-review-paused-68117/dev-component/demo": "<mr-moqui>/runtime/dev-component/demo",
+    "/tmp/products-review-paused-68117/dev-component/dev-aide": "<mr-moqui>/runtime/dev-component/dev-aide",
+    "/tmp/products-review-paused-68117/dev-component/example": "<mr-moqui>/runtime/dev-component/example",
+    "/tmp/products-review-paused-68117/dev-component/site": "<mr-moqui>/runtime/dev-component/dev-aide/template/site",
+    "/tmp/products-review-paused-68117/dev-component/template": "<mr-moqui>/runtime/dev-component/template"
+  },
+  "identities": [
+    "catalog.edit",
+    "catalog.reader",
+    "catalog.price.read",
+    "catalog.price.edit",
+    "catalog.supplier.price.read",
+    "catalog.supplier.price.edit",
+    "catalog.cost.read",
+    "catalog.cost.estimate",
+    "catalog.cost.approve",
+    "catalog.cost.gl",
+    "catalog.admin",
+    "catalog.stock.plan",
+    "catalog.method.walk",
+    "review.retail.estimate",
+    "review.retail.approve",
+    "john.doe (ADMIN and temporary holder counterparts)"
+  ],
+  "http": "127.0.0.1:57820",
+  "primaryServer": "target/debug/moqui (v4 includes026/029/031); XML source live",
+  "releaseBinary": "<mr-moqui>/target/release/moqui",
+  "releaseSha256": "122ddd0c668e81fa99d9e1682ceed1a00eb32b731d6004e9582096b84a4ffb2d",
+  "releaseBuild": "CARGO_BUILD_JOBS=4 ./moq build --release; passed3m43s",
+  "mailCaptureSends": true,
+  "bootstrap": "ProductsPriceFixtures1/1 only; earlier six explicit fixtures retained, no unrelated acceptance setup",
+  "revisions": {
+    "mr-moqui-base": {
+      "head": "974c8636cc8365c66a70cfb3e4b074bf55934d5e",
+      "branch": "master",
+      "dirty": ""
+    },
+    "mr-boss": {
+      "head": "5aa9f000db3f114565b49605e143fd4f4aaf85a8",
+      "branch": "master",
+      "dirty": ""
+    },
+    "mr-home": {
+      "head": "cacf5eb2e5cc2b17922941563d9c4cdaac2c56ef",
+      "branch": "master",
+      "dirty": ""
+    },
+    "mr-l10n": {
+      "head": "ba6094472dbf36c04847ca3d902a95a82c1371ab",
+      "branch": "master",
+      "dirty": ""
+    },
+    "mr-mantle": {
+      "head": "57aa89a9c1d97fbd2964088383d9c4451c24c217",
+      "branch": "master",
+      "dirty": ""
+    },
+    "mr-marble": {
+      "head": "b47cac2ce0480258ee764aeb6ff66b369faec84a",
+      "branch": "master",
+      "dirty": ""
+    },
+    "mr-pass": {
+      "head": "4605e493d63cd4a2dff26a0abfa214646b6a82a6",
+      "branch": "master",
+      "dirty": ""
+    }
+  },
+  "zoom": "200% user-excluded; no followup zoom run",
+  "finance": "one prior authorized post; followup preview only, no additional post",
+  "push": "none",
+  "state": "complete; all seven repositories clean, review/test servers stopped, credentials removed; no push",
+  "pdfClone": "/tmp/products-review-pdf-fault-vpxurlcg; port57821; stopped; configured Chrome restored",
+  "gateStatus": {
+    "test-framework": "all seven stages passed; final verified log",
+    "test-apps": "3442/3442 server,452specs339.10s;37/37 client,17specs133.80s;exit0",
+    "warning": "BOSS client67.9s/57s soft budget; hard gate passed, budgets unchanged"
+  },
+  "releaseBuildSourceFramework": "8374226a; later framework commits only test expectations/counts",
+  "testedRustFramework": "974c8636",
+  "testedBossSource": "c88c939f",
+  "finalVerificationCommit": "5aa9f000db3f114565b49605e143fd4f4aaf85a8",
+  "cleanup": {
+    "observedListenerPortsAbsent": "57820,57821,59603,59724,59757,60493,60537,60568,64165,64210,64245,64832,65179,65219",
+    "recordedSuiteServerPidsAbsent": true,
+    "reviewPostmasterPidfilesAbsent": true,
+    "taskLocalCredentialFilesRemaining": 0,
+    "settings": "restored effective captured defaults/policies; documented uncaptured preference-row caveats",
+    "reviewFixtures": "retained only in stopped disposable database"
+  },
+  "followupCommitCounts": {
+    "framework": 5,
+    "boss": 10
+  }
+}

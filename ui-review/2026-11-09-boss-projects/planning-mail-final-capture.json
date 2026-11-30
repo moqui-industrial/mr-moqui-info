@@ -1,0 +1,70 @@
+{
+  "mode": "Authorized manual protocol read of live captured SMTP output after actual UI/protocol operations",
+  "checks": {
+    "browserConfirmationOn": true,
+    "smtpConfirmationOn": true,
+    "outwardReply": true,
+    "internalNoteLeaked": false,
+    "offAutomaticConfirmationAbsent": true,
+    "confirmationOffBaselineCount": 0
+  },
+  "capture": {
+    "captureEnabled": true,
+    "fixtureAddress": "planning-review@example.invalid",
+    "fixtureInvoiceId": null,
+    "count": 3,
+    "messages": [
+      {
+        "subject": "PRPLAN SMTP capture off (100022)",
+        "fromAddress": "planning-review@example.invalid",
+        "toList": [
+          "planning-requester@example.invalid"
+        ],
+        "ccList": [],
+        "replyToList": [],
+        "body": "<p>PRPLAN outward reply: your synthetic local SMTP request is received. This message is separate from the internal team note.</p>",
+        "bodyText": "",
+        "messageId": "<7f6f78796962c27a25edb3e5@example.invalid>",
+        "inReplyTo": "",
+        "references": "",
+        "attachmentNames": [],
+        "headers": {},
+        "capturedDate": 1794257040351
+      },
+      {
+        "subject": "Re: PRPLAN SMTP capture on",
+        "fromAddress": "planning-review@example.invalid",
+        "toList": [
+          "planning-requester@example.invalid"
+        ],
+        "ccList": [],
+        "replyToList": [],
+        "body": "<p>We received your request 100024 for Planning terminal review: PRPLAN SMTP capture on</p><p>We will be in touch. To add to it, reply to this email.</p>",
+        "bodyText": "We received your request 100024 for Planning terminal review: PRPLAN SMTP capture on\n\nWe will be in touch. To add to it, reply to this email.",
+        "messageId": "<0368d7a8b68559fa461d35a9@example.invalid>",
+        "inReplyTo": "<prplan-smtp-on-20261109@review.invalid>",
+        "references": "<prplan-smtp-on-20261109@review.invalid>",
+        "attachmentNames": [],
+        "headers": {},
+        "capturedDate": 1794257042380
+      },
+      {
+        "subject": "[Request 100025] PRPLAN browser confirmation on",
+        "fromAddress": "planning-review@example.invalid",
+        "toList": [
+          "planning-requester@example.invalid"
+        ],
+        "ccList": [],
+        "replyToList": [],
+        "body": "<p>We received your request 100025 for Planning terminal review: PRPLAN browser confirmation on</p><p>We will be in touch. To add to it, reply to this email.</p>",
+        "bodyText": "We received your request 100025 for Planning terminal review: PRPLAN browser confirmation on\n\nWe will be in touch. To add to it, reply to this email.",
+        "messageId": "<f3311739b57d0eb1510b7e3e@example.invalid>",
+        "inReplyTo": "",
+        "references": "",
+        "attachmentNames": [],
+        "headers": {},
+        "capturedDate": 1794257043251
+      }
+    ]
+  }
+}

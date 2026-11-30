@@ -1,0 +1,43 @@
+{
+  "refused": {
+    "documents": [
+      [
+        "/apps/tools/Data/Load",
+        200
+      ],
+      [
+        "/apps/tools/Data/Load",
+        200
+      ]
+    ],
+    "error": [
+      "Nothing was loaded from [XML Text Box]: Error loading xmlText: Could not store moqui.basic.Enumeration [enumId=UI_FA75_LOADB]: postgres execute: insert or update on table \"enumeration\" violates foreign key constraint \"enumerationenumerationtype\": db error: ERROR: insert or update on table \"enumeration\" violates foreign key constraint \"enumerationenumerationtype\" DETAIL: Key (enum_type_id)=(NO_SUCH_TYPE) is not present in table \"enumeration_type\".",
+      " Drop foreign keys first and create them after"
+    ],
+    "retained": true,
+    "rows": []
+  },
+  "corrected": [
+    [
+      "UI_FA75_LOAD",
+      "ExampleType"
+    ],
+    [
+      "UI_FA75_LOADB",
+      "ExampleType"
+    ]
+  ],
+  "imports": [
+    {
+      "key": "transfer-ede3bea3c6d13a4c1675f04babeba23a",
+      "applied": 1,
+      "summary": "1 row · 1 applied · 0 need attention"
+    },
+    {
+      "key": "transfer-e8c6065921258d887cd6c13ad2a38f67",
+      "applied": 2,
+      "summary": "2 rows · 2 applied · 0 need attention"
+    }
+  ],
+  "pass": true
+}

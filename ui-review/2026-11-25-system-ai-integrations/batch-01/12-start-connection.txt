@@ -1,0 +1,195 @@
+http://coordinator.localhost:18765/qapps/system/Integrations/ConnectionDetail?adapterKey=remote&connectionKey=RR_UI_REMOTE
+Connection
+Connections
+Message types
+System messages
+Round local connection
+
+RR_UI_REMOTE · Remote system
+
+Disabled until a test passes
+network_check
+Test
+Configuration
+expand_less
+
+Changing a setting marked endpoint needs every secret entered again: otherwise the stored secrets are cleared. Either way the connection is disabled until a test of it passes. A secret is never shown: leave it empty to keep the stored one.
+
+Setting
+	
+Value
+	
+Note
+
+
+Name
+	
+Value
+	
+
+
+Address (endpoint)
+	
+Value
+	
+Where messages are posted: an https URL
+
+
+User (endpoint)
+	
+Value
+	
+
+
+Sign-in when sending (endpoint)
+	
+Value
+arrow_drop_down
+	
+How a message sent is signed in or signed; empty is as received messages are verified, else user and password
+
+
+Signature header (endpoint)
+	
+Value
+	
+
+
+Usage
+	
+Value
+	
+Production or test, as the remote's standard codes it (P or T)
+
+
+Password or token
+	
+	
+None is stored.
+
+
+Shared secret
+	
+	
+None is stored. Signs messages sent, when no other secret for sending is given
+
+
+Shared secret for sending
+	
+	
+None is stored. Only when it differs from the one received messages are verified by
+
+
+Reason
+	
+Value
+	
+Kept in the audit log beside the change
+
+
+Save configuration
+Setting
+	
+Value
+
+
+Private key
+	
+Not stored
+Checks
+expand_less
+
+Not tested yet.
+
+No test has been run. A test contacts the connection's address without changing anything there.
+
+Check
+	
+Result
+	
+What was found
+Where it is used
+expand_less
+Owner
+	
+Record
+	
+Use
+	
+State
+
+
+System messages
+	
+0 waiting to be sent, 0 in error
+	
+Messages to and from this remote
+	
+In use
+Instance administrator
+
+The remote's record, changed directly: no rule of its kind, test or review applies, and its stored credentials and keys are shown. Use the configuration above where it offers the change.
+
+All fields
+swap_horiz
+Messages of this remote
+expand_less
+Remote ID
+Description
+Send Url
+Receive Url
+Remote Charset
+Remote Attributes
+arrow_drop_down
+Send Service Name
+Username
+Password
+Public Key
+Private Key
+Ssh Host Key Fingerprint
+Remote Public Key
+Shared Secret
+Send Shared Secret
+Auth Header Name
+Message authentication
+User Login (basic, api_key, etc)
+cancel
+arrow_drop_down
+Receive User ID
+Send authentication
+arrow_drop_down
+Message type
+arrow_drop_down
+Internal ID
+Internal ID Type
+Internal App Code
+Remote ID
+Remote ID Type
+Remote App Code
+Ack Requested
+Usage Code
+Segment Terminator
+Element Separator
+Component Delimiter
+Escape Character
+Pre Auth Message Remote ID
+arrow_drop_down
+Disabled
+Y
+cancel
+arrow_drop_down
+Allow Private Network
+arrow_drop_down
+Update remote
+Enumeration values at this remote
+open_in_new
+Add mapped value
+expand_less
+
+No enumeration has a value of its own at this remote.
+
+Enumeration
+	
+Value at the remote
+	
+	

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-mantle.WorkProjectPlan" tests="10" failures="0" errors="0" skipped="0" time="1.001">
+  <properties><property name="file" value="mr-mantle/test/work/WorkProjectPlan.spec.js"/></properties>
+  <testcase name="a dependency has a direction and a lag; one in its branch of the tree or closing a loop is refused" classname="mr-mantle.WorkProjectPlan" time="0.126"></testcase>
+  <testcase name="what the timeline draws: the items with their own dates and a parent&apos;s span, progress, the dependencies kept or broken, the plan items" classname="mr-mantle.WorkProjectPlan" time="0.059"></testcase>
+  <testcase name="a bar moved with auto-schedule moves its dependents on by business days, keeping their length; a summary bar moves its sub-items" classname="mr-mantle.WorkProjectPlan" time="0.088"></testcase>
+  <testcase name="a summary bar with dates moves its sub-items by the same days" classname="mr-mantle.WorkProjectPlan" time="0.056"></testcase>
+  <testcase name="a bar dragged along by shiftDays moves its own dates, and its sub-items with moveSubtree; an item with only a due date moves too" classname="mr-mantle.WorkProjectPlan" time="0.068"></testcase>
+  <testcase name="a project&apos;s calendar has the events linked to it (WorkEffortRecord), not the others" classname="mr-mantle.WorkProjectPlan" time="0.052"></testcase>
+  <testcase name="a Jira CSV is read with the Jira preset: the mapping, a repeated column once, the value maps" classname="mr-mantle.WorkProjectPlan" time="0.076"></testcase>
+  <testcase name="the preview shows each row as it will be made, with its problems, and the counts" classname="mr-mantle.WorkProjectPlan" time="0.030"></testcase>
+  <testcase name="the import makes the items, their parents, labels, release and sprints; the row without a title fails alone, named" classname="mr-mantle.WorkProjectPlan" time="0.272"></testcase>
+  <testcase name="the same file again: the rows already imported are skipped, or updated" classname="mr-mantle.WorkProjectPlan" time="0.134"></testcase>
+</testsuite>

@@ -1,0 +1,96 @@
+2026-11-16 19:58:40.128  WARN   [main] host::test_client  PRICE PUBLICATION {"id":"100000","afterCancel":"draft","published":"http://127.0.0.1:57942/qapps/Products/Prices/PriceLists/PriceListDetail?appRoot=Products&priceListId=100000","fixed":true,"selected":true,"rule":true,"margin":false,"trace":[],"denied":{"status":403,"hasResult":false},"problems":[]}
+ProductsPricingReceipt > draft rule publication and current dated price trace  PASSED (7.08s)
+2026-11-16 19:58:40.318  WARN   [main] host::test_client  SCHEDULE {"status":200,"head":"Product,Name,Direction,Type,Price,Currency,Minimum quantity,Quantity unit,Vendor,Customer,Store,Agreement,Effective from,Through,State,Standard estimate,Margin,Margin %","selected":["BOSS_PRD_OWN,Services catalog sample,sales,Current Price,$16.00,USD,0,Each/Piece,ZISER: Ziziwork Services,,,,2027-01-01 06:00:00,,Scheduled,,,","BOSS_PRD_OWN,Services catalog sample,sales,Current Price,$15.00,USD,0,Each/Piece,ZISER: Ziziwork Services,,,,2026-01-01 05:00:00,2027-01-01 06:00:00,Effective,,,"],"before":{"status":200,"rows":["BOSS_PRD_OWN,Services catalog sample,sales,Current Price,$15.00,USD,0,Each/Piece,ZISER: Ziziwork Services,,,,2026-01-01 05:00:00,2027-01-01 06:00:00,Effective,,,"]},"at":{"status":200,"rows":["BOSS_PRD_OWN,Services catalog sample,sales,Current Price,$15.00,USD,0,Each/Piece,ZISER: Ziziwork Services,,,,2026-01-01 05:00:00,2027-01-01 06:00:00,Effective,,,"]}}
+ProductsPricingReceipt > the moved scheduled price at its exact instant  PASSED (0.19s)
+2026-11-16 19:58:44.008  WARN   [main] host::test_client  SUPPLIER OFFER {"item":"REREVIEW-OFFER-1794859121619","native":true,"supplier360":true,"status":200,"effective":true,"row":"BOSS_PRD_OWN,Services catalog sample,Services Supply,REREVIEW-OFFER-1794859121619,,Ziziwork Services,$6.35,USD,126,,Each/Piece,,,,,,,,,,2026-11-16 19:58:43,,Effective","otherStatus":200,"otherFound":false,"problems":[]}
+ProductsSupplierMethodReceipt > supplier offer identity and buyer scope across list and Supplier360  PASSED (3.54s)
+2026-11-16 19:58:45.597  WARN   [main] host::test_client  COST PREVIEW {"url":"http://127.0.0.1:57942/qapps/Products/Prices/CostRollup/Index?appRoot=Products&calculationId=pcalc-HqpGcFPXqo-Bc3JXRVhcq-0d&organizationPartyId=ORG_ZIZI_RETAIL&priceUomId=USD&productBomId=BOSS_MFG_BOM_PILOT&productId=DEMO_1_1","result":["Pricing & costs","Cost roll-up","Standard costs","Cost roll-up","Cost history","Cost roll-up","Setup follows the BOM costing lot, with fractional cycles retained. Work-center efficiency adjusts setup and run hours. Percentage overhead applies once to material plus conversion at each level.","Method basis","Material basis","Overhead basis","Overhead percentage","Total Unvalued USD · unit estimate Unvalued","No unique effective PccLabor hourly rate","No unique effective PccOverhead hourly rate","No unique effective PccLabor hourly rate","No unique effective PccOverhead hourly rate","BOSS_MFG_LINE_A_MACHINE"],"afterStatus":200,"readableAfter":true,"draftOffered":1,"problems":[]}
+ProductsSupplierMethodReceipt > manufactured cost preview from the BOM and fixture  PASSED (1.59s)
+2026-11-16 19:58:48.644  WARN   [main] host::test_client  PACK AND UNITS {"start":200,"result":["Product BOSS_PRD_OWN; pack BOSS_PRD_PACK; contained 12 OTH_ea"],"space":[390,960,375],"editUnits":0,"adminUnits":1,"problems":[]}
+ProductsToolsReceipt > scan pack with keyboard and compare global units controls  PASSED (2.95s)
+ProductsToolsReceipt > Unicode translation and reader read after persistence  FAILED (7.62s)  boss-products-repeat-probes/test/client/ProductsToolsReceipt.spec.js:24
+
+Failures:
+
+FAILED ProductsToolsReceipt > Unicode translation and reader read after persistence
+    [error in expect at boss-products-repeat-probes/test/client/ProductsToolsReceipt.spec.js:24]
+    Error: click page.getByRole("button", { name: "Translate BOSS_PRD_VIRT: Product Name", exact: true }): no element matches within 7s at http://127.0.0.1:57942/qapps/Products/Translations?productId=BOSS_PRD_VIRT&sourceLocale=en&targetLocale=es
+    page text: menu
+    Products
+    arrow_drop_down
+    Translations
+    search
+    Search
+    ⌘K
+    add
+    today
+    chat
+    notifications
+    mail
+    forum
+    phone_missed
+    CE
+    Catalog translations
+    Record kind
+    Products
+    cancel
+    arrow_drop_down
+    Product
+    Services work shirt (BOSS_PRD_VIRT)
+    cancel
+    arrow_drop_down
+    Source language
+    English (en)
+    arrow_drop_down
+    Target language
+    Spanish (es)
+    cancel
+    arrow_drop_down
+    Missing only
+    arrow_drop_down
+    Find translations
+    Record
+    	
+    Type
+    	
+    Source text
+    	
+    Target text
+    	
+    Review
+    	
+    Stored in
+    	
+    Direct field localizations
+    
+    These values use their existing LocalizedEntityField storage.
+    
+    Record type
+    	
+    Record
+    	
+    Field
+    	
+    Localized value
+    	
+    Stored in
+    Built on MR Moqui 0.1.0
+    Site Map
+      at call (native)
+      at host (moqui-test-client.js:13:47)
+      at _host (moqui-test-client.js:533:29)
+      at click (moqui-test-client.js:554:33)
+      at <anonymous> (boss-products-repeat-probes/test/client/ProductsToolsReceipt.spec.js:24:136)
+      at <anonymous> (moqui-test-prelude.js:364:25)
+      at expect$pa (boss-products-repeat-probes/test/client/ProductsToolsReceipt.spec.js:24:13)
+      at run (moqui-test-prelude.js:197:41)
+      at <anonymous> (moqui-test-prelude.js:207:12)
+      at <eval> (moqui-test-prelude.js:1:20)
+      attachment: <tmp>/boss-rereview-vbb2jucu/products-worker/final/failed-Unicode-translation-and-reader-read-after-persistence-1.png
+      attachment: <tmp>/boss-rereview-vbb2jucu/products-worker/final/failed-Unicode-translation-and-reader-read-after-persistence-1.txt
+
+6 features: 5 passed, 1 failed, 0 ignored, 0 skipped; 3 specs in 23.41s
+Feature time by component (serial):
+  boss-products-repeat-probes: 23.0s (no test/budget)
+Output: <tmp>/boss-rereview-vbb2jucu/products-worker/final
+1 test failure(s)

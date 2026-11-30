@@ -1,0 +1,73 @@
+{
+  "checkout": "23204bf61b5c6aeffc424523a8f8d59d1b5fdbb8",
+  "target": "macOS arm64",
+  "features": [
+    "maximal",
+    "devtools"
+  ],
+  "defaultFeatures": false,
+  "build": "cargo build --offline -j 4 -p moqui --no-default-features --features maximal,devtools",
+  "executableSha256": "a1bda530911778ce1e1793bdb6786393a3fe0558da35676f2bf862ccb901ef85",
+  "browserHelperSha256": "a2e401c0e7219fac5429e8b0e63781eade464e292b7b01ac71d316f0efc12ca9",
+  "date": "2026-11-27",
+  "timeZone": "America/Chicago",
+  "componentTreeObjects": {
+    "base/framework": "b488e208dc05ad8166e303a6329d7c68e24e1e9a",
+    "base/webroot": "c9f95a3a07c6b17e80fb59ad7b8ef67e8913ee35",
+    "base/tools": "eea6add8299efa9adda4a46a7ce2a4c27df1c047",
+    "base/basic-comms": "4d392198042ab7b47e2252541c1dbaa4fa9eaa7c",
+    "dev/dev-aide": "85a3f8ad0d3a2ad8f9880d335f04b406e69bc773",
+    "dev/example": "e6b3508384594291991a75715b9fa2cdef7dd49b"
+  },
+  "coordinatorAddonCommits": {
+    "mr-mantle": "b5cfa124813f9127e02221295f51257d53808049",
+    "mr-boss": "5f8d094b0132ac80fa1115f4f00c2ad7bde46b5a"
+  },
+  "browserAssetsSha256": {
+    "MANIFEST.json": "f38bbc6fe2f649b93b4c93a48d48f58e1528ddc7c472bf66af4175e547ef4372",
+    "openlayers/ol-map-WGG2ZZMM.min.js": "d45dd70afbd5b5b9069b1c52f1546bee20d95f2615931ebfe38585b309ccc3eb",
+    "openlayers/ol-map.json": "bec5c4c6055955c0588e8515f21677b0a8795d31335ba84d6f39504196f7a505",
+    "typescript/typescript.min.js": "74a3c5a90b03e76676227b9452e41e9f61aaf5aabe8ef27220c7ff219aeaee57",
+    "typescript/lib-es2023.js": "9840ba32e1adfcd06d20e7eb302dd59c8d80815cf1be6b75489420593372a062",
+    "codemirror/codemirror.min.js": "d189471f7f8400658343bd204cf851af65e50f20bf553324cfc188f1e4466bac",
+    "codemirror/y-codemirror.min.js": "5e23e4a0de666f259b196e5bb8d514b11e3c4b62f008af73cdbbeb939d5b41be"
+  },
+  "allocatedLoopbackPorts": {
+    "A": [
+      20110,
+      20129
+    ],
+    "B": [
+      20130,
+      20149
+    ],
+    "C": [
+      20150,
+      20179
+    ],
+    "coordinatorProvider": [
+      20181
+    ],
+    "coordinatorReports": [
+      20182,
+      20183
+    ]
+  },
+  "isolation": "Private runtime, database and Chromium profiles per reviewer. All use the pinned executable and base component snapshot. Dev AIDE and example writable copies are private to each reviewer. Coordinator report/mail and addon-provider fixtures use separate databases.",
+  "externalMapRequests": false,
+  "excluded": [
+    "Location-Sharing",
+    "Maps-Offline"
+  ],
+  "publicMapException": "B/20138 only: reviewer enabled public requests to the Overture release for bounded Florence imports, verified the place through Browse and the address points through the local geocoder, then deleted the regions and stopped the runtime.",
+  "receipts": {
+    "actorFixtureAndActivityRecords": [
+      "A/accounting.json",
+      "B/accounting.json",
+      "C/accounting.json"
+    ],
+    "servedTypeScriptWorker": "B/live-worker.json",
+    "openLayersAndActualBrowse": "B/public-browse.json",
+    "shutdown": "cleanup.json"
+  }
+}

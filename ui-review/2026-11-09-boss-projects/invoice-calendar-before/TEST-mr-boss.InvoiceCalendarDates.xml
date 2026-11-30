@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.InvoiceCalendarDates" tests="1" failures="1" errors="0" skipped="0" time="0.494">
+  <properties><property name="file" value="mr-boss/test/Projects/InvoiceCalendarDates.spec.js"/></properties>
+  <testcase name="project invoice detail and list use their canonical book day and single issued due day in both zones" classname="mr-boss.InvoiceCalendarDates" time="0.128"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-boss/test/Projects/InvoiceCalendarDates.spec.js:42]
+Condition not satisfied:
+
+results.every(row =&gt; row.detail.invoiceDateText === &quot;2026-11-09&quot; &amp;&amp; row.detail.invoiceDateValue === &quot;2026-11-09&quot;)
+|       |
+|       false
+[{&quot;detail&quot;:{&quot;invoiceId&quot;:&quot;100051&quot;,&quot;kind&quot;:&quot;client&quot;,&quot;kindText&quot;:&quot;Client invoice&quot;,&quot;statusId&quot;:&quot;InvoiceI...
+</failure></testcase>
+</testsuite>

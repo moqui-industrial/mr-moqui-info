@@ -1,0 +1,52 @@
+Remote moqui tui --agent, localhost:20110, 120x35 cells, john.doe.
+
+go /apps/tools/Sql; focus SqlText; type select 17 as review_value; do Run SQL; look
+path /apps/AppList
+title App List
+path /apps/tools/Sql
+title Tools ▸ SQL
+path /apps/tools/Sql
+title Tools ▸ SQL
+path /apps/tools/Sql
+title Tools ▸ SQL
+path /apps/tools/SqlTui?db=group:transactional&limit=500
+title Tools ▸ SQL
+   review_value
+   17
+path /apps/tools/SqlTui?db=group:transactional&limit=500
+title Tools ▸ SQL
+   review_value
+   17
+
+Grid Down Enter to Record, Health state and Find, Dashboard From now-1h and Refresh
+path /apps/AppList
+title App List
+path /apps/tools/Sql
+title Tools ▸ SQL
+path /apps/tools/Sql
+title Tools ▸ SQL
+--- error SqlTui/SqlOptions.submitButton is not a field to set; use do or key
+path /apps/tools/Sql
+title Tools ▸ SQL
+--- error "Run" names more than one element: Allow changes: list the statements that may change data, then run them on confirmation (check), Run SQL (button); write the whole label, the id or #n
+path /apps/tools/Data/Grid?entityName=moqui.basic.Enumeration
+title Tools ▸ Data ▸ Grid
+path /apps/tools/Data/Record?enumId=AT_ENTITY&selectedEntity=moqui.basic.Enumeration
+title Tools ▸ Data ▸ Record
+ #7 text      UpdateEntityValue.description Description = "Entity"
+path /apps/system/Operations/Health
+title System ▸ Operations ▸ Health
+path /apps/system/Operations/Health
+title System ▸ Operations ▸ Health
+focus drop-down ReadinessFind.state "State"
+path /apps/system/Operations/Health?state=ready&submitButton=submitButton
+title System ▸ Operations ▸ Health
+ #4 drop-down ReadinessFind.state          State = "ready"
+path /apps/dashboards/Dashboard?definitionId=monitor-overview
+title Dashboards ▸ Dashboard
+path /apps/dashboards/Dashboard?definitionId=monitor-overview
+title Dashboards ▸ Dashboard
+focus text DashboardTime.from "From"
+path /apps/dashboards/Dashboard?definitionId=monitor-overview&from=now-1h&refresh=refresh&thru=now&variableValuesJson={}
+title Dashboards ▸ Dashboard
+ #2 text      DashboardTime.from           From = "now-1h"

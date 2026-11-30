@@ -1,0 +1,81 @@
+2026-11-27 06:39:50.269  WARN   [main] host::test_cmd::fixture  Loading the test database (all data types) in /tmp/mt-12159-fc21e60
+2026-11-27 06:39:51.425  WARN   [main] core::service::mail_capture  email-client@capture-sends is true: sends are kept in memory and not delivered
+2026-11-27 06:39:55.634  WARN   [main] host::test_cmd::fixture  Loaded in 5.4s
+2026-11-27 06:39:55.912  WARN   [main] core::service::mail_capture  email-client@capture-sends is true: sends are kept in memory and not delivered
+MapsConfig > the installation's default, then the user's preference, then the consumer's profile; a record's place sets the view  PASSED (0.14s)
+MapsConfig > an unusable profile, a disabled, removed or unpermitted layer and a stale preference fall back with an explanation  PASSED (0.10s)
+MapsConfig > with outside requests off no outside URL is handed out, the outline is drawn with a notice, and a disabled provider is offered nowhere  PASSED (0.13s)
+2026-11-27 06:39:56.931  ERROR  [main] core::service::call  Service org.moqui.maps.MapServices.store#Preferences failed: Error: The initial extent is west, south, east and north in degrees
+                                                          |     at storePreferences (component://framework/service/org/moqui/maps/MapConfig.js:1246:41)
+                                                          |     at execute (component://framework/service/org/moqui/maps/MapConfig.js:1930:9)
+                                                          |     at <anonymous> (<mr-moqui>/target/ur-bin/base/framework/service/org/moqui/maps/MapServices.xml#actions-316-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/target/ur-bin/base/framework/service/org/moqui/maps/MapServices.xml#actions-316-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://framework/service/org/moqui/maps/MapConfig.js').execute('storePreferences', context))
+                                                          |     after // begin inline script
+                                                          |     in service org.moqui.maps.MapServices.store#Preferences service=org.moqui.maps.MapServices.store#Preferences
+2026-11-27 06:39:56.932  ERROR  [main] core::context::message  Error: The initial extent is west, south, east and north in degrees
+MapsConfig > a preference cannot choose a disabled provider's basemap or profile, nor a provider's that needs a key  PASSED (0.06s)
+2026-11-27 06:39:57.007  ERROR  [main] core::service::call  Service org.moqui.maps.MapServices.store#SavedView failed: Error: The view's extent is west, south, east and north in degrees
+                                                          |     at normalizedView (component://framework/service/org/moqui/maps/MapConfig.js:1344:41)
+                                                          |     at storeSavedView (component://framework/service/org/moqui/maps/MapConfig.js:1429:36)
+                                                          |     at execute (component://framework/service/org/moqui/maps/MapConfig.js:1930:9)
+                                                          |     at <anonymous> (<mr-moqui>/target/ur-bin/base/framework/service/org/moqui/maps/MapServices.xml#actions-351-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/target/ur-bin/base/framework/service/org/moqui/maps/MapServices.xml#actions-351-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://framework/service/org/moqui/maps/MapConfig.js').execute('storeSavedView', context))
+                                                          |     after // begin inline script
+                                                          |     in service org.moqui.maps.MapServices.store#SavedView service=org.moqui.maps.MapServices.store#SavedView
+2026-11-27 06:39:57.007  ERROR  [main] core::context::message  Error: The view's extent is west, south, east and north in degrees
+MapsConfig > a saved view is its owner's: another user reads it only when shared and changes or deletes none  PASSED (0.06s)
+2026-11-27 06:39:57.044  ERROR  [main] core::context::message  The spec record BROKEN cannot be read
+2026-11-27 06:39:57.045  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.mapstest.MapsTestServices.get#RecordMapContext (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+2026-11-27 06:39:57.045  ERROR  [main] core::script::host::logger  Map adapter MAPS_CFG_ADAPTER failed reading a record's place
+2026-11-27 06:39:57.051  ERROR  [main] core::context::message  No map adapter is registered as MAPS_CFG_NOT_REGISTERED
+2026-11-27 06:39:57.051  WARN   [main] moqui_entity::transaction::manager  Error running service org.moqui.maps.MapServices.get#AdapterService (message) callsite=crates/moqui-core/src/service/call.rs:698 error=
+2026-11-27 06:39:57.051  WARN   [main] core::script::host::logger  Map adapter MAPS_CFG_NOT_REGISTERED is not available for a record's place: No map adapter is registered as MAPS_CFG_NOT_REGISTERED
+2026-11-27 06:39:57.071  WARN   [main] core::context::factory  artifact authorization failed stack=AT_SERVICE:org.moqui.maps.MapServices.get#EffectiveConfig:view
+MapsConfig > a record adapter's refusal and failure are layer errors, not a failed configuration, and its layer is cut to maps@max-features  PASSED (0.11s)
+2026-11-27 06:39:57.455  ERROR  [main] core::service::call  Service org.moqui.admin.ConfigurationServices.get#Connection failed: Error: ADMIN_CONNECTION_VIEW is required
+                                                          |     at requireView (component://framework/service/org/moqui/admin/ConfigurationLib.js:30:88)
+                                                          |     at requireRead (component://framework/service/org/moqui/admin/ConfigurationConnections.js:1381:20)
+                                                          |     at getConnection (component://framework/service/org/moqui/admin/ConfigurationConnections.js:1446:16)
+                                                          |     at execute (component://framework/service/org/moqui/admin/ConfigurationConnections.js:1520:9)
+                                                          |     at <anonymous> (<mr-moqui>/target/ur-bin/base/framework/service/org/moqui/admin/ConfigurationServices.xml#actions-376-9.generated.js:3:126)
+                                                          |     at <eval> (<mr-moqui>/target/ur-bin/base/framework/service/org/moqui/admin/ConfigurationServices.xml#actions-376-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://framework/service/org/moqui/admin/ConfigurationConnections.js').execute('getConnection', context))
+                                                          |     after // begin inline script
+                                                          |     in service org.moqui.admin.ConfigurationServices.get#Connection service=org.moqui.admin.ConfigurationServices.get#Connection
+2026-11-27 06:39:57.455  ERROR  [main] core::context::message  Error: ADMIN_CONNECTION_VIEW is required
+MapsConfig > the mapProvider kind: tested through the fixtures, enabled only after a passing test, an endpoint change clears the key  PASSED (0.33s)
+MapsConfig > a profile's view projection: a registered one is drawn with its definition, and a vector-style basemap refuses one  PASSED (0.31s)
+2026-11-27 06:39:57.906  ERROR  [main] core::service::call  Service org.moqui.maps.MapServices.check#Readiness failed: Error: PERMISSION_DENIED: ADMIN_OVERVIEW_VIEW is required
+                                                          |     at denied (component://framework/service/org/moqui/maps/MapProviders.js:1139:28)
+                                                          |     at profileChecks (component://framework/service/org/moqui/maps/MapProviders.js:1147:49)
+                                                          |     at readiness (component://framework/service/org/moqui/maps/MapProviders.js:1503:62)
+                                                          |     at execute (component://framework/service/org/moqui/maps/MapProviders.js:1512:9)
+                                                          |     at <anonymous> (<mr-moqui>/target/ur-bin/base/framework/service/org/moqui/maps/MapServices.xml#actions-560-9.generated.js:3:113)
+                                                          |     at <eval> (<mr-moqui>/target/ur-bin/base/framework/service/org/moqui/maps/MapServices.xml#actions-560-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://framework/service/org/moqui/maps/MapProviders.js').execute('readiness', context))
+                                                          |     after // begin inline script
+                                                          |     in service org.moqui.maps.MapServices.check#Readiness service=org.moqui.maps.MapServices.check#Readiness
+2026-11-27 06:39:57.906  ERROR  [main] core::context::message  Error: PERMISSION_DENIED: ADMIN_OVERVIEW_VIEW is required
+MapsConfig > readiness: the default profile and the outline in use, an untested provider, and a page policy that blocks a provider  PASSED (0.14s)
+2026-11-27 06:39:57.921  WARN   [main] core::context::factory  artifact authorization failed stack=
+2026-11-27 06:39:57.922  WARN   [main] core::context::factory  artifact authorization failed stack=
+MapsConfig > a user with no group but ALL_USERS draws a map and reads their preferences, and changes none of Maps' records  PASSED (0.02s)
+MapsGeocoder > nothing is sent before the geocoder passes its test, whose search is a fixed public address, nor with outside requests off  PASSED (0.08s)
+2026-11-27 06:39:58.230  WARN   [main] core::script::host::logger  Geocoder MAPS_GEO_CENSUS failed a search: status 503
+MapsGeocoder > the Census answer is street-range interpolation, several matches ambiguous; a failure is said and nothing else asked  PASSED (0.12s)
+MapsGeocoder > the local-map dialog's reads send nothing to the geocoder  PASSED (0.01s)
+MapsOgc > a DOCTYPE, an entity declaration and an unknown entity refuse a service's capabilities; nothing is recorded  PASSED (0.05s)
+MapsOgc > each service's test records the layers a map draws, on the provider's own host, and a proxied one's request rules  PASSED (0.03s)
+MapsOgc > the effective configuration draws the OGC layers from what was recorded, only for a user offered the profile  PASSED (0.02s)
+MapsOgc > the proxy forwards an OGC request only with its kind's parameters, each checked against the capabilities  PASSED (0.04s)
+MapsOgc > a proxied WMTS forwards a registered layer's own tiles, by KVP and by its template, and refuses another  PASSED (0.02s)
+2026-11-27 06:39:58.530  WARN   [main] core::context::factory  artifact authorization failed stack=
+2026-11-27 06:39:58.531  WARN   [main] core::context::factory  artifact authorization failed stack=
+MapsOgc > Add OGC layer: Configuration's alone; a layer checked as a map draws it; an overlay or a basemap of a profile  PASSED (0.02s)
+
+19 features: 19 passed, 0 failed, 0 ignored, 0 skipped; 3 specs in 8.67s
+
+Feature time by component (serial):
+  framework: 1.8s of 33s

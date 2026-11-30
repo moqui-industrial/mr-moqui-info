@@ -1,0 +1,12 @@
+ProjectsPlanningResponses > a late sprint summary cannot replace the sprint opened afterward  PASSED (0.38s)
+ProjectsPlanningResponses > quick add preserves a newer title and clears an acknowledged unchanged title  PASSED (1.16s)
+ProjectsPlanningResponses > a dependency save does not close a different dependency dialog or discard newer lag input  PASSED (0.30s)
+ProjectsPlanningResponses > Manufacturing previews remain attached to their operation and submitted target  PASSED (0.29s)
+ProjectsPlanningResponses > leaving a dependency drag releases its pointer handlers  PASSED (0.28s)
+ProjectsPlanningResponses > leaving and returning cannot revive an old planning write  PASSED (0.46s)
+ProjectsPlanningResponses > Manufacturing writes preserve target and decision text edited after submission  PASSED (0.29s)
+ProjectsDiffState > diff submissions retain newer drafts and ignore completions for a different merge request  PASSED (1.00s)
+ProjectsDiffState > an open read-only diff tells the truth and line comments have a keyboard entry point  PASSED (0.48s)
+ProjectsTimeAsync > a cell save preserves newer drafts, failed cells remain retryable, and leaving time discards pending callbacks  PASSED (3.61s)
+ProjectsResourcesAsync > staffing and people answers belong to the dialog that requested them; pending changes stop at navigation  PASSED (0.35s)
+11 features: 11 passed, 0 failed, 0 ignored, 0 skipped; 4 specs in 12.35s

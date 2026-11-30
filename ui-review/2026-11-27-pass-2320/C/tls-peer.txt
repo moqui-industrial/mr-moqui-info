@@ -1,0 +1,50 @@
+{"event": "smtp.login", "accepted": false}
+{"event": "smtp.login", "accepted": false}
+{"event": "smtp.login", "accepted": false}
+{"event": "smtp.login", "accepted": false}
+{"event": "smtp.login", "accepted": true}
+{"event": "smtp.login", "accepted": true}
+{"event": "pop.login", "accepted": false}
+{"event": "smtp.login", "accepted": true}
+{"event": "pop.login", "accepted": false}
+{"event": "smtp.login", "accepted": true}
+{"event": "smtp.login", "accepted": true}
+{"event": "pop.login", "accepted": true}
+{"event": "smtp.login", "accepted": true}
+{"event": "pop.login", "accepted": true}
+{"event": "pop.login", "accepted": true}
+{"event": "pop.message", "uid": "C-UID-1"}
+{"event": "pop.login", "accepted": true}
+{"event": "pop.message", "uid": "C-UID-1"}
+{"event": "smtp.login", "accepted": true}
+{"event": "smtp.received", "recipients": ["RCPT TO:<external@review.invalid>"], "subject": "[Test] A test message from external@review.invalid", "bodyContainsMarker": false}
+{"event": "smtp.login", "accepted": true}
+{"event": "pop.login", "accepted": true}
+Traceback (most recent call last):
+  File "<mr-moqui>/target/urC/review/peers.py", line 50, in <module>
+    a=Server(('127.0.0.1',20156),Pop);b=Server(('127.0.0.1',20157),Smtp);threading.Thread(target=a.serve_forever,daemon=True).start();b.serve_forever()
+                                                                                                                                      ~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/socketserver.py", line 235, in serve_forever
+    ready = selector.select(poll_interval)
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/selectors.py", line 398, in select
+    fd_event_list = self._selector.poll(timeout)
+KeyboardInterrupt
+{"event": "smtp.login", "accepted": false}
+{"event": "smtp.login", "accepted": false}
+{"event": "smtp.login", "accepted": true}
+{"event": "smtp.login", "accepted": true}
+{"event": "pop.login", "accepted": false}
+{"event": "smtp.login", "accepted": true}
+{"event": "pop.login", "accepted": false}
+{"event": "smtp.login", "accepted": true}
+{"event": "smtp.login", "accepted": true}
+{"event": "pop.login", "accepted": true}
+{"event": "smtp.login", "accepted": true}
+{"event": "pop.login", "accepted": true}
+{"event": "pop.login", "accepted": true}
+{"event": "pop.message", "uid": "C-UID-1"}
+{"event": "pop.login", "accepted": true}
+{"event": "smtp.login", "accepted": true}
+{"event": "smtp.received", "recipients": ["RCPT TO:<external2@review.invalid>"], "subject": "[Test] A test message from external2@review.invalid", "bodyContainsMarker": false}
+{"event": "smtp.login", "accepted": true}
+{"event": "pop.login", "accepted": true}

@@ -1,0 +1,49 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - generic: Moderation
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Wave7 Internal Moderator":
+      - generic "Wave7 Internal Moderator":
+        - generic: WM
+        - generic "online"
+- main:
+  - heading "Moderation" [level=5]
+  - paragraph: "Posts and members waiting for a decision, oldest first. A decision here is the forum's decision: it is audited and the member is told."
+  - generic: Site or category
+  - generic: UIReview Wave7 moderation · UIReview Wave7 held questions
+  - combobox "Site or category"
+  - generic: arrow_drop_down
+  - button "Show":
+    - generic: search
+    - text: Show
+  - generic: Waiting · 0
+  - button "Collapse Waiting · 0" [expanded]:
+  - separator
+  - checkbox:
+  - button:
+  - generic: Concerns
+  - generic: Reason
+  - generic: State
+  - generic: Waiting since
+  - paragraph: Nothing is waiting here.
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

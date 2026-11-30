@@ -1,0 +1,8 @@
+2026-11-10 03:19:40.864  WARN   [main] host::test_client  {"client":375,"overflow":[],"scroll":375,"width":390}
+2026-11-10 03:19:42.007  WARN   [main] host::test_client  Selected full3-axis key ["BOSS_VAR_BLUE","BOSS_VAR_LARGE","REVIEW_FAB_A"]; persisted result {"products":["expand_less","Load operation","Process next batch","Retry failed batch items","REVIEW_VIRT_3AXIS_BL_REVIEW_FAB_A_L"],"summary":"0 created · 1 existing · 0 failed"}
+CatalogThreeAxisVariant > three-axis matrix and list preserve complete keys when one selected variant is generated  PASSED (4.55s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 4.71s
+Feature time by component (serial):
+  products-catalog-resume: 4.5s (no test/budget)
+Output: /tmp/products-catalog-resume/three-axis-evidence

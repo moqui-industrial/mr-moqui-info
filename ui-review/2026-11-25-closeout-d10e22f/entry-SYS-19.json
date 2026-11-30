@@ -1,0 +1,13 @@
+{
+  "route": "/qapps/system/Certificates",
+  "title": "System - Certificates",
+  "headings": [
+    "What an ACME certificate is and is not"
+  ],
+  "labels": [
+    "add_moderator\nSet up with ACME",
+    "Collapse What an ACME certificate is and is not",
+    "Collapse section"
+  ],
+  "visible": "Certificates\nadd_moderator\nSet up with ACME\n\nThe HTTPS listener is not running: with no certificate in runtime/cert it starts when a name is set up with ACME, and then answers only that name's challenge until its certificate is there.\n\nWhat an ACME certificate is and is not\nexpand_less\n\nAn ACME certificate proves control of the domain name and nothing about who runs it. It is free, issued in seconds, short-lived, and depends on renewal working and on the authority being reachable and within its rate limits. It comes with no support and no warranty.\n\nAnother certificate is the better choice where more assurance is wanted: an organization-validated or extended-validation certificate for ecommerce, where the authority has checked the business; a certificate under a support contract for a high"
+}

@@ -1,0 +1,6 @@
+2026-11-10 03:52:18.521  INFO   [main] host::test_client  {"deniedStatus":500,"denied":"{\n  \"errors\" : \"Error: Catalog content owner is not available\"\n}"}
+2026-11-10 03:52:18.804  INFO   [main] host::test_client  {"categoryId":"UI_REC_1794282733048_ajzwa_CAT","categoryContentId":"100051","virtualId":"UI_REC_1794282733048_ajzwa_VIRT","variantId":"UI_REC_1794282733048_ajzwa_VAR","inheritedId":"100106","deniedStatus":500,"holderStatus":200,"missingStatus":500}
+ContentToolsRecovery > category and inherited content entries retain identity and direct bytes enforce owner and resource availability  PASSED (5.81s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 6.10s
+Output: /tmp/products-review-native/out/content-entry-recovery-after

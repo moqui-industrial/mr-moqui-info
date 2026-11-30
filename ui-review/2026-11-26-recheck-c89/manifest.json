@@ -1,0 +1,50 @@
+{
+  "checkout": "c89d193f6ec9271a5a914036a07c23ad5b0b3665",
+  "reviewDate": "2026-11-26 America/Chicago",
+  "binary": "target/debug/moqui",
+  "sha256": "21b031e8df871cb93277b582fbd165840b46f479d69f27e07c8abb4148641a5a",
+  "features": [
+    "maximal",
+    "devtools"
+  ],
+  "port": 19931,
+  "actors": {
+    "CalcGrid": [
+      "john.doe",
+      "calc.share.walk"
+    ],
+    "Tools": [
+      "john.doe"
+    ],
+    "bookmark": [
+      "john.doe",
+      "calls.client.b"
+    ]
+  },
+  "observations": "Chrome Material on CalcGrid and its dashboard. Standard on Load and the bookmark. Manual browser measurements used a 1920 by 1080 viewport.",
+  "runs": [
+    {
+      "fixture": "server",
+      "result": "21 features: 21 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 5.29s",
+      "scratchDatabaseRemoved": true
+    },
+    {
+      "fixture": "bookmark-server",
+      "result": "3 features: 3 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 4.52s",
+      "scratchDatabaseRemoved": true
+    },
+    {
+      "fixture": "bookmark-scoped",
+      "result": "23 features: 23 passed, 0 failed, 0 ignored, 0 skipped; 3 specs in 5.41s",
+      "scratchDatabaseRemoved": true
+    }
+  ],
+  "fixtureNote": "The initial bookmark account had a view-only dashboard app gate and could not establish the shared baseline. The final receipt uses the dashboard app grant from the original review, with both users confirmed on the shared page before revocation.",
+  "cleanup": "Test servers stopped, scratch database directories absent and no TCP listener on 19931.",
+  "receipts": {
+    "bookmark.json": "51f15248c1f004ca7582c7a8f9ba1685bf95178727e408c6bafce2ee807796df",
+    "calcgrid.txt": "4cbbc993c4508b3b9d4edff20c1b7b1434c3ec55640d689d190adba9a0cb7964",
+    "mounted.json": "b4d4584dc0e071545901640c3aae0fcde3198562a09fe45fba7ff3491fc541bf",
+    "tools-load.json": "b22444153c37c735fe4a5ed6a5feb431b26cb457b52dcc800130b40c91d92938"
+  }
+}

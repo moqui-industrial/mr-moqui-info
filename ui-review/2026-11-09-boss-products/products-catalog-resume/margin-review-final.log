@@ -1,0 +1,9 @@
+2026-11-10 03:56:37.481  WARN   [main] host::test_client  Price explanation package keys activeOrgId,appRoot,customerPartyId,defaultOrganizationPartyId,direction,filterOrgIds,footer_scripts,footer_stylesheets,html_scripts,html_stylesheets,mqDisable_252a1ee180c88962,mqDisable_26f558878bb9d76c,mqDisable_5de3643af6f40978,mqExtra_PriceContext,organizationPartyId,priceListId,priceResult,priceUomId,pricingAccess,pricingOptions,printBase,productId,quantity,quantityUomId,sharedLinks,sharedMountContext,supplierNeeded,userOrgIds,userOrgList,vendorPartyId
+2026-11-10 03:56:37.997  WARN   [main] host::test_client  Actual approved margin UI {"marginAmount":"7.25","marginPercent":"53.7037","price":"13.5","priceUomId":"USD","standardCostAmount":"6.25"}
+2026-11-10 03:56:42.538  WARN   [main] host::test_client  Existing BOSS_COST_SAMPLE approved6.25USD; policy13.50USD; margin7.25/53.7037%; admin bothgrants, sales-only fields absent; cost-only approvedstandard visible; return Product360 BOSS_PRD_OWN
+ApprovedMarginReview > approved standard margin uses current price arithmetic while sales-only response omits all cost fields  PASSED (6.91s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 7.13s
+Feature time by component (serial):
+  products-catalog-resume: 6.9s (no test/budget)
+Output: /tmp/products-catalog-resume/margin-review-final

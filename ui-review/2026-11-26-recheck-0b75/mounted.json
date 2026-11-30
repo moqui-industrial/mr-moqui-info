@@ -1,0 +1,34 @@
+{
+  "reviewDate": "2026-11-26 America/Chicago",
+  "checkout": "0b75ac2e2d8c0b28652b609de81bc0f534d0dc92",
+  "binarySha256": "461b608655fbcfc5405a9b23eb81df68e4d1a5093265bdee6b898c7cc7bf2a26",
+  "features": [
+    "maximal",
+    "devtools"
+  ],
+  "owner": "john.doe",
+  "viewer": "calc.share.walk",
+  "document": "walk-calc-share",
+  "dashboard": "walk-calc-share-board",
+  "range": "Notes!A1:A2",
+  "mode": "Material in Chrome",
+  "observation": {
+    "after": "Walk range\nCSV\nXLSX\nInspect\nMenu\n\nNot available: viewer may not read definition walk-calc-share\n\n1 annotations",
+    "before": "Walk range\nCSV\nXLSX\nInspect\nMenu\nShared range\nlive value\n1 annotations",
+    "elapsedMsFromBeforeOwnerRequest": 297,
+    "sameDashboard": true,
+    "sameDocument": true
+  },
+  "timingOrigin": "Observer installed on the visible dashboard just before the owner submitted the share change. Elapsed time is an upper bound from that point to the unavailable state.",
+  "originalWalk": "CalcGrid > a share taken away stops the other person's open editor and range panel, and the owner's cell stays  PASSED (5.66s)\n\n1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 5.89s",
+  "observerWalk": "1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 4.17s",
+  "ownerReadback": [
+    [
+      "Shared range"
+    ],
+    [
+      "live value"
+    ]
+  ],
+  "cleanup": "Browser walk removed its panel and document. Fixture server stopped, temporary database removed and port 19931 closed."
+}

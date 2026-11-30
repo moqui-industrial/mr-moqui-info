@@ -1,0 +1,12 @@
+ProductsPriceFixtures > the sample sale is available to scoped transaction statistics  PASSED (0.04s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.96s
+2026-11-10 04:26:40.104  WARN   [moqui-http] moqui_llm::run::pool  the agent pool runs 2 of the 8 concurrent runs llm-facade limits max-concurrent-runs asks for: the connection pool has room for no more beside the request and service workers
+Serving http://127.0.0.1:57820 (Ctrl-C to stop)
+2026-11-10 04:29:39.906  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 04:29:39.906  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 04:29:39.907  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 04:29:39.907  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 04:29:39.917  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100309 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 04:29:39.917  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100308 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+Stopped

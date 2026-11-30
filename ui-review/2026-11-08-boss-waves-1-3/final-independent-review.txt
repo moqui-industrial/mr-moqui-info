@@ -1,0 +1,54 @@
+Final source/evidence review — wave2_review
+
+Result: no blocking issue found in the current Calendar changes or DC-UI-014.
+
+DC-UI-012: EventDetail's successful response now takes targetWorkEffortId and
+targetInstanceStart together from EventOverview. The service alone chooses the
+new target or rebased selected occurrence. The nonempty from expression can
+explicitly clear the value; default/error responses preserve the prior context.
+Reviewed event-detail-final-response.log: EventDetail 13/13 passed, including the
+consecutive transition regression (0.14s). It checks This and Following redirects,
+same-series later occurrence rebasing, consecutive All saves, actual stored time,
+and refusal preserving context. Its JSON Accept header matches browser forms;
+detail-service reads add no screen render.
+
+DC-UI-014: independently reviewed agent1's source and retained the no-blocker
+assessment. The destination is a fixed sibling List and only known find fields
+survive. Board evidence batch-3/task-back-filtered-board-after.dom shows Assigned
+to me, Search='Compare the calendar', Board pressed and the expected sole task
+link carrying taskListFind. Calendar evidence
+batch-3/task-back-filtered-calendar-after.dom shows the same find, Calendar pressed
+and the same task. These support filtered return in both views; screenshots were
+not independently re-opened in this final pass.
+
+Calendar static review: range validation remains at both BOSS entry points before
+event creation; missing-end defaults and inclusive same-day all-day ranges remain.
+The client accepts the unfilled mask in parity with m-form submission but refuses
+partial or inverted ranges. Summary success/error callbacks require current
+generation, open popup and stable occurrence key; no raw/proxy identity decision
+remains. Icon-only q-btn controls have localized meaning; existing visible labels
+and actions are unchanged. Calendar-icon-names-after.dom directly evidences Close
+event details; it does not by itself establish every newly named control's AX state.
+
+Limits: the Calendar fixes were authored by this reviewer, so this is a final
+self-review plus evidence audit, not an independent authorship claim. Agent1
+separately reviewed DC-UI-012/013 without blockers. The coordinator is completing
+Projects Calendar consumer and later-occurrence live checks and owns all gates.
+No tests, runtime starts, builds or product edits were performed in this review.
+DC-UI-015 follow-up: independently reviewed the subsequent cell-ID patch. Parsed
+cell nodes now pass through existing $uid, preferring authored IDs and falling
+back to source-path/row-key/node-position identity; existing child c arrays are
+handled recursively. Parsed nodes still return directly as Cell shapes, with no
+fragment wrapper. The same existing render test now authors empty and repeated
+link IDs in two rows and checks four distinct nonempty node IDs, four actual
+native Index links, and each indexed URL against its cell URL. No blocker found.
+The coordinator still owns compilation, regression and live terminal verification.
+
+Subsequent DC-UI-016 source change: the shared Calendar's mutation URLs no longer
+carry the project's query parameter. A local POST helper moves project scope into
+the body and retains eventWorkEffortId separately. The quick-event form action is
+query-free and its initial fields carry the project ID for m-form serialization.
+GET URL scope is unchanged. One additional pure component feature covers form
+preparation and all mutation callers, including unchanged Commons behavior. This
+change was authored by this reviewer and awaits agent1's independent review plus
+the coordinator's focused test and Projects live creation check.

@@ -1,0 +1,149 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - button "Consent":
+      - text: Consent
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Contact consent
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "1"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+    - button "Messages":
+    - button "Missed calls":
+    - button "Review Contact administrator":
+      - generic "Review Contact administrator":
+        - generic: RA
+        - generic "online"
+- main:
+  - link "Consent":
+    - /url: /qapps/Comms/Consent/List
+    - generic: arrow_back
+    - text: Consent
+  - heading "Alex Rivera" [level=5]
+  - link "Open the contact":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=BOSS_DEMO_CON_ALEX
+    - button "Open the contact":
+      - generic: person
+      - text: Open the contact
+  - paragraph: "Granted now: Data Processing, Marketing Email"
+  - generic: Addresses and numbers
+  - button "Record consent":
+    - generic: Record consent
+  - button "Collapse Addresses and numbers" [expanded]:
+  - separator
+  - generic: Address or number
+  - generic: Kind
+  - generic: Contact
+  - generic: Consent
+  - generic: alex.rivera@example.com
+  - generic: Email
+  - generic: Allows contact
+  - generic: "Marketing Email: Granted"
+  - button "Change":
+    - generic: Change
+  - generic: Lists
+  - button "Add to a list":
+    - generic: Add to a list
+  - button "Collapse Lists" [expanded]:
+  - separator
+  - generic: List
+  - generic: Type
+  - generic: Status
+  - generic: Last change
+  - generic: Events and workshops
+  - generic: Marketing
+  - generic: Subscribed
+  - generic: 2026-10-04 17:00 · Form
+  - button "Unsubscribe":
+    - generic: Unsubscribe
+  - generic: Product updates
+  - generic: Announcement
+  - generic: Subscribed
+  - generic: 2026-10-04 17:00 · Form
+  - button "Unsubscribe":
+    - generic: Unsubscribe
+  - generic: Ziziwork News
+  - generic: Newsletter
+  - generic: Subscribed
+  - generic: 2026-10-04 17:00 · Form
+  - button "Unsubscribe":
+    - generic: Unsubscribe
+  - generic: The contact as a whole
+  - button "Collapse The contact as a whole" [expanded]:
+  - separator
+  - generic: Purpose
+  - generic: Consent
+  - generic: When
+  - generic: Source
+  - generic: Evidence
+  - generic: Data Processing
+  - generic: Granted
+  - generic: 2026-10-04 17:00
+  - generic: Form
+  - generic: "Signup form: privacy notice of 2026-09 accepted"
+  - generic: History · 5
+  - button "Export for a data request":
+    - generic: download
+    - text: Export for a data request
+  - button "Collapse History · 5" [expanded]:
+  - separator
+  - generic: 1-5 / 5
+  - generic: When
+  - generic: What
+  - generic: Consent
+  - generic: Address
+  - generic: Source
+  - generic: Evidence
+  - generic: By
+  - generic: 2026-10-04 17:00
+  - generic: Marketing Email · list Product updates
+  - generic: Granted
+  - generic: alex.rivera@example.com
+  - generic: Form
+  - generic: "Signup form at shop.ziziwork.example: \"Send me Ziziwork News, offers and invitations\" checked"
+  - generic: the contact
+  - generic: 2026-10-04 17:00
+  - generic: Marketing Email · list Events and workshops
+  - generic: Granted
+  - generic: alex.rivera@example.com
+  - generic: Form
+  - generic: "Signup form at shop.ziziwork.example: \"Send me Ziziwork News, offers and invitations\" checked"
+  - generic: the contact
+  - generic: 2026-10-04 17:00
+  - generic: Marketing Email · list Ziziwork News
+  - generic: Granted
+  - generic: alex.rivera@example.com
+  - generic: Form
+  - generic: "Signup form at shop.ziziwork.example: \"Send me Ziziwork News, offers and invitations\" checked"
+  - generic: the contact
+  - generic: 2026-10-04 17:00
+  - generic: Data Processing
+  - generic: Granted
+  - generic: Form
+  - generic: "Signup form: privacy notice of 2026-09 accepted"
+  - generic: the contact
+  - generic: 2026-10-04 17:00
+  - generic: Marketing Email
+  - generic: Granted
+  - generic: alex.rivera@example.com
+  - generic: Form
+  - generic: "Signup form at shop.ziziwork.example: \"Send me Ziziwork News, offers and invitations\" checked"
+  - generic: the contact
+  - generic: 1-5 / 5
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

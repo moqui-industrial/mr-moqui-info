@@ -1,0 +1,576 @@
+{
+  "pre": {
+    "accountList": [
+      {
+        "emailAccountId": "100000",
+        "accountName": "C pass shared chain",
+        "emailAddress": "chain@review.invalid",
+        "color": null,
+        "accountKindEnumId": "EakShared",
+        "isInternal": false,
+        "canSend": true,
+        "canManage": true,
+        "hasServer": true,
+        "statusId": "EasActive",
+        "lastSyncError": null,
+        "lastSyncDate": null,
+        "syncing": false,
+        "warning": null,
+        "unreadCount": 0,
+        "draftCount": 2,
+        "outboxCount": 0,
+        "outboxErrorCount": 0,
+        "usedBytes": 0,
+        "storageText": "0 B",
+        "folderList": [
+          {
+            "emailFolderId": "100000",
+            "folderName": "Inbox",
+            "folderKindEnumId": "EfkInbox",
+            "icon": "sym_o_inbox",
+            "unreadCount": 0,
+            "totalCount": null,
+            "depth": 0
+          },
+          {
+            "emailFolderId": "100001",
+            "folderName": "Drafts",
+            "folderKindEnumId": "EfkDrafts",
+            "icon": "sym_o_draft",
+            "unreadCount": 0,
+            "totalCount": null,
+            "depth": 0
+          },
+          {
+            "emailFolderId": "100002",
+            "folderName": "Sent",
+            "folderKindEnumId": "EfkSent",
+            "icon": "sym_o_send",
+            "unreadCount": 0,
+            "totalCount": null,
+            "depth": 0
+          },
+          {
+            "emailFolderId": "100003",
+            "folderName": "Archive",
+            "folderKindEnumId": "EfkArchive",
+            "icon": "sym_o_archive",
+            "unreadCount": 0,
+            "totalCount": null,
+            "depth": 0
+          },
+          {
+            "emailFolderId": "100004",
+            "folderName": "Spam",
+            "folderKindEnumId": "EfkJunk",
+            "icon": "sym_o_report",
+            "unreadCount": 0,
+            "totalCount": null,
+            "depth": 0
+          },
+          {
+            "emailFolderId": "100005",
+            "folderName": "Trash",
+            "folderKindEnumId": "EfkTrash",
+            "icon": "sym_o_delete",
+            "unreadCount": 0,
+            "totalCount": null,
+            "depth": 0
+          }
+        ],
+        "labelList": [],
+        "identityList": [
+          {
+            "emailIdentityId": "100000",
+            "emailAddress": "chain@review.invalid",
+            "displayName": "C pass shared chain",
+            "replyToAddress": null,
+            "signatureHtml": null,
+            "signaturePlacementEnumId": "EspBelowQuote",
+            "useForReplies": true,
+            "isDefault": true
+          }
+        ]
+      }
+    ],
+    "internalEmailAccountId": null,
+    "mailboxesAvailable": false,
+    "mailboxList": [],
+    "searchList": [],
+    "totals": {
+      "draftCount": 2,
+      "outboxCount": 0,
+      "outboxErrorCount": 0,
+      "emailUnreadCount": 0,
+      "internalUnreadCount": null,
+      "unifiedUnreadCount": 0
+    },
+    "me": {
+      "userId": "EX_JOHN_DOE",
+      "username": "john.doe",
+      "partyId": null,
+      "name": "John Doe",
+      "addressList": [
+        "john.doe@moqui.org",
+        "chain@review.invalid"
+      ]
+    },
+    "prefs": {
+      "readingPane": "right",
+      "splitRight": null,
+      "splitBottom": null,
+      "railCollapsed": false,
+      "archiveOpensNext": true,
+      "markReadSeconds": 0,
+      "undoSeconds": 10,
+      "remoteImages": "ask",
+      "conversationView": "threads",
+      "defaultAccountId": null,
+      "signaturePlacement": "above",
+      "swipeLeft": "archive",
+      "swipeRight": "read",
+      "trustedSenders": []
+    },
+    "failedParts": [],
+    "outOfOfficeList": []
+  },
+  "initial": {
+    "received": true
+  },
+  "before": {
+    "threadList": [
+      {
+        "store": "email",
+        "threadId": "100003",
+        "rootEmailMessageId": "100003",
+        "lastEmailMessageId": "100003",
+        "emailMessageId": "100003",
+        "emailAccountId": "100000",
+        "emailFolderId": "100000",
+        "folderKindEnumId": "EfkInbox",
+        "statusId": "ES_RECEIVED",
+        "subject": "C pass inbound before",
+        "snippet": "C bounded original before",
+        "sortDate": 1795761865700,
+        "lastDate": 1795761865700,
+        "firstDate": 1795761865700,
+        "messageCount": 1,
+        "replyCount": 0,
+        "unreadCount": 1,
+        "isUnread": true,
+        "isFlagged": false,
+        "isArchived": false,
+        "snoozedThruDate": null,
+        "scheduledSendDate": null,
+        "hasAttachment": false,
+        "draftCount": 0,
+        "fromAddress": "policy@peer.invalid",
+        "fromName": null,
+        "participantList": [
+          {
+            "address": "policy@peer.invalid",
+            "name": null
+          },
+          {
+            "address": "chain@review.invalid",
+            "name": null
+          }
+        ],
+        "participantAddressList": [
+          "policy@peer.invalid",
+          "chain@review.invalid"
+        ],
+        "recipientList": null,
+        "labelList": [],
+        "sendError": null,
+        "fromPartyId": null,
+        "participantPartyIdList": [],
+        "contactListId": null,
+        "contactListName": null,
+        "isClosed": false,
+        "rowKey": "email:100003"
+      }
+    ],
+    "hasMore": false,
+    "nextCursor": null,
+    "storeList": [
+      "email"
+    ],
+    "failedStores": [],
+    "termList": [],
+    "conversationView": "threads"
+  },
+  "rule": {
+    "emailRuleId": "100000",
+    "messageInfos": [
+      {
+        "type": "success",
+        "message": "Blocked: their mail goes to Spam"
+      }
+    ]
+  },
+  "second": {
+    "received": true
+  },
+  "inbox": {
+    "threadList": [
+      {
+        "store": "email",
+        "threadId": "100003",
+        "rootEmailMessageId": "100003",
+        "lastEmailMessageId": "100003",
+        "emailMessageId": "100003",
+        "emailAccountId": "100000",
+        "emailFolderId": "100000",
+        "folderKindEnumId": "EfkInbox",
+        "statusId": "ES_RECEIVED",
+        "subject": "C pass inbound before",
+        "snippet": "C bounded original before",
+        "sortDate": 1795761865700,
+        "lastDate": 1795761865700,
+        "firstDate": 1795761865700,
+        "messageCount": 1,
+        "replyCount": 0,
+        "unreadCount": 1,
+        "isUnread": true,
+        "isFlagged": false,
+        "isArchived": false,
+        "snoozedThruDate": null,
+        "scheduledSendDate": null,
+        "hasAttachment": false,
+        "draftCount": 0,
+        "fromAddress": "policy@peer.invalid",
+        "fromName": null,
+        "participantList": [
+          {
+            "address": "policy@peer.invalid",
+            "name": null
+          },
+          {
+            "address": "chain@review.invalid",
+            "name": null
+          }
+        ],
+        "participantAddressList": [
+          "policy@peer.invalid",
+          "chain@review.invalid"
+        ],
+        "recipientList": null,
+        "labelList": [],
+        "sendError": null,
+        "fromPartyId": null,
+        "participantPartyIdList": [],
+        "contactListId": null,
+        "contactListName": null,
+        "isClosed": false,
+        "rowKey": "email:100003"
+      }
+    ],
+    "hasMore": false,
+    "nextCursor": null,
+    "storeList": [
+      "email"
+    ],
+    "failedStores": [],
+    "termList": [],
+    "conversationView": "threads"
+  },
+  "junk": {
+    "threadList": [
+      {
+        "store": "email",
+        "threadId": "100004",
+        "rootEmailMessageId": "100004",
+        "lastEmailMessageId": "100004",
+        "emailMessageId": "100004",
+        "emailAccountId": "100000",
+        "emailFolderId": "100004",
+        "folderKindEnumId": "EfkJunk",
+        "statusId": "ES_RECEIVED",
+        "subject": "C pass inbound after",
+        "snippet": "C bounded original after",
+        "sortDate": 1795761866560,
+        "lastDate": 1795761866560,
+        "firstDate": 1795761866560,
+        "messageCount": 1,
+        "replyCount": 0,
+        "unreadCount": 1,
+        "isUnread": true,
+        "isFlagged": false,
+        "isArchived": false,
+        "snoozedThruDate": null,
+        "scheduledSendDate": null,
+        "hasAttachment": false,
+        "draftCount": 0,
+        "fromAddress": "policy@peer.invalid",
+        "fromName": null,
+        "participantList": [
+          {
+            "address": "policy@peer.invalid",
+            "name": null
+          },
+          {
+            "address": "chain@review.invalid",
+            "name": null
+          }
+        ],
+        "participantAddressList": [
+          "policy@peer.invalid",
+          "chain@review.invalid"
+        ],
+        "recipientList": null,
+        "labelList": [],
+        "sendError": null,
+        "fromPartyId": null,
+        "participantPartyIdList": [],
+        "contactListId": null,
+        "contactListName": null,
+        "isClosed": false,
+        "rowKey": "email:100004"
+      }
+    ],
+    "hasMore": false,
+    "nextCursor": null,
+    "storeList": [
+      "email"
+    ],
+    "failedStores": [],
+    "termList": [],
+    "conversationView": "threads"
+  },
+  "spam": {
+    "errors": "Unknown view spam: inbox, flagged, snoozed, scheduled, outbox, drafts, sent, archive, junk, trash, all, anywhere, folder, label"
+  },
+  "all": {
+    "threadList": [
+      {
+        "store": "email",
+        "threadId": "100003",
+        "rootEmailMessageId": "100003",
+        "lastEmailMessageId": "100003",
+        "emailMessageId": "100003",
+        "emailAccountId": "100000",
+        "emailFolderId": "100000",
+        "folderKindEnumId": "EfkInbox",
+        "statusId": "ES_RECEIVED",
+        "subject": "C pass inbound before",
+        "snippet": "C bounded original before",
+        "sortDate": 1795761865700,
+        "lastDate": 1795761865700,
+        "firstDate": 1795761865700,
+        "messageCount": 1,
+        "replyCount": 0,
+        "unreadCount": 1,
+        "isUnread": true,
+        "isFlagged": false,
+        "isArchived": false,
+        "snoozedThruDate": null,
+        "scheduledSendDate": null,
+        "hasAttachment": false,
+        "draftCount": 0,
+        "fromAddress": "policy@peer.invalid",
+        "fromName": null,
+        "participantList": [
+          {
+            "address": "policy@peer.invalid",
+            "name": null
+          },
+          {
+            "address": "chain@review.invalid",
+            "name": null
+          }
+        ],
+        "participantAddressList": [
+          "policy@peer.invalid",
+          "chain@review.invalid"
+        ],
+        "recipientList": null,
+        "labelList": [],
+        "sendError": null,
+        "fromPartyId": null,
+        "participantPartyIdList": [],
+        "contactListId": null,
+        "contactListName": null,
+        "isClosed": false,
+        "rowKey": "email:100003"
+      },
+      {
+        "store": "email",
+        "threadId": "100002",
+        "rootEmailMessageId": "100002",
+        "lastEmailMessageId": "100002",
+        "emailMessageId": "100002",
+        "emailAccountId": "100000",
+        "emailFolderId": "100001",
+        "folderKindEnumId": "EfkDrafts",
+        "statusId": "ES_DRAFT",
+        "subject": "C pass owner still permitted",
+        "snippet": "restored content",
+        "sortDate": 1795761645722,
+        "lastDate": 1795761645722,
+        "firstDate": 1795761645722,
+        "messageCount": 1,
+        "replyCount": 0,
+        "unreadCount": 0,
+        "isUnread": false,
+        "isFlagged": false,
+        "isArchived": false,
+        "snoozedThruDate": null,
+        "scheduledSendDate": null,
+        "hasAttachment": false,
+        "draftCount": 1,
+        "fromAddress": "chain@review.invalid",
+        "fromName": "C pass shared chain",
+        "participantList": [
+          {
+            "address": "chain@review.invalid",
+            "name": "C pass shared chain"
+          },
+          {
+            "address": "recipient@review.invalid",
+            "name": null
+          }
+        ],
+        "participantAddressList": [
+          "chain@review.invalid",
+          "recipient@review.invalid"
+        ],
+        "recipientList": [
+          {
+            "address": "recipient@review.invalid",
+            "name": null
+          }
+        ],
+        "labelList": [],
+        "sendError": null,
+        "fromPartyId": null,
+        "participantPartyIdList": [],
+        "contactListId": null,
+        "contactListName": null,
+        "isClosed": false,
+        "rowKey": "email:100002"
+      },
+      {
+        "store": "email",
+        "threadId": "100001",
+        "rootEmailMessageId": "100001",
+        "lastEmailMessageId": "100001",
+        "emailMessageId": "100001",
+        "emailAccountId": "100000",
+        "emailFolderId": "100001",
+        "folderKindEnumId": "EfkDrafts",
+        "statusId": "ES_DRAFT",
+        "subject": "C pass delegate draft",
+        "snippet": "restored content",
+        "sortDate": 1795761645027,
+        "lastDate": 1795761645027,
+        "firstDate": 1795761645027,
+        "messageCount": 1,
+        "replyCount": 0,
+        "unreadCount": 0,
+        "isUnread": false,
+        "isFlagged": false,
+        "isArchived": false,
+        "snoozedThruDate": null,
+        "scheduledSendDate": null,
+        "hasAttachment": false,
+        "draftCount": 1,
+        "fromAddress": "chain@review.invalid",
+        "fromName": "C pass shared chain",
+        "participantList": [
+          {
+            "address": "chain@review.invalid",
+            "name": "C pass shared chain"
+          },
+          {
+            "address": "recipient@review.invalid",
+            "name": null
+          }
+        ],
+        "participantAddressList": [
+          "chain@review.invalid",
+          "recipient@review.invalid"
+        ],
+        "recipientList": [
+          {
+            "address": "recipient@review.invalid",
+            "name": null
+          }
+        ],
+        "labelList": [],
+        "sendError": null,
+        "fromPartyId": null,
+        "participantPartyIdList": [],
+        "contactListId": null,
+        "contactListName": null,
+        "isClosed": false,
+        "rowKey": "email:100001"
+      },
+      {
+        "store": "email",
+        "threadId": "100000",
+        "rootEmailMessageId": "100000",
+        "lastEmailMessageId": "100000",
+        "emailMessageId": "100000",
+        "emailAccountId": "100000",
+        "emailFolderId": "100002",
+        "folderKindEnumId": "EfkSent",
+        "statusId": "ES_SENT",
+        "subject": "C pass recovered once",
+        "snippet": "restored content",
+        "sortDate": 1795761643013,
+        "lastDate": 1795761643013,
+        "firstDate": 1795761643013,
+        "messageCount": 1,
+        "replyCount": 0,
+        "unreadCount": 0,
+        "isUnread": false,
+        "isFlagged": false,
+        "isArchived": false,
+        "snoozedThruDate": null,
+        "scheduledSendDate": null,
+        "hasAttachment": false,
+        "draftCount": 0,
+        "fromAddress": "chain@review.invalid",
+        "fromName": "C pass shared chain",
+        "participantList": [
+          {
+            "address": "chain@review.invalid",
+            "name": "C pass shared chain"
+          },
+          {
+            "address": "recipient@review.invalid",
+            "name": null
+          }
+        ],
+        "participantAddressList": [
+          "chain@review.invalid",
+          "recipient@review.invalid"
+        ],
+        "recipientList": [
+          {
+            "address": "recipient@review.invalid",
+            "name": null
+          }
+        ],
+        "labelList": [],
+        "sendError": null,
+        "fromPartyId": null,
+        "participantPartyIdList": [],
+        "contactListId": null,
+        "contactListName": null,
+        "isClosed": false,
+        "rowKey": "email:100000"
+      }
+    ],
+    "hasMore": false,
+    "nextCursor": null,
+    "storeList": [
+      "email"
+    ],
+    "failedStores": [],
+    "termList": [],
+    "conversationView": "threads"
+  },
+  "cleanup": {}
+}

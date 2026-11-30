@@ -1,0 +1,18 @@
+Read-only inspection of exact failed test-apps snapshot
+<mr-moqui>/runtime/save/test-5d49575c52820843/moqui.dump
+SHA256 d52c25285d4a4b5de5a2deb142384619addfd09eeebdf766302dd5f8c8aa096b
+Modified 2026-11-10T03:26:58.673904+00:00
+
+pg_restore --data-only --table=order_header --file=- <exact dump> | rg BOSS_CS_SO_
+BOSS_CS_SO_OTHER	Services office supplies	2026-10-30 05:00:00	\N	\N	\N	OrderOpen	\N	\N	USD	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	15.0000	\N	\N	2026-11-10 03:26:32.975
+BOSS_CS_SO_PACKED	Filters for the showroom	2026-11-10 03:26:50.685	2026-11-10 03:26:50.721	2026-11-10 03:26:50.747	2026-11-10 03:26:50.846	OrderCompleted	\N	3	USD	\N	POPC_DEFAULT	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	28.0000	\N	\N	2026-11-10 03:26:50.685
+BOSS_CS_SO_HELD	Replacement filter	2026-11-10 03:26:50.886	2026-11-10 03:26:50.916	\N	\N	OrderHold	\N	3	USD	\N	POPC_DEFAULT	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	15.0000	\N	\N	2026-11-10 03:26:50.886
+BOSS_CS_SO_PICK	Filters restock	2026-11-10 03:26:50.599	2026-11-10 03:26:50.626	2026-11-10 03:26:50.655	\N	OrderApproved	\N	4	USD	\N	POPC_DEFAULT	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	56.0000	\N	\N	2026-11-10 03:26:50.599
+DELIVERED present: False
+
+pg_restore --data-only --table=order_part --file=- <exact dump> | rg BOSS_CS_SO_
+BOSS_CS_SO_OTHER	01	\N	\N	OrderOpen	ORG_ZIZI_SERVICES	BOSS_CS_CUST_OTHER	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	15.0000	5	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	2026-11-10 03:26:32.975
+BOSS_CS_SO_PICK	01	\N	\N	OrderApproved	ORG_ZIZI_RETAIL	JoeDist	\N	\N	ZIRET_WH	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	Y	56.0000	5	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	2026-11-10 03:26:50.599
+BOSS_CS_SO_PACKED	01	\N	\N	OrderCompleted	ORG_ZIZI_RETAIL	JoeDist	\N	\N	ZIRET_WH	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	28.0000	5	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	2026-11-10 03:26:50.685
+BOSS_CS_SO_HELD	01	\N	\N	OrderHold	ORG_ZIZI_RETAIL	CustJqp	\N	\N	ZIRET_WH	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	15.0000	5	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	\N	2026-11-10 03:26:50.886
+DELIVERED present: False

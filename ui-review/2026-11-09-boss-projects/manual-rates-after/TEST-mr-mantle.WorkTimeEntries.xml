@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-mantle.WorkTimeEntries" tests="8" failures="1" errors="0" skipped="5" time="0.760">
+  <properties><property name="file" value="mr-mantle/test/work/WorkTimeEntries.spec.js"/></properties>
+  <testcase name="a project to log on, and the work types: the services types by default, then the organization&apos;s own order" classname="mr-mantle.WorkTimeEntries" time="0.053"></testcase>
+  <testcase name="the time entries a user sees: their own, the project&apos;s for its manager, a report&apos;s for the line manager; rates only for money" classname="mr-mantle.WorkTimeEntries" time="0.477"></testcase>
+  <testcase name="the Time entries CSV: a preview plans each row, the import makes the good ones and names the bad ones; again, they are skipped" classname="mr-mantle.WorkTimeEntries" time="0.197"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-mantle/test/work/WorkTimeEntries.spec.js:163]
+Condition not satisfied:
+
+imported.failureList[2].error.includes(&quot;HIRE-1 is not available&quot;)
+|        |          |   |     |
+|        |          |   |     false
+|        |          |   &quot;No work item or project HIRE-1&quot;
+|        |          {&quot;rowNumber&quot;:7,&quot;error&quot;:&quot;No work item or project HIRE-1&quot;,&quot;values&quot;:{&quot;Date&quot;:&quot;2027-02-04&quot;,&quot;Email&quot;:&quot;jo...
+|        [{&quot;rowNumber&quot;:5,&quot;error&quot;:&quot;No person nobody.here&quot;,&quot;values&quot;:{&quot;Date&quot;:&quot;2027-02-04&quot;,&quot;Email&quot;:&quot;nobody.her...
+{&quot;columnMapping&quot;:{&quot;date&quot;:&quot;Date&quot;,&quot;person&quot;:&quot;Email&quot;,&quot;item&quot;:&quot;Work item&quot;,&quot;hours&quot;:&quot;Duration&quot;,&quot;start&quot;:&quot;S...
+</failure></testcase>
+  <testcase name="the Projects today-source: joe&apos;s running timer and a week to submit; john.doe&apos;s new request to triage" classname="mr-mantle.WorkTimeEntries" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+  <testcase name="the time logged on a work item is in its record timeline, as kind time, without rates; a find of other kinds leaves it out" classname="mr-mantle.WorkTimeEntries" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+  <testcase name="pay rates: TIME_ENTRY_RATE alone sees a contractor&apos;s worker rate, not an employee&apos;s; PAYROLL_VIEW sees both; an employee&apos;s set only with PAYROLL_EDIT" classname="mr-mantle.WorkTimeEntries" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+  <testcase name="an ex-employee&apos;s past entry keeps its worker rate hidden from TIME_ENTRY_RATE alone, and refuses one set; a contractor&apos;s is shown" classname="mr-mantle.WorkTimeEntries" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+  <testcase name="an employee&apos;s worker pay rate is created and changed only with PAYROLL_EDIT; a contractor&apos;s without it" classname="mr-mantle.WorkTimeEntries" time="0.000"><skipped message="an earlier feature of this stepwise spec failed"/></testcase>
+</testsuite>

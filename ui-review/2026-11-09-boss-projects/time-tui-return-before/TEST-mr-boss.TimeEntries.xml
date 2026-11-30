@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.TimeEntries" tests="1" failures="1" errors="0" skipped="0" time="1.084">
+  <properties><property name="file" value="mr-boss/test/Projects/TimeEntries.spec.js"/></properties>
+  <testcase name="joe logs time in TimeEntries&apos; dialog and finds it; bob, his line manager, sees it read only; john.doe sees it with the rates and the print link" classname="mr-boss.TimeEntries" time="0.829"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-boss/test/Projects/TimeEntries.spec.js:147]
+Condition not satisfied:
+
+weekReturn.errors == &quot;&quot; &amp;&amp; String(weekReturn.location).includes(&quot;/Projects/Time/MyTime&quot;)
+|          |      |     |  |      |          |         |
+|          &quot;&quot;     true  |  |      |          |         false
+|                       |  |      |          &quot;/apps/Projects/Time/TimeEntries?billable=Y&amp;workTypeEnumId=WktpDevelopment&quot;
+|                       |  |      {&quot;status&quot;:302,&quot;errors&quot;:&quot;&quot;,&quot;output&quot;:&quot;&quot;,&quot;json&quot;:null,&quot;location&quot;:&quot;/apps/Projects/Time/TimeEntries?bil...
+|                       |  &quot;/apps/Projects/Time/TimeEntries?billable=Y&amp;workTypeEnumId=WktpDevelopment&quot;
+|                       false
+{&quot;status&quot;:302,&quot;errors&quot;:&quot;&quot;,&quot;output&quot;:&quot;&quot;,&quot;json&quot;:null,&quot;location&quot;:&quot;/apps/Projects/Time/TimeEntries?bil...
+</failure></testcase>
+</testsuite>

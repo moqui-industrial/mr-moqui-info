@@ -1,0 +1,189 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Contacts
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "2"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Bob Developer":
+      - generic "Bob Developer":
+        - generic: BD
+        - generic "online"
+- main:
+  - heading "Contacts" [level=5]
+  - button "New contact":
+    - generic: New contact
+  - link "Import":
+    - /url: /qapps/Commons/Contacts/Import/Source
+    - button "Import":
+      - generic: upload_file
+      - text: Import
+  - link "Print":
+    - /url: /apps/Commons/Contacts/List?renderMode=html-print&find=Y&scope=100000
+    - button "Print":
+      - generic: print
+      - text: Print
+  - generic: Search
+  - textbox "Search"
+  - button "Find":
+    - generic: search
+    - text: Find
+  - generic: Show
+  - generic: UIReview shared book · shared
+  - combobox "Show"
+  - generic: arrow_drop_down
+  - link "A":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=A
+  - link "B":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=B
+  - link "C":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=C
+  - link "D":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=D
+  - link "E":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=E
+  - link "F":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=F
+  - link "G":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=G
+  - link "H":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=H
+  - link "I":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=I
+  - link "J":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=J
+  - link "K":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=K
+  - link "L":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=L
+  - link "M":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=M
+  - link "N":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=N
+  - link "O":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=O
+  - link "P":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=P
+  - link "Q":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=Q
+  - link "R":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=R
+  - link "S":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=S
+  - link "T":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=T
+  - link "U":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=U
+  - link "V":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=V
+  - link "W":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=W
+  - link "X":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=X
+  - link "Y":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=Y
+  - link "Z":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=100000&letter=Z
+  - checkbox:
+  - button:
+  - generic: 1 contact
+  - checkbox:
+  - generic "UIReview-Patricia Quinn":
+    - generic: UQ
+  - link "UIReview-Patricia Quinn":
+    - /url: /qapps/Commons/Contacts?partyId=100233
+  - generic: ui-review.merge.one@example.invalid · +1 555 010-0144
+  - separator "Resize"
+  - generic "UIReview-Patricia Quinn":
+    - generic: UQ
+  - heading "UIReview-Patricia Quinn" [level=5]
+  - button "Star":
+    - generic: star_border
+  - generic: Person · 100233 · Sales Contact
+  - link "Email":
+    - /url: /qapps/Comms/Inbox/Compose?to=ui-review.merge.one%40example.invalid&recordEntity=mantle.party.Party&recordId=100233
+    - button "Email":
+      - generic: Email
+  - button "New event":
+    - generic: New event
+  - button "New task":
+    - generic: New task
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Activity":
+      - generic: Activity
+    - tab "Calendar":
+      - generic: Calendar
+    - tab "Tasks":
+      - generic: Tasks
+    - tab "Requests":
+      - generic: Requests
+    - tab "Files":
+      - generic: Files
+    - tab "Consent":
+      - generic: Consent
+  - separator
+  - generic: Name
+  - button "Collapse Name" [expanded]:
+  - separator
+  - generic: Full name
+  - textbox "Full name": UIReview-Patricia Quinn
+  - generic: About
+  - textbox "About": Keeper candidate; add linked work/message/book membership through UI before merge.
+  - generic: Contact info
+  - link:
+    - /url: /qapps/Commons/Contacts?partyId=100233&tab=overview&showExpired=Y
+  - button "Collapse Contact info" [expanded]:
+  - separator
+  - link "ui-review.merge.one@example.invalid":
+    - /url: mailto:ui-review.merge.one@example.invalid
+  - generic: Email · Primary Address
+  - link "+1 555 010-0144":
+    - /url: tel:+15550100144
+  - generic: Phone · Mobile
+  - generic: Addresses
+  - button "Collapse Addresses" [expanded]:
+  - separator
+  - paragraph: No address yet
+  - generic: Organization and title
+  - button "Collapse Organization and title" [expanded]:
+  - separator
+  - paragraph: No organization
+  - generic: Relationships
+  - button "Collapse Relationships" [expanded]:
+  - separator
+  - paragraph: No relationships
+  - generic: Books and groups
+  - button "Collapse Books and groups" [expanded]:
+  - separator
+  - generic: UIReview shared book
+  - generic: Notes
+  - button "Collapse Notes" [expanded]:
+  - separator
+  - paragraph: No notes
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

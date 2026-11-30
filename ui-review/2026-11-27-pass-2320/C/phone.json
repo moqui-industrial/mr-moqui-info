@@ -1,0 +1,54 @@
+{
+  "setup": {
+    "domain": "review.invalid",
+    "port": 20165,
+    "enabled": true
+  },
+  "registration": {
+    "challenge": "SIP/2.0 401 Unauthorized",
+    "registered": "SIP/2.0 200 OK",
+    "realm": "review.invalid"
+  },
+  "devices": [
+    {
+      "name": "C registrar phone",
+      "sipDeviceId": "100000",
+      "registrations": 1
+    }
+  ],
+  "trunk": {
+    "passwordCleared": false,
+    "voiceTrunkId": "100000"
+  },
+  "number": {
+    "phoneNumber": "+12025550141"
+  },
+  "grant": {
+    "phoneNumber": "+12025550141"
+  },
+  "setting": {
+    "userId": "EX_JOHN_DOE"
+  },
+  "refused": {
+    "session": null,
+    "leg": null,
+    "reason": "notAllowed",
+    "errors": "You may not place phone calls; an administrator can allow it"
+  },
+  "holder": {
+    "session": "100000",
+    "leg": "100000",
+    "reason": null,
+    "errors": null
+  },
+  "history": [
+    "+12025550141",
+    "All Missed Placed Answered voicemail Voicemail radio_button_checked Recordings",
+    "Placed",
+    "+12025550142"
+  ],
+  "after": 0,
+  "cleanup": {
+    "userId": "EX_JOHN_DOE"
+  }
+}

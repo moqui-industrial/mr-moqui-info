@@ -1,0 +1,367 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Settings":
+      - text: Settings
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Preferences
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons
+      - generic: hub
+      - generic: Commons
+    - link "Home":
+      - /url: /qapps/Commons/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Contacts":
+      - /url: /qapps/Commons/Contacts/List
+      - generic: contacts
+      - generic: Contacts
+    - link "Calendar":
+      - /url: /qapps/Commons/Calendar
+      - generic: calendar_month
+      - generic: Calendar
+    - link "Tasks":
+      - /url: /qapps/Commons/Tasks/List
+      - generic: task_alt
+      - generic: Tasks
+    - link "Requests":
+      - /url: /qapps/Commons/Requests/List
+      - generic: support
+      - generic: Requests
+    - link "Files":
+      - /url: /qapps/Commons/Files
+      - generic: folder
+      - generic: Files
+    - link "Knowledge":
+      - /url: /qapps/Commons/Knowledge
+      - generic: menu_book
+      - generic: Knowledge
+    - link "Notes":
+      - /url: /qapps/Commons/Notes
+      - generic: sticky_note_2
+      - generic: Notes
+    - link "Notifications":
+      - /url: /qapps/Commons/Notifications
+      - generic: notifications
+      - generic: Notifications
+    - link "Settings":
+      - /url: /qapps/Commons/Settings
+      - generic: settings
+      - generic: Settings
+    - link "Account":
+      - /url: /qapps/Commons/Settings/Account
+      - generic: manage_accounts
+      - generic: Account
+    - link "Preferences":
+      - /url: /qapps/Commons/Settings/Preferences
+      - generic: tune
+      - generic: Preferences
+    - link "Notifications":
+      - /url: /qapps/Commons/Settings/Notifications
+      - generic: notifications
+      - generic: Notifications
+    - link "Contact books":
+      - /url: /qapps/Commons/Settings/ContactBooks
+      - generic: contacts
+      - generic: Contact books
+    - link "Calendars":
+      - /url: /qapps/Commons/Settings/Calendars
+      - generic: calendar_month
+      - generic: Calendars
+    - link "Sync":
+      - /url: /qapps/Commons/Settings/Sync
+      - generic: sync
+      - generic: Sync
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - heading "Preferences" [level=5]
+  - generic: Appearance
+  - button "Collapse Appearance" [expanded]:
+  - separator
+  - generic: Theme
+  - checkbox "Dark mode":
+    - generic: Dark mode
+  - generic: App menu
+  - checkbox "Keep it open" [checked]:
+    - generic: Keep it open
+  - generic: Density
+  - radiogroup:
+    - radio "Comfortable" [checked]:
+      - generic: Comfortable
+    - radio "Compact":
+      - generic: Compact
+  - generic: Start in
+  - combobox "Start in"
+  - generic: arrow_drop_down
+  - button "Save":
+    - generic: Save
+  - paragraph: Dark mode, the menu and density apply when saved; the app to start in applies the next time you open the apps. For the color scheme, fonts, text sizes and the rest, open Appearance in the account menu.
+  - generic: Calendar
+  - button "Collapse Calendar" [expanded]:
+  - separator
+  - generic: Opens in
+  - generic: Week
+  - combobox "Opens in"
+  - generic: arrow_drop_down
+  - generic: Week starts on
+  - generic: Sunday
+  - combobox "Week starts on"
+  - generic: arrow_drop_down
+  - generic: Working days
+  - checkbox "Mon" [checked]:
+    - generic: Mon
+  - checkbox "Tue" [checked]:
+    - generic: Tue
+  - checkbox "Wed" [checked]:
+    - generic: Wed
+  - checkbox "Thu" [checked]:
+    - generic: Thu
+  - checkbox "Fri" [checked]:
+    - generic: Fri
+  - checkbox "Sat":
+    - generic: Sat
+  - checkbox "Sun":
+    - generic: Sun
+  - generic: Work starts
+  - textbox "Work starts": 09:00
+  - button "Choose time for Work starts":
+  - generic: Work ends
+  - textbox "Work ends": 17:00
+  - button "Choose time for Work ends":
+  - generic: A new event lasts
+  - generic: 1 hour
+  - combobox "A new event lasts"
+  - generic: arrow_drop_down
+  - generic: Remind me
+  - generic: 10 minutes before
+  - combobox "Remind me"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: New events go in
+  - generic: Joe Developer
+  - combobox "New events go in"
+  - generic: arrow_drop_down
+  - generic: Show Declined
+  - checkbox "Show the events I declined":
+    - generic: Show the events I declined
+  - generic: Show Week Numbers
+  - checkbox "Show week numbers":
+    - generic: Show week numbers
+  - button "Save":
+    - generic: Save
+  - paragraph: Your time zone is on your Account; the calendar shows every time in it.
+  - generic: Mail
+  - button "Collapse Mail" [expanded]:
+  - separator
+  - generic: Reading pane
+  - radiogroup:
+    - radio "On the right" [checked]:
+      - generic: On the right
+    - radio "Below the list":
+      - generic: Below the list
+    - 'radio "Off: open a message on its own"':
+      - generic: "Off: open a message on its own"
+  - generic: Conversation view
+  - radiogroup:
+    - radio "Threads" [checked]:
+      - generic: Threads
+    - radio "Messages":
+      - generic: Messages
+  - generic: Mark a message read
+  - generic: As soon as it opens
+  - combobox "Mark a message read"
+  - generic: arrow_drop_down
+  - generic: Undo send
+  - generic: 10 seconds
+  - combobox "Undo send"
+  - generic: arrow_drop_down
+  - generic: Archive Opens Next
+  - checkbox "After archive or delete, open the next conversation" [checked]:
+    - generic: After archive or delete, open the next conversation
+  - generic: Pictures in mail
+  - radiogroup:
+    - radio "Ask first (senders can tell when you read their mail)" [checked]:
+      - generic: Ask first (senders can tell when you read their mail)
+    - radio "Always show them":
+      - generic: Always show them
+  - generic: Default account
+  - combobox "Default account"
+  - generic: arrow_drop_down
+  - generic: Signature
+  - radiogroup:
+    - radio "Above the quote" [checked]:
+      - generic: Above the quote
+    - radio "Below the quote":
+      - generic: Below the quote
+  - generic: Swipe left
+  - generic: Archive
+  - combobox "Swipe left"
+  - generic: arrow_drop_down
+  - generic: Swipe right
+  - generic: Mark read
+  - combobox "Swipe right"
+  - generic: arrow_drop_down
+  - button "Save":
+    - generic: Save
+  - paragraph: Accounts, signatures, rules and the automatic reply are in Comms settings.
+  - generic: Keyboard shortcuts
+  - button "Collapse Keyboard shortcuts" [expanded]:
+  - separator
+  - paragraph: Keys like Mod+K (Ctrl, or Cmd on a Mac), Ctrl+Shift+A, ? or a chord such as g c. A changed key applies when the next page loads; ? shows the keys on now.
+  - generic: Action
+  - generic: From
+  - generic: Keys
+  - generic: Reset Key
+  - generic: Search and go to (the palette)
+  - generic: Shell
+  - generic: Keys
+  - textbox "Keys": Mod+K
+  - button "Save":
+    - generic: Save
+  - generic: Default
+  - generic: Close the tray panel
+  - generic: Shell
+  - generic: Keys
+  - textbox "Keys": Esc
+  - button "Save":
+    - generic: Save
+  - generic: Default
+  - generic: Keyboard shortcuts
+  - generic: Shell
+  - generic: Keys
+  - textbox "Keys": "?"
+  - button "Save":
+    - generic: Save
+  - generic: Default
+  - generic: Create in the current app
+  - generic: Shell
+  - generic: Keys
+  - textbox "Keys": c
+  - button "Save":
+    - generic: Save
+  - generic: Default
+  - generic: Commons home
+  - generic: Commons
+  - generic: Keys
+  - textbox "Keys": g h
+  - button "Save":
+    - generic: Save
+  - generic: Default
+  - generic: Contacts
+  - generic: Commons
+  - generic: Keys
+  - textbox "Keys": g c
+  - button "Save":
+    - generic: Save
+  - generic: Default
+  - generic: Tasks
+  - generic: Commons
+  - generic: Keys
+  - textbox "Keys": g k
+  - button "Save":
+    - generic: Save
+  - generic: Default
+  - generic: Calendar
+  - generic: Commons
+  - generic: Keys
+  - textbox "Keys": g l
+  - button "Save":
+    - generic: Save
+  - generic: Default
+  - generic: Files
+  - generic: Commons
+  - generic: Keys
+  - textbox "Keys": g f
+  - button "Save":
+    - generic: Save
+  - generic: Default
+  - generic: Notes
+  - generic: Commons
+  - generic: Keys
+  - textbox "Keys": g n
+  - button "Save":
+    - generic: Save
+  - generic: Default
+  - generic: Inbox
+  - generic: Comms
+  - generic: Keys
+  - textbox "Keys": g i
+  - button "Save":
+    - generic: Save
+  - generic: Default
+  - generic: Work items
+  - generic: Projects
+  - generic: Keys
+  - textbox "Keys": g w
+  - button "Save":
+    - generic: Save
+  - generic: Default
+  - generic: Backlog
+  - generic: Projects
+  - generic: Keys
+  - textbox "Keys": g b
+  - button "Save":
+    - generic: Save
+  - generic: Default
+  - generic: Requests
+  - generic: Projects
+  - generic: Keys
+  - textbox "Keys": g r
+  - button "Save":
+    - generic: Save
+  - generic: Default
+  - generic: Code
+  - generic: Projects
+  - generic: Keys
+  - textbox "Keys": g o
+  - button "Save":
+    - generic: Save
+  - generic: Default
+  - generic: My time
+  - generic: Projects
+  - generic: Keys
+  - textbox "Keys": g t
+  - button "Save":
+    - generic: Save
+  - generic: Default
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

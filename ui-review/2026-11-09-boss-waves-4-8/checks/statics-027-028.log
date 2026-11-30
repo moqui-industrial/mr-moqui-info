@@ -1,0 +1,46 @@
+   Compiling moqui-core v0.1.0 (<mr-moqui>/crates/moqui-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 20.28s
+     Running unittests src/lib.rs (target/debug/deps/moqui_core-8842cb4f23400308)
+
+running 38 tests
+test screen::tests::statics::a_form_request_answers_its_rows_and_page_keys ... ok
+test screen::tests::statics::a_mode_other_than_qvt_marked_static_sends_the_cache_header_and_the_automatic_case_does_not ... ok
+test screen::tests::statics::a_number_card_is_bound_over_the_scope_in_a_static_template ... ok
+test screen::tests::statics::a_number_field_rule_calls_the_scope_and_not_a_browser_global ... ok
+test screen::tests::statics::a_screen_not_marked_for_qvt_stays_a_server_merge ... ok
+test screen::tests::statics::a_screen_that_stays_a_server_merge_says_why_and_has_no_template ... ok
+test screen::tests::statics::a_screen_with_nothing_for_the_browser_to_refuse_has_a_clean_report ... ok
+test screen::tests::statics::a_row_selection_condition_and_a_move_condition_are_bound_in_a_static_template ... ok
+test screen::tests::statics::a_static_screen_is_recorded_in_the_screen_history ... ok
+test screen::tests::statics::a_status_bar_and_expression_styles_are_bound_in_a_static_template ... ok
+test screen::tests::statics::actions_answers_the_package_without_the_lists_and_with_plain_values ... ok
+test screen::tests::statics::a_template_the_compiler_rejects_leaves_a_clean_merged_render_and_is_not_built_again ... ok
+test screen::tests::statics::an_alias_transition_link_bakes_the_screen_path ... ok
+test screen::tests::statics::an_editable_select_takes_its_list_options_from_the_package ... ok
+test screen::tests::statics::cached_templates_get_request_and_row_specific_disabled_controls ... ok
+test screen::tests::statics::every_request_gets_the_same_cached_template ... ok
+test screen::tests::statics::entity_screens_look_up_display_options_and_sets_on_the_server_and_page_by_the_request ... ok
+test screen::tests::statics::hidden_parameters_pass_through_and_all_checked_read_the_scope ... ok
+test screen::tests::statics::form_list_views_and_the_markdown_view_in_a_static_template ... ok
+test screen::tests::statics::include_screen_and_section_include_are_written_inline_with_their_actions_in_the_package ... ok
+test screen::tests::statics::merged_and_static_render_modes_share_last_match_selection_inside_and_outside_fields ... ok
+test screen::tests::statics::pass_through_on_an_included_screen_is_on_the_package ... ok
+test screen::tests::statics::mobile_columns_of_a_static_template_are_chosen_by_the_ui_type_in_the_client ... ok
+test screen::tests::statics::qvt_of_a_marked_screen_is_a_template_and_of_an_unmarked_one_a_merge_with_the_header_to_say_so ... ok
+test screen::tests::statics::server_static_names_qvt_through_a_list_all_the_automatic_case_and_the_forms ... ok
+test screen::tests::statics::report_widgets_bind_frames_without_embedding_viewer_data ... ok
+test screen::tests::statics::splits_wizards_and_stacks_hold_no_request_data_in_a_static_template ... ok
+test screen::tests::statics::static_plain_temporal_values_keep_java_text_and_literal_urls_keep_inline_parameters ... ok
+test screen::tests::statics::the_cached_template_follows_the_resolved_definition ... ok
+test screen::tests::statics::the_code_view_is_bound_over_the_scope_in_a_static_template ... ok
+test screen::tests::statics::the_html_view_is_bound_over_the_scope_in_a_static_template ... ok
+test screen::tests::statics::the_parity_fixture_is_a_template_with_its_data_in_the_packages ... ok
+test screen::tests::statics::the_record_panels_are_bound_over_the_scope_in_a_static_template ... ok
+test screen::tests::statics::the_report_names_what_a_browser_cannot_do_and_what_the_form_request_repeats ... ok
+test screen::tests::statics::the_screen_context_is_bound_over_the_scope_in_a_static_template ... ok
+test screen::tests::statics::the_qvt_fixture_screens_become_templates_that_compile ... ok
+test screen::tests::statics::the_template_has_a_validator_and_answers_304_and_head ... ok
+test screen::tests::statics::the_template_holds_no_request_data_and_compiles_without_with ... ok
+
+test result: ok. 38 passed; 0 failed; 0 ignored; 0 measured; 1591 filtered out; finished in 2.21s
+

@@ -1,0 +1,75 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - button "Moderation":
+      - text: Moderation
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Review
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Wave7 Internal Moderator":
+      - generic "Wave7 Internal Moderator":
+        - generic: WM
+        - generic "online"
+- main:
+  - link "Moderation":
+    - /url: /qapps/Comms/Moderation/Queue?scope=-aQOGb6vqE6ccpWM-Bp61XEJBn75lekL%7C100102
+    - generic: arrow_back
+    - text: Moderation
+  - heading "UIReview Wave7 approve this question" [level=5]
+  - paragraph: first-post · approved · revision 3
+  - generic: Post
+  - button "Collapse Post" [expanded]:
+  - separator
+  - paragraph: Disposable approve review item.
+  - generic: Reports · 0
+  - button "Collapse Reports · 0" [expanded]:
+  - separator
+  - generic: Reason
+  - generic: Evidence
+  - generic: When
+  - generic: Staff notes · 1
+  - button "Collapse Staff notes · 1" [expanded]:
+  - separator
+  - generic: Note
+  - generic: When
+  - generic: "Disposable review: verify selected post before approval."
+  - generic: "1794206233236"
+  - button "Claim":
+    - generic: Claim
+  - generic: Decision
+  - generic: Approve
+  - combobox "Decision"
+  - generic: arrow_drop_down
+  - generic: Reason
+  - textbox "Reason": Repeat approval recovery check.
+  - button "Decide":
+    - generic: Decide
+  - generic: Staff note
+  - textbox "Staff note"
+  - button "Add note":
+    - generic: Add note
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- alert:
+  - generic: "Error: Review has ended"
+  - button "X":
+    - generic: X

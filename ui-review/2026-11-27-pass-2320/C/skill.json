@@ -1,0 +1,33 @@
+{
+  "created": {
+    "name": "c-pass-stationery",
+    "skillId": "100031",
+    "versionNum": 1
+  },
+  "ownKeys": [
+    "canAuthor",
+    "skills"
+  ],
+  "ownerLookup": [
+    {
+      "skillId": "100031",
+      "score": 64
+    }
+  ],
+  "share": {
+    "sharedSkillId": "100032",
+    "skillId": "100031",
+    "status": "draft"
+  },
+  "after": "\",\"provenance\":\"user\",\"risk\":\"confirm\",\"shared\":true,\"skillId\":\"100031\",\"status\":\"published\",\"title\":\"Stationery test\",\"updatedDate\":1795763419011,\"versionNum\":1}]}",
+  "peer": {
+    "code": "refused",
+    "status": 403,
+    "reason": "this needs the AgentUse permission",
+    "contains": false
+  },
+  "retire": {
+    "skillId": "100031",
+    "status": "retired"
+  }
+}

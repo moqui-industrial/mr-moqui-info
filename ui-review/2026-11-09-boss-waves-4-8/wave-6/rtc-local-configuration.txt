@@ -1,0 +1,22 @@
+Wave 6 local call configuration proposal — source reconnaissance only
+
+Coordinator owns execution and the disposable runtime. No commands, suites, media calls, or acceptance fixtures were executed by this worker.
+
+Use the existing Joe owner / Bob collaborator users and distinct review origins/tabs; both already have BOSS_USERS. No new call actors are needed for the two-person manual flow.
+
+At the next coordinator-owned clean server restart, retain mail_capture_sends=true for Wave 5 and set:
+  rtc_media_host=127.0.0.1
+  rtc_media_port=0
+Leave rtc_public_address and rtc_media_tcp_port unset for this same-machine check. Empty rtc_media_port disables media; 0 requests an available local port. The binary must have the rtc feature. The existing basic-comms test configuration already uses rtc_media_port=0. These settings do not establish that a browser granted camera/microphone access or that media moved.
+
+Verify startup reports a media listener, then use the visible app controls: Joe calls Bob, Bob sees the ring bar and answers, participant identity and connected state appear on both tabs, microphone/camera toggles change their visible state, raised hand reaches the other tab, layout changes, navigation keeps the LiveCall window, and Leave ends the other participant’s call. Inspect any browser permission prompt and denial/retry state. Save the actual visible outcomes separately from packet/frame evidence.
+
+The built-in browser API available to this task has not exposed fake camera/microphone launch flags or permission controls. Do not claim fake media, real microphone/camera, screen sharing, or packet/frame delivery from listener setup or connected labels alone. Existing fake-media browser acceptance has stronger media evidence (inbound audio packets >20 and decoded video frames >5 on each side), but it runs through the repository client runner with its own Chromium flags. User requested full suites only at the end of Wave 8; this note does not request an intermediate acceptance run.
+
+Source references:
+- runtime/base-component/basic-comms/test/MoquiConf.xml: rtc_media_port=0.
+- crates/moqui-host/src/rtc/mod.rs: media_config_from, listener activation, host/public address defaults.
+- runtime/base-component/basic-comms/acceptance/client/CallFlow.spec.js: two-browser call scenario and inbound media assertions.
+- crates/moqui-host/src/test_client/browser.rs: fake-device-for-media-stream, fake-ui-for-media-stream, autoplay-policy runner flags.
+
+Wave 5 qualification: the selected fixture imports local RFC822 data and creates a hosted account; it does not exercise external IMAP/SMTP/OAuth synchronization. MailCapture records sends in the running factory’s memory. A separate CLI process cannot inspect captures from the live UI server; persisted ES_SENT rows alone should be described as persisted send state, not independently inspected captured MIME.

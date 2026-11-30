@@ -1,0 +1,7 @@
+2026-11-10 03:43:56.126  WARN   [main] host::test_client  Bulk preview cancel/unconfirmed/stale no mutation y5XpbiIDk5JH934Mr1CvbCvY0vV23sGm source 100057 UI_PRICE_RECOVERY_BULK_mwa5b9s8
+BulkPriceRecovery > bulk price preview can be left without writes and stale source is refused rather than applied  PASSED (5.63s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 5.79s
+Feature time by component (serial):
+  products-catalog-resume: 5.6s (no test/budget)
+Output: /tmp/products-catalog-resume/bulk-recovery

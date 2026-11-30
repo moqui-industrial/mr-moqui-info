@@ -1,0 +1,10 @@
+2026-11-10 03:44:46.375  WARN   [main] host::test_client  Original stale correction request {"fields":{"changeReason":"UI stale retained correction","expectedLastUpdatedStamp":"1794282284802","fromDate":"1794282284849","fromDate_display":"2026-11-10 03:44:44","lastUpdatedStamp":"1794282284802","minQuantity":"7","moquiFormName":"CorrectPrice","price":"49.50","productId":"UI_PRICE_RECOVERY_SALES_mwa5cbo5","productPriceId":"100058","submitButton":"submitButton","thruDate":""},"url":"/apps/Products/Prices/List/store"}
+2026-11-10 03:44:47.228  WARN   [main] host::test_client  After first actual reload edited amount 49.50 persisted48.25 freshStamp 1794282285482
+2026-11-10 03:44:48.040  WARN   [main] host::test_client  Reloaded correction request {"fields":{"changeReason":"UI recovered current correction","expectedLastUpdatedStamp":"1794282284802","fromDate":"1794282284849","fromDate_display":"2026-11-10 03:44:44","lastUpdatedStamp":"1794282285482","minQuantity":"7","moquiFormName":"CorrectPrice","price":"49.50","productId":"UI_PRICE_RECOVERY_SALES_mwa5cbo5","productPriceId":"100058","submitButton":"submitButton","thruDate":""},"url":"/apps/Products/Prices/List/store"}
+2026-11-10 03:44:50.302  WARN   [main] host::test_client  Sales recovery current price 100058 product UI_PRICE_RECOVERY_SALES_mwa5cbo5
+PricingRecovery > owned sales-price invalid range and quantity retain inputs; stale correction refuses then recovers  PASSED (10.71s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 10.88s
+Feature time by component (serial):
+  products-catalog-resume: 10.7s (no test/budget)
+Output: /tmp/products-catalog-resume/pricing-payload

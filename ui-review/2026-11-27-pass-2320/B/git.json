@@ -1,0 +1,127 @@
+{
+  "fixture": "<tmp>/urB-git-Fq4dnx",
+  "events": [
+    [
+      "setUpstreamEdits",
+      "ok"
+    ],
+    [
+      "createTag",
+      "ok"
+    ],
+    [
+      "createBranch",
+      "Switched to a new branch 'review-feature'\n"
+    ],
+    [
+      "stage",
+      "ok"
+    ],
+    [
+      "commit",
+      "[review-feature 9a32257] Feature text\n Author: John Doe <john.doe@moqui.org>\n 1 file changed, 1 insertion(+), 1 deletion(-)\n"
+    ],
+    [
+      "switchBranch",
+      "Your branch is up to date with 'origin/main'.\nSwitched to branch 'main'\n"
+    ],
+    [
+      "createStash",
+      "Saved working directory and index state On main: review stash\n"
+    ],
+    [
+      "applyStash",
+      "Auto-merging notes.txt\nCONFLICT (content): Merge conflict in notes.txt\nOn branch main\nYour branch is ahead of 'origin/main' by 1 commit.\n  (use \"git push\" to publish your local commits)\n\nUnmerged paths:\n  (use \"git restore --staged <file>...\" to unstage)\n  (use \"git add <file>...\" to mark resolution)\n\tboth modified:   notes.txt\n\nno changes added to commit (use \"git add\" and/or \"git commit -a\")\n"
+    ],
+    [
+      "conflictSides",
+      "ok"
+    ],
+    [
+      "resolveConflict",
+      "ok"
+    ],
+    [
+      "stage",
+      "ok"
+    ],
+    [
+      "commit",
+      "[main 1831723] Preserve stash resolution\n Author: John Doe <john.doe@moqui.org>\n 1 file changed, 1 insertion(+), 1 deletion(-)\n"
+    ],
+    [
+      "dropStash",
+      "Dropped stash@{0} (82a806331a6df2f40328673397b59a038246e14e)\n"
+    ],
+    [
+      "mergeBranch",
+      "Auto-merging notes.txt\nCONFLICT (content): Merge conflict in notes.txt\nAutomatic merge failed; fix conflicts and then commit the result.\n"
+    ],
+    [
+      "conflictSides",
+      "ok"
+    ],
+    [
+      "resolveConflict",
+      "ok"
+    ],
+    [
+      "stage",
+      "ok"
+    ],
+    [
+      "commit",
+      "[main 420fe34] Resolve both branches\n Author: John Doe <john.doe@moqui.org>\n"
+    ],
+    [
+      "push",
+      "refused"
+    ],
+    [
+      "fetch",
+      "From <tmp>/urB-git-Fq4dnx/origin\n   0b7f897..3bcc057  main       -> origin/main\n"
+    ],
+    [
+      "mergeBranch",
+      "Merge made by the 'ort' strategy.\n peer.txt | 1 +\n 1 file changed, 1 insertion(+)\n create mode 100644 peer.txt\n"
+    ],
+    [
+      "push",
+      "branch 'main' set up to track 'origin/main'.\nTo <tmp>/urB-git-Fq4dnx/origin.git\n   3bcc057..9a3dab3  main -> main\n"
+    ],
+    [
+      "log",
+      "ok"
+    ],
+    [
+      "setUpstreamEdits",
+      "ok"
+    ]
+  ],
+  "stashCreated": "stash@{0}: On main: review stash",
+  "stashConflict": "notes.txt",
+  "stashSides": [
+    "main text\n",
+    "stashed text\n",
+    "cd6cbeff8173af5b1ee58167cd47e975b33cd945745a087be94e0b2939e9414b"
+  ],
+  "stashFile": "main and stashed text\n",
+  "mergeConflict": "notes.txt",
+  "afterMerge": {
+    "parents": "183172397f5a60d206705de257a8f0324cd2aa85 9a32257a9bdd6a58b39f59c524e0d1ee081a13ec",
+    "feature": "9a32257a9bdd6a58b39f59c524e0d1ee081a13ec",
+    "main": "a27eaefe49eb337e3c801fffe8abb2b6fc4d61bd",
+    "file": "main + stash + feature\n",
+    "tag": "0b7f8975cc81b54c9a990992d8127d4eff34e4d3"
+  },
+  "final": [
+    "9a3dab3439e4fd430ed581f22add7020f95dd455",
+    "9a3dab3439e4fd430ed581f22add7020f95dd455"
+  ],
+  "peer": [
+    "9a3dab3439e4fd430ed581f22add7020f95dd455",
+    "main + stash + feature\n",
+    "peer change\n"
+  ],
+  "history": true
+}

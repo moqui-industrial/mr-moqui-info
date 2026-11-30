@@ -1,0 +1,13 @@
+Remote TUI at 120×40, john.doe (device-key request), WorkspaceTui/WorkspaceEditor.
+path /apps/dev/Workspace?path=Terminal.txt&rootId=fresh-719e-edit-QZsuup
+focus component WorkspaceTui/WorkspaceEditor "code"
+error Dev AIDE takes no write from a request logged in by a header (an API key); use a session
+   1  From terminalTerminal reference
+
+Native in-process TUI at 120×40, john.doe, review-site/Terminal.txt.
+path /apps/dev/Workspace?path=Terminal.txt&rootId=review-site
+path /apps/dev/Workspace?path=Terminal.txt&rootId=review-site&tab=code
+message Saved · 0 ms
+   1  Native editTerminal reference
+Remote tree after refused save: 'Terminal reference\n'
+In-process site file after Save: 'Native editTerminal reference\n'

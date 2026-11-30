@@ -1,0 +1,206 @@
+{
+  "mode": "actual remote moqui tui --agent keyboard client; not embedded browser terminal",
+  "size": "180x50",
+  "server": "http://localhost:8090",
+  "actors": [
+    "john.doe",
+    "joe.developer (separate configuration directory)"
+  ],
+  "fixtureProjects": [
+    "PRPLAN01",
+    "PRPLAN02",
+    "PRPLAN03(template)",
+    "PRPLAN04(child of PRPLAN01)",
+    "PRPLAN05 (empty project deleted)"
+  ],
+  "evidence": [
+    "planning-tui-session.txt",
+    "planning-tui-session-2.txt",
+    "planning-tui-joe.txt",
+    "planning-tui-publication.txt",
+    "planning-tui-debug-retest.txt",
+    "planning-tui-joe-debug.txt",
+    "planning-tui-mail.txt",
+    "planning-tui-mail-live.txt",
+    "planning-mail-protocol.json",
+    "planning-mail-capture-off.json",
+    "planning-mail-after-note.json",
+    "planning-mail-browser-off.json",
+    "planning-mail-smtp-on.json",
+    "planning-mail-thread.json",
+    "planning-mail-final-capture.json",
+    "planning-tui-closed-after.txt",
+    "planning-tui-final-coverage.txt",
+    "financial-invoice-capture.json",
+    "financial-estimate-capture.json",
+    "financial-milestone-invoice-capture.json",
+    "planning-tui-export-after.txt",
+    "planning-export-live.json",
+    "planning-export-before/TEST-mr-boss.WorkItems.xml",
+    "planning-export-after/TEST-mr-boss.WorkItems.xml",
+    "planning-tui-primary-completion.txt",
+    "planning-clear-before/TEST-mr-boss.WorkItems.xml",
+    "planning-clear-after/TEST-mr-boss.WorkItems.xml"
+  ],
+  "activities": [
+    {
+      "activity": "PR-02 extension",
+      "status": "exercised",
+      "outcome": "partial",
+      "observed": "Cloned PRPLAN01 to PRPLAN02; saved PRPLAN03 template; template listed in Settings and used to make PRPLAN04; set PRPLAN04 Program=PRPLAN01. New project/copy automatic return remains coordinator review.",
+      "remaining": "Wizard lifecycle and primary creation path belong to coordinator."
+    },
+    {
+      "activity": "PR-03",
+      "status": "exercised",
+      "outcome": "partial",
+      "observed": "Saved description, Approved project, posted status update, added Joe as Programmer, changed visibility WorkGroup. Manager Settings succeeds; separate Joe login reads member Overview and direct Settings is HTTP403. Reverse parent cycle refused; fresh client confirmed original parent empty. Debug shared-cache retest: Begin confirmation immediately refreshes parent header to In Progress. Team row Joe -> F10 -> End -> Yes says Taken off the project; separate Joe session positively read member Overview before removal and F5 after removal shows Not available with no project data. Actual TUI continuation: Hold -> On Hold; Resume -> In Progress; Complete -> Complete; Close -> Closed; Re-open -> In Planning, then Approve/Begin restored In Progress. Each status survived F5. Created empty PRPLAN05 through QuickProject, opened Settings, Delete confirmation started at No, confirmed Yes: returned Projects with deleted message; direct project route is Not available. Nonempty PRPLAN01 has no Delete control. After correction, Closed PRPLAN01 hides task Edit/Assign/status controls, project settings/manual controls, fixed-list quick-add and New work item navigation. Normal Tools Service Run direct Task update priority6 returns PROJECT_CLOSED. Re-open restores Edit; priority remains5. Closed again for final list-link check after artifact cache clear; final project is Closed.",
+      "remaining": "Empty deletion and Closed enforcement now completed as described below. No hidden nonempty deletion control was used; server-side nonempty refusal and invalid membership-date/stale-edit variants remain unobserved live. Root browser status report text/full-page output inspected independently in pr03-status-report.{txt,jpg}."
+    },
+    {
+      "activity": "PR-04",
+      "status": "exercised",
+      "outcome": "partial",
+      "observed": "Database Docs setup created PRPLAN01 space and Home is readable. Chatter helper empty note refused, corrected note saved and visible. Files helper identifies correct project and says No files yet. Debug shared download retest on synthetic request BOSS_DEMO_PREQ_ACME1: review-public.txt saves to isolated XDG_DOWNLOAD_DIR; bytes match Projects review public attachment: client delivery instructions. SHA256 00f159e3c420dfa7035cb82242bb7796465a1653b626c60cba785acc226b1eec.",
+      "remaining": "Second permitted staff mention/follow/notification continuation completed by coordinator browser on RVQUICK: selected Joe suggestion, Note logged1mentioned; Joe Notifications exact RVQUICK entry opened same persisted project note, Follow/Unfollow survived reload. Native rich mention/editor/file writes explicitly unsupported. Pending/failed save and unavailable repository variants remain unverified live."
+    },
+    {
+      "activity": "PR-05",
+      "status": "exercised",
+      "outcome": "partial",
+      "observed": "One project+Terminal-text find passed List\u2192Board\u2192Calendar\u2192Tree\u2192List. Board groups four items; tree shows parent/child. Detail\u2192F3 preserves find. Returned preference to List. Final continuation on open PRPLAN02: saved find100000 PRPLAN clone open; Key sort; Type column hidden and persisted F5. Selected2 rows; canceled priority4 edit then submitted priority4, exactly2 rows changed and persisted. Move-under to own child/self refused both rows; nested PRPLAN02-3 under parent1 then F5/Tree retained hierarchy. Moved parent1 plus children2/3 to open PRPLAN04; fixed mount showed same IDs and parents, count7; moved subtree back. Clone source work through More made100011; conversion drafted Commons request100033 linked to that task. CSV downloaded current whole find (4 rows, independent of2-row selection) and honored hidden Type; missing scalar cells prompted PR-UI-031 correction. Paired after-fix native downloads CSV+XLSX on same5-rowPRPLAN02find have populated Title/Status/Priority, correct hierarchy and no duplicated editable text/raw status IDs; OfficeZIP valid and cells parsed, SHA retained in planning-export-live.json. Saved find100000 reload restored PRPLAN02 filter. Type column restored using Columns Reset. No-match screen observed, but Clear filters retained the no-match text and failed reset; source investigation identifies authored map as needing explicit cleared destination parameters. Root browser after PR033 correction: global Clear removes text/root filter and finds47; fixed mount Clear removes text but retains rootPRPLAN02/workEffortIdPRPLAN02 and shows5 own rows. Existing global/fixed QVT test failed before9/10, passes10/10 after; root peer clear. Root actual browser drag then keyboard Move on PRPLAN04 carried task4 into sprint and back with reload; fixture restored.",
+      "remaining": "Supported no-match reset corrected and root browser retested. Pagination still unverified with sufficient rows; native autosize had only5 own rows. Browser changed grouping/peek/phone/zoom, stale selection and hidden descendant variants need coordinator evidence; real zoom is user-deferred."
+    },
+    {
+      "activity": "PR-06",
+      "status": "exercised",
+      "outcome": "partial",
+      "observed": "Assigned work item to self; edited dates, estimate, remaining and description; added a child; approved/began work; cancelled Complete confirmation then completed it. Debug recurrence: PRPLAN01-2 Repeat dialog saved Day/2 times; F5 retained Every day, 2 times. Approve/Begin/Complete confirmations generated PRPLAN01-5 In Planning due Nov12 from completed original due Nov11, same project/parent. Stop repeating from the generated instance confirmed No longer repeats after F5; original/generated work remain. Watch saved and persisted Unwatch after F5; Unwatch restored the unfollowed state. Final continuation: PRPLAN02-1 More Clone created100011 (copy) in same project, F5 persisted; More Convert to request confirmation Yes created draft100033 in Commons; Tasks(1) identifies original clone. Bulk subtree move to PRPLAN04 and back retained IDs/parentage.",
+      "remaining": "Relation/clone/move/conversion now have bounded actual observations (self dependency earlier, clone/request conversion and subtree move final). From-completion/boundary/end-refusal recurrence variants, stale editor, unavailable assignee, deletion with time remain unobserved live."
+    },
+    {
+      "activity": "PR-07",
+      "status": "exercised",
+      "outcome": "partial",
+      "observed": "Enabled sprints; invalid sprint end refused while fields retained; corrected date saved. Moved item to sprint; started; completed with explicit backlog destination and persisted 0 done/1 carried over. Final primary continuation on open PRPLAN02: task4 ranked top and F5 persisted; edited existing Sprint1 to Terminal scope review, goal Review ranked and changed scope, Nov9\u201320,10h capacity. Moved task4 before Start (committed1h); moved child2 after Start. F5 shows remaining3h, ScopeChanges child2 Added2h, burndown Start1\u2192Nov9 3. Completed0done/2carried to new Sprint2 (displayed new-sprint choice; attempted agent set-radio command refused, therefore not a backlog claim). Root actual html-print SprintReport verifies Complete, dates/capacity, committed1+added2/completed0/carried3h, same scope row; browser drag and keyboard alternative separately passed/restored on PRPLAN04.",
+      "remaining": "Core rank/edit/start/scope/history/carry/report/capacity continuation covered across native and root browser. Incompatible active sprint, failed reorder, permission loss and missing destination recoveries remain unverified live."
+    },
+    {
+      "activity": "PR-08",
+      "status": "exercised",
+      "outcome": "partial",
+      "observed": "Moved child dates, saw them in timeline and calendar. Self-dependency refused; corrected dependent\u2192predecessor with lag1 saved. Calendar record navigation exposed /qapps blank-route defect; local correction manually passed and was removed after shared fix. Shared DEBUG client retest without local workaround: Calendar selected PRPLAN01-2 -> Right opens correct /apps WorkItemDetail. Final primary: dated PRPLAN02-2 Nov10\u201311, PRPLAN02-3 Nov12\u201313; add3 waits2 lag1, reopen Add same relation lag2 -> lag changed. Shift predecessor2 by+2 with autoScheduleY; F5 shows2 Nov12\u201313 and3 Nov18\u201319 with waits2+2d. Remove relation -> no longer waits, F5 no dependency control. Same persisted dates/parentage in fixed Project Plan Timeline; plan mode displays Sprint1 Nov9\u201320 and Sprint2 Nov23\u2013Dec4, portfolio summaries readable.",
+      "remaining": "Core add/edit/remove and dependent date rescheduling covered. No DST/holiday/ancestor cycle/stale drag live claims; native graph is text table and date dialogs, browser graphical comparison remains coordinator evidence."
+    },
+    {
+      "activity": "PR-09",
+      "status": "exercised",
+      "outcome": "partial",
+      "observed": "Created milestone and release; configured Needs approval with radio keyboard; requested and approved milestone gate. Exact-ID release notes edit saved and text survived F5; republished corrected text to database Docs, then navigated via the app-route counterpart of the displayed page link and read the identical saved text on Releases/1.0.0. Shared DEBUG retest of actual Open the page link: original /qapps URL info is preserved; activation normalizes to /apps Docs and reads exact release notes. Final primary: on open PRPLAN02 milestone, added task3 using search multiselect, F5 count1; row Remove confirmation -> count0. Added Document Terminal release checklist with handover description, row Accept -> persisted accepted. Temporarily reopened PRPLAN01 for original release1 with its verified existing real tag: added unfinishedtask3, Generate draft overwrite confirmed, saved revised handover text and F5. Release dialog displayed carry none/Out of any release; MakeTag unchecked, existingtag retained, PublishDocsY. Confirm Release -> Complete,1unfinished taken out, notes published, followers notified. F5 release stillComplete,0items/tagrow1; actual Docs page frame displays exact revised note. Restored PRPLAN01 Complete\u2192Closed/F5.",
+      "remaining": "Primary release chain now completed on original PRPLAN01-REL-1; same-tag identity retained with no new Git tag write. Commercial/client decisions/milestone billing continuation completed by time agent and root. Premature completion/duplicate decision/protected write/canceled publication recoveries remain separate unverified variants."
+    },
+    {
+      "activity": "PR-10",
+      "status": "exercised",
+      "outcome": "partial",
+      "observed": "Source identifies browser-only upload, exposes no file element. Jira selected with radio keyboard; Next without file refused Choose a CSV file and stayed Source.",
+      "remaining": "Native upload/import completion unsupported. Root browser separately completed synthetic CSV hierarchy/roll-up import; retry/error-policy coverage must be attributed to root evidence, not terminal or server acceptance."
+    },
+    {
+      "activity": "PR-11",
+      "status": "exercised",
+      "outcome": "partial",
+      "observed": "Created request100011; Reviewed confirmation accepted it; converted to PRPLAN01-4. Work tab identifies correct work. Initial Requests/follow-work-off policy left request Reviewed. After enabling Requests+follow-work on own project, Resume\u2192Complete work made request Completed. Shared DEBUG client retest: Work row PRPLAN01-4 -> Right opens correct WorkItemDetail. Final full manual resolution chain: new Support request100044 on PRPLAN02, assignment changed John\u2192Joe Developer and F5 persisted, accepted Reviewed, made linkedtaskPRPLAN02-5 (1h/dueNov20), completedtaskF5. Request remainedReviewed under follow-off policy. Canceled first Resolve dialog with draft note and F5 stillReviewed; reopened Resolve Completed/RrCompleted with explicit internal-resolution note -> Completed/F5. Native Chatter timeline Note observed. Filter rootPRPLAN02/listall/textfinal shows exactly100044 Completed/Joe/1of1work; opendetail thenF3 returns identical filteredlist.",
+      "remaining": "Primary assign/accept/work/resolve-note/filtered-return covered. Separate outward/captured public reply and requester privacy covered by root on100022. Rejected/deferred/no-project/stale owner/duplicate conversion recoveries remain unverified live."
+    },
+    {
+      "activity": "PR-12",
+      "status": "exercised",
+      "outcome": "partial",
+      "observed": "Staff TUI configured synthetic intake account/rule and confirmationN/Y, persisting F5. Actual SMTP off/on deliveries created100022/100024; capture0 off and one acknowledgment for each on case. SMTP follow-up to acknowledgment joined100024, visible in same TUI Chatter. Root browser off100023/on100025 correlated with scoped capture. Root outward reply100022 captured and internal Note absent from captured mail. Organization confirmation restoredN and PRPLAN01 public form turned off through TUI/F5.",
+      "remaining": "CAPTCHAprovider/cloudmail and hiddenhoneypot variant not manually exercised; terminalanonymoussubmission remains unsupported."
+    }
+  ],
+  "calendarCorrection": "Local CalendarTui normalization and dedicated ProjectDetail regression were removed after shared navigation normalization passed25 shell/agent regressions. Shared DEBUG live retest passed Calendar, Request Work and release Docs canonical links with app sources unchanged.",
+  "projectCounterCorrection": {
+    "scope": [
+      "mr-boss/service/ironstone/projects/WorkItemServices.xml",
+      "mr-boss/test/Projects/WorkItems.spec.js"
+    ],
+    "before": "Existing WorkItems spec first service feature fails project counts.open=27 vs rowCount=11; 8pass/1fail.",
+    "after": "Same focused spec 9/9pass,0skips,3.5s features,38.50s including bootstrap. Independent code_settings review cleared. Root live browser observation RVQUICK triggered investigation; root owns browser retest.",
+    "policy": "Counts share rootWorkEffortId project context and existing visibility/template constraints. Other find fields remain intentionally excluded from smart counts."
+  },
+  "mailSetup": {
+    "mode": "Actual remote debug TUI setup plus separately recorded loopback SMTP and scoped manual capture continuation",
+    "accountId": "100000",
+    "address": "planning-review@example.invalid",
+    "observed": "Comms Connect explicit loopback settings + dummy password -> Next saved a new paused own account but remained Connect. Mail accounts list -> account100000 confirmed persisted loopback incoming/outgoing; Options rename saved. PRPLAN01 Settings account100000/plusTagprplan/formY saved and persisted on F5. Organization Intake listed twoaddresses, filesY/max5/10MB/confirmationN/captchaN read unchanged.",
+    "limitation": "Comms Connect Next saved account but did not advance; not a wizard pass. AccountServers UI requires incoming host; coordinator loaded authorized outside-git SMTP-only Shared fixture for listener coverage.",
+    "fixture": "<tmp>/projects-planning-mail-fixture.xml",
+    "captureHook": "/ReviewMail/capture; authenticated ADMIN+localhost, exact synthetic account/invoice/estimate filters, secrets redacted, read-only. Outside-git materialized webroot copy; coordinator removes after all captures.",
+    "remaining": "Mail continuation complete. Organization confirm=N and PRPLAN01 public form off persisted F5; all planning clients closed and login key forgotten."
+  },
+  "mailContinuation": {
+    "actorsAndModes": "Actual remote TUI john.doe; actual localhostSMTP19926; authorizedread-onlyADMINprotocolcapturegetter. Browserpublicform/outwardreplyactions are coordinatorobservations, correlated here; noacceptancepass substituted.",
+    "fixture": "CoordinatorloadedoutsidegitXMLmakes100000Shared/SmtpOnlyserver; inboundlistenerloopbackonly, mailcapturetrue. Capturegetteranonymous403; ADMIN200.",
+    "off": "SMTPacceptedPRPLANSMTPcaptureoff, TUIprojectRequestsopened100022; capture0. Coordinatorbrowseroff100023 thenprotocolcapture0. ActualRequestCommentinternal-onlymarkeradded to100022; TUIChattershowsNote+originalemail; capture0.",
+    "on": "OrganizationPublicForm.confirmYsavedTUI+F5 whilefilesY5/10MB/captchaNpreserved. SMTPacceptedPRPLANSMTPcaptureon; TUIopened100024. Capturedackto planning-requester@example.invalid Re:PRPLANSMTPcaptureon inReplyTo originalMessage-ID. Coordinatorsbrowseron100025alsohasonecapturedack.",
+    "thread": "ActualSMTPfollowupreferencescapturedackMessage-ID; TUIChatter100024showsbothoriginalandfollowupemail. Fulltextfindforfollowupin samerequest succeeds.",
+    "publicVersusInternal": "CoordinatoractualoutwardSendmessage100022capturedfromplanning-review@example.invalid tosyntheticrequester, bodyPRPLANoutwardreply. Final3capturedmessagesarestaffpublicreplyplusSMTPandbrowseronacks. ExactPRPLANinternal-onlynotemarkerabsentfromallcapturedbodies.",
+    "limitations": "Honeypotnotmanipulatedthroughhiddenbrowserstate; SMTPprovider/cloudDNS/realexternaldeliverynotclaimed. Localcapturereadsaremanualprotocolfixture, notproductUI. Browseractionsarecoordinatorevidence, notchildCUA.",
+    "restored": "Organization PublicForm.confirm=N and PRPLAN01 public form off persisted after F5. All child terminal sessions closed and login key forgotten."
+  },
+  "closedProjectCorrection": {
+    "trigger": "Actual closed PRPLAN01 still allowed PRPLAN01-5 priority edit and persisted6 after F5. Source contract explicitly says closed projects are read only.",
+    "policy": "Only WeClosed; WeComplete remains editable. Manual task/project/planning services call shared owner check; late time, derived actuals and billing remain available. Old source and requested root/parent/plan destination checked; content/comment actual owners and recurrence series resolved. Closed-source clone reads remain allowed. canManage retains Re-open/billing identity; distinct canChange controls manual project edits. Settings displays Closed/Re-open notice, Team and description/update/budget controls hide, fixed WorkItems cannot choose another project for quick-add.",
+    "validationFinal": "Final owner WorkProjectItems11/11 pass1.9s feature; BOSS WorkItems+ProjectDetail18/18 pass6.0s; final one-link wrapper WorkItems10/10 pass4.0s, all zero skips. Earlier four owner planning/actual specs28/28. Six changed service files lint; all-screen expression lint exits0 with zero parse failures (existing advisory pattern flags retained). Independent time and root source reviews clear, including destination and New work item guards.",
+    "evidence": [
+      "planning-closed-before/TEST-mr-mantle.WorkProjectItems.xml",
+      "planning-closed-owner-final",
+      "planning-closed-owner-reviewed/TEST-mr-mantle.WorkProjectItems.xml",
+      "planning-closed-ui-final",
+      "planning-closed-screen-lint.txt",
+      "planning-closed-last-link/TEST-mr-boss.WorkItems.xml"
+    ],
+    "liveAfter": "Actual final debug TUI: Closed parent hides all manual controls and fixed creation entry points. Direct normal Tools UI TaskServices.update#Task priority6 refused PROJECT_CLOSED. Re-open restores Edit and persisted priority5; Closed again for final link absence. PRPLAN01 final Closed. Evidence planning-tui-closed-after.txt."
+  },
+  "financialMailContinuation": {
+    "mode": "Normal actual TUI Tools entity-find and service-run; root authenticated browser capture getter",
+    "observed": "Exact invoice100102 and two estimate subjects plus sole prtime.client@example.invalid, emptyCC/BCC selected only EmailMessage100102/100103/100104 (Ready/SYSTEM). send#EmailMessage each separately returned messageId/no sendError; entity rows subsequently Sent. Root scoped getter confirms captures. No global queue action.",
+    "files": [
+      "financial-invoice-capture.json",
+      "financial-estimate-capture.json",
+      "financial-milestone-invoice-capture.json"
+    ],
+    "limitation": "Old queued retries100102 and two estimates have no attachmentNames. Fresh milestone100153 captured Invoice-100153.pdf; do not claim old issued PDF rewritten or universal due-day semantics."
+  },
+  "finalState": {
+    "PRPLAN01": "Closed after temporary reopen for release continuation; F5 verified Re-open only",
+    "PRPLAN02": "Open; subtree1/children2/3 retained. Sprint1Complete and Sprint2new carries2/4. Dates child2Nov12\u201313/child3Nov18\u201319; temporary dependency removed. New request100044 Completed with Joe, linkedtask5Complete. Clone100011/draft100033 retained.",
+    "PRPLAN04": "Open; moved originalPRPLAN02 subtree removed again",
+    "mail": "Organization confirmationN; PRPLAN01 form off",
+    "clients": "All native processes closed; manager/Joe login keys forgotten; no browser child client.",
+    "PRPLAN01-REL-1": "Complete/released, revised handover notes published to databaseDocs Releases/1.0.0, linked review-code/v1.0.0 tag retained; unfinishedPRPLAN01-3 out of release",
+    "PRPLAN02-MS-1": "No linked work after add/remove control; Document deliverable accepted"
+  },
+  "workItemExportCorrection": {
+    "scope": [
+      "mr-boss/screen/Projects/WorkItems/List.xml",
+      "mr-boss/test/Projects/WorkItems.spec.js"
+    ],
+    "before": "Actual native CSV blank title/type/status/priority/due scalar values; focused quoted/comma CSV assertion failed9/10.",
+    "after": "Explicit Title anchor and export-only scalar display branches for Type/Status/Priority/Due, CSV/XLSX; shared formatter escaping retained. Focused10/10zero skips3.9sfeatures39.13swall; root independent source review clear. Actual paired native CSV/XLSX bytes parsed correctly same5-rowfind.",
+    "evidence": "planning-export-live.json",
+    "contract": "Exports whole find independently of selection, honors current columns."
+  },
+  "clearFindCorrection": {
+    "scope": [
+      "mr-boss/screen/Projects/WorkItems/List.xml",
+      "mr-boss/test/Projects/WorkItems.spec.js"
+    ],
+    "before": "Actual native and browser Clear filters retained no-match text and project; existing global/fixed QVT render assertions fail9/10.",
+    "after": "Explicit empty values clear current find and page/saved-find identity; preserve smart list and fixed project context. Same two existing QVT renders10/10zero skips3.7sfeatures39.84swall; root source peer clear and actual browser global/fixed reset passed.",
+    "mode": "Shared URL semantics unchanged; app reset links corrected."
+  }
+}

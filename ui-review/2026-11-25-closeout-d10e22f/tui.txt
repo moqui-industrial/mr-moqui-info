@@ -1,0 +1,395 @@
+path 
+title 
+focus none
+overlay login
+ ≡                                                                                                  Wed 19:06
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  (11 empty rows)
+                                  ┌─ Log in ──────────────────────────────┐
+                                  │ > Username . : [                    ] │
+                                  │   Password . : [                    ] │
+                                  │   Code . . . : [                    ] │
+                                  │                                       │
+                                  │ Enter=Log in  Tab=Next  Esc=Cancel    │
+                                  └───────────────────────────────────────┘
+  (11 empty rows)
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+path 
+title 
+focus none
+overlay login
+ ≡                                                                                                  Wed 19:06
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  (11 empty rows)
+                                  ┌─ Log in ──────────────────────────────┐
+                                  │ > Username . : [john.doe            ] │
+                                  │   Password . : [                    ] │
+                                  │   Code . . . : [                    ] │
+                                  │                                       │
+                                  │ Enter=Log in  Tab=Next  Esc=Cancel    │
+                                  └───────────────────────────────────────┘
+  (11 empty rows)
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+path 
+title 
+focus none
+overlay login
+ ≡                                                                                                  Wed 19:06
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  (11 empty rows)
+                                  ┌─ Log in ──────────────────────────────┐
+                                  │   Username . : [john.doe            ] │
+                                  │ > Password . : [•••••               ] │
+                                  │   Code . . . : [                    ] │
+                                  │                                       │
+                                  │ Enter=Log in  Tab=Next  Esc=Cancel    │
+                                  └───────────────────────────────────────┘
+  (11 empty rows)
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+path /apps/AppList
+title App List
+focus link AppListAppBasicComms "Comms"
+overlay none
+ ≡ App List                                                                               john.doe  Wed 19:06
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ [[[ Comms ]]]  [ Round Review App ]  [ Gallery ]  [ Dashboards ]  [ Dev AIDE ]  [ Maps ]  [ System ]  [ Tools ]
+ You are using the terminal UI; the same apps are in the browser under /apps.
+  (27 empty rows)
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+path /apps/gallery/List?enumTypeId=RdrFixture
+title Gallery ▸ List
+focus menu widgets/container/button-menu "View: list"
+overlay none
+ ≡ Gallery ▸ List                                                                         john.doe  Wed 19:06
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Archetype 3.2 List ─────────────────────────────────────────────────────────────────────────────────────┐
+ ┃ Find and inspect enumerations, choose columns, save searches and export results. New, clone and bulk-tag │
+ ┃ actions are demonstrations; saved finds and column preferences are stored for your account.              │
+ ┃ Fallbacks for §8: the state chip is a tonal anchor-button link (Enumeration has no status, so the state  │
+ ┃ is derived per row) until the m-tonal status chip exists; the two inline finds are a form-single above   │
+ ┃ the table because header-dialog moves every header-field into Find Options; the view switch is a         │
+ ┃ button-menu to the Views screen, where one form-list of example records has the board and calendar views │
+ ┃ of §8.2 (Enumeration has no status flow or times to show them on).                                       │
+ └──────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ Enumerations
+ [[[ View: list ▾ ]]]  [ New enumeration… ]
+ Type . . . . : [Report drill spec                        ▾]
+ Description  : [____________________]
+ < Find >
+       ID     Description Type              State Code  Seq Parent          Changed
+ ──────────────────────────────────────────────────────────────────────────────────────────────
+   [ ] RDR_E1 RDR_E1      Report drill spec Child RDR_A  10        2026-11-25 19:03 Open Clone
+   [ ] RDR_E2 RDR_E2      Report drill spec Child RDR_A  20        2026-11-25 19:03 Open Clone
+   [ ] RDR_E3 RDR_E3      Report drill spec Child RDR_A   5        2026-11-25 19:03 Open Clone
+   [ ] RDR_E4 RDR_E4      Report drill spec Child RDR_A   7        2026-11-25 19:03 Open Clone
+   [ ] RDR_E5 RDR_E5      Report drill spec Child RDR_B 100        2026-11-25 19:03 Open Clone
+   Rows 1–5 of 5 · Page 1/1   Find: Type = Report drill spec
+ Tag  : [reviewed_______]
+ < Tag selected >
+ Back to the Landing
+  (4 empty rows)
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+path /apps/gallery/List?enumTypeId=RdrFixture
+title Gallery ▸ List
+focus list EnumList "EnumList"
+overlay none
+message Found "RDR_E2"
+ ≡ Gallery ▸ List                                                                         john.doe  Wed 19:06
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Archetype 3.2 List ─────────────────────────────────────────────────────────────────────────────────────┐
+ ┃ Find and inspect enumerations, choose columns, save searches and export results. New, clone and bulk-tag │
+ ┃ actions are demonstrations; saved finds and column preferences are stored for your account.              │
+ ┃ Fallbacks for §8: the state chip is a tonal anchor-button link (Enumeration has no status, so the state  │
+ ┃ is derived per row) until the m-tonal status chip exists; the two inline finds are a form-single above   │
+ ┃ the table because header-dialog moves every header-field into Find Options; the view switch is a         │
+ ┃ button-menu to the Views screen, where one form-list of example records has the board and calendar views │
+ ┃ of §8.2 (Enumeration has no status flow or times to show them on).                                       │
+ └──────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ Enumerations
+ [ View: list ▾ ]  [ New enumeration… ]
+ Type . . . . : [Report drill spec                        ▾]
+ Description  : [____________________]
+ < Find >
+       ID     Description Type              State Code  Seq Parent          Changed
+ ──────────────────────────────────────────────────────────────────────────────────────────────
+   [ ] RDR_E1 RDR_E1      Report drill spec Child RDR_A  10        2026-11-25 19:03 Open Clone
+ ▌ [ ] RDR_E2 RDR_E2      Report drill spec Child RDR_A  20        2026-11-25 19:03 Open Clone
+   [ ] RDR_E3 RDR_E3      Report drill spec Child RDR_A   5        2026-11-25 19:03 Open Clone
+   [ ] RDR_E4 RDR_E4      Report drill spec Child RDR_A   7        2026-11-25 19:03 Open Clone
+   [ ] RDR_E5 RDR_E5      Report drill spec Child RDR_B 100        2026-11-25 19:03 Open Clone
+   Rows 1–5 of 5 · Page 1/1   Find: Type = Report drill spec
+ Tag  : [reviewed_______]
+ < Tag selected >
+ Back to the Landing
+  (4 empty rows)
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Found "RDR_E2"
+ F1=Help  F8=Page down  s=Sort  f=Find  Space=Select  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel
+--- ok
+path /apps/gallery/Detail?enumId=RDR_E2
+title Gallery ▸ Detail
+focus link DetailStatus.EsComplete "Complete"
+overlay none
+ ≡ Gallery ▸ Detail                                                                       john.doe  Wed 19:06
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Archetype 3.3 Detail ───────────────────────────────────────────────────────────────────────────────────┐
+ ┃ One record with its parts and actions: a title row with the identifier, the status flow, one primary     │
+ ┃ action and a menu of secondary actions; the parts as boxes (three or fewer, so no tabs) and Chatter at   │
+ ┃ the right from 1440 px, below it on narrower screens. Read-only values are display fields with a label.  │
+ ┃ Every action is a no-op here.                                                                            │
+ ┃ The status-bar element shows the stages of the framework's EntitySync status flow (the status is the     │
+ ┃ syncStatusId parameter, as the gallery writes nothing): the current stage filled, the done ones checked, │
+ ┃ and the transitions from it as buttons, the next stage the primary action and Error in the negative      │
+ ┃ color; each confirms and posts setStatus with statusId. The Chatter column is the chatter and            │
+ ┃ record-files elements: they load the subscreens of the current app root that the theme values            │
+ ┃ STRT_CHATTER_SCREEN and STRT_RECORD_FILES_SCREEN name (here the gallery's own Chatter and RecordFiles),  │
+ ┃ and show nothing when the theme names none.                                                              │
+ └──────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ RDR_E2
+ RDR_E2 · Report drill spec
+ ✓ Not Started ─ ● Running ─ ○ Complete
+ [[[ Complete ]]]  Reset Not Started  [ Error ]
+ [ More ▾ ]
+ ┌─ Header ─────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ ID  . . . . . : RDR_E2                              Type  . . . . : Report drill spec                    │
+ │ Description . : RDR_E2                              Code  . . . . : RDR_A                                │
+ │ Sequence  . . : 20                                  Parent  . . . :                                      │
+ │ Option value  :                                     Related . . . :                                      │
+ │ Last updated  : 2026-11-25 19:03                                                                         │
+ └──────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Related: 5 of type Report drill spec ───────────────────────────────────────────────────────────────────┐
+ │ All of this type                                                                                         │
+ │   ID     Description Code  Seq                                                                           │
+ │ ───────────────────────────────                                                                          │
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+path /apps/gallery/Detail?enumId=RDR_E2
+title Gallery ▸ Detail
+focus link DetailStatus.EsComplete "Complete"
+overlay none
+ ≡ Gallery ▸ Detail                                                                       john.doe  Wed 19:06
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ┌─ Archetype 3.3 Detail ───────────────────────────────────────────────────────────────────────────────────┐
+ ┃ One record with its parts and actions: a title row with the identifier, the status flow, one primary     │
+ ┃ action and a menu of secondary actions; the parts as boxes (three or fewer, so no tabs) and Chatter at   │
+ ┃ the right from 1440 px, below it on narrower screens. Read-only values are display fields with a label.  │
+ ┃ Every action is a no-op here.                                                                            │
+ ┃ The status-bar element shows the stages of the framework's EntitySync status flow (the status is the     │
+ ┃ syncStatusId parameter, as the gallery writes nothing): the current stage filled, the done ones checked, │
+ ┃ and the transitions from it as buttons, the next stage the primary action and Error in the negative      │
+ ┃ color; each confirms and posts setStatus with statusId. The Chatter column is the chatter and            │
+ ┃ record-files elements: they load the subscreens of the current app root that the theme values            │
+ ┃ STRT_CHATTER_SCREEN and STRT_RECORD_FILES_SCREEN name (here the gallery's own Chatter and RecordFiles),  │
+ ┃ and show nothing when the theme names none.                                                              │
+ └──────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ RDR_E2
+ RDR_E2 · Report drill spec
+ ✓ Not Started ─ ● Running ─ ○ Complete
+ [[[ Complete ]]]  Reset Not Started  [ Error ]
+ [ More ▾ ]
+ ┌─ Header ─────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ ID  . . . . . : RDR_E2                              Type  . . . . : Report drill spec                    │
+ │ Description . : RDR_E2                              Code  . . . . : RDR_A                                │
+ │ Sequence  . . : 20                                  Parent  . . . :                                      │
+ │ Option value  :                                     Related . . . :                                      │
+ │ Last updated  : 2026-11-25 19:03                                                                         │
+ └──────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Related: 5 of type Report drill spec ───────────────────────────────────────────────────────────────────┐
+ │ All of this type                                                                                         │
+ │   ID     Description Code  Seq                                                                           │
+ │ ───────────────────────────────                                                                          │
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+path /apps/system/Monitor/Services
+title System ▸ Monitor ▸ Services
+focus link widgets/link "Edit / save a copy / versions"
+overlay none
+ ≡ System ▸ Monitor ▸ Services                                                            john.doe  Wed 19:06
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Services
+ [[Edit / save a copy / versions]]
+ From . . : [now-7d________________________]
+ Through  : [now___________________________]
+ < Refresh >
+ Service  : [All        ▾]
+ < Apply variable >
+ Endpoint  : [All                                      ▾]
+ < Apply variable >
+ Instance (comma se… : [$__all________________________]
+ < Apply variable >
+ activity: Observations in partial time buckets were excluded within this bucket's filters
+ activity: No completed time bucket contains matching observations
+ duration: Observations in partial time buckets were excluded within this bucket's filters
+ duration: No completed time bucket contains matching observations
+ errors: Observations in partial time buckets were excluded within this bucket's filters
+ errors: No completed time bucket contains matching observations
+ latencyHeatmap: Observations in partial time buckets were excluded within this bucket's filters
+ latencyHeatmap: No completed time bucket contains matching observations
+ rate: Observations in partial time buckets were excluded within this bucket's filters
+ rate: No completed time bucket contains matching observations
+ slow: Observations in partial time buckets were excluded within this bucket's filters
+ slow: No completed time bucket contains matching observations
+ Activity over time
+ No data in this time range
+
+ Busiest artifacts (an artifact opens it in Artifacts)
+ ▸ 1 annotation
+ Type         Artifact            hits          avg  latency.p50  latency.p95  latency.p99          max
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+>#1 link      widgets/link                 Edit / save a copy / versions
+ #2 text      DashboardTime.from           From = "now-7d"
+ #3 text      DashboardTime.thru           Through = "now"
+ #4 button    DashboardTime.refresh        Refresh
+ #5 drop-down SetDashboardVariable.variableValue Service = "$__all"
+ #6 button    SetDashboardVariable.set     Apply variable
+ #7 drop-down SetDashboardVariable.variableValue~2 Endpoint = "$__all"
+ #8 button    SetDashboardVariable.set~2   Apply variable
+ #9 text      SetDashboardVariable.variableValue~3 Instance (comma separated for multiple values) = "$__all"
+ #10 button    SetDashboardVariable.set~3   Apply variable
+ #11 component widgets/report-dashboard     report-dashboard
+--- ok
+path /apps/tools/Data/Grid?entityName=roundreviewapp.RoundReviewAppItem
+title Tools ▸ Data ▸ Grid
+focus link GridCalc "Calc: the rows as a workbook"
+overlay none
+ ≡ Tools ▸ Data ▸ Grid                                                                    john.doe  Wed 19:06
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ roundreviewapp.RoundReviewAppItem
+ [[Calc: the rows as a workbook]]
+   Item ID                 Item Name        Description                 Review Note          Last Updated St▸
+ ────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   DEVA_SEED_01            Seed review                                  Confirmed seed path! 1795655004222
+   ROUND_REVIEW_APP_DEMO_1 First demo item  An item from the demo data.                      1795655004245
+   ROUND_REVIEW_APP_DEMO_2 Second demo item                                                  1795655004245
+   Rows 1–3 of 3 · Page 1/1
+  (21 empty rows)
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+>#1 link      GridCalc                     Calc: the rows as a workbook
+ #2 list      GridRows                     GridRows (3 rows)
+--- ok
+path /apps/BasicComms/Calls/History
+title Comms ▸ Calls
+focus drop-down NewCall.calleeUserIdList "Call"
+overlay none
+ ≡ Comms ▸ Calls                                                                          john.doe  Wed 19:06
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Calls
+ ┌─ New call ───────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Call  . . . . . . . : [[[           ▾]]]                                                                     │
+ │ With video  . . . . : (•) Video  ( ) Audio only                                                          │
+ │ End-to-end encrypt… : (•) No  ( ) Yes                                                                    │
+ │ < Call >                                                                                                 │
+ └──────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Call a number ──────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Phone calls are not available here.                                                                      │
+ │ Number  : [____________________]                                                                         │
+ │ < Call >                                                                                                 │
+ └──────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Now ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ No call is ringing for you, and you are in no call.                                                      │
+ │   With State Kind Started                                                                                │
+ │ ───────────────────────────                                                                              │
+ │   No rows match                                                                                          │
+ │   Rows 0 of 0                                                                                            │
+ └──────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ History ────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ All                                                                                                      │
+ │ [ Missed ]  [ Placed ]  [ Answered ]  [ Voicemail ]  [ Recordings ]                                      │
+ │ No calls here yet.                                                                                       │
+ │    With Kind When Length                                                                                 │
+ │ ──────────────────────────                                                                               │
+ │   No rows match                                                                                          │
+ │   Rows 0 of 0                                                                                            │
+ └──────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Call links ─────────────────────────────────────────────────────────────────────────────────────────────┐
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Call
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+>#1 drop-down NewCall.calleeUserIdList     Call = ""
+ #2 radio     NewCall.video                With video = "Y"
+ #3 radio     NewCall.encrypted            End-to-end encrypted = "N"
+ #4 button    NewCall.submitButton         Call
+ #5 text      CallNumber.phoneNumber       Number = ""
+ #6 button    CallNumber.submitButton      Call
+ #7 list      ActiveCalls                  ActiveCalls (0 rows)
+ #8 link      widgets/container-box/box-body/container/link[1] Missed
+ #9 link      widgets/container-box/box-body/container/link[2] Placed
+ #10 link      widgets/container-box/box-body/container/link[3] Answered
+ #11 link      widgets/container-box/box-body/container/link[4] Voicemail
+ #12 link      widgets/container-box/box-body/container/link[5] Recordings
+ #13 list      CallHistory                  CallHistory (0 rows)
+ #14 text      NewCallLink.wikiPageId       Recurring board ID = ""
+ #15 text      NewCallLink.name             Name = ""
+ #16 radio     NewCallLink.policy           Guests = "lobby"
+ #17 radio     NewCallLink.video            With video = "Y"
+ #18 radio     NewCallLink.encrypted        End-to-end encrypted = "N"
+ #19 drop-down NewCallLink.expiryDays       Works for = "7"
+ #20 button    NewCallLink.submitButton     Make a link
+ #21 list      CallLinks                    CallLinks (0 rows)
+--- ok
+path /apps/dev/Workspace?rootId=round-review-app
+title Dev AIDE ▸ Workspace
+focus drop-down WorkspaceTui/WorkspaceRoot.rootId "Root"
+overlay none
+ ≡ Dev AIDE ▸ Workspace                                                                   john.doe  Wed 19:06
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Root  : [[[round-review-app  ▾]]]
+ main 16 changed
+ [ Git ▾ ]
+ Branches, tags, stashes, merge requests, sessions, review, blame and hunks: open the Workspace in the
+ browser (o).
+ [[1:Code]]  2:Changes  3:Commits
+ Go to file  : [                               ▾]
+ Search in files . . : [______________________________]
+ Regular expression  : [ ] Yes
+ < Search >
+ ▸ ? data/
+ ▸ ? entity/
+ ▸ ? screen/
+ ▸ ? service/
+ ▸ ? test/
+ · ? component.xml
+ · ? MoquiConf.xml
+ · ? README.md
+ Open a file from the tree, Go to file, or the palette (Ctrl+K), which finds artifacts by name.
+  (10 empty rows)
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Root
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+>#1 drop-down WorkspaceTui/WorkspaceRoot.rootId Root = "round-review-app"
+ #2 menu      WorkspaceTui/widgets/container-row/row-col[2]/button-menu Git
+ #3 drop-down WorkspaceTui/WorkspaceGoTo.path Go to file = ""
+ #4 text      WorkspaceTui/WorkspaceSearch.query Search in files = ""
+ #5 check     WorkspaceTui/WorkspaceSearch.regex Regular expression = ""
+ #6 button    WorkspaceTui/WorkspaceSearch.searchButton Search
+ #7 tree      WorkspaceTui/WorkspaceFileTree WorkspaceTui/WorkspaceFileTree
+--- ok
+closed
+--- ok

@@ -1,0 +1,56 @@
+Commands: enter username, Tab, enter fixture password, Enter, navigate to dashboard, elements, focus dashboard, g, literal M, elements, F3, elements, quit
+path /apps/AppList
+focus link AppListAppBasicComms "Comms"
+overlay none
+ [[[ Comms ]]]  [ Gallery ]  [ Dashboards ]  [ Dev AIDE ]  [ Maps ]  [ System ]  [ Tools ]
+path /apps/AppList
+focus link AppListAppBasicComms "Comms"
+overlay find text ".doe"
+ [[[ Comms ]]]  [ Gallery ]  [ Dashboards ]  [ Dev AIDE ]  [ Maps ]  [ System ]  [ Tools ]
+path /apps/AppList
+focus link AppListAppBasicComms "Comms"
+overlay find text ".doe"
+ [[[ Comms ]]]  [ Gallery ]  [ Dashboards ]  [ Dev AIDE ]  [ Maps ]  [ System ]  [ Tools ]
+path /apps/AppList
+focus link AppListAppBasicComms "Comms"
+overlay find text ".doemoqui"
+ [[[ Comms ]]]  [ Gallery ]  [ Dashboards ]  [ Dev AIDE ]  [ Maps ]  [ System ]  [ Tools ]
+path /apps/AppList
+focus link AppListAppBasicComms "Comms"
+overlay none
+error ".doemoqui" is not on this screen
+ [[[ Comms ]]]  [ Gallery ]  [ Dashboards ]  [ Dev AIDE ]  [ Maps ]  [ System ]  [ Tools ]
+path /apps/dashboards/Dashboard?definitionId=urb-geo
+focus link widgets/link "Edit / save a copy / versions"
+overlay none
+ B Fiji dashboard
+ Review countries
+ FJI  │██████████████████████████████ 3
+path /apps/dashboards/Dashboard?definitionId=urb-geo
+focus component widgets/report-dashboard "report-dashboard"
+overlay none
+ B Fiji dashboard
+ Review countries
+ FJI  │██████████████████████████████ 3
+path /apps/dashboards/Dashboard?definitionId=urb-geo
+focus component widgets/report-dashboard "report-dashboard"
+overlay none
+ B Fiji dashboard
+ Row 1, column 1: country = FJI  (arrows select, s sorts, Enter opens data link, M: open in Maps)
+ Review countries
+ [[FJI ]] │██████████████████████████████ 3
+ country                                                              count
+ FJI                                                                      3
+path /apps/maps/Browse?extent=177.2856,-18.2875,178.7184,-17.3397
+title Maps ▸ Browse
+focus component MapsBrowseMap "map"
+overlay none
+ ≡ Maps ▸ Browse                                                                                    john.doe  Fri 00:46
+ Only country outlines are drawn: no basemap is configured for this map.
+>#1 component MapsBrowseMap                map
+path /apps/dashboards/Dashboard?definitionId=urb-geo
+focus link widgets/link "Edit / save a copy / versions"
+overlay none
+ B Fiji dashboard
+ Review countries
+ FJI  │██████████████████████████████ 3

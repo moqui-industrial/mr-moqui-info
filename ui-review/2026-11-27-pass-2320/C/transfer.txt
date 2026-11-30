@@ -1,0 +1,10 @@
+Transfer > a ringing call is not transferred; a stale revision and a second open transfer are refused; an attended transfer cancels  PASSED (0.19s)
+Transfer > an attended transfer completes once the target answered: the far end comes off hold with them and the user leaves  PASSED (0.07s)
+Transfer > blind: the user leaves at once; the target's answer and the far end hanging up race to one outcome; no answer goes to voicemail  PASSED (0.19s)
+Transfer > a transfer to an international number is refused under the fraud policy; the same to a domestic number is dialed  PASSED (0.05s)
+Transfer > a number transferred to hears the recording notice and acknowledges it by pressing 1  PASSED (0.10s)
+Transfer > a person is added; a number is not added to an encrypted call; calls on one media node merge into a meeting, on two only with cascading media nodes  PASSED (0.17s)
+Transfer > a desk phone's REFER is checked before the phone is answered: refused with an error (the engine answers 403), the same REFER to a domestic number taken (202)  PASSED (0.08s)
+Transfer > the numbers a user adds count toward their limit of calls at once; an external user neither adds to a call nor transfers it  PASSED (0.13s)
+Transfer > a call-target provider refuses a transfer, an add and a call to a user it keeps out; the same to another user goes  PASSED (0.10s)
+9 features: 9 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 5.93s

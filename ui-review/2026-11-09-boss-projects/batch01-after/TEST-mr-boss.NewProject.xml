@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.NewProject" tests="5" failures="0" errors="0" skipped="0" time="1.525">
+  <properties><property name="file" value="mr-boss/test/Projects/NewProject.spec.js"/></properties>
+  <testcase name="the wizard&apos;s steps render: Start with the templates; the later steps ask for Start first without a project" classname="mr-boss.NewProject" time="0.854"></testcase>
+  <testcase name="Start makes the project in planning, the user its project manager, General, the key from the name; a template brings its tree and settings" classname="mr-boss.NewProject" time="0.177"></testcase>
+  <testcase name="Team adds a member" classname="mr-boss.NewProject" time="0.068"></testcase>
+  <testcase name="Modules saves the modules, the flow, a repository in the database and a documentation space" classname="mr-boss.NewProject" time="0.145"></testcase>
+  <testcase name="Money saves the billing basis and the budgets and adds a rate; Review lists everything and Create opens the project" classname="mr-boss.NewProject" time="0.130"></testcase>
+</testsuite>

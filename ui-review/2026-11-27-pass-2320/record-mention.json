@@ -1,0 +1,74 @@
+{
+  "note": {
+    "communicationEventId": "100051",
+    "messageInfos": [
+      {
+        "type": "success",
+        "message": "Note logged; 1 mentioned"
+      }
+    ]
+  },
+  "reply": {
+    "communicationEventId": "100052",
+    "messageInfos": [
+      {
+        "type": "success",
+        "message": "Reply sent"
+      }
+    ]
+  },
+  "page": "Application \nCommons \nNotifications\nNotifications\ndone_all Mark all read\nNotification settings\nInboxes\nNotifications Updates\nReason\nMention\nAssignment\nApproval\nDate Alert\nReminder\nComment\nSystem\nApp\nCommons\nComms\nProjects\nRead\nUnread\nRead\nReceived\nThis\nLast\nNext\n-2\n+2\n-3\n-4\n-6\n-12\nDay\n7 Days\n30 Days\nWeek\nWeeks\nMonth\nMonths\nQuarter\nYear\n+/-7d\n+/-30d\nText\nFind\nApprovals waiting\nWhat\n\t\nSummary\n\t\nRequested by\n\t\nWaiting since\n\t\n\nNothing waiting on you\n\nNotifications\nPage 1 of 1 (1 - 1 of 1)\n\n\nNotification\n\t\nReason\n\t\nApp\n\t\nFrom\n\t\nReceived\n\t\nRead\n\n\nJohn Doe mentioned you on Request BOSS_DEMO_REQUEST: Review handoff for @Joe Developer\n\t\n\t\n\t\nJohn Doe\n\t\nJust now\n\t\nmark_email_read\n\n\n\nBuilt on MR Moqui 0.1.0\n\nSite Map",
+  "links": [
+    [
+      "Notifications",
+      "/apps/Commons/Notifications"
+    ],
+    [
+      "Notification settings",
+      "/apps/Commons/Settings/Notifications"
+    ],
+    [
+      "Notifications",
+      "/apps/Commons/Notifications?inboxEnumId=NinNotifications"
+    ],
+    [
+      "Updates",
+      "/apps/Commons/Notifications?inboxEnumId=NinUpdates"
+    ],
+    [
+      "Page 1 of 1 (1 - 1 of 1)",
+      "/apps/Commons/Notifications?inboxEnumId=NinNotifications"
+    ],
+    [
+      "Built on MR Moqui 0.1.0",
+      "https://www.moqui.org/"
+    ],
+    [
+      "Site Map",
+      "/apps/ScreenTree"
+    ]
+  ],
+  "forms": [
+    [
+      "/apps/Commons/Notifications/openRead",
+      [
+        [
+          "",
+          null
+        ],
+        [
+          "moquiSessionToken",
+          null
+        ],
+        [
+          "inboxEnumId",
+          null
+        ],
+        [
+          "notificationMessageId",
+          "100052"
+        ]
+      ]
+    ]
+  ]
+}

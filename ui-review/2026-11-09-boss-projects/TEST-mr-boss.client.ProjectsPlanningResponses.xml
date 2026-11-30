@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.client.ProjectsPlanningResponses" tests="7" failures="0" errors="0" skipped="0" time="4.890">
+  <properties><property name="file" value="mr-boss/test/client/Projects/ProjectsPlanningResponses.spec.js"/></properties>
+  <testcase name="a late sprint summary cannot replace the sprint opened afterward" classname="mr-boss.client.ProjectsPlanningResponses" time="0.933"></testcase>
+  <testcase name="quick add preserves a newer title and clears an acknowledged unchanged title" classname="mr-boss.client.ProjectsPlanningResponses" time="1.314"></testcase>
+  <testcase name="a dependency save does not close a different dependency dialog or discard newer lag input" classname="mr-boss.client.ProjectsPlanningResponses" time="0.434"></testcase>
+  <testcase name="Manufacturing previews remain attached to their operation and submitted target" classname="mr-boss.client.ProjectsPlanningResponses" time="0.435"></testcase>
+  <testcase name="leaving a dependency drag releases its pointer handlers" classname="mr-boss.client.ProjectsPlanningResponses" time="0.420"></testcase>
+  <testcase name="leaving and returning cannot revive an old planning write" classname="mr-boss.client.ProjectsPlanningResponses" time="0.696"></testcase>
+  <testcase name="Manufacturing writes preserve target and decision text edited after submission" classname="mr-boss.client.ProjectsPlanningResponses" time="0.465"></testcase>
+</testsuite>

@@ -1,0 +1,14 @@
+2026-11-16 19:59:30.998  WARN   [main] host::test_client  DATE AND BULK {"before":{"status":200,"rows":["BOSS_PRD_OWN,Services catalog sample,sales,Current Price,$15.00,USD,0,Each/Piece,ZISER: Ziziwork Services,,,,2026-01-01 05:00:00,2027-01-01 06:00:00,Effective,,,"]},"at":{"status":200,"rows":["BOSS_PRD_OWN,Services catalog sample,sales,Current Price,$16.00,USD,0,Each/Piece,ZISER: Ziziwork Services,,,,2027-01-01 06:00:00,,Scheduled,,,"]},"previewResponse":200,"previewErrors":null,"keyFound":true,"after":404,"unconfirmed":{"status":500,"named":true}}
+ProductsScopeReceipt > price effective instant and bulk preview confirm gate  PASSED (0.08s)
+2026-11-16 19:59:32.551  WARN   [main] host::test_client  PAID ACCESS {"user":"catalog.reader","path":"/qapps/Products/Products/Product360/PaidAccess?productId=BOSS_COM_PAID_MONTH","status":200,"hasTitle":true,"paidTerm":true,"edited":0,"denied":false,"problems":[]}
+2026-11-16 19:59:33.318  WARN   [main] host::test_client  PAID ACCESS {"user":"catalog.method.walk","path":"/qapps/Products/Products/Product360/PaidAccess?productId=BOSS_COM_PAID_MONTH","status":200,"hasTitle":false,"paidTerm":false,"edited":0,"denied":true,"problems":[]}
+2026-11-16 19:59:34.307  WARN   [main] host::test_client  PAID ACCESS {"user":"commerce.services","path":"/qapps/Commerce/Merchandising/Product360/PaidAccess?productId=BOSS_COM_PAID_MONTH","status":200,"hasTitle":true,"paidTerm":true,"edited":0,"denied":false,"problems":[]}
+2026-11-16 19:59:35.273  WARN   [main] host::test_client  PAID ACCESS {"user":"commerce.storestaff","path":"/qapps/Commerce/Merchandising/Product360/PaidAccess?productId=BOSS_COM_PAID_MONTH","status":200,"hasTitle":true,"paidTerm":true,"edited":0,"denied":false,"problems":[]}
+2026-11-16 19:59:35.339  WARN   [main] host::test_client  PAID ACCESS FORGED {"status":500,"named":true}
+ProductsScopeReceipt > paid access real Products and Commerce owner/store counterparts  PASSED (4.52s)
+2026-11-16 19:59:36.355  WARN   [main] host::test_client  INSIGHTS CANONICAL {"status":200,"text":"menu\nInsights\narrow_drop_down\nRecords\narrow_drop_down\n/\nProduct\narrow_drop_down\n/\nRecord\nsearch\nSearch\n⌘K\nadd\ntoday\nchat\nnotifications\nmail\nforum\nphone_missed\nIR\nProduct BOSS_PRD_OWN\n\nRead only, as the reports you may read show it. Changes are made in the app that owns the record.\n\nDashboards\nNot available\nexpand_less\n\nProduct BOSS_PRD_OWN is not available: no dataset admitted for you describes it.\n\nBuilt on MR Moqui 0.1.0\nSite Map","head":[["Dashboards","/qapps/Insights/Dashboards"]],"problems":[]}
+ProductsScopeReceipt > Insights canonical read-only product context  PASSED (0.95s)
+
+3 features: 3 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 5.71s
+Feature time by component (serial):
+  boss-products-repeat-probes: 5.5s (no test/budget)

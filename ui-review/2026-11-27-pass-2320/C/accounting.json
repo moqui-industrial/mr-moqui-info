@@ -1,0 +1,364 @@
+{
+  "activities": [
+    {
+      "id": "COM-01",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "threads.json",
+      "remaining": "Use two independently selected mailboxes and reopen Home and tray after the active mailbox changes.",
+      "observed": "Both shared mailbox sessions saw the same unread count and folder through nine actions on message 100003."
+    },
+    {
+      "id": "COM-02",
+      "older": true,
+      "newEvidence": true,
+      "status": "failed",
+      "receipt": "external-mail.json",
+      "remaining": "Correct the sign-in guidance and compare bad password, stopped port and restored receipt in Setup. Use a local OAuth callback and IMAP mailbox for the unobserved wizard branches.",
+      "observed": "COM-UI-040. POP and SMTP both connected over TLS but the bad-password guidance claimed the port had no listener. One Inbox row survived repeat POP sync after correction."
+    },
+    {
+      "id": "COM-03",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "threads.json",
+      "remaining": "Use a clocked snooze job, controlled remote-image and unsubscribe endpoints, a calendar provider, and a mixed-permission multi-selection to compare each outcome.",
+      "observed": "Nine mounted thread actions each updated one row. Owner and delegate received RFC822 bytes with the same saved subject and payload."
+    },
+    {
+      "id": "COM-04",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "mail-chain.json",
+      "remaining": "Interrupt a large or inline upload, edit quoting/signature and retry a scheduled attachment send. Inspect the resulting MIME parts and the recipient.",
+      "observed": "Delegate reopened saved From identity, subject and body, sent, and retried. Capture held exactly one addressed message. TUI Compose also reached the same capture."
+    },
+    {
+      "id": "COM-05",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "inbound.json",
+      "remaining": "Use a clocked date-boundary rule and shared template cache, then compare apply-all, failure recovery and future delivery.",
+      "observed": "A real inbound SMTP delivery went to Inbox before blocking. A second went to Junk after blocking, and the owner removed the rule."
+    },
+    {
+      "id": "COM-06",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "mail-chain.json",
+      "remaining": "Use an account with two eligible managers for transfer, last-owner protection and retention/purge. Reopen the same linked record after removal.",
+      "observed": "Owner removed the delegate with their draft open. Save and send refused the delegate, the owner could save and the receipt count stayed one."
+    },
+    {
+      "id": "COM-07",
+      "older": false,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "notify.txt",
+      "remaining": "Connect the receiving app and follow a committed notification into its thread. Test touch reaction disclosure, forwarding refusal, delete submission and advanced poll recovery.",
+      "observed": "Committed mentions reached the addressed socket, stored list and controlled push. Rollback produced no mention or queued delivery."
+    },
+    {
+      "id": "COM-08",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "services.txt",
+      "remaining": "Open a room-specific file as a member, remove them and reread the same bytes. Exercise a canceled attachment upload and record-backed room.",
+      "observed": "Files fixtures copied permitted attachments and refused a second account. The current encrypted browser walk excluded the removed member from subsequent keys."
+    },
+    {
+      "id": "COM-09",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "guest-encrypted.txt",
+      "remaining": "Use a native mobile or desktop store for revocation, QR/mismatch and recoverable backup. Record what the device can decrypt before and after rejoin.",
+      "observed": "Two browser devices verified by emoji, excluded an unverified device, restored protected history with a recovery key and recovered an unreadable store."
+    },
+    {
+      "id": "COM-10",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "services.txt",
+      "remaining": "Open an actual XMPP client, change availability, revoke its credential and observe reconnect. Check DND expiry and read markers from the correspondent.",
+      "observed": "XMPP service fixtures tied FAST sessions to their app password and refused both after revocation. Notification fixtures exercised addressed delivery."
+    },
+    {
+      "id": "COM-11",
+      "older": false,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "calls-browser.txt",
+      "remaining": "Use two physical endpoints and a registered controlled push recipient. Remove microphone permission mid-call, hand off, then inspect missed-call delivery.",
+      "observed": "Two signed-in browsers exchanged media, changed video state and ended calls. The committed ring fixture checked the socket and controlled phone delivery."
+    },
+    {
+      "id": "COM-12",
+      "older": false,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "transfer.txt",
+      "remaining": "Reuse B14 for completed transfers. With three connected clients, interrupt the consult leg, then check both parties and the original call in History.",
+      "observed": "Nine features exercised transfer state and per-caller permissions. COM-B14 supplies the two live transfer paths and receiving History on 8eaf230b3."
+    },
+    {
+      "id": "COM-13",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "guest-lobby.json",
+      "remaining": "Use an anonymous guest with missing media, a second simultaneous join and an interrupted guest socket. Compare the resulting lobby and host participant list.",
+      "observed": "Guest waited, host denied admission, and the guest then saw no people. The expired link gave a recovery action. A separate current call admitted a guest and exchanged real browser media."
+    },
+    {
+      "id": "COM-14",
+      "older": false,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "phone.json",
+      "remaining": "A physical handset and controlled line are needed to verify its display and actual ringing after a handling-rule change. COM-B14 retains the DND-to-voicemail browser receipt.",
+      "observed": "A synthetic desk phone registered after its digest challenge and Settings listed one registration. Removing the device returned the count to zero."
+    },
+    {
+      "id": "COM-15",
+      "older": false,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "ivr.json",
+      "remaining": "Use a closed shift and a paused or busy queue agent. Compare the fallback recipient and media with B14\u2019s two-agent timeout, voicemail and Heard receipts.",
+      "observed": "A real incoming call reached an open schedule, timed out of IVR into a staffed queue, and John answered. The peer got SIP 200 and History listed the caller."
+    },
+    {
+      "id": "COM-16",
+      "older": false,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "services.txt",
+      "remaining": "Use a consenting group with retained media and an encrypted call. Pause, resume, delete the selected segment and reread it as host and participant.",
+      "observed": "CallRecording checked consent, late joiners, policy refusal and scoped segment access. B14 supplies retained Ogg playback and the refused participant download."
+    },
+    {
+      "id": "COM-17",
+      "older": true,
+      "newEvidence": false,
+      "status": "blocked",
+      "receipt": "prerequisites.txt",
+      "remaining": "Provide two independently provisioned native stores for one supported desktop host. Queue offline work, introduce a conflicting draft, reconnect and compare both stores with the server.",
+      "observed": "The browser suites used an ephemeral Chrome store. The local build inventory contained desktop source and no installed MR Moqui desktop app with two offline stores."
+    },
+    {
+      "id": "COM-18",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "terminal.txt",
+      "remaining": "Use an assistive-technology reader and a no-Comms user on direct and helper routes. Follow the same file and encrypted thread across supported clients.",
+      "observed": "Actual terminal Compose sent a message and Sent showed its subject and preview. Capture independently named its recipient. Chrome sampled both themes at 1920, 1280 and 390."
+    },
+    {
+      "id": "AI-01",
+      "older": false,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "model.json",
+      "remaining": "Disable the model in its management screen, reread the health card, enable it and follow a successful recovery into the originating run.",
+      "observed": "AI Dashboard counted two failed calls and Models showed the provider\u2019s 401, then a successful call after restoring the key."
+    },
+    {
+      "id": "AI-02",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "model.json",
+      "remaining": "With a scoped model editor, override a probed capability, provoke a stale form and cancel a delete, then inspect the effective capability in Prompt Preview.",
+      "observed": "Endpoint Test followed the changed credential at the provider from 200 to 401 to 200. The registered model also answered through the gateway and terminal."
+    },
+    {
+      "id": "AI-03",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "remote.json",
+      "remaining": "Use an AgentAudit holder and a retained Monitor trace for that same run. Follow Calls and Trace through the return path, then remove the audit grant and reread.",
+      "observed": "The model call, MCP tool event and conversation shared the owner\u2019s run identity. B was refused the admin Conversation Detail."
+    },
+    {
+      "id": "AI-04",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "decisions.json",
+      "remaining": "Use a second AgentUse holder for the ownership-specific refusal and an AgentAudit holder for the durable detail. Repeat after permission loss and compare edited approval arguments.",
+      "observed": "Two proposals waited for consent. B lacked AgentUse. John rejected one, approved the second and duplicate decisions returned conflict. Both runs finished."
+    },
+    {
+      "id": "AI-05",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "skill.json",
+      "remaining": "Use an AgentUse peer and designated reviewer. Publish or reject the shared draft, then compare retrieval and use-history across a revision.",
+      "observed": "John saved personal skill 100031, matched it with score 64 and shared it for review as draft 100032. The restricted peer had no skill text."
+    },
+    {
+      "id": "AI-06",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "remote.json",
+      "remaining": "Use a local delegated A2A task and changed discovery document. Remove a tool that a session previously saw, then inspect the stale invocation and recovery.",
+      "observed": "Read the local A2A card, discovered the MCP tool, allowed it and invoked it at the peer. After rotating the key the peer refused discovery."
+    },
+    {
+      "id": "AI-07",
+      "older": false,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "agent-ops.json",
+      "remaining": "Use a scoped agent with two overlapping rules and a distinct ordinary user. Compare rule order, inherited authority and what Prompt Preview offers.",
+      "observed": "The same assist agent and actor invoked the registered MCP acknowledgement, received not_allowed with the specific Never policy and invoked it after policy removal."
+    },
+    {
+      "id": "AI-08",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "agent-ops.json",
+      "remaining": "Use a trigger failure that generates a proposed lesson. Follow its review, approval and subsequent trigger, including an intentionally canceled or duplicate event.",
+      "observed": "Failure limit one opened the breaker when assist could not serve job. The next fire was skipped. Reset closed it and a job-capable agent subsequently completed."
+    },
+    {
+      "id": "AI-09",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "comparison.json",
+      "remaining": "Attach an eligible scorer and revise one item. Compare per-version scores and cancel a running experiment, then read completed and outstanding items.",
+      "observed": "Experiments 100002 and 100003 each completed one item on the same deterministic model and dataset version. Compare showed zero worse and zero better. No scorer was attached."
+    },
+    {
+      "id": "AI-10",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "gateway.json",
+      "remaining": "Set a low quota and check the Usage rollup and reset window. Compare an unknown alias and upstream error against that same client\u2019s call history.",
+      "observed": "A scoped AI app password reached its allowed alias, used four prompt and four completion tokens, and appeared in Client Detail. Disabling the client returned 403, revoking its key returned 401."
+    },
+    {
+      "id": "AI-11",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "agent-ops.json",
+      "remaining": "Use an organization-scoped actor and an invalid edit. Compare inherited and local text in a running agent and verify recovery after the rejected document.",
+      "observed": "Added C14 on the disposable instance. The model received the rule\u2019s unique marker, then lost it after Reset. The original 13-rule hash returned."
+    },
+    {
+      "id": "AI-12",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "services.txt",
+      "remaining": "Use a registered live connection with an independent reader. Change its credential in Connection Detail, test and reread contract and audit history as that second identity.",
+      "observed": "Registered adapter checks exercised connection contract, controlled change, retest and scoped settings. Account-owned SMTP was separately distinguished from the admin relay."
+    },
+    {
+      "id": "AI-13",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "extra.txt",
+      "remaining": "Use a receiving handler that keeps a receipt keyed by message ID. Include an already-consumed row in a selective retry and compare unique receiver copies and payload download rights.",
+      "observed": "The recovery fixture preserved protected payloads, refused an ineligible item, reconciled an unknown outcome and continued after a failed item in a mixed batch."
+    },
+    {
+      "id": "AI-14",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "external-mail.json",
+      "remaining": "Use that peer as the registered System relay and submit its own Test. Compare advertised/public protocol checks and audit against a second reader.",
+      "observed": "The local TLS SMTP peer refused bad credentials, accepted the corrected ones and received the test message. This is the account-owned outbound transport."
+    },
+    {
+      "id": "AI-15",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "services.txt",
+      "remaining": "Use Mail Queue as a scoped owner and outsider. Record human-reported settlement, the captured retry and subsequent refused repeat on the same record.",
+      "observed": "AdminMailOutcomes captured exactly-once eligible retry and kept uncertain settlement distinct from the transport\u2019s sent state. A missing registered owner prevented retry."
+    },
+    {
+      "id": "AI-16",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "phone.json",
+      "remaining": "Use a local secure trunk with an actual encrypted media session, test its unavailable route, and compare its caller identity on recovery.",
+      "observed": "Settings showed a registered SHA-256 soft phone. The dial control refused B and placed John\u2019s permitted call. The UDP peer saw his assigned From number and replied Busy."
+    },
+    {
+      "id": "AI-17",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "ivr.json",
+      "remaining": "Change the schedule to closed and test IVR invalid digit and after-hours fallback. Verify the alternate recipient or voicemail for the same dialed number.",
+      "observed": "An open UTC schedule and IVR timeout routed the inbound call into the active queue. John answered, the peer observed SIP 200, and History named the calling number."
+    },
+    {
+      "id": "AI-18",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "bridge.json",
+      "remaining": "Use a second room member and a restricted operator. End a mapping with a delivery in flight and read the member\u2019s permitted or refused payload at both ends.",
+      "observed": "The local bridge receiver refused the first message. System Send again delivered it under the same source GUID. A repeated retry was refused after delivery."
+    },
+    {
+      "id": "AI-19",
+      "older": true,
+      "newEvidence": false,
+      "status": "blocked",
+      "receipt": "prerequisites.txt",
+      "remaining": "Provide a client-trusted certificate and name for the pair and a one-use pairing code. Complete Connect, Discover and Apply, then reverse trust and retry.",
+      "observed": "The earlier localhost pair stopped at UnknownIssuer. The review had no WebPKI-trusted edge identity for its DNS name."
+    },
+    {
+      "id": "AI-20",
+      "older": false,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "services.txt",
+      "remaining": "On the trusted pair from AI-19, change a live route while a request is in flight and compare member, queue and downstream completion on the same request.",
+      "observed": "EdgeScreens exercised domain claim, queue cap, member/device controls and permissions with the link down. The previous live fixtures retain their separate routed-work evidence."
+    },
+    {
+      "id": "AI-21",
+      "older": false,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "services.txt",
+      "remaining": "For the remaining scheduling and trust branches, use independent peer databases, simultaneous edits and disabled destinations. Compare consecutive intervals with recipient rows.",
+      "observed": "Entity Sync Detail fixtures exercised existing-ID update and retained credentials. B03/B04 retain independent receiver split and Standard interval readbacks for the closed findings."
+    },
+    {
+      "id": "AI-22",
+      "older": true,
+      "newEvidence": true,
+      "status": "partial",
+      "receipt": "terminal-model.txt",
+      "remaining": "Pair a narrowly granted holder with a denied account for alternate output, secret fields, helpers and stale navigation. Verify each output from its consumer.",
+      "observed": "John used Test in the real terminal Model Detail and got the provider acknowledgement. B\u2019s terminal was refused the same Detail with HTTP 403. The browser showed the same model in both themes and three widths."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="moquiSessionToken" content="b3be4067408a4977c7d5ffca7c1aac74caee9e55">
+<meta name="moqui-notify" content="/notws">
+
+
+<title>Stock - Reservations</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1976d2">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Moqui">
+<link rel="apple-touch-icon" href="/images/pwa-icon-192.png">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/libs/fontawesome/css/font-awesome.min.css?v=1a1c3c5dbe6">
+<link rel="stylesheet" href="/libs/material-symbols/outlined.css?v=1a1c3c5dbe6">
+<link rel="stylesheet" href="/css/moqui-html.css?v=1a1c3c5dbe6">
+<script src="/js/moqui-html.js?v=1a1c3c5dbe6"></script>
+</head>
+<body class="dev Reservations">
+<!-- BEGIN screen[@location=component://webroot/screen/webroot/apps.xml].widgets -->
+<!-- BEGIN screen[@location=component://webroot/screen/webroot/apps.xml].widgets -->
+<div id="top"><!-- BEGIN render-mode.text[@location=component://webroot/screen/includes/navbar.html.fancy][@template=true] --><header><nav class="navbar">
+<a class="brand" href="/apps/AppList"><img src="/images/MoquiLogoSmall.png" alt="Home"></a>
+
+<button type="button" class="nav-toggle" data-nav-toggle aria-label="Toggle navigation"><i class="fa fa-bars"></i></button>
+<div id="navbar-buttons">
+<ul id="header-menus"></ul>
+<div id="navbar-menu-crumbs"></div>
+<a class="current" href="/apps/Warehouse/Inventory/Availability/Reservations?appRoot=Warehouse&amp;facilityId=BOSS_PRD_WH&amp;organizationPartyId=ORG_ZIZI_SERVICES&amp;productId=BOSS_PRD_OWN">Reservations</a>
+<span class="spacer"></span>
+<details id="history-menu" class="menu"><summary title="History"><i class="fa fa-list"></i></summary><ul>
+<li><a href="/apps/Products/Products/Product360/Stock/Reservations?appRoot=Warehouse&amp;facilityId=BOSS_PRD_WH&amp;productId=BOSS_PRD_OWN"><i class="fa fa-link"></i> Reservations</a></li>
+<li><a href="/apps/Warehouse/Inventory/Availability/Movements?appRoot=Warehouse&amp;facilityId=BOSS_PRD_WH&amp;productId=BOSS_PRD_OWN"><i class="fa fa-link"></i> Movements</a></li>
+<li><a href="/apps/Products/Products/Product360/Stock/Movements?appRoot=Warehouse&amp;facilityId=BOSS_PRD_WH&amp;productId=BOSS_PRD_OWN"><i class="fa fa-link"></i> Movements</a></li>
+<li><a href="/apps/tools/Service/ServiceRun"><i class="fa fa-link"></i> ServiceRun</a></li>
+</ul></details>
+<button type="button" data-theme-toggle data-pref-url="/apps/setPreference" title="Switch Dark/Light"><i class="fa fa-adjust"></i></button>
+<a class="logout" data-btn="danger" href="/Login/logout" title="Logout John Doe"><i class="fa fa-power-off"></i></a>
+</div>
+</nav></header>
+<!-- END   render-mode.text[@location=component://webroot/screen/includes/navbar.html.fancy][@template=true] --><details id="header-menu" class="menu" data-move-to="header-menus"><summary>Application <i class="fa fa-chevron-right"></i></summary><ul><li><a href="/apps/Commons/Home"><span class="material-symbols-outlined icon" aria-hidden="true">hub</span> Commons</a></li><li><a href="/apps/Comms/Inbox/Mail"><span class="material-symbols-outlined icon" aria-hidden="true">forum</span> Comms</a></li><li><a href="/apps/Sales/Home"><span class="material-symbols-outlined icon" aria-hidden="true">handshake</span> Sales</a></li><li><a href="/apps/Marketing/Home"><span class="material-symbols-outlined icon" aria-hidden="true">campaign</span> Marketing</a></li><li><a href="/apps/CustomerService/Home"><span class="material-symbols-outlined icon" aria-hidden="true">support_agent</span> Customer Service</a></li><li><a href="/apps/Commerce/Home"><span class="material-symbols-outlined icon" aria-hidden="true">storefront</span> Commerce</a></li><li><a href="/apps/Products/Home"><span class="material-symbols-outlined icon" aria-hidden="true">inventory_2</span> Products</a></li><li><a href="/apps/Purchasing/Home"><span class="material-symbols-outlined icon" aria-hidden="true">shopping_cart</span> Purchasing</a></li><li><a href="/apps/Warehouse/Home"><span class="material-symbols-outlined icon" aria-hidden="true">warehouse</span> Warehouse</a></li><li><a href="/apps/Manufacturing/Home"><span class="material-symbols-outlined icon" aria-hidden="true">precision_manufacturing</span> Manufacturing</a></li><li><a href="/apps/Maintenance/Home"><span class="material-symbols-outlined icon" aria-hidden="true">build</span> Maintenance</a></li><li><a href="/apps/Accounting/Home"><span class="material-symbols-outlined icon" aria-hidden="true">account_balance</span> Accounting</a></li><li><a href="/apps/People/Home"><span class="material-symbols-outlined icon" aria-hidden="true">groups</span> People</a></li><li><a href="/apps/Projects/Home"><span class="material-symbols-outlined icon" aria-hidden="true">assignment</span> Projects</a></li><li><a href="/apps/Insights/Home"><span class="material-symbols-outlined icon" aria-hidden="true">insights</span> Insights</a></li><li><a href="/apps/Admin/Home"><span class="material-symbols-outlined icon" aria-hidden="true">admin_panel_settings</span> Admin</a></li><li><a href="/apps/gallery"><span class="material-symbols-outlined icon" aria-hidden="true">apps</span> Gallery</a></li><li><a href="/apps/dashboards"><span class="material-symbols-outlined icon" aria-hidden="true">dashboard</span> Dashboards</a></li><li><a href="/apps/dev"><span class="material-symbols-outlined icon" aria-hidden="true">code</span> Dev AIDE</a></li><li><a href="/apps/monitor"><span class="material-symbols-outlined icon" aria-hidden="true">monitoring</span> Monitor</a></li><li><a href="/apps/system"><span class="material-symbols-outlined icon" aria-hidden="true">devices</span> System</a></li><li><a href="/apps/tools"><span class="material-symbols-outlined icon" aria-hidden="true">terminal</span> Tools</a></li></ul></details>
+</div>
+<!-- END   screen[@location=component://webroot/screen/webroot/apps.xml].widgets -->
+<div id="content"><div class="inner"><!-- BEGIN screen[@location=component://webroot/screen/webroot/apps.xml].widgets -->
+<!-- BEGIN render-mode.text[@location=component://webroot/screen/includes/Messages.html.fancy][@template=true] --><!-- END   render-mode.text[@location=component://webroot/screen/includes/Messages.html.fancy][@template=true] --><!-- END   screen[@location=component://webroot/screen/webroot/apps.xml].widgets -->
+<!-- BEGIN screen[@location=component://mr-boss/screen/Warehouse.xml].widgets -->
+<details id="warehouse-panel" class="menu" data-move-to="header-menus"><summary>Warehouse <i class="fa fa-chevron-right"></i></summary><ul><li><a href="/apps/Warehouse/Home"><span class="material-symbols-outlined icon" aria-hidden="true">dashboard</span> Home</a></li><li><a href="/apps/Warehouse/Receiving/Receipts"><span class="material-symbols-outlined icon" aria-hidden="true">inbox</span> Receiving</a></li><li><a href="/apps/Warehouse/Inspection/Inspections"><span class="material-symbols-outlined icon" aria-hidden="true">fact_check</span> Inspection</a></li><li><a href="/apps/Warehouse/Inventory/Assets"><span class="material-symbols-outlined icon" aria-hidden="true">inventory</span> Inventory</a></li><li><a href="/apps/Warehouse/Counts/Counts"><span class="material-symbols-outlined icon" aria-hidden="true">checklist</span> Counts</a></li><li><a href="/apps/Warehouse/Transfers/Move"><span class="material-symbols-outlined icon" aria-hidden="true">swap_horiz</span> Transfers</a></li><li><a href="/apps/Warehouse/Picking/Picklists"><span class="material-symbols-outlined icon" aria-hidden="true">shopping_cart</span> Picking</a></li><li><a href="/apps/Warehouse/Shipping/Shipments"><span class="material-symbols-outlined icon" aria-hidden="true">outbox</span> Shipping</a></li><li><a href="/apps/Warehouse/Returns/Returns"><span class="material-symbols-outlined icon" aria-hidden="true">replay</span> Returns</a></li><li><a href="/apps/Warehouse/Locations/Facilities"><span class="material-symbols-outlined icon" aria-hidden="true">domain</span> Locations</a></li><li><a href="/apps/Warehouse/Handheld/Home"><span class="material-symbols-outlined icon" aria-hidden="true">barcode_reader</span> Handheld</a></li><li><a href="/apps/Warehouse/Reports/ReportIndex"><span class="material-symbols-outlined icon" aria-hidden="true">bar_chart</span> Reports</a></li><li><a href="/apps/Warehouse/Settings/Index"><span class="material-symbols-outlined icon" aria-hidden="true">settings</span> Settings</a></li></ul></details>
+<!-- BEGIN screen[@location=component://mr-boss/screen/Warehouse/Inventory.xml].widgets -->
+<div id="InventoryPanel-tabpanel" class="tabpanel"><a id="InventoryPanel-menu-crumb" class="crumb" href="/apps/Warehouse/Inventory/Assets" data-move-to="navbar-menu-crumbs">Inventory <i class="fa fa-chevron-right"></i></a>
+<!-- BEGIN screen[@location=component://mr-boss/screen/Shared/InventoryAvailability.xml].widgets -->
+<h5>Stock · Services catalog sample</h5>
+<!-- BEGIN form-single[@name=InventoryScope] -->
+<form name="InventoryScope" id="InventoryScope" method="post" action="/apps/Warehouse/Inventory/Availability/Summary"><input type="hidden" name="moquiFormName" value="InventoryScope"><input type="hidden" name="moquiSessionToken" value="b3be4067408a4977c7d5ffca7c1aac74caee9e55"><fieldset><input type="hidden" name="productId" id="InventoryScope_productId" value="BOSS_PRD_OWN">
+<div class="field"><label for="InventoryScope_facilityId">Facility</label><div class="widget"><select name="facilityId" id="InventoryScope_facilityId" title="Projection and Policy use this facility; Summary lists every authorized facility"><option value=""></option><option value="ZIRET_WH">Ziziwork Retail Warehouse · ORG_ZIZI_RETAIL</option><option value="BOSS_DEMO_SITE">Main office · ORG_ZIZI_SERVICES</option><option value="BOSS_DEMO_ROOM_MAPLE">Maple meeting room · ORG_ZIZI_SERVICES</option><option value="BOSS_DEMO_ROOM_BOARD">Board room · ORG_ZIZI_SERVICES</option><option value="BOSS_MFG_LINE_A">Assembly line A · ORG_ZIZI_RETAIL</option><option value="BOSS_MFG_LINE_B">Assembly line B · ORG_ZIZI_RETAIL</option><option value="BOSS_MFG_SVC_PLANT">Services assembly plant · ORG_ZIZI_SERVICES</option><option value="BOSS_MFG_SVC_LINE">Services kit line · ORG_ZIZI_SERVICES</option><option value="BOSS_PRD_WH" selected>Services stock warehouse · ORG_ZIZI_SERVICES</option><option value="BOSS_WH_ANNEX">Ziziwork Retail Warehouse Annex · ORG_ZIZI_RETAIL</option><option value="BOSS_WH_EAST">Ziziwork Retail East Warehouse · ORG_ZIZI_RETAIL</option><option value="BOSS_WH_VENDOR">Ziddleman coating (custody) · ORG_ZIZI_RETAIL</option><option value="BOSS_ACCT_WH">Accounting demo warehouse · BOSS_ACCT_ORG</option><option value="PRD_UI_MFG_FAC">Products review manufacturing · ORG_ZIZI_RETAIL</option><option value="PRD_UI_KIT_FAC">Review kit warehouse · ORG_ZIZI_SERVICES</option></select></div></div>
+<div class="field" data-submit><span class="label"></span><div class="widget"><button type="submit" name="submitButton" value="submitButton" id="InventoryScope_submitButton" data-btn="primary">Show stock</button></div></div>
+</fieldset></form>
+<!-- END   form-single[@name=InventoryScope] -->
+<nav id="InventoryTabs" class="tabs"><ul><li><a href="/apps/Warehouse/Inventory/Availability/Summary?appRoot=Warehouse&amp;facilityId=BOSS_PRD_WH&amp;organizationPartyId=ORG_ZIZI_SERVICES&amp;productId=BOSS_PRD_OWN">Summary</a></li><li><a href="/apps/Warehouse/Inventory/Availability/Locations?appRoot=Warehouse&amp;facilityId=BOSS_PRD_WH&amp;organizationPartyId=ORG_ZIZI_SERVICES&amp;productId=BOSS_PRD_OWN">Locations and lots</a></li><li class="active"><a href="/apps/Warehouse/Inventory/Availability/Reservations?appRoot=Warehouse&amp;facilityId=BOSS_PRD_WH&amp;organizationPartyId=ORG_ZIZI_SERVICES&amp;productId=BOSS_PRD_OWN">Reservations</a></li><li><a href="/apps/Warehouse/Inventory/Availability/Projection?appRoot=Warehouse&amp;facilityId=BOSS_PRD_WH&amp;organizationPartyId=ORG_ZIZI_SERVICES&amp;productId=BOSS_PRD_OWN">Projection</a></li><li><a href="/apps/Warehouse/Inventory/Availability/Policy?appRoot=Warehouse&amp;facilityId=BOSS_PRD_WH&amp;organizationPartyId=ORG_ZIZI_SERVICES&amp;productId=BOSS_PRD_OWN">Policy</a></li><li><a href="/apps/Warehouse/Inventory/Availability/Movements?appRoot=Warehouse&amp;facilityId=BOSS_PRD_WH&amp;organizationPartyId=ORG_ZIZI_SERVICES&amp;productId=BOSS_PRD_OWN">Movements</a></li></ul></nav>
+<a id="InventoryTabs-crumb" class="crumb" href="/apps/Warehouse/Inventory/Availability/Summary" data-move-to="navbar-menu-crumbs">Stock <i class="fa fa-chevron-right"></i></a>
+<!-- BEGIN screen[@location=component://mr-boss/screen/Shared/InventoryAvailability/Reservations.xml].widgets -->
+<section class="box" data-type="default"><header><h5>Open reservations</h5></header><div class="body-nopad"><p class="q-pa-sm">No open order holds this product in the facility.</p>
+<!-- BEGIN form-list[@name=ProductReservations] -->
+<div class="table-wrap"><table class="form-list" id="ProductReservations_table"><thead><tr><th><div class="title">Order</div></th><th><div class="title">Asset</div></th><th><div class="title">Location</div></th><th><div class="title" data-align="right">To issue</div></th><th><div class="title" data-align="right">Not available</div></th><th><div class="title">Promised</div></th></tr></thead>
+<tbody>
+</tbody></table></div>
+<!-- END   form-list[@name=ProductReservations] -->
+</div></section>
+<!-- END   screen[@location=component://mr-boss/screen/Shared/InventoryAvailability/Reservations.xml].widgets -->
+<!-- END   screen[@location=component://mr-boss/screen/Shared/InventoryAvailability.xml].widgets -->
+</div>
+<!-- END   screen[@location=component://mr-boss/screen/Warehouse/Inventory.xml].widgets -->
+<!-- END   screen[@location=component://mr-boss/screen/Warehouse.xml].widgets -->
+</div>
+</div>
+<!-- BEGIN screen[@location=component://webroot/screen/webroot/apps.xml].widgets -->
+<div id="footer"><!-- BEGIN render-mode.text[inline][@template=true] -->                <div id="apps-footer-content">
+                        <p><a href="https://www.moqui.org/" target="_blank">Built on MR Moqui 0.1.0</a></p>
+                        <p><a href="/apps/ScreenTree">Site Map</a></p>
+                </div><!-- END   render-mode.text[inline][@template=true] --></div>
+<!-- END   screen[@location=component://webroot/screen/webroot/apps.xml].widgets -->
+<!-- END   screen[@location=component://webroot/screen/webroot/apps.xml].widgets -->
+
+</body>
+</html>

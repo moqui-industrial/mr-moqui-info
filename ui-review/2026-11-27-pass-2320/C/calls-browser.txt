@@ -1,0 +1,5 @@
+CallFlow > a video call rings, is answered from the ring bar, carries media both ways, and leaving ends it  PASSED (2.83s)
+CallFlow > a voice call starts with audio only; video turned on in it reaches the other side as a prompt, not a new call, and goes off again  PASSED (7.35s)
+CallFlow > Move to this device: a second page of the caller takes the call, the first leaves once it is connected, and the other side's connection goes on  PASSED (1.81s)
+CallFlow > call waiting: hold and answer a second call, swap back, and decline a third with a quick text to the caller's room  PASSED (3.37s)
+The separate ChatLabels setup failed in the isolated directory because its static loader could not locate the repo-relative stylesheet. The unchanged offline spec passed both cases from the pinned source repository. See chat-labels.txt.

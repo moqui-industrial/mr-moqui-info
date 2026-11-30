@@ -1,0 +1,191 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Files
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons
+      - generic: hub
+      - generic: Commons
+    - link "Home":
+      - /url: /qapps/Commons/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Contacts":
+      - /url: /qapps/Commons/Contacts/List
+      - generic: contacts
+      - generic: Contacts
+    - link "Calendar":
+      - /url: /qapps/Commons/Calendar
+      - generic: calendar_month
+      - generic: Calendar
+    - link "Tasks":
+      - /url: /qapps/Commons/Tasks/List
+      - generic: task_alt
+      - generic: Tasks
+    - link "Requests":
+      - /url: /qapps/Commons/Requests/List
+      - generic: support
+      - generic: Requests
+    - link "Files":
+      - /url: /qapps/Commons/Files?drive=100052
+      - generic: folder
+      - generic: Files
+    - link "Knowledge":
+      - /url: /qapps/Commons/Knowledge
+      - generic: menu_book
+      - generic: Knowledge
+    - link "Notes":
+      - /url: /qapps/Commons/Notes
+      - generic: sticky_note_2
+      - generic: Notes
+    - link "Notifications":
+      - /url: /qapps/Commons/Notifications
+      - generic: notifications
+      - generic: Notifications
+    - link "Settings":
+      - /url: /qapps/Commons/Settings/Index
+      - generic: settings
+      - generic: Settings
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - generic: Search files
+  - textbox "Search files"
+  - button "Search":
+  - button "Everywhere":
+    - generic: Everywhere
+  - button "Sort":
+    - generic: Name
+  - button "List" [pressed]:
+  - button "Grid":
+  - button "Details":
+  - separator
+  - button "New":
+    - generic: New
+  - list:
+    - button "My files":
+      - generic: home_storage
+      - generic: My files
+    - generic: Drives
+    - button "Team":
+      - generic: folder_shared
+      - generic: Team
+    - button "W4 scratch Git":
+      - generic: history
+      - generic: W4 scratch Git
+    - button "Website":
+      - generic: history
+      - generic: Website
+    - button "Manage drives":
+      - generic: settings
+      - generic: Manage drives
+    - button "Records":
+      - generic: inventory_2
+      - generic: Records
+    - separator
+    - button "Shared with me":
+      - generic: folder_shared
+      - generic: Shared with me
+      - status: "1"
+    - button "Shared by me":
+      - generic: share
+      - generic: Shared by me
+    - button "Recent":
+      - generic: schedule
+      - generic: Recent
+    - button "Favorites":
+      - generic: star
+      - generic: Favorites
+    - separator
+    - button "Trash":
+      - generic: delete
+      - generic: Trash
+  - separator
+  - generic: Storage · W4 scratch Git
+  - progressbar
+  - generic: 2.0 MB of 3.0 MB used
+  - separator
+  - button "W4 scratch Git" [disabled]:
+    - generic: W4 scratch Git
+  - button "Upload":
+    - generic: Upload
+  - button "New folder":
+    - generic: New folder
+  - button "All":
+    - generic: All
+  - button "Folders":
+    - generic: folder
+    - generic: Folders
+  - button "Documents":
+    - generic: article
+    - generic: Documents
+  - button "Images":
+    - generic: image
+    - generic: Images
+  - button "Audio and video":
+    - generic: movie
+    - generic: Audio and video
+  - button "Archives":
+    - generic: folder_zip
+    - generic: Archives
+  - list:
+    - checkbox "Select all":
+    - text: Name
+    - generic: arrow_upward
+    - generic: Modified
+    - generic: By
+    - generic: Size
+    - separator
+    - button "Select quota-2m.txt quota-2m.txt 10:35 PM Joe Developer 2.0 MB Actions":
+      - checkbox "Select quota-2m.txt":
+      - generic: description
+      - generic: quota-2m.txt
+      - generic: 10:35 PM
+      - generic: Joe Developer
+      - generic: 2.0 MB
+      - button "Actions":
+    - button "Select w4-upload.txt w4-upload.txt 10:35 PM Joe Developer 31 B Actions":
+      - checkbox "Select w4-upload.txt":
+      - generic: description
+      - generic: w4-upload.txt
+      - generic: 10:35 PM
+      - generic: Joe Developer
+      - generic: 31 B
+      - button "Actions":
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

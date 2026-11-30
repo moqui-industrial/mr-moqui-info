@@ -1,0 +1,16 @@
+- main:
+  - generic: folder_shared
+  - generic: Shared with you
+  - generic: W4 disposable public read
+  - generic: W4 review · by Joe Developer
+  - button "W4 review" [disabled]:
+    - generic: W4 review
+  - button "Download all":
+    - generic: Download all
+  - separator
+  - list:
+    - button "roundtrip.txt 40 B · Nov 8, 2026 Download":
+      - generic: description
+      - generic: roundtrip.txt
+      - generic: 40 B · Nov 8, 2026
+      - button "Download":

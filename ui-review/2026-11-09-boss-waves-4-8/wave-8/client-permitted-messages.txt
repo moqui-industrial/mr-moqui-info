@@ -1,0 +1,108 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Projects":
+      - text: Projects
+      - generic: arrow_drop_down
+    - button "Work items":
+      - text: Work items
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Work item
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Notify History":
+    - button "Sheldon Acme":
+      - generic "Sheldon Acme":
+        - generic: SA
+        - generic "online"
+- main:
+  - link "Acme customer portal":
+    - /url: /qapps/Projects/Projects/ProjectDetail?workEffortId=ACME
+  - generic: new_releases
+  - generic: ACME-1
+  - heading "Customer sign-in" [level=5]
+  - generic: check
+  - generic: In Planning
+  - generic: chevron_right
+  - generic: check
+  - generic: Approved
+  - generic: chevron_right
+  - generic: In Progress
+  - generic: chevron_right
+  - generic: Complete
+  - generic: Assignees
+  - generic: Unassigned
+  - generic: Due
+  - generic: Oct 30 5:00 PM · overdue
+  - generic: Priority
+  - generic: "2"
+  - generic: Estimate
+  - generic: 24 h
+  - generic: With sub-items
+  - generic: 32 h · 1/1 done
+  - generic: Milestone
+  - generic: Go live
+  - tablist:
+    - tab "Overview":
+      - generic: Overview
+    - tab "Sub-items":
+      - generic: Sub-items
+    - tab "Messages" [selected]:
+      - generic: Messages
+  - separator
+  - generic: Chatter
+  - generic: Task ACME-1
+  - button "Collapse Chatter" [expanded]:
+  - separator
+  - tablist:
+    - tab "Send message" [selected]:
+      - generic: send
+      - generic: Send message
+  - separator
+  - generic: To the team working on this
+  - generic: Subject
+  - textbox "Subject": Customer sign-in (ACME-1)
+  - button "Bold":
+  - button "Italic":
+  - button "Link":
+  - button "Bulleted list":
+  - button "Code":
+  - textbox:
+    - paragraph: Write a message to the team…
+  - button "Send":
+    - generic: Send
+  - separator
+  - button "All":
+    - generic: All
+  - button "Messages":
+    - generic: Messages
+  - button "Changes":
+    - generic: Changes
+  - generic: Search the timeline
+  - textbox "Search the timeline"
+  - generic: search
+  - list:
+    - generic: Yesterday 17:21
+    - generic: history
+    - heading "System · Change" [level=6]:
+      - generic: person
+      - generic: System · Change
+    - generic: Status
+    - generic: Set to In Progress
+    - generic: Oct 19 10:30
+    - generic: chat
+    - heading "John Doe John Doe · Message → Sheldon Acme Actions" [level=6]:
+      - generic "John Doe":
+        - generic: JD
+      - generic: John Doe · Message → Sheldon Acme
+      - button "Actions":
+    - generic: Customer sign-in (ACME-1)
+    - paragraph: Could you send us two test accounts in your directory? Sign-in goes live as soon as we have them.
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

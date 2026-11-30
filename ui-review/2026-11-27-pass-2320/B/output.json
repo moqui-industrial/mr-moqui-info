@@ -1,0 +1,35 @@
+{
+  "list": {
+    "route": "/qapps/gallery/List?enumTypeId=ComparisonOperator",
+    "rows": []
+  },
+  "options": [
+    [
+      "CSV",
+      "/apps/gallery/List?enumTypeId=ComparisonOperator&renderMode=csv&pageNoLimit=true&lastStandalone=true&saveFilename=EnumList.csv"
+    ],
+    [
+      "XLS",
+      "/apps/gallery/List?enumTypeId=ComparisonOperator&renderMode=xlsx&pageNoLimit=true&lastStandalone=true&saveFilename=EnumList.xlsx"
+    ]
+  ],
+  "file": {
+    "name": "EnumList.csv",
+    "bytes": 1238,
+    "sha256": "7b8b3742edc29cf9fa9702a3a8397bdeafeb62a82b2db64ebc541d0d945a646a",
+    "rows": 15,
+    "sample": "ID,Description,Type,State,Code,Seq,Parent,Changed,Row Actions\nENTCO_BETWEEN,between,Entity Comparison Operator,Plain,BETWEEN,,,2026-11-27 00:38,\nENTCO_EQUALS,equals,Entity Comparison Operator,Plain,EQUALS,,,2026-11-27 00:38,\nENTCO_GREATER,greater,Entity Comparison Operator,Plain,GREATER,,,2026-11-27 00:38,\nENTCO_GREATER_EQ,greater-equals,Entity Com"
+  },
+  "returned": {
+    "route": "/qapps/gallery/List?enumTypeId=ComparisonOperator",
+    "title": "Gallery - List (ComparisonOperator)"
+  },
+  "print": {
+    "report": "Gallery - Report",
+    "bytes": 427509,
+    "header": "%PDF-1.4",
+    "pages": 2,
+    "sha256": "30aa6e3a5e91e15583ee6ca370ab4317c115bdb0d6c1c6d963c6a12c6f17b58e"
+  },
+  "afterPrint": "/qapps/gallery/List?enumTypeId=ComparisonOperator"
+}

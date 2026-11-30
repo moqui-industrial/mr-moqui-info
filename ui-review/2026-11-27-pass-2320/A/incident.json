@@ -1,0 +1,65 @@
+{
+  "releaseIncident": {
+    "service": "local-release-A-1795763559513",
+    "1.0": 200,
+    "2.0": 200,
+    "releases": [
+      "Built on MR Moqui 0.1.0"
+    ],
+    "events": [
+      {
+        "msg": "Review A baseline",
+        "release": "1.0",
+        "severity": "INFO",
+        "document": "otel_logs"
+      },
+      {
+        "msg": "Review A release regression",
+        "release": "2.0",
+        "severity": "ERROR",
+        "document": "otel_logs"
+      }
+    ],
+    "reader": {
+      "errors": "User 100000 is not authorized for AT_XML_SCREEN_TRANS [component://tools/screen/System/Monitor/Incidents.xml/createIncident] action create",
+      "messages": null,
+      "route": null
+    },
+    "created": {
+      "errors": null,
+      "messages": null,
+      "route": "/apps/system/Monitor/IncidentDetail?incidentId=100000"
+    },
+    "open": [
+      "local-release-A-1795763559513 regression",
+      "Compare local release 1.0 baseline and 2.0 error, service local-release-A-1795763559513",
+      "Open",
+      "Opened by EX_JOHN_DOE",
+      "Regressions",
+      "No regressions are linked to this incident."
+    ],
+    "note": {
+      "errors": null,
+      "messages": null,
+      "route": "/apps/system/Monitor/IncidentDetail?incidentId=100000"
+    },
+    "resolve": {
+      "errors": null,
+      "messages": null,
+      "route": "/apps/system/Monitor/IncidentDetail?incidentId=100000"
+    },
+    "finalState": [
+      "local-release-A-1795763559513 regression",
+      "Resolved",
+      "Observed v2.0 error with a healthy v1.0 control.",
+      "Status set to Resolved by EX_JOHN_DOE",
+      "Regressions",
+      "No regressions are linked to this incident."
+    ],
+    "keyRevoke": {
+      "errors": null,
+      "messages": null,
+      "route": "/apps/system/Monitor/Sources"
+    }
+  }
+}

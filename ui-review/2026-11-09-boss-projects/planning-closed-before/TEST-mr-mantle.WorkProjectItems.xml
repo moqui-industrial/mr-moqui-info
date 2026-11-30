@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-mantle.WorkProjectItems" tests="1" failures="1" errors="0" skipped="0" time="0.793">
+  <properties><property name="file" value="mr-mantle/test/work/WorkProjectItems.spec.js"/></properties>
+  <testcase name="a closed project refuses manual task and planning changes while complete projects and late actuals remain usable" classname="mr-mantle.WorkProjectItems" time="0.585"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-mantle/test/work/WorkProjectItems.spec.js:76]
+Condition not satisfied:
+
+Object.values(errors).every((error) =&gt; String(error).includes(&quot;PROJECT_CLOSED&quot;))
+|      |      |       |
+|      |      |       false
+|      |      {&quot;update&quot;:null,&quot;status&quot;:null,&quot;create&quot;:null,&quot;targetMove&quot;:null,&quot;sourceMove&quot;:null,&quot;project&quot;:null,&quot;pl...
+|      [null,null,null,null,null,null,null,&quot;service mantle.work.ProjectServices.store#ProjectSetting fai...
+function
+</failure></testcase>
+</testsuite>

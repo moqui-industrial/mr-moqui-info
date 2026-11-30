@@ -1,0 +1,46 @@
+focus none
+overlay login
+focus none
+overlay login
+focus none
+overlay login
+focus link AppListAppCommons "Commons"
+overlay none
+path /apps/Commons/Notifications
+focus link widgets/container/link[0] "Mark all read"
+overlay none
+path /apps/Commons/Notifications
+focus list NotificationList "NotificationList"
+overlay none
+message Found "Joe Developer mentioned you"
+ │ ▌ [ ] Joe Developer mentioned you on Request BOSS_D… Mention    Commons Joe Developer 2 h ago            Nov 16 1:53 PM │
+ Found "Joe Developer mentioned you"
+path /apps/Commons/Contacts/ContactDetail?partyId=BOSS_DEMO_PC_MARY
+focus link fail-widgets/container/link "Contacts"
+overlay none
+ Mary Doe
+ │ Full name  : Mary Doe                │ │   <demo email>    [ Change E…│ │   12 Elm Street, Springfield, IL 62701│
+path /apps/Commons/Contacts/ContactDetail?partyId=BOSS_DEMO_PC_MARY
+focus dialog ContactEditDialog "Edit Mary Doe"
+overlay none
+message Found "Mary Doe"
+ Mary Doe
+ │ Full name  : Mary Doe                │ │   <demo email>    [ Change E…│ │   12 Elm Street, Springfield, IL 62701│
+ Found "Mary Doe"
+path /apps/Commons/Settings/Preferences
+focus check Appearance.darkMode "Theme"
+overlay none
+ │ Working days . . . : [x] Mon  [x] Tue  [x] Wed  [x] Thu  [│ │   Files                          Commons          g f     │
+path /apps/Commons/Settings/Preferences
+focus check CalendarDefaults.workDays "Working days"
+overlay none
+message Found "Working days"
+ │ Working days . . . : [[[x] Mon]]  [[[x] Tue]]  [[[x] Wed]]  [[[x] Thu]]  [[[]]│ │   Files                          Commons          g f     │
+ Found "Working days"
+path /apps/Commons/Settings/Preferences
+focus check CalendarDefaults.workDays "Working days"
+overlay menu, at "Task"
+message Found "Working days"
+ │ Working days . . . : [[[x] Mon]]  [[[x] Tue]]  [[[x] Wed]]│ Campaign               │                       Commons          g f     │
+ Found "Working days"
+>#8 check     CalendarDefaults.workDays    Working days = "1,2,3,4,5"

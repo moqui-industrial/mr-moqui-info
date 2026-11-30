@@ -1,0 +1,223 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - generic: Knowledge
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Verified Developer":
+      - generic "Joe Verified Developer":
+        - img "Joe Verified Developer"
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons
+      - generic: hub
+      - generic: Commons
+    - link "Home":
+      - /url: /qapps/Commons/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Contacts":
+      - /url: /qapps/Commons/Contacts/List
+      - generic: contacts
+      - generic: Contacts
+    - link "Calendar":
+      - /url: /qapps/Commons/Calendar
+      - generic: calendar_month
+      - generic: Calendar
+    - link "Tasks":
+      - /url: /qapps/Commons/Tasks/List
+      - generic: task_alt
+      - generic: Tasks
+    - link "Requests":
+      - /url: /qapps/Commons/Requests/List
+      - generic: support
+      - generic: Requests
+    - link "Files":
+      - /url: /qapps/Commons/Files
+      - generic: folder
+      - generic: Files
+    - link "Knowledge":
+      - /url: /qapps/Commons/Knowledge
+      - generic: menu_book
+      - generic: Knowledge
+    - link "Notes":
+      - /url: /qapps/Commons/Notes
+      - generic: sticky_note_2
+      - generic: Notes
+    - link "Notifications":
+      - /url: /qapps/Commons/Notifications
+      - generic: notifications
+      - generic: Notifications
+    - link "Settings":
+      - /url: /qapps/Commons/Settings/Index
+      - generic: settings
+      - generic: Settings
+    - link "Comms":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: forum
+      - generic: Comms
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - generic: Space
+  - generic: W4 scratch Git knowledge
+  - combobox "Space"
+  - generic: arrow_drop_down
+  - button "Spaces and their settings":
+  - generic: Search pages
+  - textbox "Search pages"
+  - button "New page":
+    - generic: New page
+  - list:
+    - button "W4 scratch Git knowledge":
+      - generic: home
+      - generic: W4 scratch Git knowledge
+      - generic: lock
+  - generic: No pages under the home page yet
+  - generic: Recent
+  - list:
+    - button "W4 scratch Git knowledge W4 scratch Git knowledge · Opened 8:54 PM":
+      - generic: W4 scratch Git knowledge
+      - generic: W4 scratch Git knowledge · Opened 8:54 PM
+    - button "W4 review page W4 disposable knowledge · Opened 8:13 PM":
+      - generic: W4 review page
+      - generic: W4 disposable knowledge · Opened 8:13 PM
+    - button "W4 disposable knowledge W4 disposable knowledge · Opened 8:09 PM":
+      - generic: W4 disposable knowledge
+      - generic: W4 disposable knowledge · Opened 8:09 PM
+    - button "Content for Ziziwork Retail Content for Ziziwork Retail · Opened 8:04 PM":
+      - generic: Content for Ziziwork Retail
+      - generic: Content for Ziziwork Retail · Opened 8:04 PM
+    - button "Release process Team handbook · Changed Nov 7":
+      - generic: Release process
+      - generic: Team handbook · Changed Nov 7
+    - button "Build setup Engineering notes · Changed Nov 5":
+      - generic: Build setup
+      - generic: Engineering notes · Changed Nov 5
+  - separator
+  - list:
+    - button "Reviews":
+      - generic: rate_review
+      - generic: Reviews
+    - button "Spaces":
+      - generic: folder_shared
+      - generic: Spaces
+    - button "My notes":
+      - generic: sticky_note_2
+      - generic: My notes
+  - link "W4 scratch Git knowledge":
+    - /url: "#"
+  - text: /
+  - generic: W4 scratch Git knowledge
+  - generic: lock
+  - generic: Members only
+  - generic: edit_note
+  - generic: Draft
+  - generic: Changed 2 h ago by Joe Verified Developer · version 6c6a6186bd · “Git wiki checkpoint” · 3 versions
+  - button "Edit":
+    - generic: Edit
+  - button "History":
+    - generic: History
+  - button "Publish":
+    - generic: Publish
+  - button "Request review":
+    - generic: Request review
+  - button "Page actions":
+  - paragraph: Persistent Git wiki edit.
+  - generic: Linked from
+  - button "Collapse Linked from" [expanded]:
+  - separator
+  - generic: No pages link here yet
+  - generic: Tags and records
+  - button "Collapse Tags and records" [expanded]:
+  - separator
+  - generic: Add a tag
+  - textbox "Add a tag"
+  - button [disabled]:
+  - generic: Linked tasks and requests
+  - generic: None yet
+  - generic: Link a task, event or request (id or words)
+  - combobox "Link a task, event or request (id or words)"
+  - generic: arrow_drop_down
+  - generic: Files
+  - button "Add files":
+    - generic: Add files
+  - button "Collapse Files" [expanded]:
+  - separator
+  - generic: No files on this page
+  - generic: Chatter
+  - generic: Page 100105
+  - button "Discuss in the record chat room":
+    - generic: Discuss
+  - button "Collapse Chatter" [expanded]:
+  - separator
+  - tablist:
+    - tab "Send message":
+      - generic: send
+      - generic: Send message
+    - tab "Log note" [selected]:
+      - generic: edit_note
+      - generic: Log note
+    - tab "Schedule activity":
+      - generic: event_available
+      - generic: Schedule activity
+  - separator
+  - button "Bold":
+  - button "Italic":
+  - button "Link":
+  - button "Bulleted list":
+  - button "Code":
+  - textbox:
+    - paragraph: "Log an internal note… @ to mention, # for a record"
+  - button "Log":
+    - generic: Log
+  - generic: Only people who can see this record
+  - generic: group
+  - generic: No followers
+  - button "Follow":
+    - generic: Follow
+  - button "Followers":
+  - separator
+  - button "All":
+    - generic: All
+  - button "Messages":
+    - generic: Messages
+  - button "Notes":
+    - generic: Notes
+  - button "Activities":
+    - generic: Activities
+  - button "Changes":
+    - generic: Changes
+  - button "Files":
+    - generic: Files
+  - generic: Search the timeline
+  - textbox "Search the timeline"
+  - generic: search
+  - generic: No messages yet
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

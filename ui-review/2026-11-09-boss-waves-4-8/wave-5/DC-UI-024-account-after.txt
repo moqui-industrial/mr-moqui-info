@@ -1,0 +1,297 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - button "Settings":
+      - text: Settings
+      - generic: arrow_drop_down
+    - generic: /
+    - button "Mail accounts":
+      - text: Mail accounts
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Account
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons/Home
+      - generic: hub
+      - generic: Commons
+    - link "Comms":
+      - /url: /qapps/Comms
+      - generic: forum
+      - generic: Comms
+    - link "Home":
+      - /url: /qapps/Comms/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Inbox":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: mail
+      - generic: Inbox
+    - link "Chat":
+      - /url: /qapps/Comms/Chat
+      - generic: chat
+      - generic: Chat
+    - link "Calls":
+      - /url: /qapps/Comms/Calls/History
+      - generic: call
+      - generic: Calls
+    - link "Consent":
+      - /url: /qapps/Comms/Consent/List
+      - generic: verified_user
+      - generic: Consent
+    - link "Moderation":
+      - /url: /qapps/Comms/Moderation/Queue
+      - generic: gavel
+      - generic: Moderation
+    - link "Settings":
+      - /url: /qapps/Comms/Settings
+      - generic: settings
+      - generic: Settings
+    - link "Mail accounts":
+      - /url: /qapps/Comms/Settings/MailAccounts
+      - generic: alternate_email
+      - generic: Mail accounts
+    - link "Account":
+      - /url: /qapps/Comms/Settings/MailAccounts/Account?emailAccountId=100051
+      - generic: alternate_email
+      - generic: Account
+    - link "Identities and signatures":
+      - /url: /qapps/Comms/Settings/Identities
+      - generic: person
+      - generic: Identities and signatures
+    - link "Rules":
+      - /url: /qapps/Comms/Settings/Rules
+      - generic: rule
+      - generic: Rules
+    - link "Out of office":
+      - /url: /qapps/Comms/Settings/OutOfOffice?emailAccountId=100051
+      - generic: do_not_disturb_on
+      - generic: Out of office
+    - link "Text blocks":
+      - /url: /qapps/Comms/Settings/TextBlocks
+      - generic: text_snippet
+      - generic: Text blocks
+    - link "Chat":
+      - /url: /qapps/Comms/Settings/Chat
+      - generic: chat
+      - generic: Chat
+    - link "Calls":
+      - /url: /qapps/Comms/Settings/Calls
+      - generic: call
+      - generic: Calls
+    - link "Phone":
+      - /url: /qapps/Comms/Settings/Phone
+      - generic: voicemail
+      - generic: Phone
+    - link "Desk and soft phones":
+      - /url: /qapps/Comms/Settings/PhoneDevices
+      - generic: deskphone
+      - generic: Desk and soft phones
+    - link "Call handling":
+      - /url: /qapps/Comms/Settings/CallHandling
+      - generic: phone_forwarded
+      - generic: Call handling
+    - link "My devices":
+      - /url: /qapps/Comms/Settings/Devices
+      - generic: devices
+      - generic: My devices
+    - link "Chat apps":
+      - /url: /qapps/Comms/Settings/ChatApps
+      - generic: forum
+      - generic: Chat apps
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - link "Mail accounts":
+    - /url: /qapps/Comms/Settings/MailAccounts/List
+    - generic: arrow_back
+    - text: Mail accounts
+  - heading "Wave 5 local review mail" [level=5]
+  - generic: Delivered here
+  - generic: About
+  - button "Collapse About" [expanded]:
+  - separator
+  - generic: joe.wave5.review@example.invalid
+  - generic: Hosted · yours
+  - generic: Storage · 56 B
+  - generic: Unread
+  - generic: "0"
+  - generic: Delivery
+  - generic: Mail gateway
+  - generic: Folders
+  - generic: "6"
+  - generic: Not sent
+  - generic: "0"
+  - link "Test the connection":
+    - /url: /qapps/Comms/Settings/MailAccounts/Account?emailAccountId=100051&runTest=Y
+    - button "Test the connection":
+      - generic: network_check
+      - text: Test the connection
+  - button "Send a test message":
+    - generic: send
+    - text: Send a test message
+  - link "Open in the Inbox":
+    - /url: /qapps/Comms/Inbox/Mail?account=100051
+    - button "Open in the Inbox":
+      - generic: inbox
+      - text: Open in the Inbox
+  - generic: How mail arrives
+  - button "Collapse How mail arrives" [expanded]:
+  - separator
+  - paragraph: The mail gateway delivers mail for this address. There is no incoming mailbox to sync; the outgoing server sends mail.
+  - paragraph: "A tag after a plus sign still arrives here: sales+news@example.com goes to sales@example.com."
+  - generic: Sign-in and servers
+  - button "Collapse Sign-in and servers" [expanded]:
+  - separator
+  - paragraph: No password is saved yet.
+  - generic: User name
+  - textbox "User name": <redacted>
+  - generic: Password
+  - textbox "Password"
+  - generic: Incoming mail
+  - radiogroup:
+    - radio "IMAP" [checked]:
+      - generic: IMAP
+    - radio "POP (the Inbox only)":
+      - generic: POP (the Inbox only)
+  - generic: Incoming server
+  - textbox "Incoming server"
+  - generic: Port
+  - spinbutton "Port"
+  - generic: Security
+  - radiogroup:
+    - radio "SSL/TLS" [checked]:
+      - generic: SSL/TLS
+    - radio "STARTTLS":
+      - generic: STARTTLS
+  - generic: Outgoing server (SMTP)
+  - textbox "Outgoing server (SMTP)": 127.0.0.1
+  - generic: Port
+  - spinbutton "Port": "1"
+  - generic: Security
+  - radiogroup:
+    - radio "SSL/TLS":
+      - generic: SSL/TLS
+    - radio "STARTTLS":
+      - generic: STARTTLS
+    - radio "None" [checked]:
+      - generic: None
+  - generic: Outgoing server sign-in (only when it differs)
+  - generic: Outgoing user name
+  - textbox "Outgoing user name"
+  - generic: Outgoing password
+  - textbox "Outgoing password"
+  - button "Save and test":
+    - generic: Save and test
+  - paragraph: "Only when your provider's outgoing server signs in as another user than the incoming one: its user name and password, tried before they are saved."
+  - generic: Folders
+  - button "Collapse Folders" [expanded]:
+  - separator
+  - generic: Folder
+  - generic: Kind
+  - generic: Unread
+  - generic: Messages
+  - generic: Inbox
+  - generic: Inbox
+  - generic: "0"
+  - generic: Drafts
+  - generic: Drafts
+  - generic: "0"
+  - generic: Sent
+  - generic: Sent
+  - generic: "0"
+  - generic: Archive
+  - generic: Archive
+  - generic: "0"
+  - generic: Junk
+  - generic: Spam
+  - generic: "0"
+  - generic: Trash
+  - generic: Trash
+  - generic: "0"
+  - paragraph: These folders keep this account's mail here. The mail gateway delivers incoming messages; no external mailbox is synced.
+  - generic: Options
+  - button "Collapse Options" [expanded]:
+  - separator
+  - generic: Name in the Inbox
+  - textbox "Name in the Inbox": Wave 5 local review mail
+  - generic: Put mail on records
+  - radiogroup:
+    - radio "Only what I link (private until I link a message)" [checked]:
+      - generic: Only what I link (private until I link a message)
+    - radio "Every message with a known contact (for the team to see)":
+      - generic: Every message with a known contact (for the team to see)
+  - generic: Whose mail is it?
+  - radiogroup:
+    - radio "Hosted here" [checked]:
+      - generic: Hosted here
+    - 'radio "Personal: my own address"':
+      - generic: "Personal: my own address"
+    - 'radio "Shared: a team address read by several people"':
+      - generic: "Shared: a team address read by several people"
+  - button "Save":
+    - generic: Save
+  - generic: Import mail
+  - button "Collapse Import mail" [expanded]:
+  - separator
+  - paragraph: Messages saved as .eml files, or a mailbox as an .mbox file (from Thunderbird, Apple Mail or Google Takeout), into a folder here. They are kept here only; a message already in the folder is not imported again.
+  - generic: File
+  - button "File"
+  - generic: attach_file
+  - generic: Into
+  - generic: Archive
+  - combobox "Into"
+  - generic: arrow_drop_down
+  - button "Import":
+    - generic: Import
+  - generic: Also for this account
+  - button "Collapse Also for this account" [expanded]:
+  - separator
+  - link "Identities and signatures":
+    - /url: /qapps/Comms/Settings/Identities
+  - link "Rules":
+    - /url: /qapps/Comms/Settings/Rules
+  - link "Out of office":
+    - /url: /qapps/Comms/Settings/OutOfOffice?emailAccountId=100051
+  - generic: Remove the account
+  - button "Collapse Remove the account" [expanded]:
+  - separator
+  - paragraph: Removing takes this account out of your Inbox and the lists. This account's mail is kept here, with no external provider copy. Keep the mail here, or delete it here to free the space; messages filed on records are kept.
+  - button "Remove, keep the mail here":
+    - generic: link_off
+    - text: Remove, keep the mail here
+  - button "Remove and delete its mail here":
+    - generic: delete
+    - text: Remove and delete its mail here
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

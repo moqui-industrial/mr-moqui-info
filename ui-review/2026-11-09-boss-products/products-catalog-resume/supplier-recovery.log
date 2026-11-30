@@ -1,0 +1,18 @@
+SupplierRecovery > supplier offer retains invalid input and supports correction, scheduling, end cancellation and scoped refusals  FAILED (7.96s)  products-catalog-resume/test/client/SupplierRecovery.spec.js:61
+
+Failures:
+
+FAILED SupplierRecovery > supplier offer retains invalid input and supports correction, scheduling, end cancellation and scoped refusals
+    [assertion in expect at products-catalog-resume/test/client/SupplierRecovery.spec.js:61]
+    Assertion failed: assert.equal
+    
+    actual:   false
+    expected: true
+      attachment: /tmp/products-catalog-resume/supplier-recovery/failed-supplier-offer-retains-invalid-input-and-supports-correction_-scheduling_-end-ca-1.png
+      attachment: /tmp/products-catalog-resume/supplier-recovery/failed-supplier-offer-retains-invalid-input-and-supports-correction_-scheduling_-end-ca-1.txt
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 8.12s
+Feature time by component (serial):
+  products-catalog-resume: 8.0s (no test/budget)
+Output: /tmp/products-catalog-resume/supplier-recovery
+1 test failure(s)

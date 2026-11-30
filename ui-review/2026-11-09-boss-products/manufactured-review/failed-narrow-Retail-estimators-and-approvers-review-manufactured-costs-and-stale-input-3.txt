@@ -1,0 +1,240 @@
+URL: http://127.0.0.1:57820/qapps/Products/Prices/CostRollup/Index?appRoot=Products&calculationId=pcalc-dOx421hUavMdQCEl8zZNKpfN&organizationPartyId=ORG_ZIZI_RETAIL&priceUomId=USD&productId=PRD_UI_MFG_FIN
+
+Problems:
+- response: 500 Internal Server Error http://127.0.0.1:57820/apps/Products/Prices/CostRollup/Index/save
+
+Text:
+menu
+Products
+arrow_drop_down
+Pricing & costs
+/
+Cost roll-up
+search
+Search
+⌘K
+add
+today
+chat
+notifications
+mail
+forum
+phone_missed
+PE
+Prices
+Price lists
+Explain price
+Price history
+Standard costs
+Cost roll-up
+Cost history
+Cost roll-up
+
+Setup follows the BOM costing lot, with fractional cycles retained. Work-center efficiency adjusts setup and run hours. Percentage overhead applies once to material plus conversion at each level.
+
+Product ID
+BOM ID
+Facility
+arrow_drop_down
+event
+As of date
+access_time
+Batch quantity
+Output unit
+Each/Piece
+cancel
+arrow_drop_down
+Currency
+USD
+cancel
+arrow_drop_down
+Method basis
+arrow_drop_down
+Material basis
+arrow_drop_down
+Overhead basis
+arrow_drop_down
+Overhead percentage
+Preview estimate
+Total 146.25 USD · unit estimate 14.6250
+
+Complete estimate
+
+Component path
+	
+Component
+	
+With scrap / hours
+	
+Unit
+	
+Rate
+	
+Amount
+	
+Currency
+	
+Source
+	
+Output allocation
+
+
+bmi-M32BEoJhTKjE7twmArom1UwG/bmi-U5Qm9vCb_GjYZwckEDuCIfS6
+	
+Material PRD_UI_MFG_RM
+	
+10.00
+	
+Each/Piece
+	
+4
+	
+30.0000
+	
+USD
+	
+100102
+	
+0.75
+
+
+bmi-mpVTlA3JFGNXbJK92U6DwO2J
+	
+Material PRD_UI_MFG_RM
+	
+10.00
+	
+Each/Piece
+	
+4
+	
+30.0000
+	
+USD
+	
+100102
+	
+0.75
+
+
+bmi-n9C-Zc3Ju_fGBPCbRsYgj21w
+	
+Material PRD_UI_MFG_SUB
+	
+5
+	
+Each/Piece
+	
+11
+	
+41.25
+	
+USD
+	
+100103
+	
+0.75
+
+
+root/mop-g_s3TuSxmj5mA-z51KW9v7Ue
+	
+Routing mop-g_s3TuSxmj5mA-z51KW9v7Ue
+	
+1.5
+	
+Hour
+	
+20
+	
+22.500
+	
+USD
+	
+wcr-vFBrgx4pZPi05x6Z0iF8D4tg
+	
+0.75
+
+
+root/mop-g_s3TuSxmj5mA-z51KW9v7Ue
+	
+Routing mop-g_s3TuSxmj5mA-z51KW9v7Ue
+	
+2.0
+	
+Hour
+	
+10
+	
+15.000
+	
+USD
+	
+wcr-wUPBDeGatMsrNZyNzNSpJR12
+	
+0.75
+
+
+root/mop-g_s3TuSxmj5mA-z51KW9v7Ue
+	
+Routing mop-g_s3TuSxmj5mA-z51KW9v7Ue
+	
+2.0
+	
+Hour
+	
+5
+	
+7.500
+	
+USD
+	
+wcr-oiiuWagiUzJG7yR7XukdMj-p
+	
+0.75
+Output
+	
+Planned output
+	
+Allocation basis
+	
+Share
+	
+Allocated amount
+	
+Currency
+
+
+PRD_UI_MFG_FIN
+	
+10
+	
+Fixed shares
+	
+0.75
+	
+146.2500
+	
+USD
+
+
+PRD_UI_MFG_BY
+	
+1
+	
+Fixed shares
+	
+0.25
+	
+48.7500
+	
+USD
+Reason
+Save reviewed draft
+Built on MR Moqui 0.1.0
+Site Map
+warning
+Error: Cost inputs changed; preview again before saving Error: Error: Cost inputs changed; preview again before saving
+X
+check_circle
+Submit successful
+X

@@ -1,0 +1,94 @@
+{
+  "entry": {
+    "title": "Configuration - Overture",
+    "form": false,
+    "text": "menu\nMaps\narrow_drop_down\nConfiguration\n/\nOverture\nsearch\nSearch\n⌘K\nadd\nchat\nmail\nphone_missed\nnotifications\nJD\nauto_awesome\nSettings\nGeo data\nArchives\nOverture\nProjections\nOverture places, buildings and addresses\n\nOptional regional data from an Overture Maps release: places for the search of Browse, building footprints as a map layer, and address points for the local address search (the Overture addresses geocoder, enabled under Providers once a region's addresses are active). A region of up to 2500 km² is read from a release you choose, by range from Overture's files, staged, checked and only then made active; the release before it is kept for rollback. Nothing outside these places, footpr"
+  },
+  "available": [
+    {
+      "value": "2026-11-18.0",
+      "label": "2026-11-18.0 (latest)"
+    },
+    {
+      "value": "2026-10-21.0",
+      "label": "2026-10-21.0"
+    }
+  ],
+  "matches": true,
+  "region": {
+    "screenPathList": [
+      "apps",
+      "maps",
+      "Configuration",
+      "Overture"
+    ],
+    "screenParameters": {},
+    "screenUrl": "/apps/maps/Configuration/Overture",
+    "messageInfos": [
+      {
+        "message": "Region saved: import a theme of it when its license is acknowledged.",
+        "type": "success"
+      }
+    ],
+    "currentParameters": {
+      "east": "11.265",
+      "north": "43.78",
+      "regionName": "URB Florence Places",
+      "releaseVersion": "2026-11-18.0",
+      "south": "43.765",
+      "themeIds": "PLACES",
+      "west": "11.245"
+    },
+    "messages": "Region saved: import a theme of it when its license is acknowledged."
+  },
+  "regionId": "100000",
+  "start": {
+    "screenPathList": [
+      "apps",
+      "maps",
+      "Configuration",
+      "Overture"
+    ],
+    "screenParameters": {},
+    "screenUrl": "/apps/maps/Configuration/Overture",
+    "messageInfos": [
+      {
+        "message": "Import 100000 started in the background: you are notified when it ends.",
+        "type": "success"
+      }
+    ],
+    "currentParameters": {
+      "regionId": "100000",
+      "themeId": "PLACES"
+    },
+    "messages": "Import 100000 started in the background: you are notified when it ends."
+  },
+  "status": {
+    "seq": 1,
+    "sql": "SELECT status_id, release_version,rows_kept,failure_text FROM overture_import WHERE region_id='100000'",
+    "givesRows": true,
+    "columns": [
+      "status_id",
+      "release_version",
+      "rows_kept",
+      "failure_text"
+    ],
+    "records": [
+      [
+        "OviActive",
+        "2026-11-18.0",
+        10264,
+        null
+      ]
+    ],
+    "limitReached": false,
+    "rowsAffected": null,
+    "durationMs": 1,
+    "error": null,
+    "rerunnable": true,
+    "skipped": false,
+    "rolledBack": false,
+    "auditId": "100008"
+  },
+  "read": "e places, buildings and addresses\n\nOptional regional data from an Overture Maps release: places for the search of Browse, building footprints as a map layer, and address points for the local address search (the Overture addresses geocoder, enabled under Providers once a region's addresses are active). A region of up to 2500 km² is read from a release you choose, by range from Overture's files, staged, checked and only then made active; the release before it is kept for rollback. Nothing outside these places, footprints and address points is changed: no party, facility, address or record's location.\n\nThemes and licenses\nexpand_less\nTheme\n\t\nLicense\n\t\nAttribution\n\t\nAcknowledged\n\t\n\n\nOverture buildings\n\t\nODbL 1.0 (OpenStreetMap, Microsoft ML Buildings), with CC BY 4.0 sources (Esri Community Maps, Google Open Buildings)\n\t\n© OpenStreetMap contributors, Overture Maps Foundation; Esri Community Maps contributors and Google Open Buildings (CC BY 4.0)\n\t\nNot acknowledged: nothing of this theme is imported until an administrator acknowledges its license\n\t\nlicense\nAcknowledge license\n\n\nOverture addresses\n\t\nBy source, varying by country and dataset (open data licenses such as CC0 1.0 and CC BY 4.0, national public domain, and sources Overture marks proprietary): each is reviewed when a run first finds it\n\t\nOverture Maps Foundation (overturemaps.org): addresses from the sources each result names, under their own licenses\n\t\nNot acknowledged: nothing of this theme is imported until an administrator acknowledges its license\n\t\nlicense\nAcknowledge license\n\n\nOverture places\n\t\nBy source: CDLA Permissive 2.0 (Meta, Microsoft and others), Apache 2.0 (Foursquare), CC0 1.0 (AllThePlaces)\n\t\nOverture Maps Foundation (overturemaps.org): places from Meta, Microsoft, PinMeTo and others (CDLA Permissive 2.0), Foursquare (Apache 2.0; its NOTICE applies) and AllThePlaces (CC0 1.0)\n\t\nAcknowledged by John Doe on 2026-11-27 01:09\n\t\nlicense\nAcknowledge license\nRegions\nadd\nAdd region\nrefresh\nRefresh page\nexpand_less\nRegion\n\t\nBox (W, S, E, N)\n\t\nArea\n\t\nTheme\n\t\nActive release\n\t\nPrevious\n\t\nLast run\n\t\nRun\n\t\n\n\nURB Florence Places\n\t\n11.2450, 43.7650, 11.2650, 43.7800\n\t\n2.7 km²\n\t\nOverture places\n\t\n2026-11-18.0 · 10264 rows\n\t\n\t\nActive\n\t\n2026-11-18.0 · 2026-11-27 01:09\n\t\ndownload\nImport\n    \ndelete\nRemove\nRuns\nexpand_less\nRun\n\t\nRegion\n\t\nTheme\n\t\nRelease\n\t\nStatus\n\t\nRead\n\t\nStarted\n\t\nEnded\n\t\nBy\n\t\nWhy it failed\n\n\n100000\n\t\nURB Florence Places\n\t\nOverture places\n\t\n2026-11-18.0\n\t\nActive\n\t\n10264 kept · 4/512 row groups · 6544 KiB\n\t\n2026-11-27 01:09\n\t\n2026-11-27 01:09\n\t\nJohn Doe\n\t\nBuilt on MR Moqui 0.1.0\nSite Map"
+}

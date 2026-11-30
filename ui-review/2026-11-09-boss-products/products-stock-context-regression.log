@@ -1,0 +1,473 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 02:27:53.120  WARN   [main] host::test_cmd::fixture  Restoring the test database from <tmp>/products-ui-review-5shvyfpx/save/test-68aaf5ac630ac000/moqui.dump
+2026-11-10 02:27:59.660  WARN   [main] host::test_cmd::fixture  Restored in 6.5s
+2026-11-10 02:28:00.860  ERROR  [main] core::service::call  Service ironstone.products.InventoryServices.get#InventorySummary failed: Error: Product is not available
+                                                          |     at context (component://mr-boss/service/ironstone/products/Inventory.js:26:38)
+                                                          |     at stock (component://mr-boss/service/ironstone/products/Inventory.js:82:30)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Inventory.js:390:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-65-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-65-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Inventory.js').execute('stock',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.InventoryServices.get#InventorySummary service=ironstone.products.InventoryServices.get#InventorySummary
+2026-11-10 02:28:00.860  ERROR  [main] core::context::message  Error: Product is not available
+ProductsInventory > stock quantities exclude a different owner in the same custody facility and never include valuation without cost authority  PASSED (0.83s)
+ProductsInventory > a stock planner saves facility and pick-location levels and an effective product tracking exception without a Warehouse launcher  PASSED (0.12s)
+2026-11-10 02:28:01.037  ERROR  [main] core::service::call  Service ironstone.products.InventoryServices.store#FacilityPolicy failed: Error: Warehouse stock-planner or manager authority is required
+                                                          |     at storeFacility (component://mr-boss/service/ironstone/products/Inventory.js:365:44)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Inventory.js:390:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-90-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-90-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Inventory.js').execute('storeFacility',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.InventoryServices.store#FacilityPolicy service=ironstone.products.InventoryServices.store#FacilityPolicy
+2026-11-10 02:28:01.038  ERROR  [main] core::context::message  Error: Warehouse stock-planner or manager authority is required
+2026-11-10 02:28:01.038  ERROR  [main] core::service::call  Service mantle.facility.FacilityServices.store#ProductFacilityPolicy failed: Error: Warehouse stock-planner or manager authority is required
+                                                          |     at guard (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:101:43)
+                                                          |     at facilityValues (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:545:20)
+                                                          |     at facilityStore (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:527:35)
+                                                          |     at execute (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:645:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/facility/FacilityServices.xml#actions-343-9.generated.js:3:117)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/facility/FacilityServices.xml#actions-343-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/facility/WarehousePolicy.js').execute('facilityStore',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.facility.FacilityServices.store#ProductFacilityPolicy service=mantle.facility.FacilityServices.store#ProductFacilityPolicy
+2026-11-10 02:28:01.038  ERROR  [main] core::context::message  Error: Warehouse stock-planner or manager authority is required
+2026-11-10 02:28:01.039  ERROR  [main] core::service::call  Service mantle.facility.WarehousePolicyServices.store#TrackingPolicy failed: Error: Warehouse stock-planner or manager authority is required
+                                                          |     at guard (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:101:43)
+                                                          |     at storeDated (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:344:18)
+                                                          |     at storeTracking (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:380:38)
+                                                          |     at execute (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:645:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/facility/WarehousePolicyServices.xml#actions-94-9.generated.js:4:57)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/facility/WarehousePolicyServices.xml#actions-94-9.generated.js:7:3)
+                                                          |     at generated line 4: ec.context.putAll(ec.resource.script(module).execute('storeTracking', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.facility.WarehousePolicyServices.store#TrackingPolicy service=mantle.facility.WarehousePolicyServices.store#TrackingPolicy
+2026-11-10 02:28:01.039  ERROR  [main] core::context::message  Error: Warehouse stock-planner or manager authority is required
+ProductsInventory > Products administrators and catalog editors cannot change Warehouse policy through either service boundary  PASSED (0.06s)
+2026-11-10 02:28:01.095  ERROR  [main] core::service::call  Service ironstone.products.InventoryServices.store#FacilityPolicy failed: Error: Warehouse stock-planner or manager authority is required
+                                                          |     at storeFacility (component://mr-boss/service/ironstone/products/Inventory.js:365:44)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Inventory.js:390:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-90-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-90-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Inventory.js').execute('storeFacility',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.InventoryServices.store#FacilityPolicy service=ironstone.products.InventoryServices.store#FacilityPolicy
+2026-11-10 02:28:01.095  ERROR  [main] core::context::message  Error: Warehouse stock-planner or manager authority is required
+2026-11-10 02:28:01.096  ERROR  [main] core::service::call  Service mantle.facility.FacilityServices.store#ProductFacilityPolicy failed: Error: Warehouse stock-planner or manager authority is required
+                                                          |     at guard (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:101:43)
+                                                          |     at facilityValues (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:545:20)
+                                                          |     at facilityStore (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:527:35)
+                                                          |     at execute (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:645:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/facility/FacilityServices.xml#actions-343-9.generated.js:3:117)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/facility/FacilityServices.xml#actions-343-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/facility/WarehousePolicy.js').execute('facilityStore',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.facility.FacilityServices.store#ProductFacilityPolicy service=mantle.facility.FacilityServices.store#ProductFacilityPolicy
+2026-11-10 02:28:01.096  ERROR  [main] core::context::message  Error: Warehouse stock-planner or manager authority is required
+2026-11-10 02:28:01.096  ERROR  [main] core::service::call  Service mantle.facility.WarehousePolicyServices.store#TrackingPolicy failed: Error: Warehouse stock-planner or manager authority is required
+                                                          |     at guard (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:101:43)
+                                                          |     at storeDated (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:344:18)
+                                                          |     at storeTracking (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:380:38)
+                                                          |     at execute (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:645:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/facility/WarehousePolicyServices.xml#actions-94-9.generated.js:4:57)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/facility/WarehousePolicyServices.xml#actions-94-9.generated.js:7:3)
+                                                          |     at generated line 4: ec.context.putAll(ec.resource.script(module).execute('storeTracking', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.facility.WarehousePolicyServices.store#TrackingPolicy service=mantle.facility.WarehousePolicyServices.store#TrackingPolicy
+2026-11-10 02:28:01.096  ERROR  [main] core::context::message  Error: Warehouse stock-planner or manager authority is required
+ProductsInventory > Products administrators and catalog editors cannot change Warehouse policy through either service boundary  PASSED (0.06s)
+2026-11-10 02:28:01.240  ERROR  [main] core::service::call  Service ironstone.products.InventoryServices.get#InventorySummary failed: Error: Facility is not available
+                                                          |     at context (component://mr-boss/service/ironstone/products/Inventory.js:42:55)
+                                                          |     at stock (component://mr-boss/service/ironstone/products/Inventory.js:82:30)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Inventory.js:390:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-65-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-65-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Inventory.js').execute('stock',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.InventoryServices.get#InventorySummary service=ironstone.products.InventoryServices.get#InventorySummary
+2026-11-10 02:28:01.240  ERROR  [main] core::context::message  Error: Facility is not available
+ProductsInventory > Commerce stock reads keep the store's facilities instead of all facilities of its organizations  PASSED (0.21s)
+ProductsInventory > Product360 stock "Products/Product360/Stock" renders in "qvt" through Warehouse-owned contracts  PASSED (0.50s)
+ProductsInventory > Product360 stock "Products/Product360/Stock" renders in "html" through Warehouse-owned contracts  PASSED (0.15s)
+ProductsInventory > Product360 stock "Products/Product360/Stock" renders in "tui" through Warehouse-owned contracts  PASSED (0.11s)
+ProductsInventory > Product360 stock "Products/Product360/Stock/Projection" renders in "qvt" through Warehouse-owned contracts  PASSED (0.08s)
+ProductsInventory > Product360 stock "Products/Product360/Stock/Projection" renders in "html" through Warehouse-owned contracts  PASSED (0.10s)
+ProductsInventory > Product360 stock "Products/Product360/Stock/Projection" renders in "tui" through Warehouse-owned contracts  PASSED (0.09s)
+ProductsInventory > Product360 stock "Products/Product360/Stock/Policy" renders in "qvt" through Warehouse-owned contracts  PASSED (0.08s)
+ProductsInventory > Product360 stock "Products/Product360/Stock/Policy" renders in "html" through Warehouse-owned contracts  PASSED (0.13s)
+ProductsInventory > Product360 stock "Products/Product360/Stock/Policy" renders in "tui" through Warehouse-owned contracts  PASSED (0.11s)
+ProductsSharedContext > shared catalog routing derives the Products context and grants  PASSED (0.04s)
+2026-11-10 02:28:02.729  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#SharedContext failed: Error: Shared catalog context is not available
+                                                          |     at warehouseContext (component://mr-boss/service/ironstone/products/SharedContext.js:73:41)
+                                                          |     at context (component://mr-boss/service/ironstone/products/SharedContext.js:383:34)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/SharedContext.js:422:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:3:116)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/SharedContext.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#SharedContext service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 02:28:02.729  ERROR  [main] core::context::message  Error: Shared catalog context is not available
+2026-11-10 02:28:02.730  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#SharedContext failed: Error: Shared catalog context is not available
+                                                          |     at warehouseContext (component://mr-boss/service/ironstone/products/SharedContext.js:73:41)
+                                                          |     at context (component://mr-boss/service/ironstone/products/SharedContext.js:383:34)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/SharedContext.js:422:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:3:116)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-94-9.generated.js:4:141)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-94-9.generated.js:27:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/SharedContext.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#SharedContext service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 02:28:02.730  ERROR  [main] core::context::message  Error: Shared catalog context is not available
+2026-11-10 02:28:02.731  ERROR  [main] core::context::message  Catalog record is not available for this action
+2026-11-10 02:28:02.731  WARN   [main] moqui_entity::transaction::manager  Error: Shared catalog context is not available
+                                                                         |     at warehouseContext (component://mr-boss/service/ironstone/products/SharedContext.js:73:41)
+                                                                         |     at context (component://mr-boss/service/ironstone/products/SharedContext.js:383:34)
+                                                                         |     at execute (component://mr-boss/service/ironstone/products/SharedContext.js:422:9)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:3:116)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-94-9.generated.js:4:141)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-94-9.generated.js:27:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/SharedContext.js').execute('context',context))
+                                                                         |     after // begin inline script
+                                                                         |     in service ironstone.products.CatalogServices.get#SharedContext callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 02:28:02.732  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#SharedContext failed: Error: Shared catalog context is not available
+                                                          |     at warehouseContext (component://mr-boss/service/ironstone/products/SharedContext.js:73:41)
+                                                          |     at context (component://mr-boss/service/ironstone/products/SharedContext.js:383:34)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/SharedContext.js:422:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:3:116)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:4:125)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-293-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-293-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/SharedContext.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#SharedContext service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 02:28:02.732  ERROR  [main] core::context::message  Error: Shared catalog context is not available
+2026-11-10 02:28:02.732  WARN   [main] core::service::call  Found error(s) before service ironstone.products.CatalogServices.get#CatalogRecord, so not running service service=ironstone.products.CatalogServices.get#CatalogRecord
+2026-11-10 02:28:02.732  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#ProductDetail failed: Error: Catalog record BOSS_PRD_OWN is not available for this action
+                                                          |     at record (component://mr-boss/service/ironstone/products/Catalog.js:39:41)
+                                                          |     at detail (component://mr-boss/service/ironstone/products/Catalog.js:147:31)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:835:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Catalog.js:851:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-293-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-293-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('detail', context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#ProductDetail service=ironstone.products.CatalogServices.get#ProductDetail
+2026-11-10 02:28:02.732  ERROR  [main] core::context::message  Error: Catalog record BOSS_PRD_OWN is not available for this action
+2026-11-10 02:28:02.735  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#SharedContext failed: Error: Shared catalog context is not available
+                                                          |     at warehouseContext (component://mr-boss/service/ironstone/products/SharedContext.js:73:41)
+                                                          |     at context (component://mr-boss/service/ironstone/products/SharedContext.js:383:34)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/SharedContext.js:422:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:3:116)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:84:32)
+                                                          |     at access (component://mr-boss/service/ironstone/products/ProductsLib.js:90:45)
+                                                          |     at access (component://mr-boss/service/ironstone/products/Prices.js:21:31)
+                                                          |     at options (component://mr-boss/service/ironstone/products/Prices.js:186:31)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-568-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-568-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/SharedContext.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#SharedContext service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 02:28:02.735  ERROR  [main] core::context::message  Error: Shared catalog context is not available
+2026-11-10 02:28:02.735  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#PriceOptions failed: Error: Error: Shared catalog context is not available
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:85:69)
+                                                          |     at access (component://mr-boss/service/ironstone/products/ProductsLib.js:90:45)
+                                                          |     at access (component://mr-boss/service/ironstone/products/Prices.js:21:31)
+                                                          |     at options (component://mr-boss/service/ironstone/products/Prices.js:186:31)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-568-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-568-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Prices.js').execute('options',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#PriceOptions service=ironstone.products.CatalogServices.get#PriceOptions
+2026-11-10 02:28:02.735  ERROR  [main] core::context::message  Error: Error: Shared catalog context is not available
+2026-11-10 02:28:02.738  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#SharedContext failed: Error: Shared catalog context is not available
+                                                          |     at warehouseContext (component://mr-boss/service/ironstone/products/SharedContext.js:73:41)
+                                                          |     at context (component://mr-boss/service/ironstone/products/SharedContext.js:383:34)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/SharedContext.js:422:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:3:116)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:84:32)
+                                                          |     at access (component://mr-boss/service/ironstone/products/ProductsLib.js:90:45)
+                                                          |     at scope (component://mr-boss/service/ironstone/products/Suppliers.js:15:37)
+                                                          |     at offers (component://mr-boss/service/ironstone/products/Suppliers.js:89:30)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Suppliers.js:241:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-71-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-71-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/SharedContext.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#SharedContext service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 02:28:02.739  ERROR  [main] core::context::message  Error: Shared catalog context is not available
+2026-11-10 02:28:02.739  ERROR  [main] core::service::call  Service ironstone.products.SupplierServices.find#SupplierPrices failed: Error: Error: Shared catalog context is not available
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:85:69)
+                                                          |     at access (component://mr-boss/service/ironstone/products/ProductsLib.js:90:45)
+                                                          |     at scope (component://mr-boss/service/ironstone/products/Suppliers.js:15:37)
+                                                          |     at offers (component://mr-boss/service/ironstone/products/Suppliers.js:89:30)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Suppliers.js:241:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-71-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/SupplierServices.xml#actions-71-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Suppliers.js').execute('offers',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.SupplierServices.find#SupplierPrices service=ironstone.products.SupplierServices.find#SupplierPrices
+2026-11-10 02:28:02.739  ERROR  [main] core::context::message  Error: Error: Shared catalog context is not available
+2026-11-10 02:28:02.746  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#SharedContext failed: Error: Shared catalog context is not available
+                                                          |     at warehouseContext (component://mr-boss/service/ironstone/products/SharedContext.js:73:41)
+                                                          |     at context (component://mr-boss/service/ironstone/products/SharedContext.js:383:34)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/SharedContext.js:422:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:3:116)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:84:32)
+                                                          |     at access (component://mr-boss/service/ironstone/products/ProductsLib.js:90:45)
+                                                          |     at access (component://mr-boss/service/ironstone/products/Pricing.js:15:26)
+                                                          |     at formatted (component://mr-boss/service/ironstone/products/Pricing.js:95:84)
+                                                          |     at map (native)
+                                                          |     at lists (component://mr-boss/service/ironstone/products/Pricing.js:106:53)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Pricing.js:227:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceListServices.xml#actions-30-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceListServices.xml#actions-30-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/SharedContext.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#SharedContext service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 02:28:02.746  ERROR  [main] core::context::message  Error: Shared catalog context is not available
+2026-11-10 02:28:02.746  ERROR  [main] core::service::call  Service ironstone.products.PriceListServices.find#ProductPriceLists failed: Error: Error: Shared catalog context is not available
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:85:69)
+                                                          |     at access (component://mr-boss/service/ironstone/products/ProductsLib.js:90:45)
+                                                          |     at access (component://mr-boss/service/ironstone/products/Pricing.js:15:26)
+                                                          |     at formatted (component://mr-boss/service/ironstone/products/Pricing.js:95:84)
+                                                          |     at map (native)
+                                                          |     at lists (component://mr-boss/service/ironstone/products/Pricing.js:106:53)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Pricing.js:227:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceListServices.xml#actions-30-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceListServices.xml#actions-30-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Pricing.js').execute('lists',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.PriceListServices.find#ProductPriceLists service=ironstone.products.PriceListServices.find#ProductPriceLists
+2026-11-10 02:28:02.746  ERROR  [main] core::context::message  Error: Error: Shared catalog context is not available
+2026-11-10 02:28:02.747  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#SharedContext failed: Error: Shared catalog context is not available
+                                                          |     at warehouseContext (component://mr-boss/service/ironstone/products/SharedContext.js:73:41)
+                                                          |     at context (component://mr-boss/service/ironstone/products/SharedContext.js:383:34)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/SharedContext.js:422:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:3:116)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:84:32)
+                                                          |     at access (component://mr-boss/service/ironstone/products/ProductsLib.js:90:45)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Inventory.js:23:36)
+                                                          |     at stock (component://mr-boss/service/ironstone/products/Inventory.js:82:30)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Inventory.js:390:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-65-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-65-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/SharedContext.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#SharedContext service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 02:28:02.747  ERROR  [main] core::context::message  Error: Shared catalog context is not available
+2026-11-10 02:28:02.747  ERROR  [main] core::service::call  Service ironstone.products.InventoryServices.get#InventorySummary failed: Error: Error: Shared catalog context is not available
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:85:69)
+                                                          |     at access (component://mr-boss/service/ironstone/products/ProductsLib.js:90:45)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Inventory.js:23:36)
+                                                          |     at stock (component://mr-boss/service/ironstone/products/Inventory.js:82:30)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Inventory.js:390:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-65-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-65-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Inventory.js').execute('stock',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.InventoryServices.get#InventorySummary service=ironstone.products.InventoryServices.get#InventorySummary
+2026-11-10 02:28:02.747  ERROR  [main] core::context::message  Error: Error: Shared catalog context is not available
+2026-11-10 02:28:02.754  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#SharedContext failed: Error: Shared catalog context is not available
+                                                          |     at warehouseContext (component://mr-boss/service/ironstone/products/SharedContext.js:73:41)
+                                                          |     at context (component://mr-boss/service/ironstone/products/SharedContext.js:383:34)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/SharedContext.js:422:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:3:116)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:84:32)
+                                                          |     at access (component://mr-boss/service/ironstone/products/ProductsLib.js:90:45)
+                                                          |     at method (component://mr-boss/service/ironstone/products/Methods.js:13:26)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Methods.js:67:39)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Methods.js:391:31)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Methods.js:457:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-186-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-186-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/SharedContext.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#SharedContext service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 02:28:02.754  ERROR  [main] core::context::message  Error: Shared catalog context is not available
+2026-11-10 02:28:02.754  ERROR  [main] core::service::call  Service ironstone.products.MethodServices.get#MethodContext failed: Error: Error: Shared catalog context is not available
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:85:69)
+                                                          |     at access (component://mr-boss/service/ironstone/products/ProductsLib.js:90:45)
+                                                          |     at method (component://mr-boss/service/ironstone/products/Methods.js:13:26)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Methods.js:67:39)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Methods.js:391:31)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Methods.js:457:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-186-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-186-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Methods.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.MethodServices.get#MethodContext service=ironstone.products.MethodServices.get#MethodContext
+2026-11-10 02:28:02.754  ERROR  [main] core::context::message  Error: Error: Shared catalog context is not available
+2026-11-10 02:28:02.758  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#SharedContext failed: Error: Shared catalog context is not available
+                                                          |     at warehouseContext (component://mr-boss/service/ironstone/products/SharedContext.js:73:41)
+                                                          |     at context (component://mr-boss/service/ironstone/products/SharedContext.js:383:34)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/SharedContext.js:422:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:3:116)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:84:32)
+                                                          |     at access (component://mr-boss/service/ironstone/products/ProductsLib.js:90:45)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Costs.js:13:36)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Costs.js:171:27)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CostServices.xml#actions-98-9.generated.js:3:108)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CostServices.xml#actions-98-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/SharedContext.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#SharedContext service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 02:28:02.758  ERROR  [main] core::context::message  Error: Shared catalog context is not available
+2026-11-10 02:28:02.758  ERROR  [main] core::service::call  Service ironstone.products.CostServices.get#CostContext failed: Error: Error: Shared catalog context is not available
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:85:69)
+                                                          |     at access (component://mr-boss/service/ironstone/products/ProductsLib.js:90:45)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Costs.js:13:36)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Costs.js:171:27)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CostServices.xml#actions-98-9.generated.js:3:108)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CostServices.xml#actions-98-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Costs.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CostServices.get#CostContext service=ironstone.products.CostServices.get#CostContext
+2026-11-10 02:28:02.758  ERROR  [main] core::context::message  Error: Error: Shared catalog context is not available
+2026-11-10 02:28:02.761  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#SharedContext failed: Error: Shared catalog context is not available
+                                                          |     at warehouseContext (component://mr-boss/service/ironstone/products/SharedContext.js:73:41)
+                                                          |     at context (component://mr-boss/service/ironstone/products/SharedContext.js:383:34)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/SharedContext.js:422:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:3:116)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Documents.js:6:44)
+                                                          |     at check (component://mr-boss/service/ironstone/products/Documents.js:9:23)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Documents.js:59:24)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Documents.js:149:31)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Documents.js:159:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/DocumentServices.xml#actions-97-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/DocumentServices.xml#actions-97-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/SharedContext.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#SharedContext service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 02:28:02.761  ERROR  [main] core::context::message  Error: Shared catalog context is not available
+2026-11-10 02:28:02.761  ERROR  [main] core::service::call  Service ironstone.products.DocumentServices.get#DocumentContext failed: Error: Error: Shared catalog context is not available
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:7:47)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Documents.js:6:44)
+                                                          |     at check (component://mr-boss/service/ironstone/products/Documents.js:9:23)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Documents.js:59:24)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Documents.js:149:31)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Documents.js:159:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/DocumentServices.xml#actions-97-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/DocumentServices.xml#actions-97-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Documents.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.DocumentServices.get#DocumentContext service=ironstone.products.DocumentServices.get#DocumentContext
+2026-11-10 02:28:02.761  ERROR  [main] core::context::message  Error: Error: Shared catalog context is not available
+2026-11-10 02:28:02.764  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#SharedContext failed: Error: Shared catalog context is not available
+                                                          |     at warehouseContext (component://mr-boss/service/ironstone/products/SharedContext.js:73:41)
+                                                          |     at context (component://mr-boss/service/ironstone/products/SharedContext.js:383:34)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/SharedContext.js:422:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:3:116)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                          |     at call (component://mr-mantle/service/mantle/product/CatalogPolicy.js:7:40)
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductTools.js:5:44)
+                                                          |     at context (component://mr-boss/service/ironstone/products/ProductTools.js:7:23)
+                                                          |     at context (component://mr-boss/service/ironstone/products/ProductTools.js:123:44)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ProductToolsServices.xml#actions-90-9.generated.js:3:115)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ProductToolsServices.xml#actions-90-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/SharedContext.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#SharedContext service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 02:28:02.764  ERROR  [main] core::context::message  Error: Shared catalog context is not available
+2026-11-10 02:28:02.764  ERROR  [main] core::service::call  Service ironstone.products.ProductToolsServices.get#ToolsContext failed: Error: Error: Shared catalog context is not available
+                                                          |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:7:47)
+                                                          |     at call (component://mr-mantle/service/mantle/product/CatalogPolicy.js:7:40)
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductTools.js:5:44)
+                                                          |     at context (component://mr-boss/service/ironstone/products/ProductTools.js:7:23)
+                                                          |     at context (component://mr-boss/service/ironstone/products/ProductTools.js:123:44)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ProductToolsServices.xml#actions-90-9.generated.js:3:115)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ProductToolsServices.xml#actions-90-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/ProductTools.js').context(context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.ProductToolsServices.get#ToolsContext service=ironstone.products.ProductToolsServices.get#ToolsContext
+2026-11-10 02:28:02.764  ERROR  [main] core::context::message  Error: Error: Shared catalog context is not available
+2026-11-10 02:28:02.767  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#SharedContext failed: Error: Shared catalog context is not available
+                                                          |     at warehouseContext (component://mr-boss/service/ironstone/products/SharedContext.js:73:41)
+                                                          |     at context (component://mr-boss/service/ironstone/products/SharedContext.js:383:34)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/SharedContext.js:422:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:3:116)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Checks.js:11:22)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Checks.js:16:23)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Checks.js:43:44)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CheckServices.xml#actions-44-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CheckServices.xml#actions-44-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/SharedContext.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#SharedContext service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 02:28:02.767  ERROR  [main] core::context::message  Error: Shared catalog context is not available
+2026-11-10 02:28:02.767  ERROR  [main] core::service::call  Service ironstone.products.CheckServices.get#CheckContext failed: Error: Error: Shared catalog context is not available
+                                                          |     at call (component://mr-boss/service/ironstone/products/Checks.js:12:51)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Checks.js:16:23)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Checks.js:43:44)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CheckServices.xml#actions-44-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CheckServices.xml#actions-44-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Checks.js').context(context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CheckServices.get#CheckContext service=ironstone.products.CheckServices.get#CheckContext
+2026-11-10 02:28:02.767  ERROR  [main] core::context::message  Error: Error: Shared catalog context is not available
+2026-11-10 02:28:02.770  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#SharedContext failed: Error: Shared catalog context is not available
+                                                          |     at warehouseContext (component://mr-boss/service/ironstone/products/SharedContext.js:73:41)
+                                                          |     at context (component://mr-boss/service/ironstone/products/SharedContext.js:383:34)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/SharedContext.js:422:9)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:3:116)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-41-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Imports.js:13:26)
+                                                          |     at access (component://mr-boss/service/ironstone/products/Imports.js:18:23)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Imports.js:23:25)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Imports.js:184:44)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-86-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-86-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/SharedContext.js').execute('context',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#SharedContext service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 02:28:02.770  ERROR  [main] core::context::message  Error: Shared catalog context is not available
+2026-11-10 02:28:02.770  ERROR  [main] core::service::call  Service ironstone.products.ImportServices.get#ImportContext failed: Error: Error: Shared catalog context is not available
+                                                          |     at call (component://mr-boss/service/ironstone/products/Imports.js:14:55)
+                                                          |     at access (component://mr-boss/service/ironstone/products/Imports.js:18:23)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Imports.js:23:25)
+                                                          |     at context (component://mr-boss/service/ironstone/products/Imports.js:184:44)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-86-9.generated.js:3:110)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-86-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Imports.js').context(context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.ImportServices.get#ImportContext service=ironstone.products.ImportServices.get#ImportContext
+2026-11-10 02:28:02.770  ERROR  [main] core::context::message  Error: Error: Shared catalog context is not available
+ProductsSharedContext > unimplemented app contexts are rejected at every shared controller  PASSED (0.08s)
+ProductsSharedContext > connection visibility follows actual root authorizations rather than an app group name  PASSED (0.11s)
+ProductsSharedContext > Product360 keeps its tab and link context when a request supplies forged routing metadata in "qvt"  PASSED (0.07s)
+ProductsSharedContext > Product360 keeps its tab and link context when a request supplies forged routing metadata in "html"  PASSED (0.11s)
+ProductsSharedContext > Product360 keeps its tab and link context when a request supplies forged routing metadata in "tui"  PASSED (0.10s)
+
+20 features: 20 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 10.69s
+
+Feature time by component (serial):
+  mr-boss: 3.1s of 264s

@@ -1,0 +1,228 @@
+ProductsPriceFixtures > the sample sale is available to scoped transaction statistics  PASSED (0.06s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 1.61s
+2026-11-10 02:44:16.053  WARN   [moqui-http] moqui_llm::run::pool  the agent pool runs 2 of the 8 concurrent runs llm-facade limits max-concurrent-runs asks for: the connection pool has room for no more beside the request and service workers
+Serving http://127.0.0.1:57820 (Ctrl-C to stop)
+2026-11-10 02:45:03.278  ERROR  [moqui-request-0] core::service::call  Service mantle.product.ProductImportServices.validate#CatalogImportRow failed: Error: Product name is required
+                                                                     |     at prepareProduct (component://mr-mantle/service/mantle/product/CatalogRecords.js:85:64)
+                                                                     |     at validate (component://mr-mantle/service/mantle/product/CatalogImportAdapters.js:64:44)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-767-9.generated.js:3:123)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-767-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at fresh (component://mr-mantle/service/mantle/product/CatalogImport.js:15:106)
+                                                                     |     at preview (component://mr-mantle/service/mantle/product/CatalogImport.js:285:25)
+                                                                     |     at validate (component://mr-mantle/service/mantle/product/CatalogImport.js:309:30)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-271-9.generated.js:3:114)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-271-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:148)
+                                                                     |     at <eval> (eval_script:8:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImportAdapters.js').validate(context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ProductImportServices.validate#CatalogImportRow service=mantle.product.ProductImportServices.validate#CatalogImportRow
+2026-11-10 02:45:03.278  ERROR  [moqui-request-0] core::context::message  Error: Product name is required
+2026-11-10 02:45:03.278  ERROR  [moqui-request-0] core::script::host::logger  Catalog import import-4c863541953e333dcf134dad6c4aeefe row 3: Error: Error: Product name is required
+2026-11-10 02:45:14.558  ERROR  [moqui-request-7] core::context::message  Folder not found
+2026-11-10 02:45:14.558  WARN   [moqui-request-7] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 02:45:14.559  WARN   [moqui-request-7] core::script::host::logger  Record files of mantle.product.Product UI_PRD_20261109: the records drive: Folder not found
+2026-11-10 02:46:24.240  ERROR  [moqui-request-7] core::context::message  moqui.security.UserGroupMember is not available in the data grid
+2026-11-10 02:46:52.898  ERROR  [moqui-request-1] core::service::call  Service store#moqui.security.UserGroupMember failed: postgres query: date/time field value out of range: "0": db error: ERROR: date/time field value out of range: "0"
+                                                                     | HINT: Perhaps you need a different "DateStyle" setting.
+                                                                     |     Rust: crates/moqui-drivers/src/pgwire.rs:237:9 service=store#moqui.security.UserGroupMember
+2026-11-10 02:46:52.898  ERROR  [moqui-request-1] core::context::message  postgres query: date/time field value out of range: "0": db error: ERROR: date/time field value out of range: "0"
+                                                                        | HINT: Perhaps you need a different "DateStyle" setting.
+2026-11-10 02:48:15.372  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 02:48:15.372  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 02:48:15.380  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100056 errors=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 02:49:09.381  ERROR  [moqui-request-3] core::service::call  Service mantle.product.ProductImportServices.configure#CatalogImport failed: Error: Import mapping changed; reload before saving
+                                                                     |     at configure (component://mr-mantle/service/mantle/product/CatalogImport.js:147:24)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-203-9.generated.js:3:114)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-203-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Imports.js:13:26)
+                                                                     |     at mapping (component://mr-boss/service/ironstone/products/Imports.js:129:9)
+                                                                     |     at mapping (component://mr-boss/service/ironstone/products/Imports.js:184:82)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-92-9.generated.js:3:110)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-92-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:140)
+                                                                     |     at <eval> (eval_script:8:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('configure',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ProductImportServices.configure#CatalogImport service=mantle.product.ProductImportServices.configure#CatalogImport
+2026-11-10 02:49:09.381  ERROR  [moqui-request-3] core::context::message  Error: Import mapping changed; reload before saving
+2026-11-10 02:49:09.381  ERROR  [moqui-request-3] core::service::call  Service ironstone.products.ImportServices.map#CatalogImport failed: Error: Error: Import mapping changed; reload before saving
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Imports.js:14:55)
+                                                                     |     at mapping (component://mr-boss/service/ironstone/products/Imports.js:129:9)
+                                                                     |     at mapping (component://mr-boss/service/ironstone/products/Imports.js:184:82)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-92-9.generated.js:3:110)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-92-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:140)
+                                                                     |     at <eval> (eval_script:8:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Imports.js').mapping(context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.ImportServices.map#CatalogImport service=ironstone.products.ImportServices.map#CatalogImport
+2026-11-10 02:49:09.381  ERROR  [moqui-request-3] core::context::message  Error: Error: Import mapping changed; reload before saving
+2026-11-10 02:49:09.382  WARN   [moqui-request-3] moqui_entity::transaction::manager  Error: Import mapping changed; reload before saving
+                                                                                    |     at configure (component://mr-mantle/service/mantle/product/CatalogImport.js:147:24)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-203-9.generated.js:3:114)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-203-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at call (component://mr-boss/service/ironstone/products/Imports.js:13:26)
+                                                                                    |     at mapping (component://mr-boss/service/ironstone/products/Imports.js:129:9)
+                                                                                    |     at mapping (component://mr-boss/service/ironstone/products/Imports.js:184:82)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-92-9.generated.js:3:110)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-92-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:140)
+                                                                                    |     at <eval> (eval_script:8:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('configure',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.ProductImportServices.configure#CatalogImport callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 02:49:09.401  ERROR  [moqui-request-6] core::service::call  Service mantle.product.ProductImportServices.get#CatalogImportReport failed: Error: Open your own catalog import
+                                                                     |     at job (component://mr-mantle/service/mantle/product/CatalogImport.js:71:84)
+                                                                     |     at report (component://mr-mantle/service/mantle/product/CatalogImport.js:539:18)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-611-9.generated.js:3:114)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-611-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:188)
+                                                                     |     at <eval> (eval_script:11:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('report',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ProductImportServices.get#CatalogImportReport service=mantle.product.ProductImportServices.get#CatalogImportReport
+2026-11-10 02:49:09.401  ERROR  [moqui-request-6] core::context::message  Error: Open your own catalog import
+2026-11-10 02:49:09.402  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error: Open your own catalog import
+                                                                                    |     at job (component://mr-mantle/service/mantle/product/CatalogImport.js:71:84)
+                                                                                    |     at report (component://mr-mantle/service/mantle/product/CatalogImport.js:539:18)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-611-9.generated.js:3:114)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-611-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:188)
+                                                                                    |     at <eval> (eval_script:11:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('report',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.ProductImportServices.get#CatalogImportReport callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 02:50:05.548  ERROR  [moqui-request-7] core::service::call  Service mantle.ledger.AssetBookServices.post#Revaluation failed: Error: Review the exact current revaluation before posting
+                                                                     |     at post (component://mr-mantle/service/mantle/ledger/AssetBooks.js:274:24)
+                                                                     |     at execute (component://mr-mantle/service/mantle/ledger/AssetBooks.js:413:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/ledger/AssetBookServices.xml#actions-92-9.generated.js:3:110)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/ledger/AssetBookServices.xml#actions-92-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:137)
+                                                                     |     at <eval> (eval_script:8:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/ledger/AssetBooks.js').execute('post',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.ledger.AssetBookServices.post#Revaluation service=mantle.ledger.AssetBookServices.post#Revaluation
+2026-11-10 02:50:05.548  ERROR  [moqui-request-7] core::context::message  Error: Review the exact current revaluation before posting
+2026-11-10 02:50:05.549  WARN   [moqui-request-7] moqui_entity::transaction::manager  Error: Review the exact current revaluation before posting
+                                                                                    |     at post (component://mr-mantle/service/mantle/ledger/AssetBooks.js:274:24)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/ledger/AssetBooks.js:413:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/ledger/AssetBookServices.xml#actions-92-9.generated.js:3:110)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/ledger/AssetBookServices.xml#actions-92-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:137)
+                                                                                    |     at <eval> (eval_script:8:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/ledger/AssetBooks.js').execute('post',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.ledger.AssetBookServices.post#Revaluation callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 02:50:14.961  ERROR  [moqui-request-0] core::service::call  Service mantle.product.ProductImportServices.configure#CatalogImport failed: Error: Import mapping changed; reload before saving
+                                                                     |     at configure (component://mr-mantle/service/mantle/product/CatalogImport.js:147:24)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-203-9.generated.js:3:114)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-203-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Imports.js:13:26)
+                                                                     |     at mapping (component://mr-boss/service/ironstone/products/Imports.js:129:9)
+                                                                     |     at mapping (component://mr-boss/service/ironstone/products/Imports.js:184:82)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-92-9.generated.js:3:110)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-92-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:140)
+                                                                     |     at <eval> (eval_script:8:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('configure',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ProductImportServices.configure#CatalogImport service=mantle.product.ProductImportServices.configure#CatalogImport
+2026-11-10 02:50:14.961  ERROR  [moqui-request-0] core::context::message  Error: Import mapping changed; reload before saving
+2026-11-10 02:50:14.961  ERROR  [moqui-request-0] core::service::call  Service ironstone.products.ImportServices.map#CatalogImport failed: Error: Error: Import mapping changed; reload before saving
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Imports.js:14:55)
+                                                                     |     at mapping (component://mr-boss/service/ironstone/products/Imports.js:129:9)
+                                                                     |     at mapping (component://mr-boss/service/ironstone/products/Imports.js:184:82)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-92-9.generated.js:3:110)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-92-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:140)
+                                                                     |     at <eval> (eval_script:8:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Imports.js').mapping(context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.ImportServices.map#CatalogImport service=ironstone.products.ImportServices.map#CatalogImport
+2026-11-10 02:50:14.961  ERROR  [moqui-request-0] core::context::message  Error: Error: Import mapping changed; reload before saving
+2026-11-10 02:50:14.962  WARN   [moqui-request-0] moqui_entity::transaction::manager  Error: Import mapping changed; reload before saving
+                                                                                    |     at configure (component://mr-mantle/service/mantle/product/CatalogImport.js:147:24)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-203-9.generated.js:3:114)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-203-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at call (component://mr-boss/service/ironstone/products/Imports.js:13:26)
+                                                                                    |     at mapping (component://mr-boss/service/ironstone/products/Imports.js:129:9)
+                                                                                    |     at mapping (component://mr-boss/service/ironstone/products/Imports.js:184:82)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-92-9.generated.js:3:110)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/ImportServices.xml#actions-92-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:140)
+                                                                                    |     at <eval> (eval_script:8:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('configure',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.ProductImportServices.configure#CatalogImport callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 02:50:14.994  ERROR  [moqui-request-7] core::service::call  Service mantle.product.ProductImportServices.get#CatalogImportReport failed: Error: Open your own catalog import
+                                                                     |     at job (component://mr-mantle/service/mantle/product/CatalogImport.js:71:84)
+                                                                     |     at report (component://mr-mantle/service/mantle/product/CatalogImport.js:539:18)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-611-9.generated.js:3:114)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-611-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:188)
+                                                                     |     at <eval> (eval_script:11:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('report',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ProductImportServices.get#CatalogImportReport service=mantle.product.ProductImportServices.get#CatalogImportReport
+2026-11-10 02:50:14.994  ERROR  [moqui-request-7] core::context::message  Error: Open your own catalog import
+2026-11-10 02:50:14.995  WARN   [moqui-request-7] moqui_entity::transaction::manager  Error: Open your own catalog import
+                                                                                    |     at job (component://mr-mantle/service/mantle/product/CatalogImport.js:71:84)
+                                                                                    |     at report (component://mr-mantle/service/mantle/product/CatalogImport.js:539:18)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-611-9.generated.js:3:114)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-611-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:188)
+                                                                                    |     at <eval> (eval_script:11:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('report',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.ProductImportServices.get#CatalogImportReport callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 02:50:24.395  ERROR  [moqui-request-2] core::context::message  Folder not found
+2026-11-10 02:50:24.396  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 02:50:24.396  WARN   [moqui-request-2] core::script::host::logger  Record files of mantle.product.Product UI_REVIEW_CLONE_1794279017484: the records drive: Folder not found
+2026-11-10 02:51:15.658  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_Recordings_hourly error=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 02:51:15.659  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 02:51:15.659  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_Recordings_hourly run=100062 errors=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 02:51:52.819  ERROR  [moqui-request-1] core::context::message  Folder not found
+2026-11-10 02:51:52.819  WARN   [moqui-request-1] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 02:51:52.819  WARN   [moqui-request-1] core::script::host::logger  Record files of mantle.product.Product UI_REVIEW_CLONE_1794279017484: the records drive: Folder not found
+2026-11-10 02:52:15.833  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_SipRegistrations error=no service named org.moqui.impl.SipDeviceServices.expire#SipRegistrations
+2026-11-10 02:52:15.833  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.SipDeviceServices.expire#SipRegistrations
+2026-11-10 02:52:15.834  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_SipRegistrations run=100064 errors=no service named org.moqui.impl.SipDeviceServices.expire#SipRegistrations
+2026-11-10 02:52:28.706  ERROR  [moqui-request-3] core::context::message  Folder not found
+2026-11-10 02:52:28.707  WARN   [moqui-request-3] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 02:52:28.707  WARN   [moqui-request-3] core::script::host::logger  Record files of mantle.product.Product UI_REVIEW_CLONE_1794279017484: the records drive: Folder not found
+2026-11-10 02:52:30.643  ERROR  [moqui-request-4] core::context::message  Folder not found
+2026-11-10 02:52:30.643  WARN   [moqui-request-4] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 02:52:30.643  WARN   [moqui-request-4] core::script::host::logger  Record files of mantle.product.Product UI_REVIEW_CLONE_1794279017484: the records drive: Folder not found
+2026-11-10 02:53:16.030  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 02:53:16.030  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 02:53:16.031  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100066 errors=no service named org.moqui.impl.CallServices.expire#Calls
+Stopped

@@ -1,0 +1,10 @@
+CallGuestFlow > a guest asks to join by link, is let in, and the two carry each other's media  PASSED (4.34s)
+EncryptedChatFlow > an encrypted message and an encrypted image go both ways; the server and the outbox never hold the plaintext  PASSED (0.93s)
+EncryptedChatFlow > a member who leaves gets no key of the next message: it is in a new session they cannot decrypt  PASSED (0.29s)
+EncryptedChatFlow > a second tab of the same browser reads through the tab that holds the store, and takes the store when that tab closes it  PASSED (2.27s)
+EncryptedChatFlow > only verified devices: with the sender's setting, or the room's, a device nobody verified gets no key of what follows  PASSED (0.70s)
+EncryptedChatFlow > chat.crypto.a verifies chat.crypto.b by emoji: the room's label has its check; b's new device stops the next send until verified (then it goes) or let through for the room, which only verified devices still leaves out  PASSED (4.04s)
+EncryptedChatFlow > a store this browser cannot open is kept and reported, never deleted unasked; Start over makes a new device  PASSED (1.44s)
+EncryptedChatFlow > a new device of the same user reads older messages only after restoring the key backup with the recovery key  PASSED (1.93s)
+
+8 features: 8 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 21.74s

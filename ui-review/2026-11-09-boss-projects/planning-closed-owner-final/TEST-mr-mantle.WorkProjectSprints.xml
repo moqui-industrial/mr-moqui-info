@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-mantle.WorkProjectSprints" tests="6" failures="0" errors="0" skipped="0" time="0.707">
+  <properties><property name="file" value="mr-mantle/test/work/WorkProjectSprints.spec.js"/></properties>
+  <testcase name="a sprint&apos;s defaults: Sprint n, two weeks on weekdays after the last one, in the project&apos;s estimate unit" classname="mr-mantle.WorkProjectSprints" time="0.066"></testcase>
+  <testcase name="the backlog is one order over the project&apos;s tasks at every depth: a move takes the middle of its gap, a closed gap or a missing rank numbers them all again" classname="mr-mantle.WorkProjectSprints" time="0.136"></testcase>
+  <testcase name="start#Sprint begins a planned sprint with its items; another start is refused while it runs" classname="mr-mantle.WorkProjectSprints" time="0.116"></testcase>
+  <testcase name="changes in a sprint in progress are its scope changes, with who made them; items finish day by day" classname="mr-mantle.WorkProjectSprints" time="0.182"></testcase>
+  <testcase name="complete#Sprint keeps the done items and carries the open ones to the next sprint; the velocity counts it" classname="mr-mantle.WorkProjectSprints" time="0.069"></testcase>
+  <testcase name="a project that allows several sprints starts two at once; open items go to a new sprint or the backlog" classname="mr-mantle.WorkProjectSprints" time="0.104"></testcase>
+</testsuite>

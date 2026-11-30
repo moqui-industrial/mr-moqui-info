@@ -1,0 +1,134 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Search":
+    - button "Create":
+    - button "Today, Chat, Notifications":
+      - status: "16"
+    - separator
+    - button "Mail":
+      - status: "8"
+    - button "John Doe":
+      - generic "John Doe":
+        - generic: JD
+        - generic "online"
+    - button "Assist":
+- main:
+  - link "Tasks":
+    - /url: /qapps/Commons/Tasks/List
+    - generic: arrow_back
+    - text: Tasks
+  - heading "UI review linked call" [level=5]
+  - generic: Task 100013 · Phone Call
+  - generic: In Planning
+  - generic: chevron_right
+  - generic: In Progress
+  - generic: chevron_right
+  - generic: Complete
+  - button "Begin":
+    - generic: Begin
+  - button "Complete":
+    - generic: Complete
+  - button "Cancel":
+    - generic: Cancel
+  - generic: Due
+  - generic: Nov 9 2:00 PM
+  - generic: Priority
+  - generic: "5"
+  - generic: Assignees
+  - generic "John Doe":
+    - generic: JD
+    - generic "online"
+  - text: John Doe
+  - button "Reassign":
+    - generic: Reassign
+  - button "Set due":
+    - generic: Set due
+  - button "Add to Today":
+    - generic: today
+    - text: Add to Today
+  - button "Expand":
+    - generic: more_horiz
+    - text: More
+    - generic: arrow_drop_down
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Sub-tasks":
+      - generic: Sub-tasks
+    - tab "Time":
+      - generic: Time
+    - tab "Files":
+      - generic: Files
+    - tab "Chatter":
+      - generic: Chatter
+    - generic: chevron_left
+    - generic: chevron_right
+  - separator
+  - generic: Details
+  - button "Edit":
+    - generic: Edit
+  - button "Collapse Details" [expanded]:
+  - separator
+  - paragraph: No description
+  - generic: Status
+  - textbox "Status": In Planning
+  - generic: Purpose
+  - textbox "Purpose": Phone Call
+  - generic: Linked records
+  - button "Collapse Linked records" [expanded]:
+  - separator
+  - generic: support
+  - link "UI review contact-linked request":
+    - /url: /qapps/Commons/Requests/RequestDetail?requestId=100011
+  - generic: Request · 100011
+  - generic: Type Support
+  - generic: Priority 5
+  - generic: Submitted
+  - generic: People
+  - button "Collapse People" [expanded]:
+  - separator
+  - generic: John Doe (you)
+  - generic: Owner
+  - generic: John Doe (you)
+  - generic: Assignee
+  - generic: Assigned
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- progressbar
+- dialog:
+  - generic: Task
+  - button "Close dialog":
+  - separator
+  - generic: link
+  - generic: Linked to UI review linked call
+  - generic: ·
+  - link "remove":
+    - /url: /qapps/Commons/QuickCreate?kind=task
+  - generic: Task
+  - textbox "Task"
+  - button "Choose date for Due":
+  - generic: Due
+  - textbox "Due": 2026-11-08
+  - generic: Assignee
+  - generic: EX_JOHN_DOE
+  - combobox "Assignee"
+  - generic: arrow_drop_down
+  - generic: Priority
+  - radiogroup:
+    - radio "High":
+      - generic: High
+    - radio "Normal" [checked]:
+      - generic: Normal
+    - radio "Low":
+      - generic: Low
+  - generic: Notes
+  - textbox "Notes"
+  - button "Create" [disabled]:
+    - generic: Create
+  - link "More options":
+    - /url: /qapps/Commons/Tasks/List?_openDialog=NewTaskContainer

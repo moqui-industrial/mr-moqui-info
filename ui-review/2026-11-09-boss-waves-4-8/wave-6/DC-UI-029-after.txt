@@ -1,0 +1,251 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Comms":
+      - text: Comms
+      - generic: arrow_drop_down
+    - button "Settings":
+      - text: Settings
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: All settings
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "4"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- complementary:
+  - list:
+    - link "Commons":
+      - /url: /qapps/Commons/Home
+      - generic: hub
+      - generic: Commons
+    - link "Comms":
+      - /url: /qapps/Comms
+      - generic: forum
+      - generic: Comms
+    - link "Home":
+      - /url: /qapps/Comms/Home
+      - generic: dashboard
+      - generic: Home
+    - link "Inbox":
+      - /url: /qapps/Comms/Inbox/Mail
+      - generic: mail
+      - generic: Inbox
+    - link "Chat":
+      - /url: /qapps/Comms/Chat
+      - generic: chat
+      - generic: Chat
+    - link "Calls":
+      - /url: /qapps/Comms/Calls/History
+      - generic: call
+      - generic: Calls
+    - link "Consent":
+      - /url: /qapps/Comms/Consent/List
+      - generic: verified_user
+      - generic: Consent
+    - link "Moderation":
+      - /url: /qapps/Comms/Moderation/Queue
+      - generic: gavel
+      - generic: Moderation
+    - link "Settings":
+      - /url: /qapps/Comms/Settings
+      - generic: settings
+      - generic: Settings
+    - link "All settings":
+      - /url: /qapps/Comms/Settings/Index
+      - generic: settings
+      - generic: All settings
+    - link "Mail accounts":
+      - /url: /qapps/Comms/Settings/MailAccounts/List
+      - generic: alternate_email
+      - generic: Mail accounts
+    - link "Identities and signatures":
+      - /url: /qapps/Comms/Settings/Identities
+      - generic: person
+      - generic: Identities and signatures
+    - link "Rules":
+      - /url: /qapps/Comms/Settings/Rules
+      - generic: rule
+      - generic: Rules
+    - link "Out of office":
+      - /url: /qapps/Comms/Settings/OutOfOffice
+      - generic: do_not_disturb_on
+      - generic: Out of office
+    - link "Text blocks":
+      - /url: /qapps/Comms/Settings/TextBlocks
+      - generic: text_snippet
+      - generic: Text blocks
+    - link "Chat":
+      - /url: /qapps/Comms/Settings/Chat
+      - generic: chat
+      - generic: Chat
+    - link "Calls":
+      - /url: /qapps/Comms/Settings/Calls
+      - generic: call
+      - generic: Calls
+    - link "Phone":
+      - /url: /qapps/Comms/Settings/Phone
+      - generic: voicemail
+      - generic: Phone
+    - link "Desk and soft phones":
+      - /url: /qapps/Comms/Settings/PhoneDevices
+      - generic: deskphone
+      - generic: Desk and soft phones
+    - link "Call handling":
+      - /url: /qapps/Comms/Settings/CallHandling
+      - generic: phone_forwarded
+      - generic: Call handling
+    - link "My devices":
+      - /url: /qapps/Comms/Settings/Devices
+      - generic: devices
+      - generic: My devices
+    - link "Chat apps":
+      - /url: /qapps/Comms/Settings/ChatApps
+      - generic: forum
+      - generic: Chat apps
+    - link "Projects":
+      - /url: /qapps/Projects/Home
+      - generic: assignment
+      - generic: Projects
+  - button "Collapse the menu":
+- main:
+  - heading "Settings" [level=5]
+  - generic: Mail accounts
+  - button "Collapse Mail accounts" [expanded]:
+  - separator
+  - paragraph: "Your email accounts: add Gmail, Outlook.com, your own domain or a shared team address; sign-in, servers, sync and members."
+  - paragraph: 2 accounts · 1 needs your attention
+  - link "Mail accounts":
+    - /url: /qapps/Comms/Settings/MailAccounts/List
+    - button "Mail accounts":
+      - generic: mail
+      - generic: Mail accounts
+  - link "Add an account":
+    - /url: /qapps/Comms/Settings/MailAccounts/Add/Address?fresh=Y
+    - button "Add an account":
+      - generic: add
+      - generic: Add an account
+  - generic: Identities and signatures
+  - button "Collapse Identities and signatures" [expanded]:
+  - separator
+  - paragraph: The name and address people see on your mail, where their replies go, and your signatures.
+  - link "Identities":
+    - /url: /qapps/Comms/Settings/Identities
+    - button "Identities":
+      - generic: badge
+      - generic: Identities
+  - generic: Rules
+  - button "Collapse Rules" [expanded]:
+  - separator
+  - paragraph: "Sort mail as it arrives: into folders, with labels, flagged, forwarded or out of the Inbox; and the senders you blocked."
+  - link "Rules":
+    - /url: /qapps/Comms/Settings/Rules
+    - button "Rules":
+      - generic: filter_alt
+      - generic: Rules
+  - generic: Out of office
+  - button "Collapse Out of office" [expanded]:
+  - separator
+  - paragraph: An automatic reply while you are away, with a different one for people inside the organization.
+  - paragraph: "Off"
+  - link "Out of office":
+    - /url: /qapps/Comms/Settings/OutOfOffice
+    - button "Out of office":
+      - generic: beach_access
+      - generic: Out of office
+  - generic: Text blocks
+  - button "Collapse Text blocks" [expanded]:
+  - separator
+  - paragraph: Text you write often, one click or a / and a shortcut away in a message; yours or shared with a group.
+  - link "Text blocks":
+    - /url: /qapps/Comms/Settings/TextBlocks
+    - button "Text blocks":
+      - generic: short_text
+      - generic: Text blocks
+  - generic: Chat
+  - button "Collapse Chat" [expanded]:
+  - separator
+  - paragraph: Notifications, sounds, Enter to send, message previews and when you show as away.
+  - link "Chat settings":
+    - /url: /qapps/Comms/Settings/Chat
+    - button "Chat settings":
+      - generic: chat
+      - generic: Chat settings
+  - generic: Phone
+  - button "Collapse Phone" [expanded]:
+  - separator
+  - paragraph: "Your numbers and your voicemail: greeting, PIN, email notices and how many rings before it answers."
+  - link "Phone settings":
+    - /url: /qapps/Comms/Settings/Phone
+    - button "Phone settings":
+      - generic: voicemail
+      - generic: Phone settings
+  - generic: Desk and soft phones
+  - button "Collapse Desk and soft phones" [expanded]:
+  - separator
+  - paragraph: A desk phone or a phone app that rings with your calls, with voicemail after it as set in Phone, and calls out as you; its password is shown once.
+  - link "Desk and soft phones":
+    - /url: /qapps/Comms/Settings/PhoneDevices
+    - button "Desk and soft phones":
+      - generic: deskphone
+      - generic: Desk and soft phones
+  - generic: Chat apps
+  - button "Collapse Chat apps" [expanded]:
+  - separator
+  - paragraph: "Chat from an XMPP app on your phone or computer: your address, the server, and an app password for each app."
+  - link "Chat apps":
+    - /url: /qapps/Comms/Settings/ChatApps
+    - button "Chat apps":
+      - generic: forum
+      - generic: Chat apps
+  - generic: My devices
+  - button "Collapse My devices" [expanded]:
+  - separator
+  - paragraph: The browsers that hold your encryption keys, for encrypted calls; remove one you no longer use.
+  - link "My devices":
+    - /url: /qapps/Comms/Settings/Devices
+    - button "My devices":
+      - generic: devices
+      - generic: My devices
+  - generic: Calls
+  - button "Collapse Calls" [expanded]:
+  - separator
+  - paragraph: Choose this browser's microphone, camera and speaker, test the microphone and camera, and set the ringtone and how calls start.
+  - link "Calls":
+    - /url: /qapps/Comms/Settings/Calls
+    - button "Calls":
+      - generic: call
+      - generic: Calls
+  - generic: Reading and keys
+  - button "Collapse Reading and keys" [expanded]:
+  - separator
+  - paragraph: Where the reading pane goes, marking mail read, undo send, pictures in mail, and the keyboard shortcuts are in Commons Preferences.
+  - link "Preferences":
+    - /url: /qapps/Commons/Settings/Preferences
+    - button "Preferences":
+      - generic: Preferences
+  - link "Notifications":
+    - /url: /qapps/Commons/Settings/Notifications
+    - button "Notifications":
+      - generic: Notifications
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

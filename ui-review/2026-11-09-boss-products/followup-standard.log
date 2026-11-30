@@ -1,0 +1,181 @@
+ProductsFollowupStandard > Standard performs one owned sales correction and calculates the reviewed tier explanation  FAILED (18.93s)  boss-products-ui-review-evidence/test/client/ProductsFollowupStandard.spec.js:10
+ProductsFollowupStandard > Standard creates and corrects a supplier offer in the retained buyer context  FAILED (17.71s)  boss-products-ui-review-evidence/test/client/ProductsFollowupStandard.spec.js:32
+
+Failures:
+
+FAILED ProductsFollowupStandard > Standard performs one owned sales correction and calculates the reviewed tier explanation
+    [error in expect at boss-products-ui-review-evidence/test/client/ProductsFollowupStandard.spec.js:10]
+    Error: click page.getByRole("button", { name: "Correct", exact: true }): no element matches within 15s at http://127.0.0.1:57820/apps/Products/Prices/List?productId=UI_FU_STD_mwa8fla0
+    page text: Application 
+    Products 
+    Pricing & costs 
+    Prices
+    Prices
+    Price lists
+    Explain price
+    Price history
+    Standard costs
+    Cost roll-up
+    Cost history
+    Explain price
+    Price scope
+    Product
+    Review Standard item mwa8fla0 (UI_FU_STD_mwa8fla0)
+    Review Standard item mwa8fla0 (UI_FU_STD_mwa8fla0)
+    Direction
+    Sales
+    Supplier offers
+    Organization
+    Ziziwork Services (ORG_ZIZI_SERVICES)
+    Review policy mwa5gaam (UI_POLICY_mwa5gaam)
+    Review policy mwa5h9vm (UI_POLICY_mwa5h9vm)
+    Type
+    Competitive Price
+    Current Price
+    List Price
+    Maximum Price
+    Minimum Price
+    Promotional Price
+    Special Promo Price
+    Wholesale Price
+    Purpose
+    Component Price
+    Purchase/Initial
+    Recurring Charge
+    Usage Charge
+    Currency
+    BTC · Bitcoin
+    CRC · Costa Rica Colon
+    COP · Colombian Peso
+    CNY · Chinese Yuan Renminbi
+    CLP · Chilean Peso
+    CHF · Swiss Franc
+    CDP · Santo Domiongo
+    CAD · Canadian Dollar
+    BZD · Belize Dollar
+    BYR · Belorussian Ruble
+    BWP · Botswana Pula
+    BSD · Bahaman Dollar
+    BRR · Brazil
+    BRL · Brazilian Real
+    BOB · Bolivian Boliviano
+    BND · Brunei Dollar
+    BMD · Bermudan Dollar
+    BIF · Burundi Franc
+    BHD · Bahrain Dinar
+    BGN · Bulgarian Lev
+    BDT · Bangladesh Taka
+    BBD · Barbados Dollar
+    BAD · Bosnia-Herzogovinian Dinar
+    AZM · Azerbaijan Manat
+    AWG · Aruban Guilder
+    AUD · Australian Dollar
+    ARS · Argentina Peso
+    ARA · Argentinian Austral
+    AOK · Angolan Kwanza
+    ANG · West Indian Guilder
+    AMD · Armenian Dram
+    ALL · Albanian Lek
+    AFA · Afghani
+    AED · United Arab Emirates Dirham
+    ADP · Andoran peseta
+    CUP · Cuban Peso
+    CVE · Cape Verde Escudo
+    CYP · Cyprus Pound
+    CZK · Czech Krona
+    DJF · Djibo
+      at call (native)
+      at host (moqui-test-client.js:7:65)
+      at _host (moqui-test-client.js:246:29)
+      at click (moqui-test-client.js:267:33)
+      at <anonymous> (boss-products-ui-review-evidence/test/client/ProductsFollowupStandard.spec.js:10:106)
+      at <anonymous> (moqui-test-prelude.js:364:25)
+      at expect$pa (boss-products-ui-review-evidence/test/client/ProductsFollowupStandard.spec.js:10:6)
+      at run (moqui-test-prelude.js:197:41)
+      at <anonymous> (moqui-test-prelude.js:207:12)
+      at <eval> (moqui-test-prelude.js:1:20)
+      attachment: ui-review/2026-11-09-boss-products/followup/standard/failed-Standard-performs-one-owned-sales-correction-and-calculates-the-reviewed-tier-ex-1.png
+      attachment: ui-review/2026-11-09-boss-products/followup/standard/failed-Standard-performs-one-owned-sales-correction-and-calculates-the-reviewed-tier-ex-1.txt
+
+FAILED ProductsFollowupStandard > Standard creates and corrects a supplier offer in the retained buyer context
+    [error in expect at boss-products-ui-review-evidence/test/client/ProductsFollowupStandard.spec.js:32]
+    Error: click page.getByRole("button", { name: "Correct", exact: true }): no element matches within 15s at http://127.0.0.1:57820/apps/Products/SupplierPrices/List?organizationPartyId=ORG_ZIZI_SERVICES&productId=UI_FU_STDOFFER_mwa8fzvu&vendorPartyId=BOSS_PRD_SUPPLIER
+    page text: Application 
+    Products 
+    Supplier prices
+    Supplier offers
+    
+    Supplier is the vendor; the internal buying organization is the customer. A case or pallet offer prices the pack product.
+    
+    Buying organization
+    Ziziwork Services (ORG_ZIZI_SERVICES)
+    Supplier
+    Ziddleman & Sons Suppliers Inc. (ZiddlemanInc)
+    Services Supply (BOSS_PRD_SUPPLIER)
+    Common Fasteners Co (BOSS_PUR_SUP_C)
+    Services Office Supply (BOSS_PUR_SUP_SVC_ORG)
+    Accounting Demo Supplier (BOSS_ACCT_SUPPLIER)
+    Accounting Demo Freight (BOSS_ACCT_CARRIER)
+    Demo (BOSS_ACCT_1099_VENDOR)
+    Demo (BOSS_ACCT_1099_NOTIN)
+    Product or base product
+    Review Standard offer mwa8fzvu (UI_FU_STDOFFER_mwa8fzvu)
+    Review Standard offer mwa8fzvu (UI_FU_STDOFFER_mwa8fzvu)
+    Supplier item code
+    Currency
+    BTC · Bitcoin
+    CRC · Costa Rica Colon
+    COP · Colombian Peso
+    CNY · Chinese Yuan Renminbi
+    CLP · Chilean Peso
+    CHF · Swiss Franc
+    CDP · Santo Domiongo
+    CAD · Canadian Dollar
+    BZD · Belize Dollar
+    BYR · Belorussian Ruble
+    BWP · Botswana Pula
+    BSD · Bahaman Dollar
+    BRR · Brazil
+    BRL · Brazilian Real
+    BOB · Bolivian Boliviano
+    BND · Brunei Dollar
+    BMD · Bermudan Dollar
+    BIF · Burundi Franc
+    BHD · Bahrain Dinar
+    BGN · Bulgarian Lev
+    BDT · Bangladesh Taka
+    BBD · Barbados Dollar
+    BAD · Bosnia-Herzogovinian Dinar
+    AZM · Azerbaijan Manat
+    AWG · Aruban Guilder
+    AUD · Australian Dollar
+    ARS · Argentina Peso
+    ARA · Argentinian Austral
+    AOK · Angolan Kwanza
+    ANG · West Indian Guilder
+    AMD · Armenian Dram
+    ALL · Albanian Lek
+    AFA · Afghani
+    AED · United Arab Emirates Dirham
+    ADP · Andoran peseta
+    CUP · Cuban Peso
+      at call (native)
+      at host (moqui-test-client.js:7:65)
+      at _host (moqui-test-client.js:246:29)
+      at click (moqui-test-client.js:267:33)
+      at <anonymous> (boss-products-ui-review-evidence/test/client/ProductsFollowupStandard.spec.js:32:107)
+      at <anonymous> (moqui-test-prelude.js:364:25)
+      at expect$pa (boss-products-ui-review-evidence/test/client/ProductsFollowupStandard.spec.js:32:6)
+      at run (moqui-test-prelude.js:197:41)
+      at <anonymous> (moqui-test-prelude.js:207:12)
+      at <eval> (moqui-test-prelude.js:1:20)
+      attachment: ui-review/2026-11-09-boss-products/followup/standard/failed-Standard-creates-and-corrects-a-supplier-offer-in-the-retained-buyer-context-1.png
+      attachment: ui-review/2026-11-09-boss-products/followup/standard/failed-Standard-creates-and-corrects-a-supplier-offer-in-the-retained-buyer-context-1.txt
+
+2 features: 0 passed, 2 failed, 0 ignored, 0 skipped; 1 specs in 36.84s
+FAILED: regression specs over 15 seconds (move each to acceptance/ or delete it):
+  boss-products-ui-review-evidence/test/client/ProductsFollowupStandard.spec.js (36.81s)
+Feature time by component (serial):
+  boss-products-ui-review-evidence: 36.6s (no test/budget)
+Output: ui-review/2026-11-09-boss-products/followup/standard
+3 test failure(s)

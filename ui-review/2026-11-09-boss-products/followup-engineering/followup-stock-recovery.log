@@ -1,0 +1,5 @@
+2026-11-10 05:04:18.058  INFO   [main] host::test_client  {"productId":"UI_STOCK_REC_1794287052419_s1zoo","facilityId":"UI_STOCK_FAC_1794287052419_s1zoo","cancelledNoWrite":true,"invalidMinimumRetained":true,"lostFacilityRefused":true,"savedRule":{"productId":"UI_STOCK_REC_1794287052419_s1zoo","facilityId":"UI_STOCK_FAC_1794287052419_s1zoo","minimumStock":2,"maximumStock":5,"reorderQuantity":3,"_stamp":"2026-11-10T05:04:16.643Z"}}
+EngineeringFollowup > stock policy cancel invalid minimum and lost facility scope preserve the saved rule  PASSED (6.15s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 6.35s
+Output: /tmp/products-review-native/out/followup-stock-recovery

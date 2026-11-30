@@ -1,0 +1,36 @@
+{
+  "createdCount" : 1,
+  "existingCount" : 0,
+  "failedCount" : 1,
+  "operationKey" : "variants-mwa80zqm-0ksnhbbp",
+  "pageIndex" : 0,
+  "pendingCount" : 2,
+  "productId" : "FOLLOWUP_CAT_VAR_20261110",
+  "results" : [ {
+    "itemSeqId" : 0,
+    "featureKey" : "[\"BOSS_VAR_BLUE\",\"BOSS_VAR_LARGE\"]",
+    "result" : "failed",
+    "productId" : null,
+    "error" : "Error: Proposed SKU is already used by another product"
+  }, {
+    "itemSeqId" : 1,
+    "featureKey" : "[\"BOSS_VAR_BLUE\",\"BOSS_VAR_SMALL\"]",
+    "result" : "created",
+    "productId" : "FOLLOWUP_CAT_VAR_20261110_BL_S",
+    "error" : null
+  }, {
+    "itemSeqId" : 2,
+    "featureKey" : "[\"BOSS_VAR_LARGE\",\"BOSS_VAR_RED\"]",
+    "result" : "pending",
+    "productId" : null,
+    "error" : null
+  }, {
+    "itemSeqId" : 3,
+    "featureKey" : "[\"BOSS_VAR_RED\",\"BOSS_VAR_SMALL\"]",
+    "result" : "pending",
+    "productId" : null,
+    "error" : null
+  } ],
+  "totalCount" : 4,
+  "errors" : ""
+}

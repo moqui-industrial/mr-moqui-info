@@ -1,0 +1,25 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 06:37:03.109  WARN   [main] host::test_cmd::fixture  Restoring the test database from <tmp>/products-ui-review-5shvyfpx/save/test-d9dfb398877ea778/moqui.dump
+2026-11-10 06:37:10.395  WARN   [main] host::test_cmd::fixture  Restored in 7.3s
+Running 1 specs on 1 workers
+ProductsCatalog > an editor creates a draft, fills activation requirements, and transitions with an audited lifecycle  PASSED (0.88s)
+ProductsCatalog > identifier uniqueness and customer item codes use guarded stores and authorized search  PASSED (0.08s)
+ProductsCatalog > kit writes reject cycles and invalid quantities and retain all three components  PASSED (0.25s)
+ProductsCatalog > bulk category applies a fixed ID selection independently and reports a foreign owner by ID  PASSED (0.04s)
+ProductsCatalog > a bulk change from the list reports its outcome as messages that survive the redirect  PASSED (0.60s)
+ProductsCatalog > product choices search the whole authorized catalog and keep the selected product's label  PASSED (0.06s)
+ProductsCatalog > clone copies modern dimensions without external identifiers or status and deletion preserves used masters  PASSED (0.12s)
+ProductsCatalog > catalog settings use dated optimistic tokens and require the administrator grant  PASSED (0.16s)
+ProductsCatalog > successful dated policy saves return to current settings so the next save has a fresh token  PASSED (0.13s)
+ProductsCatalog > clone preserves scoped IDs and independently copied document bytes, meters and maintenance references  PASSED (0.12s)
+ProductsCatalog > active distinguishing identity, forged child IDs and supplier-only item codes stay protected  PASSED (0.18s)
+ProductsCatalog > typed content copies an authorized drive file and refuses server paths and inaccessible drives  PASSED (0.07s)
+ProductsCatalog > catalog policy scheduling preserves as-of reads and audits while rejecting stale or duplicate starts  PASSED (0.05s)
+ProductsCatalog > catalog exports include the filtered find across pages and refuse more than 200 matches  PASSED (0.54s)
+Worker logs: /tmp/products-ui-review-5shvyfpx/tmp/test-workers-17063
+
+14 features: 14 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 20.27s
+
+Feature time by component (serial):
+  mr-boss: 3.3s of 264s

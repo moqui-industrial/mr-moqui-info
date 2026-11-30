@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-mantle.WorkProjectItems" tests="11" failures="0" errors="0" skipped="0" time="1.923">
+  <properties><property name="file" value="mr-mantle/test/work/WorkProjectItems.spec.js"/></properties>
+  <testcase name="a closed project refuses manual task and planning changes while complete projects and late actuals remain usable" classname="mr-mantle.WorkProjectItems" time="0.192"></testcase>
+  <testcase name="a project&apos;s work item tree: one level in rank order with each row&apos;s roll-up" classname="mr-mantle.WorkProjectItems" time="0.151"></testcase>
+  <testcase name="a Work group project&apos;s tree is not seen by a user who is not on it" classname="mr-mantle.WorkProjectItems" time="0.174"></testcase>
+  <testcase name="move#Task re-parents a task in its project and ranks it; a move under itself or its subtree is refused" classname="mr-mantle.WorkProjectItems" time="0.197"></testcase>
+  <testcase name="set#TaskRank numbers the siblings again when a gap closes or a rank is missing" classname="mr-mantle.WorkProjectItems" time="0.106"></testcase>
+  <testcase name="the status follows the project&apos;s development flow: review and testing, a refused skip, the resolution" classname="mr-mantle.WorkProjectItems" time="0.300"></testcase>
+  <testcase name="plan items and labels: a release of the project, not of another; a label applied and taken off" classname="mr-mantle.WorkProjectItems" time="0.059"></testcase>
+  <testcase name="a task moved to another project takes its subtree, leaves its parent and the old project&apos;s plan items" classname="mr-mantle.WorkProjectItems" time="0.073"></testcase>
+  <testcase name="a recurring task: the next is made when one completes, on the rule&apos;s next date, and when one is skipped; none after the rule stops" classname="mr-mantle.WorkProjectItems" time="0.487"></testcase>
+  <testcase name="a task repeating from its completion: the next is due a week after the day it was completed, not after its due date" classname="mr-mantle.WorkProjectItems" time="0.087"></testcase>
+  <testcase name="a party assigned to a task of a project is told on WorkItemAssigned, not when assigning themselves" classname="mr-mantle.WorkProjectItems" time="0.060"></testcase>
+</testsuite>

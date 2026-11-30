@@ -1,0 +1,18 @@
+
+  - generic: "cardUrl: the URL must be https; http is only for a private network the row allows"
+  - button "X":
+    - generic: X
+- dialog:
+  - generic: New Remote Agent
+  - button "Close dialog":
+  - separator
+  - generic: Remote ID
+  - textbox "Remote ID": review-local
+  - generic: Name
+  - textbox "Name": Review local
+  - generic: Card URL
+  - textbox "Card URL": http://127.0.0.1:18768/card
+  - generic: Allowed Agents
+  - textbox "Allowed Agents"
+  - button "Create":
+    - generic: Create

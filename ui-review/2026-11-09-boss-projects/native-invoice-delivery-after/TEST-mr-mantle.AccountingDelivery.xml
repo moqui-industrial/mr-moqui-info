@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-mantle.AccountingDelivery" tests="12" failures="0" errors="0" skipped="0" time="4.617">
+  <properties><property name="file" value="mr-mantle/test/account/AccountingDelivery.spec.js"/></properties>
+  <testcase name="the print is Mantle&apos;s template over get#InvoicePrintInfo, with the lines and total" classname="mr-mantle.AccountingDelivery" time="0.319"></testcase>
+  <testcase name="send#Invoice finalizes, freezes its PDF and sends each valid address past a bad one" classname="mr-mantle.AccountingDelivery" time="0.399"></testcase>
+  <testcase name="the same key and request answer the first result without sending, another request with it is refused" classname="mr-mantle.AccountingDelivery" time="0.093"></testcase>
+  <testcase name="a stale or unreviewed version is refused before anything is issued or sent" classname="mr-mantle.AccountingDelivery" time="0.103"></testcase>
+  <testcase name="an address the mail server does not take stays queued and a retry keeps the one message" classname="mr-mantle.AccountingDelivery" time="0.168"></testcase>
+  <testcase name="supporting file choices carry versions for a sender only" classname="mr-mantle.AccountingDelivery" time="0.114"></testcase>
+  <testcase name="the files sent are the bytes reviewed, frozen as immutable copies the source changes do not reach" classname="mr-mantle.AccountingDelivery" time="0.194"></testcase>
+  <testcase name="a foreign, stale, missing or remote file and the count and size limits refuse before issue" classname="mr-mantle.AccountingDelivery" time="0.841"></testcase>
+  <testcase name="an issued file cannot be removed, changed, replaced or aliased, while a supporting file stays editable" classname="mr-mantle.AccountingDelivery" time="0.045"></testcase>
+  <testcase name="a batch does each invoice on its own, names the stale one and keeps its result" classname="mr-mantle.AccountingDelivery" time="0.209"></testcase>
+  <testcase name="a store&apos;s finalized notice is sent, and not for an invoice send#Invoice issued" classname="mr-mantle.AccountingDelivery" time="0.472"></testcase>
+  <testcase name="statements are by customer and currency, for a receivables editor" classname="mr-mantle.AccountingDelivery" time="0.512"></testcase>
+</testsuite>

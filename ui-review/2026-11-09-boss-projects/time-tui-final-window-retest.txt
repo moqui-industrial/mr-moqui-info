@@ -1,0 +1,126 @@
+## Step 216: AUDIT PR032 final live last-four-weeks excludes future imported and demo entries
+
+```text
+go /apps/Projects/Resources/PersonDetail/Time?partyId=ORG_ZIZI_JD
+key F5
+elements
+path /apps/Projects/Resources/PersonDetail/Time?partyId=ORG_ZIZI_JD
+title Projects ▸ Resources ▸ PersonDetail ▸ Time
+focus link widgets/container-row/row-col[0]/container-box/box-toolbar/link "In Time entries"
+overlay none
+ Projects ▸ Resources ▸ PersonDetail ▸ Time                                                                                           Updates 3  projects.review.manager  Mon 15:51
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Joe Developer
+     Home                │ Ziziwork Services
+     Projects            │ [ Team planner ]  [ New allocation… ]
+     Work items          │ 1:Overview  2:Allocations  3:Work items  4:Time  5:Capacity
+     Requests            │ ┌─ The last four weeks · 23.27 h ──────────────────────────────────────────────────────────────────┐ ┌─ Timesheets ───────────────────────────────────┐
+     Code                │ │ [[In Time entries]]                                                                                  │ │ All                                            │
+     Time                │ │   Day         Work item                                Hours                                    ▸│ │   Week Text             Status Label Hours Text│
+     Resources           │ │ ─────────────────────────────────────────────────────────────                                    │ │ ───────────────────────────────────────────────│
+     Billing             │ │   Mon, Nov 9  PRTIME01-1 PRTIME task for terminal time 0.02                                      │ │   Nov 9 – Nov 15, 2026  In progress  3.27      │
+     Reports             │ │               PRTIME terminal review                                                             │ │   Oct 19 – Oct 25, 2026 In progress  23.25     │
+     Settings            │ │   Thu, Oct 22 ACME-1 Customer sign-in                  4                                         │ │   Oct 12 – Oct 18, 2026 Approved     2.5       │
+ ▾ Home                  │ │               Acme customer portal                                                               │ │   Oct 5 – Oct 11, 2026  Approved     1.5       │
+                         │ │   Wed, Oct 21 ACME-3 Single sign-on with their direct… 4                                         │ │   Sep 28 – Oct 4, 2026  Approved     1.25      │
+                         │ │               Acme customer portal                                                               │ │   Sep 21 – Sep 27, 2026 Approved     0.5       │
+                         │ │   Wed, Oct 21 ACME-1 Customer sign-in                  4                                         │ │   Rows 1–6 of 6 · Page 1/1                     │
+                         │ │               Acme customer portal                                                               │ └────────────────────────────────────────────────┘
+                         │ │   Tue, Oct 20 ACME-3 Single sign-on with their direct… 3                                         │
+                         │ │               Acme customer portal                                                               │
+                         │ │   Tue, Oct 20 ACME-1 Customer sign-in                  4                                         │
+                         │ │               Acme customer portal                                                               │
+                         │ │   Mon, Oct 19 ACME-1 Customer sign-in                  4                                         │
+                         │ │               Acme customer portal                                                               │
+                         │ │   Mon, Oct 19 PRTIME01-1 PRTIME task for terminal time 0.25                                      │
+                         │ │               PRTIME terminal review                                                             │
+                         │ │   Rows 1–8 of 8 · Page 1/1                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Projects/Resources/PersonDetail/Time?partyId=ORG_ZIZI_JD
+title Projects ▸ Resources ▸ PersonDetail ▸ Time
+focus link widgets/container-row/row-col[0]/container-box/box-toolbar/link "In Time entries"
+overlay none
+ Projects ▸ Resources ▸ PersonDetail ▸ Time                                                                                           Updates 3  projects.review.manager  Mon 15:51
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Joe Developer
+     Home                │ Ziziwork Services
+     Projects            │ [ Team planner ]  [ New allocation… ]
+     Work items          │ 1:Overview  2:Allocations  3:Work items  4:Time  5:Capacity
+     Requests            │ ┌─ The last four weeks · 23.27 h ──────────────────────────────────────────────────────────────────┐ ┌─ Timesheets ───────────────────────────────────┐
+     Code                │ │ [[In Time entries]]                                                                                  │ │ All                                            │
+     Time                │ │   Day         Work item                                Hours                                    ▸│ │   Week Text             Status Label Hours Text│
+     Resources           │ │ ─────────────────────────────────────────────────────────────                                    │ │ ───────────────────────────────────────────────│
+     Billing             │ │   Mon, Nov 9  PRTIME01-1 PRTIME task for terminal time 0.02                                      │ │   Nov 9 – Nov 15, 2026  In progress  3.27      │
+     Reports             │ │               PRTIME terminal review                                                             │ │   Oct 19 – Oct 25, 2026 In progress  23.25     │
+     Settings            │ │   Thu, Oct 22 ACME-1 Customer sign-in                  4                                         │ │   Oct 12 – Oct 18, 2026 Approved     2.5       │
+ ▾ Home                  │ │               Acme customer portal                                                               │ │   Oct 5 – Oct 11, 2026  Approved     1.5       │
+                         │ │   Wed, Oct 21 ACME-3 Single sign-on with their direct… 4                                         │ │   Sep 28 – Oct 4, 2026  Approved     1.25      │
+                         │ │               Acme customer portal                                                               │ │   Sep 21 – Sep 27, 2026 Approved     0.5       │
+                         │ │   Wed, Oct 21 ACME-1 Customer sign-in                  4                                         │ │   Rows 1–6 of 6 · Page 1/1                     │
+                         │ │               Acme customer portal                                                               │ └────────────────────────────────────────────────┘
+                         │ │   Tue, Oct 20 ACME-3 Single sign-on with their direct… 3                                         │
+                         │ │               Acme customer portal                                                               │
+                         │ │   Tue, Oct 20 ACME-1 Customer sign-in                  4                                         │
+                         │ │               Acme customer portal                                                               │
+                         │ │   Mon, Oct 19 ACME-1 Customer sign-in                  4                                         │
+                         │ │               Acme customer portal                                                               │
+                         │ │   Mon, Oct 19 PRTIME01-1 PRTIME task for terminal time 0.25                                      │
+                         │ │               PRTIME terminal review                                                             │
+                         │ │   Rows 1–8 of 8 · Page 1/1                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+ #1 link      widgets/container/container/container[1]/link Team planner
+ #2 dialog    PersonNewAllocation          New allocation for Joe Developer
+>#3 link      widgets/container-row/row-col[0]/container-box/box-toolbar/link In Time entries
+ #4 list      PersonTime                   PersonTime (8 rows)
+ #5 link      widgets/container-row/row-col[1]/container-box/box-toolbar/link All
+ #6 list      PersonTimesheets             PersonTimesheets (6 rows)
+--- ok
+
+```
+

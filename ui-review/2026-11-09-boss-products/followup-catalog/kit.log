@@ -1,0 +1,7 @@
+2026-11-10 04:46:00.777  WARN   [main] host::test_client  Kit identity FOLLOWUP_CAT_KIT_mwa7j4no [{"fromDate":"1794285957628","fromDateText":"2026-11-10 04:45","instruction":null,"lastUpdatedStamp":"1794285959079","lastUpdatedStampText":"2026-11-10 04:45","productAssocTypeEnumId":"PatMfgBom","productId":"FOLLOWUP_CAT_KIT_mwa7j4no","quantity":"3","quantityUomId":null,"reason":null,"routingWorkEffortId":null,"scrapFactor":null,"sequenceNum":null,"thruDate":null,"toProductId":"BOSS_PRD_OWN"},{"fromDate":"1794285957682","fromDateText":"2026-11-10 04:45","instruction":null,"lastUpdatedStamp":"1794285960062","lastUpdatedStampText":"2026-11-10 04:46","productAssocTypeEnumId":"PatMfgBom","productId":"FOLLOWUP_CAT_KIT_mwa7j4no","quantity":"5","quantityUomId":null,"reason":null,"routingWorkEffortId":null,"scrapFactor":null,"sequenceNum":null,"thruDate":null,"toProductId":"BOSS_PRD_DRAFT"}]
+KitIdentity > two kit component dialogs save their own quantities and preserve the other component  PASSED (4.47s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 4.62s
+Feature time by component (serial):
+  products-followup-catalog: 4.5s (no test/budget)
+Output: /tmp/products-followup-catalog/kit

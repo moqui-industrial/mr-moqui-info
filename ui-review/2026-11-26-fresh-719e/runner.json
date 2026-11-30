@@ -1,0 +1,30 @@
+{
+  "roots": [
+    "mr-moqui-base",
+    "conf",
+    "fresh-719e-edit-QZsuup"
+  ],
+  "available": {
+    "available": true,
+    "engine": "docker",
+    "note": "In the job's image runs its steps in a container of that image on this machine, on a copy of the working tree that is deleted when the run ends (nothing comes back to the tree; the log is its output): with none of the job's secrets, caches, services or artifacts.",
+    "refusal": null,
+    "socket": "<home>/.docker/run/docker.sock"
+  },
+  "image": {
+    "engine": "docker",
+    "note": "In the job's image runs its steps in a container of that image on this machine, on a copy of the working tree that is deleted when the run ends (nothing comes back to the tree; the log is its output): with none of the job's secrets, caches, services or artifacts.",
+    "runId": "moqui-devaide-localhost-19876-6yubc6hjz_yb"
+  },
+  "state": {
+    "exitCode": 0,
+    "log": "== Run locally: review/write in the job's image busybox:latest\n\n== Step 1: echo review-ok > FRESH_RUN_MARKER; cat FRESH_RUN_MARKER\nreview-ok\n\n== The job succeeded\n",
+    "state": "exited",
+    "timedOut": false
+  },
+  "markerAfterImage": false,
+  "host": {
+    "note": "Run locally runs the job's steps on this machine, as the server's OS user, in a shell of the Terminal: not in the job's image, with none of its secrets, caches, services or artifacts."
+  },
+  "markerAfterHost": "review-ok\n"
+}

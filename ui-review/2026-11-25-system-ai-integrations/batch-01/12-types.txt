@@ -1,0 +1,79 @@
+http://coordinator.localhost:18765/qapps/system/Integrations/MessageTypes
+
+Connections
+Message types
+System messages
+Message types
+
+The kinds of message this instance exchanges with other systems, and what sends and consumes each. A type comes with the integration that speaks it; where its owner allows, its transport options and its handler are chosen here.
+
+add
+Create message type
+Message type
+Direction
+arrow_drop_down
+Find
+1-4 / 4
+Message type
+	
+Content type
+	
+Direction
+	
+Handlers
+	
+Owner
+	
+Recovery registered
+	
+Administration
+
+
+Embedded database backup mirror
+	
+	
+Sent
+	
+None
+	
+	
+	
+Its owner's deployment
+
+
+Example SFTP Message
+	
+	
+Sent and received
+	
+Send: org.moqui.sftp.SftpMessageServices.send#SystemMessageSftp · Consume: moqui.example.ExampleServices.consume#ExampleMessage
+	
+	
+	
+Its owner's deployment
+
+
+Git Webhook Delivery
+	
+application/json
+	
+Sent
+	
+Send: org.moqui.git.GitServices.send#GitWebhookDelivery
+	
+	
+	
+Its owner's deployment
+
+
+Security test message type
+	
+	
+Not routed
+	
+None
+	
+	
+	
+Its owner's deployment
+1-4 / 4

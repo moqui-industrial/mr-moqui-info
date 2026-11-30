@@ -1,0 +1,28 @@
+PricingRecovery > owned sales-price invalid range and quantity retain inputs; stale correction refuses then recovers  FAILED (6.64s)  products-catalog-resume/test/client/PricingRecovery.spec.js:7
+
+Failures:
+
+FAILED PricingRecovery > owned sales-price invalid range and quantity retain inputs; stale correction refuses then recovers
+    [error in expect at products-catalog-resume/test/client/PricingRecovery.spec.js:7]
+    Error: Error: Missing Cancel
+        at <anonymous>:1:284
+        at <anonymous>:1:382
+      at call (native)
+      at host (moqui-test-client.js:7:65)
+      at _host (moqui-test-client.js:306:29)
+      at evaluate (moqui-test-client.js:335:29)
+      at action (products-catalog-resume/test/client/PricingRecovery.spec.js:7:18)
+      at <anonymous> (products-catalog-resume/test/client/PricingRecovery.spec.js:65:45)
+      at <anonymous> (moqui-test-prelude.js:364:25)
+      at expect$pa (products-catalog-resume/test/client/PricingRecovery.spec.js:65:13)
+      at run (moqui-test-prelude.js:197:41)
+      at <anonymous> (moqui-test-prelude.js:207:12)
+      at <eval> (moqui-test-prelude.js:1:20)
+      attachment: /tmp/products-catalog-resume/pricing-recovery3/failed-owned-sales-price-invalid-range-and-quantity-retain-inputs_-stale-correction-ref-1.png
+      attachment: /tmp/products-catalog-resume/pricing-recovery3/failed-owned-sales-price-invalid-range-and-quantity-retain-inputs_-stale-correction-ref-1.txt
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 6.81s
+Feature time by component (serial):
+  products-catalog-resume: 6.6s (no test/budget)
+Output: /tmp/products-catalog-resume/pricing-recovery3
+1 test failure(s)

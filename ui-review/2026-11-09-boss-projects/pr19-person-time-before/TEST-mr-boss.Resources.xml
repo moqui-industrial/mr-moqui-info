@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.Resources" tests="4" failures="1" errors="0" skipped="0" time="1.292">
+  <properties><property name="file" value="mr-boss/test/Projects/Resources.spec.js"/></properties>
+  <testcase name="john.doe&apos;s team planner: Joe over-allocated this week on IRON, ACME and SUPP, Ana on her own hours, the placeholder to staff, and the plan to change" classname="mr-boss.Resources" time="0.263"></testcase>
+  <testcase name="joe.developer sees the plan read only: no changes, no requests to decide, and a move refused" classname="mr-boss.Resources" time="0.288"></testcase>
+  <testcase name="Allocations&apos; Requested list and the staffing dialog for john.doe; Ana&apos;s PersonDetail tabs; Bob sees a person on a shared project but not an unrelated colleague" classname="mr-boss.Resources" time="0.474"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-boss/test/Projects/Resources.spec.js:231]
+Condition not satisfied:
+
+joeTime.output.includes(&quot;Resource time today control&quot;) &amp;&amp; !joeTime.output.includes(&quot;Resource time future week control&quot;)
+|       |      |                                       |  ||       |      |
+|       |      true                                    |  ||       |      true
+|       |                                              |  ||       &quot;&lt;div class=\&quot;row m-row-gutter\&quot;&gt;&lt;div class=\&quot;q-px-xs col-md-8 col-sm-12 col-xs-12\&quot;&gt;&lt;m-container...
+|       |                                              |  |{&quot;status&quot;:200,&quot;errors&quot;:&quot;&quot;,&quot;output&quot;:&quot;&lt;div class=\&quot;row m-row-gutter\&quot;&gt;&lt;div class=\&quot;q-px-xs col-md-8...
+|       |                                              |  false
+|       |                                              false
+|       &quot;&lt;div class=\&quot;row m-row-gutter\&quot;&gt;&lt;div class=\&quot;q-px-xs col-md-8 col-sm-12 col-xs-12\&quot;&gt;&lt;m-container...
+{&quot;status&quot;:200,&quot;errors&quot;:&quot;&quot;,&quot;output&quot;:&quot;&lt;div class=\&quot;row m-row-gutter\&quot;&gt;&lt;div class=\&quot;q-px-xs col-md-8...
+</failure></testcase>
+  <testcase name="NewProject&apos;s Team step allocates a member" classname="mr-boss.Resources" time="0.115"></testcase>
+</testsuite>

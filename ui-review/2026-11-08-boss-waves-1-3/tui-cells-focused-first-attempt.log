@@ -1,0 +1,22 @@
+   Compiling moqui-core v0.1.0 (<mr-moqui>/crates/moqui-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 22.75s
+     Running unittests src/lib.rs (target/debug/deps/moqui_core-3fa9eb9983f6dab0)
+
+running 1 test
+test screen::tests::tui::render_modes_choose_the_last_typed_match_before_fallbacks_and_keep_tui_conversion ... FAILED
+
+failures:
+
+---- screen::tests::tui::render_modes_choose_the_last_typed_match_before_fallbacks_and_keep_tui_conversion stdout ----
+
+thread 'screen::tests::tui::render_modes_choose_the_last_typed_match_before_fallbacks_and_keep_tui_conversion' (2781985) panicked at crates/moqui-core/src/screen/tests/tui.rs:669:78:
+screen model json: data did not match any variant of untagged enum Cell: {"c":[{"c":[{"t":"text","text":"last typed"}],"id":"widgets/render-mode[0]/text[1]","t":"fragment"},{"blocks":[{"kind":"p","text":"last fallback"}],"id":"widgets/render-mode[1]/text[1]","links":[],"t":"html"},{"columns":[{"fields":["name"],"title":"Name"},{"fields":["contact"],"title":"Contact"},{"fields":["literal"],"title":"Literal"},{"fields":["browser"],"title":"Browser"}],"domId":"Modes","headerFields":[],"id":"Modes","name":"Modes","paging":{"count":2,"index":0,"size":2},"rows":[{"cells":[[{"t":"text","text":"A \"quoted\" <&> 東京"},{"t":"text","text":"Tail P&1"}],[{"t":"link","text":"A \"quoted\" <&> 東京","url":"/contact?partyId=P%261"}],[{"t":"text","text":"Literal ${name}"}],""],"id":"0"},{"cells":[[{"t":"text","text":"Second"},{"t":"text","text":"Tail P2"}],[{"t":"link","text":"Second","url":"/contact?partyId=P2"}],[{"t":"text","text":"Literal ${name}"}],""],"id":"1"}],"t":"formList"}],"focus":"","messages":{"errors":[],"info":[],"validationErrors":[]},"parameters":{},"screen":{"extraPathCount":0,"path":"/","pathList":[],"renderModes":["all"],"standalone":0,"title":"Moqui-tui-24085-mode-selection"},"v":1}
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    screen::tests::tui::render_modes_choose_the_last_typed_match_before_fallbacks_and_keep_tui_conversion
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 1626 filtered out; finished in 0.06s
+
+error: test failed, to rerun pass `-p moqui-core --lib`

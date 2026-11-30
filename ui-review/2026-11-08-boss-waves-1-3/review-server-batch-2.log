@@ -1,0 +1,668 @@
+2026-11-08 23:42:50.659  INFO   [moqui-http] host  Initializing Moqui Framework, runtime directory <tmp>/boss-ui-review-data, framework directory <mr-moqui>/runtime/base-component/framework
+2026-11-08 23:42:50.659  INFO   [moqui-http] host  Built as moqui 0.1.0 (debug): axum, channels, cluster-tls, collab, dav, devkit, devtools, edge, embedded-postgres, git, http, image, imap, inbound-smtp, llm, mysql, pdf, postgres, print, rtc, sip, smtp, ssh, sso, telemetry, test-client, tools, tui, web-push, xlsx, xmpp
+2026-11-08 23:42:50.659  INFO   [moqui-http] core::context::factory  Initializing Moqui Framework version 0.1.0
+                                                                   |  - runtime directory: <tmp>/boss-ui-review-data
+                                                                   |  - framework directory: <mr-moqui>/runtime/base-component/framework
+2026-11-08 23:42:50.663  INFO   [moqui-http] core::context::conf  Merging runtime conf <tmp>/boss-ui-review-data/conf/MoquiDevConf.xml
+2026-11-08 23:42:50.664  INFO   [moqui-http] core::context::factory  Merged configuration in 4ms
+2026-11-08 23:42:50.664  INFO   [moqui-http] core::context::component  Added component framework          at <mr-moqui>/runtime/base-component/framework
+2026-11-08 23:42:50.664  INFO   [moqui-http] core::context::component  Added component basic-comms        at <tmp>/boss-ui-review-data/base-component/basic-comms
+2026-11-08 23:42:50.665  INFO   [moqui-http] core::context::component  Added component tools              at <tmp>/boss-ui-review-data/base-component/tools
+2026-11-08 23:42:50.665  INFO   [moqui-http] core::context::component  Added component webroot            at <tmp>/boss-ui-review-data/base-component/webroot
+2026-11-08 23:42:50.665  INFO   [moqui-http] core::context::component  Skipping component directory <tmp>/boss-ui-review-data/mantle, not found
+2026-11-08 23:42:50.665  INFO   [moqui-http] core::context::component  Added component mr-boss            at <tmp>/boss-ui-review-data/component/mr-boss
+2026-11-08 23:42:50.665  INFO   [moqui-http] core::context::component  Added component mr-mantle          at <tmp>/boss-ui-review-data/component/mr-mantle
+2026-11-08 23:42:50.665  INFO   [moqui-http] core::context::component  Skipping component directory <tmp>/boss-ui-review-data/ecomponent, not found
+2026-11-08 23:42:50.665  INFO   [moqui-http] core::context::component  Skipping component <tmp>/boss-ui-review-data/dev-component/demo, its component.xml has disabled=true
+2026-11-08 23:42:50.665  INFO   [moqui-http] core::context::component  Added component dev-aide           at <tmp>/boss-ui-review-data/dev-component/dev-aide
+2026-11-08 23:42:50.665  INFO   [moqui-http] core::context::component  Added component example            at <tmp>/boss-ui-review-data/dev-component/example
+2026-11-08 23:42:50.665  INFO   [moqui-http] core::context::component  Added component @component@        at <tmp>/boss-ui-review-data/dev-component/site
+2026-11-08 23:42:50.666  INFO   [moqui-http] core::context::component  Skipping component <tmp>/boss-ui-review-data/dev-component/template, its component.xml has disabled=true
+2026-11-08 23:42:50.666  INFO   [moqui-http] core::context::component  Skipping component directory <tmp>/boss-ui-review-data/deployed-component, not found
+2026-11-08 23:42:50.666  INFO   [moqui-http] core::context::component  Components after depends-on sort: framework, basic-comms, tools, webroot, mr-mantle, mr-boss, dev-aide, example, @component@
+2026-11-08 23:42:50.666  INFO   [moqui-http] core::context::component  Loaded components restricted to instance purpose dev: dev-aide, example, @component@
+2026-11-08 23:42:50.666  INFO   [moqui-http] core::context::factory  Discovered 9 components in 1ms
+2026-11-08 23:42:50.669  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/base-component/basic-comms/MoquiConf.xml
+2026-11-08 23:42:50.669  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/base-component/tools/MoquiConf.xml
+2026-11-08 23:42:50.670  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/component/mr-mantle/MoquiConf.xml
+2026-11-08 23:42:50.670  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/component/mr-boss/MoquiConf.xml
+2026-11-08 23:42:50.670  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/dev-component/dev-aide/MoquiConf.xml
+2026-11-08 23:42:50.671  INFO   [moqui-http] core::context::conf  Merging component conf <tmp>/boss-ui-review-data/dev-component/example/MoquiConf.xml
+2026-11-08 23:42:50.672  INFO   [moqui-http] core::context::factory  Setting property instance_purpose from default with value [dev]
+2026-11-08 23:42:50.672  INFO   [moqui-http] core::context::factory  Setting property default_locale from default with value [en_US]
+2026-11-08 23:42:50.672  INFO   [moqui-http] core::context::factory  Setting property default_time_zone from default with value [UTC]
+2026-11-08 23:42:50.672  INFO   [moqui-http] core::context::factory  Setting property database_time_zone from default with value [UTC]
+2026-11-08 23:42:50.672  INFO   [moqui-http] core::context::factory  Found property webapp_http_bind with value [127.0.0.1]
+2026-11-08 23:42:50.672  INFO   [moqui-http] core::context::factory  Found property webapp_http_port with value [18090]
+2026-11-08 23:42:50.672  INFO   [moqui-http] core::context::factory  Setting property webapp_https_enabled from default with value [false]
+2026-11-08 23:42:50.672  INFO   [moqui-http] core::context::factory  Setting property telemetry_enabled from default with value [true]
+2026-11-08 23:42:50.672  INFO   [moqui-http] core::context::factory  Setting property telemetry_sample_ratio from default with value [0]
+2026-11-08 23:42:50.672  INFO   [moqui-http] core::context::factory  Found property webapp_https_listen_port with value [off]
+2026-11-08 23:42:50.672  INFO   [moqui-http] core::context::factory  Setting property webapp_http2 from default with value [true]
+2026-11-08 23:42:50.672  INFO   [moqui-http] core::context::factory  Setting property webapp_allow_origins from default with value [*]
+2026-11-08 23:42:50.672  INFO   [moqui-http] core::context::factory  Setting property webapp_handle_cors from default with value [true]
+2026-11-08 23:42:50.672  INFO   [moqui-http] core::context::factory  Setting property webapp_status_ips from default with value [127.0.0.1]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property webapp_dev_marker_color from default with value [#2196f3]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property webapp_require_session_token from default with value [true]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property webapp_upload_executable_allow from default with value [false]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property webapp_max_upload from default with value [2147483648]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property webapp_upload_idle_timeout from default with value [60]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property ssh_port from default with value [2222]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property ssh_host from default with value [127.0.0.1]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Found secret property ssh_host_key
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Found secret property git_lfs_token_key
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property smtp_listen_host from default with value [127.0.0.1]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property mail_dkim_selector from default with value [moqui]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property mail_delivery_retry_seconds from default with value [300]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property mail_delivery_days from default with value [5]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property mail_change_keep_days from default with value [30]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property client_request_keep_days from default with value [30]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property client_upload_expire_hours from default with value [24]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property client_upload_min_chunk_bytes from default with value [262144]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property client_upload_max_count from default with value [20]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property client_upload_max_mb from default with value [100]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property chat_server_name from default with value [localhost]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property chat_to_device_retention_days from default with value [30]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Found secret property chat_store_key_secret
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property rtc_media_host from default with value [127.0.0.1]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property call_ring_seconds from default with value [45]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property call_captions_enabled from default with value [false]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property call_captions_provider from default with value [llm]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property call_captions_chunk_seconds from default with value [5]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property call_captions_queue from default with value [6]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property call_captions_workers from default with value [2]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property call_captions_timeout_seconds from default with value [20]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property call_captions_store from default with value [false]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property turn_relay_ports from default with value [49152-65535]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Found secret property turn_auth_secret
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property turn_credential_hours from default with value [4]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property turn_max_allocations from default with value [1000]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property turn_max_kbps from default with value [4000]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property call_recording_enabled from default with value [false]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property call_recording_ack_required from default with value [false]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property call_recording_policy_revision from default with value [1]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property call_recording_retention_days from default with value [90]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property call_recording_queue_frames from default with value [4096]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property call_recording_segment_mb from default with value [64]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property call_recording_segment_minutes from default with value [30]
+2026-11-08 23:42:50.673  INFO   [moqui-http] core::context::factory  Setting property call_recording_max_mb from default with value [2048]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property sip_host from default with value [127.0.0.1]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property sip_rtp_ports from default with value [20000-20999]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property sip_request_rate from default with value [20]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property sip_request_burst from default with value [100]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property sip_max_transactions from default with value [2000]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property sip_max_connections from default with value [500]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property sip_max_connections_per_source from default with value [100]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property channels_webhooks_enabled from default with value [false]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property channels_webhook_max_bytes from default with value [262144]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Found secret property channels_media_key
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property channels_media_minutes from default with value [60]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property sip_registrar_enabled from default with value [false]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property sip_registrar_min_expires from default with value [60]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property sip_registrar_max_expires from default with value [3600]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property sip_registrar_default_expires from default with value [600]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property sip_registrar_nat_expires from default with value [60]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property xmpp_host from default with value [0.0.0.0]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property xmpp_websocket_enabled from default with value [false]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property xmpp_upload_max_bytes from default with value [20971520]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Found secret property xmpp_upload_secret
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property xmpp_resume_seconds from default with value [300]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property xmpp_fast_token_days from default with value [14]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property xmpp_upload_seconds from default with value [300]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property xmpp_turn_enabled from default with value [false]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property xmpp_turn_per_hour from default with value [30]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Found secret property xmpp_scram_decoy_key
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property voicemail_max_seconds from default with value [120]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property voicemail_trash_days from default with value [30]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property voicemail_transcribe from default with value [false]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property voicemail_pin_min_digits from default with value [6]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property call_queue_tick_seconds from default with value [5]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property call_transfer_ring_seconds from default with value [30]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property entity_ds_db_conf from default with value [h2]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property entity_ds_host from default with value [127.0.0.1]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property entity_ds_database from default with value [moqui]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property entity_ds_url from default with value [jdbc:h2:/db/h2/moqui;lock_timeout=30000]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property entity_ds_user from default with value [sa]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting secret property entity_ds_password from default
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Found secret property entity_ds_crypt_pass
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting secret property entity_ds_crypt_pass_old from default
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Setting property content_ds_database from default with value [moqui_content]
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Found secret property session_cookie_key
+2026-11-08 23:42:50.674  INFO   [moqui-http] core::context::factory  Found secret property web_push_vapid_key
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property web_push_subject from default with value [mailto:admin@localhost]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Found secret property edge_link_key
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property entity_add_missing_runtime from default with value [false]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property entity_add_missing_startup from default with value [true]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property entity_lock_track from default with value [true]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property entity_statement_timeout from default with value [false]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property entity_tx_cache from default with value [true]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property screen_tx_cache from default with value [true]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property script_module_cache from default with value [true]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property entity_empty_db_load from default with value [all]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property entity_on_start_load_types from default with value [none]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property entity_ds_c1_disabled from default with value [true]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property entity_ds_c1_db_conf from default with value [mysql]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property scheduled_job_check_time from default with value [60]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property search_backend from default with value [postgres]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property elasticsearch_url from default with value [http://127.0.0.1:9200]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Found property opensearch_run with value [false]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property moqui_log_level from default with value [info]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property moqui_log_color from default with value [auto]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property moqui_log_dir from default with value [runtime://log]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property llm_openai_url from default with value [http://127.0.0.1:1234]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property llm_log_content from default with value [false]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property a2a_enabled from default with value [false]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property mcp_enabled from default with value [false]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property llm_gateway_enabled from default with value [false]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property kibana_host from default with value [127.0.0.1]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property kibana_port from default with value [5601]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Setting property comms_app_root from default with value [/qapps/Comms]
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Found secret property cluster_tls_cert
+2026-11-08 23:42:50.675  INFO   [moqui-http] core::context::factory  Found secret property cluster_tls_key
+2026-11-08 23:42:50.675  INFO   [moqui-http] host::port_check  Ports available: 18090, 8444, 2222
+2026-11-08 23:42:50.677  INFO   [moqui-http] core::l10n  Default time zone UTC
+2026-11-08 23:42:50.677  INFO   [moqui-http] core::context::factory  Resource Facade initialized
+2026-11-08 23:42:50.677  INFO   [moqui-http] core::context::cache  Initialized 36 caches
+2026-11-08 23:42:50.677  INFO   [moqui-http] core::context::factory  Cache Facade initialized
+2026-11-08 23:42:50.681  INFO   [moqui-http] core::context::factory  Execution Context Factory initialized in 0.022 seconds runtime=<tmp>/boss-ui-review-data framework=<mr-moqui>/runtime/base-component/framework
+2026-11-08 23:42:50.684  INFO   [moqui-http] moqui_report::definitions  shipped alert rules are templates and are not evaluated; save a copy to enable one file=<tmp>/boss-ui-review-data/component/mr-mantle/report/mantle-sales-daily-floor.json definition=mantle-sales-daily-floor
+2026-11-08 23:42:50.684  INFO   [moqui-http] moqui_report::definitions  shipped alert rules are templates and are not evaluated; save a copy to enable one file=<tmp>/boss-ui-review-data/component/mr-boss/report/boss-commerce-checkout-failures.json definition=boss-commerce-checkout-failures
+2026-11-08 23:42:50.684  INFO   [moqui-http] moqui_report::definitions  shipped alert rules are templates and are not evaluated; save a copy to enable one file=<tmp>/boss-ui-review-data/component/mr-boss/report/boss-commerce-feed-build-failures.json definition=boss-commerce-feed-build-failures
+2026-11-08 23:42:50.684  INFO   [moqui-http] moqui_report::definitions  shipped alert rules are templates and are not evaluated; save a copy to enable one file=<tmp>/boss-ui-review-data/component/mr-boss/report/boss-commerce-payment-unresolved.json definition=boss-commerce-payment-unresolved
+2026-11-08 23:42:50.685  INFO   [moqui-http] moqui_report::definitions  shipped alert rules are templates and are not evaluated; save a copy to enable one file=<tmp>/boss-ui-review-data/component/mr-boss/report/boss-service-sla-breach.json definition=boss-service-sla-breach
+2026-11-08 23:42:50.687  INFO   [moqui-http] host  Writing log files moqui.log and moqui-error.log in <tmp>/boss-ui-review-data/log
+2026-11-08 23:42:50.687  INFO   [moqui-http] host::chromium  Chromium for PDF: found a common install location at /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+2026-11-08 23:42:50.687  INFO   [moqui-http] host::chromium  Chromium for PDF: using /Applications/Google Chrome.app/Contents/MacOS/Google Chrome from a common install location
+2026-11-08 23:42:50.688  INFO   [moqui-http] host  Opening DataSource transactional, database postgres, max pool 80, cluster directory <tmp>/boss-ui-review-data/db/embedded
+2026-11-08 23:42:50.827  INFO   [moqui-http] moqui_drivers::pgwire  postgres NOTICE: extension "pg_stat_statements" already exists, skipping
+2026-11-08 23:42:50.827  INFO   [moqui-http] moqui_drivers::entity_db  pg_stat_statements is installed for datasource transactional
+2026-11-08 23:42:50.827  INFO   [moqui-http] host  DataSource transactional opened in 0.139 seconds
+2026-11-08 23:42:50.842  INFO   [moqui-http] moqui_drivers::pgwire  postgres NOTICE: extension "pg_stat_statements" already exists, skipping
+2026-11-08 23:42:50.842  INFO   [moqui-http] moqui_drivers::entity_db  pg_stat_statements is installed for datasource content
+2026-11-08 23:42:50.842  INFO   [moqui-http] moqui_drivers::entity_facade  Opened datasource content, database moqui_content of the embedded cluster
+2026-11-08 23:42:50.842  INFO   [moqui-http] moqui_drivers::entity_facade  Datasource logging uses org.moqui.impl.entity.elastic.ElasticDatasourceFactory, which this port does not serve; its entities use the transactional group
+2026-11-08 23:42:50.843  INFO   [moqui-http] moqui_entity::entity::facade  Loading entity definitions from <mr-moqui>/runtime/base-component/framework/entity, <tmp>/boss-ui-review-data/component/mr-mantle/entity, <tmp>/boss-ui-review-data/component/mr-boss/entity, <tmp>/boss-ui-review-data/dev-component/dev-aide/entity, <tmp>/boss-ui-review-data/dev-component/example/entity, <tmp>/boss-ui-review-data/dev-component/site/entity
+2026-11-08 23:42:51.116  INFO   [moqui-http] moqui_entity::entity::facade  Loaded 1487 entity definitions (390 view-entities) in 273ms
+2026-11-08 23:42:51.117  INFO   [moqui-http] moqui_entity::entity::facade  Created 2883 automatic reverse relationships
+2026-11-08 23:42:51.118  INFO   [moqui-http] host  Entity Facade initialized in 0.291 seconds
+2026-11-08 23:42:51.123  INFO   [moqui-http] moqui_drivers::pgwire  postgres NOTICE: schema "search" already exists, skipping
+2026-11-08 23:42:51.123  INFO   [moqui-http] moqui_drivers::pgwire  postgres NOTICE: extension "pg_trgm" already exists, skipping
+2026-11-08 23:42:51.123  INFO   [moqui-http] moqui_drivers::pgwire  postgres NOTICE: relation "document_index" already exists, skipping
+2026-11-08 23:42:51.123  INFO   [moqui-http] host  Search attached, data feeds and logs can index documents
+2026-11-08 23:42:51.136  INFO   [moqui-http] moqui_entity::entity::load_feed::eca  Loaded 62 Entity ECA rules from 18 .eecas.xml files, 0 rules have no id
+2026-11-08 23:42:51.150  INFO   [moqui-http] example::example_tool  ExampleTool init, greeting Hello
+2026-11-08 23:42:51.457  INFO   [moqui-http] host  Service definitions registered in 0.285 seconds
+2026-11-08 23:42:52.327  INFO   [moqui-http] core::service::eca_rules  Loaded 114 Service ECA rules from 29 .secas.xml files, 0 rules have no id, 114 SECA rules active, 0 skipped for an undefined service, in 870ms
+2026-11-08 23:42:52.328  INFO   [moqui-http] core::service::eca_rules  Loaded [2] Email ECA rules from 2 .emecas.xml files
+2026-11-08 23:42:52.328  INFO   [moqui-http] core::service::eca_rules  Loaded [8] git ECA rules from 2 .gitecas.xml files, 0 skipped
+2026-11-08 23:42:52.328  INFO   [moqui-http] host  114 Service ECA rules are active
+2026-11-08 23:42:52.466  INFO   [moqui-http] host  Checking tables for 1096 framework entities
+2026-11-08 23:42:52.470  INFO   [moqui-http] moqui_entity::entity::meta  Checking tables for entities in groups [content, transactional]
+2026-11-08 23:42:52.484  INFO   [moqui-http] moqui_entity::entity::meta  Checked 9 entities in group content in 0.014 seconds: 0 tables created, 9 already existed, 0 columns added, 0 indexes, 0 full-text indexes, 0 foreign keys, 0 errors
+2026-11-08 23:42:52.596  INFO   [moqui-http] moqui_entity::entity::meta  Checked 1087 entities in group transactional in 0.112 seconds: 0 tables created, 1087 already existed, 0 columns added, 0 indexes, 0 full-text indexes, 0 foreign keys, 0 errors
+2026-11-08 23:42:52.598  INFO   [moqui-http] moqui_entity::entity::meta  No tables needed to be created
+2026-11-08 23:42:52.598  INFO   [moqui-http] moqui_entity::entity::meta  Checked tables for all entities in 0.128 seconds
+2026-11-08 23:42:52.607  INFO   [moqui-http] host  Found 2944 Enumeration records, NOT loading empty-db-load data types (all); use the load command with types or components to load more
+2026-11-08 23:42:52.607  INFO   [moqui-http] host  Data load of 0 records finished in 0.003 seconds
+2026-11-08 23:42:52.608  INFO   [moqui-http] host  Loaded 0 records; enumeration 2944; user group permission 514
+2026-11-08 23:42:52.608  INFO   [moqui-http] host  Table check and empty-db load finished in 1.440 seconds
+2026-11-08 23:42:52.609  INFO   [moqui-http] host  Request pool started
+2026-11-08 23:42:52.610  INFO   [moqui-http] host::ssh::server  SSH server listening on 127.0.0.1:2222
+2026-11-08 23:42:52.610  INFO   [moqui-http] host  SSH server started
+2026-11-08 23:42:52.622  INFO   [moqui-http] moqui_llm::skills::sync  skills synced: 0 added, 0 changed, 39 unchanged, 0 retired, 0 problems
+2026-11-08 23:42:52.625  WARN   [moqui-http] moqui_llm::run::pool  the agent pool runs 2 of the 8 concurrent runs llm-facade limits max-concurrent-runs asks for: the connection pool has room for no more beside the request and service workers
+2026-11-08 23:42:52.629  INFO   [moqui-http] host  Cluster notify listener not started, not configured
+2026-11-08 23:42:52.630  INFO   [moqui-http] host  Cluster, cluster edge listener and notification WebSocket push initialized
+2026-11-08 23:42:52.630  INFO   [moqui-http] host  Integrations installed: SSH client, SSO, IPP
+2026-11-08 23:42:52.630  INFO   [moqui-http] host::rtc  Not starting call media, rtc_media_port is not set
+2026-11-08 23:42:52.630  INFO   [moqui-http] host::sip  Not starting SIP, sip_port and sip_tls_port are not set
+2026-11-08 23:42:52.630  INFO   [moqui-http] host  Not starting the SMTP listener, smtp_listen_port is not set
+2026-11-08 23:42:52.630  INFO   [moqui-http] host  Moqui Framework initialized in 1.972 seconds
+2026-11-08 23:42:53.573  INFO   [moqui-http] moqui_devkit::watch  Dev reload: watching 531 directories of 9 components in 942 ms; a changed file reloads what it defines
+2026-11-08 23:42:53.573  INFO   [moqui-http] host::guard  Web protection per client is off (no trusted-proxies and enabled is not true); global limits apply
+2026-11-08 23:42:53.574  INFO   [moqui-http] host::http  Listening for HTTP on 127.0.0.1:18090 and cluster on 0.0.0.0:8444; routes /health, /metrics, /dav, /notws, /termws, /git and the webapp's servlets; 2.917 seconds since start
+Listening on 127.0.0.1:18090
+2026-11-08 23:42:53.574  INFO   [tokio-rt-worker] host::grpc_listen  gRPC listener (OTLP/gRPC receiver) on 127.0.0.1:4317
+2026-11-08 23:43:06.782  INFO   [moqui-request-4] moqui_entity::entity::meta  Checking tables for entities in groups [content, transactional]
+2026-11-08 23:43:06.790  INFO   [moqui-request-4] moqui_entity::entity::meta  Checked 3 entities in group content in 0.008 seconds: 0 tables created, 3 already existed, 0 columns added, 0 indexes, 0 full-text indexes, 0 foreign keys, 0 errors
+2026-11-08 23:43:06.887  INFO   [moqui-request-4] moqui_entity::entity::meta  Checked 1 entities in group transactional in 0.097 seconds: 0 tables created, 1 already existed, 0 columns added, 0 indexes, 0 full-text indexes, 0 foreign keys, 0 errors
+2026-11-08 23:43:06.887  INFO   [moqui-request-4] moqui_entity::entity::meta  No tables needed to be created
+2026-11-08 23:43:06.887  INFO   [moqui-request-4] moqui_entity::entity::meta  Checked tables for all entities in 0.106 seconds
+2026-11-08 23:43:13.321  ERROR  [artifact-index] moqui_devkit::index  Artifact index: the rows of <mr-moqui>/runtime/dev-component/dev-aide/template/site/data/SiteSeedData.xml were not written: postgres execute: duplicate key value violates unique constraint "pk_dev_artifact_file": db error: ERROR: duplicate key value violates unique constraint "pk_dev_artifact_file"
+                                                                    | DETAIL: Key (file_path)=(<mr-moqui>/runtime/dev-component/dev-aide/template/site/data/SiteSeedData.xml) already exists.
+2026-11-08 23:43:13.321  ERROR  [artifact-index] moqui_devkit::index  Artifact index: the rows of <mr-moqui>/runtime/dev-component/dev-aide/template/site/entity/SiteEntities.xml were not written: postgres execute: duplicate key value violates unique constraint "pk_dev_artifact_file": db error: ERROR: duplicate key value violates unique constraint "pk_dev_artifact_file"
+                                                                    | DETAIL: Key (file_path)=(<mr-moqui>/runtime/dev-component/dev-aide/template/site/entity/SiteEntities.xml) already exists.
+2026-11-08 23:43:13.322  ERROR  [artifact-index] moqui_devkit::index  Artifact index: the rows of <mr-moqui>/runtime/dev-component/dev-aide/template/site/service/Site.secas.xml were not written: postgres execute: duplicate key value violates unique constraint "pk_dev_artifact_file": db error: ERROR: duplicate key value violates unique constraint "pk_dev_artifact_file"
+                                                                    | DETAIL: Key (file_path)=(<mr-moqui>/runtime/dev-component/dev-aide/template/site/service/Site.secas.xml) already exists.
+2026-11-08 23:43:13.468  INFO   [artifact-index] moqui_devkit::index  Artifact index built in 19865 ms: 3305 files (2806 read, 500 unchanged, 0 removed, 0 stale), 91882 artifacts and 29317 references written
+2026-11-08 23:44:19.452  ERROR  [moqui-request-1] core::context::message  Choose a vCard or CSV file (field contactFile)
+2026-11-08 23:44:19.453  WARN   [moqui-request-1] moqui_entity::transaction::manager  Error running service ironstone.commons.ContactServices.save#ImportSource (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-08 23:44:50.748  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100204
+2026-11-08 23:44:50.752  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100205
+2026-11-08 23:44:55.573  INFO   [moqui-request-4] core::context::message  Mapped from the file kind
+2026-11-08 23:45:32.383  INFO   [moqui-request-3] core::context::message  The import runs on; this page shows how far it is
+2026-11-08 23:45:50.887  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100206
+2026-11-08 23:45:50.889  INFO   [moqui-scheduler] core::service::jobs  submitted job job=autoApprove_OrdersDelayed run=100207
+2026-11-08 23:46:41.825  INFO   [moqui-request-3] core::context::message  Mapped from the file kind
+2026-11-08 23:46:51.134  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100208
+2026-11-08 23:46:51.138  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100209
+2026-11-08 23:47:51.179  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100210
+2026-11-08 23:47:51.183  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100211
+2026-11-08 23:48:06.798  ERROR  [moqui-request-6] core::context::message  Value entered (not an email address) is not a valid email address. (field emailAddress)
+2026-11-08 23:48:06.798  WARN   [moqui-request-6] core::service::call  not run, input failed validation: Value entered (not an email address) is not a valid email address. (for field emailAddress) service=mantle.party.ContactServices.create#EmailAddress
+2026-11-08 23:48:06.799  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service mantle.party.ContactBookServices.store#ContactParty (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-08 23:48:06.801  WARN   [moqui-request-6] core::script::host::logger  Contact import row 2 failed: Value entered (not an email address) is not a valid email address.(for field Email Address of service Mantle Party Contact Services Create Email Address
+2026-11-08 23:48:06.820  ERROR  [moqui-request-6] core::context::message  Value entered (bad@@example.invalid) is not a valid email address. (field emailAddress)
+2026-11-08 23:48:06.821  WARN   [moqui-request-6] core::service::call  not run, input failed validation: Value entered (bad@@example.invalid) is not a valid email address. (for field emailAddress) service=mantle.party.ContactServices.create#EmailAddress
+2026-11-08 23:48:06.821  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service mantle.party.ContactBookServices.store#ContactParty (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-08 23:48:06.822  WARN   [moqui-request-6] core::script::host::logger  Contact import row 3 failed: Value entered (bad@@example.invalid) is not a valid email address.(for field Email Address of service Mantle Party Contact Services Create Email Address
+2026-11-08 23:48:51.320  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100212
+2026-11-08 23:48:51.323  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100213
+2026-11-08 23:49:09.778  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-08 23:49:09.779  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-08 23:49:09.779  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100033: the records drive: Folder not found
+2026-11-08 23:49:39.594  INFO   [moqui-request-7] core::context::message  Mapped from the file kind
+2026-11-08 23:49:51.405  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100214
+2026-11-08 23:49:51.416  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100215
+2026-11-08 23:50:30.571  ERROR  [moqui-request-2] core::context::message  Folder not found
+2026-11-08 23:50:30.574  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-08 23:50:30.575  WARN   [moqui-request-2] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100033: the records drive: Folder not found
+2026-11-08 23:50:51.530  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100216
+2026-11-08 23:50:51.534  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100217
+2026-11-08 23:51:08.351  ERROR  [moqui-request-1] core::context::message  Folder not found
+2026-11-08 23:51:08.351  WARN   [moqui-request-1] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-08 23:51:08.352  WARN   [moqui-request-1] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100033: the records drive: Folder not found
+2026-11-08 23:51:15.106  INFO   [moqui-request-6] core::context::message  Invitations sent to 1
+2026-11-08 23:51:44.832  ERROR  [moqui-request-4] core::context::message  Folder not found
+2026-11-08 23:51:44.832  WARN   [moqui-request-4] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-08 23:51:44.832  WARN   [moqui-request-4] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100033: the records drive: Folder not found
+2026-11-08 23:51:44.939  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-08 23:51:44.939  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-08 23:51:44.940  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100033: the records drive: Folder not found
+2026-11-08 23:51:51.670  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100218
+2026-11-08 23:51:51.679  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100219
+2026-11-08 23:51:55.170  INFO   [moqui-request-2] core::context::message  You accepted
+2026-11-08 23:51:55.673  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-08 23:51:55.700  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-08 23:51:55.709  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100033: the records drive: Folder not found
+2026-11-08 23:52:38.730  INFO   [dev-reload] moqui_devkit::watch  Dev reload: CalendarServices.xml (service file reloaded: 28 services); QuickCreateServices.xml (service file reloaded: 28 services); Calendar.qvue (screen: read again on next use) in 433 ms
+2026-11-08 23:52:51.850  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100220
+2026-11-08 23:52:51.855  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100221
+2026-11-08 23:53:08.342  INFO   [dev-reload] moqui_devkit::watch  Dev reload: Calendar.spec.js (script: read again on next use); QuickCreate.spec.js (script: read again on next use) in 2 ms
+2026-11-08 23:53:52.093  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100222
+2026-11-08 23:53:52.096  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100223
+2026-11-08 23:54:52.088  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100224
+2026-11-08 23:54:52.092  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100225
+2026-11-08 23:55:52.281  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100226
+2026-11-08 23:55:52.291  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100227
+2026-11-08 23:56:52.286  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100228
+2026-11-08 23:56:52.288  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100229
+2026-11-08 23:57:52.548  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100230
+2026-11-08 23:57:52.552  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100231
+2026-11-08 23:58:52.763  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100232
+2026-11-08 23:58:52.765  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100233
+2026-11-08 23:59:52.912  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100234
+2026-11-08 23:59:52.914  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100235
+2026-11-09 00:00:10.908  INFO   [moqui-request-7] core::context::message  Mapped from the file kind
+2026-11-09 00:00:11.260  INFO   [moqui-request-0] core::context::message  You answered maybe
+2026-11-09 00:00:11.590  ERROR  [moqui-request-4] core::context::message  Folder not found
+2026-11-09 00:00:11.591  WARN   [moqui-request-4] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:00:11.592  WARN   [moqui-request-4] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100033: the records drive: Folder not found
+2026-11-09 00:00:52.992  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100236
+2026-11-09 00:00:52.996  INFO   [moqui-scheduler] core::service::jobs  submitted job job=autoApprove_OrdersDelayed run=100237
+2026-11-09 00:00:55.601  INFO   [moqui-request-7] core::context::message  Contact number 010-0144 not valid for North America, should not start with 0 or 1
+2026-11-09 00:01:53.072  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100238
+2026-11-09 00:01:53.076  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100239
+2026-11-09 00:02:53.285  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100240
+2026-11-09 00:02:53.293  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100241
+2026-11-09 00:03:53.448  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100242
+2026-11-09 00:03:53.450  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100243
+2026-11-09 00:04:53.689  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100244
+2026-11-09 00:04:53.691  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100245
+2026-11-09 00:05:53.788  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100246
+2026-11-09 00:05:53.804  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100247
+2026-11-09 00:06:53.973  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100248
+2026-11-09 00:06:53.975  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100249
+2026-11-09 00:07:54.196  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100250
+2026-11-09 00:07:54.202  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100251
+2026-11-09 00:08:54.385  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100252
+2026-11-09 00:08:54.386  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100253
+2026-11-09 00:09:54.534  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100254
+2026-11-09 00:09:54.537  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100255
+2026-11-09 00:10:54.721  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100256
+2026-11-09 00:10:54.729  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100257
+2026-11-09 00:11:54.839  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100258
+2026-11-09 00:11:54.841  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100259
+2026-11-09 00:12:54.944  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100260
+2026-11-09 00:12:54.947  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100261
+2026-11-09 00:13:55.062  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100262
+2026-11-09 00:13:55.064  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100263
+2026-11-09 00:14:55.104  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100264
+2026-11-09 00:14:55.107  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100265
+2026-11-09 00:15:55.296  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100266
+2026-11-09 00:15:55.299  INFO   [moqui-scheduler] core::service::jobs  submitted job job=autoApprove_OrdersDelayed run=100267
+2026-11-09 00:16:16.554  INFO   [moqui-request-5] core::script::host::logger  Found 175 parties to check for duplicates
+2026-11-09 00:16:16.980  INFO   [moqui-request-5] core::script::host::logger  Progress: checked 100 parties at 431ms, found 4 duplicates
+2026-11-09 00:16:17.183  ERROR  [moqui-request-7] core::context::message  Folder not found
+2026-11-09 00:16:17.183  WARN   [moqui-request-7] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:16:17.184  WARN   [moqui-request-7] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100033: the records drive: Folder not found
+2026-11-09 00:16:17.292  INFO   [moqui-request-5] core::script::host::logger  Completed. Checked 175 parties in 743ms, found 10 duplicates
+2026-11-09 00:16:17.293  INFO   [moqui-request-5] core::context::message  The duplicate scan is done
+2026-11-09 00:16:55.382  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100268
+2026-11-09 00:16:55.385  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100269
+2026-11-09 00:17:20.937  ERROR  [moqui-request-4] core::context::message  The end must be after the start (field end)
+2026-11-09 00:17:20.938  WARN   [moqui-request-4] moqui_entity::transaction::manager  Error running service ironstone.commons.CalendarServices.create#QuickEvent (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:17:39.213  INFO   [moqui-request-6] core::context::message  Marked as not duplicates
+2026-11-09 00:17:55.452  INFO   [moqui-scheduler] core::service::jobs  submitted job job=clean_DriveTempFiles_hourly run=100270
+2026-11-09 00:17:55.460  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100271
+2026-11-09 00:18:08.210  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-09 00:18:08.210  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:18:08.210  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.party.Party 100234: the records drive: Folder not found
+2026-11-09 00:18:08.212  ERROR  [moqui-request-0] core::context::message  Folder not found
+2026-11-09 00:18:08.212  WARN   [moqui-request-0] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:18:08.212  WARN   [moqui-request-0] core::script::host::logger  Record files of mantle.party.Party 100234: the records drive: Folder not found
+2026-11-09 00:18:49.205  ERROR  [moqui-request-3] core::context::message  Folder not found
+2026-11-09 00:18:49.205  WARN   [moqui-request-3] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:18:49.205  WARN   [moqui-request-3] core::script::host::logger  Record files of mantle.party.Party 100234: the records drive: Folder not found
+2026-11-09 00:18:49.575  WARN   [moqui-request-4] core::script::host::logger  Chatter: mantle.work.effort.WorkEffort BOSS_UI_OTHER_TASK is not visible to user bob.developer, nothing shown: Work Effort BOSS_UI_OTHER_TASK not found
+2026-11-09 00:18:55.699  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100272
+2026-11-09 00:18:55.704  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100273
+2026-11-09 00:19:05.282  WARN   [moqui-request-3] core::script::host::logger  Chatter: mantle.work.effort.WorkEffort BOSS_UI_OTHER_TASK is not visible to user bob.developer, nothing shown: Work Effort BOSS_UI_OTHER_TASK not found
+2026-11-09 00:19:39.005  INFO   [moqui-request-0] core::script::host::logger  Merging Party 100234 to Party 100233
+2026-11-09 00:19:39.142  INFO   [moqui-request-0] core::context::message  Moved 1 Communication Event parties from Party 100234 to 100233
+2026-11-09 00:19:39.178  INFO   [moqui-request-0] core::context::message  Moved 1 Contact Book and group memberships from Party 100234 to 100233
+2026-11-09 00:19:39.188  INFO   [moqui-request-0] core::context::message  Moved 1 record links and followers from Party 100234 to 100233
+2026-11-09 00:19:39.227  INFO   [moqui-request-0] core::context::message  Contacts merged
+2026-11-09 00:19:55.792  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100274
+2026-11-09 00:19:55.795  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100275
+2026-11-09 00:20:01.132  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-09 00:20:01.132  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:20:01.132  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.party.Party 100233: the records drive: Folder not found
+2026-11-09 00:20:04.548  ERROR  [moqui-request-2] core::context::message  Folder not found
+2026-11-09 00:20:04.548  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:20:04.548  WARN   [moqui-request-2] core::script::host::logger  Record files of mantle.party.Party 100233: the records drive: Folder not found
+2026-11-09 00:20:55.925  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100276
+2026-11-09 00:20:55.930  INFO   [moqui-scheduler] core::service::jobs  submitted job job=close_ResolvedCases run=100277
+2026-11-09 00:21:56.078  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100278
+2026-11-09 00:21:56.079  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100279
+2026-11-09 00:22:13.392  INFO   [dev-reload] moqui_devkit::watch  Dev reload: Calendar.qvue (screen reloaded: 1 cached screen dropped); Calendar.spec.js (script: read again on next use) in 61 ms
+2026-11-09 00:22:19.036  INFO   [dev-reload] moqui_devkit::watch  Dev reload: Calendar.spec.js (script: read again on next use) in 56 ms
+2026-11-09 00:22:56.226  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100280
+2026-11-09 00:22:56.229  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100281
+2026-11-09 00:23:55.894  INFO   [moqui-request-6] core::context::message  Contact book UIReview shared book created
+2026-11-09 00:23:55.896  ERROR  [moqui-request-2] core::context::message  Folder not found
+2026-11-09 00:23:55.896  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:23:55.897  WARN   [moqui-request-2] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100035: the records drive: Folder not found
+2026-11-09 00:23:56.178  INFO   [moqui-request-5] core::context::message  Calendar UIReview access calendar created
+2026-11-09 00:23:56.438  INFO   [moqui-scheduler] core::service::jobs  submitted job job=clean_ClientUploads_hourly run=100282
+2026-11-09 00:23:56.450  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100283
+2026-11-09 00:24:56.531  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100284
+2026-11-09 00:24:56.536  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100285
+2026-11-09 00:25:56.677  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100286
+2026-11-09 00:25:56.683  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100287
+2026-11-09 00:26:00.095  INFO   [moqui-request-4] core::context::message  Shared
+2026-11-09 00:26:00.759  INFO   [moqui-request-0] core::context::message  Shared
+2026-11-09 00:26:28.179  ERROR  [moqui-request-3] core::context::message  Folder not found
+2026-11-09 00:26:28.179  WARN   [moqui-request-3] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:26:28.180  WARN   [moqui-request-3] core::script::host::logger  Record files of mantle.party.Party 100233: the records drive: Folder not found
+2026-11-09 00:26:53.501  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-09 00:26:53.501  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:26:53.502  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.party.Party 100233: the records drive: Folder not found
+2026-11-09 00:26:56.811  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100288
+2026-11-09 00:26:56.817  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100289
+2026-11-09 00:27:04.236  INFO   [dev-reload] moqui_devkit::watch  Dev reload: ContactServices.xml (service file reloaded: 26 services) in 396 ms
+2026-11-09 00:27:30.174  ERROR  [moqui-request-7] core::context::message  Folder not found
+2026-11-09 00:27:30.175  WARN   [moqui-request-7] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:27:30.175  WARN   [moqui-request-7] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100036: the records drive: Folder not found
+2026-11-09 00:27:30.509  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-09 00:27:30.510  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:27:30.510  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.party.Party 100051: the records drive: Folder not found
+2026-11-09 00:27:49.552  INFO   [dev-reload] moqui_devkit::watch  Dev reload: Contacts.spec.js (script: read again on next use) in 68 ms
+2026-11-09 00:27:56.816  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100290
+2026-11-09 00:27:56.820  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100291
+2026-11-09 00:28:21.403  INFO   [dev-reload] moqui_devkit::watch  Dev reload: ContactServices.xml (service file reloaded: 26 services) in 336 ms
+2026-11-09 00:28:44.601  INFO   [moqui-request-5] core::context::message  Revoked: the device using it is signed out of sync
+2026-11-09 00:28:45.180  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-09 00:28:45.180  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:28:45.181  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100036: the records drive: Folder not found
+2026-11-09 00:28:56.998  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100292
+2026-11-09 00:28:57.002  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100293
+2026-11-09 00:29:53.739  INFO   [moqui-request-5] core::context::message  No longer shared
+2026-11-09 00:29:54.110  INFO   [moqui-request-1] core::script::host::logger  Event 100036 is not visible to user ORG_ZIZI_BD: Work Effort 100036 not found
+2026-11-09 00:29:57.133  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100294
+2026-11-09 00:29:57.137  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100295
+2026-11-09 00:30:02.080  INFO   [moqui-request-4] core::context::message  Repeats: Daily, 3 times
+2026-11-09 00:30:02.309  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-09 00:30:02.310  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:30:02.310  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100036: the records drive: Folder not found
+2026-11-09 00:30:57.309  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100296
+2026-11-09 00:30:57.311  INFO   [moqui-scheduler] core::service::jobs  submitted job job=autoApprove_OrdersDelayed run=100297
+2026-11-09 00:31:39.649  INFO   [moqui-request-7] core::context::message  Shared
+2026-11-09 00:31:40.250  INFO   [moqui-request-0] core::context::message  Saved: UIReview calendar-only event
+2026-11-09 00:31:40.568  ERROR  [moqui-request-4] core::context::message  Folder not found
+2026-11-09 00:31:40.569  WARN   [moqui-request-4] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:31:40.569  WARN   [moqui-request-4] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100037: the records drive: Folder not found
+2026-11-09 00:31:57.561  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100298
+2026-11-09 00:31:57.564  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100299
+2026-11-09 00:32:35.343  INFO   [dev-reload] moqui_devkit::watch  Dev reload: Resources.spec.js (script: read again on next use) in 66 ms
+2026-11-09 00:32:57.709  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100300
+2026-11-09 00:32:57.712  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100301
+2026-11-09 00:33:21.739  ERROR  [moqui-request-5] core::context::message  Maple meeting room is booked then: UIReview Maple booking
+2026-11-09 00:33:21.739  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service mantle.work.EventServices.book#Resource (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:33:57.850  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100302
+2026-11-09 00:33:57.856  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100303
+2026-11-09 00:34:36.392  INFO   [dev-reload] moqui_devkit::watch  Dev reload: Contacts.spec.js (script: read again on next use) in 54 ms
+2026-11-09 00:34:44.802  INFO   [moqui-request-7] core::script::host::logger  Event 100036 is not visible to user ORG_ZIZI_BD: Work Effort 100036 not found
+2026-11-09 00:34:48.275  INFO   [dev-reload] moqui_devkit::watch  Dev reload: Contacts.spec.js (script: read again on next use) in 47 ms
+2026-11-09 00:34:58.040  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100304
+2026-11-09 00:34:58.050  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100305
+2026-11-09 00:35:30.509  INFO   [dev-reload] moqui_devkit::watch  Dev reload: Resources.spec.js (script: read again on next use) in 49 ms
+2026-11-09 00:35:58.103  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100306
+2026-11-09 00:35:58.108  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100307
+2026-11-09 00:36:14.791  INFO   [dev-reload] moqui_devkit::watch  Dev reload: Calendar.qvue (screen reloaded: 1 cached screen dropped) in 59 ms
+2026-11-09 00:36:43.797  INFO   [dev-reload] moqui_devkit::watch  Dev reload: Calendar.spec.js (script: read again on next use) in 50 ms
+2026-11-09 00:36:58.253  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100308
+2026-11-09 00:36:58.257  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100309
+2026-11-09 00:37:58.431  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100310
+2026-11-09 00:37:58.434  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100311
+2026-11-09 00:38:41.026  INFO   [moqui-request-1] core::context::message  Mapped from the file kind
+2026-11-09 00:38:58.688  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100312
+2026-11-09 00:38:58.697  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100313
+2026-11-09 00:39:58.827  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100314
+2026-11-09 00:39:58.829  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100315
+2026-11-09 00:40:08.839  INFO   [moqui-request-1] core::context::message  Contact number 010-0145 not valid for North America, should not start with 0 or 1
+2026-11-09 00:40:59.084  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100316
+2026-11-09 00:40:59.089  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100317
+2026-11-09 00:41:34.161  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-09 00:41:34.162  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:41:34.162  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100036: the records drive: Folder not found
+2026-11-09 00:41:59.214  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100318
+2026-11-09 00:41:59.217  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100319
+2026-11-09 00:42:33.223  INFO   [moqui-request-0] core::context::message  Saved: UIReview calendar-only event
+2026-11-09 00:42:33.483  ERROR  [moqui-request-4] core::context::message  Folder not found
+2026-11-09 00:42:33.484  WARN   [moqui-request-4] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:42:33.484  WARN   [moqui-request-4] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100042: the records drive: Folder not found
+2026-11-09 00:42:43.326  INFO   [tokio-rt-worker] host::term  browser terminal of joe.developer started at 193x61
+2026-11-09 00:42:59.437  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100320
+2026-11-09 00:42:59.439  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100321
+2026-11-09 00:43:06.079  INFO   [moqui-request-3] core::context::message  Saved: UIReview calendar-only event
+2026-11-09 00:43:06.244  ERROR  [moqui-request-3] core::context::message  Folder not found
+2026-11-09 00:43:06.245  WARN   [moqui-request-3] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:43:06.245  WARN   [moqui-request-3] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100042: the records drive: Folder not found
+2026-11-09 00:43:59.600  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100322
+2026-11-09 00:43:59.612  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100323
+2026-11-09 00:44:45.055  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-09 00:44:45.055  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:44:45.056  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100033: the records drive: Folder not found
+2026-11-09 00:44:59.757  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100324
+2026-11-09 00:44:59.759  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100325
+2026-11-09 00:45:59.896  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100326
+2026-11-09 00:45:59.898  INFO   [moqui-scheduler] core::service::jobs  submitted job job=autoApprove_OrdersDelayed run=100327
+2026-11-09 00:46:33.185  ERROR  [moqui-request-4] core::context::message  Folder not found
+2026-11-09 00:46:33.186  WARN   [moqui-request-4] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:46:33.187  WARN   [moqui-request-4] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100042: the records drive: Folder not found
+2026-11-09 00:47:00.055  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100328
+2026-11-09 00:47:00.059  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100329
+2026-11-09 00:47:13.086  ERROR  [moqui-request-0] core::service::call  Service mantle.search.UniversalSearchServices.search#Universal failed: Error: a field name is missing before ':' at position 0: : Contacts*
+                                                                     |     at parseQuery (native)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/search/UniversalSearchServices.xml#actions-68-9.generated.js:163:67)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/search/UniversalSearchServices.xml#actions-68-9.generated.js:301:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/commons/PaletteServices.xml#actions-363-9.generated.js:7:243)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/commons/PaletteServices.xml#actions-363-9.generated.js:28:3)
+                                                                     |     at getShellSearch (native)
+                                                                     |     at <anonymous> (eval_script:4:45)
+                                                                     |     at <eval> (eval_script:8:3)
+                                                                     | 
+                                                                     |     Rust: crates/moqui-core/src/search/parse.rs:285:5
+                                                                     |     at generated line 163: let lexicalQuery = query.trim() ? ec.search.parseQuery(elasticQueryAutoWildcard(query, false)) : 'match_all'
+                                                                     |     after // the query by mode
+                                                                     |     in service mantle.search.UniversalSearchServices.search#Universal service=mantle.search.UniversalSearchServices.search#Universal
+2026-11-09 00:47:13.087  ERROR  [moqui-request-0] core::context::message  Error: a field name is missing before ':' at position 0: : Contacts*
+2026-11-09 00:47:13.087  WARN   [moqui-request-0] moqui_entity::transaction::manager  Error: a field name is missing before ':' at position 0: : Contacts*
+                                                                                    |     at parseQuery (native)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/search/UniversalSearchServices.xml#actions-68-9.generated.js:163:67)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/search/UniversalSearchServices.xml#actions-68-9.generated.js:301:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/commons/PaletteServices.xml#actions-363-9.generated.js:7:243)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/commons/PaletteServices.xml#actions-363-9.generated.js:28:3)
+                                                                                    |     at getShellSearch (native)
+                                                                                    |     at <anonymous> (eval_script:4:45)
+                                                                                    |     at <eval> (eval_script:8:3)
+                                                                                    | 
+                                                                                    |     Rust: crates/moqui-core/src/search/parse.rs:285:5
+                                                                                    |     at generated line 163: let lexicalQuery = query.trim() ? ec.search.parseQuery(elasticQueryAutoWildcard(query, false)) : 'match_all'
+                                                                                    |     after // the query by mode
+                                                                                    |     in service mantle.search.UniversalSearchServices.search#Universal callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-09 00:47:13.087  ERROR  [moqui-request-0] core::screen::shell  Leaving palette group Records (ironstone.commons.PaletteServices.search#Records) of app Commons out of the search: Error: a field name is missing before ':' at position 0: : Contacts*
+2026-11-09 00:47:13.101  INFO   [moqui-request-0] moqui_drivers::pgwire  postgres NOTICE: text-search query contains only stop words or doesn't contain lexemes, ignored
+2026-11-09 00:47:13.101  INFO   [moqui-request-0] moqui_drivers::pgwire  postgres NOTICE: text-search query contains only stop words or doesn't contain lexemes, ignored
+2026-11-09 00:47:13.101  INFO   [moqui-request-0] moqui_drivers::pgwire  postgres NOTICE: text-search query contains only stop words or doesn't contain lexemes, ignored
+2026-11-09 00:47:13.101  INFO   [moqui-request-0] moqui_drivers::pgwire  postgres NOTICE: text-search query contains only stop words or doesn't contain lexemes, ignored
+2026-11-09 00:47:13.101  INFO   [moqui-request-0] moqui_drivers::pgwire  postgres NOTICE: text-search query contains only stop words or doesn't contain lexemes, ignored
+2026-11-09 00:47:13.101  INFO   [moqui-request-0] moqui_drivers::pgwire  postgres NOTICE: text-search query contains only stop words or doesn't contain lexemes, ignored
+2026-11-09 00:47:13.101  INFO   [moqui-request-0] moqui_drivers::pgwire  postgres NOTICE: text-search query contains only stop words or doesn't contain lexemes, ignored
+2026-11-09 00:47:29.352  INFO   [moqui-request-1] core::context::message  Saved: UIReview calendar-only event
+2026-11-09 00:47:29.585  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-09 00:47:29.586  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:47:29.586  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100043: the records drive: Folder not found
+2026-11-09 00:48:00.248  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100330
+2026-11-09 00:48:00.257  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100331
+2026-11-09 00:49:00.440  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100332
+2026-11-09 00:49:00.444  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100333
+2026-11-09 00:50:00.648  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100334
+2026-11-09 00:50:00.653  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100335
+2026-11-09 00:51:00.815  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100336
+2026-11-09 00:51:00.817  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100337
+2026-11-09 00:52:00.947  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100338
+2026-11-09 00:52:00.951  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100339
+2026-11-09 00:53:01.018  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100340
+2026-11-09 00:53:01.020  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100341
+2026-11-09 00:53:34.098  ERROR  [moqui-request-1] core::context::message  Folder not found
+2026-11-09 00:53:34.098  WARN   [moqui-request-1] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:53:34.099  WARN   [moqui-request-1] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100033: the records drive: Folder not found
+2026-11-09 00:53:47.107  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-09 00:53:47.107  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:53:47.108  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.work.effort.WorkEffort BOSS_DEMO_TODAY_DUE: the records drive: Folder not found
+2026-11-09 00:54:01.184  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100342
+2026-11-09 00:54:01.194  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100343
+2026-11-09 00:55:01.326  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100344
+2026-11-09 00:55:01.331  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100345
+2026-11-09 00:55:45.216  INFO   [moqui-request-1] core::context::message  Saved: UIReview team scheduling · 1 attendees told
+2026-11-09 00:55:45.579  ERROR  [moqui-request-2] core::context::message  Folder not found
+2026-11-09 00:55:45.579  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 00:55:45.580  WARN   [moqui-request-2] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100033: the records drive: Folder not found
+2026-11-09 00:56:01.360  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100346
+2026-11-09 00:56:01.362  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100347
+2026-11-09 00:56:58.218  INFO   [dev-reload] core::service::eca_rules  Loaded 114 Service ECA rules from 29 .secas.xml files, 0 rules have no id, 114 SECA rules active, 0 skipped for an undefined service, in 6ms
+2026-11-09 00:56:58.218  INFO   [dev-reload] core::service::eca_rules  Loaded [2] Email ECA rules from 2 .emecas.xml files
+2026-11-09 00:56:58.219  INFO   [dev-reload] core::service::eca_rules  Loaded [8] git ECA rules from 2 .gitecas.xml files, 0 skipped
+2026-11-09 00:56:58.340  INFO   [dev-reload] moqui_devkit::watch  Dev reload: TaskServices.xml (service file reloaded: 24 services, added 1); List.xml (screen: read again on next use) in 372 ms
+2026-11-09 00:57:01.493  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100348
+2026-11-09 00:57:01.497  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100349
+2026-11-09 00:57:21.683  INFO   [dev-reload] moqui_devkit::watch  Dev reload: List.xml (screen: read again on next use); WorkItemDetail.xml (screen: read again on next use) in 12 ms
+2026-11-09 00:57:24.763  INFO   [dev-reload] moqui_devkit::watch  Dev reload: EventServices.xml (service file reloaded: 13 services); EventDetail.xml (screen: read again on next use) in 354 ms
+2026-11-09 00:57:48.365  INFO   [dev-reload] moqui_devkit::watch  Dev reload: Tasks.spec.js (script: read again on next use) in 4 ms
+2026-11-09 00:58:00.281  INFO   [dev-reload] moqui_devkit::watch  Dev reload: Calendar.qvue (screen: read again on next use) in 3 ms
+2026-11-09 00:58:01.589  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100350
+2026-11-09 00:58:01.590  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100351
+2026-11-09 00:58:14.180  INFO   [dev-reload] moqui_devkit::watch  Dev reload: WorkItemDetail.xml (screen: read again on next use) in 10 ms
+2026-11-09 00:58:41.888  INFO   [dev-reload] moqui_devkit::watch  Dev reload: EventDetail.spec.js (script: read again on next use) in 3 ms
+2026-11-09 00:59:01.709  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100352
+2026-11-09 00:59:01.711  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100353
+2026-11-09 01:00:01.817  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100354
+2026-11-09 01:00:01.818  INFO   [moqui-scheduler] core::service::jobs  submitted job job=autoApprove_OrdersDelayed run=100355
+2026-11-09 01:00:41.279  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-09 01:00:41.279  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 01:00:41.279  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100033: the records drive: Folder not found
+2026-11-09 01:01:01.879  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100356
+2026-11-09 01:01:01.883  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100357
+2026-11-09 01:02:02.025  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100358
+2026-11-09 01:02:02.028  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100359
+2026-11-09 01:02:29.181  INFO   [moqui-request-1] core::context::message  Event cancelled: UIReview team scheduling · 1 attendees told
+2026-11-09 01:02:29.458  ERROR  [moqui-request-1] core::context::message  Folder not found
+2026-11-09 01:02:29.459  WARN   [moqui-request-1] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 01:02:29.459  WARN   [moqui-request-1] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100033: the records drive: Folder not found
+2026-11-09 01:02:29.595  ERROR  [moqui-request-2] core::context::message  Folder not found
+2026-11-09 01:02:29.595  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 01:02:29.596  WARN   [moqui-request-2] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100033: the records drive: Folder not found
+2026-11-09 01:02:58.191  INFO   [dev-reload] moqui_devkit::watch  Dev reload: ScreenTui.js (screen: read again on next use) in 54 ms
+2026-11-09 01:03:02.183  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100360
+2026-11-09 01:03:02.194  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100361
+2026-11-09 01:03:50.006  INFO   [dev-reload] moqui_devkit::watch  Dev reload: EventDetail.spec.js (script: read again on next use) in 59 ms
+2026-11-09 01:03:50.918  INFO   [dev-reload] moqui_devkit::watch  Dev reload: Tasks.spec.js (script: read again on next use) in 59 ms
+2026-11-09 01:04:02.341  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100362
+2026-11-09 01:04:02.344  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100363
+2026-11-09 01:04:04.685  INFO   [tokio-rt-worker] host::term  browser terminal of joe.developer ended after 600s without input
+2026-11-09 01:04:04.686  INFO   [tokio-rt-worker] host::term  browser terminal of joe.developer ended
+2026-11-09 01:05:02.431  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100364
+2026-11-09 01:05:02.436  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100365
+2026-11-09 01:05:53.251  ERROR  [moqui-request-1] core::context::message  Folder not found
+2026-11-09 01:05:53.251  WARN   [moqui-request-1] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 01:05:53.252  WARN   [moqui-request-1] core::script::host::logger  Record files of mantle.work.effort.WorkEffort BOSS_DEMO_TODAY_DUE: the records drive: Folder not found
+2026-11-09 01:05:56.318  ERROR  [moqui-request-4] core::context::message  Folder not found
+2026-11-09 01:05:56.318  WARN   [moqui-request-4] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 01:05:56.319  WARN   [moqui-request-4] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100043: the records drive: Folder not found
+2026-11-09 01:06:02.586  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100366
+2026-11-09 01:06:02.597  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100367
+2026-11-09 01:07:02.725  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100368
+2026-11-09 01:07:02.728  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100369
+2026-11-09 01:07:04.955  INFO   [dev-reload] moqui_devkit::watch  Dev reload: EventDetail.xml (screen reloaded: 3 cached screens dropped) in 60 ms
+2026-11-09 01:08:02.870  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100370
+2026-11-09 01:08:02.872  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100371
+2026-11-09 01:08:30.049  INFO   [moqui-request-5] core::context::message  Saved: UIReview calendar-only event
+2026-11-09 01:08:30.348  ERROR  [moqui-request-1] core::context::message  Folder not found
+2026-11-09 01:08:30.349  WARN   [moqui-request-1] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 01:08:30.349  WARN   [moqui-request-1] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100043: the records drive: Folder not found
+2026-11-09 01:09:03.041  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100372
+2026-11-09 01:09:03.044  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100373
+2026-11-09 01:09:11.457  INFO   [moqui-request-6] core::context::message  Saved: UIReview calendar-only event
+2026-11-09 01:09:11.622  ERROR  [moqui-request-2] core::context::message  Folder not found
+2026-11-09 01:09:11.622  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 01:09:11.623  WARN   [moqui-request-2] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100043: the records drive: Folder not found
+2026-11-09 01:09:49.821  INFO   [moqui-request-3] core::context::message  Saved: UIReview calendar-only event
+2026-11-09 01:09:49.884  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-09 01:09:49.884  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 01:09:49.885  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.work.effort.WorkEffort BOSS_DEMO_TODAY_DUE: the records drive: Folder not found
+2026-11-09 01:09:50.001  ERROR  [moqui-request-1] core::context::message  Folder not found
+2026-11-09 01:09:50.001  WARN   [moqui-request-1] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 01:09:50.002  WARN   [moqui-request-1] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100043: the records drive: Folder not found
+2026-11-09 01:10:03.162  INFO   [moqui-scheduler] core::service::jobs  submitted job job=apply_ChatDndHours run=100374
+2026-11-09 01:10:03.165  INFO   [moqui-scheduler] core::service::jobs  submitted job job=detect_Regressions_5min run=100375
+2026-11-09 01:11:03.332  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100376
+2026-11-09 01:11:03.336  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100377
+2026-11-09 01:11:26.286  INFO   [dev-reload] moqui_devkit::watch  Dev reload: EventServices.xml (service file reloaded: 13 services) in 355 ms
+2026-11-09 01:12:03.474  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100378
+2026-11-09 01:12:03.476  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100379
+2026-11-09 01:12:14.098  INFO   [moqui-request-2] core::context::message  Repeats: Daily, 3 times
+2026-11-09 01:12:14.453  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-09 01:12:14.454  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.impl.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-09 01:12:14.455  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100043: the records drive: Folder not found
+2026-11-09 01:13:03.522  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100380
+2026-11-09 01:13:03.527  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100381
+2026-11-09 01:13:50.397  INFO   [dev-reload] moqui_devkit::watch  Dev reload: EventDetail.xml (screen reloaded: 3 cached screens dropped) in 43 ms
+2026-11-09 01:14:03.603  INFO   [moqui-scheduler] core::service::jobs  submitted job job=evaluate_ReportAlerts_minute run=100382
+2026-11-09 01:14:03.606  INFO   [moqui-scheduler] core::service::jobs  submitted job job=expire_Calls_frequent run=100383
+2026-11-09 01:14:26.257  INFO   [moqui-http] host  HTTP listener stopped, shutting down
+2026-11-09 01:14:26.258  INFO   [moqui-http] host  Sessions flushed
+2026-11-09 01:14:27.212  INFO   [moqui-http] example::example_tool  ExampleTool destroy, counter at 0

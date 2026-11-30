@@ -1,0 +1,72 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 05:05:43.215  WARN   [main] host::test_cmd::fixture  Restoring the test database from <mr-moqui>/runtime/save/test-5d49575c52820843/moqui.dump
+2026-11-10 05:05:49.480  WARN   [main] host::test_cmd::fixture  Restored in 6.3s
+2026-11-10 05:05:50.890  ERROR  [main] core::service::call  Service ironstone.products.VariantServices.create#VariantProducts failed: Error: Preview the selection before generating
+                                                          |     at generate (component://mr-boss/service/ironstone/products/Variants.js:136:44)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Variants.js:324:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:3:111)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:3:146)
+                                                          |     at <eval> (eval_script:11:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Variants.js').execute('generate',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.VariantServices.create#VariantProducts service=ironstone.products.VariantServices.create#VariantProducts
+2026-11-10 05:05:50.890  ERROR  [main] core::context::message  Error: Preview the selection before generating
+2026-11-10 05:05:50.890  WARN   [main] moqui_entity::transaction::manager  Error: Preview the selection before generating
+                                                                         |     at generate (component://mr-boss/service/ironstone/products/Variants.js:136:44)
+                                                                         |     at execute (component://mr-boss/service/ironstone/products/Variants.js:324:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:3:111)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at <anonymous> (eval_script:3:146)
+                                                                         |     at <eval> (eval_script:11:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Variants.js').execute('generate',context))
+                                                                         |     after // begin inline script
+                                                                         |     in service ironstone.products.VariantServices.create#VariantProducts callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:05:50.890  WARN   [main] core::screen::screen_test  Error messages from Products/VariantBuilder/generate: Error: Preview the selection before generating
+2026-11-10 05:05:50.918  ERROR  [main] core::service::call  Service ironstone.products.VariantServices.get#VariantBatch failed: Error: Variant operation is not available
+                                                          |     at operation (component://mr-boss/service/ironstone/products/Variants.js:157:66)
+                                                          |     at getBatch (component://mr-boss/service/ironstone/products/Variants.js:162:25)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/Variants.js:324:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-127-9.generated.js:3:111)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-127-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at <anonymous> (eval_script:3:140)
+                                                          |     at <eval> (eval_script:11:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Variants.js').execute('getBatch',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.VariantServices.get#VariantBatch service=ironstone.products.VariantServices.get#VariantBatch
+2026-11-10 05:05:50.919  ERROR  [main] core::context::message  Error: Variant operation is not available
+2026-11-10 05:05:50.919  WARN   [main] moqui_entity::transaction::manager  Error: Variant operation is not available
+                                                                         |     at operation (component://mr-boss/service/ironstone/products/Variants.js:157:66)
+                                                                         |     at getBatch (component://mr-boss/service/ironstone/products/Variants.js:162:25)
+                                                                         |     at execute (component://mr-boss/service/ironstone/products/Variants.js:324:5)
+                                                                         |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-127-9.generated.js:3:111)
+                                                                         |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-127-9.generated.js:6:3)
+                                                                         |     at call (native)
+                                                                         |     at <anonymous> (eval_script:3:140)
+                                                                         |     at <eval> (eval_script:11:3)
+                                                                         |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Variants.js').execute('getBatch',context))
+                                                                         |     after // begin inline script
+                                                                         |     in service ironstone.products.VariantServices.get#VariantBatch callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:05:50.919  WARN   [main] core::screen::screen_test  Error messages from Products/VariantBuilder/batch: Error: Variant operation is not available
+ProductsVariants > variant JSON transitions report refused requests and preserve a valid generation counterpart  FAILED (1.09s)  mr-boss/test/Products/ProductsVariants.spec.js:365
+
+Failures:
+
+FAILED ProductsVariants > variant JSON transitions report refused requests and preserve a valid generation counterpart
+    [assertion in then at mr-boss/test/Products/ProductsVariants.spec.js:365]
+    Condition not satisfied:
+    
+    refused.status >= 400
+    |       |      |
+    |       200    false
+    {"screenPath":"Products/VariantBuilder/generate","output":"","errorMessages":["Error: Preview the...
+
+1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 8.32s
+
+Feature time by component (serial):
+  mr-boss: 1.1s of 264s
+1 test failure(s)

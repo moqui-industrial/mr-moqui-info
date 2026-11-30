@@ -1,0 +1,7 @@
+2026-11-10 03:51:35.837  INFO   [main] host::test_client  {"weight":{"uomId":"WT_kg","description":"Kilogram","_stamp":"2026-11-10T02:14:33.404Z"},"unitOptions":["Kilogram per cubic meter","Kilogram","Pennyweight","Kilowatt","Kilocalorie","Kilowatt-hour","Kilogram per square centimeter","Kilogram per square meter","Kilopascal"]}
+2026-11-10 03:51:35.845  INFO   [main] host::test_client  {"selectedUnit":{"baseProductId":"UI_REC_1794282692272_5o8bh","changeReason":"","fromDate":"____-__-__ __:__","idValue":"","packProductId":"UI_REC_1794282692272_5o8bh_PACK","quantity":"12","quantityUomId":"WT_kg","thruDate":"____-__-__ __:__"}}
+2026-11-10 03:51:37.498  INFO   [main] host::test_client  {"packProductId":"UI_REC_1794282692272_5o8bh_PACK","baseProductId":"UI_REC_1794282692272_5o8bh","cancelledNoWrite":true,"incompatibleRefused":true,"staleRefused":true,"historyQuantities":[12,18]}
+ContentToolsRecovery > packaging rejects incompatible units and stale changes while cancelled dated edits write nothing  PASSED (5.28s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 5.50s
+Output: /tmp/products-review-native/out/packaging-recovery

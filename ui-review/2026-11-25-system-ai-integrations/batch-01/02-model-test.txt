@@ -1,0 +1,160 @@
+http://coordinator.localhost:18765/qapps/system/Llm/Models/ModelDetail?modelId=default
+Model default answered in 5 ms: Local review fixture response.
+Model default
+Test
+Probe Capabilities
+Calls
+All Models
+expand_less
+
+Effective settings combine the configuration with the database overrides below.
+
+Endpoint
+default
+Provider Model
+ui-review
+Tier
+balanced
+Context / Output
+- / -
+Prices per M
+in -, cached -, cache write -, out - USD
+Reasoning Levels
+none
+Usable
+yes
+From
+conf
+Database overrides
+expand_less
+
+Set a field to override this model's configured value. Leave it empty to use the configuration, then the framework default. Prices are per million tokens in the selected currency.
+
+Save Row
+Identity
+expand_less
+Description
+Endpoint ID
+Provider Model
+Tier
+arrow_drop_down
+Disabled
+arrow_drop_down
+Context and pricing
+expand_less
+Context Window
+Max Output
+Price Input
+Price Output
+Price Cached Input
+Price Cache Write
+Currency Uom ID
+Execution
+expand_less
+Tool Mode
+arrow_drop_down
+Parallel Tool Calls
+arrow_drop_down
+Prompt Variant
+arrow_drop_down
+Reasoning Replay
+arrow_drop_down
+Temperature
+Intent Prefilter
+arrow_drop_down
+Side Calls
+arrow_drop_down
+Advanced limits
+expand_less
+Result Cap Chars
+Screen Size
+List Limit
+Catalog Size
+Max Tool Calls
+Max Concurrency
+Compact High Percent
+Compact Low Percent
+Chars Per Token
+keyboard_arrow_down
+Request patches (advanced)
+Capabilities
+expand_less
+
+A probe's verdict comes with its evidence; a verdict set here is the admin's and no probe replaces it (empty removes it).
+
+Capability
+	
+Verdict
+	
+Source
+	
+Date
+	
+Evidence
+	
+
+
+tools
+	
+Verdict
+arrow_drop_down
+	
+	
+	
+	
+Set
+
+
+parallel-tools
+	
+Verdict
+arrow_drop_down
+	
+	
+	
+	
+Set
+
+
+json-schema
+	
+Verdict
+arrow_drop_down
+	
+	
+	
+	
+Set
+
+
+streaming
+	
+Verdict
+arrow_drop_down
+	
+	
+	
+	
+Set
+
+
+reasoning-replay
+	
+Verdict
+arrow_drop_down
+	
+	
+	
+	
+Set
+
+
+prompt-caching
+	
+Verdict
+arrow_drop_down
+	
+	
+	
+	
+Set

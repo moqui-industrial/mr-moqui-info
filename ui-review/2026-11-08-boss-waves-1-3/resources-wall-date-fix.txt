@@ -1,0 +1,34 @@
+Independent diagnosis: Resources regression wall-date expectation
+
+Evidence: apps-final-calendar.log lines 3415-3427 reports 3405 features,
+3404 passed, with the sole failure at Resources.spec.js:82. The planner
+returned today=2026-11-08 and fromDate=2026-11-02, while the test's
+new Date().toISOString() helper expected Monday 2026-11-09.
+
+Cause: UTC had reached Monday while the logged-in planner user's local
+calendar day was still Sunday. Mantle ResourceServices.get#TeamPlan uses
+ec.l10n.format(ec.user.nowTimestamp, 'yyyy-MM-dd') for its default day;
+the previous test helper used the UTC calendar day instead.
+
+The subsequent focused run found the second part of the mismatch:
+contacts-resources-focused.log lines 161-170 reports Joe allocated 24
+instead of 48 in the planner's November 2 week. ResourceDemoServices
+chooses week0 using Date.now() and a UTC calendar day, so newly loaded
+Joe-on-IRON fixtures started November 9. Its idempotency guard prevents
+reloading them, and ec.user.setEffectiveTime does not affect Date.now().
+
+Repair: only mr-boss/test/Projects/Resources.spec.js changed. The whole
+scenario now anchors its effective clock at local noon on the actual
+Joe-on-IRON demo allocation's first day. Each feature and login change
+reapplies that same clock; feature cleanup restores the normal clock.
+This keeps all users in the demo fixture's week without deleting or
+redating shared fixtures. The expected Monday uses the user wall-date
+captured before the planner request. UTC-noon arithmetic on that supplied
+date-only value remains independent of host timezone and DST offsets.
+All allocation, capacity, access and screen assertions remain unchanged,
+including Joe's 48 hours, Ana's 32-hour capacity, and Bob's week-3 leave.
+No product behavior, fixture records or test budgets changed.
+
+No tests, builds, runtime or database commands were run by this agent.
+The coordinator will run focused Resources/Contacts regressions and the
+full application gate before committing.

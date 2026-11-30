@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-mantle.WorkProjectBilling" tests="7" failures="0" errors="0" skipped="0" time="1.100">
+  <properties><property name="file" value="mr-mantle/test/work/WorkProjectBilling.spec.js"/></properties>
+  <testcase name="a project billed to a client, and its rates: the project&apos;s for everyone (one rate, then a new one from April 10), Joe&apos;s own, project management&apos;s" classname="mr-mantle.WorkProjectBilling" time="0.120"></testcase>
+  <testcase name="logged time is unbilled at its rates, to the cent; a no-charge entry is not; nothing is ready before the weeks are approved" classname="mr-mantle.WorkProjectBilling" time="0.185"></testcase>
+  <testcase name="Joe&apos;s and Bob&apos;s first week approved, John Doe&apos;s waiting: the approved part is ready to invoice" classname="mr-mantle.WorkProjectBilling" time="0.213"></testcase>
+  <testcase name="an invoice from the approved time: an item per entry at its rate, Net 30, linked to the project; that time is no longer unbilled" classname="mr-mantle.WorkProjectBilling" time="0.196"></testcase>
+  <testcase name="Joe&apos;s second week approved and added to the draft by selection; an entry not approved is never billed" classname="mr-mantle.WorkProjectBilling" time="0.079"></testcase>
+  <testcase name="a line removed from the draft frees its time, which is unbilled again" classname="mr-mantle.WorkProjectBilling" time="0.040"></testcase>
+  <testcase name="Home&apos;s unbilled amount counts the project&apos;s for john.doe; a cancelled invoice frees its time, unbilled and ready again" classname="mr-mantle.WorkProjectBilling" time="0.238"></testcase>
+</testsuite>

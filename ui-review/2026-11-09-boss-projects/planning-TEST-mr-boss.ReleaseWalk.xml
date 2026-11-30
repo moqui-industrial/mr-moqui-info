@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.ReleaseWalk" tests="6" failures="0" errors="0" skipped="0" time="2.104">
+  <properties><property name="file" value="mr-boss/acceptance/Projects/ReleaseWalk.spec.js"/></properties>
+  <testcase name="joe makes a release and a milestone on the project&apos;s Roadmap tab; bob, not on the project, may not, and sees neither" classname="mr-boss.ReleaseWalk" time="0.486"></testcase>
+  <testcase name="joe puts the work items in the release on ReleaseDetail, by type; one taken out of the milestone comes back" classname="mr-boss.ReleaseWalk" time="0.554"></testcase>
+  <testcase name="john sets up the project&apos;s documentation in its repository on the Docs tab; joe, not managing it, may not" classname="mr-boss.ReleaseWalk" time="0.185"></testcase>
+  <testcase name="joe generates the release notes, saves them, and publishes them to the docs space and CHANGELOG.md; the Docs tab shows the page" classname="mr-boss.ReleaseWalk" time="0.399"></testcase>
+  <testcase name="joe releases 1.0: a tag v1.0 at main, the unfinished item out of any release, the release complete" classname="mr-boss.ReleaseWalk" time="0.150"></testcase>
+  <testcase name="the demo&apos;s IRON: its Roadmap tab with the sprints, its Docs tab with the space in the repository iron and a linked page" classname="mr-boss.ReleaseWalk" time="0.040"></testcase>
+</testsuite>

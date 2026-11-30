@@ -1,0 +1,1136 @@
+ProductsPriceFixtures > the sample sale is available to scoped transaction statistics  PASSED (0.02s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 1.03s
+2026-11-10 04:43:07.622  WARN   [moqui-http] moqui_llm::run::pool  the agent pool runs 2 of the 8 concurrent runs llm-facade limits max-concurrent-runs asks for: the connection pool has room for no more beside the request and service workers
+Serving http://127.0.0.1:57820 (Ctrl-C to stop)
+2026-11-10 04:45:20.285  ERROR  [moqui-request-4] core::web  Internal error processing request: Error: This action is not available in Products
+                                                           |     at <anonymous> (eval_script:3:50)
+                                                           |     at <eval> (eval_script:14:3)
+                                                           |     at generated line 3: if (appRoot !== 'Accounting') throw new Error('This action is not available in ' + appRoot)
+                                                           |     after // begin inline script
+2026-11-10 04:45:20.285  ERROR  [moqui-request-4] core::web  Internal error processing request: Error: This action is not available in Products
+                                                           |     at <anonymous> (eval_script:3:50)
+                                                           |     at <eval> (eval_script:14:3)
+                                                           |     at generated line 3: if (appRoot !== 'Accounting') throw new Error('This action is not available in ' + appRoot)
+                                                           |     after // begin inline script
+2026-11-10 04:45:20.289  WARN   [moqui-request-1] core::context::factory  artifact authorization failed stack=AT_XML_SCREEN:component://mr-boss/screen/Shared/InventoryValuation.xml:view, AT_XML_SCREEN:component://mr-boss/screen/Products.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot/apps.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot.xml:view
+2026-11-10 04:45:20.305  WARN   [moqui-request-5] core::context::factory  artifact authorization failed stack=AT_XML_SCREEN:component://mr-boss/screen/Shared/InventoryValuation.xml:view, AT_XML_SCREEN:component://mr-boss/screen/Products.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot/apps.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot.xml:view
+2026-11-10 04:45:20.314  WARN   [moqui-request-1] core::context::factory  artifact authorization failed stack=AT_XML_SCREEN:component://mr-boss/screen/Shared/InventoryValuation.xml:view, AT_XML_SCREEN:component://mr-boss/screen/Products.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot/apps.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot.xml:view
+2026-11-10 04:45:50.413  ERROR  [moqui-request-4] core::context::message  Field cannot be empty (field recordId)
+2026-11-10 04:45:50.413  WARN   [moqui-request-4] core::service::call  not run, input failed validation: Field cannot be empty (for field recordId) service=ironstone.products.CatalogServices.get#CatalogRecord
+2026-11-10 04:45:50.413  WARN   [moqui-request-4] core::service::call  Found error(s) before service ironstone.products.CatalogServices.get#SharedContext, so not running service service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 04:45:50.417  ERROR  [moqui-request-4] core::web  Error found when sending JSON, the JSON is not a map so no errors were added: Field cannot be empty(for field Record ID of service Ironstone Products Catalog Services Get Catalog Record
+2026-11-10 04:45:54.573  ERROR  [moqui-request-1] core::web  Internal error processing request: Error: This action is not available in Products
+                                                           |     at <anonymous> (eval_script:3:50)
+                                                           |     at <eval> (eval_script:14:3)
+                                                           |     at generated line 3: if (appRoot !== 'Accounting') throw new Error('This action is not available in ' + appRoot)
+                                                           |     after // begin inline script
+2026-11-10 04:45:54.574  ERROR  [moqui-request-1] core::web  Internal error processing request: Error: This action is not available in Products
+                                                           |     at <anonymous> (eval_script:3:50)
+                                                           |     at <eval> (eval_script:14:3)
+                                                           |     at generated line 3: if (appRoot !== 'Accounting') throw new Error('This action is not available in ' + appRoot)
+                                                           |     after // begin inline script
+2026-11-10 04:45:54.576  WARN   [moqui-request-3] core::context::factory  artifact authorization failed stack=AT_XML_SCREEN:component://mr-boss/screen/Shared/InventoryValuation.xml:view, AT_XML_SCREEN:component://mr-boss/screen/Products.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot/apps.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot.xml:view
+2026-11-10 04:45:54.583  WARN   [moqui-request-2] core::context::factory  artifact authorization failed stack=AT_XML_SCREEN:component://mr-boss/screen/Shared/InventoryValuation.xml:view, AT_XML_SCREEN:component://mr-boss/screen/Products.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot/apps.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot.xml:view
+2026-11-10 04:45:54.588  WARN   [moqui-request-7] core::context::factory  artifact authorization failed stack=AT_XML_SCREEN:component://mr-boss/screen/Shared/InventoryValuation.xml:view, AT_XML_SCREEN:component://mr-boss/screen/Products.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot/apps.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot.xml:view
+2026-11-10 04:45:58.072  ERROR  [moqui-request-3] core::web  Internal error processing request: the transaction's writes before the data feed failed: postgres execute: insert or update on table "product_uom_dimension" violates foreign key constraint "productuomdimensionmarketsegment": db error: ERROR: insert or update on table "product_uom_dimension" violates foreign key constraint "productuomdimensionmarketsegment"
+                                                           | DETAIL: Key (market_segment_id)=(FOLLOWUP_A) is not present in table "market_segment".: the transaction's writes before the data feed failed: postgres execute: insert or update on table "product_uom_dimension" violates foreign key constraint "productuomdimensionmarketsegment": db error: ERROR: insert or update on table "product_uom_dimension" violates foreign key constraint "productuomdimensionmarketsegment"
+                                                           | DETAIL: Key (market_segment_id)=(FOLLOWUP_A) is not present in table "market_segment".: postgres execute: insert or update on table "product_uom_dimension" violates foreign key constraint "productuomdimensionmarketsegment": db error: ERROR: insert or update on table "product_uom_dimension" violates foreign key constraint "productuomdimensionmarketsegment"
+                                                           | DETAIL: Key (market_segment_id)=(FOLLOWUP_A) is not present in table "market_segment".
+                                                           |     Rust: crates/moqui-drivers/src/pgwire.rs:237:9
+2026-11-10 04:45:58.072  ERROR  [moqui-request-3] core::web  Internal error processing request: the transaction's writes before the data feed failed: postgres execute: insert or update on table "product_uom_dimension" violates foreign key constraint "productuomdimensionmarketsegment": db error: ERROR: insert or update on table "product_uom_dimension" violates foreign key constraint "productuomdimensionmarketsegment"
+                                                           | DETAIL: Key (market_segment_id)=(FOLLOWUP_A) is not present in table "market_segment".: the transaction's writes before the data feed failed: postgres execute: insert or update on table "product_uom_dimension" violates foreign key constraint "productuomdimensionmarketsegment": db error: ERROR: insert or update on table "product_uom_dimension" violates foreign key constraint "productuomdimensionmarketsegment"
+                                                           | DETAIL: Key (market_segment_id)=(FOLLOWUP_A) is not present in table "market_segment".: postgres execute: insert or update on table "product_uom_dimension" violates foreign key constraint "productuomdimensionmarketsegment": db error: ERROR: insert or update on table "product_uom_dimension" violates foreign key constraint "productuomdimensionmarketsegment"
+                                                           | DETAIL: Key (market_segment_id)=(FOLLOWUP_A) is not present in table "market_segment".
+                                                           |     Rust: crates/moqui-drivers/src/pgwire.rs:237:9
+2026-11-10 04:46:07.413  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 04:46:07.414  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 04:46:07.414  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100359 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 04:46:07.415  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 04:46:07.415  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 04:46:07.416  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100360 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 04:47:58.783  ERROR  [moqui-request-5] core::service::call  Service mantle.product.ProductImportServices.apply#CatalogImport failed: Error: This import kind needs its own edit authority
+                                                                     |     at kind (component://mr-mantle/service/mantle/product/CatalogImport.js:34:24)
+                                                                     |     at job (component://mr-mantle/service/mantle/product/CatalogImport.js:73:19)
+                                                                     |     at apply (component://mr-mantle/service/mantle/product/CatalogImport.js:438:18)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-339-9.generated.js:3:114)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-339-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:145)
+                                                                     |     at <eval> (eval_script:8:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('apply',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ProductImportServices.apply#CatalogImport service=mantle.product.ProductImportServices.apply#CatalogImport
+2026-11-10 04:47:58.783  ERROR  [moqui-request-5] core::context::message  Error: This import kind needs its own edit authority
+2026-11-10 04:47:58.783  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error: This import kind needs its own edit authority
+                                                                                    |     at kind (component://mr-mantle/service/mantle/product/CatalogImport.js:34:24)
+                                                                                    |     at job (component://mr-mantle/service/mantle/product/CatalogImport.js:73:19)
+                                                                                    |     at apply (component://mr-mantle/service/mantle/product/CatalogImport.js:438:18)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-339-9.generated.js:3:114)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-339-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:145)
+                                                                                    |     at <eval> (eval_script:8:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('apply',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.ProductImportServices.apply#CatalogImport callsite=crates/moqui-entity/src/transaction/manager.rs:1181 error=
+2026-11-10 04:48:07.598  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 04:48:07.598  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 04:48:07.598  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100364 errors=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 04:49:01.355  ERROR  [moqui-request-2] core::service::call  Service mantle.product.ProductServices.store#FeatureInteraction failed: Error: Feature dependency conflicts with incompatible rule FOLLOWUP_CAT_RULE_A_mwa7n0jo → FOLLOWUP_CAT_RULE_C_mwa7n0jo
+                                                                     |     at validateRules (component://mr-mantle/service/mantle/product/FeaturePolicy.js:31:28)
+                                                                     |     at store (component://mr-mantle/service/mantle/product/FeaturePolicy.js:62:46)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/FeaturePolicy.js:105:9)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-98-9.generated.js:3:114)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-98-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Taxonomy.js:15:18)
+                                                                     |     at storeInteraction (component://mr-boss/service/ironstone/products/Taxonomy.js:777:5)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Taxonomy.js:854:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-204-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-204-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:122)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/FeaturePolicy.js').execute('store',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ProductServices.store#FeatureInteraction service=mantle.product.ProductServices.store#FeatureInteraction
+2026-11-10 04:49:01.355  ERROR  [moqui-request-2] core::context::message  Error: Feature dependency conflicts with incompatible rule FOLLOWUP_CAT_RULE_A_mwa7n0jo → FOLLOWUP_CAT_RULE_C_mwa7n0jo
+2026-11-10 04:49:01.355  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error: Feature dependency conflicts with incompatible rule FOLLOWUP_CAT_RULE_A_mwa7n0jo → FOLLOWUP_CAT_RULE_C_mwa7n0jo
+                                                                                    |     at validateRules (component://mr-mantle/service/mantle/product/FeaturePolicy.js:31:28)
+                                                                                    |     at store (component://mr-mantle/service/mantle/product/FeaturePolicy.js:62:46)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/FeaturePolicy.js:105:9)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-98-9.generated.js:3:114)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-98-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at call (component://mr-boss/service/ironstone/products/Taxonomy.js:15:18)
+                                                                                    |     at storeInteraction (component://mr-boss/service/ironstone/products/Taxonomy.js:777:5)
+                                                                                    |     at execute (component://mr-boss/service/ironstone/products/Taxonomy.js:854:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-204-9.generated.js:3:111)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-204-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:122)
+                                                                                    |     at <eval> (eval_script:7:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/FeaturePolicy.js').execute('store',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.ProductServices.store#FeatureInteraction callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:49:07.712  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=expire_Recordings_hourly error=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 04:49:07.712  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 04:49:07.713  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=expire_Recordings_hourly run=100366 errors=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 04:49:34.040  ERROR  [moqui-request-5] core::service::call  Service mantle.product.ProductImportServices.stage#CatalogImport failed: Error: Import files may contain at most 2 MiB
+                                                                     |     at stage (component://mr-mantle/service/mantle/product/CatalogImport.js:81:61)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-135-9.generated.js:3:114)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-135-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:145)
+                                                                     |     at <eval> (eval_script:8:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('stage',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ProductImportServices.stage#CatalogImport service=mantle.product.ProductImportServices.stage#CatalogImport
+2026-11-10 04:49:34.040  ERROR  [moqui-request-5] core::context::message  Error: Import files may contain at most 2 MiB
+2026-11-10 04:49:34.040  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error: Import files may contain at most 2 MiB
+                                                                                    |     at stage (component://mr-mantle/service/mantle/product/CatalogImport.js:81:61)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-135-9.generated.js:3:114)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-135-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:145)
+                                                                                    |     at <eval> (eval_script:8:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('stage',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.ProductImportServices.stage#CatalogImport callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:49:34.545  ERROR  [moqui-request-2] core::service::call  Service mantle.product.ProductImportServices.stage#CatalogImport failed: Error: Import at most 5000 data rows
+                                                                     |     at line (component://mr-mantle/service/mantle/product/CatalogCsv.js:27:55)
+                                                                     |     at parse (component://mr-mantle/service/mantle/product/CatalogCsv.js:56:44)
+                                                                     |     at stage (component://mr-mantle/service/mantle/product/CatalogImport.js:92:29)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-135-9.generated.js:3:114)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-135-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:145)
+                                                                     |     at <eval> (eval_script:8:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('stage',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ProductImportServices.stage#CatalogImport service=mantle.product.ProductImportServices.stage#CatalogImport
+2026-11-10 04:49:34.545  ERROR  [moqui-request-2] core::context::message  Error: Import at most 5000 data rows
+2026-11-10 04:49:34.545  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error: Import at most 5000 data rows
+                                                                                    |     at line (component://mr-mantle/service/mantle/product/CatalogCsv.js:27:55)
+                                                                                    |     at parse (component://mr-mantle/service/mantle/product/CatalogCsv.js:56:44)
+                                                                                    |     at stage (component://mr-mantle/service/mantle/product/CatalogImport.js:92:29)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-135-9.generated.js:3:114)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-135-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:145)
+                                                                                    |     at <eval> (eval_script:8:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('stage',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.ProductImportServices.stage#CatalogImport callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:49:34.950  ERROR  [moqui-request-0] core::service::call  Service mantle.product.ProductImportServices.stage#CatalogImport failed: Error: The file is not valid UTF-8 at byte 24
+                                                                     |     at validateUtf8 (component://mr-mantle/service/mantle/product/CatalogCsv.js:89:28)
+                                                                     |     at stage (component://mr-mantle/service/mantle/product/CatalogImport.js:85:31)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-135-9.generated.js:3:114)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-135-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:145)
+                                                                     |     at <eval> (eval_script:8:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('stage',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ProductImportServices.stage#CatalogImport service=mantle.product.ProductImportServices.stage#CatalogImport
+2026-11-10 04:49:34.950  ERROR  [moqui-request-0] core::context::message  Error: The file is not valid UTF-8 at byte 24
+2026-11-10 04:49:34.950  WARN   [moqui-request-0] moqui_entity::transaction::manager  Error: The file is not valid UTF-8 at byte 24
+                                                                                    |     at validateUtf8 (component://mr-mantle/service/mantle/product/CatalogCsv.js:89:28)
+                                                                                    |     at stage (component://mr-mantle/service/mantle/product/CatalogImport.js:85:31)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-135-9.generated.js:3:114)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-135-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:145)
+                                                                                    |     at <eval> (eval_script:8:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('stage',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.ProductImportServices.stage#CatalogImport callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:49:57.439  ERROR  [moqui-request-5] core::service::call  Service ironstone.products.CatalogServices.delete#UnusedDraft failed: Error: Only unused drafts may be deleted
+                                                                     |     at deleteProduct (component://mr-boss/service/ironstone/products/Catalog.js:282:61)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:835:9)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Catalog.js:851:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-319-9.generated.js:3:110)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-319-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:143)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('deleteProduct', context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.CatalogServices.delete#UnusedDraft service=ironstone.products.CatalogServices.delete#UnusedDraft
+2026-11-10 04:49:57.439  ERROR  [moqui-request-5] core::context::message  Error: Only unused drafts may be deleted
+2026-11-10 04:49:57.439  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error: Only unused drafts may be deleted
+                                                                                    |     at deleteProduct (component://mr-boss/service/ironstone/products/Catalog.js:282:61)
+                                                                                    |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:835:9)
+                                                                                    |     at run (component://mr-boss/service/ironstone/products/Catalog.js:851:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-319-9.generated.js:3:110)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-319-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:143)
+                                                                                    |     at <eval> (eval_script:7:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('deleteProduct', context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service ironstone.products.CatalogServices.delete#UnusedDraft callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:49:57.668  ERROR  [moqui-request-3] core::context::message  Product REVIEW_VIRT_3AXIS_BL_REVIEW_FAB_A_L (PrdObsolete): Obsolete product
+2026-11-10 04:49:57.668  WARN   [moqui-request-3] moqui_entity::transaction::manager  Error running service mantle.product.ProductServices.check#OrderProductUsable (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 04:50:02.002  ERROR  [moqui-request-2] core::service::call  Service mantle.product.ProductServices.store#FeatureInteraction failed: Error: Feature dependency conflicts with incompatible rule FOLLOWUP_CAT_RULE_A_mwa7obcx → FOLLOWUP_CAT_RULE_C_mwa7obcx
+                                                                     |     at validateRules (component://mr-mantle/service/mantle/product/FeaturePolicy.js:31:28)
+                                                                     |     at store (component://mr-mantle/service/mantle/product/FeaturePolicy.js:62:46)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/FeaturePolicy.js:105:9)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-98-9.generated.js:3:114)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-98-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Taxonomy.js:15:18)
+                                                                     |     at storeInteraction (component://mr-boss/service/ironstone/products/Taxonomy.js:777:5)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Taxonomy.js:854:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-204-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-204-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:122)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/FeaturePolicy.js').execute('store',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ProductServices.store#FeatureInteraction service=mantle.product.ProductServices.store#FeatureInteraction
+2026-11-10 04:50:02.002  ERROR  [moqui-request-2] core::context::message  Error: Feature dependency conflicts with incompatible rule FOLLOWUP_CAT_RULE_A_mwa7obcx → FOLLOWUP_CAT_RULE_C_mwa7obcx
+2026-11-10 04:50:02.002  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error: Feature dependency conflicts with incompatible rule FOLLOWUP_CAT_RULE_A_mwa7obcx → FOLLOWUP_CAT_RULE_C_mwa7obcx
+                                                                                    |     at validateRules (component://mr-mantle/service/mantle/product/FeaturePolicy.js:31:28)
+                                                                                    |     at store (component://mr-mantle/service/mantle/product/FeaturePolicy.js:62:46)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/FeaturePolicy.js:105:9)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-98-9.generated.js:3:114)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-98-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at call (component://mr-boss/service/ironstone/products/Taxonomy.js:15:18)
+                                                                                    |     at storeInteraction (component://mr-boss/service/ironstone/products/Taxonomy.js:777:5)
+                                                                                    |     at execute (component://mr-boss/service/ironstone/products/Taxonomy.js:854:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-204-9.generated.js:3:111)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-204-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:122)
+                                                                                    |     at <eval> (eval_script:7:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/FeaturePolicy.js').execute('store',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.ProductServices.store#FeatureInteraction callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:50:29.131  ERROR  [moqui-request-5] core::service::call  Service mantle.product.PriceServices.store#ProductPriceRule failed: Error: Another rule has this effective sequence
+                                                                     |     at validateRule (component://mr-mantle/service/mantle/product/PriceLists.js:338:28)
+                                                                     |     at storeRule (component://mr-mantle/service/mantle/product/PriceLists.js:380:17)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/PriceLists.js:506:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-378-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-378-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:114)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PriceLists.js').execute('storeRule',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.PriceServices.store#ProductPriceRule service=mantle.product.PriceServices.store#ProductPriceRule
+2026-11-10 04:50:29.132  ERROR  [moqui-request-5] core::context::message  Error: Another rule has this effective sequence
+2026-11-10 04:50:29.132  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error: Another rule has this effective sequence
+                                                                                    |     at validateRule (component://mr-mantle/service/mantle/product/PriceLists.js:338:28)
+                                                                                    |     at storeRule (component://mr-mantle/service/mantle/product/PriceLists.js:380:17)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/PriceLists.js:506:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-378-9.generated.js:3:111)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-378-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:114)
+                                                                                    |     at <eval> (eval_script:7:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PriceLists.js').execute('storeRule',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.PriceServices.store#ProductPriceRule callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:50:31.579  ERROR  [moqui-request-3] core::service::call  Service mantle.product.PriceServices.store#ProductPriceRule failed: Error: Maximum quantity must be above the minimum
+                                                                     |     at validateRule (component://mr-mantle/service/mantle/product/PriceLists.js:291:24)
+                                                                     |     at storeRule (component://mr-mantle/service/mantle/product/PriceLists.js:380:17)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/PriceLists.js:506:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-378-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-378-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:114)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PriceLists.js').execute('storeRule',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.PriceServices.store#ProductPriceRule service=mantle.product.PriceServices.store#ProductPriceRule
+2026-11-10 04:50:31.579  ERROR  [moqui-request-3] core::context::message  Error: Maximum quantity must be above the minimum
+2026-11-10 04:50:31.579  WARN   [moqui-request-3] moqui_entity::transaction::manager  Error: Maximum quantity must be above the minimum
+                                                                                    |     at validateRule (component://mr-mantle/service/mantle/product/PriceLists.js:291:24)
+                                                                                    |     at storeRule (component://mr-mantle/service/mantle/product/PriceLists.js:380:17)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/PriceLists.js:506:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-378-9.generated.js:3:111)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-378-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:114)
+                                                                                    |     at <eval> (eval_script:7:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PriceLists.js').execute('storeRule',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.PriceServices.store#ProductPriceRule callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:51:07.915  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 04:51:07.915  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 04:51:07.916  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 04:51:07.916  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 04:51:07.916  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100369 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 04:51:07.916  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100370 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 04:51:11.271  ERROR  [moqui-request-0] core::service::call  Service mantle.product.PriceServices.store#ProductPriceRule failed: Error: Another rule has this effective sequence
+                                                                     |     at validateRule (component://mr-mantle/service/mantle/product/PriceLists.js:338:28)
+                                                                     |     at storeRule (component://mr-mantle/service/mantle/product/PriceLists.js:380:17)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/PriceLists.js:506:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-378-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-378-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:114)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PriceLists.js').execute('storeRule',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.PriceServices.store#ProductPriceRule service=mantle.product.PriceServices.store#ProductPriceRule
+2026-11-10 04:51:11.271  ERROR  [moqui-request-0] core::context::message  Error: Another rule has this effective sequence
+2026-11-10 04:51:11.271  WARN   [moqui-request-0] moqui_entity::transaction::manager  Error: Another rule has this effective sequence
+                                                                                    |     at validateRule (component://mr-mantle/service/mantle/product/PriceLists.js:338:28)
+                                                                                    |     at storeRule (component://mr-mantle/service/mantle/product/PriceLists.js:380:17)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/PriceLists.js:506:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-378-9.generated.js:3:111)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-378-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:114)
+                                                                                    |     at <eval> (eval_script:7:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PriceLists.js').execute('storeRule',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.PriceServices.store#ProductPriceRule callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:51:13.713  ERROR  [moqui-request-5] core::service::call  Service mantle.product.PriceServices.store#ProductPriceRule failed: Error: Maximum quantity must be above the minimum
+                                                                     |     at validateRule (component://mr-mantle/service/mantle/product/PriceLists.js:291:24)
+                                                                     |     at storeRule (component://mr-mantle/service/mantle/product/PriceLists.js:380:17)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/PriceLists.js:506:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-378-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-378-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:114)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PriceLists.js').execute('storeRule',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.PriceServices.store#ProductPriceRule service=mantle.product.PriceServices.store#ProductPriceRule
+2026-11-10 04:51:13.713  ERROR  [moqui-request-5] core::context::message  Error: Maximum quantity must be above the minimum
+2026-11-10 04:51:13.713  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error: Maximum quantity must be above the minimum
+                                                                                    |     at validateRule (component://mr-mantle/service/mantle/product/PriceLists.js:291:24)
+                                                                                    |     at storeRule (component://mr-mantle/service/mantle/product/PriceLists.js:380:17)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/PriceLists.js:506:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-378-9.generated.js:3:111)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-378-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:114)
+                                                                                    |     at <eval> (eval_script:7:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PriceLists.js').execute('storeRule',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.PriceServices.store#ProductPriceRule callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:51:15.228  ERROR  [moqui-request-5] core::service::call  Service mantle.product.ProductServices.store#FeatureInteraction failed: Error: Feature dependency conflicts with incompatible rule FOLLOWUP_CAT_RULE_A_mwa7pvk6 → FOLLOWUP_CAT_RULE_C_mwa7pvk6
+                                                                     |     at validateRules (component://mr-mantle/service/mantle/product/FeaturePolicy.js:31:28)
+                                                                     |     at store (component://mr-mantle/service/mantle/product/FeaturePolicy.js:62:46)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/FeaturePolicy.js:105:9)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-98-9.generated.js:3:114)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-98-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Taxonomy.js:15:18)
+                                                                     |     at storeInteraction (component://mr-boss/service/ironstone/products/Taxonomy.js:777:5)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Taxonomy.js:854:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-204-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-204-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:122)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/FeaturePolicy.js').execute('store',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ProductServices.store#FeatureInteraction service=mantle.product.ProductServices.store#FeatureInteraction
+2026-11-10 04:51:15.228  ERROR  [moqui-request-5] core::context::message  Error: Feature dependency conflicts with incompatible rule FOLLOWUP_CAT_RULE_A_mwa7pvk6 → FOLLOWUP_CAT_RULE_C_mwa7pvk6
+2026-11-10 04:51:15.228  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error: Feature dependency conflicts with incompatible rule FOLLOWUP_CAT_RULE_A_mwa7pvk6 → FOLLOWUP_CAT_RULE_C_mwa7pvk6
+                                                                                    |     at validateRules (component://mr-mantle/service/mantle/product/FeaturePolicy.js:31:28)
+                                                                                    |     at store (component://mr-mantle/service/mantle/product/FeaturePolicy.js:62:46)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/FeaturePolicy.js:105:9)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-98-9.generated.js:3:114)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-98-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at call (component://mr-boss/service/ironstone/products/Taxonomy.js:15:18)
+                                                                                    |     at storeInteraction (component://mr-boss/service/ironstone/products/Taxonomy.js:777:5)
+                                                                                    |     at execute (component://mr-boss/service/ironstone/products/Taxonomy.js:854:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-204-9.generated.js:3:111)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-204-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:122)
+                                                                                    |     at <eval> (eval_script:7:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/FeaturePolicy.js').execute('store',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.ProductServices.store#FeatureInteraction callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:51:16.767  ERROR  [moqui-request-2] core::service::call  Service ironstone.products.FeatureServices.delete#UnusedFeature failed: Error: This catalog master is used by mantle.product.feature.ProductFeatureAppl; end its relationships instead
+                                                                     |     at deleteMaster (component://mr-boss/service/ironstone/products/Taxonomy.js:740:28)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Taxonomy.js:854:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-126-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-126-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:118)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Taxonomy.js').execute('deleteMaster',Object.assign({},context,{kind:'feature'})))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.FeatureServices.delete#UnusedFeature service=ironstone.products.FeatureServices.delete#UnusedFeature
+2026-11-10 04:51:16.767  ERROR  [moqui-request-2] core::context::message  Error: This catalog master is used by mantle.product.feature.ProductFeatureAppl; end its relationships instead
+2026-11-10 04:51:16.767  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error: This catalog master is used by mantle.product.feature.ProductFeatureAppl; end its relationships instead
+                                                                                    |     at deleteMaster (component://mr-boss/service/ironstone/products/Taxonomy.js:740:28)
+                                                                                    |     at execute (component://mr-boss/service/ironstone/products/Taxonomy.js:854:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-126-9.generated.js:3:111)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-126-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:118)
+                                                                                    |     at <eval> (eval_script:7:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Taxonomy.js').execute('deleteMaster',Object.assign({},context,{kind:'feature'})))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service ironstone.products.FeatureServices.delete#UnusedFeature callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:52:08.166  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_SipRegistrations error=no service named org.moqui.impl.SipDeviceServices.expire#SipRegistrations
+2026-11-10 04:52:08.166  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.SipDeviceServices.expire#SipRegistrations
+2026-11-10 04:52:08.167  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_SipRegistrations run=100372 errors=no service named org.moqui.impl.SipDeviceServices.expire#SipRegistrations
+2026-11-10 04:53:08.415  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 04:53:08.415  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 04:53:08.415  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100374 errors=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 04:53:16.383  ERROR  [moqui-request-3] core::service::call  Service mantle.product.CostServices.preview#ProductCostRollup failed: Error: Incompatible units LEN_m and WT_g
+                                                                     |     at convert (component://mr-mantle/service/mantle/product/MethodPolicy.js:100:61)
+                                                                     |     at convert (component://mr-mantle/service/mantle/product/CostPolicy.js:92:47)
+                                                                     |     at validateHeader (component://mr-mantle/service/mantle/product/Costs.js:155:25)
+                                                                     |     at normalizeRequest (component://mr-mantle/service/mantle/product/Costs.js:624:19)
+                                                                     |     at calculate (component://mr-mantle/service/mantle/product/Costs.js:635:35)
+                                                                     |     at preview (component://mr-mantle/service/mantle/product/Costs.js:987:29)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/Costs.js:1275:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CostServices.xml#actions-196-9.generated.js:3:106)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CostServices.xml#actions-196-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                                     |     at call (component://mr-mantle/service/mantle/product/CostPolicy.js:6:40)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Costs.js:9:47)
+                                                                     |     at native (component://mr-boss/service/ironstone/products/Costs.js:98:25)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Costs.js:175:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CostServices.xml#actions-140-9.generated.js:3:108)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CostServices.xml#actions-140-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:139)
+                                                                     |     at <eval> (eval_script:9:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Costs.js').execute('preview',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.CostServices.preview#ProductCostRollup service=mantle.product.CostServices.preview#ProductCostRollup
+2026-11-10 04:53:16.383  ERROR  [moqui-request-3] core::context::message  Error: Incompatible units LEN_m and WT_g
+2026-11-10 04:53:16.383  ERROR  [moqui-request-3] core::service::call  Service ironstone.products.CostServices.preview#CostRollup failed: Error: Error: Incompatible units LEN_m and WT_g
+                                                                     |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:7:47)
+                                                                     |     at call (component://mr-mantle/service/mantle/product/CostPolicy.js:6:40)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Costs.js:9:47)
+                                                                     |     at native (component://mr-boss/service/ironstone/products/Costs.js:98:25)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Costs.js:175:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CostServices.xml#actions-140-9.generated.js:3:108)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CostServices.xml#actions-140-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:139)
+                                                                     |     at <eval> (eval_script:9:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Costs.js').execute('preview',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.CostServices.preview#CostRollup service=ironstone.products.CostServices.preview#CostRollup
+2026-11-10 04:53:16.383  ERROR  [moqui-request-3] core::context::message  Error: Error: Incompatible units LEN_m and WT_g
+2026-11-10 04:53:16.383  WARN   [moqui-request-3] moqui_entity::transaction::manager  Error: Incompatible units LEN_m and WT_g
+                                                                                    |     at convert (component://mr-mantle/service/mantle/product/MethodPolicy.js:100:61)
+                                                                                    |     at convert (component://mr-mantle/service/mantle/product/CostPolicy.js:92:47)
+                                                                                    |     at validateHeader (component://mr-mantle/service/mantle/product/Costs.js:155:25)
+                                                                                    |     at normalizeRequest (component://mr-mantle/service/mantle/product/Costs.js:624:19)
+                                                                                    |     at calculate (component://mr-mantle/service/mantle/product/Costs.js:635:35)
+                                                                                    |     at preview (component://mr-mantle/service/mantle/product/Costs.js:987:29)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/Costs.js:1275:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CostServices.xml#actions-196-9.generated.js:3:106)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CostServices.xml#actions-196-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                                                    |     at call (component://mr-mantle/service/mantle/product/CostPolicy.js:6:40)
+                                                                                    |     at call (component://mr-boss/service/ironstone/products/Costs.js:9:47)
+                                                                                    |     at native (component://mr-boss/service/ironstone/products/Costs.js:98:25)
+                                                                                    |     at run (component://mr-boss/service/ironstone/products/Costs.js:175:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CostServices.xml#actions-140-9.generated.js:3:108)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CostServices.xml#actions-140-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:139)
+                                                                                    |     at <eval> (eval_script:9:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Costs.js').execute('preview',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.CostServices.preview#ProductCostRollup callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:53:17.513  WARN   [moqui-request-3] core::context::factory  artifact authorization failed stack=AT_XML_SCREEN:component://mr-boss/screen/Products.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot/apps.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot.xml:view
+2026-11-10 04:54:08.536  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_Recordings_hourly error=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 04:54:08.536  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 04:54:08.537  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_Recordings_hourly run=100376 errors=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 04:54:33.818  ERROR  [moqui-request-1] core::context::message  Folder not found
+2026-11-10 04:54:33.818  WARN   [moqui-request-1] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 04:54:33.818  WARN   [moqui-request-1] core::script::host::logger  Record files of mantle.product.Product UI_FU_DOC_mwa7u6tf: the records drive: Folder not found
+2026-11-10 04:54:48.417  ERROR  [moqui-request-2] core::service::call  Service mantle.product.CostServices.preview#ProductCostRollup failed: Error: Incompatible units LEN_m and WT_g
+                                                                     |     at convert (component://mr-mantle/service/mantle/product/MethodPolicy.js:100:61)
+                                                                     |     at convert (component://mr-mantle/service/mantle/product/CostPolicy.js:92:47)
+                                                                     |     at validateHeader (component://mr-mantle/service/mantle/product/Costs.js:155:25)
+                                                                     |     at normalizeRequest (component://mr-mantle/service/mantle/product/Costs.js:624:19)
+                                                                     |     at calculate (component://mr-mantle/service/mantle/product/Costs.js:635:35)
+                                                                     |     at preview (component://mr-mantle/service/mantle/product/Costs.js:987:29)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/Costs.js:1275:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CostServices.xml#actions-196-9.generated.js:3:106)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CostServices.xml#actions-196-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                                     |     at call (component://mr-mantle/service/mantle/product/CostPolicy.js:6:40)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Costs.js:9:47)
+                                                                     |     at native (component://mr-boss/service/ironstone/products/Costs.js:98:25)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Costs.js:175:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CostServices.xml#actions-140-9.generated.js:3:108)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CostServices.xml#actions-140-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:139)
+                                                                     |     at <eval> (eval_script:9:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Costs.js').execute('preview',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.CostServices.preview#ProductCostRollup service=mantle.product.CostServices.preview#ProductCostRollup
+2026-11-10 04:54:48.417  ERROR  [moqui-request-2] core::context::message  Error: Incompatible units LEN_m and WT_g
+2026-11-10 04:54:48.417  ERROR  [moqui-request-2] core::service::call  Service ironstone.products.CostServices.preview#CostRollup failed: Error: Error: Incompatible units LEN_m and WT_g
+                                                                     |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:7:47)
+                                                                     |     at call (component://mr-mantle/service/mantle/product/CostPolicy.js:6:40)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Costs.js:9:47)
+                                                                     |     at native (component://mr-boss/service/ironstone/products/Costs.js:98:25)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Costs.js:175:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CostServices.xml#actions-140-9.generated.js:3:108)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CostServices.xml#actions-140-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:139)
+                                                                     |     at <eval> (eval_script:9:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Costs.js').execute('preview',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.CostServices.preview#CostRollup service=ironstone.products.CostServices.preview#CostRollup
+2026-11-10 04:54:48.417  ERROR  [moqui-request-2] core::context::message  Error: Error: Incompatible units LEN_m and WT_g
+2026-11-10 04:54:48.417  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error: Incompatible units LEN_m and WT_g
+                                                                                    |     at convert (component://mr-mantle/service/mantle/product/MethodPolicy.js:100:61)
+                                                                                    |     at convert (component://mr-mantle/service/mantle/product/CostPolicy.js:92:47)
+                                                                                    |     at validateHeader (component://mr-mantle/service/mantle/product/Costs.js:155:25)
+                                                                                    |     at normalizeRequest (component://mr-mantle/service/mantle/product/Costs.js:624:19)
+                                                                                    |     at calculate (component://mr-mantle/service/mantle/product/Costs.js:635:35)
+                                                                                    |     at preview (component://mr-mantle/service/mantle/product/Costs.js:987:29)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/Costs.js:1275:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CostServices.xml#actions-196-9.generated.js:3:106)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/CostServices.xml#actions-196-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                                                    |     at call (component://mr-mantle/service/mantle/product/CostPolicy.js:6:40)
+                                                                                    |     at call (component://mr-boss/service/ironstone/products/Costs.js:9:47)
+                                                                                    |     at native (component://mr-boss/service/ironstone/products/Costs.js:98:25)
+                                                                                    |     at run (component://mr-boss/service/ironstone/products/Costs.js:175:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CostServices.xml#actions-140-9.generated.js:3:108)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CostServices.xml#actions-140-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:139)
+                                                                                    |     at <eval> (eval_script:9:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Costs.js').execute('preview',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.CostServices.preview#ProductCostRollup callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:54:48.817  ERROR  [moqui-request-5] core::script::host::logger  Cost roll-up UI_COST_UNIT_1794286485455_4eihl input UI_COST_UNIT_1794286485455_4eihl: Error: Missing currency conversion from USD to EUR
+2026-11-10 04:54:48.847  ERROR  [moqui-request-4] core::script::host::logger  Cost roll-up UI_COST_UNIT_1794286485455_4eihl input UI_COST_UNIT_1794286485455_4eihl: Error: Missing currency conversion from USD to EUR
+2026-11-10 04:54:51.188  ERROR  [moqui-request-4] core::context::message  Folder not found
+2026-11-10 04:54:51.188  WARN   [moqui-request-4] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 04:54:51.188  WARN   [moqui-request-4] core::script::host::logger  Record files of mantle.product.Product UI_FU_DOC_mwa7uk8s: the records drive: Folder not found
+2026-11-10 04:54:51.596  ERROR  [moqui-request-2] core::service::call  Service mantle.product.ProductImportServices.apply#CatalogImport failed: Error: This import kind needs its own edit authority
+                                                                     |     at kind (component://mr-mantle/service/mantle/product/CatalogImport.js:34:24)
+                                                                     |     at job (component://mr-mantle/service/mantle/product/CatalogImport.js:73:19)
+                                                                     |     at apply (component://mr-mantle/service/mantle/product/CatalogImport.js:438:18)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-339-9.generated.js:3:114)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-339-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:145)
+                                                                     |     at <eval> (eval_script:8:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('apply',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ProductImportServices.apply#CatalogImport service=mantle.product.ProductImportServices.apply#CatalogImport
+2026-11-10 04:54:51.596  ERROR  [moqui-request-2] core::context::message  Error: This import kind needs its own edit authority
+2026-11-10 04:54:51.596  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error: This import kind needs its own edit authority
+                                                                                    |     at kind (component://mr-mantle/service/mantle/product/CatalogImport.js:34:24)
+                                                                                    |     at job (component://mr-mantle/service/mantle/product/CatalogImport.js:73:19)
+                                                                                    |     at apply (component://mr-mantle/service/mantle/product/CatalogImport.js:438:18)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/CatalogImport.js:578:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-339-9.generated.js:3:114)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductImportServices.xml#actions-339-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:145)
+                                                                                    |     at <eval> (eval_script:8:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogImport.js').execute('apply',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.ProductImportServices.apply#CatalogImport callsite=crates/moqui-entity/src/transaction/manager.rs:1181 error=
+2026-11-10 04:54:52.449  ERROR  [moqui-request-5] core::script::host::logger  Catalog upload empty-mwa7uk8s.txt: Error: File is empty
+2026-11-10 04:54:52.768  WARN   [moqui-request-0] core::context::factory  artifact authorization failed stack=AT_XML_SCREEN:component://mr-boss/screen/Products.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot/apps.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot.xml:view
+2026-11-10 04:55:18.341  ERROR  [moqui-request-5] core::service::call  Service mantle.product.ProductServices.store#FeatureInteraction failed: Error: Feature dependency conflicts with incompatible rule FOLLOWUP_CAT_RULE_A_mwa7v3f2 → FOLLOWUP_CAT_RULE_C_mwa7v3f2
+                                                                     |     at validateRules (component://mr-mantle/service/mantle/product/FeaturePolicy.js:31:28)
+                                                                     |     at store (component://mr-mantle/service/mantle/product/FeaturePolicy.js:62:46)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/FeaturePolicy.js:105:9)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-98-9.generated.js:3:114)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-98-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Taxonomy.js:15:18)
+                                                                     |     at storeInteraction (component://mr-boss/service/ironstone/products/Taxonomy.js:777:5)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Taxonomy.js:854:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-204-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-204-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:122)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/FeaturePolicy.js').execute('store',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ProductServices.store#FeatureInteraction service=mantle.product.ProductServices.store#FeatureInteraction
+2026-11-10 04:55:18.341  ERROR  [moqui-request-5] core::context::message  Error: Feature dependency conflicts with incompatible rule FOLLOWUP_CAT_RULE_A_mwa7v3f2 → FOLLOWUP_CAT_RULE_C_mwa7v3f2
+2026-11-10 04:55:18.341  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error: Feature dependency conflicts with incompatible rule FOLLOWUP_CAT_RULE_A_mwa7v3f2 → FOLLOWUP_CAT_RULE_C_mwa7v3f2
+                                                                                    |     at validateRules (component://mr-mantle/service/mantle/product/FeaturePolicy.js:31:28)
+                                                                                    |     at store (component://mr-mantle/service/mantle/product/FeaturePolicy.js:62:46)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/FeaturePolicy.js:105:9)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-98-9.generated.js:3:114)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-98-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at call (component://mr-boss/service/ironstone/products/Taxonomy.js:15:18)
+                                                                                    |     at storeInteraction (component://mr-boss/service/ironstone/products/Taxonomy.js:777:5)
+                                                                                    |     at execute (component://mr-boss/service/ironstone/products/Taxonomy.js:854:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-204-9.generated.js:3:111)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-204-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:122)
+                                                                                    |     at <eval> (eval_script:7:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/FeaturePolicy.js').execute('store',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.ProductServices.store#FeatureInteraction callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:55:19.889  ERROR  [moqui-request-7] core::service::call  Service ironstone.products.FeatureServices.delete#UnusedFeature failed: Error: This catalog master is used by mantle.product.feature.ProductFeatureAppl; end its relationships instead
+                                                                     |     at deleteMaster (component://mr-boss/service/ironstone/products/Taxonomy.js:740:28)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Taxonomy.js:854:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-126-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-126-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:118)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Taxonomy.js').execute('deleteMaster',Object.assign({},context,{kind:'feature'})))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.FeatureServices.delete#UnusedFeature service=ironstone.products.FeatureServices.delete#UnusedFeature
+2026-11-10 04:55:19.889  ERROR  [moqui-request-7] core::context::message  Error: This catalog master is used by mantle.product.feature.ProductFeatureAppl; end its relationships instead
+2026-11-10 04:55:19.889  WARN   [moqui-request-7] moqui_entity::transaction::manager  Error: This catalog master is used by mantle.product.feature.ProductFeatureAppl; end its relationships instead
+                                                                                    |     at deleteMaster (component://mr-boss/service/ironstone/products/Taxonomy.js:740:28)
+                                                                                    |     at execute (component://mr-boss/service/ironstone/products/Taxonomy.js:854:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-126-9.generated.js:3:111)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/FeatureServices.xml#actions-126-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:118)
+                                                                                    |     at <eval> (eval_script:7:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Taxonomy.js').execute('deleteMaster',Object.assign({},context,{kind:'feature'})))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service ironstone.products.FeatureServices.delete#UnusedFeature callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:55:34.660  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-10 04:55:34.661  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 04:55:34.661  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.product.Product UI_FU_DOC_mwa7vhye: the records drive: Folder not found
+2026-11-10 04:55:35.925  ERROR  [moqui-request-4] core::script::host::logger  Catalog upload empty-mwa7vhye.txt: Error: File is empty
+2026-11-10 04:55:43.744  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-10 04:55:43.744  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 04:55:43.744  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.product.Product FOLLOWUP_CAT_VAR_20261110: the records drive: Folder not found
+2026-11-10 04:55:43.754  ERROR  [moqui-request-2] core::context::message  Folder not found
+2026-11-10 04:55:43.754  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-10 04:55:43.754  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 04:55:43.754  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 04:55:43.754  WARN   [moqui-request-2] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 04:55:43.754  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 04:55:44.701  ERROR  [moqui-request-7] core::context::message  Folder not found
+2026-11-10 04:55:44.701  WARN   [moqui-request-7] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 04:55:44.701  WARN   [moqui-request-7] core::script::host::logger  Record files of mantle.product.Product FOLLOWUP_CAT_VAR_20261110: the records drive: Folder not found
+2026-11-10 04:55:45.537  ERROR  [moqui-request-0] core::service::call  Service mantle.work.RoutingServices.store#RoutingResource failed: Error: Resource quantities and durations cannot be negative
+                                                                     |     at resource (component://mr-mantle/service/mantle/work/Routings.js:326:28)
+                                                                     |     at execute (component://mr-mantle/service/mantle/work/Routings.js:660:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/work/RoutingServices.xml#actions-109-9.generated.js:3:106)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/work/RoutingServices.xml#actions-109-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Methods.js:10:47)
+                                                                     |     at native (component://mr-boss/service/ironstone/products/Methods.js:262:25)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Methods.js:455:9)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Methods.js:457:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-261-9.generated.js:3:110)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-261-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:118)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/work/Routings.js').execute('resource',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.work.RoutingServices.store#RoutingResource service=mantle.work.RoutingServices.store#RoutingResource
+2026-11-10 04:55:45.537  ERROR  [moqui-request-0] core::context::message  Error: Resource quantities and durations cannot be negative
+2026-11-10 04:55:45.537  ERROR  [moqui-request-0] core::service::call  Service ironstone.products.MethodServices.store#RoutingResource failed: Error: Error: Resource quantities and durations cannot be negative
+                                                                     |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:7:47)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Methods.js:10:47)
+                                                                     |     at native (component://mr-boss/service/ironstone/products/Methods.js:262:25)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Methods.js:455:9)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Methods.js:457:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-261-9.generated.js:3:110)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-261-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:118)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Methods.js').execute('storeResource',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.MethodServices.store#RoutingResource service=ironstone.products.MethodServices.store#RoutingResource
+2026-11-10 04:55:45.537  ERROR  [moqui-request-0] core::context::message  Error: Error: Resource quantities and durations cannot be negative
+2026-11-10 04:55:45.537  WARN   [moqui-request-0] moqui_entity::transaction::manager  Error: Resource quantities and durations cannot be negative
+                                                                                    |     at resource (component://mr-mantle/service/mantle/work/Routings.js:326:28)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/work/Routings.js:660:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/work/RoutingServices.xml#actions-109-9.generated.js:3:106)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/work/RoutingServices.xml#actions-109-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at call (component://mr-mantle/service/mantle/product/MethodPolicy.js:6:76)
+                                                                                    |     at call (component://mr-boss/service/ironstone/products/Methods.js:10:47)
+                                                                                    |     at native (component://mr-boss/service/ironstone/products/Methods.js:262:25)
+                                                                                    |     at execute (component://mr-boss/service/ironstone/products/Methods.js:455:9)
+                                                                                    |     at run (component://mr-boss/service/ironstone/products/Methods.js:457:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-261-9.generated.js:3:110)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/MethodServices.xml#actions-261-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:118)
+                                                                                    |     at <eval> (eval_script:7:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/work/Routings.js').execute('resource',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.work.RoutingServices.store#RoutingResource callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:55:46.279  ERROR  [moqui-request-2] core::context::message  Folder not found
+2026-11-10 04:55:46.279  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 04:55:46.279  WARN   [moqui-request-2] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 04:55:46.283  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-10 04:55:46.283  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 04:55:46.283  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 04:55:46.755  ERROR  [moqui-request-3] core::context::message  Folder not found
+2026-11-10 04:55:46.755  WARN   [moqui-request-3] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 04:55:46.755  WARN   [moqui-request-3] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 04:55:46.764  ERROR  [moqui-request-2] core::context::message  Folder not found
+2026-11-10 04:55:46.765  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 04:55:46.765  WARN   [moqui-request-2] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 04:55:48.169  WARN   [moqui-request-7] core::context::factory  artifact authorization failed stack=AT_XML_SCREEN_TRANS:component://webroot/screen/webroot/rest.xml/e1:view, AT_XML_SCREEN:component://webroot/screen/webroot/rest.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot.xml:view
+2026-11-10 04:55:48.819  ERROR  [moqui-request-2] core::context::message  Folder not found
+2026-11-10 04:55:48.819  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 04:55:48.819  WARN   [moqui-request-2] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 04:55:48.824  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-10 04:55:48.824  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 04:55:48.824  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 04:55:49.960  ERROR  [moqui-request-1] core::context::message  Folder not found
+2026-11-10 04:55:49.960  WARN   [moqui-request-1] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 04:55:49.960  WARN   [moqui-request-1] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 04:55:49.969  ERROR  [moqui-request-3] core::context::message  Folder not found
+2026-11-10 04:55:49.969  WARN   [moqui-request-3] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 04:55:49.970  WARN   [moqui-request-3] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 04:56:08.617  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 04:56:08.617  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 04:56:08.618  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 04:56:08.618  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 04:56:08.618  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100379 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 04:56:08.618  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100380 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 04:56:40.582  WARN   [moqui-request-6] core::script::host::logger  Not posting Asset Receipt UI_FU_RECEIPT_mwa7wxms, Asset UI_FU_ASSET_mwa7wxms has no Acquire Cost
+2026-11-10 04:56:52.771  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-10 04:56:52.771  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 04:56:52.771  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.product.Product UI_FU_DOC_mwa7x67p: the records drive: Folder not found
+2026-11-10 04:56:54.029  ERROR  [moqui-request-4] core::script::host::logger  Catalog upload empty-mwa7x67p.txt: Error: File is empty
+2026-11-10 04:56:58.693  ERROR  [moqui-request-2] core::service::call  Service mantle.product.ContentServices.store#CatalogTranslation failed: Error: Choose a different valid target locale
+                                                                     |     at translate (component://mr-mantle/service/mantle/product/Content.js:516:24)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/Content.js:587:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-599-9.generated.js:3:108)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-599-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:6:144)
+                                                                     |     at <eval> (eval_script:14:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Content.js').execute('translate',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ContentServices.store#CatalogTranslation service=mantle.product.ContentServices.store#CatalogTranslation
+2026-11-10 04:56:58.693  ERROR  [moqui-request-2] core::context::message  Error: Choose a different valid target locale
+2026-11-10 04:56:58.693  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error: Choose a different valid target locale
+                                                                                    |     at translate (component://mr-mantle/service/mantle/product/Content.js:516:24)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/Content.js:587:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-599-9.generated.js:3:108)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-599-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:6:144)
+                                                                                    |     at <eval> (eval_script:14:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Content.js').execute('translate',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.ContentServices.store#CatalogTranslation callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:56:58.849  ERROR  [moqui-request-5] core::service::call  Service mantle.product.ContentServices.store#CatalogTranslation failed: Error: Catalog document is not available
+                                                                     |     at get (component://mr-mantle/service/mantle/product/Content.js:104:30)
+                                                                     |     at translate (component://mr-mantle/service/mantle/product/Content.js:512:21)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/Content.js:587:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-599-9.generated.js:3:108)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-599-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:6:144)
+                                                                     |     at <eval> (eval_script:14:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Content.js').execute('translate',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ContentServices.store#CatalogTranslation service=mantle.product.ContentServices.store#CatalogTranslation
+2026-11-10 04:56:58.849  ERROR  [moqui-request-5] core::context::message  Error: Catalog document is not available
+2026-11-10 04:56:58.849  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error: Catalog document is not available
+                                                                                    |     at get (component://mr-mantle/service/mantle/product/Content.js:104:30)
+                                                                                    |     at translate (component://mr-mantle/service/mantle/product/Content.js:512:21)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/Content.js:587:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-599-9.generated.js:3:108)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ContentServices.xml#actions-599-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:6:144)
+                                                                                    |     at <eval> (eval_script:14:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Content.js').execute('translate',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.ContentServices.store#CatalogTranslation callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:57:08.835  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_SipRegistrations error=no service named org.moqui.impl.SipDeviceServices.expire#SipRegistrations
+2026-11-10 04:57:08.835  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.SipDeviceServices.expire#SipRegistrations
+2026-11-10 04:57:08.835  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_SipRegistrations run=100382 errors=no service named org.moqui.impl.SipDeviceServices.expire#SipRegistrations
+2026-11-10 04:57:54.492  ERROR  [moqui-request-3] core::service::call  Service ironstone.products.VariantServices.create#VariantProducts failed: Error: Selection exceeds the interactive limit; submit a durable batch
+                                                                     |     at generate (component://mr-boss/service/ironstone/products/Variants.js:138:24)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Variants.js:324:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:146)
+                                                                     |     at <eval> (eval_script:11:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Variants.js').execute('generate',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.VariantServices.create#VariantProducts service=ironstone.products.VariantServices.create#VariantProducts
+2026-11-10 04:57:54.493  ERROR  [moqui-request-3] core::context::message  Error: Selection exceeds the interactive limit; submit a durable batch
+2026-11-10 04:57:54.493  WARN   [moqui-request-3] moqui_entity::transaction::manager  Error: Selection exceeds the interactive limit; submit a durable batch
+                                                                                    |     at generate (component://mr-boss/service/ironstone/products/Variants.js:138:24)
+                                                                                    |     at execute (component://mr-boss/service/ironstone/products/Variants.js:324:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:3:111)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:146)
+                                                                                    |     at <eval> (eval_script:11:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Variants.js').execute('generate',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service ironstone.products.VariantServices.create#VariantProducts callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:58:08.863  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 04:58:08.863  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 04:58:08.864  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100384 errors=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 04:59:09.099  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=expire_Recordings_hourly error=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 04:59:09.099  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 04:59:09.100  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=expire_Recordings_hourly run=100386 errors=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 04:59:49.726  ERROR  [moqui-request-5] core::service::call  Service ironstone.products.VariantServices.create#VariantProducts failed: Error: Selection exceeds the interactive limit; submit a durable batch
+                                                                     |     at generate (component://mr-boss/service/ironstone/products/Variants.js:138:24)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Variants.js:324:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:146)
+                                                                     |     at <eval> (eval_script:11:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Variants.js').execute('generate',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.VariantServices.create#VariantProducts service=ironstone.products.VariantServices.create#VariantProducts
+2026-11-10 04:59:49.726  ERROR  [moqui-request-5] core::context::message  Error: Selection exceeds the interactive limit; submit a durable batch
+2026-11-10 04:59:49.726  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error: Selection exceeds the interactive limit; submit a durable batch
+                                                                                    |     at generate (component://mr-boss/service/ironstone/products/Variants.js:138:24)
+                                                                                    |     at execute (component://mr-boss/service/ironstone/products/Variants.js:324:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:3:111)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-76-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:146)
+                                                                                    |     at <eval> (eval_script:11:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Variants.js').execute('generate',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service ironstone.products.VariantServices.create#VariantProducts callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 04:59:50.139  ERROR  [moqui-request-0] core::service::call  Service mantle.product.ProductServices.create#VariantProduct failed: Error: Proposed SKU is already used by another product
+                                                                     |     at createOne (component://mr-mantle/service/mantle/product/Variants.js:290:36)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/Variants.js:487:9)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-755-9.generated.js:3:109)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-755-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at create (component://mr-mantle/service/mantle/product/Variants.js:382:37)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/Variants.js:487:9)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-727-9.generated.js:3:109)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-727-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Variants.js:10:23)
+                                                                     |     at runItem (component://mr-boss/service/ironstone/products/Variants.js:243:21)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Variants.js:324:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-160-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-160-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Variants.js:10:23)
+                                                                     |     at runBatch (component://mr-boss/service/ironstone/products/Variants.js:278:17)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Variants.js:324:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-148-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/VariantServices.xml#actions-148-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:140)
+                                                                     |     at <eval> (eval_script:11:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Variants.js').execute('createOne',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ProductServices.create#VariantProduct service=mantle.product.ProductServices.create#VariantProduct
+2026-11-10 04:59:50.139  ERROR  [moqui-request-0] core::context::message  Error: Proposed SKU is already used by another product
+2026-11-10 04:59:50.139  ERROR  [moqui-request-0] core::script::host::logger  Variant combination ["BOSS_VAR_BLUE","BOSS_VAR_LARGE"] failed: Error: Error: Proposed SKU is already used by another product
+2026-11-10 05:01:09.364  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:01:09.364  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:01:09.364  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:01:09.364  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:01:09.365  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100389 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:01:09.365  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100390 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:01:41.748  ERROR  [moqui-request-1] core::context::message  Folder not found
+2026-11-10 05:01:41.748  WARN   [moqui-request-1] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:01:41.749  WARN   [moqui-request-1] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:01:41.756  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-10 05:01:41.756  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:01:41.757  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:02:24.987  ERROR  [moqui-request-6] core::service::call  Service mantle.facility.FacilityServices.store#ProductFacilityPolicy failed: Error: minimumStock cannot be negative
+                                                                     |     at facilityValues (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:598:90)
+                                                                     |     at facilityStore (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:527:35)
+                                                                     |     at execute (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:645:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/facility/FacilityServices.xml#actions-343-9.generated.js:3:117)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/facility/FacilityServices.xml#actions-343-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:84:32)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Inventory.js:10:46)
+                                                                     |     at storeFacility (component://mr-boss/service/ironstone/products/Inventory.js:366:9)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Inventory.js:390:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-90-9.generated.js:3:112)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-90-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:120)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/facility/WarehousePolicy.js').execute('facilityStore',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.facility.FacilityServices.store#ProductFacilityPolicy service=mantle.facility.FacilityServices.store#ProductFacilityPolicy
+2026-11-10 05:02:24.987  ERROR  [moqui-request-6] core::context::message  Error: minimumStock cannot be negative
+2026-11-10 05:02:24.988  ERROR  [moqui-request-6] core::service::call  Service ironstone.products.InventoryServices.store#FacilityPolicy failed: Error: Error: minimumStock cannot be negative
+                                                                     |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:85:69)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Inventory.js:10:46)
+                                                                     |     at storeFacility (component://mr-boss/service/ironstone/products/Inventory.js:366:9)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Inventory.js:390:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-90-9.generated.js:3:112)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-90-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:120)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Inventory.js').execute('storeFacility',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.InventoryServices.store#FacilityPolicy service=ironstone.products.InventoryServices.store#FacilityPolicy
+2026-11-10 05:02:24.988  ERROR  [moqui-request-6] core::context::message  Error: Error: minimumStock cannot be negative
+2026-11-10 05:02:24.988  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error: minimumStock cannot be negative
+                                                                                    |     at facilityValues (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:598:90)
+                                                                                    |     at facilityStore (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:527:35)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:645:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/facility/FacilityServices.xml#actions-343-9.generated.js:3:117)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/facility/FacilityServices.xml#actions-343-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:84:32)
+                                                                                    |     at call (component://mr-boss/service/ironstone/products/Inventory.js:10:46)
+                                                                                    |     at storeFacility (component://mr-boss/service/ironstone/products/Inventory.js:366:9)
+                                                                                    |     at run (component://mr-boss/service/ironstone/products/Inventory.js:390:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-90-9.generated.js:3:112)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-90-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:120)
+                                                                                    |     at <eval> (eval_script:7:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/facility/WarehousePolicy.js').execute('facilityStore',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.facility.FacilityServices.store#ProductFacilityPolicy callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:03:09.608  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:03:09.608  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:03:09.609  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100394 errors=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:03:54.576  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-10 05:03:54.576  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:03:54.576  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:03:54.583  ERROR  [moqui-request-4] core::context::message  Folder not found
+2026-11-10 05:03:54.583  WARN   [moqui-request-4] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:03:54.584  WARN   [moqui-request-4] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:03:55.710  ERROR  [moqui-request-1] core::context::message  Folder not found
+2026-11-10 05:03:55.710  WARN   [moqui-request-1] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:03:55.710  WARN   [moqui-request-1] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:03:55.719  ERROR  [moqui-request-0] core::context::message  Folder not found
+2026-11-10 05:03:55.719  WARN   [moqui-request-0] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:03:55.719  WARN   [moqui-request-0] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:03:56.915  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-10 05:03:56.915  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:03:56.915  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:03:56.922  ERROR  [moqui-request-1] core::context::message  Folder not found
+2026-11-10 05:03:56.923  WARN   [moqui-request-1] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:03:56.923  WARN   [moqui-request-1] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:03:57.438  ERROR  [moqui-request-2] core::context::message  Folder not found
+2026-11-10 05:03:57.439  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:03:57.439  WARN   [moqui-request-2] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:03:57.444  ERROR  [moqui-request-7] core::context::message  Folder not found
+2026-11-10 05:03:57.444  WARN   [moqui-request-7] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:03:57.444  WARN   [moqui-request-7] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:03:57.936  ERROR  [moqui-request-0] core::context::message  Folder not found
+2026-11-10 05:03:57.936  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-10 05:03:57.936  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:03:57.936  WARN   [moqui-request-0] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:03:57.937  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:03:57.937  WARN   [moqui-request-0] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:04:09.627  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_Recordings_hourly error=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:04:09.627  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:04:09.628  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_Recordings_hourly run=100396 errors=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:04:15.599  ERROR  [moqui-request-6] core::service::call  Service mantle.facility.FacilityServices.store#ProductFacilityPolicy failed: Error: minimumStock cannot be negative
+                                                                     |     at facilityValues (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:598:90)
+                                                                     |     at facilityStore (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:527:35)
+                                                                     |     at execute (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:645:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/facility/FacilityServices.xml#actions-343-9.generated.js:3:117)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/facility/FacilityServices.xml#actions-343-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:84:32)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Inventory.js:10:46)
+                                                                     |     at storeFacility (component://mr-boss/service/ironstone/products/Inventory.js:366:9)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Inventory.js:390:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-90-9.generated.js:3:112)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-90-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:120)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/facility/WarehousePolicy.js').execute('facilityStore',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.facility.FacilityServices.store#ProductFacilityPolicy service=mantle.facility.FacilityServices.store#ProductFacilityPolicy
+2026-11-10 05:04:15.599  ERROR  [moqui-request-6] core::context::message  Error: minimumStock cannot be negative
+2026-11-10 05:04:15.599  ERROR  [moqui-request-6] core::service::call  Service ironstone.products.InventoryServices.store#FacilityPolicy failed: Error: Error: minimumStock cannot be negative
+                                                                     |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:85:69)
+                                                                     |     at call (component://mr-boss/service/ironstone/products/Inventory.js:10:46)
+                                                                     |     at storeFacility (component://mr-boss/service/ironstone/products/Inventory.js:366:9)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Inventory.js:390:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-90-9.generated.js:3:112)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-90-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:120)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Inventory.js').execute('storeFacility',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.InventoryServices.store#FacilityPolicy service=ironstone.products.InventoryServices.store#FacilityPolicy
+2026-11-10 05:04:15.599  ERROR  [moqui-request-6] core::context::message  Error: Error: minimumStock cannot be negative
+2026-11-10 05:04:15.599  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error: minimumStock cannot be negative
+                                                                                    |     at facilityValues (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:598:90)
+                                                                                    |     at facilityStore (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:527:35)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/facility/WarehousePolicy.js:645:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/facility/FacilityServices.xml#actions-343-9.generated.js:3:117)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/facility/FacilityServices.xml#actions-343-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:84:32)
+                                                                                    |     at call (component://mr-boss/service/ironstone/products/Inventory.js:10:46)
+                                                                                    |     at storeFacility (component://mr-boss/service/ironstone/products/Inventory.js:366:9)
+                                                                                    |     at run (component://mr-boss/service/ironstone/products/Inventory.js:390:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-90-9.generated.js:3:112)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-90-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:120)
+                                                                                    |     at <eval> (eval_script:7:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/facility/WarehousePolicy.js').execute('facilityStore',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.facility.FacilityServices.store#ProductFacilityPolicy callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:04:17.932  ERROR  [moqui-request-0] core::service::call  Service ironstone.products.InventoryServices.get#InventoryContext failed: Error: Facility is not available
+                                                                     |     at context (component://mr-boss/service/ironstone/products/Inventory.js:42:55)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Inventory.js:390:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-59-9.generated.js:3:112)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-59-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:14:146)
+                                                                     |     at <eval> (eval_script:20:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Inventory.js').execute('context',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.InventoryServices.get#InventoryContext service=ironstone.products.InventoryServices.get#InventoryContext
+2026-11-10 05:04:17.932  ERROR  [moqui-request-0] core::context::message  Error: Facility is not available
+2026-11-10 05:04:17.932  WARN   [moqui-request-0] core::service::call  Found error(s) before service ironstone.products.InventoryServices.store#FacilityPolicy, so not running service service=ironstone.products.InventoryServices.store#FacilityPolicy
+2026-11-10 05:04:17.932  WARN   [moqui-request-0] moqui_entity::transaction::manager  Error: Facility is not available
+                                                                                    |     at context (component://mr-boss/service/ironstone/products/Inventory.js:42:55)
+                                                                                    |     at run (component://mr-boss/service/ironstone/products/Inventory.js:390:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-59-9.generated.js:3:112)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/InventoryServices.xml#actions-59-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:14:146)
+                                                                                    |     at <eval> (eval_script:20:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Inventory.js').execute('context',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service ironstone.products.InventoryServices.get#InventoryContext callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:05:03.373  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-10 05:05:03.374  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:05:03.374  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:05:03.378  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-10 05:05:03.378  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:05:03.378  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:05:03.962  ERROR  [moqui-request-7] core::context::message  Folder not found
+2026-11-10 05:05:03.963  WARN   [moqui-request-7] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:05:03.963  WARN   [moqui-request-7] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:05:03.972  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-10 05:05:03.972  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:05:03.972  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:05:04.492  ERROR  [moqui-request-7] core::context::message  Folder not found
+2026-11-10 05:05:04.492  WARN   [moqui-request-7] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:05:04.492  WARN   [moqui-request-7] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:05:04.504  ERROR  [moqui-request-1] core::context::message  Folder not found
+2026-11-10 05:05:04.504  WARN   [moqui-request-1] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:05:04.504  WARN   [moqui-request-1] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:05:42.372  WARN   [moqui-request-3] core::context::factory  artifact authorization failed stack=AT_XML_SCREEN:component://mr-boss/screen/Products/Products/VariantBuilder.xml:view, AT_XML_SCREEN:component://mr-boss/screen/Products/Products.xml:view, AT_XML_SCREEN:component://mr-boss/screen/Products.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot/apps.xml:view, AT_XML_SCREEN:component://webroot/screen/webroot.xml:view
+2026-11-10 05:05:43.642  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-10 05:05:43.642  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:05:43.643  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.product.Product FOLLOWUP_CAT_VAR_20261110_BL_L: the records drive: Folder not found
+2026-11-10 05:06:09.715  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:06:09.716  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:06:09.716  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:06:09.716  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:06:09.717  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100399 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:06:09.717  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100400 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:07:09.883  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=expire_SipRegistrations error=no service named org.moqui.impl.SipDeviceServices.expire#SipRegistrations
+2026-11-10 05:07:09.883  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.SipDeviceServices.expire#SipRegistrations
+2026-11-10 05:07:09.884  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=expire_SipRegistrations run=100402 errors=no service named org.moqui.impl.SipDeviceServices.expire#SipRegistrations
+2026-11-10 05:07:46.025  ERROR  [moqui-request-1] core::service::call  Service mantle.product.LabelServices.get#ProductLabelResource failed: Error: Render the label PDF first
+                                                                     |     at resource (component://mr-mantle/service/mantle/product/Labels.js:313:54)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:3:107)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:142)
+                                                                     |     at <eval> (eval_script:11:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('resource',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.LabelServices.get#ProductLabelResource service=mantle.product.LabelServices.get#ProductLabelResource
+2026-11-10 05:07:46.025  ERROR  [moqui-request-1] core::context::message  Error: Render the label PDF first
+2026-11-10 05:07:46.025  WARN   [moqui-request-1] moqui_entity::transaction::manager  Error: Render the label PDF first
+                                                                                    |     at resource (component://mr-mantle/service/mantle/product/Labels.js:313:54)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/Labels.js:370:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:3:107)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/LabelServices.xml#actions-229-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:142)
+                                                                                    |     at <eval> (eval_script:11:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/Labels.js').execute('resource',context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.LabelServices.get#ProductLabelResource callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:08:09.965  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:08:09.965  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:08:09.966  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100404 errors=no service named org.moqui.impl.CallServices.expire#Calls
+Stopped

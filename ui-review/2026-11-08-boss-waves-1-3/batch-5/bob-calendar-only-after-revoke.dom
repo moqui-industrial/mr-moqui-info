@@ -1,0 +1,43 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Calendar":
+      - text: Calendar
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Event
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "2"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+      - status: "1"
+    - button "Missed calls":
+    - button "Bob Developer":
+      - generic "Bob Developer":
+        - generic: BD
+        - generic "online"
+- main:
+  - generic: Not available
+  - button "Collapse Not available" [expanded]:
+  - separator
+  - paragraph: "Event 100036 is not available: it does not exist, or you are not on it and it is in no calendar you see."
+  - link "Back to the calendar":
+    - /url: /qapps/Commons/Calendar
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

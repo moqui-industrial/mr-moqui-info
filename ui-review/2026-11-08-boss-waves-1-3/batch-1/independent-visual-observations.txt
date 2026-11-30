@@ -1,0 +1,13 @@
+Independent image inspection: Wave 1 baseline
+
+Inspected home-light.jpg, home-dark-menu-settled.jpg and launcher-light.jpg with view_image. This is visual inspection of coordinator-captured evidence, not an independently exercised browser journey.
+
+Home: greeting/date, onboarding, Today cards, counts, weekly tasks and shortcuts have distinct headings and coherent grouping. At this wide viewport the Today cards use four columns and the lower task/shortcut areas use separate columns. No visible horizontal clipping, overlapping controls or loss of an essential action is established in these images. The onboarding rows span most of the viewport and place Done/Dismiss far from their labels, but width alone is a design judgment rather than a confirmed defect. Keyboard/phone/zoom behavior remains unverified by these files.
+
+Settled dark appearance: surfaces and text changed coherently and the open account menu labels are readable. Use home-dark-menu-settled.jpg as the comparable dark baseline. Do not register the transitional black menu labels in home-dark.jpg as a defect: coordinator's settled computed styles are white (255) on (29), and the settled image confirms readable labels.
+
+Light appearance: several link and secondary-text treatments look visually subdued in the supplied JPEG. Contrast must be measured from composited browser colors before assigning a finding; this image alone does not establish a numerical failure. The overdue item communicates its state with text as well as color.
+
+Launcher: Commons/Comms are prominent Workspace tiles, role apps are grouped under descriptive category headings, and framework tools are separated as Other Applications. The central container remains readable despite the wide viewport; the unused lower area is not a defect. Interface choice has a visible selected Material state. No blocked path or misgrouped destination is demonstrated by this image.
+
+Outcome: no confirmed new defect from these three screenshots. Remaining activity claims require actual navigation, keyboard/focus, persisted outcomes and targeted constrained layouts; screenshots do not close DC-01/DC-03 by themselves.

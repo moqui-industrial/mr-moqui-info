@@ -1,0 +1,206 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Search":
+    - button "Create":
+    - button "Today, Chat, Notifications":
+      - status: "6"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "away"
+- main:
+  - link "Requests":
+    - /url: /qapps/Commons/Requests/List
+    - generic: arrow_back
+    - text: Requests
+  - heading "Review shared request — respond and collaborate" [level=5]
+  - generic: Request BOSS_UI_REQUEST · Support · raised by Joe Developer · Nov 8, 2026 5:41 PM
+  - generic: check
+  - generic: Draft
+  - generic: chevron_right
+  - generic: Submitted
+  - generic: chevron_right
+  - generic: Reviewed
+  - generic: chevron_right
+  - generic: In Progress
+  - generic: chevron_right
+  - generic: Completed
+  - button "Cancel":
+    - generic: Cancel
+  - generic: Priority
+  - generic: Normal (5)
+  - generic: Customer
+  - generic: —
+  - generic: Assigned
+  - generic "Bob Developer":
+    - generic: BD
+    - generic "offline"
+  - text: Bob Developer
+  - generic: Updated
+  - generic: Nov 8, 2026 5:41 PM
+  - button "Comment":
+    - generic: Comment
+  - link "Attach":
+    - /url: /qapps/Commons/Requests/RequestDetail?requestId=BOSS_UI_REQUEST&tab=files
+    - button "Attach":
+      - generic: attach_file
+      - text: Attach
+  - tablist:
+    - tab "Overview":
+      - generic: Overview
+    - tab "Conversation" [selected]:
+      - generic: Conversation
+    - tab "Tasks (1)":
+      - generic: Tasks (1)
+    - tab "Files":
+      - generic: Files
+    - generic: chevron_left
+    - generic: chevron_right
+  - separator
+  - generic: Chatter
+  - button "Discuss in the record chat room":
+  - button "Collapse Chatter" [expanded]:
+  - separator
+  - button "Message":
+    - generic: Message
+  - button "Note":
+    - generic: Note
+  - button "Activity":
+    - generic: Activity
+  - generic: group
+  - generic: No followers
+  - button "Follow":
+    - generic: Follow
+  - button "Followers":
+  - generic: attach_file
+  - generic: Files 1
+  - button "commons-review-request.txt":
+    - generic: description
+    - generic: commons-review-request.txt
+  - button "Add":
+    - generic: Add
+  - separator
+  - button "All":
+    - generic: All
+  - button "Messages":
+    - generic: Messages
+  - button "Notes":
+    - generic: Notes
+  - button "Activities":
+    - generic: Activities
+  - button "Changes":
+    - generic: Changes
+  - button "Files":
+    - generic: Files
+  - generic: Search the timeline
+  - textbox "Search the timeline"
+  - generic: search
+  - list:
+    - generic: 5 min ago
+    - generic: sticky_note_2
+    - heading "Joe Developer Joe Developer · Note Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Note
+      - button "Actions":
+    - generic: Refused
+    - generic: "Refused: Disposable review purchase refuse (Not needed for the disposable UI review.)"
+    - generic: 5 min ago
+    - generic: sticky_note_2
+    - heading "Joe Developer Joe Developer · Note Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Note
+      - button "Actions":
+    - generic: Approved
+    - generic: "Approved: Disposable review purchase approve"
+    - generic: 14 min ago
+    - generic: sticky_note_2
+    - heading "Bob Developer Bob Developer · Note Actions" [level=6]:
+      - generic "Bob Developer":
+        - generic: BD
+      - generic: Bob Developer · Note
+      - button "Actions":
+    - generic: Review note by BOB
+    - generic: Disposable authored note for edit and refusal checks.
+    - generic: 14 min ago
+    - generic: sticky_note_2
+    - heading "Joe Developer Joe Developer · Note Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · Note
+      - button "Actions":
+    - generic: Review note by JOE
+    - generic: Disposable authored note for edit and refusal checks.
+    - generic: 34 min ago
+    - generic: attach_file
+    - heading "Joe Developer Joe Developer · File added Actions" [level=6]:
+      - generic "Joe Developer":
+        - generic: JD
+      - generic: Joe Developer · File added
+      - button "Actions":
+    - link "commons-review-request.txt":
+      - /url: "#"
+    - generic: Commons review local attachment
+    - generic: 34 min ago
+    - generic: history
+    - heading "John Doe John Doe · Change" [level=6]:
+      - generic "John Doe":
+        - generic: JD
+      - generic: John Doe · Change
+    - generic: Status
+    - generic: Set to Submitted
+- tablist:
+  - tab "Today":
+    - generic: today
+    - generic: Today
+    - status: "6"
+  - tab "Chat":
+    - generic: chat
+    - generic: Chat
+  - tab "Alerts" [selected]:
+    - generic: notifications
+    - generic: Alerts
+  - tab "Call":
+    - generic: dialpad
+    - generic: Call
+- button:
+- separator
+- link "Notifications":
+  - /url: /qapps/Commons/Panel/Notifications?inboxEnumId=NinNotifications
+  - button "Notifications":
+    - generic: Notifications
+- link "Updates · 1":
+  - /url: /qapps/Commons/Panel/Notifications?inboxEnumId=NinUpdates
+  - button "Updates · 1":
+    - generic: Updates · 1
+- button:
+  - generic: done_all
+- link:
+  - /url: /qapps/Commons/Settings/Notifications
+  - generic: settings
+- list:
+  - generic: check_circle
+  - generic: You are caught up
+- generic: Earlier
+- list:
+  - generic: how_to_reg
+  - button "Review purchase to refuse":
+    - generic: Review purchase to refuse
+  - generic: Bob Developer · Commons · 9 min ago
+  - generic: how_to_reg
+  - button "Review purchase to approve":
+    - generic: Review purchase to approve
+  - generic: Bob Developer · Commons · 9 min ago
+- link "Open in Commons":
+  - /url: /qapps/Commons/Notifications?inboxEnumId=NinNotifications
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

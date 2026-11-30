@@ -1,0 +1,60 @@
+http://coordinator.localhost:18765/qapps/system/Integrations/SystemMessages
+Connections
+Message types
+System messages
+System messages
+
+What became of the messages this instance sends to and receives from other systems: what failed, what is tried again, and what may or may not have gone through. Sent or consumed is only what a send or a consume succeeded in: what a person reported of an unknown outcome is listed as settled. A message's content is not shown here.
+
+more_horiz
+Instance administrator
+arrow_drop_down
+State
+Needs attention
+arrow_drop_down
+Type
+arrow_drop_down
+Direction
+arrow_drop_down
+Reference
+event
+From
+event
+Before
+Find
+Message
+	
+Type and remote
+	
+State
+	
+Since
+	
+Attempts
+	
+References
+	
+Last failure, or who settled it
+	
+Owner
+	
+Next step
+
+
+RR_AI_MSG_FAILED
+	
+Received:  November incoming review
+	
+Failed
+	
+2026-11-25 05:46
+	
+1 failed, last 2026-11-25 05:47
+	
+RR_AI_MSG_FAILED
+	
+Processing: Synthetic previous consume failure
+	
+  Not registered
+	
+No recovery is registered for this message: it is recovered by its owner, or by an instance administrator

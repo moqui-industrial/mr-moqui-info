@@ -1,0 +1,65 @@
+URL: http://127.0.0.1:57820/qapps/Products/Prices/CostRollup?productId=UI_COST_UNIT_1794286393269_wjvrm&organizationPartyId=ORG_ZIZI_SERVICES&quantity=1&quantityUomId=LEN_m&priceUomId=USD&asOfDate=2069-01-02T00%3A00%3A00Z&methodMode=purchased&materialBasis=standard
+
+Problems:
+- notification: warning Error: Incompatible units LEN_m and WT_g Error: Error: Incompatible units LEN_m and WT_g X at http://127.0.0.1:57820/qapps/Products/Prices/CostRollup?productId=UI_COST_UNIT_1794286393269_wjvrm&organizationPartyId=ORG_ZIZI_SERVICES&quantity=1&quantityUomId=LEN_m&priceUomId=USD&asOfDate=2069-01-02T00%3A00%3A00Z&methodMode=purchased&materialBasis=standard
+- response: 500 Internal Server Error http://127.0.0.1:57820/apps/Products/Prices/CostRollup/Index/preview
+
+Text:
+menu
+Products
+arrow_drop_down
+Pricing & costs
+/
+Cost roll-up
+search
+Search
+⌘K
+add
+today
+chat
+notifications
+mail
+forum
+phone_missed
+CE
+Prices
+Price lists
+Explain price
+Price history
+Standard costs
+Cost roll-up
+Cost history
+Cost roll-up
+
+Setup follows the BOM costing lot, with fractional cycles retained. Work-center efficiency adjusts setup and run hours. Percentage overhead applies once to material plus conversion at each level.
+
+Product ID
+BOM ID
+Facility
+arrow_drop_down
+event
+As of date
+access_time
+Batch quantity
+Output unit
+Meter
+cancel
+arrow_drop_down
+Currency
+USD
+cancel
+arrow_drop_down
+Method basis
+Purchased item — no method
+cancel
+arrow_drop_down
+Material basis
+Approved standard estimate
+cancel
+arrow_drop_down
+Overhead basis
+arrow_drop_down
+Overhead percentage
+Preview estimate
+Built on MR Moqui 0.1.0
+Site Map

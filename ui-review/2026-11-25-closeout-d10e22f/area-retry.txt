@@ -1,0 +1,25 @@
+SqlServices > a read-only run returns rows and the user sees it in the history; a write needs the confirmation  PASSED (0.03s)
+SqlServices > saved queries are the owner's to change; the catalog maps entities to their tables; the database's stats read  FAILED (0.03s)  framework/test/SqlServices.spec.js:51
+SqlServices > a user without SQL_RUNNER_WEB is refused the SQL services  PASSED (0.06s)
+SqlServices > with authorization on, the service itself asks for all actions on the Tools app  PASSED (0.06s)
+EntityEditTui > edits are staged, not written, and the twin in the terminal shows them with Remove's question  PASSED (1.89s)
+EntityEditTui > a seed record's Edit, Add row and Remove are staged in the site's seed file, with the tab's list and dialogs  PASSED (0.03s)
+EntityEditTui > Save writes a throw-away root's seed file and loads its records after it  PASSED (0.02s)
+EntityEditTui > a table change is planned for the full tier and runs only with the table's name typed back  PASSED (0.00s)
+ScreenDesignTui > in place, an intent is staged on the screen's file, and the twin in the terminal shows the outline, properties and intents  PASSED (0.07s)
+ScreenDesignTui > an upstream screen in extension mode stages its edits in the site's screen-extend, and its terminal render shows them  PASSED (0.03s)
+ScreenDesignTui > Save writes a throw-away root's staged screen file  PASSED (0.01s)
+ServiceEditTui > an edit is staged in the buffer and not written, and Discard drops it  PASSED (0.03s)
+ServiceEditTui > nested parameters: Add child in a Map or a List, Edit and Remove by the parameter's path, each row with its parent's  PASSED (0.03s)
+ServiceEditTui > Add SECA's service to call is searched in the index by name, and a name the index has not seen is offered too  PASSED (0.01s)
+ServiceEditTui > Save writes the staged files, and a file changed on disk since is a conflict to save over or take  PASSED (0.01s)
+ServiceEditTui > the twin in the terminal: its header with the pending line, its tabs, Try's fields and a Try's result in sim  PASSED (0.77s)
+WorkspaceTui > the file tree answers a directory's entries with their git letters, and the open path's directories with theirs  PASSED (0.12s)
+WorkspaceTui > a save writes the file read at its hash; a save over a file changed on disk keeps both texts and writes nothing  PASSED (0.04s)
+WorkspaceTui > the Workspace in the terminal opens its terminal form at a palette link's file and line: the header, tabs, tree, editor and the conflict's diff  PASSED (0.18s)
+WorkspaceTui > Repositories' row of a root opens the Workspace at that root with no path  PASSED (0.23s)
+WorkspaceTui > Home's row of a root opens the Workspace at that root with no path  PASSED (0.15s)
+WorkspaceTui > Save mine over it writes the text the conflict kept over the disk's  PASSED (0.03s)
+    stats.available == true
+    {"available":false,"reason":"pg_stat_statements is not loaded: turn on the datasource's pg-stat-s...
+22 features: 21 passed, 1 failed, 0 ignored, 0 skipped; 5 specs in 9.22s

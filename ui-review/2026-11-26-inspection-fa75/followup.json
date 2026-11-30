@@ -1,0 +1,194 @@
+{
+  "SYS-04": {
+    "count": 7,
+    "fields": [
+      "sessionKey",
+      "userId",
+      "username",
+      "userFullName",
+      "startedDate",
+      "lastSeenDate",
+      "endedDate",
+      "clientSummary",
+      "clientAddress",
+      "clientPlace",
+      "state",
+      "active",
+      "current"
+    ]
+  },
+  "SYS-18": {
+    "before": [
+      {
+        "state": 1,
+        "frames": 4
+      },
+      {
+        "state": 1,
+        "frames": 4
+      }
+    ],
+    "end": 200,
+    "after": [
+      {
+        "state": 3,
+        "frames": 6
+      },
+      {
+        "state": 1,
+        "frames": 5
+      }
+    ]
+  },
+  "TOOL-13": {
+    "good": {
+      "status": 200,
+      "message": "connected: The connection did not open (the server log has the detail) Tools home Hometable Datacode SQLschema Schemamove_down ET"
+    },
+    "bad": {
+      "status": 200,
+      "message": "connected: The connection did not open (the server log has the detail) Tools home Hometable Datacode SQLschema Schemamove_down ET"
+    },
+    "recovered": {
+      "status": 200,
+      "message": "connected: The connection did not open (the server log has the detail) Tools home Hometable Datacode SQLschema Schemamove_down ET"
+    }
+  },
+  "TOOL-15 reader": {
+    "errors": "User 100000 is not authorized for AT_XML_SCREEN_TRANS [component://tools/screen/Tools/Service/ServiceRun.xml/runJson] action all"
+  },
+  "SYS-11": {
+    "fields": [],
+    "info": [
+      "Notification topic",
+      "arrow_back Topics",
+      "Delivery defaults",
+      "Private: for those a notification is sent to, and a user set to receive every message of the topic unless it is sent direct-only · Notifications",
+      "In app, by default",
+      "By email, by default",
+      "By push, by default",
+      "In the daily digest, by default",
+      "Subscriptions"
+    ]
+  },
+  "SYS-14": [
+    "A database archive is not the whole instance. The .env file and the field-encryption key are not in it: keep a copy of both with the archives, apart from this server, or an archive cannot be restored to a working instance. Files kept outside the database are not in it either.",
+    "A backup cannot be asked for now: The last backup started 2026-11-27 00:13: another may be asked for 30 minutes after it (each one moves the kept daily archives along).",
+    "Last success",
+    "Archives kept",
+    "2 archives · 2.2 MiB of dumps · newest 2026-11-27 00:13",
+    "No off-site mirror: the archives are kept on this server only",
+    "Kept: 7 daily, 5 weekly, 12 monthly and every yearly one. An older archive is removed by the run that passes it.",
+    "No archive has been verified by a restore here: test a restore on another machine",
+    "Not included in an archive",
+    "The instance's settings and secrets (.env) are not in an archive.",
+    "Encrypted fields in an archive cannot be read without the key they were encrypted under, and the key is not in the archive.",
+    "Files kept outside the database (the runtime directory's resources and components, an object store) are not in an archive.",
+    "Archives",
+    "The archives on this server, newest first. An archive is the whole instance's data: it is not downloaded here, and restoring one is done on the server, with the instance stopped.",
+    "Archive"
+  ],
+  "TOOL-11": {
+    "catalog": {
+      "cancelled": false,
+      "results": [
+        {
+          "seq": 1,
+          "sql": "select schemaname,tablename,indexname from pg_indexes where tablename='example'",
+          "givesRows": true,
+          "columns": [
+            "schemaname",
+            "tablename",
+            "indexname"
+          ],
+          "records": [
+            [
+              "public",
+              "example",
+              "pk_example"
+            ],
+            [
+              "public",
+              "example",
+              "idxexampleetypeenumeration"
+            ],
+            [
+              "public",
+              "example",
+              "idxexamplestatusitem"
+            ]
+          ],
+          "limitReached": false,
+          "rowsAffected": null,
+          "durationMs": 3,
+          "error": null,
+          "rerunnable": true,
+          "skipped": false,
+          "rolledBack": false,
+          "auditId": "100014"
+        }
+      ],
+      "rolledBack": false,
+      "runId": "5b21405de45e473896f7936ef5389117",
+      "timedOut": false,
+      "errors": null
+    }
+  },
+  "TOOL-12": {
+    "result": {
+      "cancelled": false,
+      "results": [
+        {
+          "seq": 1,
+          "sql": "select 75 as inspection_fa75 from pg_sleep(5)",
+          "givesRows": true,
+          "columns": [
+            "inspection_fa75"
+          ],
+          "records": [
+            [
+              75
+            ]
+          ],
+          "limitReached": false,
+          "rowsAffected": null,
+          "durationMs": 5005,
+          "error": null,
+          "rerunnable": true,
+          "skipped": false,
+          "rolledBack": false,
+          "auditId": "100015"
+        }
+      ],
+      "rolledBack": false,
+      "runId": "2db23f8cf64341e486f141c1c92e5e92",
+      "timedOut": false,
+      "errors": null
+    },
+    "statistics": [
+      "Not available: pg_stat_statements is not loaded: turn on the datasource's pg-stat-statements and restart"
+    ]
+  },
+  "restricted mounts": [
+    [
+      "Llm/Traces",
+      [
+        "User does not have permission to administer the models and agents (AgentAdmin)"
+      ]
+    ],
+    [
+      "Monitor/AgentTraces",
+      [
+        "Access Forbidden (403)",
+        "User sec.none.only is not authorized for View on Screen component://tools/screen/System/Monitor/AgentTraces.xml"
+      ]
+    ],
+    [
+      "Audit/AuditChanges",
+      [
+        "Access Forbidden (403)",
+        "User sec.none.only is not authorized for View on Screen component://tools/screen/System/Audit/AuditChanges.xml"
+      ]
+    ]
+  ]
+}

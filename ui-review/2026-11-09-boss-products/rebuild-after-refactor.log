@@ -1,0 +1,62 @@
+   Compiling aws-lc-rs v1.18.2
+   Compiling rustls v0.23.46
+   Compiling moqui-core v0.1.0 (<mr-moqui>/crates/moqui-core)
+   Compiling quickjs-oxide v0.4.1 (https://github.com/moqui/quickjs-oxide?rev=f873d7e7ce9b6fe211805fcf8ba63c56b73e0384#f873d7e7)
+   Compiling strum v0.27.2
+   Compiling mysql v28.0.4 (https://github.com/moqui/rust-mysql-simple?rev=622ddf83a6ce648957725ebc4bb4c96ad8f4825a#622ddf83)
+   Compiling huskarl-core v0.10.10
+   Compiling moqui-drivers v0.1.0 (<mr-moqui>/crates/moqui-drivers)
+   Compiling rustls-webpki v0.103.16
+   Compiling rcgen v0.14.10
+   Compiling tokio-rustls v0.26.6
+   Compiling rustls-platform-verifier v0.7.1
+   Compiling hyper-rustls v0.27.10
+   Compiling reqwest v0.13.5
+   Compiling moqui-lib v0.1.0 (<mr-moqui>/crates/moqui-lib)
+   Compiling moqui-db v0.1.0 (<mr-moqui>/crates/moqui-db)
+   Compiling moqui-entity v0.1.0 (<mr-moqui>/crates/moqui-entity)
+   Compiling gix-transport v0.62.0
+   Compiling dimpl v0.7.6
+   Compiling str0m-proto v0.7.0
+   Compiling gix-protocol v0.68.0
+   Compiling reqwest-middleware v0.5.2
+   Compiling gix v0.90.0
+   Compiling hickory-proto v0.26.3
+   Compiling reqwest-retry v0.9.1
+   Compiling reqwest-tracing v0.7.1
+   Compiling is v0.11.1
+   Compiling hickory-net v0.26.3
+   Compiling str0m-aws-lc-rs v0.6.0
+   Compiling str0m v0.24.1
+   Compiling moqui-git v0.1.0 (<mr-moqui>/crates/moqui-git)
+   Compiling moqui-devkit v0.1.0 (<mr-moqui>/crates/moqui-devkit)
+   Compiling hickory-resolver v0.26.3
+   Compiling postgresql_archive v0.22.0
+   Compiling lettre v0.11.23
+   Compiling moqui-rtc v0.1.0 (<mr-moqui>/crates/moqui-rtc)
+   Compiling rsipstack v0.7.12 (https://github.com/moqui/rsipstack?rev=a64b33d561b6427a14bf2c937edd146a4f21a7b9#a64b33d5)
+   Compiling postgresql_embedded v0.22.0
+   Compiling huskarl-crypto-native v0.11.1
+   Compiling mail-auth v0.15.1
+   Compiling moqui-llm v0.1.0 (<mr-moqui>/crates/moqui-llm)
+   Compiling russh v0.65.0
+   Compiling moqui-xmpp v0.1.0 (<mr-moqui>/crates/moqui-xmpp)
+   Compiling moqui-mail v0.1.0 (<mr-moqui>/crates/moqui-mail)
+   Compiling huskarl v0.11.10
+   Compiling moqui-sip v0.1.0 (<mr-moqui>/crates/moqui-sip)
+   Compiling moqui-collab v0.1.0 (<mr-moqui>/crates/moqui-collab)
+   Compiling moqui-tui v0.1.0 (<mr-moqui>/crates/moqui-tui)
+   Compiling moqui-tools v0.1.0 (<mr-moqui>/crates/moqui-tools)
+   Compiling moqui-dav v0.1.0 (<mr-moqui>/crates/moqui-dav)
+   Compiling moqui-channels v0.1.0 (<mr-moqui>/crates/moqui-channels)
+   Compiling moqui-report v0.1.0 (<mr-moqui>/crates/moqui-report)
+   Compiling dev-aide v0.1.0 (<mr-moqui>/runtime/dev-component/dev-aide)
+   Compiling example v0.1.0 (<mr-moqui>/runtime/dev-component/example)
+   Compiling moqui-host v0.1.0 (<mr-moqui>/crates/moqui-host)
+   Compiling moqui v0.1.0 (<mr-moqui>/crates/moqui)
+warning: linker stderr: ld: __eh_frame section too large (max 16MB) to encode dwarf unwind offsets in compact unwind table, performance of exception handling might be affected
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `moqui` (bin "moqui") generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2m 43s

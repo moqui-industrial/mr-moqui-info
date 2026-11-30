@@ -1,0 +1,5 @@
+2026-11-10 03:21:34.302  INFO   [main] host::test_client  {"activeCard":{"providerKey":"Products.ActiveSkus","ownerApp":"Products","ownerName":"Products","title":"Active SKUs","description":"Products that are sold and not ended.","scopeText":"Your active organization's catalog and the shared one","url":"/qapps/Products/Products?list=activeSkus","state":"available","count":43,"countText":"43","overdueCount":null,"overdueText":"","message":""},"destination":"http://127.0.0.1:57820/qapps/Products/Products?list=activeSkus","returned":"http://127.0.0.1:57820/qapps/Insights/Home?organizationPartyId=ORG_ZIZI_SERVICES","catalogOnlyRefusal":403}
+ReviewProbe > Products attention links keep their list filter and Insights requires its own launcher  PASSED (6.92s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 7.15s
+Output: /tmp/products-review-native/out/attention

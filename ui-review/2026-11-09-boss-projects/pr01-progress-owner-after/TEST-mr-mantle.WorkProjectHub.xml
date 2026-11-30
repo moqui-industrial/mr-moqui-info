@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-mantle.WorkProjectHub" tests="7" failures="0" errors="0" skipped="0" time="1.241">
+  <properties><property name="file" value="mr-mantle/test/work/WorkProjectHub.spec.js"/></properties>
+  <testcase name="a project with a member who has a user, and work items" classname="mr-mantle.WorkProjectHub" time="0.404"></testcase>
+  <testcase name="post#ProjectUpdate puts the update on the project&apos;s Chatter, sets its health and tells the other members" classname="mr-mantle.WorkProjectHub" time="0.031"></testcase>
+  <testcase name="get#ProjectActivity: the status changes, comments and updates of the project, newest first and paged" classname="mr-mantle.WorkProjectHub" time="0.082"></testcase>
+  <testcase name="get#ProjectActivity leaves out a Restricted item for a member who is not its party and does not manage the project" classname="mr-mantle.WorkProjectHub" time="0.081"></testcase>
+  <testcase name="get#ProjectHomeCounts: my open, due this week and overdue items, my hours this week, and the projects at risk and milestones soon I manage" classname="mr-mantle.WorkProjectHub" time="0.441"></testcase>
+  <testcase name="labels: made with a color, a name the organization has already refused, renamed, merged into another and deleted" classname="mr-mantle.WorkProjectHub" time="0.031"></testcase>
+  <testcase name="templates: one saved from a project, a blank one, both listed with their counts, and a project made from one is a use" classname="mr-mantle.WorkProjectHub" time="0.095"></testcase>
+</testsuite>

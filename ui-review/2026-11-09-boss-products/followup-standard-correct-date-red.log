@@ -1,0 +1,559 @@
+kill: 20520: No such process
+kill: 67910: No such process
+2026-11-10 05:27:28.215  WARN   [main] host::test_cmd::fixture  Restoring the test database from <tmp>/products-ui-review-5shvyfpx/save/test-949f89b65c868811/moqui.dump
+2026-11-10 05:27:35.136  WARN   [main] host::test_cmd::fixture  Restored in 6.9s
+2026-11-10 05:27:37.311  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.find#ProductPrices failed: Error: Price read authority is required
+                                                          |     at findPrices (component://mr-boss/service/ironstone/products/Prices.js:106:28)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-507-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-507-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Prices.js').execute('findPrices',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.find#ProductPrices service=ironstone.products.CatalogServices.find#ProductPrices
+2026-11-10 05:27:37.312  ERROR  [main] core::context::message  Error: Price read authority is required
+2026-11-10 05:27:37.370  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.find#ProductPrices failed: Error: Product is not available
+                                                          |     at product (component://mr-boss/service/ironstone/products/Prices.js:32:37)
+                                                          |     at findPrices (component://mr-boss/service/ironstone/products/Prices.js:107:33)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-507-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-507-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Prices.js').execute('findPrices',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.find#ProductPrices service=ironstone.products.CatalogServices.find#ProductPrices
+2026-11-10 05:27:37.370  ERROR  [main] core::context::message  Error: Product is not available
+ProductsPricing > sales, supplier and cost values leave only their own authorized read boundary  PASSED (0.32s)
+ProductsPricing > the Standard sales correction submits its original date once  FAILED (0.67s)  mr-boss/test/Products/ProductsPricing.spec.js:108
+2026-11-10 05:27:38.112  ERROR  [main] core::service::call  Service mantle.product.PriceServices.store#ProductPrice failed: Error: Supplier-price authority is required
+                                                          |     at access (component://mr-mantle/service/mantle/product/PricePolicy.js:107:28)
+                                                          |     at prepare (component://mr-mantle/service/mantle/product/PricePolicy.js:240:11)
+                                                          |     at store (component://mr-mantle/service/mantle/product/PricePolicy.js:274:29)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PricePolicy.js:402:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-30-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-30-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:84:32)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Prices.js:12:70)
+                                                          |     at store (component://mr-boss/service/ironstone/products/Prices.js:171:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PricePolicy.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.PriceServices.store#ProductPrice service=mantle.product.PriceServices.store#ProductPrice
+2026-11-10 05:27:38.112  ERROR  [main] core::context::message  Error: Supplier-price authority is required
+2026-11-10 05:27:38.112  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.store#ProductPrice failed: Error: Error: Supplier-price authority is required
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:85:69)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Prices.js:12:70)
+                                                          |     at store (component://mr-boss/service/ironstone/products/Prices.js:171:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Prices.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.store#ProductPrice service=ironstone.products.CatalogServices.store#ProductPrice
+2026-11-10 05:27:38.113  ERROR  [main] core::context::message  Error: Error: Supplier-price authority is required
+2026-11-10 05:27:38.172  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.store#ProductPrice failed: Error: Product is not available
+                                                          |     at product (component://mr-boss/service/ironstone/products/Prices.js:32:37)
+                                                          |     at store (component://mr-boss/service/ironstone/products/Prices.js:169:23)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Prices.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.store#ProductPrice service=ironstone.products.CatalogServices.store#ProductPrice
+2026-11-10 05:27:38.172  ERROR  [main] core::context::message  Error: Product is not available
+2026-11-10 05:27:38.238  ERROR  [main] core::service::call  Service mantle.product.PriceServices.store#ProductPrice failed: Error: Sales-price authority is required
+                                                          |     at access (component://mr-mantle/service/mantle/product/PricePolicy.js:107:28)
+                                                          |     at prepare (component://mr-mantle/service/mantle/product/PricePolicy.js:240:11)
+                                                          |     at store (component://mr-mantle/service/mantle/product/PricePolicy.js:274:29)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PricePolicy.js:402:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-30-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-30-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:84:32)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Prices.js:12:70)
+                                                          |     at store (component://mr-boss/service/ironstone/products/Prices.js:171:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PricePolicy.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.PriceServices.store#ProductPrice service=mantle.product.PriceServices.store#ProductPrice
+2026-11-10 05:27:38.238  ERROR  [main] core::context::message  Error: Sales-price authority is required
+2026-11-10 05:27:38.239  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.store#ProductPrice failed: Error: Error: Sales-price authority is required
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:85:69)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Prices.js:12:70)
+                                                          |     at store (component://mr-boss/service/ironstone/products/Prices.js:171:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Prices.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.store#ProductPrice service=ironstone.products.CatalogServices.store#ProductPrice
+2026-11-10 05:27:38.239  ERROR  [main] core::context::message  Error: Error: Sales-price authority is required
+ProductsPricing > disabling artifact checks never grants write authority for another direction or owner  PASSED (0.19s)
+2026-11-10 05:27:38.366  ERROR  [main] core::service::call  Service mantle.product.PriceServices.apply#PriceChanges failed: Error: Confirm the exact reviewed price-change preview
+                                                          |     at applyChanges (component://mr-mantle/service/mantle/product/PriceChanges.js:224:24)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PriceChanges.js:300:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-534-9.generated.js:3:113)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-534-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PriceChanges.js').execute('applyChanges', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.PriceServices.apply#PriceChanges service=mantle.product.PriceServices.apply#PriceChanges
+2026-11-10 05:27:38.366  ERROR  [main] core::context::message  Error: Confirm the exact reviewed price-change preview
+2026-11-10 05:27:38.396  ERROR  [main] core::service::call  Service mantle.product.PriceServices.replace#ProductPrice failed: Error: Price changed; preview again before applying
+                                                          |     at fresh (component://mr-mantle/service/mantle/product/PricePolicy.js:227:24)
+                                                          |     at replace (component://mr-mantle/service/mantle/product/PricePolicy.js:294:20)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PricePolicy.js:402:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-48-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-48-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-mantle/service/mantle/product/PriceChanges.js:27:28)
+                                                          |     at applyItem (component://mr-mantle/service/mantle/product/PriceChanges.js:196:25)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PriceChanges.js:300:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-544-9.generated.js:3:113)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-544-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-mantle/service/mantle/product/PriceChanges.js:27:28)
+                                                          |     at applyChanges (component://mr-mantle/service/mantle/product/PriceChanges.js:228:17)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PriceChanges.js:300:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-534-9.generated.js:3:113)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-534-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PricePolicy.js').execute('replace',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.PriceServices.replace#ProductPrice service=mantle.product.PriceServices.replace#ProductPrice
+2026-11-10 05:27:38.396  ERROR  [main] core::context::message  Error: Price changed; preview again before applying
+2026-11-10 05:27:38.397  ERROR  [main] core::service::call  Service mantle.product.PriceServices.apply#PriceChangeItem failed: Error: Error: Price changed; preview again before applying
+                                                          |     at call (component://mr-mantle/service/mantle/product/PriceChanges.js:28:47)
+                                                          |     at applyItem (component://mr-mantle/service/mantle/product/PriceChanges.js:196:25)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PriceChanges.js:300:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-544-9.generated.js:3:113)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-544-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-mantle/service/mantle/product/PriceChanges.js:27:28)
+                                                          |     at applyChanges (component://mr-mantle/service/mantle/product/PriceChanges.js:228:17)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PriceChanges.js:300:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-534-9.generated.js:3:113)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-534-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PriceChanges.js').execute('applyItem', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.PriceServices.apply#PriceChangeItem service=mantle.product.PriceServices.apply#PriceChangeItem
+2026-11-10 05:27:38.397  ERROR  [main] core::context::message  Error: Error: Price changed; preview again before applying
+2026-11-10 05:27:38.397  ERROR  [main] core::script::host::logger  Price-change operation O5rEUN7i9wfZFE5H4xXDeTy3HQc88FAd row 100005 failed: Error: Error: Price changed; preview again before applying
+                                                                 | Error: Error: Price changed; preview again before applying
+2026-11-10 05:27:38.414  ERROR  [main] core::service::call  Service mantle.product.PriceServices.replace#ProductPrice failed: Error: Price changed; preview again before applying
+                                                          |     at fresh (component://mr-mantle/service/mantle/product/PricePolicy.js:227:24)
+                                                          |     at replace (component://mr-mantle/service/mantle/product/PricePolicy.js:294:20)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PricePolicy.js:402:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-48-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-48-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-mantle/service/mantle/product/PriceChanges.js:27:28)
+                                                          |     at applyItem (component://mr-mantle/service/mantle/product/PriceChanges.js:196:25)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PriceChanges.js:300:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-544-9.generated.js:3:113)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-544-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-mantle/service/mantle/product/PriceChanges.js:27:28)
+                                                          |     at applyChanges (component://mr-mantle/service/mantle/product/PriceChanges.js:228:17)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PriceChanges.js:300:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-534-9.generated.js:3:113)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-534-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PricePolicy.js').execute('replace',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.PriceServices.replace#ProductPrice service=mantle.product.PriceServices.replace#ProductPrice
+2026-11-10 05:27:38.414  ERROR  [main] core::context::message  Error: Price changed; preview again before applying
+2026-11-10 05:27:38.414  ERROR  [main] core::service::call  Service mantle.product.PriceServices.apply#PriceChangeItem failed: Error: Error: Price changed; preview again before applying
+                                                          |     at call (component://mr-mantle/service/mantle/product/PriceChanges.js:28:47)
+                                                          |     at applyItem (component://mr-mantle/service/mantle/product/PriceChanges.js:196:25)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PriceChanges.js:300:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-544-9.generated.js:3:113)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-544-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-mantle/service/mantle/product/PriceChanges.js:27:28)
+                                                          |     at applyChanges (component://mr-mantle/service/mantle/product/PriceChanges.js:228:17)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PriceChanges.js:300:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-534-9.generated.js:3:113)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-534-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PriceChanges.js').execute('applyItem', context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.PriceServices.apply#PriceChangeItem service=mantle.product.PriceServices.apply#PriceChangeItem
+2026-11-10 05:27:38.414  ERROR  [main] core::context::message  Error: Error: Price changed; preview again before applying
+2026-11-10 05:27:38.414  ERROR  [main] core::script::host::logger  Price-change operation O5rEUN7i9wfZFE5H4xXDeTy3HQc88FAd row 100005 failed: Error: Error: Price changed; preview again before applying
+                                                                 | Error: Error: Price changed; preview again before applying
+ProductsPricing > reviewed bulk changes pin rows and stamps, keep independent successes, and retry without duplicates  PASSED (0.20s)
+ProductsPricing > price audit reads interval, tier and amount reasons without merging supplier history  PASSED (0.16s)
+2026-11-10 05:27:38.656  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#TransactionPriceStatistics failed: Error: Price authority for this direction is required
+                                                          |     at statistics (component://mr-boss/service/ironstone/products/Prices.js:335:28)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-607-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-607-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Prices.js').execute('statistics',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#TransactionPriceStatistics service=ironstone.products.CatalogServices.get#TransactionPriceStatistics
+2026-11-10 05:27:38.656  ERROR  [main] core::context::message  Error: Price authority for this direction is required
+2026-11-10 05:27:38.716  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.get#TransactionPriceStatistics failed: Error: Choose an available price organization
+                                                          |     at statistics (component://mr-boss/service/ironstone/products/Prices.js:337:28)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-607-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-607-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Prices.js').execute('statistics',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.get#TransactionPriceStatistics service=ironstone.products.CatalogServices.get#TransactionPriceStatistics
+2026-11-10 05:27:38.716  ERROR  [main] core::context::message  Error: Choose an available price organization
+ProductsPricing > transaction statistics require their own direction authority and reject a different organization  PASSED (0.12s)
+ProductsPricing > price history starts with the reader's permitted direction and organization currency  PASSED (0.32s)
+ProductsPricing > transaction statistics isolate organization, direction and currency in the actual indexed order facts  PASSED (0.40s)
+2026-11-10 05:27:39.539  ERROR  [moqui-worker-18] core::service::call  Service ironstone.products.PriceNoticeServices.send#ProductPriceNotice failed: commit failed: postgres execute: duplicate key value violates unique constraint "pk_product_catalog_operation": db error: ERROR: duplicate key value violates unique constraint "pk_product_catalog_operation"
+                                                                     | DETAIL: Key (operation_key)=(39639c579e432dbdf808fb083f898860362e1898) already exists.
+                                                                     |     Rust: crates/moqui-drivers/src/pgwire.rs:237:9 service=ironstone.products.PriceNoticeServices.send#ProductPriceNotice
+2026-11-10 05:27:39.539  ERROR  [moqui-worker-18] core::context::message  commit failed: postgres execute: duplicate key value violates unique constraint "pk_product_catalog_operation": db error: ERROR: duplicate key value violates unique constraint "pk_product_catalog_operation"
+                                                                        | DETAIL: Key (operation_key)=(39639c579e432dbdf808fb083f898860362e1898) already exists.
+2026-11-10 05:27:39.539  ERROR  [moqui-worker-18] core::script::host::logger  Price notice ProductPriceChanged for 100008 to EX_JOHN_DOE failed: Error: commit failed: postgres execute: duplicate key value violates unique constraint "pk_product_catalog_operation": db error: ERROR: duplicate key value violates unique constraint "pk_product_catalog_operation"
+                                                                            | DETAIL: Key (operation_key)=(39639c579e432dbdf808fb083f898860362e1898) already exists.
+2026-11-10 05:27:39.564  WARN   [main] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=mantle.product.ProductCatalogOperation pk=operationKey=c2ac3647cd4329b1d330b35b88c3a3f21c612d01
+2026-11-10 05:27:39.565  ERROR  [main] core::service::call  Service ironstone.products.PriceNoticeServices.send#ProductPriceNotice failed: commit failed: postgres execute: duplicate key value violates unique constraint "pk_product_catalog_operation": db error: ERROR: duplicate key value violates unique constraint "pk_product_catalog_operation"
+                                                          | DETAIL: Key (operation_key)=(c2ac3647cd4329b1d330b35b88c3a3f21c612d01) already exists.
+                                                          |     Rust: crates/moqui-drivers/src/pgwire.rs:237:9 service=ironstone.products.PriceNoticeServices.send#ProductPriceNotice
+2026-11-10 05:27:39.565  ERROR  [main] core::context::message  commit failed: postgres execute: duplicate key value violates unique constraint "pk_product_catalog_operation": db error: ERROR: duplicate key value violates unique constraint "pk_product_catalog_operation"
+                                                             | DETAIL: Key (operation_key)=(c2ac3647cd4329b1d330b35b88c3a3f21c612d01) already exists.
+2026-11-10 05:27:39.565  ERROR  [main] core::script::host::logger  Price notice ProductPriceChanged for 100008 to BOSS_PRD_PRICE_READ failed: Error: commit failed: postgres execute: duplicate key value violates unique constraint "pk_product_catalog_operation": db error: ERROR: duplicate key value violates unique constraint "pk_product_catalog_operation"
+                                                                 | DETAIL: Key (operation_key)=(c2ac3647cd4329b1d330b35b88c3a3f21c612d01) already exists.
+2026-11-10 05:27:39.588  WARN   [moqui-worker-18] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=mantle.product.ProductCatalogOperation pk=operationKey=b1bbd91d06d3756058463ff860253cfb37c3b2f4
+2026-11-10 05:27:39.589  ERROR  [moqui-worker-18] core::service::call  Service ironstone.products.PriceNoticeServices.send#ProductPriceNotice failed: commit failed: postgres execute: duplicate key value violates unique constraint "pk_product_catalog_operation": db error: ERROR: duplicate key value violates unique constraint "pk_product_catalog_operation"
+                                                                     | DETAIL: Key (operation_key)=(b1bbd91d06d3756058463ff860253cfb37c3b2f4) already exists.
+                                                                     |     Rust: crates/moqui-drivers/src/pgwire.rs:237:9 service=ironstone.products.PriceNoticeServices.send#ProductPriceNotice
+2026-11-10 05:27:39.589  ERROR  [moqui-worker-18] core::context::message  commit failed: postgres execute: duplicate key value violates unique constraint "pk_product_catalog_operation": db error: ERROR: duplicate key value violates unique constraint "pk_product_catalog_operation"
+                                                                        | DETAIL: Key (operation_key)=(b1bbd91d06d3756058463ff860253cfb37c3b2f4) already exists.
+2026-11-10 05:27:39.589  ERROR  [moqui-worker-18] core::script::host::logger  Price notice ProductPriceChanged for 100008 to BOSS_PRD_PRICE_EDIT failed: Error: commit failed: postgres execute: duplicate key value violates unique constraint "pk_product_catalog_operation": db error: ERROR: duplicate key value violates unique constraint "pk_product_catalog_operation"
+                                                                            | DETAIL: Key (operation_key)=(b1bbd91d06d3756058463ff860253cfb37c3b2f4) already exists.
+2026-11-10 05:27:39.613  WARN   [main] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=mantle.product.ProductCatalogOperation pk=operationKey=cea89746aa643902f7eb4bc97b618d0243f360f4
+2026-11-10 05:27:39.614  ERROR  [main] core::service::call  Service ironstone.products.PriceNoticeServices.send#ProductPriceNotice failed: commit failed: postgres execute: duplicate key value violates unique constraint "pk_product_catalog_operation": db error: ERROR: duplicate key value violates unique constraint "pk_product_catalog_operation"
+                                                          | DETAIL: Key (operation_key)=(cea89746aa643902f7eb4bc97b618d0243f360f4) already exists.
+                                                          |     Rust: crates/moqui-drivers/src/pgwire.rs:237:9 service=ironstone.products.PriceNoticeServices.send#ProductPriceNotice
+2026-11-10 05:27:39.614  ERROR  [main] core::context::message  commit failed: postgres execute: duplicate key value violates unique constraint "pk_product_catalog_operation": db error: ERROR: duplicate key value violates unique constraint "pk_product_catalog_operation"
+                                                             | DETAIL: Key (operation_key)=(cea89746aa643902f7eb4bc97b618d0243f360f4) already exists.
+2026-11-10 05:27:39.614  ERROR  [main] core::script::host::logger  Price notice ProductPriceChanged for 100008 to BOSS_PRD_ADMIN failed: Error: commit failed: postgres execute: duplicate key value violates unique constraint "pk_product_catalog_operation": db error: ERROR: duplicate key value violates unique constraint "pk_product_catalog_operation"
+                                                                 | DETAIL: Key (operation_key)=(cea89746aa643902f7eb4bc97b618d0243f360f4) already exists.
+2026-11-10 05:27:40.408  ERROR  [main] core::service::call  Service ironstone.products.PriceNoticeServices.send#ExpiringPriceNotices failed: Error: Only the scheduler or a system administrator sends expiration notices
+                                                          |     at expiring (component://mr-boss/service/ironstone/products/PriceNotices.js:174:24)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-35-9.generated.js:3:115)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-35-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/PriceNotices.js').execute('expiring',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.PriceNoticeServices.send#ExpiringPriceNotices service=ironstone.products.PriceNoticeServices.send#ExpiringPriceNotices
+2026-11-10 05:27:40.408  ERROR  [main] core::context::message  Error: Only the scheduler or a system administrator sends expiration notices
+ProductsPricing > change and expiry notices stay inside the direction grant and deduplicate the same expiry  PASSED (0.98s)
+2026-11-10 05:27:40.588  ERROR  [main] core::service::call  Service ironstone.products.PriceNoticeServices.send#ProductPriceNotice failed: Error: Price notice recipient is not authorized
+                                                          |     at sendOne (component://mr-boss/service/ironstone/products/PriceNotices.js:90:68)
+                                                          |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:3:115)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/PriceNotices.js').execute('sendOne',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.PriceNoticeServices.send#ProductPriceNotice service=ironstone.products.PriceNoticeServices.send#ProductPriceNotice
+2026-11-10 05:27:40.588  ERROR  [main] core::context::message  Error: Price notice recipient is not authorized
+ProductsPricing > a price notice reaches a Products user who holds the price permission through any group  PASSED (0.18s)
+2026-11-10 05:27:40.732  ERROR  [main] core::service::call  Service mantle.product.PriceServices.find#ProductPrices failed: Error: Price read authority is required
+                                                          |     at findPrices (component://mr-mantle/service/mantle/product/PricePolicy.js:351:34)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PricePolicy.js:402:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-83-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-83-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PricePolicy.js').execute('findPrices',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.PriceServices.find#ProductPrices service=mantle.product.PriceServices.find#ProductPrices
+2026-11-10 05:27:40.732  ERROR  [main] core::context::message  Error: Price read authority is required
+2026-11-10 05:27:40.732  WARN   [main] core::screen::screen_test  Error messages from s1/mantle/products/BOSS_PRD_OWN/prices: Error: Price read authority is required
+2026-11-10 05:27:40.788  ERROR  [main] core::service::call  Service mantle.product.PriceServices.store#ProductPrice failed: Error: Price record is not available
+                                                          |     at fresh (component://mr-mantle/service/mantle/product/PricePolicy.js:224:77)
+                                                          |     at prepare (component://mr-mantle/service/mantle/product/PricePolicy.js:233:20)
+                                                          |     at store (component://mr-mantle/service/mantle/product/PricePolicy.js:274:29)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PricePolicy.js:402:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-30-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-30-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PricePolicy.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.PriceServices.store#ProductPrice service=mantle.product.PriceServices.store#ProductPrice
+2026-11-10 05:27:40.788  ERROR  [main] core::context::message  Error: Price record is not available
+2026-11-10 05:27:40.788  WARN   [main] core::screen::screen_test  Error messages from s1/mantle/products/BOSS_PRD_OWN/prices/100010: Error: Price record is not available
+ProductsPricing > the unchanged price REST URLs guard reads, validate writes and expire instead of deleting  PASSED (0.23s)
+2026-11-10 05:27:40.860  ERROR  [moqui-worker-16] core::service::call  Service ironstone.products.PriceNoticeServices.send#ProductPriceNotice failed: Error: Price edit authority is required
+                                                                     |     at sendOne (component://mr-boss/service/ironstone/products/PriceNotices.js:87:28)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:3:115)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at send (component://mr-boss/service/ironstone/products/PriceNotices.js:146:26)
+                                                                     |     at changed (component://mr-boss/service/ironstone/products/PriceNotices.js:169:22)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:3:115)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:163)
+                                                                     |     at <eval> (eval_script:10:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/PriceNotices.js').execute('sendOne',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.PriceNoticeServices.send#ProductPriceNotice service=ironstone.products.PriceNoticeServices.send#ProductPriceNotice
+2026-11-10 05:27:40.860  ERROR  [moqui-worker-16] core::context::message  Error: Price edit authority is required
+2026-11-10 05:27:40.860  ERROR  [moqui-worker-16] core::script::host::logger  Price notice ProductPriceChanged for 100010 to EX_JOHN_DOE failed: Error: Error: Price edit authority is required
+2026-11-10 05:27:40.868  ERROR  [moqui-worker-21] core::service::call  Service ironstone.products.PriceNoticeServices.send#ProductPriceNotice failed: Error: Price edit authority is required
+                                                                     |     at sendOne (component://mr-boss/service/ironstone/products/PriceNotices.js:87:28)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:3:115)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at send (component://mr-boss/service/ironstone/products/PriceNotices.js:146:26)
+                                                                     |     at changed (component://mr-boss/service/ironstone/products/PriceNotices.js:169:22)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:3:115)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:163)
+                                                                     |     at <eval> (eval_script:10:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/PriceNotices.js').execute('sendOne',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.PriceNoticeServices.send#ProductPriceNotice service=ironstone.products.PriceNoticeServices.send#ProductPriceNotice
+2026-11-10 05:27:40.868  ERROR  [moqui-worker-21] core::context::message  Error: Price edit authority is required
+2026-11-10 05:27:40.868  ERROR  [moqui-worker-21] core::script::host::logger  Price notice ProductPriceChanged for 100010 to EX_JOHN_DOE failed: Error: Error: Price edit authority is required
+2026-11-10 05:27:40.871  ERROR  [moqui-worker-16] core::service::call  Service ironstone.products.PriceNoticeServices.send#ProductPriceNotice failed: Error: Price edit authority is required
+                                                                     |     at sendOne (component://mr-boss/service/ironstone/products/PriceNotices.js:87:28)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:3:115)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at send (component://mr-boss/service/ironstone/products/PriceNotices.js:146:26)
+                                                                     |     at changed (component://mr-boss/service/ironstone/products/PriceNotices.js:169:22)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:3:115)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:163)
+                                                                     |     at <eval> (eval_script:10:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/PriceNotices.js').execute('sendOne',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.PriceNoticeServices.send#ProductPriceNotice service=ironstone.products.PriceNoticeServices.send#ProductPriceNotice
+2026-11-10 05:27:40.871  ERROR  [moqui-worker-16] core::context::message  Error: Price edit authority is required
+2026-11-10 05:27:40.871  ERROR  [moqui-worker-16] core::script::host::logger  Price notice ProductPriceChanged for 100010 to BOSS_PRD_PRICE_READ failed: Error: Error: Price edit authority is required
+2026-11-10 05:27:40.876  ERROR  [moqui-worker-3] core::service::call  Service ironstone.products.PriceNoticeServices.send#ProductPriceNotice failed: Error: Price edit authority is required
+                                                                    |     at sendOne (component://mr-boss/service/ironstone/products/PriceNotices.js:87:28)
+                                                                    |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:3:115)
+                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:6:3)
+                                                                    |     at call (native)
+                                                                    |     at send (component://mr-boss/service/ironstone/products/PriceNotices.js:146:26)
+                                                                    |     at changed (component://mr-boss/service/ironstone/products/PriceNotices.js:169:22)
+                                                                    |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:3:115)
+                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:6:3)
+                                                                    |     at call (native)
+                                                                    |     at <anonymous> (eval_script:3:163)
+                                                                    |     at <eval> (eval_script:10:3)
+                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/PriceNotices.js').execute('sendOne',context))
+                                                                    |     after // begin inline script
+                                                                    |     in service ironstone.products.PriceNoticeServices.send#ProductPriceNotice service=ironstone.products.PriceNoticeServices.send#ProductPriceNotice
+2026-11-10 05:27:40.876  ERROR  [moqui-worker-3] core::context::message  Error: Price edit authority is required
+2026-11-10 05:27:40.876  ERROR  [moqui-worker-3] core::script::host::logger  Price notice ProductPriceChanged for 100010 to BOSS_PRD_PRICE_READ failed: Error: Error: Price edit authority is required
+2026-11-10 05:27:40.879  ERROR  [moqui-worker-21] core::service::call  Service ironstone.products.PriceNoticeServices.send#ProductPriceNotice failed: Error: Price edit authority is required
+                                                                     |     at sendOne (component://mr-boss/service/ironstone/products/PriceNotices.js:87:28)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:3:115)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at send (component://mr-boss/service/ironstone/products/PriceNotices.js:146:26)
+                                                                     |     at changed (component://mr-boss/service/ironstone/products/PriceNotices.js:169:22)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:3:115)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:163)
+                                                                     |     at <eval> (eval_script:10:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/PriceNotices.js').execute('sendOne',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.PriceNoticeServices.send#ProductPriceNotice service=ironstone.products.PriceNoticeServices.send#ProductPriceNotice
+2026-11-10 05:27:40.879  ERROR  [moqui-worker-21] core::context::message  Error: Price edit authority is required
+2026-11-10 05:27:40.879  ERROR  [moqui-worker-21] core::script::host::logger  Price notice ProductPriceChanged for 100010 to BOSS_PRD_PRICE_READ failed: Error: Error: Price edit authority is required
+2026-11-10 05:27:40.882  ERROR  [moqui-worker-16] core::service::call  Service ironstone.products.PriceNoticeServices.send#ProductPriceNotice failed: Error: Price edit authority is required
+                                                                     |     at sendOne (component://mr-boss/service/ironstone/products/PriceNotices.js:87:28)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:3:115)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at send (component://mr-boss/service/ironstone/products/PriceNotices.js:146:26)
+                                                                     |     at changed (component://mr-boss/service/ironstone/products/PriceNotices.js:169:22)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:3:115)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:163)
+                                                                     |     at <eval> (eval_script:10:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/PriceNotices.js').execute('sendOne',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.PriceNoticeServices.send#ProductPriceNotice service=ironstone.products.PriceNoticeServices.send#ProductPriceNotice
+2026-11-10 05:27:40.882  ERROR  [moqui-worker-16] core::context::message  Error: Price edit authority is required
+2026-11-10 05:27:40.882  ERROR  [moqui-worker-16] core::script::host::logger  Price notice ProductPriceChanged for 100010 to BOSS_PRD_PRICE_EDIT failed: Error: Error: Price edit authority is required
+2026-11-10 05:27:40.887  ERROR  [moqui-worker-3] core::service::call  Service ironstone.products.PriceNoticeServices.send#ProductPriceNotice failed: Error: Price edit authority is required
+                                                                    |     at sendOne (component://mr-boss/service/ironstone/products/PriceNotices.js:87:28)
+                                                                    |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:3:115)
+                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:6:3)
+                                                                    |     at call (native)
+                                                                    |     at send (component://mr-boss/service/ironstone/products/PriceNotices.js:146:26)
+                                                                    |     at changed (component://mr-boss/service/ironstone/products/PriceNotices.js:169:22)
+                                                                    |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:3:115)
+                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:6:3)
+                                                                    |     at call (native)
+                                                                    |     at <anonymous> (eval_script:3:163)
+                                                                    |     at <eval> (eval_script:10:3)
+                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/PriceNotices.js').execute('sendOne',context))
+                                                                    |     after // begin inline script
+                                                                    |     in service ironstone.products.PriceNoticeServices.send#ProductPriceNotice service=ironstone.products.PriceNoticeServices.send#ProductPriceNotice
+2026-11-10 05:27:40.887  ERROR  [moqui-worker-3] core::context::message  Error: Price edit authority is required
+2026-11-10 05:27:40.887  ERROR  [moqui-worker-3] core::script::host::logger  Price notice ProductPriceChanged for 100010 to BOSS_PRD_PRICE_EDIT failed: Error: Error: Price edit authority is required
+2026-11-10 05:27:40.890  ERROR  [moqui-worker-21] core::service::call  Service ironstone.products.PriceNoticeServices.send#ProductPriceNotice failed: Error: Price edit authority is required
+                                                                     |     at sendOne (component://mr-boss/service/ironstone/products/PriceNotices.js:87:28)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:3:115)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at send (component://mr-boss/service/ironstone/products/PriceNotices.js:146:26)
+                                                                     |     at changed (component://mr-boss/service/ironstone/products/PriceNotices.js:169:22)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:3:115)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:163)
+                                                                     |     at <eval> (eval_script:10:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/PriceNotices.js').execute('sendOne',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.PriceNoticeServices.send#ProductPriceNotice service=ironstone.products.PriceNoticeServices.send#ProductPriceNotice
+2026-11-10 05:27:40.890  ERROR  [moqui-worker-21] core::context::message  Error: Price edit authority is required
+2026-11-10 05:27:40.890  ERROR  [moqui-worker-21] core::script::host::logger  Price notice ProductPriceChanged for 100010 to BOSS_PRD_PRICE_EDIT failed: Error: Error: Price edit authority is required
+2026-11-10 05:27:40.893  ERROR  [moqui-worker-16] core::service::call  Service ironstone.products.PriceNoticeServices.send#ProductPriceNotice failed: Error: Price edit authority is required
+                                                                     |     at sendOne (component://mr-boss/service/ironstone/products/PriceNotices.js:87:28)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:3:115)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at send (component://mr-boss/service/ironstone/products/PriceNotices.js:146:26)
+                                                                     |     at changed (component://mr-boss/service/ironstone/products/PriceNotices.js:169:22)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:3:115)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:163)
+                                                                     |     at <eval> (eval_script:10:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/PriceNotices.js').execute('sendOne',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.PriceNoticeServices.send#ProductPriceNotice service=ironstone.products.PriceNoticeServices.send#ProductPriceNotice
+2026-11-10 05:27:40.893  ERROR  [moqui-worker-16] core::context::message  Error: Price edit authority is required
+2026-11-10 05:27:40.893  ERROR  [moqui-worker-16] core::script::host::logger  Price notice ProductPriceChanged for 100010 to BOSS_PRD_ADMIN failed: Error: Error: Price edit authority is required
+2026-11-10 05:27:40.898  ERROR  [moqui-worker-3] core::service::call  Service ironstone.products.PriceNoticeServices.send#ProductPriceNotice failed: Error: Price edit authority is required
+                                                                    |     at sendOne (component://mr-boss/service/ironstone/products/PriceNotices.js:87:28)
+                                                                    |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:3:115)
+                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:6:3)
+                                                                    |     at call (native)
+                                                                    |     at send (component://mr-boss/service/ironstone/products/PriceNotices.js:146:26)
+                                                                    |     at changed (component://mr-boss/service/ironstone/products/PriceNotices.js:169:22)
+                                                                    |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:3:115)
+                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:6:3)
+                                                                    |     at call (native)
+                                                                    |     at <anonymous> (eval_script:3:163)
+                                                                    |     at <eval> (eval_script:10:3)
+                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/PriceNotices.js').execute('sendOne',context))
+                                                                    |     after // begin inline script
+                                                                    |     in service ironstone.products.PriceNoticeServices.send#ProductPriceNotice service=ironstone.products.PriceNoticeServices.send#ProductPriceNotice
+2026-11-10 05:27:40.898  ERROR  [moqui-worker-3] core::context::message  Error: Price edit authority is required
+2026-11-10 05:27:40.898  ERROR  [moqui-worker-3] core::script::host::logger  Price notice ProductPriceChanged for 100010 to BOSS_PRD_ADMIN failed: Error: Error: Price edit authority is required
+2026-11-10 05:27:40.901  ERROR  [moqui-worker-21] core::service::call  Service ironstone.products.PriceNoticeServices.send#ProductPriceNotice failed: Error: Price edit authority is required
+                                                                     |     at sendOne (component://mr-boss/service/ironstone/products/PriceNotices.js:87:28)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:3:115)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-48-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at send (component://mr-boss/service/ironstone/products/PriceNotices.js:146:26)
+                                                                     |     at changed (component://mr-boss/service/ironstone/products/PriceNotices.js:169:22)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/PriceNotices.js:198:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:3:115)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/PriceNoticeServices.xml#actions-24-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:163)
+                                                                     |     at <eval> (eval_script:10:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/PriceNotices.js').execute('sendOne',context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.PriceNoticeServices.send#ProductPriceNotice service=ironstone.products.PriceNoticeServices.send#ProductPriceNotice
+2026-11-10 05:27:40.901  ERROR  [moqui-worker-21] core::context::message  Error: Price edit authority is required
+2026-11-10 05:27:40.901  ERROR  [moqui-worker-21] core::script::host::logger  Price notice ProductPriceChanged for 100010 to BOSS_PRD_ADMIN failed: Error: Error: Price edit authority is required
+2026-11-10 05:27:40.914  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.store#ProductPrice failed: Error: Catalog read authority is required
+                                                          |     at access (component://mr-boss/service/ironstone/products/Prices.js:22:56)
+                                                          |     at store (component://mr-boss/service/ironstone/products/Prices.js:165:15)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Prices.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.store#ProductPrice service=ironstone.products.CatalogServices.store#ProductPrice
+2026-11-10 05:27:40.914  ERROR  [main] core::context::message  Error: Catalog read authority is required
+2026-11-10 05:27:40.921  ERROR  [main] core::service::call  Service mantle.product.PriceServices.store#ProductPrice failed: Error: Sales-price authority is required
+                                                          |     at access (component://mr-mantle/service/mantle/product/PricePolicy.js:107:28)
+                                                          |     at prepare (component://mr-mantle/service/mantle/product/PricePolicy.js:240:11)
+                                                          |     at store (component://mr-mantle/service/mantle/product/PricePolicy.js:274:29)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PricePolicy.js:402:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-30-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-30-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PricePolicy.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.PriceServices.store#ProductPrice service=mantle.product.PriceServices.store#ProductPrice
+2026-11-10 05:27:40.921  ERROR  [main] core::context::message  Error: Sales-price authority is required
+ProductsPricing > the client restriction survives composed price-editor grants and disabled artifact authorization  PASSED (0.14s)
+2026-11-10 05:27:41.036  ERROR  [main] core::service::call  Service mantle.product.PriceServices.store#ProductPrice failed: Error: Price scope is fixed; create a separate dated row for another scope
+                                                          |     at prepare (component://mr-mantle/service/mantle/product/PricePolicy.js:248:28)
+                                                          |     at store (component://mr-mantle/service/mantle/product/PricePolicy.js:274:29)
+                                                          |     at execute (component://mr-mantle/service/mantle/product/PricePolicy.js:402:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-30-9.generated.js:3:112)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/PriceServices.xml#actions-30-9.generated.js:6:3)
+                                                          |     at call (native)
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:84:32)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Prices.js:12:70)
+                                                          |     at store (component://mr-boss/service/ironstone/products/Prices.js:171:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/PricePolicy.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service mantle.product.PriceServices.store#ProductPrice service=mantle.product.PriceServices.store#ProductPrice
+2026-11-10 05:27:41.037  ERROR  [main] core::context::message  Error: Price scope is fixed; create a separate dated row for another scope
+2026-11-10 05:27:41.037  ERROR  [main] core::service::call  Service ironstone.products.CatalogServices.store#ProductPrice failed: Error: Error: Price scope is fixed; create a separate dated row for another scope
+                                                          |     at call (component://mr-boss/service/ironstone/products/ProductsLib.js:85:69)
+                                                          |     at call (component://mr-boss/service/ironstone/products/Prices.js:12:70)
+                                                          |     at store (component://mr-boss/service/ironstone/products/Prices.js:171:9)
+                                                          |     at run (component://mr-boss/service/ironstone/products/Prices.js:362:5)
+                                                          |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:3:109)
+                                                          |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-520-9.generated.js:6:3)
+                                                          |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Prices.js').execute('store',context))
+                                                          |     after // begin inline script
+                                                          |     in service ironstone.products.CatalogServices.store#ProductPrice service=ironstone.products.CatalogServices.store#ProductPrice
+2026-11-10 05:27:41.037  ERROR  [main] core::context::message  Error: Error: Price scope is fixed; create a separate dated row for another scope
+ProductsPricing > private counterparties and legacy scope changes cannot leak historical supplier or cost amounts  PASSED (0.19s)
+ProductsPricing > audit scope follows the selected direction organization and currency for a reader of both directions  PASSED (0.14s)
+ProductsPricing > a catalog-wide price list pages many products and decorates only the page it returns  PASSED (4.74s)
+
+Failures:
+
+FAILED ProductsPricing > the Standard sales correction submits its original date once
+    [assertion in then at mr-boss/test/Products/ProductsPricing.spec.js:108]
+    Condition not satisfied:
+    
+    dates.length == 1
+    |     |      |
+    |     2      false
+    ["<input type=\"hidden\" name=\"fromDate\" id=\"CorrectPrice_fromDate\" value=\"1794288355693\">"...
+
+15 features: 14 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 18.47s
+
+Feature time by component (serial):
+  mr-boss: 9.0s of 264s
+1 test failure(s)

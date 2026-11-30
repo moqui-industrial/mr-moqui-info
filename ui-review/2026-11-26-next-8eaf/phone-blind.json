@@ -1,0 +1,50 @@
+{
+  "call": "100002",
+  "answered": true,
+  "ownerInbound": [
+    [
+      "audio",
+      6
+    ],
+    [
+      "audio",
+      63
+    ]
+  ],
+  "record": [
+    null,
+    "notAllowed",
+    "Only the host records the call"
+  ],
+  "stop": [
+    "notAllowed",
+    "Only the host records the call"
+  ],
+  "transfer": [
+    "100001",
+    null,
+    null
+  ],
+  "targetRing": "100002",
+  "targetAnswer": true,
+  "targetInbound": [
+    [
+      "audio",
+      4
+    ],
+    [
+      "audio",
+      74
+    ]
+  ],
+  "historyb": [
+    "Answered\n\t\n+15557770901, John Doe\n\t\nAudio\n\t\nNov 27, 2:26 AM\n\t\n2 s\n\t\ncall Call back",
+    "Answered\n\t\n+15557770901, John Doe\n\t\nAudio\n\t\nNov 27, 2:25 AM\n\t\n2 s\n\t\ncall Call back"
+  ],
+  "historyc": [],
+  "historya": [
+    "Answered\n\t\n+15557770901, Calls Client B\n\t\nAudio\n\t\nNov 26, 8:26 PM\n\t\n5 s\n\t\ncall Call back",
+    "Answered\n\t\n+15557770901, Calls Client B\n\t\nAudio\n\t\nNov 26, 8:25 PM\n\t\n5 s\n\t\ncall Call back",
+    "Missed\n\t\n+15557770901\n\t\nAudio\n\t\nNov 26, 8:24 PM"
+  ]
+}

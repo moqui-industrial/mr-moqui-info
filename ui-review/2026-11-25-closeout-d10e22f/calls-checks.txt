@@ -1,0 +1,7 @@
+CallGuestFlow > a guest asks to join by link, is let in, and the two carry each other's media  PASSED (4.04s)
+CallFlow > a video call rings, is answered from the ring bar, carries media both ways, and leaving ends it  PASSED (2.50s)
+CallFlow > a voice call starts with audio only; video turned on in it reaches the other side as a prompt, not a new call, and goes off again  PASSED (7.21s)
+CallFlow > Move to this device: a second page of the caller takes the call, the first leaves once it is connected, and the other side's connection goes on  PASSED (1.89s)
+CallFlow > call waiting: hold and answer a second call, swap back, and decline a third with a quick text to the caller's room  PASSED (3.66s)
+MeetingBoards > a room meeting presents a share, then a board which an admitted guest draws on  PASSED (4.57s)
+6 features: 6 passed, 0 failed, 0 ignored, 0 skipped; 3 specs in 29.42s

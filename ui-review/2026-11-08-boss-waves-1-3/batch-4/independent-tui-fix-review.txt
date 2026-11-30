@@ -1,0 +1,28 @@
+DC-UI-015 independent source review
+Reviewer: wave2_review
+
+Result: no blocking issue found in the proposed source and focused regression.
+
+Reviewed ScreenTui.js cellPiece/tuiText/rawText/$addPart/$cellOf, the shared
+ScreenSupport.js chooseRenderModeText helper, the existing render-mode test in
+crates/moqui-core/src/screen/tests/tui.rs, and moqui-tui's Cell model.
+
+The cell renderer uses the existing last-explicit-match chooser. Only an explicit
+tui type (including comma-separated type lists) enters the cell; browser-only and
+untyped/any fallback markup remain omitted. This matches the intended cell scope.
+
+The existing rawText path still controls source locations, template expansion and
+template=false literals. The same tuiText JSON parsing, node validation, component
+base handling and named error logging are reused. In cell mode it returns parsed
+nodes rather than emitting a fragment into the page. An object becomes a one-node
+array; arrays remain Cell::Stack-compatible. Cell::parts and link_url recurse into
+nested stacks, so the existing $addPart behavior preserves text/link semantics.
+Ordinary non-cell tui text still emits its existing fragment shape.
+
+The regression extends one existing synthetic render, with no additional render
+or screen sweep. It deserializes the result through the real terminal model and
+checks two rows, quoted/XML-sensitive/Unicode text, array parts, actionable links,
+last typed match, literal template=false text, and omission of browser-only cells.
+
+No source edits, tests, runtime starts or builds were performed by this reviewer.
+The coordinator owns test execution and the live terminal retest.

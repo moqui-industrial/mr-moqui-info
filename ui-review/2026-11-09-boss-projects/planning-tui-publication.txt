@@ -1,0 +1,398 @@
+path /apps/Projects/Projects/ReleaseDetail?workEffortId=PRPLAN01-REL-1
+title Projects ▸ Projects ▸ Release
+focus dialog ReleaseReleaseDialog "Release 1.0.0"
+overlay none
+ Projects ▸ Projects ▸ Release                                                Today 3  Chat 4  Notif 8  Approvals 1  Email 5  Messages 3  Overdue 1  Updates 3  john.doe  Mon 13:59
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Planning terminal review 1.0.0
+     Home                │ PRPLAN01-REL-1
+     Projects            │ ● In Planning ─ ○ In Progress ─ ○ Complete ─ ○ Closed
+     Work items          │ Planning terminal review (PRPLAN01) · Planned Nov 20, 2026
+     Requests            │ [[[ Release… ]]]  [ Edit… ]  [ More ▾ ]
+     Code                │ ┌─ Items done ─────────┐ ┌─ Done ───────────────┐ ┌─ Merged ─────────────┐ ┌─ Planned ────────────┐
+     Time                │ │ 0 / 0                │ │ 0%                   │ │ 0                    │ │ Nov 20, 2026         │
+     Resources           │ └──────────────────────┘ └──────────────────────┘ └──────────────────────┘ └──────────────────────┘
+     Billing             │ ┌─ Description ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │ Terminal review release notes.                                                                                                                       │
+     Settings            │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ▾ Home                  │ ┌─ Work items · 0 ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ [ Add items… ]                                                                                                                                       │
+                         │ │   Key Title / Type Status / Kind Assignees / Remove Item                                                                                             │
+                         │ │ ─────────────────────────────────────────────────────────                                                                                            │
+                         │ │   No rows match                                                                                                                                      │
+                         │ │   Rows 0 of 0                                                                                                                                        │
+                         │ │ No work items in this release yet: add them here, or set the release on a work item.                                                                 │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Release notes ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Generate draft  [ Publish… ]                                                                                                                         │
+                         │ │ Saved Nov 9, 2026 1:51 PM                                                                                                                            │
+                         │ │ Published as Releases/1.0.0 in the documentation space                                                                                               │
+                         │ │ Open the page                                                                                                                                        │
+                         │ │ Notes (markdown)  : │Terminal release notes saved from the terminal.                                                                                 │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │ < Save notes >                                                                                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Merge requests · 0 ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │   Merge request Repository Status Work items Merged                                                                                                  │
+                         │ │ ────────────────────────────────────────────────────                                                                                                 │
+                         │ │   No rows match                                                                                                                                      │
+                         │ │   Rows 0 of 0                                                                                                                                        │
+                         │ │ No merge requests of its work items yet.                                                                                                             │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Projects/Projects/ReleaseDetail?workEffortId=PRPLAN01-REL-1
+title Projects ▸ Projects ▸ Release
+focus check PublishNotes.toDocs " "
+overlay dialog "Publish the notes of 1.0.0"
+ Projects ▸ Projects ▸ Release                                                Today 3  Chat 4  Notif 8  Approvals 1  Email 5  Messages 3  Overdue 1  Updates 3  john.doe  Mon 13:59
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Planning terminal review 1.0.0
+     Home                │ PRPLAN01-REL-1
+     Projects            │ ● In Planning ─ ○ In Progress ─ ○ Complete ─ ○ Closed
+     Work items          │ Planning terminal review (PRPLAN01) · Planned Nov 20, 2026
+     Requests            │ [ Release… ]  [ Edit… ]  [ More ▾ ]
+     Code                │ ┌─ Items done ─────────┐ ┌─ Done ───────────────┐ ┌─ Merged ─────────────┐ ┌─ Planned ────────────┐
+     Time                │ │ 0 / 0                │ │ 0%                   │ │ 0                    │ │ Nov 20, 2026         │
+     Resources           │ └──────────────────────┘ └──────────────────────┘ └──────────────────────┘ └──────────────────────┘
+     Billing             │ ┌─ Description ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │ Terminal review release notes.                                                                                                                       │
+     Settings            │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ▾ Home                  │ ┌─ Work items · 0 ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ [ Add items… ]                                                                                                                                       │
+                         │ │   Key Title / Type Status / Kind Assignees / Remove Item                                                                                             │
+                         │ │ ─────────────────────────────────────────────────────────                                                                                            │
+                         │ │   No rows match                                                                                                                                      │
+                         │ │   Rows 0 of 0                                                                                                                                        │
+                         │ │ No work items in this release yet: add them here, or set the release on a work item.                                                                 │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Rele┌─ Publish the notes of 1.0.0 ───────────────────────────────────────────────────────────────────────────────────────────────────────────┐──────┐
+                         │ │ Gener│ The notes as saved are published.                                                                                                      │      │
+                         │ │ Saved│    : [[[x] To the documentation space, as Releases/1.0.0]]                                                                                 │      │
+                         │ │ Publi│    : [ ] Tell the followers                                                                                                            │      │
+                         │ │ Open │ < Publish >                                                                                                                            │      │
+                         │ │ Notes└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘      │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │ < Save notes >                                                                                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Merge requests · 0 ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │   Merge request Repository Status Work items Merged                                                                                                  │
+                         │ │ ────────────────────────────────────────────────────                                                                                                 │
+                         │ │   No rows match                                                                                                                                      │
+                         │ │   Rows 0 of 0                                                                                                                                        │
+                         │ │ No merge requests of its work items yet.                                                                                                             │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Projects/Projects/ReleaseDetail?workEffortId=PRPLAN01-REL-1
+title Projects ▸ Projects ▸ Release
+focus dialog ReleaseReleaseDialog "Release 1.0.0"
+overlay none
+message The notes of 1.0.0 published to the docs space
+ Projects ▸ Projects ▸ Release                                                Today 3  Chat 4  Notif 8  Approvals 1  Email 5  Messages 3  Overdue 1  Updates 3  john.doe  Mon 13:59
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Planning terminal review 1.0.0
+     Home                │ PRPLAN01-REL-1
+     Projects            │ ● In Planning ─ ○ In Progress ─ ○ Complete ─ ○ Closed
+     Work items          │ Planning terminal review (PRPLAN01) · Planned Nov 20, 2026
+     Requests            │ [[[ Release… ]]]  [ Edit… ]  [ More ▾ ]
+     Code                │ ┌─ Items done ─────────┐ ┌─ Done ───────────────┐ ┌─ Merged ─────────────┐ ┌─ Planned ────────────┐
+     Time                │ │ 0 / 0                │ │ 0%                   │ │ 0                    │ │ Nov 20, 2026         │
+     Resources           │ └──────────────────────┘ └──────────────────────┘ └──────────────────────┘ └──────────────────────┘
+     Billing             │ ┌─ Description ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │ Terminal review release notes.                                                                                                                       │
+     Settings            │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ▾ Home                  │ ┌─ Work items · 0 ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ [ Add items… ]                                                                                                                                       │
+                         │ │   Key Title / Type Status / Kind Assignees / Remove Item                                                                                             │
+                         │ │ ─────────────────────────────────────────────────────────                                                                                            │
+                         │ │   No rows match                                                                                                                                      │
+                         │ │   Rows 0 of 0                                                                                                                                        │
+                         │ │ No work items in this release yet: add them here, or set the release on a work item.                                                                 │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Release notes ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Generate draft  [ Publish… ]                                                                                                                         │
+                         │ │ Saved Nov 9, 2026 1:51 PM                                                                                                                            │
+                         │ │ Published as Releases/1.0.0 in the documentation space                                                                                               │
+                         │ │ Open the page                                                                                                                                        │
+                         │ │ Notes (markdown)  : │Terminal release notes saved from the terminal.                                                                                 │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │ < Save notes >                                                                                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Merge requests · 0 ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │   Merge request Repository Status Work items Merged                                                                                                  │
+                         │ │ ────────────────────────────────────────────────────                                                                                                 │
+                         │ │   No rows match                                                                                                                                      │
+                         │ │   Rows 0 of 0                                                                                                                                        │
+                         │ │ No merge requests of its work items yet.                                                                                                             │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ The notes of 1.0.0 published to the docs space
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Projects/Projects/ReleaseDetail?workEffortId=PRPLAN01-REL-1
+title Projects ▸ Projects ▸ Release
+focus link widgets/container/link "Open the page"
+overlay none
+message The notes of 1.0.0 published to the docs space
+ Projects ▸ Projects ▸ Release                                                Today 3  Chat 4  Notif 8  Approvals 1  Email 5  Messages 3  Overdue 1  Updates 3  john.doe  Mon 13:59
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Planning terminal review 1.0.0
+     Home                │ PRPLAN01-REL-1
+     Projects            │ ● In Planning ─ ○ In Progress ─ ○ Complete ─ ○ Closed
+     Work items          │ Planning terminal review (PRPLAN01) · Planned Nov 20, 2026
+     Requests            │ [ Release… ]  [ Edit… ]  [ More ▾ ]
+     Code                │ ┌─ Items done ─────────┐ ┌─ Done ───────────────┐ ┌─ Merged ─────────────┐ ┌─ Planned ────────────┐
+     Time                │ │ 0 / 0                │ │ 0%                   │ │ 0                    │ │ Nov 20, 2026         │
+     Resources           │ └──────────────────────┘ └──────────────────────┘ └──────────────────────┘ └──────────────────────┘
+     Billing             │ ┌─ Description ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │ Terminal review release notes.                                                                                                                       │
+     Settings            │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ▾ Home                  │ ┌─ Work items · 0 ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ [ Add items… ]                                                                                                                                       │
+                         │ │   Key Title / Type Status / Kind Assignees / Remove Item                                                                                             │
+                         │ │ ─────────────────────────────────────────────────────────                                                                                            │
+                         │ │   No rows match                                                                                                                                      │
+                         │ │   Rows 0 of 0                                                                                                                                        │
+                         │ │ No work items in this release yet: add them here, or set the release on a work item.                                                                 │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Release notes ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Generate draft  [ Publish… ]                                                                                                                         │
+                         │ │ Saved Nov 9, 2026 1:51 PM                                                                                                                            │
+                         │ │ Published as Releases/1.0.0 in the documentation space                                                                                               │
+                         │ │ [[Open the page]]                                                                                                                                        │
+                         │ │ Notes (markdown)  : │Terminal release notes saved from the terminal.                                                                                 │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │ < Save notes >                                                                                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Merge requests · 0 ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │   Merge request Repository Status Work items Merged                                                                                                  │
+                         │ │ ────────────────────────────────────────────────────                                                                                                 │
+                         │ │   No rows match                                                                                                                                      │
+                         │ │   Rows 0 of 0                                                                                                                                        │
+                         │ │ No merge requests of its work items yet.                                                                                                             │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ The notes of 1.0.0 published to the docs space
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Projects/Projects/ReleaseDetail?workEffortId=PRPLAN01-REL-1
+title Projects ▸ Projects ▸ Release
+focus link widgets/container/link "Open the page"
+overlay info
+message The notes of 1.0.0 published to the docs space
+ Projects ▸ Projects ▸ Release                                                Today 3  Chat 4  Notif 8  Approvals 1  Email 5  Messages 3  Overdue 1  Updates 3  john.doe  Mon 13:59
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Planning terminal review 1.0.0
+     Home                │ PRPLAN01-REL-1
+     Projects            │ ● In Planning ─ ○ In Progress ─ ○ Complete ─ ○ Closed
+     Work items          │ Planning terminal review (PRPLAN01) · Planned Nov 20, 2026
+     Requests            │ [ Release… ]  [ Edit… ]  [ More ▾ ]
+     Code                │ ┌─ Items done ─────────┐ ┌─ Done ───────────────┐ ┌─ Merged ─────────────┐ ┌─ Planned ────────────┐
+     Time                │ │ 0 / 0                │ │ 0%                   │ │ 0                    │ │ Nov 20, 2026         │
+     Resources           │ └──────────────────────┘ └──────────────────────┘ └──────────────────────┘ └──────────────────────┘
+     Billing             │ ┌─ Description ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │ Terminal review release notes.                                                                                                                       │
+     Settings            │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ▾ Home                  │ ┌─ Work items · 0 ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ [ Add items… ]                                                                                                                                       │
+                         │ │   Key Title / Type Status / Kind Assignees / Remove Item                                                                                             │
+                         │ │ ─────────────────────────────────────────────────────────                                                                                            │
+                         │ │   No rows match                                                                                                                                      │
+                         │ │   Rows 0 of 0                                                                                                                                        │
+                         │ │ No work items in this release yet: add them here, or set the release on a work item.                                                                 │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │┌─ Info ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         ││ Screen: /apps/Projects/Projects/ReleaseDetail                                                                                                          │
+                         ││ Address: /apps/Projects/Projects/ReleaseDetail?workEffortId=PRPLAN01-REL-1                                                                             │
+                         ││ Title: Release                                                                                                                                         │
+                         ││ Link: /qapps/Projects/Projects/ProjectDetail/Docs?workEffortId=PRPLAN01&wikiSpaceId=PRPLAN01&pagePath=Releases%2F1.0.0                                 │
+                         ││ Components: board, calendar, chart, log-tail, report-dashboard, report-definition-editor, report-panel, report-playlist, report-query-editor, timeline │
+                         │└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │ < Save notes >                                                                                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Merge requests · 0 ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │   Merge request Repository Status Work items Merged                                                                                                  │
+                         │ │ ────────────────────────────────────────────────────                                                                                                 │
+                         │ │   No rows match                                                                                                                                      │
+                         │ │   Rows 0 of 0                                                                                                                                        │
+                         │ │ No merge requests of its work items yet.                                                                                                             │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ The notes of 1.0.0 published to the docs space
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Projects/Projects/ReleaseDetail?workEffortId=PRPLAN01-REL-1
+title Projects ▸ Projects ▸ Release
+focus link widgets/container/link "Open the page"
+overlay none
+ Projects ▸ Projects ▸ Release                                                Today 3  Chat 4  Notif 8  Approvals 1  Email 5  Messages 3  Overdue 1  Updates 3  john.doe  Mon 13:59
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ Planning terminal review 1.0.0
+     Home                │ PRPLAN01-REL-1
+     Projects            │ ● In Planning ─ ○ In Progress ─ ○ Complete ─ ○ Closed
+     Work items          │ Planning terminal review (PRPLAN01) · Planned Nov 20, 2026
+     Requests            │ [ Release… ]  [ Edit… ]  [ More ▾ ]
+     Code                │ ┌─ Items done ─────────┐ ┌─ Done ───────────────┐ ┌─ Merged ─────────────┐ ┌─ Planned ────────────┐
+     Time                │ │ 0 / 0                │ │ 0%                   │ │ 0                    │ │ Nov 20, 2026         │
+     Resources           │ └──────────────────────┘ └──────────────────────┘ └──────────────────────┘ └──────────────────────┘
+     Billing             │ ┌─ Description ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+     Reports             │ │ Terminal review release notes.                                                                                                                       │
+     Settings            │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ▾ Home                  │ ┌─ Work items · 0 ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ [ Add items… ]                                                                                                                                       │
+                         │ │   Key Title / Type Status / Kind Assignees / Remove Item                                                                                             │
+                         │ │ ─────────────────────────────────────────────────────────                                                                                            │
+                         │ │   No rows match                                                                                                                                      │
+                         │ │   Rows 0 of 0                                                                                                                                        │
+                         │ │ No work items in this release yet: add them here, or set the release on a work item.                                                                 │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Release notes ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │ Generate draft  [ Publish… ]                                                                                                                         │
+                         │ │ Saved Nov 9, 2026 1:51 PM                                                                                                                            │
+                         │ │ Published as Releases/1.0.0 in the documentation space                                                                                               │
+                         │ │ [[Open the page]]                                                                                                                                        │
+                         │ │ Notes (markdown)  : │Terminal release notes saved from the terminal.                                                                                 │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │                     │                                                                                                                                │
+                         │ │ < Save notes >                                                                                                                                       │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ ┌─ Merge requests · 0 ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+                         │ │   Merge request Repository Status Work items Merged                                                                                                  │
+                         │ │ ────────────────────────────────────────────────────                                                                                                 │
+                         │ │   No rows match                                                                                                                                      │
+                         │ │   Rows 0 of 0                                                                                                                                        │
+                         │ │ No merge requests of its work items yet.                                                                                                             │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Projects/Projects/ProjectDetail/Docs?pagePath=Releases/1.0.0&wikiSpaceId=PRPLAN01&workEffortId=PRPLAN01
+title Projects ▸ Projects ▸ ProjectDetail ▸ Knowledge
+focus link widgets/link "Begin"
+overlay none
+ Projects ▸ Projects ▸ ProjectDetail ▸ Knowledge                              Today 3  Chat 4  Notif 8  Approvals 1  Email 5  Messages 3  Overdue 1  Updates 3  john.doe  Mon 13:59
+─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ▾ Projects              │ PRPLAN01
+     Home                │ Planning terminal review
+     Projects            │ ✓ In Planning ─ ● Approved ─ ○ In Progress ─ ○ Complete ─ ○ Closed
+     Work items          │ Health: On Track · Manager: John Doe
+     Requests            │ [[[ Begin ]]]
+     Code                │ [ Post update… ]  [ More ▾ ]
+     Time                │ ┌─ Open items ─────────┐ ┌─ Overdue ────────────┐ ┌─ Next milestone ─────┐ ┌─ Hours ──────────────┐
+     Resources           │ │ 3                    │ │ 0                    │ │ —                    │ │ 0 of 7 h             │
+     Billing             │ └──────────────────────┘ └──────────────────────┘ └──────────────────────┘ └──────────────────────┘
+     Reports             │ 1:Overview  2:Work items  3:Backlog  4:Plan  5:Roadmap  6:Requests  7:Code  8:Docs  9:Team  10:Time  11:Money  12:Files  13:Settings
+     Settings            │ ┌─ Spaces ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ ▾ Home                  │ │   Space                                  Storage        Open Text                                                                                    │
+                         │ │ ──────────────────────────────────────────────────────────────────                                                                                   │
+                         │ │   Planning terminal review documentation Database files Open                                                                                         │
+                         │ │   Rows 1–1 of 1 · Page 1/1                                                                                                                           │
+                         │ └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+                         │ Planning terminal review documentation  Planning terminal review documentation  Releases
+                         │ Planning terminal review 1.0.0
+                         │ Changed Nov 9, 2026 1:59 PM · John Doe · Release notes for 1.0.0
+                         │ Planning terminal review 1.0.0
+                         │ Planned for 2026-11-20
+                         │ Terminal release notes saved from the terminal.
+                         │ Edit, history, reviews and files are in the browser.
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+                         │
+─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+>#1 link      widgets/link                 Begin
+ #2 dialog    ProjectPostUpdateDialog      Status update of Planning terminal review
+ #3 menu      widgets/container/container[1]/container[1]/button-menu More
+ #4 list      KnowledgeTui/KnowledgeTuiSpaces KnowledgeTuiSpaces (1 rows)
+ #5 link      KnowledgeTui/widgets/link    Planning terminal review documentation
+ #6 link      KnowledgeTui/widgets/link~2  Planning terminal review documentation
+ #7 link      KnowledgeTui/widgets/link~3  Releases
+--- ok
+closed
+--- ok

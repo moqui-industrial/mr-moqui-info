@@ -1,0 +1,141 @@
+Browser tab: 1, Title: "Billing - Invoices (all)", URL: "http://projects-manager.localhost:8090/qapps/Projects/Billing/Invoices?list=all".
+1 AXWebArea Billing - Invoices (all), URL: projects-manager.localhost:8090/qapps/Projects/Billing/Invoices?list=all
+	2 container
+		3 toolbar
+			4 button Menu
+			5 button Description: All applications, ID: m-launcher
+			23 button (collapsed) Projects, ID: m-app-screens, Secondary Actions: Expand
+			6 container m-breadcrumbs
+				7 button (collapsed) Billing, Secondary Actions: Expand
+				8 text /
+				24 text Invoices
+			12 button Description: Search, ID: m-search
+				13 text Search
+				14 text ⌘K
+			25 button (collapsed) Description: Create, ID: m-quick-create-menu, Secondary Actions: Expand
+			26 button Description: Today, ID: m-counter-today
+				27 text 3
+			28 button Description: Chat, ID: m-counter-chat
+				29 text 4
+			30 button Description: Notifications, ID: m-counter-notifications
+				31 text 13
+			32 button Description: Mail, ID: m-counter-email
+				33 text 8
+			34 button Description: Messages, ID: m-counter-messages
+				35 text 3
+			36 button Description: Missed calls, ID: m-counter-calls
+			16 button (collapsed) Description: John Doe, ID: m-account, Secondary Actions: Expand
+				17 container John Doe
+					18 text JD
+			19 button (collapsed) Description: Assist, ID: m-assist-button, Secondary Actions: Expand
+		37 container
+			38 heading Invoices, Value: 5
+				39 text Invoices
+			40 link Description: Unbilled, Value: projects-manager.localhost:8090/qapps/Projects/Billing/Unbilled?list=all
+			41 link Description: Drafts · 2, Value: projects-manager.localhost:8090/qapps/Projects/Billing/Invoices?list=drafts
+			42 link Description: To send · 0, Value: projects-manager.localhost:8090/qapps/Projects/Billing/Invoices?list=toSend
+			43 link Description: Sent · 2, Value: projects-manager.localhost:8090/qapps/Projects/Billing/Invoices?list=sent
+			44 link Description: Overdue · 0, Value: projects-manager.localhost:8090/qapps/Projects/Billing/Invoices?list=overdue
+			45 link Description: Paid · 0, Value: projects-manager.localhost:8090/qapps/Projects/Billing/Invoices?list=paid
+			46 link Description: Worker invoices · 0, Value: projects-manager.localhost:8090/qapps/Projects/Billing/Invoices?list=worker
+			47 link Description: All · 4, Value: projects-manager.localhost:8090/qapps/Projects/Billing/Invoices?list=all
+			48 container
+				49 text All · 4
+				50 button (expanded) Description: Collapse All · 4, Secondary Actions: Collapse
+			51 container
+				52 button Find Options
+					53 text Find Options
+				54 button Columns
+					55 text Columns
+				56 button (collapsed) Description: Expand "Export", Secondary Actions: Expand
+				57 container ProjectInvoiceList_table
+					58 container
+						59 container Invoice Kind
+							60 text Invoice
+							61 text Kind
+						62 container Project
+							63 text Project
+						64 container From To
+							65 text From
+							66 text To
+						67 container Date Due
+							68 text Date
+							69 text Due
+						70 container Total Unpaid
+							71 text Total
+							72 text Unpaid
+						73 container Status
+							74 text Status
+					75 container
+						76 container 100153 Client
+							77 link Description: 100153, Value: projects-manager.localhost:8090/qapps/Projects/Billing/InvoiceDetail?invoiceId=100153, ID: ProjectInvoiceList_invoiceId_0_${url}
+							78 text Client
+						79 container PRTIME manual-only billing
+							80 text PRTIME manual-only billing
+						81 container Ziziwork Services Another Company Making Everything
+							82 text Ziziwork Services
+							83 text Another Company Making Everything
+						84 container 2026-11-09 2026-12-09
+							85 text 2026-11-09
+							86 text 2026-12-09
+						87 container $250.00 $250.00
+							88 text $250.00
+							89 text $250.00
+						90 container Sent
+							91 text Sent
+					92 container
+						93 container 100000 Client
+							94 link Description: 100000, Value: projects-manager.localhost:8090/qapps/Projects/Billing/InvoiceDetail?invoiceId=100000, ID: ProjectInvoiceList_invoiceId_1_${url}
+							95 text Client
+						96 container IronStone support desk
+							97 text IronStone support desk
+						98 container Ziziwork Services Brightwater Dental Group
+							99 text Ziziwork Services
+							100 text Brightwater Dental Group
+						101 container 2026-11-09 Dec 9, 2026
+							102 text 2026-11-09
+							103 text Dec 9, 2026
+						104 container $5,600.00 $5,600.00
+							105 text $5,600.00
+							106 text $5,600.00
+						107 container In-Process
+							108 text In-Process
+					109 container
+						110 container 100051 Client
+							111 link Description: 100051, Value: projects-manager.localhost:8090/qapps/Projects/Billing/InvoiceDetail?invoiceId=100051, ID: ProjectInvoiceList_invoiceId_2_${url}
+							112 text Client
+						113 container PRTIME terminal review
+							114 text PRTIME terminal review
+						115 container Ziziwork Services Another Company Making Everything
+							116 text Ziziwork Services
+							117 text Another Company Making Everything
+						118 container 2026-11-09 Dec 9, 2026
+							119 text 2026-11-09
+							120 text Dec 9, 2026
+						121 container $375.00 $375.00
+							122 text $375.00
+							123 text $375.00
+						124 container In-Process
+							125 text In-Process
+					126 container
+						127 container 100102 Client
+							128 link Description: 100102, Value: projects-manager.localhost:8090/qapps/Projects/Billing/InvoiceDetail?invoiceId=100102, ID: ProjectInvoiceList_invoiceId_3_${url}
+							129 text Client
+						130 container PRTIME manual-only billing
+							131 text PRTIME manual-only billing
+						132 container Ziziwork Services Another Company Making Everything
+							133 text Ziziwork Services
+							134 text Another Company Making Everything
+						135 container 2026-11-09 2026-12-09
+							136 text 2026-11-09
+							137 text 2026-12-09
+						138 container $187.50 $187.50
+							139 text $187.50
+							140 text $187.50
+						141 container Sent
+							142 text Sent
+		20 container footer
+			21 link Description: Built on MR Moqui 0.1.0, Value: moqui.org/
+			22 link Description: Site Map, Value: projects-manager.localhost:8090/qapps/ScreenTree
+
+The focused UI element is 1 AXWebArea Billing - Invoices (all), URL: projects-manager.localhost:8090/qapps/Projects/Billing/Invoices?list=all

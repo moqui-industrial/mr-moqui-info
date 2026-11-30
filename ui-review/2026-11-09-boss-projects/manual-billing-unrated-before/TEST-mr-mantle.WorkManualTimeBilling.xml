@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-mantle.WorkManualTimeBilling" tests="2" failures="2" errors="0" skipped="0" time="0.723">
+  <properties><property name="file" value="mr-mantle/test/work/WorkManualTimeBilling.spec.js"/></properties>
+  <testcase name="&quot;worker&quot; grouping links manual-rate sources exactly once and releases them on line removal and cancellation" classname="mr-mantle.WorkManualTimeBilling" time="0.530"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-mantle/test/work/WorkManualTimeBilling.spec.js:195]
+Condition not satisfied:
+
+unratedAfterCreate.invoiceId == null &amp;&amp; unratedAfterCreate.seq == null
+|                  |         |       |
+|                  &quot;100000&quot;  false   false
+{&quot;invoiceId&quot;:&quot;100000&quot;,&quot;seq&quot;:&quot;01&quot;}
+</failure></testcase>
+  <testcase name="&quot;all&quot; grouping links manual-rate sources exactly once and releases them on line removal and cancellation" classname="mr-mantle.WorkManualTimeBilling" time="0.072"><failure message="Condition not satisfied:" type="assertion">[assertion in then at mr-mantle/test/work/WorkManualTimeBilling.spec.js:195]
+Condition not satisfied:
+
+unratedAfterCreate.invoiceId == null &amp;&amp; unratedAfterCreate.seq == null
+|                  |         |       |
+|                  &quot;100001&quot;  false   false
+{&quot;invoiceId&quot;:&quot;100001&quot;,&quot;seq&quot;:&quot;01&quot;}
+</failure></testcase>
+</testsuite>

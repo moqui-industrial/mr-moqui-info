@@ -1,0 +1,245 @@
+ProductsPriceFixtures > the sample sale is available to scoped transaction statistics  PASSED (0.02s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 1.63s
+2026-11-10 05:33:54.960  WARN   [moqui-http] moqui_llm::run::pool  the agent pool runs 2 of the 8 concurrent runs llm-facade limits max-concurrent-runs asks for: the connection pool has room for no more beside the request and service workers
+Serving http://127.0.0.1:57820 (Ctrl-C to stop)
+2026-11-10 05:35:00.862  ERROR  [moqui-request-1] core::service::call  Service ironstone.products.CatalogServices.find#Products failed: Error: Narrow product export to at most 200 matching products
+                                                                     |     at findProducts (component://mr-boss/service/ironstone/products/Catalog.js:653:28)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:3:110)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:15:122)
+                                                                     |     at <eval> (eval_script:45:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('findProducts', context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.CatalogServices.find#Products service=ironstone.products.CatalogServices.find#Products
+2026-11-10 05:35:00.863  ERROR  [moqui-request-1] core::context::message  Error: Narrow product export to at most 200 matching products
+2026-11-10 05:35:01.047  ERROR  [moqui-request-2] core::service::call  Service ironstone.products.CatalogServices.find#Products failed: Error: Narrow product export to at most 200 matching products
+                                                                     |     at findProducts (component://mr-boss/service/ironstone/products/Catalog.js:653:28)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Catalog.js:838:9)
+                                                                     |     at run (component://mr-boss/service/ironstone/products/Catalog.js:854:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:3:110)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CatalogServices.xml#actions-152-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:15:122)
+                                                                     |     at <eval> (eval_script:45:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Catalog.js').execute('findProducts', context))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.CatalogServices.find#Products service=ironstone.products.CatalogServices.find#Products
+2026-11-10 05:35:01.047  ERROR  [moqui-request-2] core::context::message  Error: Narrow product export to at most 200 matching products
+2026-11-10 05:36:54.253  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:36:54.253  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:36:54.254  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100513 errors=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:37:54.359  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:37:54.360  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:37:54.361  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100514 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:38:08.401  ERROR  [moqui-request-7] core::context::message  Folder not found
+2026-11-10 05:38:08.401  ERROR  [moqui-request-0] core::context::message  Folder not found
+2026-11-10 05:38:08.401  WARN   [moqui-request-0] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:38:08.401  WARN   [moqui-request-7] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:38:08.402  WARN   [moqui-request-0] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:38:08.402  WARN   [moqui-request-7] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:38:54.461  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:38:54.461  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:38:54.462  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100516 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:39:06.565  ERROR  [moqui-request-3] core::context::message  Folder not found
+2026-11-10 05:39:06.565  WARN   [moqui-request-3] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:39:06.566  WARN   [moqui-request-3] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:39:06.585  ERROR  [moqui-request-4] core::context::message  Folder not found
+2026-11-10 05:39:06.585  WARN   [moqui-request-4] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 05:39:06.585  WARN   [moqui-request-4] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100044: the records drive: Folder not found
+2026-11-10 05:39:54.527  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=expire_Recordings_hourly error=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:39:54.527  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:39:54.534  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=expire_Recordings_hourly run=100519 errors=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:41:54.839  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:41:54.839  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:41:54.840  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100523 errors=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:42:54.961  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:42:54.961  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:42:54.963  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100524 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:43:55.187  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:43:55.187  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:43:55.189  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100526 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:44:55.417  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=expire_Recordings_hourly error=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:44:55.417  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:44:55.418  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=expire_Recordings_hourly run=100529 errors=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:47:55.720  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:47:55.720  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:47:55.720  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100534 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:48:55.923  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:48:55.923  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:48:55.924  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100536 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:49:07.242  ERROR  [moqui-request-3] core::service::call  Service ironstone.products.CategoryServices.store#Category failed: Error: Choose a valid catalog type
+                                                                     |     at storeMaster (component://mr-boss/service/ironstone/products/Taxonomy.js:115:24)
+                                                                     |     at execute (component://mr-boss/service/ironstone/products/Taxonomy.js:854:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CategoryServices.xml#actions-66-9.generated.js:3:111)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CategoryServices.xml#actions-66-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:113)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Taxonomy.js').execute('storeMaster',Object.assign({},context,{kind:'category'})))
+                                                                     |     after // begin inline script
+                                                                     |     in service ironstone.products.CategoryServices.store#Category service=ironstone.products.CategoryServices.store#Category
+2026-11-10 05:49:07.242  ERROR  [moqui-request-3] core::context::message  Error: Choose a valid catalog type
+2026-11-10 05:49:07.242  WARN   [moqui-request-3] moqui_entity::transaction::manager  Error: Choose a valid catalog type
+                                                                                    |     at storeMaster (component://mr-boss/service/ironstone/products/Taxonomy.js:115:24)
+                                                                                    |     at execute (component://mr-boss/service/ironstone/products/Taxonomy.js:854:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CategoryServices.xml#actions-66-9.generated.js:3:111)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-boss/service/ironstone/products/CategoryServices.xml#actions-66-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:113)
+                                                                                    |     at <eval> (eval_script:7:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-boss/service/ironstone/products/Taxonomy.js').execute('storeMaster',Object.assign({},context,{kind:'category'})))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service ironstone.products.CategoryServices.store#Category callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:49:56.060  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:49:56.060  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:49:56.060  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100539 errors=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:51:56.286  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_Recordings_hourly error=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:51:56.286  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:51:56.287  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_Recordings_hourly run=100543 errors=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:52:56.505  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:52:56.505  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:52:56.506  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100544 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:53:56.670  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:53:56.671  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:53:56.672  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100546 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:54:25.309  ERROR  [moqui-request-4] core::service::call  Service mantle.product.ProductServices.store#CatalogSettings failed: Error: Catalog settings changed; reload before saving
+                                                                     |     at storeCatalogSettings (component://mr-mantle/service/mantle/product/CatalogSettings.js:153:24)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/CatalogSettings.js:256:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-155-9.generated.js:3:116)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-155-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:566)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogSettings.js').execute('storeCatalogSettings', context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ProductServices.store#CatalogSettings service=mantle.product.ProductServices.store#CatalogSettings
+2026-11-10 05:54:25.310  ERROR  [moqui-request-4] core::context::message  Error: Catalog settings changed; reload before saving
+2026-11-10 05:54:25.310  WARN   [moqui-request-4] moqui_entity::transaction::manager  Error: Catalog settings changed; reload before saving
+                                                                                    |     at storeCatalogSettings (component://mr-mantle/service/mantle/product/CatalogSettings.js:153:24)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/CatalogSettings.js:256:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-155-9.generated.js:3:116)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-155-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:566)
+                                                                                    |     at <eval> (eval_script:7:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogSettings.js').execute('storeCatalogSettings', context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.ProductServices.store#CatalogSettings callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 05:54:56.706  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:54:56.706  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:54:56.707  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100549 errors=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:56:49.635  ERROR  [moqui-request-5] core::context::message  Field cannot be empty (field recordId)
+2026-11-10 05:56:49.635  WARN   [moqui-request-5] core::service::call  not run, input failed validation: Field cannot be empty (for field recordId) service=ironstone.products.CatalogServices.get#CatalogRecord
+2026-11-10 05:56:49.636  WARN   [moqui-request-5] core::service::call  Found error(s) before service ironstone.products.CatalogServices.get#SharedContext, so not running service service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 05:56:49.639  ERROR  [moqui-request-5] core::web  Error found when sending JSON, the JSON is not a map so no errors were added: Field cannot be empty(for field Record ID of service Ironstone Products Catalog Services Get Catalog Record
+2026-11-10 05:56:57.111  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_Recordings_hourly error=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:56:57.111  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:56:57.113  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_Recordings_hourly run=100553 errors=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 05:57:57.207  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:57:57.207  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:57:57.208  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100554 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 05:58:57.312  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:58:57.312  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:58:57.313  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100556 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 05:59:57.388  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:59:57.388  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 05:59:57.388  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100559 errors=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 06:02:00.820  ERROR  [moqui-request-0] core::service::call  Service mantle.product.ProductServices.store#CatalogSettings failed: Error: Catalog settings changed; reload before saving
+                                                                     |     at storeCatalogSettings (component://mr-mantle/service/mantle/product/CatalogSettings.js:153:24)
+                                                                     |     at execute (component://mr-mantle/service/mantle/product/CatalogSettings.js:256:5)
+                                                                     |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-155-9.generated.js:3:116)
+                                                                     |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-155-9.generated.js:6:3)
+                                                                     |     at call (native)
+                                                                     |     at <anonymous> (eval_script:3:566)
+                                                                     |     at <eval> (eval_script:7:3)
+                                                                     |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogSettings.js').execute('storeCatalogSettings', context))
+                                                                     |     after // begin inline script
+                                                                     |     in service mantle.product.ProductServices.store#CatalogSettings service=mantle.product.ProductServices.store#CatalogSettings
+2026-11-10 06:02:00.820  ERROR  [moqui-request-0] core::context::message  Error: Catalog settings changed; reload before saving
+2026-11-10 06:02:00.821  WARN   [moqui-request-0] moqui_entity::transaction::manager  Error: Catalog settings changed; reload before saving
+                                                                                    |     at storeCatalogSettings (component://mr-mantle/service/mantle/product/CatalogSettings.js:153:24)
+                                                                                    |     at execute (component://mr-mantle/service/mantle/product/CatalogSettings.js:256:5)
+                                                                                    |     at <anonymous> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-155-9.generated.js:3:116)
+                                                                                    |     at <eval> (<mr-moqui>/runtime/component/mr-mantle/service/mantle/product/ProductServices.xml#actions-155-9.generated.js:6:3)
+                                                                                    |     at call (native)
+                                                                                    |     at <anonymous> (eval_script:3:566)
+                                                                                    |     at <eval> (eval_script:7:3)
+                                                                                    |     at generated line 3: ec.context.putAll(ec.resource.script('component://mr-mantle/service/mantle/product/CatalogSettings.js').execute('storeCatalogSettings', context))
+                                                                                    |     after // begin inline script
+                                                                                    |     in service mantle.product.ProductServices.store#CatalogSettings callsite=crates/moqui-entity/src/transaction/manager.rs:1263 error=
+2026-11-10 06:02:57.782  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 06:02:57.782  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 06:02:57.783  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100564 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 06:03:57.955  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 06:03:57.955  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 06:03:57.956  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100566 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 06:04:58.057  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 06:04:58.057  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 06:04:58.058  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100569 errors=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 06:06:08.641  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-10 06:06:08.641  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 06:06:08.642  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100055: the records drive: Folder not found
+2026-11-10 06:06:08.664  ERROR  [moqui-request-7] core::context::message  Folder not found
+2026-11-10 06:06:08.664  WARN   [moqui-request-7] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 06:06:08.665  WARN   [moqui-request-7] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100055: the records drive: Folder not found
+2026-11-10 06:06:11.163  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-10 06:06:11.163  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 06:06:11.163  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100055: the records drive: Folder not found
+2026-11-10 06:06:11.169  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-10 06:06:11.169  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 06:06:11.170  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100055: the records drive: Folder not found
+2026-11-10 06:07:58.481  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 06:07:58.481  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 06:07:58.482  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100574 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 06:08:18.662  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-10 06:08:18.663  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 06:08:18.663  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100055: the records drive: Folder not found
+2026-11-10 06:08:18.693  ERROR  [moqui-request-0] core::context::message  Folder not found
+2026-11-10 06:08:18.700  WARN   [moqui-request-0] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 06:08:18.704  WARN   [moqui-request-0] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100055: the records drive: Folder not found
+2026-11-10 06:08:21.381  ERROR  [moqui-request-4] core::context::message  Folder not found
+2026-11-10 06:08:21.381  WARN   [moqui-request-4] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 06:08:21.381  WARN   [moqui-request-4] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100055: the records drive: Folder not found
+2026-11-10 06:08:21.396  ERROR  [moqui-request-6] core::context::message  Folder not found
+2026-11-10 06:08:21.397  WARN   [moqui-request-6] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 06:08:21.397  WARN   [moqui-request-6] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100055: the records drive: Folder not found
+2026-11-10 06:08:58.505  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 06:08:58.505  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 06:08:58.508  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100576 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 06:09:58.739  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 06:09:58.739  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 06:09:58.740  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100579 errors=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 06:10:30.024  ERROR  [moqui-request-2] core::context::message  Folder not found
+2026-11-10 06:10:30.025  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 06:10:30.025  WARN   [moqui-request-2] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100055: the records drive: Folder not found
+2026-11-10 06:10:30.037  ERROR  [moqui-request-1] core::context::message  Folder not found
+2026-11-10 06:10:30.037  WARN   [moqui-request-1] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 06:10:30.038  WARN   [moqui-request-1] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100055: the records drive: Folder not found
+2026-11-10 06:10:31.523  ERROR  [moqui-request-5] core::context::message  Folder not found
+2026-11-10 06:10:31.523  WARN   [moqui-request-5] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 06:10:31.524  WARN   [moqui-request-5] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100055: the records drive: Folder not found
+2026-11-10 06:10:31.540  ERROR  [moqui-request-2] core::context::message  Folder not found
+2026-11-10 06:10:31.540  WARN   [moqui-request-2] moqui_entity::transaction::manager  Error running service org.moqui.resource.FileServices.list#Folder (message) callsite=crates/moqui-core/src/service/call.rs:624 error=
+2026-11-10 06:10:31.540  WARN   [moqui-request-2] core::script::host::logger  Record files of mantle.work.effort.WorkEffort 100055: the records drive: Folder not found
+2026-11-10 06:11:58.537  ERROR  [moqui-request-5] core::context::message  Field cannot be empty (field recordId)
+2026-11-10 06:11:58.537  WARN   [moqui-request-5] core::service::call  not run, input failed validation: Field cannot be empty (for field recordId) service=ironstone.products.CatalogServices.get#CatalogRecord
+2026-11-10 06:11:58.538  WARN   [moqui-request-5] core::service::call  Found error(s) before service ironstone.products.CatalogServices.get#SharedContext, so not running service service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 06:11:58.538  WARN   [moqui-request-5] core::service::call  Found error(s) before service ironstone.products.CatalogServices.get#SharedContext, so not running service service=ironstone.products.CatalogServices.get#SharedContext
+2026-11-10 06:11:58.541  ERROR  [moqui-request-5] core::web  Error found when sending JSON, the JSON is not a map so no errors were added: Field cannot be empty(for field Record ID of service Ironstone Products Catalog Services Get Catalog Record
+2026-11-10 06:11:58.930  ERROR  [moqui-job-1] core::service::jobs  error in service job call job=expire_Recordings_hourly error=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 06:11:58.930  ERROR  [moqui-job-1] core::context::message  no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 06:11:58.931  WARN   [moqui-job-1] core::service::jobs  service job ended with errors job=expire_Recordings_hourly run=100583 errors=no service named org.moqui.impl.CallRecordingServices.expire#Recordings
+2026-11-10 06:12:59.080  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_ClientUploads_hourly error=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 06:12:59.080  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 06:12:59.082  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_ClientUploads_hourly run=100584 errors=no service named org.moqui.impl.ClientSyncServices.clean#ClientUploads
+2026-11-10 06:13:59.122  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=clean_DriveTempFiles_hourly error=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 06:13:59.122  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 06:13:59.124  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=clean_DriveTempFiles_hourly run=100586 errors=no service named org.moqui.impl.FileServices.clean#DriveTempFiles
+2026-11-10 06:14:59.131  ERROR  [moqui-job-0] core::service::jobs  error in service job call job=expire_Calls_frequent error=no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 06:14:59.132  ERROR  [moqui-job-0] core::context::message  no service named org.moqui.impl.CallServices.expire#Calls
+2026-11-10 06:14:59.133  WARN   [moqui-job-0] core::service::jobs  service job ended with errors job=expire_Calls_frequent run=100589 errors=no service named org.moqui.impl.CallServices.expire#Calls
+Stopped

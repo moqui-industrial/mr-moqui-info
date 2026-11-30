@@ -1,0 +1,92 @@
+{
+  "mixed": {
+    "http": 200,
+    "form": true,
+    "notes": "Application \nTools \nData \nLoad\n×\nLoaded 1 record from [Types: c89-review, Components: example]\n×\nCould not load [component://example/data/C89B.xml]: postgres execute: insert or update on table \"enumeration\" violates foreign key constraint \"enumerationenumerationtype\": db error: ERROR: insert or update on table \"enumeration\" violates foreign key constraint \"enumerationenumerationtype\" DETAIL: Key (enum_type_id)=(NO_C89_TYPE) is not present in table \"enumeration_type\".",
+    "xml": "<entity-facade-xml></entity-facade-xml>",
+    "location": ""
+  },
+  "mixedRows": {
+    "good": [
+      [
+        "C89_FILE_GOOD",
+        "ExampleType"
+      ]
+    ],
+    "bad": []
+  },
+  "retry": {
+    "http": 200,
+    "form": true,
+    "notes": "Application \nTools \nData \nLoad\n×\nLoaded 2 records from [Types: c89-review, Components: example]",
+    "xml": "<entity-facade-xml></entity-facade-xml>",
+    "location": ""
+  },
+  "retryRows": {
+    "good": [
+      [
+        "C89_FILE_GOOD",
+        "ExampleType"
+      ]
+    ],
+    "bad": [
+      [
+        "C89_FILE_BAD",
+        "ExampleType"
+      ]
+    ]
+  },
+  "missing": {
+    "http": 200,
+    "form": true,
+    "notes": "Application \nTools \nData \nLoad\n×\nLoaded 0 records from [component://example/data/C89Missing.xml]\n×\nCould not load [component://example/data/C89Missing.xml]: could not read component://example/data/C89Missing.xml: No such file or directory (os error 2)",
+    "xml": "<entity-facade-xml></entity-facade-xml>",
+    "location": "component://example/data/C89Missing.xml"
+  },
+  "before": {
+    "serviceRuns": [],
+    "databaseJobs": [
+      "Jobs",
+      "Database jobs",
+      "Schema changes and table maintenance run as jobs: each is planned from Schema › Indexes and keys or Database › Tables, shown, and then run.",
+      "No database jobs yet."
+    ],
+    "detailLinks": []
+  },
+  "typed": {
+    "http": 200,
+    "form": true,
+    "notes": "Application \nTools \nData \nLoad\n×\nNothing was loaded and no job was started: Error loading xmlText: The value [not-an-integer] is not valid for type Long for field moqui.test.TestEntity.testNumberInteger",
+    "xml": "<entity-facade-xml><moqui.test.TestEntity testId=\"C89_PREFLIGHT\" testNumberInteger=\"not-an-integer\"/></entity-facade-xml>",
+    "location": "",
+    "inputRetained": true
+  },
+  "after": {
+    "serviceRuns": [],
+    "databaseJobs": [
+      "Jobs",
+      "Database jobs",
+      "Schema changes and table maintenance run as jobs: each is planned from Schema › Indexes and keys or Database › Tables, shown, and then run.",
+      "No database jobs yet."
+    ],
+    "detailLinks": []
+  },
+  "typedRows": [],
+  "workerMissing": {
+    "http": 200,
+    "form": true,
+    "notes": "Application \nTools \nData \nLoad\n×\nNothing was loaded and no job was started: [component://example/data/C89Missing.xml] could not read component://example/data/C89Missing.xml: No such file or directory (os error 2)",
+    "xml": "<entity-facade-xml></entity-facade-xml>",
+    "location": "component://example/data/C89Missing.xml"
+  },
+  "afterMissing": {
+    "serviceRuns": [],
+    "databaseJobs": [
+      "Jobs",
+      "Database jobs",
+      "Schema changes and table maintenance run as jobs: each is planned from Schema › Indexes and keys or Database › Tables, shown, and then run.",
+      "No database jobs yet."
+    ],
+    "detailLinks": []
+  }
+}

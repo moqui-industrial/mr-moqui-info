@@ -1,0 +1,20 @@
+Existing release, fresh local databases, and disposable browser profiles.
+
+Bootstrap:
+moqui test mr-boss --spec ProjectsHome --feature "a manager's Home" --db fresh --serve 127.0.0.1:57951
+1 feature passed. Uses only current demo data, no acceptance fixtures.
+
+Focused server:
+moqui test mr-boss --spec Projects,ProjectsHome,ProjectsAccess,NewProject,ProjectDetail,ProjectRequests,WorkItems,WorkItemDetail,Code,MergeRequests,TimeEntries,Resources,Billing,ClientBilling,InvoiceCalendarDates,Reports,ProjectsSettings --db fresh
+119 passed, 0 failed or skipped, across 17 specs.
+
+Focused existing offline client:
+moqui test-client mr-boss --offline --spec ProjectsPlanningResponses,ProjectsDiffState,ProjectsTimeAsync,ProjectsResourcesAsync
+11 passed, 0 failed or skipped, across 4 specs.
+
+Focused shared and rule check:
+moqui test mr-mantle mr-boss --spec mr-mantle/WorkManualTimeRates,mr-mantle/WorkProjectBilling,mr-boss/Notifications --db fresh
+20 passed, 0 failed or skipped, across 3 specs. Includes terminal notification title links in panel and center.
+
+Live evidence uses independent browser, terminal and HTTP probes. No acceptance walks or sweeps.
+Automatic approval review rejected the combined live approval/send proposal, citing risks from financial side effects and sending to a demo customer address. The live scope used the local draft and inspected its output. The existing BOSS narrow send regression passed under its test harness.

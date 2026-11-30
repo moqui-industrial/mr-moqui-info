@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "application": {
+    "server_features": 3420,
+    "server_specs": 451,
+    "client_features": 30,
+    "client_specs": 16,
+    "skipped": 0,
+    "boss_client_advisory_seconds": 64.7,
+    "boss_client_target_seconds": 57,
+    "boss_client_hard_limit_seconds": 85.5
+  },
+  "framework": {
+    "cargo_workspace": "passed",
+    "shell_tests": 342,
+    "server": 420,
+    "demo": 10,
+    "offline_webroot": 417,
+    "offline_dev_aide": 48,
+    "served": 149,
+    "feature_skips": 0
+  },
+  "projects_acceptance": {
+    "specs": 11,
+    "features": 63,
+    "skipped": 0
+  },
+  "webroot_acceptance": {
+    "specs": 1,
+    "features": 4,
+    "skipped": 0
+  },
+  "lint": {
+    "maximal": "passed",
+    "minimal": "passed"
+  },
+  "coverage": {
+    "activities": 25,
+    "findings_corrected": 37,
+    "mode_recovery_gaps": "explicit in activity ledger"
+  },
+  "release_sha256": "a9e5c6b54df3a4a9ae6f2ca03d37c499998fbe01b9b2fabccd6e370a7a83af16",
+  "cleanup": {
+    "cleanup_component_removed": true,
+    "mail_capture_hook_removed": true,
+    "copied_runtime_config_restored": true,
+    "review_listeners": "none; final lsof HTTP8090/SSH2222/SMTP19926/webhook62867 returned no listeners"
+  },
+  "source_pushes": 0
+}

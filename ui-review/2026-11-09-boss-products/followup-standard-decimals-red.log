@@ -1,0 +1,30 @@
+ScreenHtml > numeric text inputs accept decimals while declared digits retain integer steps  FAILED (0.04s)  framework/test/ScreenHtml.spec.js:46
+ScreenHtml > compiled summaries retain header-only fields excluded from column selection  PASSED (0.02s)
+ScreenHtml > header filter summary includes fields outside visible columns in declaration order  PASSED (0.02s)
+ScreenHtml > dialog headers retain an empty summary row between navigation and column titles  PASSED (0.09s)
+ScreenHtml > sortable HTML titles preserve spacing and request their named direction  PASSED (0.09s)
+ScreenHtml > header summary omits hidden, empty and non-filter fields  PASSED (0.02s)
+ScreenHtml > inline and skipped headers do not render active filter summaries  PASSED (0.07s)
+ScreenHtml > dialog trigger has an explicit accessible name independent of icon font content  PASSED (0.02s)
+ScreenHtml > dialog accessible name is HTML-escaped  PASSED (0.02s)
+ScreenHtml > order-by choices include sortable header fields that are not displayed columns  PASSED (0.02s)
+ScreenHtml > find dialog renders header-only submit and filter fields once in declaration order  PASSED (0.02s)
+ScreenHtml > saved finds are directly selectable in list navigation, with an explicit clear option  PASSED (0.07s)
+ScreenHtml > Html: dynamic filter summaries use configured labels with ID fallback  PASSED (0.02s)
+ScreenHtml > Qvt: dynamic filter summaries use configured labels with ID fallback  PASSED (0.03s)
+ScreenHtml > HTML report fallback formats typed times and units while data exports retain raw cells  PASSED (0.01s)
+
+Failures:
+
+FAILED ScreenHtml > numeric text inputs accept decimals while declared digits retain integer steps
+    [assertion in expect at framework/test/ScreenHtml.spec.js:46]
+    Assertion failed: assert.match
+    
+    value:   "<input type=\"number\" id=\"Price_amount\" name=\"amount\" value=\"12.50\" data-wide inputmode=\"decimal\" pattern=\"[0-9.]+\" data-msg-pattern=\"Custom number format\">"
+    pattern: /type="number"[^>]*step="any"/
+
+15 features: 14 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 0.66s
+
+Feature time by component (serial):
+  framework: 0.6s of 12s
+1 test failure(s)

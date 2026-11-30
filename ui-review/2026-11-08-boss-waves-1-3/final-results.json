@@ -1,0 +1,125 @@
+{
+  "complete": true,
+  "scope": "Waves1\u20133 / DC-01\u201310, five bounded batches",
+  "observedFindings": {
+    "DC-UI-001": "P2",
+    "DC-UI-002": "P3",
+    "DC-UI-003": "P2",
+    "DC-UI-004": "P2",
+    "DC-UI-005": "P2",
+    "DC-UI-006": "P2",
+    "DC-UI-007": "P2",
+    "DC-UI-008": "P2",
+    "DC-UI-009": "P2",
+    "DC-UI-010": "P2",
+    "DC-UI-011": "P2",
+    "DC-UI-012": "P2",
+    "DC-UI-013": "P3",
+    "DC-UI-014": "P2",
+    "DC-UI-015": "P1",
+    "DC-UI-016": "P1",
+    "DC-UI-017": "P2",
+    "DC-UI-018": "P2"
+  },
+  "browser": "Coordinator-proxied built-in browser; workers designed checks, fixed code and independently reviewed saved snapshots/images",
+  "runtime": "<tmp>/boss-ui-review-data (stopped)",
+  "credential": "Approved disposable sync device verified and revoked; retained evidence redacted",
+  "sourceSha256": {
+    "crates/moqui-core/src/screen/tests/tui.rs": "911b8dc66d9ba194bf341d9f54ff9df65fd3471fe7ce0541baf1ad0168b2a83d",
+    "crates/moqui-host/tests/it/search_replica.rs": "52fa784c65e272e7ae095e14c493c65941561901a8c75fd2f8d5376fe7b169c9",
+    "crates/moqui-tui/src/ui/draw.rs": "54d8ad0410c9f929bd75108e058797c8be8f54830bde68b3be83a4506228493f",
+    "crates/moqui-tui/tests/screens.rs": "8c5042d081088c6a843fed5dc19d6e5248b1faddb7060785d40ce047bca1372f",
+    "runtime/base-component/framework/template/screen/ScreenTui.js": "9e649db8896edf23b64d42db17fe344e140adf3f6ca9ae65b8b387100aea562c",
+    "runtime/component/mr-boss/screen/Commons/Calendar.qvue": "a8e24e86a8139ceacd54c7f2fa9ca33e7f30f58adee7db0a294f6deaafddfca2",
+    "runtime/component/mr-boss/screen/Commons/Calendar/EventDetail.xml": "c056932977576b2e7dfdec317e063979eb7f5ffe3032e70bbfdfec74334bbb1d",
+    "runtime/component/mr-boss/service/ironstone/commons/CalendarServices.xml": "53e8113b14d5ea5ee529ae030b10da1a32cf74d1491579a7695012c974df8ae6",
+    "runtime/component/mr-boss/service/ironstone/commons/ContactServices.xml": "103f88428482092183f15ec4bf1078363ca8efd3b44825cd89921d51abaaa550",
+    "runtime/component/mr-boss/service/ironstone/commons/EventServices.xml": "6ef5715c32429ea1b5c35444e53bc01e90a7d94b87e9c7580b4d6e62af8bb096",
+    "runtime/component/mr-boss/service/ironstone/commons/QuickCreateServices.xml": "1b774d97ba084e68230913cec36032207712d46b2824193987eb4b0a7f54908f",
+    "runtime/component/mr-boss/test/Commons/Calendar.spec.js": "7205559fb614a1f9ea66da337d73e081db8a0dda6b9849510206bd23cebacc77",
+    "runtime/component/mr-boss/test/Commons/Contacts.spec.js": "d4e82351797ad01b9214c14af309ea6654630d051dbacf800b23e579c147e2be",
+    "runtime/component/mr-boss/test/Commons/EventDetail.spec.js": "37127a5ab4d36936cc688d714e31c175f8c7db0bc3a6ff82400bc3af3f4feba1",
+    "runtime/component/mr-boss/test/Commons/QuickCreate.spec.js": "c5d9ee3d612e4154e39c3338536ea5be3dcd6fd594f5d9d75d5ac924e3c16d39"
+  },
+  "pending": [],
+  "completedUtc": "2026-11-09T02:57:09.972897+00:00",
+  "repositoryHeads": {
+    "framework": "753b351d9bb5f934219d190ad4ecedf4417b9679",
+    "boss": "c0771e88bd861116fc2b478ac81e0af1d06a8eec",
+    "mantle": "da9ed876a423862e107864990557d2f795d74d57"
+  },
+  "workingTrees": "all three clean",
+  "ownLocalCommits": {
+    "framework": [
+      "78875383",
+      "1d3fb10d",
+      "d4927955",
+      "753b351d"
+    ],
+    "boss": [
+      "b9d79880",
+      "fb8085cb",
+      "eeea177f",
+      "4182f6cc",
+      "c0771e88"
+    ],
+    "mantle": [
+      "da9ed876"
+    ]
+  },
+  "verification": {
+    "focusedApplication": {
+      "passed": 122,
+      "log": "focused-final-all-fixes.log"
+    },
+    "finalCalendar": {
+      "passed": 23,
+      "log": "calendar-final-geometry-focused.log"
+    },
+    "framework": {
+      "command": [
+        "./moq",
+        "test-framework",
+        "--nobuild"
+      ],
+      "rustTestThreads": 2,
+      "exit": 0,
+      "source": "final pane painter, unique cell IDs and corrected replica fixture"
+    },
+    "rustLint": "cargo lint and cargo lint-min passed",
+    "screenLint": {
+      "files": 1747,
+      "parseFailures": 0,
+      "existingFlaggedSites": 132,
+      "report": "screen-lint-final.log"
+    },
+    "finalApplication": {
+      "serverPassed": 3410,
+      "clientPassed": 19,
+      "exit": 0,
+      "log": "apps-batch-5-final.log"
+    },
+    "fixtureAdditionAcceptance": {
+      "serverPassed": 520,
+      "clientPassed": 172,
+      "log": "accept-boss-fixtures.log"
+    }
+  },
+  "releaseBinary": {
+    "path": "<mr-moqui>/target/release/moqui",
+    "bytes": 146419072,
+    "sha256": "1f1f1708c6bf6ca66358f20fdf0cfe1993afdeaa83287fe29e3b29132c27efe1",
+    "buildLog": "tui-pane-build-release.log"
+  },
+  "futureCadence": "Localized checks during review batches; full applicable suites once at planned pass end (end of Wave3 for this pass)",
+  "coverageGaps": [
+    "Actual 200% zoom",
+    "Assist successful provider execution/stop/approval/canvas",
+    "External DAV/device success",
+    "Valid calendar publication/revocation and resource approvals absent from current UI",
+    "Deferred browser/Standard/TUI access and recovery variants in activity ledger",
+    "Live-call repeat Wave6 and substantive Mail/Chat in later waves"
+  ],
+  "pushOrDeployment": false,
+  "reviewRecord": "<mr-moqui>/runtime/component/mr-boss/plan/ui-review-drawers-commons.md"
+}

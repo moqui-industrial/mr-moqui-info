@@ -1,0 +1,50 @@
+{
+  "checkout": "6d8bb49f8a7c9ea3dc655e288f5d908345722785",
+  "binary": "target/release/moqui",
+  "binary_sha256": "319d5697d5d3ff75e714afde77474910845c88df2238a161b45420c9dd2e6fd0",
+  "version": "moqui 0.1.0 (maximal): axum, calc, channels, cluster-tls, collab, dav, devkit, devtools, edge, embedded-postgres, git, http, image, imap, inbound-smtp, instances, llm, mysql, pdf, postgres, print, rtc, sip, smtp, ssh, sso, telemetry, test-client, tools, tui, vault, web-push, xlsx, xmpp",
+  "timezone": "America/Chicago",
+  "date": "2026-11-25",
+  "primary_http": 18765,
+  "initial_components": [
+    "framework",
+    "webroot",
+    "basic-comms",
+    "tools",
+    "dev-aide",
+    "example"
+  ],
+  "components_created_for_dev_review": [
+    "round-review-app",
+    "round-review-site",
+    "devw-git"
+  ],
+  "transfer_client": "curl",
+  "browser": "Codex built-in browser",
+  "inspection": "Manual UI walks. Fixture setup, receipt checks and peer readbacks are identified in the relevant ledgers.",
+  "coordinator_fixture_output": {
+    "ai-readback": "1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.46s",
+    "ai-readback-final": "1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.46s",
+    "call-fixtures": "2 features: 2 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.46s",
+    "framework-fixtures": "20 features: 20 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 1.24s",
+    "report-fixture": "1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.42s",
+    "report-mail": "1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.10s",
+    "report-scope": "1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.35s",
+    "roles-verify": "1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.69s"
+  },
+  "cleanup": {
+    "date": "2026-11-25",
+    "time_local": "06:06 CST",
+    "no_listeners_on_ports": [
+      18765,
+      18766,
+      18768,
+      18770,
+      18771,
+      18873
+    ],
+    "temporary_transfer_credentials_removed": true,
+    "primary_and_peer_databases_stopped": true,
+    "retained": "Owner-only, stopped fixture directories under ignored target; local screenshots and transfer artifacts under plans/ui-refinement-evidence."
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "tail": {
+    "all": {
+      "total": 100,
+      "errors": null,
+      "bodies": [
+        {
+          "name": "POST",
+          "trace": "0ded3c89b855322e6275c2e2953e689d",
+          "status": "UNSET",
+          "fields": [
+            "attributes",
+            "client.address",
+            "duration_nano",
+            "events",
+            "http.request.header.referer",
+            "http.request.method",
+            "http.response.body.size",
+            "http.response.header.content-type",
+            "http.response.status_code",
+            "http.route",
+            "kind",
+            "moqui.artifact.action"
+          ]
+        },
+        {
+          "name": "advance_AgentExperiments_frequent",
+          "trace": "9b252a8f1d3a607f4358fa8a504bd187",
+          "status": "UNSET",
+          "fields": [
+            "attributes",
+            "duration_nano",
+            "events",
+            "kind",
+            "moqui.identity.uncertain",
+            "moqui.job.name",
+            "moqui.job.root",
+            "moqui.job.run.id",
+            "name",
+            "parent_span_id",
+            "resource",
+            "sampled"
+          ]
+        }
+      ]
+    },
+    "failed": {
+      "total": 0,
+      "errors": null,
+      "bodies": []
+    },
+    "logs": {
+      "total": 2,
+      "errors": null,
+      "bodies": [
+        {
+          "detail": "A bounded trace-tail fixture child failed",
+          "trace": "bd55a6207781528ad731a95c5d487c80",
+          "fields": [
+            "attributes",
+            "body",
+            "host.name",
+            "moqui.identity.uncertain",
+            "moqui.visitor.id",
+            "resource",
+            "scope_name",
+            "service.instance.id",
+            "service.name",
+            "service.version",
+            "severity_number",
+            "severity_text"
+          ]
+        },
+        {
+          "detail": "A bounded trace-tail fixture child failed",
+          "trace": "bbed84a80934f503febd4254880fc93c",
+          "fields": [
+            "attributes",
+            "body",
+            "host.name",
+            "moqui.identity.uncertain",
+            "moqui.visitor.id",
+            "resource",
+            "scope_name",
+            "service.instance.id",
+            "service.name",
+            "service.version",
+            "severity_number",
+            "severity_text"
+          ]
+        }
+      ]
+    },
+    "trace": {
+      "keys": [
+        "dataset",
+        "hits",
+        "nextCursor",
+        "notices",
+        "total",
+        "totalRelation"
+      ],
+      "n": 513,
+      "names": {
+        "example.UiTail.ok#ReviewChild": 511,
+        "sql": 1,
+        "POST": 1
+      }
+    },
+    "consumer": [
+      "\"title\": \"example.UiTail.ok#ReviewChild\",",
+      "\"title\": \"example.UiTail.ok#ReviewChild\",",
+      "\"title\": \"example.UiTail.ok#ReviewChild\",",
+      "\"title\": \"example.UiTail.ok#ReviewChild\",",
+      "\"title\": \"example.UiTail.ok#ReviewChild\","
+    ]
+  }
+}

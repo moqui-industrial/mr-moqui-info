@@ -1,0 +1,177 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - generic: Terminal UI
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "6"
+    - button "Chat":
+    - button "Notifications":
+      - status: "2"
+    - separator
+    - button "Mail":
+      - status: "1"
+    - button "Messages":
+    - button "Missed calls":
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - textbox "Terminal input" [active]: UI TUI
+  - generic: Commons ▸ Home
+  - generic: Today 6 Notif 2 Approvals 2 Email 1 Overdue 3 Updates 1 joe.developer Sun 16:29
+  - generic: ─────────────────────────┬──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  - generic: ▾ Commons
+  - generic: │
+  - generic: Good afternoon, Joe
+  - generic: ▶ Home
+  - generic: │
+  - generic: Sunday, Nov 8
+  - generic: Contacts
+  - generic: │
+  - generic: ┌─
+  - generic: Get started
+  - generic: ────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  - generic: Calendar
+  - generic: │
+  - generic: ┃
+  - generic: Dismiss all
+  - generic: │
+  - generic: Tasks
+  - generic: │
+  - generic: ┃
+  - generic: Add a mail account
+  - generic: │
+  - generic: Requests
+  - generic: │
+  - generic: ┃
+  - generic: Read and send your email here
+  - generic: │
+  - generic: Files
+  - generic: │
+  - generic: ┃
+  - generic: Done
+  - generic: "[ Dismiss ]"
+  - generic: │
+  - generic: Knowledge
+  - generic: │
+  - generic: ┃
+  - generic: Import contacts
+  - generic: │
+  - generic: Notes
+  - generic: │
+  - generic: ┃
+  - generic: From a vCard or CSV file, Google or Outlook
+  - generic: │
+  - generic: Notifications
+  - generic: │
+  - generic: ┃
+  - generic: Done
+  - generic: "[ Dismiss ]"
+  - generic: │
+  - generic: Settings
+  - generic: │
+  - generic: ┃
+  - generic: Connect a calendar
+  - generic: │
+  - generic: ▾ Home
+  - generic: │
+  - generic: ┃
+  - generic: Subscribe to a calendar you already use
+  - generic: │
+  - generic: │
+  - generic: ┃
+  - generic: Done
+  - generic: "[ Dismiss ]"
+  - generic: │
+  - generic: │
+  - generic: ┃
+  - generic: Install on your phone
+  - generic: │
+  - generic: │
+  - generic: ┃
+  - generic: Open this site on your phone and add it to the home screen
+  - generic: │
+  - generic: │
+  - generic: ┃
+  - generic: Done
+  - generic: "[ Dismiss ]"
+  - generic: │
+  - generic: │
+  - generic: └──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  - generic: │
+  - generic: ┌─
+  - generic: Today
+  - generic: ──────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  - generic: │
+  - generic: │
+  - generic: Expand and collapse rows
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Overdue since Nov 2
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Task
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Frozen banana menu page
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Overdue since Fri
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Task
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Drag to re-parent
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Overdue since Fri
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Task
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: UI review TUI task
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Today
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Task
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Compare the calendar options for the team
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Due 6:00 PM
+  - generic: │
+  - generic: │
+  - generic: │
+  - generic: Task
+  - generic: │
+  - generic: ─────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  - generic: "F1=Help F3=Back F5=Refresh F9=Menu Esc=Cancel #=Number links Ctrl+Q=Quit Ctrl+K=Go to F6=Create Alt+P=Mouse"
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

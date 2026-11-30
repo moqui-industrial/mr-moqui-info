@@ -1,0 +1,80 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Search":
+    - button "Create":
+    - button "Today, Chat, Notifications":
+      - status: "5"
+    - separator
+    - button "Mail":
+      - status: "2"
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - heading "Import contacts" [level=5]
+  - link "Contacts":
+    - /url: /qapps/Commons/Contacts/List
+    - button "Contacts":
+      - generic: contacts
+      - generic: Contacts
+  - button "Source":
+    - generic: check
+    - generic: Source
+  - button "Mapping":
+    - generic: check
+    - generic: Mapping
+  - button "Options":
+    - generic: check
+    - generic: Options
+  - button "Preview":
+    - generic: check
+    - generic: Preview
+  - generic: edit
+  - generic: Import
+  - generic: Imported
+  - button "Collapse Imported" [expanded]:
+  - separator
+  - progressbar
+  - generic: Created
+  - textbox "Created": "2"
+  - generic: Updated
+  - textbox "Updated": "0"
+  - generic: Skipped
+  - textbox "Skipped": "0"
+  - generic: Failed
+  - textbox "Failed": "2"
+  - link "Open My Contacts":
+    - /url: /qapps/Commons/Contacts/List?find=Y&scope=BOSS_DEMO_BOOK_JOE
+    - button "Open My Contacts":
+      - generic: contacts
+      - text: Open My Contacts
+  - button "Download the failures (CSV)":
+    - generic: download
+    - text: Download the failures (CSV)
+  - link "Import another file":
+    - /url: /qapps/Commons/Contacts/Import/Source?importId=1794181594915-287670&fresh=Y
+    - button "Import another file":
+      - generic: upload_file
+      - text: Import another file
+  - generic: Rows that failed
+  - button "Collapse Rows that failed" [expanded]:
+  - separator
+  - generic: Row
+  - generic: Reason
+  - generic: Values
+  - generic: "2"
+  - generic: Value entered (not an email address) is not a valid email address.(for field Email Address of service Mantle Party Contact Services Create Email Address
+  - generic: "UIReview-BadEmailOne, Refused, not an email address, Genuine invalid email: must fail this row."
+  - generic: "3"
+  - generic: Value entered (bad@@example.invalid) is not a valid email address.(for field Email Address of service Mantle Party Contact Services Create Email Address
+  - generic: "UIReview-BadEmailTwo, Refused, bad@@example.invalid, Genuine invalid email: must fail this row."
+  - button "Back":
+    - generic: Back
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree

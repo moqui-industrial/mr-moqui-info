@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-mantle.WorkTimeEntries" tests="8" failures="0" errors="0" skipped="0" time="1.796">
+  <properties><property name="file" value="mr-mantle/test/work/WorkTimeEntries.spec.js"/></properties>
+  <testcase name="a project to log on, and the work types: the services types by default, then the organization&apos;s own order" classname="mr-mantle.WorkTimeEntries" time="0.049"></testcase>
+  <testcase name="the time entries a user sees: their own, the project&apos;s for its manager, a report&apos;s for the line manager; rates only for money" classname="mr-mantle.WorkTimeEntries" time="0.359"></testcase>
+  <testcase name="the Time entries CSV: a preview plans each row, the import makes the good ones and names the bad ones; again, they are skipped" classname="mr-mantle.WorkTimeEntries" time="0.174"></testcase>
+  <testcase name="the Projects today-source: joe&apos;s running timer and a week to submit; john.doe&apos;s new request to triage" classname="mr-mantle.WorkTimeEntries" time="0.244"></testcase>
+  <testcase name="the time logged on a work item is in its record timeline, as kind time, without rates; a find of other kinds leaves it out" classname="mr-mantle.WorkTimeEntries" time="0.179"></testcase>
+  <testcase name="pay rates: TIME_ENTRY_RATE alone sees a contractor&apos;s worker rate, not an employee&apos;s; PAYROLL_VIEW sees both; an employee&apos;s set only with PAYROLL_EDIT" classname="mr-mantle.WorkTimeEntries" time="0.425"></testcase>
+  <testcase name="an ex-employee&apos;s past entry keeps its worker rate hidden from TIME_ENTRY_RATE alone, and refuses one set; a contractor&apos;s is shown" classname="mr-mantle.WorkTimeEntries" time="0.141"></testcase>
+  <testcase name="an employee&apos;s worker pay rate is created and changed only with PAYROLL_EDIT; a contractor&apos;s without it" classname="mr-mantle.WorkTimeEntries" time="0.193"></testcase>
+</testsuite>

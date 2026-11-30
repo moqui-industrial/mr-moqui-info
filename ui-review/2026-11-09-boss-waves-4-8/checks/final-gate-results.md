@@ -1,0 +1,22 @@
+# End-of-Wave-8 verification
+
+Coordinator runs from the framework root after the final product-source freeze. All commands unset MOQUI_RUNTIME, MOQUI_FRAMEWORK, MOQUI_CONF, mail_capture_sends, boss_ui_review_mail_capture and UPDATE_GOLDEN; use CARGO_BUILD_JOBS=4, RUST_TEST_THREADS=2 and MOQ_TEST_WORKERS=2. Test setup and builds are serialized, with consistent process visibility. No review database is used by a suite.
+
+| Command | Result | Retained log |
+| --- | --- | --- |
+| `./moq test mr-boss --nobuild --spec CommonsSettings` | Final lifecycle correction passes 9/9, 3.9 s serial of 264 s; earlier prefix candidate failed 1 assertion and is superseded. | CommonsSettings-final-actions.log; initial CommonsSettings-final-prefix.log |
+| `cargo lint` | Exit 0, 59.32 s. | final-cargo-lint.log |
+| `./moq build --release` | Exit 0, 3m 57s; final release built once after freeze. | final-release-build.log |
+| `./moq test-framework --release --nobuild` | Final retest exits 0; all seven phases pass. Initial run failed only the stale 027 static golden; all its script/server/client phases passed. Retest: server 420/420, demo 10/10, webroot offline 417/417, dev-aide offline 48/48, served clients 149/149. Webroot offline is 44.6 s against nominal 44 s, accepted by runner tolerance; no budget change. | final-test-framework.log; final-test-framework-retest.log |
+| Existing `golden_qvt_static`, regeneration then normal verification | 1/1 each. Only structure.js and qvt-extras.js gained the intended sectionIterateOpen/m-scope wrapper; independently reviewed. UPDATE_GOLDEN is unset in final gate. | final-static-golden-regenerate.log; final-static-golden-verify.log |
+| `./moq test-apps --release --nobuild` | Exit 0. Server 3411/3411 across 447 specs; served clients 19/19. Server serial: Mantle 321.0/393 s, BOSS 215.6/264 s, PASS 13.6/20 s; served clients BOSS 54.9/57 s, Marble 7.2/9 s, PASS 7.0/9 s. | final-test-apps.log |
+| `./moq test-client --release --nobuild basic-comms --offline --spec ShellSync` | Exit 0, 9/9; 4.8/7 s. | final-shell-sync.log |
+| `CARGO_TARGET_DIR="$PWD/target" cargo test --manifest-path crates/moqui-desktop/Cargo.toml` | Final pinned retry exits 0: 90 tests passed, binary/doc targets contain 0 tests. First attempt lacked generated target/moqui-app; generated it with the existing moq helper and seeded the desktop lock from the root lock. The next attempt exposed published Tauri/CEF callback incompatibility with runtime alpha5. Added the independently reviewed exact alpha4 pin used by both published locks. The changed manifest belongs to the excluded desktop workspace; passing framework/application gates remain valid. No app launch or bundling. | final-desktop-tests.log; final-desktop-prepare-retry.log; final-desktop-tests-retry.log; final-desktop-tests-pinned.log |
+| `./moq accept mr-boss --release --nobuild` | Exit 0. Server 523/523 across 97 specs, including the full CommonsClientFixtures; served acceptance 172/172 across 67 specs. Full modified component obligation satisfied; no duplicate fixture rerun required. | final-boss-acceptance.log |
+| `./moq run --release --nobuild lint --screens <separate report>` | Exit 0. 1747 files, 44897 expressions, 0 parse failures. The 132 flagged sites exactly match wave4's report after normalizing line offsets (0 added/removed); no new lint findings. | final-screen-lint.log; final-screen-lint.txt |
+
+Manual final 037 states are in wave-8/DC-UI-037-material-after and DC-UI-037-standard-after; actual embedded TUI save/persist/reopen/restore in DC-UI-037-fixed-prefix-after and tui-appearance-*-persisted/restored. The `/actions` lifecycle regression remains intact and passes. The abandoned relative-leaf and mode-only approaches do not count as verification.
+
+Review HTTP, TUI and local SMTP/IMAP helper processes are stopped; no listeners on 18090, 18125 or 18143. Disposable TOTP factor, temporary photo and remote mailbox credentials were removed through the UI; Joe name, timezone, light/comfortable appearance, digest hour and sampled notification topic were restored. The retained private runtime/database/resources are intentionally preserved. The capture helper is opt-in, its flag is off and its scheduled window expired.
+
+Final local commits: framework `941b146e`, BOSS `c42c3df4`, Mantle profile correction `c39405ad`; earlier verified batch commits remain in their owning histories. Final independent ledger audit passed. No pushes or deployments.

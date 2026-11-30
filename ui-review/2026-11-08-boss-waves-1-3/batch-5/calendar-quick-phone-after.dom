@@ -1,0 +1,130 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Search":
+    - button "Create":
+    - button "Today, Chat, Notifications":
+      - status: "4"
+    - separator
+    - button "Mail":
+      - status: "2"
+    - button "Joe Developer":
+      - generic "Joe Developer":
+        - generic: JD
+        - generic "online"
+- main:
+  - button "Calendars":
+  - button "Today":
+    - generic: Today
+  - button "Previous":
+  - button "Next":
+  - generic: Sun, Nov 8, 2026
+  - button "Search":
+  - button "Day" [pressed]:
+    - generic: Day
+  - button "Agenda":
+    - generic: Agenda
+  - button "New":
+    - generic: New
+  - generic: EST
+  - generic: S
+  - generic: "8"
+  - separator
+  - generic: All day
+  - separator
+  - generic: 1 AM
+  - generic: 2 AM
+  - generic: 3 AM
+  - generic: 4 AM
+  - generic: 5 AM
+  - generic: 6 AM
+  - generic: 7 AM
+  - generic: 8 AM
+  - generic: 9 AM
+  - generic: 10 AM
+  - generic: 11 AM
+  - generic: 12 PM
+  - generic: 1 PM
+  - generic: 2 PM
+  - generic: 3 PM
+  - generic: 4 PM
+  - generic: 5 PM
+  - generic: 6 PM
+  - generic: 7 PM
+  - generic: 8 PM
+  - generic: 9 PM
+  - generic: 10 PM
+  - generic: 11 PM
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - separator
+  - generic: repeat
+  - text: Team sync · 11:00 AM
+  - generic: Calendar setup review · 6:30 PM
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- dialog:
+  - generic: New event
+  - button "Close dialog":
+  - separator
+  - generic: Title
+  - textbox "Title" [active]
+  - switch "All day":
+    - generic: All day
+  - button "Choose date for Starts":
+  - generic: Starts
+  - textbox "Starts": 2026-11-08 21:00
+  - button "Choose time for Starts":
+  - button "Choose date for Ends":
+  - generic: Ends
+  - textbox "Ends": 2026-11-08 22:00
+  - button "Choose time for Ends":
+  - generic: Calendar
+  - generic: Joe Developer
+  - combobox "Calendar"
+  - generic: arrow_drop_down
+  - generic: Repeat
+  - combobox "Repeat"
+  - generic: arrow_drop_down
+  - generic: Invite people
+  - combobox "Invite people"
+  - generic: arrow_drop_down
+  - generic: Meeting room
+  - combobox "Meeting room"
+  - generic: arrow_drop_down
+  - generic: Reminder
+  - generic: 10 min before
+  - combobox "Reminder"
+  - button "Clear":
+    - generic: cancel
+  - generic: arrow_drop_down
+  - generic: Location or link
+  - textbox "Location or link"
+  - button "More options":
+    - generic: More options
+  - button "Save":
+    - generic: Save

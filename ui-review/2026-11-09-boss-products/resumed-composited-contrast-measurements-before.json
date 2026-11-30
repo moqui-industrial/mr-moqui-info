@@ -1,0 +1,1858 @@
+[
+  {
+    "charts": [],
+    "dark": false,
+    "label": "Home-Light",
+    "samples": [
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 12,
+        "foreground": [
+          63.75,
+          63.75,
+          63.75,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "metric-title",
+        "opacity": "0.75",
+        "outline": "rgb(0, 0, 0) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 10.41,
+        "raw": "rgb(0, 0, 0)",
+        "selector": ".m-number-card-title",
+        "text": "Active SKUs",
+        "weight": 500
+      },
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 16,
+        "foreground": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "metric-value",
+        "opacity": "1",
+        "outline": "rgb(0, 0, 0) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 21,
+        "raw": "rgb(0, 0, 0)",
+        "selector": ".m-number-card-value",
+        "text": "13",
+        "weight": 500
+      },
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 24,
+        "foreground": [
+          102,
+          102,
+          102,
+          1
+        ],
+        "minimum": 3,
+        "name": "metric-icon",
+        "opacity": "0.6",
+        "outline": "rgb(0, 0, 0) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": true,
+        "ratio": 5.74,
+        "raw": "rgb(0, 0, 0)",
+        "selector": ".m-number-card-icon",
+        "text": "inventory_2",
+        "weight": 400
+      },
+      {
+        "background": [
+          244,
+          246,
+          248,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 12,
+        "foreground": [
+          97,
+          97,
+          97,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "as-of-caption",
+        "opacity": "1",
+        "outline": "rgb(97, 97, 97) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 5.72,
+        "raw": "rgb(97, 97, 97)",
+        "selector": ".q-page .m-muted",
+        "text": "As of 2026-11-10 03:29 (UTC). Ending soon: sales discontinuation within 30 days.",
+        "weight": 400
+      },
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 13,
+        "foreground": [
+          21,
+          100,
+          179,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "recent-product-link",
+        "opacity": "1",
+        "outline": "color(srgb 0.0833333 0.393333 0.7) none 0px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 5.99,
+        "raw": "color(srgb 0.0833333 0.393333 0.7)",
+        "selector": ".q-page a",
+        "text": "Review dated prices mwa46sil",
+        "weight": 400
+      },
+      {
+        "missing": true,
+        "name": "card-header",
+        "selector": ".q-page .m-container-box-title"
+      }
+    ],
+    "url": "http://127.0.0.1:57820/qapps/Products/Home",
+    "viewport": {
+      "height": 1080,
+      "width": 1280
+    }
+  },
+  {
+    "charts": [],
+    "dark": false,
+    "label": "Prices-Light",
+    "samples": [
+      {
+        "background": [
+          225.95,
+          237.98,
+          228.98,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          20,
+          112,
+          41,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "effective-chip",
+        "opacity": "1",
+        "outline": "color(srgb 0.0776471 0.437647 0.162353) none 0px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 5.21,
+        "raw": "color(srgb 0.0776471 0.437647 0.162353)",
+        "selector": ".q-chip",
+        "text": "Effective",
+        "weight": 400
+      },
+      {
+        "background": [
+          227.04,
+          236.04,
+          237.98,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          24,
+          98,
+          114,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "scheduled-chip",
+        "opacity": "1",
+        "outline": "color(srgb 0.0941176 0.385882 0.44549) none 0px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 5.78,
+        "raw": "color(srgb 0.0941176 0.385882 0.44549)",
+        "selector": ".q-chip",
+        "text": "Scheduled",
+        "weight": 400
+      },
+      {
+        "background": [
+          237.98,
+          237.98,
+          237.98,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          117,
+          117,
+          117,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "ended-chip",
+        "opacity": "1",
+        "outline": "rgb(117, 117, 117) none 0px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 3.97,
+        "raw": "rgb(117, 117, 117)",
+        "selector": ".q-chip",
+        "text": "Ended",
+        "weight": 400
+      },
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          21,
+          100,
+          179,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "primary-button-text",
+        "opacity": "1",
+        "outline": "color(srgb 0.0833333 0.393333 0.7) none 0px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 5.99,
+        "raw": "color(srgb 0.0833333 0.393333 0.7)",
+        "selector": ".q-page button",
+        "text": "Find prices",
+        "weight": 500
+      },
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          102,
+          102,
+          102,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "field-label",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.6) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 5.74,
+        "raw": "rgba(0, 0, 0, 0.6)",
+        "selector": ".q-field__label",
+        "text": "Product",
+        "weight": 400
+      },
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          33,
+          33,
+          33,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "field-input",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.87) none 0px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 16.1,
+        "raw": "rgba(0, 0, 0, 0.87)",
+        "selector": ".q-field__native",
+        "text": "Review dated prices mwa46sil (UI_DATES_mwa46sil)",
+        "weight": 400
+      }
+    ],
+    "url": "http://127.0.0.1:57820/qapps/Products/Prices/List?productId=UI_DATES_mwa46sil&includeHistory=true&priceUomId=USD",
+    "viewport": {
+      "height": 1080,
+      "width": 1280
+    }
+  },
+  {
+    "charts": [],
+    "dark": false,
+    "label": "Prices-focused-field-Light",
+    "samples": [
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          25,
+          118,
+          210,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "focused-field-label",
+        "opacity": "1",
+        "outline": "rgb(25, 118, 210) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 4.6,
+        "raw": "rgb(25, 118, 210)",
+        "selector": ".q-dialog .q-field--focused .q-field__label",
+        "text": "Unit price",
+        "weight": 400
+      },
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "2px",
+        "fontSize": 14,
+        "foreground": [
+          25,
+          118,
+          210,
+          1
+        ],
+        "minimum": 3,
+        "name": "focused-field-indicator",
+        "opacity": "1",
+        "outline": "rgb(25, 118, 210) none 3px",
+        "property": "borderTopColor",
+        "pseudo": ":after",
+        "qualifyingLarge": false,
+        "ratio": 4.6,
+        "raw": "rgb(25, 118, 210)",
+        "selector": ".q-dialog .q-field--focused .q-field__control",
+        "text": "Unit price",
+        "weight": 400
+      }
+    ],
+    "url": "http://127.0.0.1:57820/qapps/Products/Prices/List?productId=UI_DATES_mwa46sil&includeHistory=true&priceUomId=USD",
+    "viewport": {
+      "height": 1080,
+      "width": 1280
+    }
+  },
+  {
+    "charts": [
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "bars": [
+          {
+            "composited": [
+              25,
+              118,
+              210,
+              1
+            ],
+            "ratio": 4.6,
+            "rgba": [
+              25,
+              118,
+              210,
+              255
+            ],
+            "x": 243,
+            "y": 128
+          },
+          {
+            "composited": [
+              25,
+              118,
+              210,
+              1
+            ],
+            "ratio": 4.6,
+            "rgba": [
+              25,
+              118,
+              210,
+              255
+            ],
+            "x": 628,
+            "y": 128
+          },
+          {
+            "composited": [
+              25,
+              118,
+              210,
+              1
+            ],
+            "ratio": 4.6,
+            "rgba": [
+              25,
+              118,
+              210,
+              255
+            ],
+            "x": 1014,
+            "y": 128
+          }
+        ],
+        "height": 260,
+        "labels": [
+          "Minimum",
+          "Weighted average",
+          "Maximum"
+        ],
+        "palette": [
+          {
+            "color": [
+              25,
+              118,
+              210,
+              1
+            ],
+            "count": 24209,
+            "ratio": 4.6
+          },
+          {
+            "color": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "count": 15,
+            "ratio": 21
+          }
+        ],
+        "tablePresent": false,
+        "width": 1207
+      }
+    ],
+    "dark": false,
+    "label": "PriceHistory-Light",
+    "samples": [
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          102,
+          102,
+          102,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "scope-label",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.6) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 5.74,
+        "raw": "rgba(0, 0, 0, 0.6)",
+        "selector": ".q-field__label",
+        "text": "Direction",
+        "weight": 400
+      },
+      {
+        "background": [
+          244,
+          246,
+          248,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "history-title",
+        "opacity": "1",
+        "outline": "rgb(0, 0, 0) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 19.38,
+        "raw": "rgb(0, 0, 0)",
+        "selector": ".q-page",
+        "text": "PricesPrice listsExplain pricePrice historyStandard costsCost roll-upCost historychevron_l",
+        "weight": 400
+      },
+      {
+        "missing": true,
+        "name": "statistics-message",
+        "selector": ".q-page p"
+      },
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "chart-canvas-text-reference",
+        "opacity": "1",
+        "outline": "rgb(0, 0, 0) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 21,
+        "raw": "rgb(0, 0, 0)",
+        "selector": ".chart-container canvas",
+        "text": "",
+        "weight": 400
+      }
+    ],
+    "url": "http://127.0.0.1:57820/qapps/Products/Prices/PriceHistory?productId=BOSS_PRD_OWN&organizationPartyId=ORG_ZIZI_SERVICES&direction=sales&priceUomId=USD&fromDate=2020-01-01&thruDate=2030-01-01",
+    "viewport": {
+      "height": 1080,
+      "width": 1280
+    }
+  },
+  {
+    "charts": [],
+    "dark": false,
+    "label": "Chatter-focused-selected-Light",
+    "samples": [
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 12,
+        "foreground": [
+          97,
+          97,
+          97,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "editor-label",
+        "opacity": "1",
+        "outline": "rgb(97, 97, 97) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 6.19,
+        "raw": "rgb(97, 97, 97)",
+        "selector": ".m-rich-text-label",
+        "text": "Internal note",
+        "weight": 400
+      },
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          21,
+          100,
+          179,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "selected-tab-label",
+        "opacity": "1",
+        "outline": "color(srgb 0.0833333 0.393333 0.7) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 5.99,
+        "raw": "color(srgb 0.0833333 0.393333 0.7)",
+        "selector": ".m-chatter-tabs .q-tab--active .q-tab__label",
+        "text": "Log note",
+        "weight": 500
+      },
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          38.25,
+          38.25,
+          38.25,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "unselected-tab-label",
+        "opacity": "1",
+        "outline": "rgb(0, 0, 0) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 15.08,
+        "raw": "rgb(0, 0, 0)",
+        "selector": ".m-chatter-tabs .q-tab--inactive .q-tab__label",
+        "text": "Send message",
+        "weight": 500
+      },
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          21,
+          100,
+          179,
+          1
+        ],
+        "minimum": 3,
+        "name": "selected-tab-indicator",
+        "opacity": "1",
+        "outline": "color(srgb 0.0833333 0.393333 0.7) none 3px",
+        "property": "backgroundColor",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 5.99,
+        "raw": "color(srgb 0.0833333 0.393333 0.7)",
+        "selector": ".m-chatter-tabs .q-tab--active .q-tab__indicator",
+        "text": "",
+        "weight": 400
+      },
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "1px",
+        "fontSize": 14,
+        "foreground": [
+          25,
+          118,
+          210,
+          1
+        ],
+        "minimum": 3,
+        "name": "focused-editor-border",
+        "opacity": "1",
+        "outline": "rgb(0, 0, 0) none 3px",
+        "property": "borderColor",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 4.6,
+        "raw": "rgb(25, 118, 210)",
+        "selector": ".m-rich-text-focused .m-rich-text-box",
+        "text": "format_boldformat_italiclinkformat_list_bulletedcode",
+        "weight": 400
+      },
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 12,
+        "foreground": [
+          97,
+          97,
+          97,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "audience-caption",
+        "opacity": "1",
+        "outline": "rgb(97, 97, 97) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 6.19,
+        "raw": "rgb(97, 97, 97)",
+        "selector": ".m-chatter-panel .m-muted",
+        "text": "Only people who can see this record",
+        "weight": 400
+      },
+      {
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "timeline-body",
+        "opacity": "1",
+        "outline": "rgb(0, 0, 0) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 21,
+        "raw": "rgb(0, 0, 0)",
+        "selector": ".m-chatter-panel p",
+        "text": "UI review local reply 1794279341543",
+        "weight": 400
+      },
+      {
+        "background": [
+          25,
+          118,
+          210,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "selected-filter-chip",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 4.6,
+        "raw": "rgb(255, 255, 255)",
+        "selector": ".m-chatter-panel .q-chip",
+        "text": "All",
+        "weight": 400
+      }
+    ],
+    "url": "http://127.0.0.1:57820/qapps/Products/Products/Product360/Summary?productId=BOSS_PRD_OWN",
+    "viewport": {
+      "height": 1080,
+      "width": 1280
+    }
+  },
+  {
+    "charts": [],
+    "dark": false,
+    "label": "Chatter-validation-error-Light",
+    "samples": [
+      {
+        "background": [
+          250,
+          235,
+          236,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          193,
+          0,
+          21,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "error-message",
+        "opacity": "1",
+        "outline": "rgb(193, 0, 21) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 5.54,
+        "raw": "rgb(193, 0, 21)",
+        "selector": ".q-notification .q-notification__message",
+        "text": "Field cannot be empty(for field Body of service Ironstone Shared Chatter Services Log Note",
+        "weight": 400
+      },
+      {
+        "background": [
+          250,
+          235,
+          236,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 24,
+        "foreground": [
+          193,
+          0,
+          21,
+          1
+        ],
+        "minimum": 3,
+        "name": "error-icon",
+        "opacity": "1",
+        "outline": "rgb(193, 0, 21) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": true,
+        "ratio": 5.54,
+        "raw": "rgb(193, 0, 21)",
+        "selector": ".q-notification .q-notification__icon",
+        "text": "warning",
+        "weight": 400
+      }
+    ],
+    "url": "http://127.0.0.1:57820/qapps/Products/Products/Product360/Summary?productId=BOSS_PRD_OWN",
+    "viewport": {
+      "height": 1080,
+      "width": 1280
+    }
+  },
+  {
+    "charts": [],
+    "dark": true,
+    "label": "Home-Dark",
+    "samples": [
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 12,
+        "foreground": [
+          198.5,
+          198.5,
+          198.5,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "metric-title",
+        "opacity": "0.75",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 9.92,
+        "raw": "rgb(255, 255, 255)",
+        "selector": ".m-number-card-title",
+        "text": "Active SKUs",
+        "weight": 500
+      },
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 16,
+        "foreground": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "metric-value",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 16.86,
+        "raw": "rgb(255, 255, 255)",
+        "selector": ".m-number-card-value",
+        "text": "13",
+        "weight": 500
+      },
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 24,
+        "foreground": [
+          164.6,
+          164.6,
+          164.6,
+          1
+        ],
+        "minimum": 3,
+        "name": "metric-icon",
+        "opacity": "0.6",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": true,
+        "ratio": 6.81,
+        "raw": "rgb(255, 255, 255)",
+        "selector": ".m-number-card-icon",
+        "text": "inventory_2",
+        "weight": 400
+      },
+      {
+        "background": [
+          18,
+          18,
+          18,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 12,
+        "foreground": [
+          158,
+          158,
+          158,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "as-of-caption",
+        "opacity": "1",
+        "outline": "rgb(158, 158, 158) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 6.99,
+        "raw": "rgb(158, 158, 158)",
+        "selector": ".q-page .m-muted",
+        "text": "As of 2026-11-10 03:29 (UTC). Ending soon: sales discontinuation within 30 days.",
+        "weight": 400
+      },
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 13,
+        "foreground": [
+          100,
+          181,
+          246,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "recent-product-link",
+        "opacity": "1",
+        "outline": "rgb(100, 181, 246) none 0px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 7.61,
+        "raw": "rgb(100, 181, 246)",
+        "selector": ".q-page a",
+        "text": "Review dated prices mwa46sil",
+        "weight": 400
+      },
+      {
+        "missing": true,
+        "name": "card-header",
+        "selector": ".q-page .m-container-box-title"
+      }
+    ],
+    "url": "http://127.0.0.1:57820/qapps/Products/Home",
+    "viewport": {
+      "height": 1080,
+      "width": 1280
+    }
+  },
+  {
+    "charts": [],
+    "dark": true,
+    "label": "Prices-Dark",
+    "samples": [
+      {
+        "background": [
+          43.79,
+          61.83,
+          47.76,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          111,
+          210,
+          134,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "effective-chip",
+        "opacity": "1",
+        "outline": "color(srgb 0.434118 0.824118 0.525882) none 0px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 6.13,
+        "raw": "color(srgb 0.434118 0.824118 0.525882)",
+        "selector": ".q-chip",
+        "text": "Effective",
+        "weight": 400
+      },
+      {
+        "background": [
+          45.78,
+          55.7,
+          57.68,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          120,
+          176,
+          187,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "scheduled-chip",
+        "opacity": "1",
+        "outline": "color(srgb 0.470588 0.689412 0.734118) none 0px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 5.03,
+        "raw": "color(srgb 0.470588 0.689412 0.734118)",
+        "selector": ".q-chip",
+        "text": "Scheduled",
+        "weight": 400
+      },
+      {
+        "background": [
+          52.81,
+          52.81,
+          52.81,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          158,
+          158,
+          158,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "ended-chip",
+        "opacity": "1",
+        "outline": "rgb(158, 158, 158) none 0px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 4.59,
+        "raw": "rgb(158, 158, 158)",
+        "selector": ".q-chip",
+        "text": "Ended",
+        "weight": 400
+      },
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          100,
+          181,
+          246,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "primary-button-text",
+        "opacity": "1",
+        "outline": "rgb(100, 181, 246) none 0px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 7.61,
+        "raw": "rgb(100, 181, 246)",
+        "selector": ".q-page button",
+        "text": "Find prices",
+        "weight": 500
+      },
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          187.64,
+          187.64,
+          187.64,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "field-label",
+        "opacity": "1",
+        "outline": "rgba(255, 255, 255, 0.7) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 8.84,
+        "raw": "rgba(255, 255, 255, 0.7)",
+        "selector": ".q-field__label",
+        "text": "Product",
+        "weight": 400
+      },
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "field-input",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 16.86,
+        "raw": "rgb(255, 255, 255)",
+        "selector": ".q-field__native",
+        "text": "Review dated prices mwa46sil (UI_DATES_mwa46sil)",
+        "weight": 400
+      }
+    ],
+    "url": "http://127.0.0.1:57820/qapps/Products/Prices/List?productId=UI_DATES_mwa46sil&includeHistory=true&priceUomId=USD",
+    "viewport": {
+      "height": 1080,
+      "width": 1280
+    }
+  },
+  {
+    "charts": [],
+    "dark": true,
+    "label": "Prices-focused-field-Dark",
+    "samples": [
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          25,
+          118,
+          210,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "focused-field-label",
+        "opacity": "1",
+        "outline": "rgb(25, 118, 210) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 3.66,
+        "raw": "rgb(25, 118, 210)",
+        "selector": ".q-dialog .q-field--focused .q-field__label",
+        "text": "Unit price",
+        "weight": 400
+      },
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "2px",
+        "fontSize": 14,
+        "foreground": [
+          25,
+          118,
+          210,
+          1
+        ],
+        "minimum": 3,
+        "name": "focused-field-indicator",
+        "opacity": "1",
+        "outline": "rgb(25, 118, 210) none 3px",
+        "property": "borderTopColor",
+        "pseudo": ":after",
+        "qualifyingLarge": false,
+        "ratio": 3.66,
+        "raw": "rgb(25, 118, 210)",
+        "selector": ".q-dialog .q-field--focused .q-field__control",
+        "text": "Unit price",
+        "weight": 400
+      }
+    ],
+    "url": "http://127.0.0.1:57820/qapps/Products/Prices/List?productId=UI_DATES_mwa46sil&includeHistory=true&priceUomId=USD",
+    "viewport": {
+      "height": 1080,
+      "width": 1280
+    }
+  },
+  {
+    "charts": [
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "bars": [
+          {
+            "composited": [
+              25,
+              118,
+              210,
+              1
+            ],
+            "ratio": 3.66,
+            "rgba": [
+              25,
+              118,
+              210,
+              255
+            ],
+            "x": 243,
+            "y": 128
+          },
+          {
+            "composited": [
+              25,
+              118,
+              210,
+              1
+            ],
+            "ratio": 3.66,
+            "rgba": [
+              25,
+              118,
+              210,
+              255
+            ],
+            "x": 628,
+            "y": 128
+          },
+          {
+            "composited": [
+              25,
+              118,
+              210,
+              1
+            ],
+            "ratio": 3.66,
+            "rgba": [
+              25,
+              118,
+              210,
+              255
+            ],
+            "x": 1014,
+            "y": 128
+          }
+        ],
+        "height": 260,
+        "labels": [
+          "Minimum",
+          "Weighted average",
+          "Maximum"
+        ],
+        "palette": [
+          {
+            "color": [
+              25,
+              118,
+              210,
+              1
+            ],
+            "count": 24209,
+            "ratio": 3.66
+          },
+          {
+            "color": [
+              255,
+              255,
+              255,
+              1
+            ],
+            "count": 15,
+            "ratio": 16.86
+          }
+        ],
+        "tablePresent": false,
+        "width": 1207
+      }
+    ],
+    "dark": true,
+    "label": "PriceHistory-Dark",
+    "samples": [
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          187.64,
+          187.64,
+          187.64,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "scope-label",
+        "opacity": "1",
+        "outline": "rgba(255, 255, 255, 0.7) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 8.84,
+        "raw": "rgba(255, 255, 255, 0.7)",
+        "selector": ".q-field__label",
+        "text": "Direction",
+        "weight": 400
+      },
+      {
+        "background": [
+          18,
+          18,
+          18,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "history-title",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 18.73,
+        "raw": "rgb(255, 255, 255)",
+        "selector": ".q-page",
+        "text": "PricesPrice listsExplain pricePrice historyStandard costsCost roll-upCost historychevron_l",
+        "weight": 400
+      },
+      {
+        "missing": true,
+        "name": "statistics-message",
+        "selector": ".q-page p"
+      },
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "chart-canvas-text-reference",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 16.86,
+        "raw": "rgb(255, 255, 255)",
+        "selector": ".chart-container canvas",
+        "text": "",
+        "weight": 400
+      }
+    ],
+    "url": "http://127.0.0.1:57820/qapps/Products/Prices/PriceHistory?productId=BOSS_PRD_OWN&organizationPartyId=ORG_ZIZI_SERVICES&direction=sales&priceUomId=USD&fromDate=2020-01-01&thruDate=2030-01-01",
+    "viewport": {
+      "height": 1080,
+      "width": 1280
+    }
+  },
+  {
+    "charts": [],
+    "dark": true,
+    "label": "Chatter-focused-selected-Dark",
+    "samples": [
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 12,
+        "foreground": [
+          158,
+          158,
+          158,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "editor-label",
+        "opacity": "1",
+        "outline": "rgb(158, 158, 158) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 6.29,
+        "raw": "rgb(158, 158, 158)",
+        "selector": ".m-rich-text-label",
+        "text": "Internal note",
+        "weight": 400
+      },
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          100,
+          181,
+          246,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "selected-tab-label",
+        "opacity": "1",
+        "outline": "rgb(100, 181, 246) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 7.61,
+        "raw": "rgb(100, 181, 246)",
+        "selector": ".m-chatter-tabs .q-tab--active .q-tab__label",
+        "text": "Log note",
+        "weight": 500
+      },
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          221.1,
+          221.1,
+          221.1,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "unselected-tab-label",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 12.42,
+        "raw": "rgb(255, 255, 255)",
+        "selector": ".m-chatter-tabs .q-tab--inactive .q-tab__label",
+        "text": "Send message",
+        "weight": 500
+      },
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          100,
+          181,
+          246,
+          1
+        ],
+        "minimum": 3,
+        "name": "selected-tab-indicator",
+        "opacity": "1",
+        "outline": "rgb(100, 181, 246) none 3px",
+        "property": "backgroundColor",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 7.61,
+        "raw": "rgb(100, 181, 246)",
+        "selector": ".m-chatter-tabs .q-tab--active .q-tab__indicator",
+        "text": "",
+        "weight": 400
+      },
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "1px",
+        "fontSize": 14,
+        "foreground": [
+          25,
+          118,
+          210,
+          1
+        ],
+        "minimum": 3,
+        "name": "focused-editor-border",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "property": "borderColor",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 3.66,
+        "raw": "rgb(25, 118, 210)",
+        "selector": ".m-rich-text-focused .m-rich-text-box",
+        "text": "format_boldformat_italiclinkformat_list_bulletedcode",
+        "weight": 400
+      },
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 12,
+        "foreground": [
+          158,
+          158,
+          158,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "audience-caption",
+        "opacity": "1",
+        "outline": "rgb(158, 158, 158) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 6.29,
+        "raw": "rgb(158, 158, 158)",
+        "selector": ".m-chatter-panel .m-muted",
+        "text": "Only people who can see this record",
+        "weight": 400
+      },
+      {
+        "background": [
+          29,
+          29,
+          29,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "timeline-body",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 16.86,
+        "raw": "rgb(255, 255, 255)",
+        "selector": ".m-chatter-panel p",
+        "text": "UI review local reply 1794279341543",
+        "weight": 400
+      },
+      {
+        "background": [
+          25,
+          118,
+          210,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "selected-filter-chip",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 4.6,
+        "raw": "rgb(255, 255, 255)",
+        "selector": ".m-chatter-panel .q-chip",
+        "text": "All",
+        "weight": 400
+      }
+    ],
+    "url": "http://127.0.0.1:57820/qapps/Products/Products/Product360/Summary?productId=BOSS_PRD_OWN",
+    "viewport": {
+      "height": 1080,
+      "width": 1280
+    }
+  },
+  {
+    "charts": [],
+    "dark": true,
+    "label": "Chatter-validation-error-Dark",
+    "samples": [
+      {
+        "background": [
+          47,
+          38,
+          37,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 14,
+        "foreground": [
+          255,
+          138,
+          128,
+          1
+        ],
+        "minimum": 4.5,
+        "name": "error-message",
+        "opacity": "1",
+        "outline": "rgb(255, 138, 128) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": false,
+        "ratio": 6.46,
+        "raw": "rgb(255, 138, 128)",
+        "selector": ".q-notification .q-notification__message",
+        "text": "Field cannot be empty(for field Body of service Ironstone Shared Chatter Services Log Note",
+        "weight": 400
+      },
+      {
+        "background": [
+          47,
+          38,
+          37,
+          1
+        ],
+        "backgroundImage": "none",
+        "borderWidth": "0px",
+        "fontSize": 24,
+        "foreground": [
+          255,
+          138,
+          128,
+          1
+        ],
+        "minimum": 3,
+        "name": "error-icon",
+        "opacity": "1",
+        "outline": "rgb(255, 138, 128) none 3px",
+        "property": "color",
+        "pseudo": null,
+        "qualifyingLarge": true,
+        "ratio": 6.46,
+        "raw": "rgb(255, 138, 128)",
+        "selector": ".q-notification .q-notification__icon",
+        "text": "warning",
+        "weight": 400
+      }
+    ],
+    "url": "http://127.0.0.1:57820/qapps/Products/Products/Product360/Summary?productId=BOSS_PRD_OWN",
+    "viewport": {
+      "height": 1080,
+      "width": 1280
+    }
+  }
+]

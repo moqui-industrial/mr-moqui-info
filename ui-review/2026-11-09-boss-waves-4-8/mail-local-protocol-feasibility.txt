@@ -1,0 +1,26 @@
+Local mail protocol feasibility — source-only review
+
+No built-in IMAP server/listener exists to turn on. imap_listen_port and imap_ssl
+are not implemented configuration properties in the framework conf or host/mail
+code. IMAP sync, polling and IDLE connect outward to another server; they do not
+serve the hosted mailbox. Therefore the existing Joe hosted account cannot itself
+provide a remote IMAP wizard connection/sync target.
+
+There is a real inbound SMTP/LMTP listener in crates/moqui-host/src/smtp.rs.
+Required: inbound-smtp feature, smtp_listen_port (0 allowed for a free port),
+smtp_listen_host=127.0.0.1 and smtp_allowed_addresses=127.0.0.1. It has no SMTP AUTH
+and never relays, so neither demo login nor app password applies to this listener.
+It routes permitted loopback delivery only to hosted/shared accounts without an
+incoming storeHost and not removed. Joe's current hosted fixture meets that
+account shape. Actual delivery could prove local inbound SMTP, not IMAP sync.
+Source: docs/interfaces/Mail-Inbound.md; host smtp.rs; mail src/delivery.rs.
+
+The scripted IMAP servers in crates/moqui-mail/src/fake_servers.rs and
+client_tests.rs are private test modules gated by cfg(all(test, feature=imap));
+they are not a supported runtime listener or fixture command. No new test server,
+protocol behavior or credential mechanism was added or started in this review.
+
+Conclusion: keep external/remote IMAP success explicitly unverified unless a
+separate genuine local IMAP server fixture is provided. Hosted/gateway setup,
+RFC822 import, captured outbound send and real loopback SMTP delivery are distinct
+outcomes and must not be recorded as successful IMAP synchronization.

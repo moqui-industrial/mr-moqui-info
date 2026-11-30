@@ -1,0 +1,24 @@
+{
+  "blame": "{\"ranges\":[{\"author\":\"John Doe\",\"commit\":\"420fe346b83b5f5967747c2e7b251848f15a82fa\",\"from\":1,\"summary\":\"Resolve both branches\",\"time\":1795761799,\"to\":1}]}",
+  "pick": {
+    "source": "e4096f7766bd2003d2e004c639013fba409fa49d",
+    "newId": "e4096f7766bd2003d2e004c639013fba409fa49d",
+    "text": "Review history side\n",
+    "log": "B history fixture"
+  },
+  "revert": {
+    "id": "3d22d90b3f98764880313c9bb00466d6623730ff",
+    "present": false,
+    "log": "Revert \"B history fixture\""
+  },
+  "renamed": "b-history-renamed",
+  "deleted": {
+    "branch": "",
+    "tag": ""
+  },
+  "refused": true,
+  "afterDirty": {
+    "branch": "review-feature",
+    "bytes": "Unsaved branch change\n"
+  }
+}

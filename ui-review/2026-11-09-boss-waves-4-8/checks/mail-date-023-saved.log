@@ -1,0 +1,16 @@
+ShellSync > a message's edit, reaction and deletion wait in the app's outbox where the server takes them once; one refused says why, with Retry and Discard  PASSED (1.18s)
+ShellSync > a lost answer then a retry shows one message; a push that comes twice shows once; a reconnect after a feed reset reads the room as the store has it  PASSED (0.46s)
+ShellSync > the Inbox: a thread change that conflicted says it changed on the server and reads the list again; a send that conflicted keeps a copy, opened in Compose  PASSED (2.09s)
+    log.error: Blocked script execution in 'about:srcdoc' because the document's frame is sandboxed and the 'allow-scripts' permission is not set. about:srcdoc
+    log.error: Blocked script execution in 'about:srcdoc' because the document's frame is sandboxed and the 'allow-scripts' permission is not set. about:srcdoc
+    log.error: Blocked script execution in 'about:srcdoc' because the document's frame is sandboxed and the 'allow-scripts' permission is not set. about:srcdoc
+ShellSync > Compose: offline, an internal message waits in the outbox where the server takes its send once, and a server draft's send carries its stamp  PASSED (0.17s)
+ShellSync > Compose keeps unsaved changes open without an identity or after storage failures, and recovery preserves the message  PASSED (0.37s)
+ShellSync > a revoked key holds what waits, each saying to sign in again; a held item stops no other  PASSED (0.05s)
+ShellSync > poll votes: one waiting counts for the next (several choices add up); a vote taken back waits for one still queued  PASSED (0.19s)
+ShellSync > an encrypted room: a reaction taken back while it waits is dropped, and a reconnect decrypts each page once  PASSED (0.17s)
+ShellSync > with no host, as on the web, a message's changes are asked of the server as before  PASSED (0.03s)
+
+9 features: 9 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 5.71s
+Feature time by component (serial):
+  basic-comms: 4.7s of 7s

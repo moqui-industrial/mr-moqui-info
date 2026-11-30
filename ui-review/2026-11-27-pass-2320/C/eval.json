@@ -1,0 +1,47 @@
+{
+  "agent": {
+    "agentId": "c-job-agent"
+  },
+  "dataset": {
+    "datasetId": "C_JOB_DATA"
+  },
+  "item": {
+    "itemId": "100000",
+    "versionNum": 1
+  },
+  "started1": {
+    "experimentId": "100000"
+  },
+  "result1": [
+    "C bounded 1 · org.moqui.agent.AgentEvalServices.start#Experiment · dataset C_JOB_DATA v1 · Failed · 1/1 done · cost 0.0000",
+    "Mean",
+    "100000",
+    "Local review fixture response.",
+    "100000 #1"
+  ],
+  "started2": {
+    "experimentId": "100001"
+  },
+  "result2": [
+    "C bounded 2 · org.moqui.agent.AgentEvalServices.start#Experiment · dataset C_JOB_DATA v1 · Failed · 1/1 done · cost 0.0000",
+    "Mean",
+    "100000",
+    "Local review fixture response.",
+    "100000 #1"
+  ],
+  "compare": [
+    "C bounded 2 (org.moqui.agent.AgentEvalServices.start#Experiment)",
+    "C bounded 1: mean –, passed – → C bounded 2: mean –, passed – · 0 worse, 0 better"
+  ],
+  "correctTrigger": {
+    "triggerId": "C_ONE_FAILURE"
+  },
+  "fire": {
+    "eventCount": 0,
+    "runId": "100005"
+  },
+  "status": "AgrCompleted",
+  "paused": {
+    "triggerId": "C_ONE_FAILURE"
+  }
+}

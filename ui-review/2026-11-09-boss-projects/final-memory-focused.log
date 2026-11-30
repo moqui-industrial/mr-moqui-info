@@ -1,0 +1,12 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.22s
+     Running unittests src/lib.rs (target/debug/deps/moqui_core-0bee9d74f1b6da53)
+
+running 5 tests
+test script::oxide::memory_tests::an_idle_threads_runtime_is_let_go_and_starts_again ... ok
+test script::oxide::memory_tests::a_runtime_its_peak_left_fragmented_starts_fresh ... ok
+test script::oxide::memory_tests::a_unit_that_runs_out_inside_a_render_has_the_render_relieve_the_heap ... ok
+test script::oxide::memory_tests::many_distinct_units_and_texts_keep_the_heap_bounded ... ok
+test script::oxide::memory_tests::running_out_of_memory_fails_that_script_alone ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 1635 filtered out; finished in 1.21s
+

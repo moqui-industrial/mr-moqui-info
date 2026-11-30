@@ -1,0 +1,201 @@
+- banner:
+  - toolbar:
+    - button "Menu":
+    - button "All applications"
+    - button "Commons":
+      - text: Commons
+      - generic: arrow_drop_down
+    - button "Contacts":
+      - text: Contacts
+      - generic: arrow_drop_down
+    - generic: /
+    - generic: Duplicates
+    - button "Search":
+      - generic: Search
+      - generic: ⌘K
+    - button "Create":
+    - button "Today":
+      - status: "1"
+    - button "Chat":
+    - button "Notifications":
+    - separator
+    - button "Mail":
+    - button "Messages":
+    - button "Missed calls":
+    - button "Review Contact administrator":
+      - generic "Review Contact administrator":
+        - generic: RA
+        - generic "online"
+- main:
+  - heading "Duplicates" [level=5]
+  - button "Run the scan":
+    - generic: manage_search
+    - text: Run the scan
+  - link "Contacts":
+    - /url: /qapps/Commons/Contacts/List
+    - button "Contacts":
+      - generic: contacts
+      - text: Contacts
+  - paragraph: Candidate pairs among the directory's people and organizations; personal contacts are never in the scan. Compare a pair to merge it, or mark it not a duplicate.
+  - generic: Reason
+  - combobox "Reason"
+  - generic: arrow_drop_down
+  - generic: Book
+  - combobox "Book"
+  - generic: arrow_drop_down
+  - generic: Minimum score
+  - spinbutton "Minimum score"
+  - button "Find":
+    - generic: Find
+  - generic: Same email · 2
+  - button "Collapse Same email · 2" [expanded]:
+  - separator
+  - generic: Contact
+  - generic: Possible duplicate
+  - generic: Why
+  - generic: Matching
+  - generic: Score
+  - link "Pat Quinn":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=BOSS_DEMO_DUP_A
+  - link "Patricia Quinn":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=BOSS_DEMO_DUP_B
+  - generic: Same email, Same phone, Same name
+  - generic: pat.quinn@quinnco.example, 555 010-0142, names 100% alike
+  - generic: "80"
+  - button "Compare":
+    - generic: Compare
+  - button "Not a duplicate":
+    - generic: do_not_disturb_on
+    - text: Not a duplicate
+  - link "UIReview-Pat Quinn":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=100233
+  - link "UIReview-Patricia Quinn":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=100234
+  - generic: Same email, Same name
+  - generic: ui-review.merge.one@example.invalid, names 100% alike
+  - generic: "55"
+  - button "Compare":
+    - generic: Compare
+  - button "Not a duplicate":
+    - generic: do_not_disturb_on
+    - text: Not a duplicate
+  - generic: Same name · 4
+  - button "Collapse Same name · 4" [expanded]:
+  - separator
+  - generic: Contact
+  - generic: Possible duplicate
+  - generic: Why
+  - generic: Matching
+  - generic: Score
+  - link "Quinn Consulting":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=BOSS_DEMO_DUP_ORG_A
+  - link "Quinn Consulting LLC":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=BOSS_DEMO_DUP_ORG_B
+  - generic: Same name
+  - generic: names 100% alike
+  - generic: "15"
+  - button "Compare":
+    - generic: Compare
+  - button "Not a duplicate":
+    - generic: do_not_disturb_on
+    - text: Not a duplicate
+  - link "Service Return authorizer":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=BOSS_CS_RETURNS
+  - link "Service Return authorizer receivables":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=BOSS_CS_RETURNS_AR
+  - generic: Same name
+  - generic: names 95% alike
+  - generic: "14"
+  - button "Compare":
+    - generic: Compare
+  - button "Not a duplicate":
+    - generic: do_not_disturb_on
+    - text: Not a duplicate
+  - link "Warehouse Shipping":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=BOSS_WH_SHIP
+  - link "Warehouse Shipping manager":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=BOSS_WH_SHIPPINGMANAGER
+  - generic: Same name
+  - generic: names 94% alike
+  - generic: "14"
+  - button "Compare":
+    - generic: Compare
+  - button "Not a duplicate":
+    - generic: do_not_disturb_on
+    - text: Not a duplicate
+  - link "Ziziwork Dev Team A":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=ORG_ZIZI_DEVA
+  - link "Ziziwork Dev Team B":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=ORG_ZIZI_DEVB
+  - generic: Same name
+  - generic: names 93% alike
+  - generic: "14"
+  - button "Compare":
+    - generic: Compare
+  - button "Not a duplicate":
+    - generic: do_not_disturb_on
+    - text: Not a duplicate
+- contentinfo:
+  - link "Built on MR Moqui 0.1.0":
+    - /url: https://www.moqui.org/
+  - link "Site Map":
+    - /url: /qapps/ScreenTree
+- dialog:
+  - generic: Compare and merge
+  - button "Close dialog":
+  - separator
+  - generic "UIReview-Pat Quinn":
+    - generic: UQ
+  - generic: UIReview-Pat Quinn
+  - generic: Person · 100233 · directory
+  - link "Open":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=100233
+  - generic "UIReview-Patricia Quinn":
+    - generic: UQ
+  - generic: UIReview-Patricia Quinn
+  - generic: Person · 100234 · directory
+  - link "Open":
+    - /url: /qapps/Commons/Contacts/ContactDetail?partyId=100234
+  - generic: Side by side
+  - button "Collapse Side by side" [expanded]:
+  - separator
+  - generic: Field
+  - generic: UIReview-Pat Quinn
+  - generic: UIReview-Patricia Quinn
+  - generic: First name
+  - generic: UIReview-Pat
+  - generic: UIReview-Patricia
+  - generic: Last name
+  - generic: Quinn
+  - generic: Quinn
+  - generic: Comments
+  - generic: Keeper candidate; add linked work/message/book membership through UI before merge.
+  - generic: Email
+  - generic: ui-review.merge.one@example.invalid
+  - generic: ui-review.merge.one@example.invalid
+  - generic: Phone
+  - generic: +1 555 010-0144
+  - generic: Roles
+  - generic: Sales Contact
+  - generic: Sales Contact
+  - generic: Merge
+  - button "Collapse Merge" [expanded]:
+  - separator
+  - paragraph: The contact kept gets the other one's email addresses, phone numbers, addresses, books, groups, relationships, tasks, requests and messages; the other one is disabled. For the fields both have, choose the value to keep.
+  - generic: Keep
+  - radiogroup:
+    - radio "Keep UIReview-Pat Quinn (100233)" [checked]:
+      - generic: Keep UIReview-Pat Quinn (100233)
+    - radio "Keep UIReview-Patricia Quinn (100234)":
+      - generic: Keep UIReview-Patricia Quinn (100234)
+  - generic: First name
+  - radiogroup:
+    - radio "UIReview-Pat" [checked]:
+      - generic: UIReview-Pat
+    - radio "UIReview-Patricia":
+      - generic: UIReview-Patricia
+  - button "Merge":
+    - generic: Merge
+  - button "Not a duplicate":
+    - generic: do_not_disturb_on
+    - text: Not a duplicate

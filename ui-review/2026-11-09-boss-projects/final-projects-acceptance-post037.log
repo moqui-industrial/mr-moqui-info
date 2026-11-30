@@ -1,0 +1,518 @@
+== moqui test --acceptance
+kill: 20520: No such process
+2026-11-09 23:02:21.336  WARN   [main] host::test_cmd::fixture  Loading the test database (all data types) in /tmp/mt-18620-13f855d0
+2026-11-09 23:02:34.556  WARN   [main] moqui_mail::implementation  100000 server=SYSTEM template=MANTLE_UNSUBSCRIBE_VERIFY
+2026-11-09 23:02:34.556  WARN   [main] core::script::host::logger  Unsubscribe verification email 100000 to party BOSS_DEMO_CON_TAYLOR for list BOSS_DEMO_LIST_UPDATES was not sent by the mail server
+2026-11-09 23:02:34.596  WARN   [main] moqui_mail::implementation  100001 server=BOSS_DEMO_NEWS_SMTP template=BOSS_DEMO_NEWS
+2026-11-09 23:02:34.607  WARN   [main] moqui_mail::implementation  100002 server=BOSS_DEMO_NEWS_SMTP template=BOSS_DEMO_NEWS
+2026-11-09 23:02:34.624  WARN   [main] moqui_mail::implementation  100003 server=BOSS_DEMO_NEWS_SMTP template=BOSS_DEMO_NEWS
+2026-11-09 23:02:35.480  WARN   [moqui-worker-11] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.510  WARN   [main] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.511  WARN   [moqui-worker-7] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.512  WARN   [main] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.552  WARN   [moqui-worker-14] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.553  WARN   [main] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.564  WARN   [moqui-worker-22] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.568  WARN   [main] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.568  WARN   [moqui-worker-12] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.569  WARN   [main] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.578  WARN   [moqui-worker-18] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.583  WARN   [moqui-worker-21] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.583  WARN   [main] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.594  WARN   [moqui-worker-17] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.610  WARN   [moqui-worker-15] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.624  WARN   [moqui-worker-8] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.624  WARN   [moqui-worker-3] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.627  WARN   [main] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.641  WARN   [moqui-worker-1] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.642  WARN   [moqui-worker-6] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.668  WARN   [main] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.791  WARN   [moqui-worker-4] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:35.799  WARN   [moqui-worker-0] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=ORG_ZIZI_JD
+2026-11-09 23:02:36.287  WARN   [moqui-request-0] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:36.288  WARN   [main] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:36.538  WARN   [moqui-request-0] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=ORG_ZIZI_JD
+2026-11-09 23:02:36.969  WARN   [main] moqui_entity::entity::load_feed::loader  attribute is not a field entity=mantle.product.ProductDimension field=uomId
+2026-11-09 23:02:37.307  WARN   [moqui-request-0] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=ORG_ZIZI_JD
+2026-11-09 23:02:37.312  WARN   [main] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=ORG_ZIZI_JD
+2026-11-09 23:02:37.376  WARN   [main] moqui_mail::implementation  Error sending email email_message=100004 error=Connection error: failed to lookup address information: nodename nor servname provided, or not known: Connection error: failed to lookup address information: nodename nor servname provided, or not known
+2026-11-09 23:02:37.395  WARN   [main] core::script::host::logger  Email message 100004 was not sent: Connection error: failed to lookup address information: nodename nor servname provided, or not known
+2026-11-09 23:02:37.395  WARN   [main] core::script::host::logger  Confirmation of request 100000 waits in the Outbox: Connection error: failed to lookup address information: nodename nor servname provided, or not known
+2026-11-09 23:02:41.617  WARN   [moqui-worker-14] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:45.543  WARN   [main] core::script::host::logger  Not posting Asset Receipt 100002, Asset 100002 has no Acquire Cost
+2026-11-09 23:02:45.969  WARN   [main] core::telemetry::operation  telemetry operations max-names reached; further operations are recorded as other limit=500 operation=create#mantle.public.PublicSiteApp
+2026-11-09 23:02:46.042  WARN   [moqui-worker-21] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:46.124  WARN   [moqui-worker-15] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:46.164  WARN   [moqui-worker-14] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:46.224  WARN   [main] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:46.274  WARN   [moqui-worker-10] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:46.295  WARN   [moqui-worker-2] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:46.319  WARN   [moqui-worker-17] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:46.342  WARN   [moqui-worker-18] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:46.366  WARN   [moqui-worker-5] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:46.391  WARN   [moqui-worker-21] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:46.391  WARN   [moqui-worker-11] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:46.793  WARN   [main] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:47.199  WARN   [moqui-worker-10] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:47.199  WARN   [moqui-worker-14] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:47.199  WARN   [moqui-worker-20] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:47.199  WARN   [main] moqui_entity::transaction::manager  two transactions touched the same entity primary key entity=moqui.security.UserAccount pk=userId=EX_JOHN_DOE
+2026-11-09 23:02:49.032  WARN   [main] host::test_cmd::fixture  Loaded in 27.7s
+2026-11-09 23:02:49.653  ERROR  [main] core::context::message  Required parameter missing (invoiceId)
+2026-11-09 23:02:50.587  ERROR  [main] core::context::message  Field cannot be empty (field mergeRequestId)
+2026-11-09 23:02:50.587  WARN   [main] core::service::call  not run, input failed validation: Field cannot be empty (for field mergeRequestId) service=ironstone.projects.CodeServices.get#MergeRequestAccess
+2026-11-09 23:02:50.587  ERROR  [main] core::context::message  Required parameter missing (mergeRequestId)
+2026-11-09 23:02:50.632  ERROR  [main] core::context::message  Field cannot be empty (field mergeRequestId)
+2026-11-09 23:02:50.632  WARN   [main] core::service::call  not run, input failed validation: Field cannot be empty (for field mergeRequestId) service=ironstone.projects.CodeServices.get#MergeRequestAccess
+2026-11-09 23:02:50.632  ERROR  [main] core::context::message  Required parameter missing (mergeRequestId)
+2026-11-09 23:02:50.651  ERROR  [main] core::context::message  Field cannot be empty (field mergeRequestId)
+2026-11-09 23:02:50.652  WARN   [main] core::service::call  not run, input failed validation: Field cannot be empty (for field mergeRequestId) service=ironstone.projects.CodeServices.get#MergeRequestAccess
+2026-11-09 23:02:50.652  ERROR  [main] core::context::message  Required parameter missing (mergeRequestId)
+2026-11-09 23:02:50.707  ERROR  [main] core::context::message  Field cannot be empty (field mergeRequestId)
+2026-11-09 23:02:50.707  WARN   [main] core::service::call  not run, input failed validation: Field cannot be empty (for field mergeRequestId) service=ironstone.projects.CodeServices.get#MergeRequestAccess
+2026-11-09 23:02:50.707  ERROR  [main] core::context::message  Required parameter missing (mergeRequestId)
+2026-11-09 23:02:51.678  WARN   [main] core::screen::statics  component://mr-boss/screen/Projects/Home.xml is not sent as a static template: component://mr-boss/screen/Projects/Home.xml: the Vue compiler rejected the template: 24 Element is missing end tag. at 83:348; 23 Invalid end tag. at 83:1503; 23 Invalid end tag. at 84:158; 23 Invalid end tag. at 85:1; 23 Invalid end tag. at 85:7; 23 Invalid end tag. at 86:1
+2026-11-09 23:02:53.265  ERROR  [main] core::context::message  Field cannot be empty (field workEffortId)
+2026-11-09 23:02:53.265  WARN   [main] core::service::call  not run, input failed validation: Field cannot be empty (for field workEffortId) service=ironstone.projects.ProjectServices.get#ProjectAccess
+2026-11-09 23:02:53.265  ERROR  [main] core::context::message  Required parameter missing (workEffortId)
+2026-11-09 23:02:53.831  WARN   [main] core::screen::statics  component://mr-boss/screen/Projects/Projects/ProjectDetail/Overview.xml is not sent as a static template: component://mr-boss/screen/Projects/Projects/ProjectDetail/Overview.xml: the Vue compiler rejected the template: 24 Element is missing end tag. at 20:372; 24 Element is missing end tag. at 1:65; 23 Invalid end tag. at 20:1697; 23 Invalid end tag. at 21:159; 23 Invalid end tag. at 22:1; 23 Invalid end tag. at 23:1; 23 Invalid end tag. at 24:1; 23 Invalid end tag. at 27:1; 23 Invalid end tag. at 28:1
+2026-11-09 23:02:58.087  ERROR  [main] core::context::message  Required parameter missing (workEffortAllocationId)
+2026-11-09 23:03:00.151  ERROR  [main] core::context::message  Required parameter missing (timesheetId)
+2026-11-09 23:03:00.156  ERROR  [main] core::context::message  Required parameter missing (timesheetId)
+2026-11-09 23:03:02.040  WARN   [main] core::script::host::logger  Server-static report:
+                                                                 |   violations             Projects/Billing
+                                                                 |         [form-list-key] label@condition reads dueRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads unbilledRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoUnbilled@condition reads unbilledRows outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Billing/InvoicePrint
+                                                                 |         [text] text an inline text template has request data
+                                                                 |   violations             Projects/Billing/Invoices
+                                                                 |         [form-list-key] section@condition reads invoiceRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoInvoices@condition reads invoiceRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Billing/Rates
+                                                                 |         [form-list-key] section@condition reads rateRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoRates@condition reads rateRows outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Billing/Unbilled
+                                                                 |         [form-list-key] label@condition reads dueRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads unbilledRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoUnbilled@condition reads unbilledRows outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Billing/Unbilled/CreateInvoice
+                                                                 |         [form-list-key] label@condition reads dueRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads unbilledRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoUnbilled@condition reads unbilledRows outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Code
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads repositoryRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoRepositories@condition reads repositoryRows outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Code/CommitDetail
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads itemList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads statusList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoChecks@condition reads statusList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoCommitItems@condition reads itemList outside its form-list; the list is in the form package only
+                                                                 |         [text] text an inline text template has request data
+                                                                 |   violations             Projects/Code/Compare
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads commitList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@CompareCommitsBox@condition reads commitList outside its form-list; the list is in the form package only
+                                                                 |         [text] text an inline text template has request data
+                                                                 |   violations             Projects/Code/GitAccess
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads sshKeyList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads tokenList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoSshKeys@condition reads sshKeyList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoTokens@condition reads tokenList outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Code/MergeRequestDetail
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] label@condition reads checkList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads itemList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads reviewerList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoMergeRequestItems@condition reads itemList outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Code/MergeRequestDetail/ChangesTui
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] label@condition reads threadList outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Code/MergeRequestDetail/Commits
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads commitList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoCommits@condition reads commitList outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Code/MergeRequestDetail/Overview
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] label@condition reads checkList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads itemList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads reviewerList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoMergeRequestItems@condition reads itemList outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Code/MergeRequests
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads mergeRequestRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoMergeRequests@condition reads mergeRequestRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |         [disable-link] link # is not a screen or transition
+                                                                 |   violations             Projects/Code/Repositories
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads repositoryRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoRepositories@condition reads repositoryRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Code/RepositoryDetail
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [text] text an inline text template has request data
+                                                                 |   violations             Projects/Code/RepositoryDetail/Activity
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads updateList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoActivity@condition reads updateList outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Code/RepositoryDetail/Branches
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Code/RepositoryDetail/Commits
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads commitList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoCommits@condition reads commitList outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Code/RepositoryDetail/Files
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Code/RepositoryDetail/Settings
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads projectList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads ruleList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads webhookList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoProjects@condition reads projectList outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Code/RepositoryDetail/Tags
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads tagList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoTags@condition reads tagList outside its form-list; the list is in the form package only
+                                                                 |   stays a server merge   Projects/Home
+                                                                 |         the template could not be made: component://mr-boss/screen/Projects/Home.xml: the Vue compiler rejected the template: 24 Element is missing end tag. at 83:348; 23 Invalid end tag. at 83:1503; 23 Invalid end tag. at 84:158; 23 Invalid end tag. at 85:1; 23 Invalid end tag. at 85:7; 23 Invalid end tag. at 86:1
+                                                                 |         [form-list-key] section@condition reads clientApprovalList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads clientProjectList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads clientRequestList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads clientReplyList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads clientMilestoneList outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Projects
+                                                                 |         [form-list-key] section@condition reads projectRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoProjects@condition reads projectRows outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Projects/EstimatePrint
+                                                                 |         [text] text an inline text template has request data
+                                                                 |   violations             Projects/Projects/List
+                                                                 |         [form-list-key] section@condition reads projectRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoProjects@condition reads projectRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Projects/MilestoneDetail
+                                                                 |         [form-list-key] label@condition reads itemRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] label@condition reads requestRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] label@condition reads shareRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] label@condition reads deliverableRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text an inline text template has request data
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Projects/NewProject
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |   violations             Projects/Projects/NewProject/Modules
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |   violations             Projects/Projects/NewProject/Money
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] label@condition reads orderLineRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads rateList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoRates@condition reads rateList outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Projects/NewProject/Review
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |   violations             Projects/Projects/NewProject/Start
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |   violations             Projects/Projects/NewProject/Team
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads memberList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads allocationList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoAllocations@condition reads allocationList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoMembers@condition reads memberList outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Projects/ProjectDetail
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads milestoneList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads topItemList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads memberList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads repositoryList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads activityList outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Projects/ProjectDetail/ClientHours
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] label@condition reads weekRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] label@condition reads itemRows outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Projects/ProjectDetail/Code
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads repositoryList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads commitList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads mergeRequestList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads tagList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@CodeBoxes@condition reads repositoryList outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Projects/ProjectDetail/Files
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [disable-link] link # is not a screen or transition
+                                                                 |   violations             Projects/Projects/ProjectDetail/Money
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] label@condition reads lineRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] label@condition reads shareRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] label@condition reads invoiceRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] label@condition reads expenseRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] label@condition reads rateRows outside its form-list; the list is in the form package only
+                                                                 |   stays a server merge   Projects/Projects/ProjectDetail/Overview
+                                                                 |         the template could not be made: component://mr-boss/screen/Projects/Projects/ProjectDetail/Overview.xml: the Vue compiler rejected the template: 24 Element is missing end tag. at 20:372; 24 Element is missing end tag. at 1:65; 23 Invalid end tag. at 20:1697; 23 Invalid end tag. at 21:159; 23 Invalid end tag. at 22:1; 23 Invalid end tag. at 23:1; 23 Invalid end tag. at 24:1; 23 Invalid end tag. at 27:1; 23 Invalid end tag. at 28:1
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads milestoneList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads topItemList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads memberList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads repositoryList outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Projects/ProjectDetail/Plan
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [stale-cache] screen@server-static server-static names vue, so its output is cached for a day and shared; a screen with data is stale or wrong for the next user
+                                                                 |         [stale-cache] screen@server-static server-static names qvue, so its output is cached for a day and shared; a screen with data is stale or wrong for the next user
+                                                                 |         [disable-link] link # is not a screen or transition
+                                                                 |   violations             Projects/Projects/ProjectDetail/Plan/CalendarTui
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] label@condition reads agendaRows outside its form-list; the list is in the form package only
+                                                                 |         [disable-link] link # is not a screen or transition
+                                                                 |   violations             Projects/Projects/ProjectDetail/Settings
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [disable-link] link # is not a screen or transition
+                                                                 |   violations             Projects/Projects/ProjectDetail/Team
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads memberList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads teamList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads clientList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads allocationList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoAllocations@condition reads allocationList outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Projects/ReleaseDetail
+                                                                 |         [form-list-key] label@condition reads itemRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] label@condition reads mergeRequestRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] label@condition reads tagRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text an inline text template has request data
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |         [disable-link] link # is not a screen or transition
+                                                                 |   violations             Projects/Projects/Roadmap
+                                                                 |         [form-list-key] section@condition reads roadmapRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoRoadmapItems@condition reads roadmapRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Projects/StatusReport
+                                                                 |         [text] text an inline text template has request data
+                                                                 | M clean                  Projects/QuickCreate
+                                                                 | M clean                  Projects/QuickProject
+                                                                 | M clean                  Projects/Reports
+                                                                 | M clean                  Projects/Reports/Index
+                                                                 |   violations             Projects/Reports/Portfolio
+                                                                 |         [text] text an inline text template has request data
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Reports/Profitability
+                                                                 |         [text] text an inline text template has request data
+                                                                 |   violations             Projects/Reports/Progress
+                                                                 |         [form-list-key] label reads progressRowsCount outside its form-list; the key is in the form package only
+                                                                 |         [text] text an inline text template has request data
+                                                                 |   violations             Projects/Reports/Sprints
+                                                                 |         [form-list-key] label@condition reads velocityRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] label@condition reads dayRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text an inline text template has request data
+                                                                 |   violations             Projects/Reports/Time
+                                                                 |         [text] text an inline text template has request data
+                                                                 |   violations             Projects/Reports/Utilization
+                                                                 |         [text] text an inline text template has request data
+                                                                 |   violations             Projects/Reports/WorkItems
+                                                                 |         [text] text an inline text template has request data
+                                                                 |   violations             Projects/Requests
+                                                                 |         [form-list-key] section@condition reads requestRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoRequests@condition reads requestRows outside its form-list; the list is in the form package only
+                                                                 |         [disable-link] link # is not a screen or transition
+                                                                 |   violations             Projects/Requests/List
+                                                                 |         [form-list-key] section@condition reads requestRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoRequests@condition reads requestRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text an inline text template has request data
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |         [disable-link] link # is not a screen or transition
+                                                                 |   violations             Projects/Resources
+                                                                 |         [stale-cache] screen@server-static server-static names vue, so its output is cached for a day and shared; a screen with data is stale or wrong for the next user
+                                                                 |         [stale-cache] screen@server-static server-static names qvue, so its output is cached for a day and shared; a screen with data is stale or wrong for the next user
+                                                                 |   violations             Projects/Resources/Allocations
+                                                                 |         [form-list-key] section@condition reads allocationRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoAllocations@condition reads allocationRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Resources/Allocations/EditAllocation
+                                                                 |         [form-list-key] section@condition reads allocationRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoAllocations@condition reads allocationRows outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Resources/Allocations/Staff
+                                                                 |         [form-list-key] section@condition reads allocationRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoAllocations@condition reads allocationRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads candidateList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoCandidates@condition reads candidateList outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Resources/PersonDetail
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads skillList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoSkills@condition reads skillList outside its form-list; the list is in the form package only
+                                                                 |         [text] text an inline text template has request data
+                                                                 |   violations             Projects/Resources/PersonDetail/Allocations
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads allocationRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoAllocations@condition reads allocationRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Resources/PersonDetail/Capacity
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Resources/PersonDetail/Overview
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads skillList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoSkills@condition reads skillList outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Resources/PersonDetail/Time
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads timeRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads sheetRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoSheets@condition reads sheetRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoTime@condition reads timeRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Resources/PersonDetail/WorkItems
+                                                                 |         [side-effect] always-actions/script a script that calls ec.service. is repeated by the form request
+                                                                 |         [form-list-key] section@condition reads workItemList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoWorkItems@condition reads workItemList outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Resources/TeamPlannerTui
+                                                                 |         [form-list-key] section@condition reads placeholderRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] label@condition reads personRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@TeamPlannerTuiStaff@condition reads placeholderRows outside its form-list; the list is in the form package only
+                                                                 | M clean                  Projects/Settings
+                                                                 | M clean                  Projects/Settings/Billing
+                                                                 |   violations             Projects/Settings/Code
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 | M clean                  Projects/Settings/Index
+                                                                 |   violations             Projects/Settings/Intake
+                                                                 |         [form-list-key] section@condition reads addressList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads categoryList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoAddresses@condition reads addressList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoCategories@condition reads categoryList outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Settings/Labels
+                                                                 |         [form-list-key] container-dialog@condition reads labelList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads labelList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoLabels@condition reads labelList outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Settings/Templates
+                                                                 |         [form-list-key] section@condition reads templateList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoTemplates@condition reads templateList outside its form-list; the list is in the form package only
+                                                                 |         [disable-link] link # is not a screen or transition
+                                                                 | M clean                  Projects/Settings/Time
+                                                                 |   violations             Projects/Settings/WorkItemTypes
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Settings/Workflows
+                                                                 |         [form-list-key] section@condition reads transitionList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoMoves@condition reads transitionList outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |         [context] field@from context.get in `context.get('statusFlowId')`
+                                                                 |   violations             Projects/Time
+                                                                 |         [stale-cache] screen@server-static server-static names vue, so its output is cached for a day and shared; a screen with data is stale or wrong for the next user
+                                                                 |         [stale-cache] screen@server-static server-static names qvue, so its output is cached for a day and shared; a screen with data is stale or wrong for the next user
+                                                                 | M clean                  Projects/Time/Import
+                                                                 | M clean                  Projects/Time/Import/Preview
+                                                                 |   violations             Projects/Time/Import/Result
+                                                                 |         [form-list-key] link@condition reads failureRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads failureRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads warningRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@Failures@condition reads failureRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@Warnings@condition reads warningRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text an inline text template has request data
+                                                                 | M clean                  Projects/Time/Import/Source
+                                                                 |   violations             Projects/Time/MyTimeTui
+                                                                 |         [form-list-iterate] form-list@MyTimeTuiEntries a form-list in section-iterate MyTimeTuiDay (list day.entries) is one form request, outside the iteration
+                                                                 |         [form-list-key] label@condition reads day.entries outside its form-list; the list is in the form package only
+                                                                 |   violations             Projects/Time/TeamTimesheet
+                                                                 |         [text] text an inline text template has request data
+                                                                 |   violations             Projects/Time/TimeEntries
+                                                                 |         [form-list-key] section@condition reads entryRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoEntries@condition reads entryRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text an inline text template has request data
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |         [disable-link] link # is not a screen or transition
+                                                                 |   violations             Projects/Time/TimeEntries/EditEntry
+                                                                 |         [form-list-key] section@condition reads entryRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoEntries@condition reads entryRows outside its form-list; the list is in the form package only
+                                                                 |         [disable-link] link # is not a screen or transition
+                                                                 |   violations             Projects/Time/TimesheetDetail
+                                                                 |         [form-list-key] label@condition reads entryRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] label@condition reads projectRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] label@condition reads flagRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] label@condition reads historyRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text an inline text template has request data
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/Time/TimesheetPrint
+                                                                 |         [text] text an inline text template has request data
+                                                                 |   violations             Projects/Time/Timesheets
+                                                                 |         [form-list-key] section@condition reads timesheetRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoTimesheets@condition reads timesheetRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/WorkItems
+                                                                 |         [form-list-key] section@condition reads workItemRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoWorkItems@condition reads workItemRows outside its form-list; the list is in the form package only
+                                                                 |         [disable-link] link # is not a screen or transition
+                                                                 |   violations             Projects/WorkItems/BacklogTui
+                                                                 |         [form-list-iterate] form-list@BacklogTuiSprintItems a form-list in section-iterate BacklogTuiSprint (list sprint.rows) is one form request, outside the iteration
+                                                                 |         [form-list-key] label@condition reads backlogRows outside its form-list; the list is in the form package only
+                                                                 | M clean                  Projects/WorkItems/Import
+                                                                 | M clean                  Projects/WorkItems/Import/Mapping
+                                                                 | M clean                  Projects/WorkItems/Import/Options
+                                                                 | M clean                  Projects/WorkItems/Import/Preview
+                                                                 |   violations             Projects/WorkItems/Import/Result
+                                                                 |         [form-list-key] link@condition reads failureRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads failureRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@condition reads warningRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@Failures@condition reads failureRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@Warnings@condition reads warningRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text an inline text template has request data
+                                                                 | M clean                  Projects/WorkItems/Import/Source
+                                                                 |   violations             Projects/WorkItems/List
+                                                                 |         [form-list-key] section@condition reads workItemRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@NoWorkItems@condition reads workItemRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text an inline text template has request data
+                                                                 |         [sri] @condition sri.getRenderMode in `['csv','xlsx'].includes(sri.getRenderMode())`
+                                                                 |         [sri] conditional-field@condition sri.getRenderMode in `['csv','xlsx'].includes(sri.getRenderMode())`
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/WorkItems/SprintDetail
+                                                                 |         [form-list-key] label@condition reads itemRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] label@condition reads scopeRows outside its form-list; the list is in the form package only
+                                                                 |         [text] text an inline text template has request data
+                                                                 |         [text] text a text with request data or a file is not written
+                                                                 |   violations             Projects/WorkItems/SprintReport
+                                                                 |         [text] text an inline text template has request data
+                                                                 |   violations             Projects/WorkItems/TimelineTui
+                                                                 |         [form-list-key] section@condition reads planRows outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] label@condition reads rowList outside its form-list; the list is in the form package only
+                                                                 |         [form-list-key] section@TimelineTuiPlan@condition reads planRows outside its form-list; the list is in the form package only
+ProjectsServerStatic > the full check of every Projects XML screen; each one marked server-static is clean  PASSED (12.66s)
+2026-11-09 23:03:02.958  WARN   [main] core::screen::screen_test  Exception in render of Projects/ProjectDetail/ClientHours: Error: Error: The screen ClientHours is not available
+                                                                |     at renderSubscreen (native)
+                                                                |     at <anonymous> (eval_script:1104:36)
+                                                                |     at renderSection (native)
+                                                                |     at <anonymous> (eval_script:163:18)
+                                                                | 
+                                                                |     at renderSection (native)
+                                                                |     at <anonymous> (eval_script:163:18)
+                                                                | 
+ProjectsTui > every Projects screen renders in tui as a model document with no error node  PASSED (2.38s)
+ProjectsTui > the twins show their data and the terminal's actions: My time, Backlog, Timeline, Team planner, Changes and the Docs tab  PASSED (0.35s)
+ProjectsTui > My time in the terminal: joe logs time, starts and stops the timer, deletes an entry and submits; john.doe returns the week  PASSED (0.61s)
+ProjectsTui > the Backlog in the terminal: john.doe turns sprints on, makes a sprint, moves two items into it, starts it and completes it to the backlog  PASSED (0.14s)
+ProjectsTui > the Timeline in the terminal: john.doe moves an item's dates, adds a dependency and removes it  PASSED (0.06s)
+ProjectsTui > the Team planner in the terminal: john.doe moves joe's requested allocation a week later and approves it  PASSED (0.03s)
+2026-11-09 23:03:05.738  ERROR  [main] core::context::message  Line 99999 is not in the diff of src/keys.js
+2026-11-09 23:03:05.738  WARN   [main] moqui_entity::transaction::manager  Errors running screen actions callsite=crates/moqui-core/src/screen/render.rs:2542 error=
+2026-11-09 23:03:05.738  WARN   [main] core::screen::screen_test  Error messages from Code/MergeRequestDetail/ChangesTui/comment: Line 99999 is not in the diff of src/keys.js
+ProjectsTui > Changes in the terminal: a file's diff, a line comment refused off the diff, then made and resolved (with git built in)  PASSED (0.04s)
+
+8 features: 8 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 45.09s
+
+accept
+  passed  moqui test --acceptance

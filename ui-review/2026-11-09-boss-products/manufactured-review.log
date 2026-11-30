@@ -1,0 +1,5 @@
+2026-11-10 03:01:45.637  INFO   [main] host::test_client  {"calculationId":"pcalc-rL1WXPrVz_5DlDXnp1Y8uRkL","total":"146.25","material":"101.2500","byproduct":[{"productId":"PRD_UI_MFG_FIN","path":"root","quantity":"10","quantityUomId":"OTH_ea","allocationFactor":"0.75","amount":"146.2500","priceUomId":"USD","allocationBasis":"Fixed shares"},{"productId":"PRD_UI_MFG_BY","path":"bmi-KjjtnVIhAhrmp0RT3jGbK0Ll","quantity":"1","quantityUomId":"OTH_ea","allocationFactor":"0.25","amount":"48.7500","priceUomId":"USD","allocationBasis":"Fixed shares"}],"missingInputs":[{"recordId":"PRD_UI_MFG_MISSING","path":"","message":"No approved component standard estimate"}],"staleDraftsAdded":0,"approvedManufacturedStandard":"100104","bookEvents":0,"approvedByUserId":"100001"}
+ReviewProbe > narrow Retail estimators and approvers review manufactured costs and stale inputs  PASSED (2.82s)
+
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 3.03s
+Output: /tmp/products-review-native/out/manufactured-review
