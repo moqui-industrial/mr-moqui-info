@@ -1,0 +1,5 @@
+time: 2026-12-03T08:45:20-06:00
+command: python3 cdp.py Promise.all([moquiDesktop.outbox.list(), Promise.resolve([...document.querySelectorAll('.m-chat-msg')].map(m => m.innerText.split('\n').filter(Boolean).join(' / ')).slice(-2))]).then(([l, shown]) => JSON.stringify({queuedRead: l.filter(o => o.kind === 'chat-read').map(o => o.payload), shownLast: shown, serverSeqOfLast: 7}))
+--- output
+{"queuedRead":[{"chatRoomId":"100001","lastReadEventSeq":6}],"shownLast":["MP / MD6 Peer / Unread in MD6 Second","Unread two in MD6 Second / 2:43 PM"],"serverSeqOfLast":7}
+--- exit code: 0

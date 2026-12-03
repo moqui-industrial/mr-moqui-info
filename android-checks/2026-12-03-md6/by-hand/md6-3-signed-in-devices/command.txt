@@ -1,0 +1,25 @@
+time: 2026-12-03T08:40:18-06:00
+command: python3 rest.py 18301 md6.droid [password redacted] GET /qapps/clientDevices
+--- output
+200
+{
+ "deviceList": [
+  {
+   "loginKey": "[redacted]",
+   "deviceName": "MR Moqui on sdk_gphone64_x86_64",
+   "fromDate": "1796308768835",
+   "lastUsedDate": "1796308768840",
+   "thruDate": "1804084768835",
+   "current": false
+  },
+  {
+   "loginKey": "[redacted]",
+   "deviceName": "MR Moqui on sdk_gphone64_x86_64",
+   "fromDate": "1796307194976",
+   "lastUsedDate": "1796307577711",
+   "thruDate": "1804083194976",
+   "current": false
+  }
+ ]
+}
+--- exit code: 0

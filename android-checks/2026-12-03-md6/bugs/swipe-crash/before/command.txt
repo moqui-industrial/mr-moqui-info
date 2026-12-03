@@ -1,0 +1,20 @@
+time: 2026-12-03T08:26:06-06:00
+command: swipe-check.sh 8
+--- output
+swipe 1: process=org.moqui.mobile reason=5 (APP CRASH(NATIVE)) subreason=0 (UNKNOWN) status=6
+swipe 2: process=org.moqui.mobile reason=10 (USER REQUESTED) subreason=22 (REMOVE TASK) status=0
+swipe 3: process=org.moqui.mobile reason=10 (USER REQUESTED) subreason=22 (REMOVE TASK) status=0
+swipe 4: process=org.moqui.mobile reason=10 (USER REQUESTED) subreason=22 (REMOVE TASK) status=0
+swipe 5: process=org.moqui.mobile reason=5 (APP CRASH(NATIVE)) subreason=0 (UNKNOWN) status=6
+swipe 6: process=org.moqui.mobile reason=10 (USER REQUESTED) subreason=22 (REMOVE TASK) status=0
+swipe 7: process=org.moqui.mobile reason=10 (USER REQUESTED) subreason=22 (REMOVE TASK) status=0
+swipe 8: process=org.moqui.mobile reason=2 (SIGNALED) subreason=0 (UNKNOWN) status=11
+--- crash buffer
+12-03 08:26:13.819  9154  9187 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 9187 (hwuiTask1), pid 9154 (rg.moqui.mobile)
+12-03 08:26:14.078  9311  9311 F DEBUG   : pid: 9154, tid: 9187, name: hwuiTask1  >>> org.moqui.mobile <<<
+12-03 08:26:14.078  9311  9311 F DEBUG   : Abort message: 'FORTIFY: pthread_mutex_lock called on a destroyed mutex (0x7f4b6c202c38)'
+12-03 08:26:59.478  9821  9853 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 9853 (hwuiTask1), pid 9821 (rg.moqui.mobile)
+12-03 08:26:59.736  9975  9975 F DEBUG   : pid: 9821, tid: 9853, name: hwuiTask1  >>> org.moqui.mobile <<<
+12-03 08:26:59.736  9975  9975 F DEBUG   : Abort message: 'FORTIFY: pthread_mutex_lock called on a destroyed mutex (0x7f4b6c202c38)'
+12-03 08:27:33.592 10330 10345 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0x40 in tid 10345 (RenderThread), pid 10330 (rg.moqui.mobile)
+--- exit code: 0

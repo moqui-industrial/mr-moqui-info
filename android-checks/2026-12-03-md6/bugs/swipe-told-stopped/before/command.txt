@@ -1,0 +1,8 @@
+time: 2026-12-03T08:35:28-06:00
+command: stopped-check.sh
+--- output
+after the swipe: process=org.moqui.mobile reason=10 (USER REQUESTED) subreason=22 (REMOVE TASK) status=0
+opened after the swipe, 'The app was stopped' shown: 2
+after force-stop: process=org.moqui.mobile reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+opened after the force stop, 'The app was stopped' shown: 2
+--- exit code: 0

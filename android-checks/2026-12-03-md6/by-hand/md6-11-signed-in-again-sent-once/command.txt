@@ -1,0 +1,5 @@
+time: 2026-12-03T09:25:16-06:00
+command: python3 cdp.py --browser 9342 moqui.request('/apps/BasicComms/Chat/timeline', {params: {chatRoomId: '100000', limit: 8}}).then(r => JSON.stringify((r.json.eventList||[]).filter(e => e.type === 'message').map(e => e.bodyText)))
+--- output
+["MD5-1 edited 090630","MD5-1 lost answer 090630","MD5-1 edited 090926","MD5-1 lost answer 090926","MD5-5 to another room 091111","MD6-5 queued before the kill 091558","MD6-5 sent in the background 091558","MD6-11 queued before the revocation 092432"]
+--- exit code: 0

@@ -1,0 +1,40 @@
+time: 2026-12-03T09:43:29-06:00
+command: python3 netswitch.py
+--- output
+== wifi off
+  [ 1.1s] net 160 phase connected ice connected audio +5463 video +98335
+  [ 2.2s] net 160 phase connected ice connected audio +5607 video +109604
+  [ 3.3s] net 160 phase connected ice connected audio +5576 video +97014
+  [ 3.3s] svc wifi disable
+  [ 4.4s] net 159 phase connected ice connected audio +3037 video +59752
+  [ 5.5s] net 159 phase connected ice connected audio +5280 video +49475
+  [ 6.6s] net 159 phase connected ice connected audio +5432 video +49661
+  [ 7.8s] net 159 phase connected ice connected audio +5366 video +48226
+  [ 8.9s] net 159 phase connected ice connected audio +5607 video +48207
+  [10.0s] net 159 phase connected ice connected audio +5471 video +45947
+  [11.1s] net 159 phase connected ice connected audio +5422 video +46581
+  [12.2s] net 159 phase connected ice connected audio +5343 video +132383
+  [13.4s] net 159 phase connected ice connected audio +5527 video +99377
+  [14.5s] net 159 phase connected ice connected audio +5507 video +108419
+  [15.6s] net 159 phase connected ice connected audio +5565 video +104830
+  [16.7s] net 159 phase connected ice connected audio +5713 video +114851
+  longest run of seconds with no audio: 0
+== wifi on
+  [ 1.1s] net 159 phase connected ice connected audio +5378 video +100263
+  [ 2.2s] net 159 phase connected ice connected audio +5798 video +111539
+  [ 3.3s] net 159 phase connected ice connected audio +5602 video +109377
+  [ 3.4s] svc wifi enable
+  [ 4.5s] net 159 phase connected ice connected audio +5662 video +111772
+  [ 5.6s] net 159 phase connected ice connected audio +5554 video +108637
+  [ 6.7s] net 159 phase connected ice connected audio +5465 video +101977
+  [ 7.8s] net 161 phase connected ice connected audio +5303 video +107773
+  [ 8.9s] net 161 phase connected ice connected audio +5418 video +101171
+  [10.0s] net 161 phase connected ice connected audio +5526 video +107772
+  [11.1s] net 161 phase connected ice connected audio +5321 video +98316
+  [12.2s] net 161 phase connected ice connected audio +5653 video +104998
+  [13.3s] net 161 phase connected ice connected audio +5516 video +97538
+  [14.5s] net 161 phase connected ice connected audio +5642 video +102050
+  [15.6s] net 161 phase connected ice connected audio +5768 video +105018
+  [16.7s] net 161 phase connected ice connected audio +5601 video +98883
+  longest run of seconds with no audio: 0
+--- exit code: 0

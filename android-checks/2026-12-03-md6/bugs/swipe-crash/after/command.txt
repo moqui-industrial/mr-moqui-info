@@ -1,0 +1,13 @@
+time: 2026-12-03T08:33:42-06:00
+command: swipe-check.sh 8
+--- output
+swipe 1: process=org.moqui.mobile reason=2 (SIGNALED) subreason=0 (UNKNOWN) status=9
+swipe 2: process=org.moqui.mobile reason=2 (SIGNALED) subreason=0 (UNKNOWN) status=9
+swipe 3: process=org.moqui.mobile reason=2 (SIGNALED) subreason=0 (UNKNOWN) status=9
+swipe 4: process=org.moqui.mobile reason=2 (SIGNALED) subreason=0 (UNKNOWN) status=9
+swipe 5: process=org.moqui.mobile reason=2 (SIGNALED) subreason=0 (UNKNOWN) status=9
+swipe 6: process=org.moqui.mobile reason=2 (SIGNALED) subreason=0 (UNKNOWN) status=9
+swipe 7: process=org.moqui.mobile reason=2 (SIGNALED) subreason=0 (UNKNOWN) status=9
+swipe 8: process=org.moqui.mobile reason=2 (SIGNALED) subreason=0 (UNKNOWN) status=9
+--- crash buffer
+--- exit code: 0

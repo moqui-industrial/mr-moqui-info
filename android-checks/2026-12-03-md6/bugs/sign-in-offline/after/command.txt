@@ -1,0 +1,5 @@
+time: 2026-12-03T08:39:06-06:00
+command: python3 cdp.py document.querySelector('.m-shell-sign-in [role=alert]').innerText
+--- output
+The server could not be reached: check this device's connection and the server's address (http://localhost:18311/rest/login)
+--- exit code: 0

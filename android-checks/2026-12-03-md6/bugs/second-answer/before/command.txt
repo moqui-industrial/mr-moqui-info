@@ -1,0 +1,15 @@
+time: 2026-12-03T09:40:25-06:00
+command: python3 twoanswers.py
+--- output
+call 1: 100010
+  ring after 2.9 s: tapped Answer 765 2190
+  phone after 1.2 s: connected 100010; browser: connected
+  after the hang-up, focus: ['NotificationShade']
+  logcat: ['12-03 09:40:29.518 24822 24822 I moqui-calls: Ringing for 100010', '12-03 09:40:34.476 24822 24822 I moqui-calls: Answered 100010; the app joins it', '12-03 09:40:34.718 24822 24822 I moqui-calls: The app is in the call 100010', '12-03 09:40:35.866 24822 24822 I moqui-calls: The app left the call 100010']
+call 2: 100011
+  ring after 2.7 s: tapped Answer 765 2190
+  phone after 40.5 s: idle null; browser: connected
+  after the hang-up, focus: ['NotificationShade']
+  logcat: ['12-03 09:40:35.866 24822 24822 I moqui-calls: The app left the call 100010', '12-03 09:40:42.104 24822 24822 I moqui-calls: Ringing for 100011', '12-03 09:40:46.838 24822 24822 I moqui-calls: Answered 100011; the app joins it', '12-03 09:41:16.835 24822 24822 W moqui-calls: The page did not join 100011: the call here ends']
+Lock credential cleared
+--- exit code: 0

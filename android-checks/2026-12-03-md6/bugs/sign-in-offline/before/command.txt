@@ -1,0 +1,16 @@
+time: 2026-12-03T08:06:00-06:00
+command: python3 cdp.py document.querySelector('.m-shell-sign-in').innerText
+--- output
+Sign in to a server
+http://localhost:18301/rest/login: error sending request for url (http://localhost:18301/rest/login)
+Server
+Username
+Password
+This is my device
+Messages and mail are kept here for offline use, also after you sign out.
+Shared device
+What you open is kept only while you are signed in, and deleted when you sign out.
+Single sign-on
+Sign in
+Privacy
+--- exit code: 0

@@ -1,0 +1,2 @@
+time: 2026-12-03T09:13-09:20
+MD5-5 on the phone: offline, a message queued to MD6 Second, then md6.peer took md6.droid out of it. Online the outbox kept the send in state "retry" with error "Chat room 100001 not found" (the server answers that refusal 500, which classify() retries), the room page showed it waiting, not "Not sent" with Retry and Discard. When md6.peer added md6.droid back (to reset the fixture), the next retry posted the message there (second-timeline-after.txt). server-refusal-status.txt: the same refusal by REST is HTTP 500.

@@ -1,0 +1,16 @@
+time: 2026-12-03T09:44:28-06:00
+command: startmem.sh 180
+--- output
+cold 1: TotalTime: 809
+cold 2: TotalTime: 721
+cold 3: TotalTime: 628
+warm 1: LaunchState: HOT TotalTime: 27 
+warm 2: LaunchState: HOT TotalTime: 28 
+warm 3: LaunchState: HOT TotalTime: 35 
+idle for 180 s in front
+app process:  TOTAL PSS: 178647 TOTAL RSS: 298488 TOTAL SWAP PSS: 354
+    305,920K: org.moqui.mobile (pid 26639 / activities)
+    209,360K: com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 (pid 26705)
+        305,920K: org.moqui.mobile (pid 26639 / activities)
+        209,360K: com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 (pid 26705)
+--- exit code: 0

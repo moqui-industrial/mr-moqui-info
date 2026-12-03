@@ -1,0 +1,6 @@
+time: 2026-12-03T09:28:23-06:00
+command: sh -c adb shell dumpsys window | grep -E 'isKeyguardShowing|mCurrentFocus'
+--- output
+  mCurrentFocus=Window{eb903f7 u0 org.moqui.mobile/org.moqui.mobile.MainActivity}
+    isKeyguardShowing=true
+--- exit code: 0
