@@ -1,0 +1,12 @@
+time: 2026-12-03T06:39:52-06:00
+command: up-check.sh (reads the UnifiedPush connector database and the app log)
+--- output
+distributors [('io.heckel.ntfy', 'None', '0', '1796301484994')]
+registrations []
+--- push log
+12-03 06:39:52.088  5609  5635 D UnifiedPush: DBStore version 1
+12-03 06:39:52.091  5609  5635 D UnifiedPush: Found distributor with package name io.heckel.ntfy
+12-03 06:39:52.092  5609  5635 D UnifiedPush: Found distributor with package name io.heckel.ntfy
+12-03 06:39:52.095  5609  5635 D UnifiedPush: Found distributor with package name io.heckel.ntfy
+12-03 06:39:52.096  5609  5635 I moqui-push: This build has no Firebase project (no google-services.json): FCM is off
+--- exit code: 0
