@@ -1,0 +1,7 @@
+Excerpt of logcat (the lines that show the renderer gone and the app staying; the rest left out).
+12-03 13:01:10.176 10706 10706 I moqui-calls: The app is in the call 100010
+12-03 13:01:11.706   666  1667 I ActivityManager: Process com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 (pid 10801) has died: fg +1 BTOP
+12-03 13:01:11.710 10706 10706 E chromium: [ERROR:android_webview/browser/aw_browser_terminator.cc:176] Renderer process (10801) crash detected (code 5).
+12-03 13:01:11.712 10706 10706 E Tauri   : The WebView's renderer is gone (crashed: true): the activity is made again
+12-03 13:01:11.833 10706 10706 I moqui-calls: The page with the call 100010 went: the call here ends
+12-03 13:01:11.957 10706 10706 I moqui-mobile: moqui_mobile: moqui-mobile: the shell loaded

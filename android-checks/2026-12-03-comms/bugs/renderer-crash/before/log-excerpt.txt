@@ -1,0 +1,7 @@
+Excerpt of logcat (the lines that show the crash; the rest left out).
+12-03 12:55:06.048  9257  9257 I moqui-calls: The app is in the call 100004
+12-03 12:55:07.578   666  1655 I ActivityManager: Process com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 (pid 9339) has died: fg +1 BTOP
+12-03 12:55:07.579   666  1655 W ActivityManager: Scheduling restart of crashed service org.moqui.mobile/org.chromium.content.app.SandboxedProcessService0:0 in 1000ms for connection
+12-03 12:55:07.587  9257  9257 F libc    : Fatal signal 5 (SIGTRAP), code 128 (SI_KERNEL), fault addr 0x0 in tid 9257 (rg.moqui.mobile), pid 9257 (rg.moqui.mobile)
+12-03 12:55:07.894   666  1655 I ActivityManager: Process org.moqui.mobile (pid 9257) has died: fg  TOP 
+12-03 12:55:08.903   666   697 I ActivityManager: Start proc 10115:org.moqui.mobile/u0a221 for service {org.moqui.mobile/org.moqui.mobile.CallConnectionService}

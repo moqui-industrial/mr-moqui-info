@@ -1,0 +1,19 @@
+
+org.moqui.mobile.ChatNotificationsTest:
+Error in aRoomsOlderPushLeavesTheNewerMessage(org.moqui.mobile.ChatNotificationsTest):
+org.junit.ComparisonFailure: the older push changed nothing expected:<T[hirty]> but was:<T[wenty-eight]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at org.moqui.mobile.ChatNotificationsTest.aRoomsOlderPushLeavesTheNewerMessage(ChatNotificationsTest.kt:118)
+
+
+Time: 0.612
+There was 1 failure:
+1) aRoomsOlderPushLeavesTheNewerMessage(org.moqui.mobile.ChatNotificationsTest)
+org.junit.ComparisonFailure: the older push changed nothing expected:<T[hirty]> but was:<T[wenty-eight]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at org.moqui.mobile.ChatNotificationsTest.aRoomsOlderPushLeavesTheNewerMessage(ChatNotificationsTest.kt:118)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+

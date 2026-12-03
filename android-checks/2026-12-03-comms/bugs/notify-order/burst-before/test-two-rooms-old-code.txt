@@ -1,0 +1,21 @@
+
+org.moqui.mobile.ChatNotificationsTest:
+Error in aBurstOverTwoRoomsEndsOnEachRoomsNewest(org.moqui.mobile.ChatNotificationsTest):
+org.junit.ComparisonFailure: expected:<Message [60]> but was:<Message [46]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at org.moqui.mobile.ChatNotificationsTest.aBurstOverTwoRoomsEndsOnEachRoomsNewest(ChatNotificationsTest.kt:159)
+
+
+Time: 7.475
+There was 1 failure:
+1) aBurstOverTwoRoomsEndsOnEachRoomsNewest(org.moqui.mobile.ChatNotificationsTest)
+org.junit.ComparisonFailure: expected:<Message [60]> but was:<Message [46]>
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at org.moqui.mobile.ChatNotificationsTest.aBurstOverTwoRoomsEndsOnEachRoomsNewest(ChatNotificationsTest.kt:159)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+

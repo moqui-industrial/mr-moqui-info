@@ -1,0 +1,9 @@
+Excerpt of dumpsys notification: the encrypted room's notification (its header and text lines only).
+    NotificationRecord(0x02b64d48: pkg=org.moqui.mobile user=UserHandle{0} id=1 tag=chat-localhost-2879f27b5f88/100003 importance=3 key=0|org.moqui.mobile|1|chat-localhost-2879f27b5f88/100003|10221: Notification(channel=chat-messages shortcut=chat-localhost-2879f27b5f88-100003 contentView=null vibrate=null sound=null defaults=0 flags=AUTO_CANCEL color=0x00000000 category=msg groupKey=chat-localhost-2879f27b5f88 actions=3 vis=PRIVATE))
+                [0] "Reply" -> PendingIntent{2af1906: PendingIntentRecord{9cddfb org.moqui.mobile startActivity (allowlist: a09fad5:+30s0ms/0/NOTIFICATION_SERVICE/NotificationManagerService)}}
+                [1] "Mark read" -> PendingIntent{ed1abc7: PendingIntentRecord{e83a38a org.moqui.mobile broadcastIntent (allowlist: a09fad5:+30s0ms/0/NOTIFICATION_SERVICE/NotificationManagerService)}}
+                [2] "Mute 1 hour" -> PendingIntent{486f5f4: PendingIntentRecord{840d9f5 org.moqui.mobile broadcastIntent (allowlist: a09fad5:+30s0ms/0/NOTIFICATION_SERVICE/NotificationManagerService)}}
+                android.title=String (A3 Sealed: Pat Peer)
+                android.conversationTitle=String (A3 Sealed)
+                android.text=String (New message: open the app to read it)
+                  [0] Bundle[{extras=Bundle[{}], sender_person=android.app.Person@5c242d13, sender=Pat Peer, text=New message: open the app to read it, time=1796322609237}]

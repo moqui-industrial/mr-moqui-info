@@ -1,0 +1,9 @@
+Excerpt of dumpsys notification: the face check's notification (its header, text, person and shortcut lines only).
+    NotificationRecord(0x00383aa8: pkg=org.moqui.mobile user=UserHandle{0} id=1 tag=chat-localhost-2879f27b5f88/100002 importance=3 key=0|org.moqui.mobile|1|chat-localhost-2879f27b5f88/100002|10221: Notification(channel=chat-messages shortcut=chat-localhost-2879f27b5f88-100002 contentView=null vibrate=null sound=null defaults=0 flags=AUTO_CANCEL color=0x00000000 category=msg groupKey=chat-localhost-2879f27b5f88 actions=3 vis=PRIVATE))
+                android.title=String (A3 Third: Debug Sender)
+                android.conversationTitle=String (A3 Third)
+                android.text=String (Face check 25026)
+                  [0] Bundle[{extras=Bundle[{}], sender_person=android.app.Person@ff3126c3, sender=Debug Sender, text=Face check 25026, time=1796325026451}]
+                android.largeIcon=null
+                android.messagingUser=Person (android.app.Person@9dd28da)
+      shortcut=chat-localhost-2879f27b5f88-100002 found valid? true
