@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-04",
+  "timezone": "America/Chicago",
+  "browser": "Codex built-in browser",
+  "baseline": "bc4a5dd57b97420587f04c8fa63443b4744d1c62",
+  "framework": "0c3481efd39e5d0d75dc9da13a1ec07cc219034b",
+  "queue_commit": "fca0faf00093289cb20db541323b88fca814efa7",
+  "environment": {
+    "runtime": "Disposable loopback runtime with PostgreSQL and synthetic records. Base components plus example and dev-aide.",
+    "actor": "Demo administrator John Doe. Shared editing used two browser tabs signed in as this user.",
+    "binaries": [
+      {
+        "phase": "Initial browser walk using existing release executable and checkout screen resources",
+        "sha256": "6b782dbfb930cb3f329f36c3ebdaadf849bbccf3d1a8d78a8ba173b09cfe1f72"
+      },
+      {
+        "phase": "Offline release rebuild at the framework revision with maximal and devtools. Used for nested parameters, Secret access reproduction and follow-up browser checks.",
+        "sha256": "7ff1777a974ccca4ce37a6c06c5ed60eb3a2060c4d6ebeaaaa32f4039377e024"
+      }
+    ]
+  },
+  "observations": {
+    "basic-comms": [
+      {
+        "activity": "COM-04",
+        "outcome": "Partial",
+        "observation": "Back retained the rich draft’s subject. The reopened editor did not show the typed body. A separate plain draft retained its subject and body through Close and reopen. Both sends moved through Outbox. Processing due drafts returned 2 sent and 0 failed. Sent and the loopback receiver each contained exactly one copy per subject. The in-flight Back/Close race remains open."
+      },
+      {
+        "activity": "COM-07/08",
+        "outcome": "Partial",
+        "observation": "Created room 100000. After loading a suggested reply for its member, Enter inserted the suggestion without sending. Send later scheduled it, and Send now produced one timeline entry and an empty schedule. The room exposed Invite links and rendered the supplied picture. My stickers showed an empty personal collection. Chat settings showed “Nobody blocked” and offered a person picker. Invite redemption, adding by phone and applying spam or block actions remain open."
+      },
+      {
+        "activity": "COM-09/10/14",
+        "outcome": "Partial",
+        "observation": "Devices identified a browser with no keys or registered devices and offered the verified-devices-only setting. The JMP account route required a bridge ID. End-to-end commands and verification need a paired account and a second independently keyed browser. The contacts-password transition requires a native app signed in with a device key. Issue and revocation remain unverified on that client."
+      },
+      {
+        "activity": "COM-11/13/15",
+        "outcome": "Blocked for live call",
+        "observation": "Dialer displayed “Phone calls are not available here” and disabled Call. Call Handling showed the spam filter enabled and an empty blocked-number list. No provisioned line or presenter worker was available for the two-party call and stage retest."
+      }
+    ],
+    "dashboards": [
+      {
+        "activity": "DASH-01/03",
+        "outcome": "Partial",
+        "observation": "The mounted Services dashboard retained its panels and service activity when Nord changed from light to dark. Its background changed from rgb(229,233,240) to rgb(46,52,64). Gallery Report 2 showed two populated 599 × 240 charts. The chart text color changed between white and black while the series stayed blue (#1976d2). Tooltip contrast and filter selection on a populated dashboard chart remain open."
+      },
+      {
+        "activity": "DASH-10",
+        "outcome": "Partial",
+        "observation": "Copied the shipped Security event rule with its local notification contact. Test returned zero series and sent nothing. Evaluate now showed “No data (not known)”. After a second confirmed request inside the 60-second interval, Notify History contained one “No data — Security event” entry. This covers the no-data transition and interval guard. Firing, recovery and deduplication across successive eligible evaluations remain open."
+      }
+    ],
+    "dev-aide-authoring": [
+      {
+        "activity": "DEVA-08",
+        "outcome": "Passed nested parameter review",
+        "observation": "Artifact Search found the disposable read#ReviewMap service. Its documentation grouped row.enumId and row.note under In parameters and echo under Out parameters. Through Tools → Service Run, the nested input returned both original values in Echo."
+      }
+    ],
+    "dev-aide-workspace": [
+      {
+        "activity": "DEVW-03/04",
+        "outcome": "Failed · DEVW-UI-004 · P2",
+        "observation": "Vim persisted in Settings. At 1440 px the standalone editor and the editable disk-conflict comparison both rendered. After a fresh page load, Escape then j inserted a literal j at the end of line one in both. The cursor stayed on line one. The console reported that Vim loaded before CodeMirror. Taking the disk version discarded the comparison edit."
+      }
+    ],
+    "maps": [
+      {
+        "activity": "MAP-09",
+        "outcome": "Blocked for audience verification",
+        "observation": "My Shares showed no active shares. Browse opened Live location and the share dialog with people, groups, guest link and precision choices. Browser approval review rejected creating the guest link because the recipient scope was unspecified. Receiver, mesh and XMPP delivery remain unverified."
+      },
+      {
+        "activity": "MAP-10",
+        "outcome": "Passed MAP-UI-002/003",
+        "observation": "With no registered archive, Estimate explained the prerequisite. After registering a small harbor archive, Estimate retained the name, bounds and cleared Your places choice and reported 875 KiB for five tiles. Build reached “Ready · 45 files, 891 KiB”. The stored ZIP measured 912,062 bytes, contained the style, sprites and fonts, and omitted places.geojson. The browser download timed out. Saved-place refusal, native install and reconnect remain open."
+      }
+    ],
+    "shared-gallery": [
+      {
+        "activity": "SH-03",
+        "outcome": "Passed theme and drawer retests",
+        "observation": "Nord remained selected after reload. Kiosk retained the mode and accent controls and hid the size, density, font and motion controls. At 1920×1080 the drawer widened from 260 to 376 px by drag and reopened as a 56 px rail after collapse and reload."
+      },
+      {
+        "activity": "SH-04/10",
+        "outcome": "Passed filter and shared-version retests",
+        "observation": "The Spam filter and URL survived the change from 1920 to 390 px. The five desktop sort headers gave way to mobile rows. Two tabs signed in as the same fixture user edited Notes. Saved version 02 contained both edits and History showed the supplied version note. Separate-user authorization was outside this check."
+      },
+      {
+        "activity": "SH-13",
+        "outcome": "Partial",
+        "observation": "History offered All, This record, Running and Waiting. The seeded conversation opened. Settings listed individual tool switches and separate Permissions and Authorizations tabs. At 390 px, closing Assist returned to the record and reopening it focused the composer. A populated canvas, rename persistence, generated record chips, save decisions and the Translate language picker remain unverified."
+      }
+    ],
+    "system-ai-integrations": [
+      {
+        "activity": "AI-03/04/06",
+        "outcome": "Passed AI-UI-007 on the populated task; wider activity partial",
+        "observation": "A2A Tasks showed Completed and formatted submitted/ended dates for REVIEW_DEC_TASK. Its Run detail showed the same status and linked to REVIEW_DEC_A2A. Agents listed assist, dev and mcp. A delegated run and feedback comparison remain open."
+      },
+      {
+        "activity": "AI-01",
+        "outcome": "Passed empty state; live session blocked",
+        "observation": "Presenters explicitly reported no running presenter and no connected browser worker. No live call was available to end and reconcile."
+      },
+      {
+        "activity": "AI-16/18",
+        "outcome": "Partial",
+        "observation": "Voice Spam reported zero votes, Chat Bridges reported no connections, Mesh Admin separated trusted users from enabled radios and Push Health showed zero devices, waiting pushes, failures and missed acknowledgements. A server pack named Review harbor stickers persisted with zero stickers; My stickers showed no personal packs. The file chooser did not complete the upload, leaving picker visibility for a populated server pack unverified. Radio and delivery evidence require connected fixtures."
+      },
+      {
+        "activity": "AI-19/20",
+        "outcome": "Blocked for pairing",
+        "observation": "Balancing, Domains, Edge cluster and Ports each explained that this node accepts no links and identified the supported node roles. Edge Node Status showed an unpaired node. Its wizard asked for an address and a one-use pairing code and explained the certificate check before pairing. A trusted pair and front are still needed for DNS and cross-node results."
+      }
+    ],
+    "system-monitoring": [
+      {
+        "activity": "MON-01/05",
+        "outcome": "Passed filter and time-range retest",
+        "observation": "From Tools, Monitor Artifacts displayed the matching AgentApproval list hit. The clean#GalleryNote handoff retained the service filter and displayed an empty time range in the applicable panels. The mounted theme-switch observation is recorded under DASH-01/03."
+      }
+    ],
+    "system": [
+      {
+        "activity": "SYS-05",
+        "outcome": "Passed color persistence and restoration",
+        "observation": "Lab’s contrast table rendered. Its first color changed from #7b2ff7 to #632abc, survived reload, and returned to #7b2ff7 after restoring and reloading. A second-window check of the affected visual token remains open."
+      },
+      {
+        "activity": "SYS-03/04/15",
+        "outcome": "Failed · SYS-UI-005 · P2",
+        "observation": "With the demo administrator, System → Access → Secret access failed on entry with `Error: cannot convert this value` at `dateText`. Reproduced on two release binaries. Adjacent Access review retained December 3 at noon after Show. The Groups search returned MAPS_USERS for both “Maps users” and its ID. Keys displayed the 365-day policy. The broken report prevents inspecting who could read a secret."
+      },
+      {
+        "activity": "SYS-10/11",
+        "outcome": "Partial",
+        "observation": "Web Servlet Error was listed as Private · Updates. Its detail described addressed recipients, the topic audience and the direct-only exception. The due-drafts job explained that it has no registered recovery. Running its service against the two fixture messages returned 2 sent, 0 failed and 0 stopped. This did not exercise the scheduler's job lock or a subscriber delivery."
+      }
+    ],
+    "tools": [
+      {
+        "activity": "TOOL-08",
+        "outcome": "Passed file export",
+        "observation": "Exported moqui.chat.ChatComposerSuggestion to browser/chat-suggestion.xml. The UI reported one record. Independent XML inspection found room 100000 and the fixture member in the sole record. Auto Edit → Export on the same record labeled the filename “Name under runtime/export”."
+      },
+      {
+        "activity": "TOOL-11/15",
+        "outcome": "Passed both filtered handoffs",
+        "observation": "AgentApproval opened Monitor filtered to AT_ENTITY and its full name. The clean#GalleryNote service opened the corresponding AT_SERVICE filter. Both URLs preserved now-7d through now. Back from the service report returned to its detail."
+      }
+    ]
+  },
+  "supporting_evidence": {
+    "secret_access": {
+      "screen": "component://tools/screen/System/Access/SecretAccess.xml",
+      "error": "Error: cannot convert this value",
+      "generated_line": 6,
+      "expression": "dateText = value => value == null ? '' : ec.l10n.format(new Date(Number(value)), 'yyyy-MM-dd HH:mm');",
+      "affected_activity": "SYS-03/04/15"
+    },
+    "editor": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "saved_keymap": "Vim",
+      "working_side_before": "Review line one",
+      "working_side_after_escape_then_j": "Review line onej",
+      "cursor_y_before_and_after_css_px": [
+        285.15,
+        285.15
+      ],
+      "standalone_y_before_and_after_css_px": [
+        208.35,
+        208.35
+      ],
+      "console": [
+        "Error: load /libs/codemirror/codemirror.min.js first",
+        "The vim keymap could not load; the editor keeps CodeMirror's keys"
+      ],
+      "script_src_order": [
+        "/libs/codemirror/vim.min.js",
+        "/libs/codemirror/codemirror.min.js"
+      ]
+    },
+    "mail": {
+      "transport": "Disposable loopback SMTP sink",
+      "receipt_lines": [
+        "December browser draft 18194 reader@review.invalid",
+        "December plain receipt reader@review.invalid"
+      ],
+      "processing": {
+        "sent": 2,
+        "failed": 0,
+        "stopped": 0
+      }
+    },
+    "export": {
+      "file": "chat-suggestion.xml",
+      "sha256": "cd514f32ea13f1625f0a3ce2a551d0da62f8a189cda84b7f58a381d3e203290f",
+      "rows": 1
+    },
+    "maps": {
+      "bounds": {
+        "west": -71.06,
+        "south": 42.35,
+        "east": -71.04,
+        "north": 42.365
+      },
+      "source_zoom": [
+        0,
+        4
+      ],
+      "estimated_tiles": 5,
+      "estimated_KiB": 875,
+      "ready_label": "Ready · 45 files, 891 KiB",
+      "stored_archive": {
+        "bytes": 912062,
+        "sha256": "e36ad9b89f5ce5c611a5538f83b56b3c74280151ad5ac6cce050252c585e382c",
+        "member_count": 45,
+        "stores_places": false,
+        "styles": [
+          "style/light.json"
+        ],
+        "sprite_members": 4,
+        "font_members": 36,
+        "crc_check": "all members passed",
+        "manifest_failures": []
+      },
+      "browser_download": "Download event timed out. Archive measurements came from the local built package."
+    },
+    "alerts": {
+      "rule": "Personal copy of Security event",
+      "local_contact": "notification",
+      "preview_series": 0,
+      "evaluation_interval_seconds": 60,
+      "requests": 2,
+      "displayed_state": "No data (not known)",
+      "notify_history": [
+        "No data — Security event"
+      ],
+      "scope": "Both requests occurred within one evaluation interval. No firing or recovery was observed."
+    },
+    "themes": {
+      "desktop_css_width": 1920,
+      "mobile_css_width": 390,
+      "drawer_px": {
+        "initial": 260,
+        "after_drag": 376,
+        "collapsed_after_reload": 56
+      },
+      "mounted_report_chart_css_px": [
+        599,
+        240
+      ],
+      "series_color": "#1976d2"
+    },
+    "nested_service": {
+      "name": "example.DecemberReview.read#ReviewMap",
+      "definition": "row is a Map with Enumeration primary-key auto-parameters and an explicit note. echo is an output Map set to row.",
+      "observed_input_names": [
+        "row.enumId",
+        "row.note"
+      ],
+      "observed_output_name": "echo"
+    }
+  }
+}
