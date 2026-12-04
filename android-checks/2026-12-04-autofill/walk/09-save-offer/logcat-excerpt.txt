@@ -1,0 +1,60 @@
+12-04 09:42:12.707   662   729 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:42:12.756 28082 28082 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:42:12.756 28082 28082 V Application: getAutofillClient(): found focused activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@ca54cf
+12-04 09:42:12.769 28082 28082 V AutofillManager: cancel() called by app or augmented autofill service
+12-04 09:42:12.769 28082 28082 V AutofillManager: cancelSessionLocked(): ACTIVE
+12-04 09:42:12.769   662  1739 V AutofillSession: removeFromServiceLocked(1686292586): null
+12-04 09:42:12.769   662  1739 V AutofillSession: destroyLocked for session: 1686292586
+12-04 09:42:12.769   662  1739 V AutofillSession: logAllEvents(1686292586): commitReason: 5
+12-04 09:42:12.769   662  1739 W FillRequestEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-04 09:42:12.769   662  1739 W FillResponseEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-04 09:42:12.770   662  1739 V PresentationStatsEventLogger: (log all events) IGNORING - following event won't be logged: Log AutofillPresentationEventReported: requestId=188 sessionId=1686292586 mNoPresentationEventReason=8 mAvailableCount=0 mCountShown=0 mCountFilteredUserTyping=0 mCountNotShownImePresentationNotDrawn=0 mCountNotShownImeUserNotSeen=0 mDisplayPresentationType=0 mAutofillServiceUid=10220 mInlineSuggestionHostUid=-1 mIsRequestTriggered=false mFillRequestSentTimestampMs=13 mFillResponseReceivedTimestampMs=29 mSuggestionSentTimestampMs=-1 mSuggestionPresentedTimestampMs=-1 mSelectedDatasetId=-1 mDialogDismissed=false mNegativeCtaButtonClicked=false mPositiveCtaButtonClicked=false mAuthenticationType=0 mAuthenticationResult=0 mLatencyAuthenticationUiDisplayMillis=-1 mLatencyDatasetDisplayMillis=-1 mAvailablePccCount=0 mAvailablePccOnlyCount=0 mSelectedDatasetPickedReason=0 mDetectionPreference=0 mFieldClassificationRequestId=2 mAppPackageUid=10150 mIsCredentialRequest=false mWebviewRequestedCredential=false mFilteredFillabaleViewCount=-1 mViewFillableTotalCount=-1 mViewFillFailureCount=-1 mFocusedId=3 mViewFillSuccessCount=0 mViewFilledButUnexpectedCount=0 event.mSelectionTimestamp=-1 event.mAutofilledTimestampMs=-1 event.mFieldModifiedFirstTimestampMs=17179 event.mFieldModifiedLastTimestampMs=17179 event.mSuggestionPresentedLastTimestampMs=-1 event.mFocusedVirtualAutofillId=72 event.mFieldFirstLength=6 event.mFieldLastLength=6 event.mViewFailedPriorToRefillCount=0 event.mViewFilledSuccessfullyOnRefillCount=0 event.mViewFailedOnRefillCount=0 event.notExpiringResponseDuringAuthCount=0 event.notifyViewEnteredIgnoredDuringAuthCount=0 event.fillDialogNotShownReason=0 event.fillDialogReadyToShowMs=-1 event.imeAnimationFinishMs=-1
+12-04 09:42:12.770   662  1739 W PresentationStatsEventLogger: Empty dataset. Autofill ignoring log
+12-04 09:42:12.770   662  1739 V SaveEventLogger: Log AutofillSaveEventReported: requestId=188 sessionId=1686292586 mAppPackageUid=10150 mSaveUiTriggerIds=1 mFlag=1 mIsNewField=false mSaveUiShownReason=2 mSaveUiNotShownReason=0 mSaveButtonClicked=false mCancelButtonClicked=false mDialogDismissed=false mIsSaved=false mLatencySaveUiDisplayMillis=-9223372036854775808 mLatencySaveRequestMillis=-9223372036854775808 mLatencySaveFinishMillis=-9223372036854775808 mIsFrameworkCreatedSaveInfo=false mServiceUid=10220
+12-04 09:42:12.770   662  1739 V SessionCommittedEventLogger: Log AutofillSessionCommitted: sessionId=1686292586 mComponentPackageUid=10150 mRequestCount=2 mCommitReason=5 mSessionDurationMillis=18819 mServiceUid=10220 mSaveInfoCount=-1 mSaveDataTypeCount=-1 mLastFillResponseHasSaveInfo=false
+12-04 09:42:12.770   662  1739 D AutofillSession: clearPendingIntentLocked
+12-04 09:42:12.772   662  1739 V AutofillSession: destroyLocked(): logging 2 requests
+12-04 09:42:12.772   662   684 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-04 09:42:12.772   662   684 V AutofillUI: hideSaveUiUiThread(): mSaveUi=null, callback=Session: [id=1686292586, component=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}, state=STATE_REMOVED], mCallback=Session: [id=1686292586, component=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}, state=STATE_REMOVED]
+12-04 09:42:12.774   662   662 V AutofillManagerServiceImpl: removeSessionLocked(): removed 1686292586
+12-04 09:42:12.793 28082 28082 V AutofillManager: notifyValueChanged(1073741824): ignoring on state UNKNOWN
+12-04 09:42:12.822 28082 28082 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:42:12.822 28082 28082 V Application: getAutofillClient(): found top resumed activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@ca54cf
+12-04 09:42:12.824   662   728 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:42:12.835 28082 28082 I cr_A11yState: New AccessibilityState: State{isComplexUserInteractionServiceEnabled=false, isTouchExplorationEnabled=false, isPerformGesturesEnabled=false, isAnyAccessibilityServiceEnabled=false, isAccessibilityToolPresent=false, isTextShowPasswordEnabled=true, isOnlyAutofillRunning=false, isOnlyPasswordManagersEnabled=false, isKnownScreenReaderEnabled=false, isSamsungTalkBackEnabled=false}
+12-04 09:42:12.837 28082 28082 V AutofillClientController: onActivityResumed()
+12-04 09:42:12.838 28082 28082 I cr_InactivityTracker: Last background time read from the SharedPreference is:1796398932687.
+12-04 09:42:12.844 28082 28082 I cr_InactivityTracker: Last visible time read from the SharedPreference is:1796398927520.
+12-04 09:42:12.844 28082 28082 V AutofillClientController: onActivityPostResumed()
+12-04 09:42:12.844 28082 28082 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:42:12.844 28082 28082 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:42:14.468 28842 28842 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-04 09:42:16.428 28082 28082 V AutofillManager: requestHideFillUi(null): anchor = null
+12-04 09:42:16.730 28082 28082 V AutofillManager: startSessionLocked(): id=4:i65537, bounds=Rect(225, 289 - 435, 310), value=null, flags=0, state=UNKNOWN, compatMode=false, augmentedOnly=false, enabledAugmentedOnly=false, enteredIds=null
+12-04 09:42:16.731   662   729 V AutofillManagerServiceImpl: startSession(): token=Token{40d2f69 ActivityRecord{71493171 u0 com.android.chrome/com.google.android.apps.chrome.Main t336}}, flags=0, forAugmentedAutofillOnly=false
+12-04 09:42:16.731   662   729 V AutofillSession: Primary service component name: ComponentInfo{org.moqui.mobile/org.moqui.mobile.MoquiAutofillService}, secondary service component name: ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-04 09:42:16.732   662   729 V SecondaryProviderHandler: Creating a secondary provider handler with component name, ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-04 09:42:16.732   662   729 V AutofillSession: updateLocked(4:i65537@855374776): id=855374776, action=START_SESSION, flags=0, mCurrentViewId=null, mExpiredResponse=false, viewState=null
+12-04 09:42:16.732   662   729 V AutofillSession: Creating viewState for 4:i65537@855374776
+12-04 09:42:16.732   662   729 V AutofillManagerServiceImpl: pccEnabled: false
+12-04 09:42:16.732   662   729 V AutofillSession: Requesting structure for request #1 ,requestId=190, flags=0
+12-04 09:42:16.732   662   729 V AutofillManagerServiceImpl: pccEnabled: false
+12-04 09:42:16.733   662   729 V AutofillSession: Enabling Fill Dialog....
+12-04 09:42:16.733   662   729 V AutofillSession: notifyFillDialogTriggerIds(): null
+12-04 09:42:16.739 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 0 children of 1073741976
+12-04 09:42:16.739 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 1 children of 1073741985
+12-04 09:42:16.739 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 0 children of 1073741995
+12-04 09:42:16.739 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 3 children of 1073741852
+12-04 09:42:16.739 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 0 children of 1073741997
+12-04 09:42:16.740 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 0 children of 1073742012
+12-04 09:42:16.740 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 0 children of 1073742015
+12-04 09:42:16.740 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 0 children of 1073742019
+12-04 09:42:16.741   662  1818 V AutofillSession: New structure for requestId 190: android.app.assist.AssistStructure@dd4d2b6
+12-04 09:42:16.741   662  1818 V AutofillManagerServiceImpl: pccEnabled: false
+12-04 09:42:16.741   662  1818 D AutofillSession: createPendingIntent for request 190
+12-04 09:42:16.741   662  1818 V AutofillSession: maybeRequestFillLocked(): not adding inline request to pending fill request
+12-04 09:42:16.741   662  1818 V AutofillSession: maybeRequestFillLocked(): sending fill request
+12-04 09:42:16.742   662  1818 V FillRequestEventLogger: Log AutofillFillRequestReported: requestId=190 sessionId=855374776 mAutofillServiceUid=10220 mInlineSuggestionHostUid=-1 mIsAugmented=false mIsClientSuggestionFallback=false mIsFillDialogEligible=false mRequestTriggerReason=4 mFlags=0 mLatencyFillRequestSentMillis=10 mAppPackageUid=10150
+12-04 09:42:16.748   662   662 V AutofillManagerServiceImpl: pccEnabled: false
+12-04 09:42:16.749   662   662 V AutofillManagerServiceImpl: pccEnabled: false
+12-04 09:42:16.749   662   662 V AutofillManagerServiceImpl: pccEnabled: false

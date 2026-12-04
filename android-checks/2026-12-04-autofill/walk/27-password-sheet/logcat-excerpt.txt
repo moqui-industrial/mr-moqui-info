@@ -1,0 +1,28 @@
+12-04 09:44:56.621  1932  1932 V AutofillManager: requestHideFillUi(null): anchor = null
+12-04 09:44:56.646   662  1703 I ActivityTaskManager: START u0 {id=get/password/v-dbce8b74a2c3d3fb2d67ab99/vi-5b001dad053af36584ccf488/0 xflg=0x4 cmp=org.moqui.mobile/.CredentialActivity (has extras)} with LAUNCH_MULTIPLE from uid 10220 (realCallingUid=10148) (rr=77798390) (BAL_ALLOW_VISIBLE_WINDOW [realCaller]) result code=0
+12-04 09:44:56.656   662  1703 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:44:56.669 29911 29911 V AutofillClientController: onActivityResumed()
+12-04 09:44:56.669 29911 29911 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-04 09:44:56.669 29911 29911 V AutofillClientController: onActivityPostResumed()
+12-04 09:44:56.669 29911 29911 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:44:56.669 29911 29911 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:44:56.703   662   683 I ActivityTaskManager: Displayed org.moqui.mobile/.CredentialActivity for user 0: +62ms
+12-04 09:44:56.705   662   729 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:44:56.718  1932  1932 V AutofillClientController: onActivityResumed()
+12-04 09:44:56.718   662   662 I CredentialManager: onUiEntrySelected with entryType: credential_key, and entryKey: 9314e90b-7448-4ef3-acc9-7021dd1fb8f2
+12-04 09:44:56.718  1932  1932 V AutofillClientController: onActivityPostResumed()
+12-04 09:44:56.718  1932  1932 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:44:56.718  1932  1932 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:44:56.718   662   662 I CredentialManager: onFinalResponseReceived from: org.moqui.mobile/org.moqui.mobile.MoquiCredentialProviderService
+12-04 09:44:56.718   662   662 I CredentialManager: finishing session with propagateCancellation false
+12-04 09:44:56.720 30803 30803 I CredManProvService: GetCredentialResponse returned from framework
+12-04 09:44:56.751   662   729 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:44:56.756 30803 30803 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:44:56.756 30803 30803 V Application: getAutofillClient(): found top resumed activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@40a37b7
+12-04 09:44:56.756 30803 30803 I cr_A11yState: New AccessibilityState: State{isComplexUserInteractionServiceEnabled=false, isTouchExplorationEnabled=false, isPerformGesturesEnabled=false, isAnyAccessibilityServiceEnabled=false, isAccessibilityToolPresent=false, isTextShowPasswordEnabled=true, isOnlyAutofillRunning=false, isOnlyPasswordManagersEnabled=false, isKnownScreenReaderEnabled=false, isSamsungTalkBackEnabled=false}
+12-04 09:44:56.760 30803 30803 V AutofillClientController: onActivityResumed()
+12-04 09:44:56.763 30803 30803 I cr_InactivityTracker: Last background time read from the SharedPreference is:1796399086852.
+12-04 09:44:56.765 30803 30803 I cr_InactivityTracker: Last visible time read from the SharedPreference is:1796399082169.
+12-04 09:44:56.765 30803 30803 V AutofillClientController: onActivityPostResumed()
+12-04 09:44:56.765 30803 30803 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:44:56.765 30803 30803 V AutofillClientController: forResume(): Not attempting refill.

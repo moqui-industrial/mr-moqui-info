@@ -1,0 +1,46 @@
+12-04 09:44:58.177   662  1699 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:44:58.200 30803 30803 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:44:58.200 30803 30803 V Application: getAutofillClient(): found focused activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@40a37b7
+12-04 09:44:58.216 30803 30803 V AutofillManager: cancel() called by app or augmented autofill service
+12-04 09:44:58.216 30803 30803 V AutofillManager: cancelSessionLocked(): UNKNOWN
+12-04 09:44:58.228 30803 30803 V AutofillManager: notifyValueChanged(1073741824): ignoring on state UNKNOWN
+12-04 09:44:58.232   662  1703 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:44:58.275 30803 30803 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:44:58.275 30803 30803 V Application: getAutofillClient(): found top resumed activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@40a37b7
+12-04 09:44:58.276 30803 30803 I cr_A11yState: New AccessibilityState: State{isComplexUserInteractionServiceEnabled=false, isTouchExplorationEnabled=false, isPerformGesturesEnabled=false, isAnyAccessibilityServiceEnabled=false, isAccessibilityToolPresent=false, isTextShowPasswordEnabled=true, isOnlyAutofillRunning=false, isOnlyPasswordManagersEnabled=false, isKnownScreenReaderEnabled=false, isSamsungTalkBackEnabled=false}
+12-04 09:44:58.279 30803 30803 V AutofillClientController: onActivityResumed()
+12-04 09:44:58.280 30803 30803 I cr_InactivityTracker: Last background time read from the SharedPreference is:1796399098162.
+12-04 09:44:58.282 30803 30803 I cr_InactivityTracker: Last visible time read from the SharedPreference is:1796399096765.
+12-04 09:44:58.282 30803 30803 V AutofillClientController: onActivityPostResumed()
+12-04 09:44:58.282 30803 30803 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:44:58.282 30803 30803 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:45:00.048 31118 31118 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-04 09:45:02.062 30803 30803 V AutofillManager: requestHideFillUi(null): anchor = null
+12-04 09:45:02.376 31141 31141 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-04 09:45:02.389   662   972 I CredentialManager: starting executeCreateCredential with callingPackage: com.android.chrome
+12-04 09:45:02.391   662   972 I CredentialManager: Provider session created and being added for: ComponentInfo{org.moqui.mobile/org.moqui.mobile.MoquiCredentialProviderService}
+12-04 09:45:02.391   662   972 I CredentialManager: Service does not have the required capabilities: ComponentInfo{com.google.android.gms/com.google.android.gms.auth.api.credentials.credman.service.GoogleIdService}
+12-04 09:45:02.391   662   972 I CredentialManager: Provider session created and being added for: ComponentInfo{com.google.android.gms/com.google.android.gms.auth.api.credentials.credman.service.RemoteService}
+12-04 09:45:02.416   662   662 I CredentialManager: Remote provider responded with a valid response: ComponentInfo{org.moqui.mobile/org.moqui.mobile.MoquiCredentialProviderService}
+12-04 09:45:02.417   662   662 I CredentialManager: Provider status changed: SAVE_ENTRIES_RECEIVED, and source: REMOTE_PROVIDER
+12-04 09:45:02.429  1245 25589 I Auth.Api.Credentials: [CreateRemotePasskeyOperation] Operation started. [CONTEXT service_id=68 ]
+12-04 09:45:02.429  1245  1245 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.fido.fido2.zeroparty.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-04 09:45:02.429  1245  1245 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.fido.fido2.zeroparty.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-04 09:45:02.451  1245 25696 I Auth.Api.Credentials: (REDACTED) [CreateRemotePasskeyOperation] Operation succeeded with result: %s.
+12-04 09:45:02.454   662   662 I CredentialManager: Remote provider responded with a valid response: ComponentInfo{com.google.android.gms/com.google.android.gms.auth.api.credentials.credman.service.RemoteService}
+12-04 09:45:02.454   662   662 I CredentialManager: Provider status changed: SAVE_ENTRIES_RECEIVED, and source: REMOTE_PROVIDER
+12-04 09:45:02.454   662   662 I CredentialManager: Provider status changed - ui invocation is needed
+12-04 09:45:02.454   662   662 I CredentialManager: For ui, provider data size: 2
+12-04 09:45:02.458   662   662 I CredManIntentHelper: Found enabled oem CredMan UI component.com.google.android.gms/.identitycredentials.ui.CredentialChooserActivity
+12-04 09:45:02.466   662   729 I ActivityTaskManager: START u0 {act=c74edfd5-70fe-46ed-a267-a82513983b2f xflg=0x4 cmp=com.google.android.gms/.identitycredentials.ui.CredentialChooserActivity (has extras)} with LAUNCH_SINGLE_TOP from uid 1000 (realCallingUid=10150) (sr=171437919) (BAL_ALLOW_VISIBLE_WINDOW [realCaller]) result code=0
+12-04 09:45:02.508   662   972 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:45:02.511  1932  1932 I titycredentials: AssetManager2(0x7f496be3f2b8) locale list changing from [] to [en-US]
+12-04 09:45:02.528  1932  1932 I titycredentials: AssetManager2(0x7f496be25958) locale list changing from [] to [en-US]
+12-04 09:45:02.538  1932  1932 I titycredentials: AssetManager2(0x7f496be33a58) locale list changing from [] to [en-US]
+12-04 09:45:02.549  1932  1932 W GmsActivityWrapper: Error binding root VE. CredentialChooserActivity is missing a @GmsCoreVeId annotation. [CONTEXT service_id=264 ]
+12-04 09:45:02.555  1932  1932 V AutofillClientController: onActivityResumed()
+12-04 09:45:02.555  1932  1932 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-04 09:45:02.556  1932  1932 V AutofillClientController: onActivityPostResumed()
+12-04 09:45:02.556  1932  1932 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:45:02.556  1932  1932 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:45:02.626   662   683 I ActivityTaskManager: Displayed com.google.android.gms/.identitycredentials.ui.CredentialChooserActivity for user 0: +155ms

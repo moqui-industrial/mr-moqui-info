@@ -1,0 +1,60 @@
+12-04 09:42:07.439 28582 28582 V AutofillManager: requestHideFillUi(null): anchor = null
+12-04 09:42:07.495 28082 28082 V AutofillManager: onAuthenticationResult(): authId= 12189696, data=Intent { xflg=0x4 (has extras) }
+12-04 09:42:07.498   662  2015 D AutofillSession: setAuthenticationResultLocked(): id= 12189696, data=Bundle[mParcelledData.dataSize=400]
+12-04 09:42:07.498   662  2015 D AutofillSession: setAuthenticationResultLocked(): result=Dataset[noId, fieldIds=[3:i65536@1686292586, 3:i65537@1686292586], fieldValues=[[type=1, value=6_chars], [type=1, value=13_chars]], fieldPresentations=2, fieldDialogPresentations=2, fieldInlinePresentations=2, fieldInlineTooltipInlinePresentations=2, fieldFilters=2, autofillDatatypes=[null, null]], clientState=null, authenticationId=12189696
+12-04 09:42:07.499   662  2015 D AutofillSession: setAuthenticationResultLocked(): received Dataset from authentication flow
+12-04 09:42:07.499   662  2015 V AutofillManagerServiceImpl: pccEnabled: false
+12-04 09:42:07.499   662  2015 V AutofillManagerServiceImpl: pccEnabled: false
+12-04 09:42:07.499   662  2015 V AutofillSession: PCC classification is disabled
+12-04 09:42:07.499   662  2015 D AutofillSession: autoFill(): requestId=186; datasetIdx=0; dataset=Dataset[noId, fieldIds=[3:i65536@1686292586, 3:i65537@1686292586], fieldValues=[[type=1, value=6_chars], [type=1, value=13_chars]], fieldPresentations=2, fieldDialogPresentations=2, fieldInlinePresentations=2, fieldInlineTooltipInlinePresentations=2, fieldFilters=2, autofillDatatypes=[null, null]]
+12-04 09:42:07.499   662  2015 V AutofillSession: autofillApp(): view 3:i65536@1686292586 waiting auth
+12-04 09:42:07.499   662  2015 V AutofillSession: autofillApp(): view 3:i65537@1686292586 waiting auth
+12-04 09:42:07.499   662  2015 V AutofillSession: Total views to be autofilled: 2
+12-04 09:42:07.500 28082 28082 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:42:07.500 28082 28082 V Application: getAutofillClient(): found top resumed activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@ca54cf
+12-04 09:42:07.502   662  2015 D AutofillSession: autoFillApp(): the buck is on the app: Dataset[noId, fieldIds=[3:i65536@1686292586, 3:i65537@1686292586], fieldValues=[[type=1, value=6_chars], [type=1, value=13_chars]], fieldPresentations=2, fieldDialogPresentations=2, fieldInlinePresentations=2, fieldInlineTooltipInlinePresentations=2, fieldFilters=2, autofillDatatypes=[null, null]]
+12-04 09:42:07.503 28082 28082 I cr_A11yState: New AccessibilityState: State{isComplexUserInteractionServiceEnabled=false, isTouchExplorationEnabled=false, isPerformGesturesEnabled=false, isAnyAccessibilityServiceEnabled=false, isAccessibilityToolPresent=false, isTextShowPasswordEnabled=true, isOnlyAutofillRunning=false, isOnlyPasswordManagersEnabled=false, isKnownScreenReaderEnabled=false, isSamsungTalkBackEnabled=false}
+12-04 09:42:07.504   662   960 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:42:07.511 28082 28082 V AutofillClientController: onActivityResumed()
+12-04 09:42:07.515 28082 28082 I cr_InactivityTracker: Last background time read from the SharedPreference is:1796398916964.
+12-04 09:42:07.520 28082 28082 I cr_InactivityTracker: Last visible time read from the SharedPreference is:1796398909962.
+12-04 09:42:07.520 28082 28082 V AutofillClientController: onActivityPostResumed()
+12-04 09:42:07.520 28082 28082 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:42:07.520 28082 28082 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:42:07.522 28082 28082 V AutofillManager: autofill() ids:[3:i65536@1686292586, 3:i65537@1686292586] isRefill:false
+12-04 09:42:07.530 28082 28082 V AutofillManager: notifyValueChanged() virtual view autofilled successfully:65536 value:[type=1, value=6_chars]
+12-04 09:42:07.530   662   960 V AutofillSession: View autofilled: 3:i65536@1686292586
+12-04 09:42:07.530 28082 28082 V AutofillManager: updateSessionLocked(): id=3:i65536, bounds=null, value=[type=1, value=6_chars], action=4, flags=0
+12-04 09:42:07.530   662   960 V PresentationStatsEventLogger: Logging autofill for id:3:i65536@1686292586
+12-04 09:42:07.530 28082 28082 V AutofillManager: notifyValueChanged() virtual view autofilled successfully:65537 value:[type=1, value=13_chars]
+12-04 09:42:07.530   662   960 V AutofillSession: updateLocked(3:i65536@1686292586): id=1686292586, action=VALUE_CHANGED, flags=0, mCurrentViewId=3:i65536@1686292586, mExpiredResponse=false, viewState=ViewState: [id=3:i65536@1686292586, state:816, autofilledValue:[type=1, value=6_chars], virtualBounds:Rect(10, 368 - 220, 391)]
+12-04 09:42:07.530   662   960 W PresentationStatsEventLogger: Bad view state for: -1, state: ViewState: [id=3:i65536@1686292586, state:816, currentValue:[type=1, value=6_chars], autofilledValue:[type=1, value=6_chars], virtualBounds:Rect(10, 368 - 220, 391)]
+12-04 09:42:07.530   662   960 V AutofillSession: ignoring autofilled change on id 3:i65536@1686292586
+12-04 09:42:07.530 28082 28082 V AutofillManager: updateSessionLocked(): id=3:i65537, bounds=null, value=[type=1, value=13_chars], action=4, flags=0
+12-04 09:42:07.530   662   729 V AutofillSession: View autofilled: 3:i65537@1686292586
+12-04 09:42:07.530   662   729 V PresentationStatsEventLogger: Logging autofill for id:3:i65537@1686292586
+12-04 09:42:07.530   662   729 V AutofillSession: updateLocked(3:i65537@1686292586): id=1686292586, action=VALUE_CHANGED, flags=0, mCurrentViewId=3:i65536@1686292586, mExpiredResponse=false, viewState=ViewState: [id=3:i65537@1686292586, state:806, autofilledValue:[type=1, value=13_chars]]
+12-04 09:42:07.530   662   729 W PresentationStatsEventLogger: Bad view state for: -1, state: ViewState: [id=3:i65537@1686292586, state:806, currentValue:[type=1, value=13_chars], autofilledValue:[type=1, value=13_chars]]
+12-04 09:42:07.530   662   729 V AutofillSession: ignoring autofilled change on id 3:i65537@1686292586
+12-04 09:42:08.319 28769 28769 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-04 09:42:10.092   662   960 W NotificationService: Toast already killed. pkg=org.moqui.mobile token=android.os.BinderProxy@f29746a
+12-04 09:42:10.271 28082 28082 V AutofillManager: requestHideFillUi(null): anchor = null
+12-04 09:42:10.574 28082 28082 V AutofillManager: notifyViewExited(3, 65536
+12-04 09:42:10.574 28082 28082 V AutofillManager: updateSessionLocked(): id=3:i65536, bounds=null, value=null, action=3, flags=0
+12-04 09:42:10.574   662  1674 V AutofillSession: updateLocked(3:i65536@1686292586): id=1686292586, action=VIEW_EXITED, flags=0, mCurrentViewId=3:i65536@1686292586, mExpiredResponse=false, viewState=ViewState: [id=3:i65536@1686292586, state:816, currentValue:[type=1, value=6_chars], autofilledValue:[type=1, value=6_chars], virtualBounds:Rect(10, 368 - 220, 391)]
+12-04 09:42:10.574   662  1674 V AutofillSession: Exiting view 3:i65536@1686292586
+12-04 09:42:10.575 28082 28082 V AutofillManager: updateSessionLocked(): id=3:i131072, bounds=Rect(21, 300 - 826, 355), value=null, action=2, flags=0
+12-04 09:42:10.575   662  1674 V AutofillSession: updateLocked(3:i131072@1686292586): id=1686292586, action=VIEW_ENTERED, flags=0, mCurrentViewId=null, mExpiredResponse=false, viewState=null
+12-04 09:42:10.575   662  1674 V AutofillSession: Creating viewState for 3:i131072@1686292586
+12-04 09:42:10.575   662  1674 V AutofillSession: entered on virtual child 3:i131072@1686292586: Rect(21, 300 - 826, 355)
+12-04 09:42:10.575   662  1674 V AutofillSession: shouldAddEventToHistory(1686292586): mResponses={186=FillResponse : [mRequestId=186, datasets=[Dataset[noId, fieldIds=[3:i65536@1686292586, 3:i65537@1686292586], fieldValues=[[type=1, value=6_chars], [type=1, value=13_chars]], fieldPresentations=2, fieldDialogPresentations=2, fieldInlinePresentations=2, fieldInlineTooltipInlinePresentations=2, fieldFilters=2, autofillDatatypes=[null, null]]], saveInfo=SaveInfo: [type=PASSWORD|USERNAME, requiredIds=[3:i65537@1686292586], negative style=CANCEL, positive style=SAVE, optionalIds=[3:i65536@1686292586], flags=1], disableDuration=0, mSupportInlinePresentations=false]}, mContexts=[FillContext [reqId=186, focusedId=3:i65536@1686292586]], mViewStates={3:i65536@1686292586=ViewState: [id=3:i65536@1686292586, state:816, currentValue:[type=1, value=6_chars], autofilledValue:[type=1, value=6_chars], virtualBounds:Rect(10, 368 - 220, 391)], 3:i65537@1686292586=ViewState: [id=3:i65537@1686292586, state:806, currentValue:[type=1, value=13_chars], autofilledValue:[type=1, value=13_chars]], 3:i131072@1686292586=ViewState: [id=3:i131072@1686292586, state:1]}
+12-04 09:42:10.576   662  1674 D AutofillSession: Starting partition or augmented request for view id 3:i131072@1686292586: 1
+12-04 09:42:10.576   662  1674 V AutofillSession: Requesting structure for request #2 ,requestId=188, flags=0
+12-04 09:42:10.576   662  1674 V AutofillManagerServiceImpl: pccEnabled: false
+12-04 09:42:10.577   662  1674 V AutofillSession: Enabling Fill Dialog....
+12-04 09:42:10.577   662  1674 V AutofillSession: notifyFillDialogTriggerIds(): null
+12-04 09:42:10.577   662  1674 V PresentationStatsEventLogger: (new view entered) Log AutofillPresentationEventReported: requestId=186 sessionId=1686292586 mNoPresentationEventReason=1 mAvailableCount=1 mCountShown=1 mCountFilteredUserTyping=0 mCountNotShownImePresentationNotDrawn=0 mCountNotShownImeUserNotSeen=0 mDisplayPresentationType=1 mAutofillServiceUid=10220 mInlineSuggestionHostUid=-1 mIsRequestTriggered=true mFillRequestSentTimestampMs=18 mFillResponseReceivedTimestampMs=462 mSuggestionSentTimestampMs=465 mSuggestionPresentedTimestampMs=489 mSelectedDatasetId=0 mDialogDismissed=false mNegativeCtaButtonClicked=false mPositiveCtaButtonClicked=false mAuthenticationType=1 mAuthenticationResult=1 mLatencyAuthenticationUiDisplayMillis=-1 mLatencyDatasetDisplayMillis=-1 mAvailablePccCount=0 mAvailablePccOnlyCount=0 mSelectedDatasetPickedReason=1 mDetectionPreference=0 mFieldClassificationRequestId=2 mAppPackageUid=10150 mIsCredentialRequest=false mWebviewRequestedCredential=false mFilteredFillabaleViewCount=0 mViewFillableTotalCount=2 mViewFillFailureCount=0 mFocusedId=-1 mViewFillSuccessCount=2 mViewFilledButUnexpectedCount=0 event.mSelectionTimestamp=13549 event.mAutofilledTimestampMs=-1 event.mFieldModifiedFirstTimestampMs=-1 event.mFieldModifiedLastTimestampMs=-1 event.mSuggestionPresentedLastTimestampMs=489 event.mFocusedVirtualAutofillId=-1 event.mFieldFirstLength=-1 event.mFieldLastLength=-1 event.mViewFailedPriorToRefillCount=0 event.mViewFilledSuccessfullyOnRefillCount=0 event.mViewFailedOnRefillCount=0 event.notExpiringResponseDuringAuthCount=0 event.notifyViewEnteredIgnoredDuringAuthCount=0 event.fillDialogNotShownReason=0 event.fillDialogReadyToShowMs=-1 event.imeAnimationFinishMs=-1
+12-04 09:42:10.577   662  1674 V AutofillManagerServiceImpl: pccEnabled: false
+12-04 09:42:10.583 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 0 children of 1073741976
+12-04 09:42:10.583 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 1 children of 1073741985
+12-04 09:42:10.584 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 0 children of 1073741995

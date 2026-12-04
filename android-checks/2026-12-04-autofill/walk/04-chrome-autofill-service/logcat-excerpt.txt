@@ -1,0 +1,60 @@
+12-04 09:41:16.106   662  1741 V SettingsShellCmd: putForUser(userId=0, table=secure, key=autofill_service, value=org.moqui.mobile/.MoquiAutofillService, tag=null, makeDefault=false, overrideableByRestore=false)
+12-04 09:41:16.108   662   691 V AutofillManagerService: onChange(): uri=content://settings/secure/autofill_service, userId=0
+12-04 09:41:16.108   662   691 V AutofillManagerServiceImpl: updateLocked(u=0): wasEnabled=false, mSetupComplete=true, disabled=false, mDisabled=false
+12-04 09:41:16.108  1578  2940 I AiAiEcho: Settings changed for uri: content://settings/secure/autofill_service
+12-04 09:41:16.109   662   684 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-04 09:41:16.113   662   691 D AutofillManagerServiceImpl: Set component for user 0 as ComponentInfo{org.moqui.mobile/org.moqui.mobile.MoquiAutofillService} and info as ServiceInfo{6be10b6 org.moqui.mobile.MoquiAutofillService}
+12-04 09:41:16.114 26424 26433 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:41:16.114 26424 26433 V Application: getAutofillClient(): found focused activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@ca54cf
+12-04 09:41:16.115 26424 26424 V AutofillManager: setState(27: DEBUG|ENABLED|RESET_SESSION|VERBOSE)
+12-04 09:41:16.115   662   691 V AutofillManagerServiceImpl: updateRemoteAugmentedAutofillService(): destroying old remote service
+12-04 09:41:16.115   662   691 V AutofillManagerServiceImpl: resetting augmented autofill whitelist
+12-04 09:41:16.115   662   691 V AutofillManagerServiceImpl: isAugmentedAutofillService(): setupCompleted=true, disabled=false, augmentedService=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+12-04 09:41:16.115   662   691 V AutofillManagerServiceImpl: updateRemoteAugmentedAutofillService(): true
+12-04 09:41:16.115   662   691 V AutofillManagerServiceImpl: getRemoteAugmentedAutofillServiceLocked(): ComponentInfo{com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService}
+12-04 09:41:16.120  1578  2228 I AiAiAutofill: Disconnected AiAiAugmentedAutofillService.
+12-04 09:41:16.121 27831 27831 V AutofillManager: setState(27: DEBUG|ENABLED|RESET_SESSION|VERBOSE)
+12-04 09:41:16.123  1578  1578 D AugmentedAutofillService: handleOnConnected(): debug=true, verbose=true
+12-04 09:41:16.124   662  1172 V AutofillManagerServiceImpl: setAugmentedAutofillWhitelistLocked(packages=[com.google.android.apps.messaging, com.google.android.apps.maps, com.google.android.dialer], activities=null)
+12-04 09:41:16.124   662  1172 V AutofillManagerServiceImpl: whitelisting packages: [com.google.android.apps.messaging, com.google.android.apps.maps, com.google.android.dialer]and activities: null
+12-04 09:41:16.124  1578  2228 I AiAiAutofill: Connected AiAiAugmentedAutofillService.
+12-04 09:41:16.127  1245  1245 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.autofill.operation.AutofillImeRegisterTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-04 09:41:16.128 28066 28066 W dumpsys : Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: autofill
+12-04 09:41:16.130  1245 27592 I AutofillImeRegisterTask: onRunTask(): AutofillImeRegisterTask running [CONTEXT service_id=177 ]
+12-04 09:41:16.132   662  1741 V FieldClassificationStrategy: getServiceComponentName(): ComponentInfo{com.google.android.ext.services/android.ext.services.autofill.AutofillFieldClassificationServiceImpl}
+12-04 09:41:16.133  1245 27592 I AutofillImeRegisterTask: scheduleTask(): AutofillImeRegisterTask scheduled [CONTEXT service_id=177 ]
+12-04 09:41:16.137  1245  1245 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.autofill.operation.AutofillImeRegisterTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-04 09:41:16.200   662   997 I AppsFilter: interaction: PackageSetting{8b8b65c com.android.microdroid.empty_payload/10209} -> PackageSetting{29e293e com.android.chrome/10150} BLOCKED
+12-04 09:41:16.200   662   997 I AppsFilter: interaction: PackageSetting{9cce579 org.moqui.phone/10218} -> PackageSetting{29e293e com.android.chrome/10150} BLOCKED
+12-04 09:41:16.200   662   997 I AppsFilter: interaction: PackageSetting{274c6c7 org.moqui.mobile.test/10217} -> PackageSetting{29e293e com.android.chrome/10150} BLOCKED
+12-04 09:41:16.262 27831 27853 I moqui-mobile: moqui_mobile: moqui-mobile: paused, the mirror stopped
+12-04 09:41:16.272   662  1742 I AppsFilter: interaction: PackageSetting{8b8b65c com.android.microdroid.empty_payload/10209} -> PackageSetting{87f1fb4 com.android.chrome/10150} BLOCKED
+12-04 09:41:16.272   662  1742 I AppsFilter: interaction: PackageSetting{9cce579 org.moqui.phone/10218} -> PackageSetting{87f1fb4 com.android.chrome/10150} BLOCKED
+12-04 09:41:16.272   662  1742 I AppsFilter: interaction: PackageSetting{274c6c7 org.moqui.mobile.test/10217} -> PackageSetting{87f1fb4 com.android.chrome/10150} BLOCKED
+12-04 09:41:16.374 27831 27836 I rg.moqui.mobile: Background concurrent mark compact GC freed 8255KB AllocSpace bytes, 100(19MB) LOS objects, 49% free, 5761KB/11MB, paused 106us,12.699ms total 254.944ms
+12-04 09:41:16.530 28082 28082 I cr_MultiInstance: Removed invalid instance data. Removed tasks-instance mappings: [instanceId: 0 taskId: 330] and shared prefs for instances: [] and inactive instances in excess of the closed instance limit: [0] and expired instances: []
+12-04 09:41:16.565 28082 28082 V AutofillManager: notifyValueChanged(1073741824): ignoring on state UNKNOWN
+12-04 09:41:16.595 28082 28082 V AutofillClientController: onActivityResumed()
+12-04 09:41:16.595 28082 28082 V AutofillClientController: onActivityPostResumed()
+12-04 09:41:16.595 28082 28082 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:41:16.595 28082 28082 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:41:16.847  1245  1245 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.credential.manager.service.firstparty.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-04 09:41:16.847  1245  1245 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.credential.manager.service.firstparty.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-04 09:41:16.994 28082 28082 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-04 09:41:17.001 28082 28082 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:41:17.001 28082 28082 V Application: getAutofillClient(): found top resumed activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@ca54cf
+12-04 09:41:17.002 28082 28082 V AutofillManager: receiver results: flags=7 enabled=true, enabledForAugmentedOnly: false
+12-04 09:41:17.101 28082 28082 V AutofillManager: notifyValueChanged(1073741824): ignoring on state UNKNOWN
+12-04 09:41:17.108 28082 28082 I cr_InactivityTracker: Last background time read from the SharedPreference is:1796398862047.
+12-04 09:41:17.109 28082 28082 I cr_InactivityTracker: Last visible time read from the SharedPreference is:1796398861235.
+12-04 09:41:17.117 28082 28082 I cr_InactivityTracker: Last visible time read from the SharedPreference is:1796398877109.
+12-04 09:41:17.174 28082 28082 V AutofillManager: receiver results: flags=7 enabled=true, enabledForAugmentedOnly: false
+12-04 09:41:17.418 28082 28082 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:41:17.419 28082 28082 V Application: getAutofillClient(): found top resumed activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@ca54cf
+12-04 09:41:17.424 28082 28082 I cr_A11yState: New AccessibilityState: State{isComplexUserInteractionServiceEnabled=false, isTouchExplorationEnabled=false, isPerformGesturesEnabled=false, isAnyAccessibilityServiceEnabled=false, isAccessibilityToolPresent=false, isTextShowPasswordEnabled=true, isOnlyAutofillRunning=false, isOnlyPasswordManagersEnabled=false, isKnownScreenReaderEnabled=false, isSamsungTalkBackEnabled=false}
+12-04 09:41:17.453 27831 27831 D WM-WorkerWrapper: Starting work for org.moqui.mobile.FlushWorker
+12-04 09:41:17.459 10629 10629 D ActivityThread: Package [org.moqui.mobile] reported as REPLACED, but missing application info. Assuming REMOVED.
+12-04 09:41:17.463 10629 10629 D ActivityThread: Package [org.moqui.mobile] reported as REPLACED, but missing application info. Assuming REMOVED.
+12-04 09:41:17.464   662  2015 D ConnectivityService: requestNetwork for uid/pid:10220/27831 activeRequest: null callbackRequest: 1368 [NetworkRequest [ REQUEST id=1369, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC
+12-04 09:41:17.469 27831 28252 I moqui-mobile: Outbox: a background send ran (round 0)
+12-04 09:41:17.470   662   801 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=1369, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]

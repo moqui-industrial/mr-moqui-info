@@ -1,0 +1,28 @@
+12-04 09:42:02.203   662   848 V Biometrics/AcquisitionClient: Acquired: 0 0, shouldSend: true
+12-04 09:42:02.204   897 24119 D BiometricStatusRepositoryImpl: authenticationState updated: Acquired(biometricSourceType=FINGERPRINT, requestReason=BiometricPromptAuthentication, acquiredInfo=0)
+12-04 09:42:02.205   897   897 D BiometricStatusRepositoryImpl: fingerprintAuthenticationState updated: Acquired(biometricSourceType=FINGERPRINT, requestReason=BiometricPromptAuthentication, acquiredInfo=0)
+12-04 09:42:02.205   662   784 D BiometricService/AuthSession: sensorId: 0 acquiredInfo: 0 message: null
+12-04 09:42:02.206   662   848 V BiometricLogger: Authentication latency: -1
+12-04 09:42:02.206   662   848 W BiometricFrameworkStatsLogger: found a negative latency : -1
+12-04 09:42:02.206   662   848 V Biometrics/AuthenticationClient: onAuthenticated(true), ID:1, Owner: org.moqui.mobile, isBP: true, listener: com.android.server.biometrics.sensors.ClientMonitorCallbackConverter@6ce7792, requireConfirmation: false, user: 0, clientMonitor: {[204] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=686157642, requestId=76, userId=0}
+12-04 09:42:02.206   662   848 V BiometricUtils: Checking if the authenticating is in background, clientPackage:org.moqui.mobile
+12-04 09:42:02.208   662   848 D BaseClientMonitor: marking operation as done: {[204] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=686157642, requestId=76, userId=0}
+12-04 09:42:02.209   662   848 D Biometrics/AuthenticationClient: Skipping addAuthToken
+12-04 09:42:02.209   662   784 V BiometricService: handleAuthenticationSucceeded(), sensorId: 0
+12-04 09:42:02.209   662   848 D BiometricStateCallback: Client finished, state updated to 0, client {[204] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=686157642, requestId=76, userId=0}
+12-04 09:42:02.209   662   848 D BiometricSchedulerOperation: [Finished / destroy]: {[204] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=686157642, requestId=76, userId=0}
+12-04 09:42:02.209   897   897 D AuthController: onBiometricAuthenticated: 
+12-04 09:42:02.210   662   848 D BiometricScheduler: [Finishing] {[204] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=686157642, requestId=76, userId=0}, success: true
+12-04 09:42:02.210   897 24119 D BiometricStatusRepositoryImpl: authenticationState updated: Succeeded(biometricSourceType=FINGERPRINT, isStrongBiometric=true, requestReason=BiometricPromptAuthentication, userId=0)
+12-04 09:42:02.210   662   848 D BiometricScheduler: No operations, returning to idle
+12-04 09:42:02.211   897 24119 D BiometricStatusRepositoryImpl: authenticationState updated: Stopped(biometricSourceType=FINGERPRINT, requestReason=NotRunning)
+12-04 09:42:02.213   897   897 D BiometricStatusRepositoryImpl: fingerprintAuthenticationState updated: Succeeded(biometricSourceType=FINGERPRINT, isStrongBiometric=true, requestReason=BiometricPromptAuthentication, userId=0)
+12-04 09:42:02.213   897   897 D BiometricStatusRepositoryImpl: fingerprintAuthenticationState updated: Stopped(biometricSourceType=FINGERPRINT, requestReason=NotRunning)
+12-04 09:42:02.952 28694 28694 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-04 09:42:03.087   662   784 V BiometricService/AuthSession: Dismissed! Modality: 1, User: 0, IsCrypto: true, Action: 2, Client: 2, Reason: 4, Error: 0, Latency: 5746, SessionId: 58302
+12-04 09:42:03.088   897   897 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=com.android.systemui.biometrics.AuthContainerView$$ExternalSyntheticLambda4@9bba670
+12-04 09:42:03.088   662   784 D BiometricService/AuthSession: addAuthToken: 0
+12-04 09:42:03.088   662   784 D BiometricService/AuthSession: Cancelling sensorId: 0
+12-04 09:42:03.089   662   848 D BiometricScheduler: cancelAuthenticationOrDetection, requestId: 76
+12-04 09:42:03.123  1412  1412 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1614 onStartInput(EditorInfo{EditorInfo{packageName=org.moqui.mobile, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[], initialToolType=0}}, false)
+12-04 09:42:05.203 28726 28726 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])

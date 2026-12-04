@@ -1,0 +1,60 @@
+12-04 09:43:47.168   662   848 V Biometrics/AcquisitionClient: Acquired: 0 0, shouldSend: true
+12-04 09:43:47.169   897  2954 D BiometricStatusRepositoryImpl: authenticationState updated: Acquired(biometricSourceType=FINGERPRINT, requestReason=BiometricPromptAuthentication, acquiredInfo=0)
+12-04 09:43:47.169   662   784 D BiometricService/AuthSession: sensorId: 0 acquiredInfo: 0 message: null
+12-04 09:43:47.170   662   848 V BiometricLogger: Authentication latency: -1
+12-04 09:43:47.170   662   848 W BiometricFrameworkStatsLogger: found a negative latency : -1
+12-04 09:43:47.170   897   897 D BiometricStatusRepositoryImpl: fingerprintAuthenticationState updated: Acquired(biometricSourceType=FINGERPRINT, requestReason=BiometricPromptAuthentication, acquiredInfo=0)
+12-04 09:43:47.170   662   848 V Biometrics/AuthenticationClient: onAuthenticated(true), ID:1, Owner: org.moqui.mobile, isBP: true, listener: com.android.server.biometrics.sensors.ClientMonitorCallbackConverter@babf718, requireConfirmation: false, user: 0, clientMonitor: {[208] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=76956758, requestId=80, userId=0}
+12-04 09:43:47.170   662   848 V BiometricUtils: Checking if the authenticating is in background, clientPackage:org.moqui.mobile
+12-04 09:43:47.172   662   848 D BaseClientMonitor: marking operation as done: {[208] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=76956758, requestId=80, userId=0}
+12-04 09:43:47.172   662   848 D Biometrics/AuthenticationClient: Skipping addAuthToken
+12-04 09:43:47.172   662   784 V BiometricService: handleAuthenticationSucceeded(), sensorId: 0
+12-04 09:43:47.172   662   848 D BiometricStateCallback: Client finished, state updated to 0, client {[208] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=76956758, requestId=80, userId=0}
+12-04 09:43:47.172   662   848 D BiometricSchedulerOperation: [Finished / destroy]: {[208] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=76956758, requestId=80, userId=0}
+12-04 09:43:47.172   897   897 D AuthController: onBiometricAuthenticated: 
+12-04 09:43:47.173   662   848 D BiometricScheduler: [Finishing] {[208] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=76956758, requestId=80, userId=0}, success: true
+12-04 09:43:47.173   897 13135 D BiometricStatusRepositoryImpl: authenticationState updated: Succeeded(biometricSourceType=FINGERPRINT, isStrongBiometric=true, requestReason=BiometricPromptAuthentication, userId=0)
+12-04 09:43:47.173   662   848 D BiometricScheduler: No operations, returning to idle
+12-04 09:43:47.173   897 13135 D BiometricStatusRepositoryImpl: authenticationState updated: Stopped(biometricSourceType=FINGERPRINT, requestReason=NotRunning)
+12-04 09:43:47.175   897   897 D BiometricStatusRepositoryImpl: fingerprintAuthenticationState updated: Succeeded(biometricSourceType=FINGERPRINT, isStrongBiometric=true, requestReason=BiometricPromptAuthentication, userId=0)
+12-04 09:43:47.175   897   897 D BiometricStatusRepositoryImpl: fingerprintAuthenticationState updated: Stopped(biometricSourceType=FINGERPRINT, requestReason=NotRunning)
+12-04 09:43:47.389 29911 29989 D ProfileInstaller: Installing profile for org.moqui.mobile
+12-04 09:43:47.903 29992 29992 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-04 09:43:48.053   662   784 V BiometricService/AuthSession: Dismissed! Modality: 1, User: 0, IsCrypto: true, Action: 2, Client: 2, Reason: 4, Error: 0, Latency: 3739, SessionId: 291497
+12-04 09:43:48.053   897   897 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=com.android.systemui.biometrics.AuthContainerView$$ExternalSyntheticLambda4@b1c962d
+12-04 09:43:48.054   662   784 D BiometricService/AuthSession: addAuthToken: 0
+12-04 09:43:48.054   662   784 D BiometricService/AuthSession: Cancelling sensorId: 0
+12-04 09:43:48.054   662   848 D BiometricScheduler: cancelAuthenticationOrDetection, requestId: 80
+12-04 09:43:48.102  1412  1412 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1614 onStartInput(EditorInfo{EditorInfo{packageName=org.moqui.mobile, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[], initialToolType=0}}, false)
+12-04 09:43:49.956 29911 29911 V AutofillManager: requestHideFillUi(null): anchor = null
+12-04 09:43:49.997 28082 28082 V AutofillManager: onAuthenticationResult(): authId= 12976128, data=Intent { xflg=0x4 (has extras) }
+12-04 09:43:50.001   662   972 D AutofillSession: setAuthenticationResultLocked(): id= 12976128, data=Bundle[mParcelledData.dataSize=400]
+12-04 09:43:50.002   662   972 D AutofillSession: setAuthenticationResultLocked(): result=Dataset[noId, fieldIds=[6:i65536@1734026745, 6:i65537@1734026745], fieldValues=[[type=1, value=6_chars], [type=1, value=13_chars]], fieldPresentations=2, fieldDialogPresentations=2, fieldInlinePresentations=2, fieldInlineTooltipInlinePresentations=2, fieldFilters=2, autofillDatatypes=[null, null]], clientState=null, authenticationId=12976128
+12-04 09:43:50.002   662   972 D AutofillSession: setAuthenticationResultLocked(): received Dataset from authentication flow
+12-04 09:43:50.002   662   972 V AutofillManagerServiceImpl: pccEnabled: false
+12-04 09:43:50.002   662   972 V AutofillManagerServiceImpl: pccEnabled: false
+12-04 09:43:50.002   662   972 V AutofillSession: PCC classification is disabled
+12-04 09:43:50.002   662   972 D AutofillSession: autoFill(): requestId=198; datasetIdx=0; dataset=Dataset[noId, fieldIds=[6:i65536@1734026745, 6:i65537@1734026745], fieldValues=[[type=1, value=6_chars], [type=1, value=13_chars]], fieldPresentations=2, fieldDialogPresentations=2, fieldInlinePresentations=2, fieldInlineTooltipInlinePresentations=2, fieldFilters=2, autofillDatatypes=[null, null]]
+12-04 09:43:50.002   662   972 V AutofillSession: autofillApp(): view 6:i65536@1734026745 waiting auth
+12-04 09:43:50.002   662   972 V AutofillSession: autofillApp(): view 6:i65537@1734026745 waiting auth
+12-04 09:43:50.002   662   972 V AutofillSession: Total views to be autofilled: 2
+12-04 09:43:50.002   662   972 D AutofillSession: autoFillApp(): the buck is on the app: Dataset[noId, fieldIds=[6:i65536@1734026745, 6:i65537@1734026745], fieldValues=[[type=1, value=6_chars], [type=1, value=13_chars]], fieldPresentations=2, fieldDialogPresentations=2, fieldInlinePresentations=2, fieldInlineTooltipInlinePresentations=2, fieldFilters=2, autofillDatatypes=[null, null]]
+12-04 09:43:50.004   662  1264 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:43:50.004 28082 28082 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:43:50.004 28082 28082 V Application: getAutofillClient(): found top resumed activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@ca54cf
+12-04 09:43:50.004 28082 28082 I cr_A11yState: New AccessibilityState: State{isComplexUserInteractionServiceEnabled=false, isTouchExplorationEnabled=false, isPerformGesturesEnabled=false, isAnyAccessibilityServiceEnabled=false, isAccessibilityToolPresent=false, isTextShowPasswordEnabled=true, isOnlyAutofillRunning=false, isOnlyPasswordManagersEnabled=false, isKnownScreenReaderEnabled=false, isSamsungTalkBackEnabled=false}
+12-04 09:43:50.010 28082 28082 V AutofillClientController: onActivityResumed()
+12-04 09:43:50.013 28082 28082 I cr_InactivityTracker: Last background time read from the SharedPreference is:1796399024061.
+12-04 09:43:50.017 28082 28082 I cr_InactivityTracker: Last visible time read from the SharedPreference is:1796399017543.
+12-04 09:43:50.017 28082 28082 V AutofillClientController: onActivityPostResumed()
+12-04 09:43:50.017 28082 28082 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:43:50.018 28082 28082 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:43:50.020 28082 28082 V AutofillManager: autofill() ids:[6:i65536@1734026745, 6:i65537@1734026745] isRefill:false
+12-04 09:43:50.027 28082 28082 V AutofillManager: notifyValueChanged() virtual view autofilled successfully:65536 value:[type=1, value=6_chars]
+12-04 09:43:50.027   662   972 V AutofillSession: View autofilled: 6:i65536@1734026745
+12-04 09:43:50.027   662   972 V PresentationStatsEventLogger: Logging autofill for id:6:i65536@1734026745
+12-04 09:43:50.027 28082 28082 V AutofillManager: updateSessionLocked(): id=6:i65536, bounds=null, value=[type=1, value=6_chars], action=4, flags=0
+12-04 09:43:50.027 28082 28082 V AutofillManager: notifyValueChanged() virtual view autofilled successfully:65537 value:[type=1, value=13_chars]
+12-04 09:43:50.027 28082 28082 V AutofillManager: updateSessionLocked(): id=6:i65537, bounds=null, value=[type=1, value=13_chars], action=4, flags=0
+12-04 09:43:50.027   662   972 V AutofillSession: updateLocked(6:i65536@1734026745): id=1734026745, action=VALUE_CHANGED, flags=0, mCurrentViewId=6:i65536@1734026745, mExpiredResponse=false, viewState=ViewState: [id=6:i65536@1734026745, state:816, autofilledValue:[type=1, value=6_chars], virtualBounds:Rect(10, 368 - 220, 391)]
+12-04 09:43:50.027   662   972 W PresentationStatsEventLogger: Bad view state for: -1, state: ViewState: [id=6:i65536@1734026745, state:816, currentValue:[type=1, value=6_chars], autofilledValue:[type=1, value=6_chars], virtualBounds:Rect(10, 368 - 220, 391)]

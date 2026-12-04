@@ -1,0 +1,54 @@
+12-04 09:44:26.663  1024  1024 I NotificationListener: received notification removed event - org.moqui.mobile#UserHandle{0},category=-1
+12-04 09:44:26.778 29911 30402 I moqui-mobile: moqui_mobile: moqui-mobile: paused, the mirror stopped
+12-04 09:44:26.792   662  1263 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:44:26.846 32603 32603 D ActivityThread: Package [org.moqui.mobile] reported as REPLACED, but missing application info. Assuming REMOVED.
+12-04 09:44:26.847 32603 32603 D ActivityThread: Package [org.moqui.mobile] reported as REPLACED, but missing application info. Assuming REMOVED.
+12-04 09:44:26.847 32603 32603 D ActivityThread: Package [org.moqui.mobile] reported as REPLACED, but missing application info. Assuming REMOVED.
+12-04 09:44:26.847 32603 32603 D ActivityThread: Package [org.moqui.mobile] reported as REPLACED, but missing application info. Assuming REMOVED.
+12-04 09:44:27.068   897   897 W NotifRow: cancelAppearDrawing childKey: 0|org.moqui.mobile|2084278564|null|10220 wasDrawing:false
+12-04 09:44:27.069   897   897 W NotifRow: cancelAppearDrawing childKey: 0|org.moqui.mobile|2134611421|null|10220 wasDrawing:false
+12-04 09:44:27.161 30550 30550 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-04 09:44:27.437 29911 29911 D WM-WorkerWrapper: Starting work for org.moqui.mobile.FlushWorker
+12-04 09:44:27.442 29911 30572 I moqui-mobile: Outbox: a background send ran (round 0)
+12-04 09:44:27.444   662  1738 D ConnectivityService: requestNetwork for uid/pid:10220/29911 activeRequest: null callbackRequest: 1391 [NetworkRequest [ REQUEST id=1392, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC
+12-04 09:44:27.447   662   801 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=1392, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:44:27.447   662   801 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1392, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:44:27.448   662   801 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1392, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:44:27.448   662   801 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1392, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:44:27.454 29911 29929 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=43ee50e7-eb1f-442a-ab55-da327fa71ec5, tags={ org.moqui.mobile.FlushWorker } ]
+12-04 09:44:27.464 29911 29928 D WM-WorkerWrapper: org.moqui.mobile.FlushWorker is not in ENQUEUED state. Nothing more to do
+12-04 09:44:28.452   662   717 I AppsFilter: interaction: PackageSetting{8b8b65c com.android.microdroid.empty_payload/10209} -> PackageSetting{d98e9f3 org.moqui.mobile/10220} BLOCKED
+12-04 09:44:28.457   662   853 D ShortcutService: changing package: org.moqui.mobile userId=0
+12-04 09:44:28.484   662   691 V AutofillManagerService: onPackageModified(): org.moqui.mobile
+12-04 09:44:28.484  1024  1069 D PackageUpdatedTask: Package updated: mOp=UPDATE packages=[org.moqui.mobile], user=UserHandle{0}
+12-04 09:44:28.485  1578 30574 I AiAiEcho: AppIndexer Package:[org.moqui.mobile] UserProfile:[0] Enabled:[true].
+12-04 09:44:28.485  1578 30574 I AiAiEcho: AppFetcherImplV2 updateApps package:[org.moqui.mobile], userId:[0], reason:[package is updated.].
+12-04 09:44:28.524  1024  1069 D AlphabeticIndexCompat: computeSectionName: cs: MR-Moqui sectionName: M
+12-04 09:44:30.772 30588 30588 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-04 09:44:32.903   662   728 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:44:32.907 25132 25132 D ActivityThread: Package [org.moqui.mobile] reported as REPLACED, but missing application info. Assuming REMOVED.
+12-04 09:44:32.907 25132 25132 D ActivityThread: Package [org.moqui.mobile] reported as REPLACED, but missing application info. Assuming REMOVED.
+12-04 09:44:32.909 25132 25132 D ActivityThread: Package [org.moqui.mobile] reported as REPLACED, but missing application info. Assuming REMOVED.
+12-04 09:44:32.909 25132 25132 D ActivityThread: Package [org.moqui.mobile] reported as REPLACED, but missing application info. Assuming REMOVED.
+12-04 09:44:32.936 25132 24986 D ShortcutLoader: [z9zsq] querying direct share targets for user UserHandle{0}
+12-04 09:44:32.955 25132 30626 I APSResolverComparator: handleSortedAppTargets, sortedAppTargets #0: ComponentInfo{org.moqui.mobile/org.moqui.mobile.MainActivity}
+12-04 09:44:32.955 25132 30626 I APSResolverComparator: handleSortedAppTargets, sortedAppTargets #2: ComponentInfo{org.moqui.phone/org.moqui.simsms.SimComposeActivity}
+12-04 09:44:32.955 25132 30626 I APSResolverComparator: handleSortedAppTargets, sortedAppTargets #4: ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.common.shareitem.UploadMenuActivity}
+12-04 09:44:32.955 25132 30626 I APSResolverComparator: handleSortedAppTargets, sortedAppTargets #6: ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.ui.conversationlist.ShareIntentActivity}
+12-04 09:44:32.955 25132 30626 I APSResolverComparator: handleSortedAppTargets, sortedAppTargets #11: ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.search.lens.LensShareEntryPointActivity}
+12-04 09:44:32.955 25132 30626 I APSResolverComparator: handleSortedAppTargets, sortedAppTargets #12: ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.saves.savefeature.sharereceiver.SavesShareReceiverWithImageType}
+12-04 09:44:32.958 25132 25132 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-04 09:44:32.958 25132 25132 V TextView: notifyAutoFillManagerAfterTextChanged
+12-04 09:44:32.958 25132 25132 V AutofillManager: notifyValueChanged(1073741824): ignoring on state UNKNOWN
+12-04 09:44:32.961 25132 25132 V AutofillClientController: onActivityResumed()
+12-04 09:44:32.961 25132 25132 V AutofillClientController: onActivityPostResumed()
+12-04 09:44:32.961 25132 25132 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:44:32.961 25132 25132 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:44:32.961 25132 30621 D ImageLoader: failed to load content://com.android.externalstorage.documents/document/primary%3APictures%2Fautofill-walk-share.png preview
+12-04 09:44:33.003 25132 25132 I ResolverListAdapter: Add DisplayResolveInfo component: ComponentInfo{org.moqui.mobile/org.moqui.mobile.MainActivity}, intent component: ComponentInfo{org.moqui.mobile/org.moqui.mobile.MainActivity}
+12-04 09:44:33.003 25132 25132 I ResolverListAdapter: Add DisplayResolveInfo component: ComponentInfo{org.moqui.phone/org.moqui.simsms.SimComposeActivity}, intent component: ComponentInfo{org.moqui.phone/org.moqui.simsms.SimComposeActivity}
+12-04 09:44:33.003 25132 25132 I ResolverListAdapter: Add DisplayResolveInfo component: ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.common.shareitem.UploadMenuActivity}, intent component: ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.common.shareitem.UploadMenuActivity}
+12-04 09:44:33.003 25132 25132 I ResolverListAdapter: Add DisplayResolveInfo component: ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.ui.conversationlist.ShareIntentActivity}, intent component: ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.ui.conversationlist.ShareIntentActivity}
+12-04 09:44:33.004 25132 25132 I ResolverListAdapter: Add DisplayResolveInfo component: ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.search.lens.LensShareEntryPointActivity}, intent component: ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.search.lens.LensShareEntryPointActivity}
+12-04 09:44:33.004 25132 25132 I ResolverListAdapter: Add DisplayResolveInfo component: ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.saves.savefeature.sharereceiver.SavesShareReceiverWithImageType}, intent component: ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.saves.savefeature.sharereceiver.SavesShareReceiverWithImageType}
+12-04 09:44:33.032 30615 30615 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])

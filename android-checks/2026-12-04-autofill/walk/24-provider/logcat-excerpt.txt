@@ -1,0 +1,31 @@
+12-04 09:44:37.855   662   972 I ActivityTaskManager: START u0 {act=android.settings.CREDENTIAL_PROVIDER dat=package: flg=0x10000000 xflg=0x4 cmp=com.android.settings/.Settings$AccountDashboardActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-04 09:44:37.859 29911 30402 I moqui-mobile: moqui_mobile: moqui-mobile: paused, the mirror stopped
+12-04 09:44:37.878   662   729 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:44:38.046 30709 30709 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-04 09:44:38.054 30708 30708 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.credentials.CredentialManagerPreferenceController
+12-04 09:44:38.335 30708 30708 I DynamicDenylistManager: clearSharedPreferences()
+12-04 09:44:38.466   662   728 D ConnectivityService: requestNetwork for uid/pid:10220/29911 activeRequest: null callbackRequest: 1393 [NetworkRequest [ REQUEST id=1394, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC
+12-04 09:44:38.471   662   801 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=1394, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:44:38.471   662   801 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1394, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:44:38.471   662   801 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1394, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:44:38.471   662   801 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1394, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:44:38.475 29911 29911 D WM-WorkerWrapper: Starting work for org.moqui.mobile.FlushWorker
+12-04 09:44:38.478 29911 30750 I moqui-mobile: Outbox: a background send ran (round 0)
+12-04 09:44:38.479 29911 29929 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=7c56733d-1cba-423a-8e36-0d119a03cbb3, tags={ org.moqui.mobile.FlushWorker } ]
+12-04 09:44:39.471   662   717 I AppsFilter: interaction: PackageSetting{8b8b65c com.android.microdroid.empty_payload/10209} -> PackageSetting{9d840c1 org.moqui.mobile/10220} BLOCKED
+12-04 09:44:39.474   662   853 D ShortcutService: changing package: org.moqui.mobile userId=0
+12-04 09:44:39.487  1024  1069 D PackageUpdatedTask: Package updated: mOp=UPDATE packages=[org.moqui.mobile], user=UserHandle{0}
+12-04 09:44:39.488  1578 30575 I AiAiEcho: AppIndexer Package:[org.moqui.mobile] UserProfile:[0] Enabled:[true].
+12-04 09:44:39.488  1578 30575 I AiAiEcho: AppFetcherImplV2 updateApps package:[org.moqui.mobile], userId:[0], reason:[package is updated.].
+12-04 09:44:39.488   662   691 V AutofillManagerService: onPackageModified(): org.moqui.mobile
+12-04 09:44:39.518  1024  1069 D AlphabeticIndexCompat: computeSectionName: cs: MR-Moqui sectionName: M
+12-04 09:44:40.306   662   683 D AutofillManagerService: Close system dialogs
+12-04 09:44:40.312   662   684 V AutofillUI: hideSaveUiUiThread(): mSaveUi=null, callback=null, mCallback=Session: [id=20237500, component=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}, state=STATE_ACTIVE]
+12-04 09:44:40.315   662   728 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:44:40.340  1024  1024 I NotificationListener: Handling notification state refresh for org.moqui.mobile#0
+12-04 09:44:40.340  1024  1024 I NotificationListener: Handling notification state refresh for org.moqui.mobile#0
+12-04 09:44:40.410   662   679 I AppsFilter: interaction: PackageSetting{8b8b65c com.android.microdroid.empty_payload/10209} -> PackageSetting{61ac000 com.android.chrome/10150} BLOCKED
+12-04 09:44:40.410   662   679 I AppsFilter: interaction: PackageSetting{9cce579 org.moqui.phone/10218} -> PackageSetting{61ac000 com.android.chrome/10150} BLOCKED
+12-04 09:44:40.410   662   679 I AppsFilter: interaction: PackageSetting{274c6c7 org.moqui.mobile.test/10217} -> PackageSetting{61ac000 com.android.chrome/10150} BLOCKED
+12-04 09:44:40.562   662   781 D AutofillSession: handling death of Token{40d2f69 ActivityRecord{71493171 u0 com.android.chrome/com.google.android.apps.chrome.Main t336 f} isExiting}} when saving=false
+12-04 09:44:40.563   662   684 D AutofillUI: destroySaveUiUiThread(): already destroyed

@@ -1,0 +1,60 @@
+12-04 09:43:37.365   662  1818 I ActivityManager: Force stopping org.moqui.mobile appid=10220 user=0: from pid 29832
+12-04 09:43:37.369   662  1818 I ActivityManager: Killing 28582:org.moqui.mobile/u0a220 (adj 0): stop org.moqui.mobile due to from pid 29832
+12-04 09:43:37.375   662  1818 W ActivityTaskManager: Force removing ActivityRecord{120318985 u0 org.moqui.mobile/.MainActivity t339 f}}: app died, no saved state
+12-04 09:43:37.404   662  1818 I AppsFilter: interaction: PackageSetting{8b8b65c com.android.microdroid.empty_payload/10209} -> PackageSetting{78bfb02 org.moqui.mobile/10220} BLOCKED
+12-04 09:43:37.410  1022  1022 D CarrierSvcBindHelper: onHandleForceStop: [org.moqui.mobile]
+12-04 09:43:37.413   662   691 D AutofillManagerService: Removing service for user 0 because package org.moqui.mobile is being restarted
+12-04 09:43:37.413   662   691 V AutofillManagerServiceImpl: destroyLocked()
+12-04 09:43:37.413   662   691 V AutofillManagerServiceImpl: reset autofill service in ExtServices.
+12-04 09:43:37.414   662   691 V AutofillManagerService: onServicePackageRestarted(0)
+12-04 09:43:37.415 28082 28102 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:43:37.415 28082 28102 V Application: getAutofillClient(): found top resumed activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@ca54cf
+12-04 09:43:37.425   662   807 D ConnectivityService: releasing NetworkRequest [ REQUEST id=1371, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ] (release request)
+12-04 09:43:37.425   662   807 D ConnectivityService: releasing NetworkRequest [ REQUEST id=1373, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ] (release request)
+12-04 09:43:37.426 28082 28082 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:43:37.426   662   969 E BiometricService/AuthSession: Binder died, session: State: 7, cancelled: false, isCrypto: true, PreAuthInfo: BiometricRequested: true, StrengthRequested: 15, CredentialRequested: true, Eligible:{0 }, Ineligible:{}, CredentialAvailable: true, , requestId: 79
+12-04 09:43:37.426 28082 28082 V Application: getAutofillClient(): found top resumed activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@ca54cf
+12-04 09:43:37.427   662   784 W BiometricService: handleClientDied: AuthSession is not current
+12-04 09:43:37.434   662   969 E AutofillManagerService: isServiceEnabled(): failed java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.String com.android.server.infra.AbstractPerUserSystemService.getServicePackageName()' on a null object reference
+12-04 09:43:37.435 28082 28082 I cr_A11yState: New AccessibilityState: State{isComplexUserInteractionServiceEnabled=false, isTouchExplorationEnabled=false, isPerformGesturesEnabled=false, isAnyAccessibilityServiceEnabled=false, isAccessibilityToolPresent=false, isTextShowPasswordEnabled=true, isOnlyAutofillRunning=false, isOnlyPasswordManagersEnabled=false, isKnownScreenReaderEnabled=false, isSamsungTalkBackEnabled=false}
+12-04 09:43:37.439   662  2018 V ActivityManager: Got obituary of 28582:org.moqui.mobile
+12-04 09:43:37.446 28082 28082 V AutofillClientController: onActivityResumed()
+12-04 09:43:37.447 28082 28082 I cr_InactivityTracker: Last background time read from the SharedPreference is:1796399006865.
+12-04 09:43:37.449 28082 28082 I cr_InactivityTracker: Last visible time read from the SharedPreference is:1796399006314.
+12-04 09:43:37.449 28082 28082 V AutofillClientController: onActivityPostResumed()
+12-04 09:43:37.449 28082 28082 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:43:37.450 28082 28082 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:43:37.469 28082 28082 V AutofillManager: setState(31: DEBUG|ENABLED|RESET_CLIENT|RESET_SESSION|VERBOSE)
+12-04 09:43:37.469   662   729 V AutofillManagerService: removeClient(): no service for 0
+12-04 09:43:37.469 28082 28082 V AutofillManager: setState(31: DEBUG|ENABLED|RESET_CLIENT|RESET_SESSION|VERBOSE)
+12-04 09:43:37.469   662   729 V AutofillManagerService: removeClient(): no service for 0
+12-04 09:43:37.475   662   729 V AutofillManagerService: getFillEventHistory(): no service for 0
+12-04 09:43:37.487   662  2018 V AutofillManagerService: getAutofillServiceComponentName(): no service for 0
+12-04 09:43:37.487 28082 28082 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:43:37.487 28082 28082 V Application: getAutofillClient(): found focused activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@ca54cf
+12-04 09:43:37.487   662   684 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-04 09:43:37.487   662  2018 V AutofillManagerServiceImpl: updateLocked(u=0): wasEnabled=false, mSetupComplete=true, disabled=false, mDisabled=false
+12-04 09:43:37.489   662  2018 D AutofillManagerServiceImpl: Set component for user 0 as ComponentInfo{org.moqui.mobile/org.moqui.mobile.MoquiAutofillService} and info as ServiceInfo{1aca964 org.moqui.mobile.MoquiAutofillService}
+12-04 09:43:37.489   662  2018 V AutofillManagerServiceImpl: isAugmentedAutofillService(): setupCompleted=true, disabled=false, augmentedService=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+12-04 09:43:37.489   662  2018 V AutofillManagerServiceImpl: updateRemoteAugmentedAutofillService(): true
+12-04 09:43:37.489   662  2018 V AutofillManagerServiceImpl: getRemoteAugmentedAutofillServiceLocked(): ComponentInfo{com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService}
+12-04 09:43:37.489   662  2018 V RemoteInlineSuggestionRenderService: getServiceComponentName(): ComponentInfo{com.google.android.ext.services/android.ext.services.autofill.InlineSuggestionRenderServiceImpl}
+12-04 09:43:37.489 28082 28082 V AutofillManager: receiver results: flags=7 enabled=true, enabledForAugmentedOnly: false
+12-04 09:43:37.489  1578  1578 D AugmentedAutofillService: handleOnConnected(): debug=true, verbose=true
+12-04 09:43:37.490   662  2018 V AutofillManagerServiceImpl: setAugmentedAutofillWhitelistLocked(packages=[com.google.android.apps.messaging, com.google.android.apps.maps, com.google.android.dialer], activities=null)
+12-04 09:43:37.490   662  2018 V AutofillManagerServiceImpl: whitelisting packages: [com.google.android.apps.messaging, com.google.android.apps.maps, com.google.android.dialer]and activities: null
+12-04 09:43:37.490  1578  2228 I AiAiAutofill: Connected AiAiAugmentedAutofillService.
+12-04 09:43:37.498 28082 28082 V AutofillManager: cancel() called by app or augmented autofill service
+12-04 09:43:37.498 28082 28082 V AutofillManager: cancelSessionLocked(): UNKNOWN
+12-04 09:43:37.507 28082 28082 V AutofillManager: notifyValueChanged(1073741824): ignoring on state UNKNOWN
+12-04 09:43:37.537 28082 28082 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:43:37.537 28082 28082 V Application: getAutofillClient(): found top resumed activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@ca54cf
+12-04 09:43:37.538 28082 28082 I cr_A11yState: New AccessibilityState: State{isComplexUserInteractionServiceEnabled=false, isTouchExplorationEnabled=false, isPerformGesturesEnabled=false, isAnyAccessibilityServiceEnabled=false, isAccessibilityToolPresent=false, isTextShowPasswordEnabled=true, isOnlyAutofillRunning=false, isOnlyPasswordManagersEnabled=false, isKnownScreenReaderEnabled=false, isSamsungTalkBackEnabled=false}
+12-04 09:43:37.538 28082 28082 V AutofillClientController: onActivityResumed()
+12-04 09:43:37.539 28082 28082 I cr_InactivityTracker: Last background time read from the SharedPreference is:1796399017470.
+12-04 09:43:37.543 28082 28082 I cr_InactivityTracker: Last visible time read from the SharedPreference is:1796399017449.
+12-04 09:43:37.543 28082 28082 V AutofillClientController: onActivityPostResumed()
+12-04 09:43:37.543 28082 28082 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:43:37.543 28082 28082 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:43:37.680 28082 28082 V AutofillManager: receiver results: flags=7 enabled=true, enabledForAugmentedOnly: false
+12-04 09:43:39.221 29872 29872 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])

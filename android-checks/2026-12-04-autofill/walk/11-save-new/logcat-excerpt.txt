@@ -1,0 +1,60 @@
+12-04 09:42:40.601 28582 28582 V AutofillManager: requestHideFillUi(null): anchor = null
+12-04 09:42:40.701   662  1674 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:42:40.703 28082 28082 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:42:40.703 28082 28082 V Application: getAutofillClient(): found top resumed activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@ca54cf
+12-04 09:42:40.704 28082 28082 I cr_A11yState: New AccessibilityState: State{isComplexUserInteractionServiceEnabled=false, isTouchExplorationEnabled=false, isPerformGesturesEnabled=false, isAnyAccessibilityServiceEnabled=false, isAccessibilityToolPresent=false, isTextShowPasswordEnabled=true, isOnlyAutofillRunning=false, isOnlyPasswordManagersEnabled=false, isKnownScreenReaderEnabled=false, isSamsungTalkBackEnabled=false}
+12-04 09:42:40.713 28082 28082 V AutofillClientController: onActivityResumed()
+12-04 09:42:40.716 28082 28082 I cr_InactivityTracker: Last background time read from the SharedPreference is:1796398945381.
+12-04 09:42:40.719 28082 28082 I cr_InactivityTracker: Last visible time read from the SharedPreference is:1796398932844.
+12-04 09:42:40.719 28082 28082 V AutofillClientController: onActivityPostResumed()
+12-04 09:42:40.719 28082 28082 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:42:40.719 28082 28082 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:42:43.290   662   972 W NotificationService: Toast already killed. pkg=org.moqui.mobile token=android.os.BinderProxy@cae26a4
+12-04 09:42:43.826   662   729 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x5 cmp=org.moqui.mobile/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-04 09:42:43.861   662  1818 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:42:43.884 28582 28582 I rg.moqui.mobile: AssetManager2(0x7f496be2b3f8) locale list changing from [] to [en-US]
+12-04 09:42:43.930   662  1674 D ConnectivityService: requestNetwork for uid/pid:10220/28582 activeRequest: null callbackRequest: 1370 [NetworkRequest [ REQUEST id=1371, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL
+12-04 09:42:43.932   662   801 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=1371, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:42:43.933   662   801 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1371, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:42:43.933   662   801 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1371, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:42:43.933   662   801 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1371, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:42:43.941 28582 28582 I rg.moqui.mobile: hiddenapi: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/appcompat/widget/ViewUtils; (domain=app) using reflection: allowed
+12-04 09:42:43.945 28582 28582 V AutofillClientController: onActivityResumed()
+12-04 09:42:43.945 28582 28582 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-04 09:42:43.951 28582 28633 I moqui-push: This build has no Firebase project (no google-services.json): FCM is off
+12-04 09:42:43.977 28582 28582 V AutofillClientController: onActivityPostResumed()
+12-04 09:42:43.977 28582 28582 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:42:43.977 28582 28582 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:42:44.014   662   683 I ActivityTaskManager: Displayed org.moqui.mobile/.MainActivity for user 0: +194ms
+12-04 09:42:44.045 28582 29151 I moqui-mobile: moqui_mobile: moqui-mobile: the client started in /data/user/0/org.moqui.mobile/client, as "MR Moqui on sdk_gphone64_x86_64"
+12-04 09:42:44.047 28582 28582 I rg.moqui.mobile: AssetManager2(0x7f496be35358) locale list changing from [] to [en-US]
+12-04 09:42:44.049 28582 28582 I rg.moqui.mobile: AssetManager2(0x7f496be36f78) locale list changing from [] to [en-US]
+12-04 09:42:44.049 28582 28582 I rg.moqui.mobile: AssetManager2(0x7f496be31e38) locale list changing from [] to [en-US]
+12-04 09:42:44.050 28582 28582 I rg.moqui.mobile: AssetManager2(0x7f496be2c6b8) locale list changing from [] to [en-US]
+12-04 09:42:44.052 28582 28582 I rg.moqui.mobile: AssetManager2(0x7f496be378d8) locale list changing from [] to [en-US]
+12-04 09:42:44.053 28582 28582 I rg.moqui.mobile: AssetManager2(0x7f496be2d978) locale list changing from [] to [en-US]
+12-04 09:42:44.055 28582 28582 W rg.moqui.mobile: Loading /data/app/~~O0Reb09KYu257GX2a237pA==/com.google.android.webview-_dgdkd6TjCTjnW1FL5gtYQ==/oat/x86_64/base.odex non-executable as it requires an image which we failed to load
+12-04 09:42:44.108 28582 28582 I rg.moqui.mobile: AssetManager2(0x7f496be7c1b8) locale list changing from [] to [en-US]
+12-04 09:42:44.164 28582 28582 I rg.moqui.mobile: AssetManager2(0x7f496be74e18) locale list changing from [] to [en-US]
+12-04 09:42:44.165 28582 28582 I rg.moqui.mobile: AssetManager2(0x7f496be71f38) locale list changing from [] to [en-US]
+12-04 09:42:44.215   662   729 I ActivityManager: Start proc 29176:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i83 for  {org.moqui.mobile/org.chromium.content.app.SandboxedProcessService0:0}
+12-04 09:42:44.300   662  1674 D ConnectivityService: requestNetwork for uid/pid:10220/28582 activeRequest: null callbackRequest: 1372 [NetworkRequest [ REQUEST id=1373, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC|LP
+12-04 09:42:44.302   662   801 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=1373, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:42:44.302   662   801 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1373, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:42:44.302   662   801 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1373, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:42:44.302   662   801 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1373, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:42:44.579 28082 28082 I AutofillManager: onInvisibleForAutofill(): expiringResponse
+12-04 09:42:44.579 28082 28082 V AutofillManager: updateSessionLocked(): id=null, bounds=null, value=null, action=5, flags=0
+12-04 09:42:44.583   662  1739 V AutofillManagerServiceImpl: updateSessionLocked(): session gone for 2147483647(10150)
+12-04 09:42:44.671 28582 28582 I Tauri/Console: File:  - Line 570 - Msg: moqui-mobile: the shell's bridge is ready
+12-04 09:42:44.694 28582 28582 E Tauri/Console: File: http://moqui-shell.localhost/ - Line 0 - Msg: Uncaught (in promise) notification.is_permission_granted not allowed. Permissions associated with this command: notification:allow-is-permission-granted, notification:default
+12-04 09:42:44.856 28582 28588 I rg.moqui.mobile: Background concurrent mark compact GC freed 2287KB AllocSpace bytes, 33(4380KB) LOS objects, 49% free, 8201KB/16MB, paused 131us,2.183ms total 169.069ms
+12-04 09:42:44.888 28582 28582 I moqui-mobile: moqui_mobile: moqui-mobile: the shell loaded
+12-04 09:42:44.937 28582 28582 W Tauri/Console: File: http://moqui-shell.localhost/shell/js/shell.js - Line 156 - Msg: no locale catalog [object Object]
+12-04 09:42:45.011 28582 28582 E Tauri/Console: File: http://moqui-app.localhost/qapps/Commons/Vault - Line 0 - Msg: Uncaught (in promise) notification.is_permission_granted not allowed. Permissions associated with this command: notification:allow-is-permission-granted, notification:default
+12-04 09:42:45.208 28582 28582 I Tauri/Console: File: http://moqui-app.localhost/js/WebrootVue.qvt.js - Line 886 - Msg: loadComponent /ssstatic/lib/QuickSearch.qvue?_uiType=mobile
+12-04 09:42:45.208 28582 28582 I Tauri/Console: File: http://moqui-app.localhost/js/WebrootVue.qvt.js - Line 886 - Msg: loadComponent /ssstatic/lib/MyAccountNav.qvue?_uiType=mobile
+12-04 09:42:45.259 28582 28582 I Tauri/Console: File: http://moqui-app.localhost/js/WebrootVue.qvt.js - Line 886 - Msg: loadComponent /apps/Commons.qvt?_uiType=mobile
+12-04 09:42:45.304 28582 28582 I Tauri/Console: File: http://moqui-app.localhost/js/WebrootVue.qvt.js - Line 886 - Msg: loadComponent /apps/Commons/Vault.qvue?_uiType=mobile
+12-04 09:42:45.310 28582 29259 I moqui-mobile: moqui_client::sync::feeds: Feeds of localhost-d9d6d8784154 (All): 2 requests in 72ms
+12-04 09:42:45.726 28582 28582 I Tauri/Console: File: http://moqui-app.localhost/js/WebrootVue.qvt.js - Line 886 - Msg: loadComponent /ssstatic/lib/ActiveOrgNav.qvue?_uiType=mobile

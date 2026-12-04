@@ -1,0 +1,60 @@
+12-04 09:42:55.856 28582 29151 I moqui-mobile: moqui_mobile: moqui-mobile: paused, the mirror stopped
+12-04 09:42:55.874   662  1815 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:42:55.899   662  1815 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:42:55.945 28082 28082 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:42:55.945 28082 28082 V Application: getAutofillClient(): found top resumed activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@ca54cf
+12-04 09:42:55.962 28082 28082 V AutofillManager: cancel() called by app or augmented autofill service
+12-04 09:42:55.962 28082 28082 V AutofillManager: cancelSessionLocked(): UNKNOWN
+12-04 09:42:55.977 28082 28082 V AutofillManager: notifyValueChanged(1073741824): ignoring on state UNKNOWN
+12-04 09:42:55.982 28082 28082 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:42:55.982 28082 28082 V Application: getAutofillClient(): found top resumed activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@ca54cf
+12-04 09:42:55.982 28082 28082 I cr_A11yState: New AccessibilityState: State{isComplexUserInteractionServiceEnabled=false, isTouchExplorationEnabled=false, isPerformGesturesEnabled=false, isAnyAccessibilityServiceEnabled=false, isAccessibilityToolPresent=false, isTextShowPasswordEnabled=true, isOnlyAutofillRunning=false, isOnlyPasswordManagersEnabled=false, isKnownScreenReaderEnabled=false, isSamsungTalkBackEnabled=false}
+12-04 09:42:55.986 28082 28082 V AutofillClientController: onActivityResumed()
+12-04 09:42:55.987 28082 28082 I cr_InactivityTracker: Last background time read from the SharedPreference is:1796398963837.
+12-04 09:42:55.989 28082 28082 I cr_InactivityTracker: Last visible time read from the SharedPreference is:1796398960719.
+12-04 09:42:55.989 28082 28082 V AutofillClientController: onActivityPostResumed()
+12-04 09:42:55.989 28082 28082 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:42:55.989 28082 28082 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:42:56.498 28582 28582 D WM-WorkerWrapper: Starting work for org.moqui.mobile.FlushWorker
+12-04 09:42:56.503   662  2015 D ConnectivityService: requestNetwork for uid/pid:10220/28582 activeRequest: null callbackRequest: 1378 [NetworkRequest [ REQUEST id=1379, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC
+12-04 09:42:56.503 28582 29379 I moqui-mobile: Outbox: a background send ran (round 0)
+12-04 09:42:56.504   662   801 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=1379, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:42:56.504   662   801 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1379, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:42:56.504   662   801 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1379, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:42:56.504   662   801 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1379, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:42:56.506 28582 28600 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=f62b5960-d3d7-41d3-94f7-351e3218a637, tags={ org.moqui.mobile.FlushWorker } ]
+12-04 09:42:57.505   662   717 I AppsFilter: interaction: PackageSetting{8b8b65c com.android.microdroid.empty_payload/10209} -> PackageSetting{8f43db4 org.moqui.mobile/10220} BLOCKED
+12-04 09:42:57.510   662   691 V AutofillManagerService: onPackageModified(): org.moqui.mobile
+12-04 09:42:57.515   662   853 D ShortcutService: changing package: org.moqui.mobile userId=0
+12-04 09:42:57.519  1578 29384 I AiAiEcho: AppIndexer Package:[org.moqui.mobile] UserProfile:[0] Enabled:[true].
+12-04 09:42:57.519  1578 29384 I AiAiEcho: AppFetcherImplV2 updateApps package:[org.moqui.mobile], userId:[0], reason:[package is updated.].
+12-04 09:42:57.520  1024  1069 D PackageUpdatedTask: Package updated: mOp=UPDATE packages=[org.moqui.mobile], user=UserHandle{0}
+12-04 09:42:57.579  1024  1069 D AlphabeticIndexCompat: computeSectionName: cs: MR-Moqui sectionName: M
+12-04 09:42:57.647 29382 29382 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-04 09:42:59.592  1245  1245 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.credential.manager.service.firstparty.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-04 09:42:59.655 28082 28082 V AutofillManager: requestHideFillUi(null): anchor = null
+12-04 09:42:59.903 29408 29408 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-04 09:42:59.957 28082 28082 I AutofillManager: showAutofillDialog() return false due to improve fill dialog
+12-04 09:42:59.957 28082 28082 V AutofillManager: startSessionLocked(): id=5:i65536, bounds=Rect(10, 368 - 220, 391), value=null, flags=0, state=UNKNOWN, compatMode=false, augmentedOnly=false, enabledAugmentedOnly=false, enteredIds=null
+12-04 09:42:59.958   662  1818 V AutofillManagerServiceImpl: startSession(): token=Token{40d2f69 ActivityRecord{71493171 u0 com.android.chrome/com.google.android.apps.chrome.Main t336}}, flags=0, forAugmentedAutofillOnly=false
+12-04 09:42:59.958   662  1818 V AutofillSession: Primary service component name: ComponentInfo{org.moqui.mobile/org.moqui.mobile.MoquiAutofillService}, secondary service component name: ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-04 09:42:59.959   662  1818 V SecondaryProviderHandler: Creating a secondary provider handler with component name, ComponentInfo{com.android.credentialmanager/com.android.credentialmanager.autofill.CredentialAutofillService}
+12-04 09:42:59.959   662  1818 V AutofillSession: updateLocked(5:i65536@1807168464): id=1807168464, action=START_SESSION, flags=0, mCurrentViewId=null, mExpiredResponse=false, viewState=null
+12-04 09:42:59.959   662  1818 V AutofillSession: Creating viewState for 5:i65536@1807168464
+12-04 09:42:59.959   662  1818 V AutofillManagerServiceImpl: pccEnabled: false
+12-04 09:42:59.959   662  1818 V AutofillSession: Requesting structure for request #1 ,requestId=196, flags=0
+12-04 09:42:59.959   662  1818 V AutofillManagerServiceImpl: pccEnabled: false
+12-04 09:42:59.960   662  1818 V AutofillSession: Enabling Fill Dialog....
+12-04 09:42:59.960   662  1818 V AutofillSession: notifyFillDialogTriggerIds(): null
+12-04 09:42:59.965 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 0 children of 1073741976
+12-04 09:42:59.965 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 1 children of 1073741985
+12-04 09:42:59.966 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 0 children of 1073741995
+12-04 09:42:59.966 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 3 children of 1073741852
+12-04 09:42:59.966 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 0 children of 1073741997
+12-04 09:42:59.966 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 0 children of 1073742012
+12-04 09:42:59.966 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 0 children of 1073742015
+12-04 09:42:59.966 28082 28082 V View    : dispatchProvideAutofillStructure(): not laid out, ignoring 0 children of 1073742019
+12-04 09:42:59.971   662   728 V AutofillSession: New structure for requestId 196: android.app.assist.AssistStructure@63349a6
+12-04 09:42:59.972   662   728 V AutofillManagerServiceImpl: pccEnabled: false
+12-04 09:42:59.972   662   728 D AutofillSession: createPendingIntent for request 196
+12-04 09:42:59.972   662   728 V AutofillSession: maybeRequestFillLocked(): not adding inline request to pending fill request

@@ -1,0 +1,60 @@
+12-04 09:43:15.984   662   684 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-04 09:43:15.984   662   684 V AutofillManager: requestHideFillUi(null): anchor = null
+12-04 09:43:15.984   662   684 V AutofillManager: No AutofillClient for android on context android.app.ContextImpl@90169ac
+12-04 09:43:16.001   662   684 V AutofillUI: hideSaveUiUiThread(): mSaveUi=Update username and password in MR Moqui vault?, callback=Session: [id=1807168464, component=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}, state=STATE_FINISHED], mCallback=Session: [id=1807168464, component=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}, state=STATE_FINISHED]
+12-04 09:43:16.002   662   684 D AutofillUI: destroySaveUiUiThread(): PendingUi: [token=android.os.Binder@1e524f1, sessionId=1807168464, state=1]
+12-04 09:43:16.003   662   662 V AutofillSession: callSaveLocked(1807168464): mViewStates={5:i65536@1807168464=ViewState: [id=5:i65536@1807168464, state:816, currentValue:[type=1, value=6_chars], autofilledValue:[type=1, value=6_chars], virtualBounds:Rect(10, 368 - 220, 391)], 5:i65537@1807168464=ViewState: [id=5:i65537@1807168464, state:c80a, currentValue:[type=1, value=13_chars], autofilledValue:[type=1, value=13_chars], sanitizedValue:[type=1, value=13_chars], virtualBounds:Rect(535, 491 - 1036, 546)]}
+12-04 09:43:16.003   662   662 V AutofillSession: updateValuesForSaveLocked(): updating FillContext [reqId=196, focusedId=5:i65536@1807168464]
+12-04 09:43:16.003   662   662 V AutofillSession: updateValuesForSaveLocked(): updating 5:i65536@1807168464 to [type=1, value=6_chars]
+12-04 09:43:16.003   662   662 V AutofillSession: updateValuesForSaveLocked(): updating 5:i65537@1807168464 to [type=1, value=13_chars]
+12-04 09:43:16.003   662   662 V AutofillSession: updateValuesForSaveLocked(): dumping structure of FillContext [reqId=196, focusedId=5:i65536@1807168464] before calling service.save()
+12-04 09:43:16.004   662   662 I AssistStructure:     Autofill info: id= 0@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=0, isCredential=false
+12-04 09:43:16.004   662   662 I AssistStructure:     Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.004   662   662 I AssistStructure:         Autofill info: id= 1073741827@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=0, isCredential=false
+12-04 09:43:16.004   662   662 I AssistStructure:         Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.004   662   662 I AssistStructure:             Autofill info: id= 1073741829@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=0, isCredential=false
+12-04 09:43:16.004   662   662 I AssistStructure:             Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.004   662   662 I AssistStructure:                 Autofill info: id= 1073741974@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=8, isCredential=false
+12-04 09:43:16.004   662   662 I AssistStructure:                 Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.004   662   662 I AssistStructure:                 Autofill info: id= 1073741831@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=0, isCredential=false
+12-04 09:43:16.004   662   662 I AssistStructure:                 Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.004   662   662 I AssistStructure:                     Autofill info: id= 1073741870@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=0, isCredential=false
+12-04 09:43:16.004   662   662 I AssistStructure:                     Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.004   662   662 I AssistStructure:                         Autofill info: id= 5@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=1, visibility=0, isCredential=false
+12-04 09:43:16.004   662   662 I AssistStructure:                         Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.004   662   662 I AssistStructure:                             HtmlInfo: tag=input, attr=[Pair{name username}, Pair{type text}, Pair{label }, Pair{ua-autofill-hints USERNAME}, Pair{id user}, Pair{crowdsourcing-autofill-hints USERNAME}, Pair{computed-autofill-hints USERNAME}, Pair{visibility visible}, Pair{crowdsourcing-predictions-autofill-hints USERNAME}, Pair{maxlength -1}]
+12-04 09:43:16.004   662   662 I AssistStructure:                             Autofill info: id= 5:i65536@1807168464, type=1, options=null, hints=[username], value=[type=1, value=6_chars], sanitized=false, important=0, visibility=0, isCredential=false
+12-04 09:43:16.004   662   662 I AssistStructure:                             Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.004   662   662 I AssistStructure:                             HtmlInfo: tag=input, attr=[Pair{name password}, Pair{type password}, Pair{label }, Pair{ua-autofill-hints PASSWORD}, Pair{id pass}, Pair{crowdsourcing-autofill-hints PASSWORD}, Pair{computed-autofill-hints PASSWORD}, Pair{visibility visible}, Pair{crowdsourcing-predictions-autofill-hints PASSWORD}, Pair{maxlength -1}]
+12-04 09:43:16.004   662   662 I AssistStructure:                             Autofill info: id= 5:i65537@1807168464, type=1, options=null, hints=[current-password], value=[type=1, value=13_chars], sanitized=false, important=0, visibility=0, isCredential=false
+12-04 09:43:16.004   662   662 I AssistStructure:                             Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.004   662   662 I AssistStructure:                         Autofill info: id= 1073741975@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=4, isCredential=false
+12-04 09:43:16.004   662   662 I AssistStructure:                         Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.004   662   662 I AssistStructure:                     Autofill info: id= 1073741976@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=8, isCredential=false
+12-04 09:43:16.004   662   662 I AssistStructure:                     Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Autofill info: id= 1073741977@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=8, isCredential=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Autofill info: id= 1073741978@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=0, isCredential=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Autofill info: id= 1073741979@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=8, isCredential=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Autofill info: id= 1073741980@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=8, isCredential=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Autofill info: id= 1073741981@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=8, isCredential=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Autofill info: id= 1073741982@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=8, isCredential=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Autofill info: id= 1073741983@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=8, isCredential=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Autofill info: id= 1073741984@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=8, isCredential=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Autofill info: id= 1073741985@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=8, isCredential=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Autofill info: id= 1073741986@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=8, isCredential=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Autofill info: id= 1073741987@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=8, isCredential=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Autofill info: id= 1073741832@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=4, isCredential=false
+12-04 09:43:16.005   662   662 I AssistStructure:                     Credential Manager info: hasCredentialManagerRequest=false
+12-04 09:43:16.005   662   662 I AssistStructure:                         Autofill info: id= 1073741833@1807168464, type=0, options=null, hints=null, value=null, sanitized=false, important=0, visibility=0, isCredential=false
+12-04 09:43:16.005   662   662 I AssistStructure:                         Credential Manager info: hasCredentialManagerRequest=false

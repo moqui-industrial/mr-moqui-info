@@ -1,0 +1,60 @@
+12-04 09:41:02.533   662   872 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x5 cmp=org.moqui.mobile/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-04 09:41:02.538   662  1816 I AppsFilter: interaction: PackageSetting{8b8b65c com.android.microdroid.empty_payload/10209} -> PackageSetting{c321e35 org.moqui.mobile/10220} BLOCKED
+12-04 09:41:02.570   662   693 I ActivityManager: Start proc 27831:org.moqui.mobile/u0a220 for next-top-activity {org.moqui.mobile/org.moqui.mobile.MainActivity}
+12-04 09:41:02.580 27831 27831 I rg.moqui.mobile: Late-enabling -Xcheck:jni
+12-04 09:41:02.643 27831 27831 I rg.moqui.mobile: Using CollectorTypeCMC GC.
+12-04 09:41:02.645 27831 27831 W rg.moqui.mobile: Unexpected CPU variant for x86: x86_64.
+12-04 09:41:02.645 27831 27831 W rg.moqui.mobile: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-04 09:41:02.890 27831 27831 I rg.moqui.mobile: AssetManager2(0x7f496be21ad8) locale list changing from [] to [en-US]
+12-04 09:41:03.004 27831 27831 I rg.moqui.mobile: AssetManager2(0x7f496be26c18) locale list changing from [] to [en-US]
+12-04 09:41:03.020 27831 27831 I rg.moqui.mobile: AssetManager2(0x7f496be29198) locale list changing from [] to [en-US]
+12-04 09:41:03.074   662  1739 D ConnectivityService: requestNetwork for uid/pid:10220/27831 activeRequest: null callbackRequest: 1354 [NetworkRequest [ REQUEST id=1355, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL
+12-04 09:41:03.075   662   801 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=1355, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:41:03.075   662   801 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1355, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:41:03.075   662   801 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1355, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:41:03.075   662   801 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1355, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:41:03.076 27831 27856 I moqui-mobile: moqui_mobile::android: TLS verifier initialized
+12-04 09:41:03.081 27831 27831 I rg.moqui.mobile: hiddenapi: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/appcompat/widget/ViewUtils; (domain=app) using reflection: allowed
+12-04 09:41:03.093 27831 27856 I moqui-push: This build has no Firebase project (no google-services.json): FCM is off
+12-04 09:41:03.098 27831 27831 V AutofillClientController: onActivityPostResumed()
+12-04 09:41:03.098 27831 27831 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:41:03.098 27831 27831 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:41:03.247 26424 26424 I AutofillManager: onInvisibleForAutofill(): expiringResponse
+12-04 09:41:03.247 26424 26424 V AutofillManager: updateSessionLocked(): id=null, bounds=null, value=null, action=5, flags=0
+12-04 09:41:03.256   662   683 I ActivityTaskManager: Displayed org.moqui.mobile/.MainActivity for user 0: +682ms
+12-04 09:41:03.258   662   678 V AutofillManagerServiceImpl: updateSessionLocked(): session gone for 2147483647(10150)
+12-04 09:41:03.276  1412  1412 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1614 onStartInput(EditorInfo{EditorInfo{packageName=org.moqui.mobile, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[], initialToolType=0}}, false)
+12-04 09:41:03.278 27831 27853 I moqui-mobile: moqui_mobile: moqui-mobile: the client started in /data/user/0/org.moqui.mobile/client, as "MR Moqui on sdk_gphone64_x86_64"
+12-04 09:41:03.284 27831 27831 I rg.moqui.mobile: AssetManager2(0x7f496be268f8) locale list changing from [] to [en-US]
+12-04 09:41:03.287 27831 27831 I rg.moqui.mobile: AssetManager2(0x7f496be249b8) locale list changing from [] to [en-US]
+12-04 09:41:03.287 27831 27831 I rg.moqui.mobile: AssetManager2(0x7f496be1d2f8) locale list changing from [] to [en-US]
+12-04 09:41:03.288 27831 27831 I rg.moqui.mobile: AssetManager2(0x7f496be23d38) locale list changing from [] to [en-US]
+12-04 09:41:03.289 27831 27831 I rg.moqui.mobile: AssetManager2(0x7f496be24058) locale list changing from [] to [en-US]
+12-04 09:41:03.294 27831 27831 W rg.moqui.mobile: Loading /data/app/~~O0Reb09KYu257GX2a237pA==/com.google.android.webview-_dgdkd6TjCTjnW1FL5gtYQ==/oat/x86_64/base.odex non-executable as it requires an image which we failed to load
+12-04 09:41:03.340 27831 27831 I rg.moqui.mobile: AssetManager2(0x7f496be24cd8) locale list changing from [] to [en-US]
+12-04 09:41:03.413 27831 27831 I rg.moqui.mobile: AssetManager2(0x7f496be25958) locale list changing from [] to [en-US]
+12-04 09:41:03.418 27831 27831 I rg.moqui.mobile: AssetManager2(0x7f496be25318) locale list changing from [] to [en-US]
+12-04 09:41:03.456 27831 27835 I rg.moqui.mobile: Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+12-04 09:41:03.468   662  1263 I ActivityManager: Start proc 27878:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i82 for  {org.moqui.mobile/org.chromium.content.app.SandboxedProcessService0:0}
+12-04 09:41:03.538   662  1263 D ConnectivityService: requestNetwork for uid/pid:10220/27831 activeRequest: null callbackRequest: 1356 [NetworkRequest [ REQUEST id=1357, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC|LP
+12-04 09:41:03.539   662   801 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=1357, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:41:03.539   662   801 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1357, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:41:03.539   662   801 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1357, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:41:03.539   662   801 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=1357, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10220 RequestorUid: 10220 RequestorPkg: org.moqui.mobile UnderlyingNetworks: Null] ]
+12-04 09:41:03.848 27831 27831 I Tauri/Console: File:  - Line 570 - Msg: moqui-mobile: the shell's bridge is ready
+12-04 09:41:03.866 27831 27831 E Tauri/Console: File: http://moqui-shell.localhost/ - Line 0 - Msg: Uncaught (in promise) notification.is_permission_granted not allowed. Permissions associated with this command: notification:allow-is-permission-granted, notification:default
+12-04 09:41:03.980 27831 27831 I moqui-mobile: moqui_mobile: moqui-mobile: the shell loaded
+12-04 09:41:04.270   662  1263 V AutofillManagerServiceImpl: isAugmentedAutofillService(): setupCompleted=true, disabled=false, augmentedService=com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAugmentedAutofillService
+12-04 09:41:04.271 27831 27831 V AutofillManager: receiver results: flags=6 enabled=false, enabledForAugmentedOnly: false
+12-04 09:41:05.492 27831 27956 I moqui-mobile: moqui_mobile::push: Push: push keys were made for localhost-d9d6d8784154
+12-04 09:41:05.541 27831 27831 I Tauri/Console: File:  - Line 570 - Msg: moqui-mobile: the shell's bridge is ready
+12-04 09:41:05.542 27831 27831 E Tauri/Console: File: http://moqui-shell.localhost/ - Line 0 - Msg: Uncaught (in promise) notification.is_permission_granted not allowed. Permissions associated with this command: notification:allow-is-permission-granted, notification:default
+12-04 09:41:05.630 27831 27831 I moqui-mobile: moqui_mobile: moqui-mobile: the shell loaded
+12-04 09:41:05.640 27831 27831 E Tauri/Console: File: http://moqui-shell.localhost/shell/js/shell.js - Line 174 - Msg: The shell did not start Error: Only the app's shell may do that
+12-04 09:41:05.682 27831 27831 E Tauri/Console: File: http://moqui-app.localhost/qapps/Commons/Vault - Line 0 - Msg: Uncaught (in promise) notification.is_permission_granted not allowed. Permissions associated with this command: notification:allow-is-permission-granted, notification:default
+12-04 09:41:05.908 27831 27831 I Tauri/Console: File: http://moqui-app.localhost/js/WebrootVue.qvt.js - Line 886 - Msg: loadComponent /ssstatic/lib/QuickSearch.qvue?_uiType=mobile
+12-04 09:41:05.908 27831 27831 I Tauri/Console: File: http://moqui-app.localhost/js/WebrootVue.qvt.js - Line 886 - Msg: loadComponent /ssstatic/lib/MyAccountNav.qvue?_uiType=mobile
+12-04 09:41:05.939  4873  4873 D ActivityThread: Package [org.moqui.mobile] reported as REPLACED, but missing application info. Assuming REMOVED.
+12-04 09:41:05.941  4873  4873 D ActivityThread: Package [org.moqui.mobile] reported as REPLACED, but missing application info. Assuming REMOVED.
+12-04 09:41:06.076 27831 27977 I moqui-mobile: moqui_client::sync::feeds: Feeds of localhost-d9d6d8784154 (All): 2 requests in 131ms, chat to read again, mail to read again
+12-04 09:41:06.139 27831 27978 I moqui-mobile: moqui_client::sync::feeds: Feeds of localhost-d9d6d8784154 (All): 2 requests in 62ms

@@ -1,0 +1,11 @@
+12-04 09:44:35.748 25132 25132 V AutofillManager: requestHideFillUi(null): anchor = null
+12-04 09:44:35.777 25132 25132 D ChooserActivity: ResolveInfo Package is org.moqui.mobile
+12-04 09:44:35.791   662  1264 I AppsFilter: interaction: PackageSetting{d98e9f3 org.moqui.mobile/10220} -> PackageSetting{662a90 com.google.android.documentsui/10103} BLOCKED
+12-04 09:44:35.793   662  1264 I ActivityTaskManager: START u0 {act=android.intent.action.SEND cat=[android.intent.category.DEFAULT] typ=image/png flg=0xb080001 xflg=0x4 cmp=org.moqui.mobile/.MainActivity clip={image/png {U(content)}} (has extras)} with LAUNCH_SINGLE_TASK from uid 10103 (realCallingUid=10106) (sr=169501095) (BAL_ALLOW_VISIBLE_WINDOW) result code=2
+12-04 09:44:35.806   662   729 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:44:35.858 29911 29911 V AutofillClientController: onActivityResumed()
+12-04 09:44:35.859 29911 30402 I moqui-mobile: moqui_mobile: moqui-mobile: resumed
+12-04 09:44:35.864 29911 29911 V AutofillClientController: onActivityPostResumed()
+12-04 09:44:35.864 29911 29911 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:44:35.864 29911 29911 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:44:35.903  1567  1593 I MediaProvider: Open with lower FS for /storage/emulated/0/Pictures/autofill-walk-share.png. Uid: 10102

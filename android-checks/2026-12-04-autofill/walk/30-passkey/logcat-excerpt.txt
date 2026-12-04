@@ -1,0 +1,60 @@
+12-04 09:45:14.911  1932  1932 V AutofillManager: requestHideFillUi(null): anchor = null
+12-04 09:45:14.931   662   678 I ActivityTaskManager: START u0 {id=get/passkey/v-dbce8b74a2c3d3fb2d67ab99/i-71a63e67cab6f3842e779f44/0 xflg=0x4 cmp=org.moqui.mobile/.CredentialActivity (has extras)} with LAUNCH_MULTIPLE from uid 10220 (realCallingUid=10148) (rr=149249721) (BAL_ALLOW_VISIBLE_WINDOW [realCaller]) result code=0
+12-04 09:45:14.941   662   679 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:45:14.953 29911 29911 V AutofillClientController: onActivityResumed()
+12-04 09:45:14.953 29911 29911 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-04 09:45:14.954 29911 29911 V AutofillClientController: onActivityPostResumed()
+12-04 09:45:14.954 29911 29911 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:45:14.954 29911 29911 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:45:14.959   662   784 D BiometricService/PreAuthInfo: Package: org.moqui.mobile Sensor ID: 0 Modality: 2 User id: 0 Status: 1
+12-04 09:45:14.959   662   784 D BiometricService/PreAuthInfo: getCanAuthenticateInternal Modality: 3 AuthenticatorStatus: 1
+12-04 09:45:14.959   662   784 D BiometricService: handleAuthenticate: modality(3), status(0), preAuthInfo: BiometricRequested: true, StrengthRequested: 15, CredentialRequested: true, Eligible:{0 }, Ineligible:{}, CredentialAvailable: true,  requestId: 84 promptInfo.isIgnoreEnrollmentState: false
+12-04 09:45:14.959   662   784 D BiometricService: Creating authSession with authRequest: BiometricRequested: true, StrengthRequested: 15, CredentialRequested: true, Eligible:{0 }, Ineligible:{}, CredentialAvailable: true, 
+12-04 09:45:14.959   662   784 D BiometricService/AuthSession: Creating AuthSession with: BiometricRequested: true, StrengthRequested: 15, CredentialRequested: true, Eligible:{0 }, Ineligible:{}, CredentialAvailable: true, 
+12-04 09:45:14.959   662   784 V BiometricService/AuthSession: set to unknown state sensor: 0
+12-04 09:45:14.960   662   784 V BiometricService/AuthSession: waiting for cooking for sensor: 0
+12-04 09:45:14.960   662   848 D BiometricScheduler: [Added] {[214] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=811084574, requestId=84, userId=0}, new queue size: 1
+12-04 09:45:14.960   662   848 D BiometricScheduler: [Polled] {[214] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=811084574, requestId=84, userId=0}, State: 0
+12-04 09:45:14.960   662   848 D BiometricScheduler: Waiting for cookie before starting: {[214] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=811084574, requestId=84, userId=0}, State: 4
+12-04 09:45:14.960   662   784 D BiometricService/Sensor: Sensor(0) matched cookie: 811084574
+12-04 09:45:14.960   662   784 D BiometricService/AuthSession: Remaining cookies: 0
+12-04 09:45:14.961   897   897 D AuthController: showAuthenticationDialog, authenticators: 32783, sensorIds: 0 , credentialAllowed: true, requireConfirmation: false, operationId: 0, requestId: 84
+12-04 09:45:14.968   897   897 E ThemeUtils: View class com.android.systemui.biometrics.BiometricPromptLottieViewWrapper is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).
+12-04 09:45:14.969   897   897 D AuthController: userId: 0 mCurrentDialog: null newDialog: com.android.systemui.biometrics.AuthContainerView{d769046 V.E...... ......I. 0,0-0,0}
+12-04 09:45:14.991   662   683 I ActivityTaskManager: Displayed org.moqui.mobile/.CredentialActivity for user 0: +62ms
+12-04 09:45:15.018   897   897 D BiometricStatusRepositoryImpl: fingerprintAuthenticationState updated: Stopped(biometricSourceType=FINGERPRINT, requestReason=NotRunning)
+12-04 09:45:15.252   662   784 D BiometricService: handleOnDialogAnimatedIn
+12-04 09:45:15.252   662   784 V BiometricService/AuthSession: Starting sensor: 0
+12-04 09:45:15.252   662   848 D BiometricScheduler: [Started] {[214] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=811084574, requestId=84, userId=0}
+12-04 09:45:15.252   662   848 D BiometricStateCallback: State updated from 0 to 3, client {[214] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=811084574, requestId=84, userId=0}
+12-04 09:45:15.252   662   848 D Biometrics/AuthenticationClient: Requesting auth for org.moqui.mobile
+12-04 09:45:15.252   897  1145 D BiometricStatusRepositoryImpl: authenticationState updated: Started(biometricSourceType=FINGERPRINT, requestReason=BiometricPromptAuthentication)
+12-04 09:45:15.252   897   897 D BiometricStatusRepositoryImpl: fingerprintAuthenticationState updated: Started(biometricSourceType=FINGERPRINT, requestReason=BiometricPromptAuthentication)
+12-04 09:45:15.253   662   848 V BiometricSchedulerOperation: started: {[214] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=811084574, requestId=84, userId=0}, State: 2
+12-04 09:45:15.253   662   848 D BiometricScheduler: [Started] Prepared client: {[214] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=811084574, requestId=84, userId=0}, State: 2
+12-04 09:45:16.215 31297 31297 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*2789897741]#PCL[/system/framework/android.test.mock.jar*3361312393]} | PCL[])
+12-04 09:45:16.681  1245  1245 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS xflg=0x4 pkg=com.google.android.gms }
+12-04 09:45:17.441  1245  1245 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.fido.fido2.zeroparty.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-04 09:45:18.106   897   910 D BiometricStatusRepositoryImpl: authenticationState updated: Acquired(biometricSourceType=FINGERPRINT, requestReason=BiometricPromptAuthentication, acquiredInfo=0)
+12-04 09:45:18.106   662   848 V Biometrics/AcquisitionClient: Acquired: 0 0, shouldSend: true
+12-04 09:45:18.107   897   897 D BiometricStatusRepositoryImpl: fingerprintAuthenticationState updated: Acquired(biometricSourceType=FINGERPRINT, requestReason=BiometricPromptAuthentication, acquiredInfo=0)
+12-04 09:45:18.107   662   784 D BiometricService/AuthSession: sensorId: 0 acquiredInfo: 0 message: null
+12-04 09:45:18.107   662   848 V BiometricLogger: Authentication latency: -1
+12-04 09:45:18.107   662   848 W BiometricFrameworkStatsLogger: found a negative latency : -1
+12-04 09:45:18.107   662   848 V Biometrics/AuthenticationClient: onAuthenticated(true), ID:1, Owner: org.moqui.mobile, isBP: true, listener: com.android.server.biometrics.sensors.ClientMonitorCallbackConverter@b5d94a3, requireConfirmation: false, user: 0, clientMonitor: {[214] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=811084574, requestId=84, userId=0}
+12-04 09:45:18.107   662   848 V BiometricUtils: Checking if the authenticating is in background, clientPackage:org.moqui.mobile
+12-04 09:45:18.107   662   848 D BaseClientMonitor: marking operation as done: {[214] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=811084574, requestId=84, userId=0}
+12-04 09:45:18.107   662   848 D Biometrics/AuthenticationClient: Skipping addAuthToken
+12-04 09:45:18.107   662   848 D BiometricStateCallback: Client finished, state updated to 0, client {[214] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=811084574, requestId=84, userId=0}
+12-04 09:45:18.107   662   784 V BiometricService: handleAuthenticationSucceeded(), sensorId: 0
+12-04 09:45:18.107   662   848 D BiometricSchedulerOperation: [Finished / destroy]: {[214] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=811084574, requestId=84, userId=0}
+12-04 09:45:18.108   897   897 D AuthController: onBiometricAuthenticated: 
+12-04 09:45:18.108   897  1145 D BiometricStatusRepositoryImpl: authenticationState updated: Succeeded(biometricSourceType=FINGERPRINT, isStrongBiometric=true, requestReason=BiometricPromptAuthentication, userId=0)
+12-04 09:45:18.108   662   848 D BiometricScheduler: [Finishing] {[214] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=org.moqui.mobile, cookie=811084574, requestId=84, userId=0}, success: true
+12-04 09:45:18.108   897  1145 D BiometricStatusRepositoryImpl: authenticationState updated: Stopped(biometricSourceType=FINGERPRINT, requestReason=NotRunning)
+12-04 09:45:18.108   662   848 D BiometricScheduler: No operations, returning to idle
+12-04 09:45:18.108   897   897 D BiometricStatusRepositoryImpl: fingerprintAuthenticationState updated: Succeeded(biometricSourceType=FINGERPRINT, isStrongBiometric=true, requestReason=BiometricPromptAuthentication, userId=0)
+12-04 09:45:18.108   897   897 D BiometricStatusRepositoryImpl: fingerprintAuthenticationState updated: Stopped(biometricSourceType=FINGERPRINT, requestReason=NotRunning)
+12-04 09:45:18.985   662   784 V BiometricService/AuthSession: Dismissed! Modality: 1, User: 0, IsCrypto: false, Action: 2, Client: 2, Reason: 4, Error: 0, Latency: 4024, SessionId: 1005646
+12-04 09:45:18.985   897   897 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=com.android.systemui.biometrics.AuthContainerView$$ExternalSyntheticLambda4@ff9915d
+12-04 09:45:18.986   662   784 D BiometricService/AuthSession: addAuthToken: 0

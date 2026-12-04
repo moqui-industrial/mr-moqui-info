@@ -1,0 +1,60 @@
+12-04 09:44:08.026   662  1264 I LockSettingsService: Verifying lockscreen credential for user 0
+12-04 09:44:08.074   662  1264 I LockSettingsService: Successfully verified lockscreen credential for user 0
+12-04 09:44:08.074   662   784 D BiometricDeferredQueue: Fingerprint addPendingLockoutResetForUser: 0
+12-04 09:44:08.074   662   784 D BiometricDeferredQueue: Fingerprint addPendingLockoutResetForUser: 0
+12-04 09:44:08.076   662   784 D BiometricDeferredQueue: Processing pending resetLockout for fingerprint
+12-04 09:44:08.076   662   784 D BiometricDeferredQueue: Resetting fingerprint lockout for sensor: 0, user: 0
+12-04 09:44:08.077   662   784 D BiometricDeferredQueue: Processing pending resetLockouts(Generic)
+12-04 09:44:08.077   662   784 D BiometricDeferredQueue: Resetting biometric lockout for user: 0
+12-04 09:44:08.077   662   848 D BiometricScheduler: [Added] {[210] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintResetLockoutClient, proto=12, owner=android, cookie=0, requestId=-1, userId=0}, new queue size: 1
+12-04 09:44:08.077   662   848 D BiometricScheduler: [Cancelling Interruptable]: {[209] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=com.android.systemui, cookie=0, requestId=38, userId=0}, State: 2
+12-04 09:44:08.077   662   848 D BiometricSchedulerOperation: [Cancelling] Current client: {[209] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=com.android.systemui, cookie=0, requestId=38, userId=0}
+12-04 09:44:08.077   662   784 D BiometricService: resetLockout(userId=0, hat=present)
+12-04 09:44:08.078   897  9760 D BiometricStatusRepositoryImpl: authenticationState updated: Stopped(biometricSourceType=FINGERPRINT, requestReason=NotRunning)
+12-04 09:44:08.078   662   848 D Biometrics/AcquisitionClient: onErrorInternal code: 5, finish: true
+12-04 09:44:08.078   662   848 V BiometricLogger: Error latency: -1
+12-04 09:44:08.078   897   906 D BiometricStatusRepositoryImpl: authenticationState updated: Error(biometricSourceType=FINGERPRINT, errString=Fingerprint operation canceled, errCode=5, requestReason=DeviceEntryAuthentication)
+12-04 09:44:08.078   662   848 W BiometricFrameworkStatsLogger: found a negative latency : -1
+12-04 09:44:08.078   662   848 D BiometricStateCallback: Client finished, state updated to 0, client {[209] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=com.android.systemui, cookie=0, requestId=38, userId=0}
+12-04 09:44:08.078   662   848 D BiometricSchedulerOperation: [Finished / destroy]: {[209] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=com.android.systemui, cookie=0, requestId=38, userId=0}
+12-04 09:44:08.079   662   784 E AuthSessionCoordinator: Error unable to find auth operation : authEndedFor(userId=0 ,biometricStrength=15, sensorId=0, requestId=38, wasSuccessful=false)
+12-04 09:44:08.079   897  9760 D BiometricStatusRepositoryImpl: authenticationState updated: Stopped(biometricSourceType=FINGERPRINT, requestReason=NotRunning)
+12-04 09:44:08.079   662   848 D BiometricScheduler: [Finishing] {[209] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintAuthenticationClient, proto=3, owner=com.android.systemui, cookie=0, requestId=38, userId=0}, success: false
+12-04 09:44:08.079   662   848 D BiometricScheduler: [Polled] {[210] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintResetLockoutClient, proto=12, owner=android, cookie=0, requestId=-1, userId=0}, State: 0
+12-04 09:44:08.079   662   848 D BiometricScheduler: [Started] {[210] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintResetLockoutClient, proto=12, owner=android, cookie=0, requestId=-1, userId=0}
+12-04 09:44:08.079   662   848 V BiometricSchedulerOperation: started: {[210] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintResetLockoutClient, proto=12, owner=android, cookie=0, requestId=-1, userId=0}, State: 2
+12-04 09:44:08.079   662   848 D BiometricSchedulerOperation: [Finished / destroy]: {[210] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintResetLockoutClient, proto=12, owner=android, cookie=0, requestId=-1, userId=0}
+12-04 09:44:08.079   662   848 D BiometricScheduler: [Finishing] {[210] com.android.server.biometrics.sensors.fingerprint.aidl.FingerprintResetLockoutClient, proto=12, owner=android, cookie=0, requestId=-1, userId=0}, success: false
+12-04 09:44:08.079   662   848 D BiometricScheduler: No operations, returning to idle
+12-04 09:44:08.313 28082 28082 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:44:08.313 28082 28082 V Application: getAutofillClient(): found top resumed activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@ca54cf
+12-04 09:44:08.313 28082 28082 I cr_A11yState: New AccessibilityState: State{isComplexUserInteractionServiceEnabled=false, isTouchExplorationEnabled=false, isPerformGesturesEnabled=false, isAnyAccessibilityServiceEnabled=false, isAccessibilityToolPresent=false, isTextShowPasswordEnabled=true, isOnlyAutofillRunning=false, isOnlyPasswordManagersEnabled=false, isKnownScreenReaderEnabled=false, isSamsungTalkBackEnabled=false}
+12-04 09:44:08.319 28082 28082 V AutofillClientController: onActivityResumed()
+12-04 09:44:08.320 28082 28082 I cr_InactivityTracker: Last background time read from the SharedPreference is:1796399042503.
+12-04 09:44:08.323 28082 28082 I cr_InactivityTracker: Last visible time read from the SharedPreference is:1796399041553.
+12-04 09:44:08.323 28082 28082 V AutofillClientController: onActivityPostResumed()
+12-04 09:44:08.323 28082 28082 V AutofillClientController: onActivityPostResumed(): Relayout fix enabled
+12-04 09:44:08.323 28082 28082 V AutofillClientController: forResume(): Not attempting refill.
+12-04 09:44:08.349 28082 28082 V AutofillManager: onVisibleForAutofillChangedLocked(): inv= {} vis={7:i65536, 7:i65537}
+12-04 09:44:08.350 28082 28082 V AutofillManager: onVisibleForAutofillChangedLocked(): inv= {} vis={7:i65536, 7:i65537}
+12-04 09:44:08.350 28082 28082 V AutofillManager: client is visible, check tracked ids
+12-04 09:44:08.350 28082 28082 V AutofillClientController: autofillClientGetViewVisibility(): [true, true]
+12-04 09:44:08.350 28082 28082 V AutofillManager: onVisibleForAutofillChangedLocked(): inv= {} vis={7:i65536, 7:i65537}
+12-04 09:44:08.350 28082 28082 V AutofillManager: client is visible, check tracked ids
+12-04 09:44:08.350 28082 28082 V AutofillClientController: autofillClientGetViewVisibility(): [true, true]
+12-04 09:44:08.708   662  1264 E BiometricScheduler: Current operation is null,no need to start watchdog
+12-04 09:44:10.086   662   729 W AutofillManagerServiceImpl: getFillEventHistory() called by UID 10141, but service UID is 10220
+12-04 09:44:10.102 28082 28082 V Application: getAutofillClient(): null on super, trying to find activity thread
+12-04 09:44:10.103 28082 28082 V Application: getAutofillClient(): found focused activity for org.chromium.chrome.browser.base.SplitChromeApplication@1eea093: org.chromium.chrome.browser.ChromeTabbedActivity@ca54cf
+12-04 09:44:10.111 28082 28082 V AutofillManager: cancel() called by app or augmented autofill service
+12-04 09:44:10.111 28082 28082 V AutofillManager: cancelSessionLocked(): ACTIVE
+12-04 09:44:10.111   662  1815 V AutofillSession: removeFromServiceLocked(642341436): null
+12-04 09:44:10.111   662  1815 V AutofillSession: destroyLocked for session: 642341436
+12-04 09:44:10.111   662  1815 V AutofillSession: logAllEvents(642341436): commitReason: 5
+12-04 09:44:10.111   662  1815 W FillRequestEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-04 09:44:10.111   662  1815 W FillResponseEventLogger: Shouldn't be logging AutofillFillRequestReported again for same event
+12-04 09:44:10.111   662  1815 W PresentationStatsEventLogger: Shouldn't be logging AutofillPresentationEventReported again for same event
+12-04 09:44:10.111   662  1815 V SaveEventLogger: Log AutofillSaveEventReported: requestId=200 sessionId=642341436 mAppPackageUid=10150 mSaveUiTriggerIds=1 mFlag=1 mIsNewField=false mSaveUiShownReason=2 mSaveUiNotShownReason=0 mSaveButtonClicked=false mCancelButtonClicked=false mDialogDismissed=false mIsSaved=false mLatencySaveUiDisplayMillis=-9223372036854775808 mLatencySaveRequestMillis=-9223372036854775808 mLatencySaveFinishMillis=-9223372036854775808 mIsFrameworkCreatedSaveInfo=false mServiceUid=10220
+12-04 09:44:10.111   662  1815 V SessionCommittedEventLogger: Log AutofillSessionCommitted: sessionId=642341436 mComponentPackageUid=10150 mRequestCount=1 mCommitReason=5 mSessionDurationMillis=15592 mServiceUid=10220 mSaveInfoCount=-1 mSaveDataTypeCount=-1 mLastFillResponseHasSaveInfo=false
+12-04 09:44:10.111   662  1815 D AutofillSession: clearPendingIntentLocked
+12-04 09:44:10.112   662   684 D AutofillUI: destroySaveUiUiThread(): already destroyed
