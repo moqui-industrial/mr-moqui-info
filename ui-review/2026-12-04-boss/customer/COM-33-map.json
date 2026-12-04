@@ -1,0 +1,88 @@
+{
+  "id": "COM-33-map",
+  "user": "commerce.manager",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "name": "Retail store map and actions",
+      "path": "/qapps/Commerce/Stores/StoreDetail/General",
+      "fixtureId": {
+        "productStoreId": "POPC_DEFAULT"
+      },
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Ziziwork Retail Warehouse\nclose\nZiziwork Retail Warehouse\n\nThis record has no location on the map yet.\n\n+\n–\ni\n5000 km\nmy_location\nLocate me",
+      "controls": [
+        {
+          "label": "Close dialog",
+          "role": "BUTTON"
+        },
+        {
+          "label": "+",
+          "role": "BUTTON"
+        },
+        {
+          "label": "–",
+          "role": "BUTTON"
+        },
+        {
+          "label": "i",
+          "role": "BUTTON"
+        },
+        {
+          "label": "my_location\nLocate me",
+          "role": "BUTTON"
+        }
+      ]
+    },
+    {
+      "name": "Return to the same store from its map",
+      "path": "/qapps/Commerce/Stores/StoreDetail/General",
+      "fixtureId": {
+        "productStoreId": "POPC_DEFAULT"
+      },
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Store\nStores\nStore groups\nPOPC_DEFAULT\nZiziwork Retail Store\n\nZiziwork Retail & Wholesale · USD · en_US\n\nchecklist\n1 thing to fix\nChanged 2026-12-04 15:36\nmap\nView map\nmore_horiz\nMore\narrow_drop_down\nGeneral\nSites\nFacilities\nStaff\nEmails\nOrder checks\nSearch and content\nSettings\nHistory\nReadiness\nexpand_less\nCheck\n\t\nState\n\t\nFinding\n\t\n\n\nOrganization\n\t\nReady\n\t\nSells for an internal organization\n\t\n \n\n\nCurrency\n\t\nReady\n\t\nPrices in USD\n\t\n \n\n\nSite\n\t\nReady\n\t\nSold on ZIZI_SHOP\n\t\n \n\n\nSite address\n\t\nReady\n\t\nEvery site has its address\n\t\n \n\n\nFulfillment\n\t\nReady\n\t\nShips from its facilities\n\t\n \n\n\nTax\n\t\nReady\n\t\nTaxed through LOCAL\n\t\n \n\n\nOrder notice\n\t\nReady\n\t\nCustomers get an order confirmation\n\t\n \n\n\nTheme\n\t\nReady\n\t\nEvery site shows a published theme\n\t\n \n\n\nScheduled publication\n\t\nReady\n\t\nEvery scheduled page, menu and redirect was published\n\t\n \n\n\nPayments\n\t\nReady\n\t\nCredit Card through Local Test: hosted page for Shop, approves a payment with a method (Hosted checkout, Saved methods, Off-session)\n\t\n \n\n\nDelivery\n\t\nReady\n\t\nDelivered by Own delivery\n\t\n \n\n\nLocal rates\n\t\nTo fix\n\t\nBound to the local gateway with no local rate: checkout would ship free; add rates\n\t\nbuild\n Fix\n\n\nTerms page\n\t\nReady\n\t\nEvery site has its published Terms page\n\t\n \n\n\nSupport queue\n\t\nReady\n\t\nCustomers' requests go to Support\n\t\n \n\n\nSupport pages\n\t\nReady\n\t\nEvery site's Support pages serve the store's organization\n\t\n \n\n\nHosted payment page\n\t\nReady\n\t\nShoppers pay on the provider's page (BOSS_COM_HOSTED)\n\t\n \n\n\nPayment reconciliation\n\t\nCheck\n\t\nPaused or missing: poll_PaymentGatewayDetails; pending payments are only reconciled when a payer returns\n\t\nbuild\n Fix\nGeneral\nexpand_less\nName\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nCurrency\nUnited States Dollar (USD)\ncancel\narrow_drop_down\nLanguage and region\nEnglish (United States)\ncancel\narrow_drop_down\nSales channel\narrow_drop_down\nApproval delay (minutes)\nTax gateway\nLocal gateway for sales tax calc\ncancel\narrow_drop_down\nEmail domain\nCustomers need the customer role\narrow_drop_down\nPromotions off by default\narrow_drop_down\nShipping calculation off by default\narrow_drop_down\nTax calculation off by default\narrow_drop_down\nReason for the change\nSave\nReservation\nopen_in_new\n Open in Warehouse\nexpand_less\n\nWarehouse sets how this store's orders reserve stock.\n\nInventory facility\nReservation order\nReserves\nRequire inventory",
+      "controls": [
+        {
+          "label": "map\nView map",
+          "role": "BUTTON"
+        },
+        {
+          "label": "More",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Readiness",
+          "role": "BUTTON"
+        },
+        {
+          "label": "build\n Fix",
+          "role": "A"
+        },
+        {
+          "label": "build\n Fix",
+          "role": "A"
+        },
+        {
+          "label": "Collapse General",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Save",
+          "role": "BUTTON"
+        },
+        {
+          "label": "open_in_new\n Open in Warehouse",
+          "role": "A"
+        },
+        {
+          "label": "Collapse Reservation",
+          "role": "BUTTON"
+        }
+      ]
+    }
+  ]
+}

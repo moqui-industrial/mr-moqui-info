@@ -1,0 +1,80 @@
+{
+  "id": "MKT-04-enrollment",
+  "user": "marketing.author",
+  "route": "Marketing/Automations/Automations",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/Marketing/Automations/Automations",
+      "text": "Automations\nadd\nNew automation\nperson\nMine\nplay_circle\nActive\nview_list\nEvery state\nexpand_less\nsearch\nFind Options\nview_column\nColumns\ndownload\nExport\narrow_drop_down\nAutomation\nCampaign\n\t\nState\n\t\nTrigger\nTopic\n\t\nActive\n\t\nCompleted\n\t\nStopped\n\t\nSteps skipped\n\t\nNext due\n\t\nOrganization\n\n\nGarden newsletter welcome\nSpring garden launch\n\t\nActive\n\t\nConfirmed subscription\nGarden newsletter\n\t\n1\n\t\n0\n\t\n1\n\t\n0\n\t\n2027-01-15 17:05\n\t\nZiziwork Retail & Wholesale",
+      "links": [
+        {
+          "label": "person\nMine",
+          "path": "/qapps/Marketing/Automations/Automations"
+        },
+        {
+          "label": "play_circle\nActive",
+          "path": "/qapps/Marketing/Automations/Automations"
+        },
+        {
+          "label": "view_list\nEvery state",
+          "path": "/qapps/Marketing/Automations/Automations"
+        },
+        {
+          "label": "Garden newsletter welcome",
+          "path": "/qapps/Marketing/Automations/AutomationDetail"
+        }
+      ]
+    },
+    {
+      "label": "Open automation",
+      "path": "/qapps/Marketing/Automations/AutomationDetail",
+      "text": "Automation\nAutomations\nBOSS_MKT_AUTO_WELCOME\nGarden newsletter welcome\nSpring garden launch · Confirmed subscription · topic Garden newsletter · Ziziwork Retail & Wholesale · revision 1\nfrom Retail news · waits in America/Chicago · definition of 2026-10-02 14:00\n1 active · 0 completed · 1 stopped · 0 steps skipped · next due 2027-01-15 17:05\nRuns as Marketing Dispatcher, who activated it\nActive\nmore_horiz\nMore\narrow_drop_down\nEnrollment rule\nexpand_less\n\nTrigger: Confirmed subscription\n\nTopic: Garden newsletter · from Retail news · re-entry: Once per person · goal: none\n\nWelcomes each new subscriber of the garden newsletter and follows up with the season's tips\n\nIt runs as the system for its organization: its segments read party, contact and engagement facts only, and no one's personal contact is enrolled.\n\nLast admission 2026-12-04 15:40\n\nSteps\nadd\nAdd step\nexpand_less\n#\n\t\nStep\n\t\nName\n\t\nWhat it does\n\t\n\n\n1\n\t\nSend email\n\t\nWelcome\n\t\nSubject: Welcome to the garden newsletter, ${firstName} · from Garden newsletter\n\t\nswap_vert\nChange\n\n\n2\n\t\nWait\n\t\n\t\nWait 3 days (America/Chicago)\n\t\nswap_vert\nChange\n\n\n3\n\t\nSend email\n\t\nGarden tips\n\t\nSubject: Garden news for ${firstName} · from Garden newsletter\n\t\nswap_vert\nChange\nSimulation\nexpand_less\n\nA dry run from 2026-12-04 15:44: nothing is sent or stored. Due times are in America/Chicago, with their offset. Any eligible subscriber.\n\nevent\nFrom\naccess_time\nSimulate\n#\n\t\nStep\n\t\nDue\n\t\nPredicted action\n\n\n0\n\t\nSend email\n\t\n2026-12-04 09:44 -06:00 America/Chicago\n\t\nSends Welcome to the garden newsletter, ${firstName}\n\n\n0\n\t\nWait\n\t\n2026-12-07 09:44 -06:00 America/Chicago\n\t\nWait 3 days: the next step is due 2026-12-07 09:44 -06:00 America/Chicago\n\n\n0\n\t\nSend email\n\t\n2026-12-07 09:44 -06:00 America/Chicago\n\t\nSends Garden news for ${firstName}\nEnrollments\nexpand_less\n1-2 / 2\nParticipant\n\t\nAdmitted\n\t\nState\n\t\nNext step\n\t\nDue\n\t\nWaiting for\n\t\nEnded\n\n\nm***@zizi-customers.example\n\t\n2026-10-06 16:05\n\t\nActive\n\t\n20\n\t\n2027-01-15 17:05\n\t\n\t\n\n\no***@zizi-customers.example\n\t\n2026-10-05 15:05\n\t\nStopped\n\t\n30\n\t\n\t\n\t\nAsked for the monthly newsletter only\n1-2 / 2\nDecisions\nexpand_less\nWhen\n\t\nDecision\n\t\nRevision\n\t\nBy\n\t\nReason\n\t\nState\n\n\n2026-10-03 14:00\n\t\nApproved\n\t\n1\n\t\nMarketing Approver\n\t\nThe welcome and the tips as written\n\t\nCurrent\n\n\n2026-10-02 15:00\n\t\nApproval requested\n\t\n1\n\t\nMarketing Author\n\t\n\t\nCurrent",
+      "links": [
+        {
+          "label": "m***@zizi-customers.example",
+          "path": "/qapps/Marketing/Automations/EnrollmentDetail"
+        },
+        {
+          "label": "o***@zizi-customers.example",
+          "path": "/qapps/Marketing/Automations/EnrollmentDetail"
+        }
+      ]
+    },
+    {
+      "label": "Open enrollment",
+      "path": "/qapps/Marketing/Automations/EnrollmentDetail",
+      "text": "Enrollment\nAutomations\nBOSS_MKT_ENR_MAYA\nm***@zizi-customers.example\nGarden newsletter welcome · Confirmed subscription · 2026-10-06 16:00 · definition of 2026-10-06 16:05\nAdmitted 2026-10-06 16:05 by Confirmed subscription\nActive\nroute\nOpen the automation\nEnrollment\nexpand_less\n\nParticipant: m***@zizi-customers.example\n\nNext: step 20, due 2027-01-15 17:05\n\nStep history\nexpand_less\nStep\n\t\nWhat\n\t\nWhen\n\t\nOutcome\n\t\nWhy\n\t\nWait ends\n\t\nDelivery\n\n\n10\n\t\nSend email: Welcome\n\t\n2026-10-06 16:10\n\t\nHanded off\n\t\n\t\n\t\n\n\n20\n\t\nWait\n\t\n2026-11-12 17:05\n\t\nWaiting\n\t\n\t\n2027-01-15 11:05 -06:00 America/Chicago\n\t",
+      "links": [
+        {
+          "label": "route\nOpen the automation",
+          "path": "/qapps/Marketing/Automations/AutomationDetail"
+        }
+      ]
+    },
+    {
+      "label": "Back",
+      "path": "/qapps/Marketing/Automations/AutomationDetail",
+      "text": "Automation\nAutomations\nBOSS_MKT_AUTO_WELCOME\nGarden newsletter welcome\nSpring garden launch · Confirmed subscription · topic Garden newsletter · Ziziwork Retail & Wholesale · revision 1\nfrom Retail news · waits in America/Chicago · definition of 2026-10-02 14:00\n1 active · 0 completed · 1 stopped · 0 steps skipped · next due 2027-01-15 17:05\nRuns as Marketing Dispatcher, who activated it\nActive\nmore_horiz\nMore\narrow_drop_down\nEnrollment rule\nexpand_less\n\nTrigger: Confirmed subscription\n\nTopic: Garden newsletter · from Retail news · re-entry: Once per person · goal: none\n\nWelcomes each new subscriber of the garden newsletter and follows up with the season's tips\n\nIt runs as the system for its organization: its segments read party, contact and engagement facts only, and no one's personal contact is enrolled.\n\nLast admission 2026-12-04 15:40\n\nSteps\nadd\nAdd step\nexpand_less\n#\n\t\nStep\n\t\nName\n\t\nWhat it does\n\t\n\n\n1\n\t\nSend email\n\t\nWelcome\n\t\nSubject: Welcome to the garden newsletter, ${firstName} · from Garden newsletter\n\t\nswap_vert\nChange\n\n\n2\n\t\nWait\n\t\n\t\nWait 3 days (America/Chicago)\n\t\nswap_vert\nChange\n\n\n3\n\t\nSend email\n\t\nGarden tips\n\t\nSubject: Garden news for ${firstName} · from Garden newsletter\n\t\nswap_vert\nChange\nSimulation\nexpand_less\n\nA dry run from 2026-12-04 15:44: nothing is sent or stored. Due times are in America/Chicago, with their offset. Any eligible subscriber.\n\nevent\nFrom\naccess_time\nSimulate\n#\n\t\nStep\n\t\nDue\n\t\nPredicted action\n\n\n0\n\t\nSend email\n\t\n2026-12-04 09:44 -06:00 America/Chicago\n\t\nSends Welcome to the garden newsletter, ${firstName}\n\n\n0\n\t\nWait\n\t\n2026-12-07 09:44 -06:00 America/Chicago\n\t\nWait 3 days: the next step is due 2026-12-07 09:44 -06:00 America/Chicago\n\n\n0\n\t\nSend email\n\t\n2026-12-07 09:44 -06:00 America/Chicago\n\t\nSends Garden news for ${firstName}\nEnrollments\nexpand_less\n1-2 / 2\nParticipant\n\t\nAdmitted\n\t\nState\n\t\nNext step\n\t\nDue\n\t\nWaiting for\n\t\nEnded\n\n\nm***@zizi-customers.example\n\t\n2026-10-06 16:05\n\t\nActive\n\t\n20\n\t\n2027-01-15 17:05\n\t\n\t\n\n\no***@zizi-customers.example\n\t\n2026-10-05 15:05\n\t\nStopped\n\t\n30\n\t\n\t\n\t\nAsked for the monthly newsletter only\n1-2 / 2\nDecisions\nexpand_less\nWhen\n\t\nDecision\n\t\nRevision\n\t\nBy\n\t\nReason\n\t\nState\n\n\n2026-10-03 14:00\n\t\nApproved\n\t\n1\n\t\nMarketing Approver\n\t\nThe welcome and the tips as written\n\t\nCurrent\n\n\n2026-10-02 15:00\n\t\nApproval requested\n\t\n1\n\t\nMarketing Author\n\t\n\t\nCurrent",
+      "links": [
+        {
+          "label": "m***@zizi-customers.example",
+          "path": "/qapps/Marketing/Automations/EnrollmentDetail"
+        },
+        {
+          "label": "o***@zizi-customers.example",
+          "path": "/qapps/Marketing/Automations/EnrollmentDetail"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "renderedTheme": "dev qapps desktop no-touch body--light",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "requestedColorScheme": "light"
+}

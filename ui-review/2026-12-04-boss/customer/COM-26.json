@@ -1,0 +1,84 @@
+{
+  "id": "COM-26",
+  "user": "commerce.operator",
+  "route": "Commerce/Customers/Requests",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/Commerce/Customers/Requests",
+      "text": "Customers\nSubscriptions\nRequests\nRequests\nStore\narrow_drop_down\nCase or subject\nShow\narrow_drop_down\nFind\nexpand_less\n1-4 / 4\nCase\n\t\nCustomer\n\t\nOrder\n\t\nStatus\n\t\nQueue\n\t\nAssignee\n\t\nDue\n\n\n100004 · Order of filters short by one box\n\t\nJoe & Joe's Distributing\n\t\n \n\t\nSubmitted\n\t\nSupport\n\t\n\t\n2026-12-09 15:36\n\n\nBOSS_CS_CASE_FILTERS · When do the replacement filters ship?\n\t\nJoe Q Public\n\t\n \n\t\nSubmitted\n\t\nSupport\n\t\n\t\n2026-12-01 23:00\n\n\nBOSS_CS_CASE_PICK · Status of order awaiting pick\n\t\nJoe & Joe's Distributing\n\t\nBOSS_CS_SO_PICK\n\t\nWaiting for customer\n\t\nSupport\n\t\nService Agent receiver\n\t\n2026-12-01 23:00\n\n\nBOSS_CS_CASE_THERMO · Thermostat shows the wrong temperature\n\t\nJoe Q Public\n\t\nBOSS_CS_SO_DELIVERED\n\t\nSubmitted\n\t\nSupport\n\t\nService Agent\n\t\n2026-11-30 23:00\n1-4 / 4",
+      "links": [
+        {
+          "label": "100004 · Order of filters short by one box",
+          "path": "/qapps/Commerce/Customers/RequestDetail"
+        },
+        {
+          "label": "BOSS_CS_CASE_FILTERS · When do the replacement filters ship?",
+          "path": "/qapps/Commerce/Customers/RequestDetail"
+        },
+        {
+          "label": "BOSS_CS_CASE_PICK · Status of order awaiting pick",
+          "path": "/qapps/Commerce/Customers/RequestDetail"
+        },
+        {
+          "label": "BOSS_CS_SO_PICK",
+          "path": "/qapps/Commerce/Orders/OrderDetail"
+        },
+        {
+          "label": "BOSS_CS_CASE_THERMO · Thermostat shows the wrong temperature",
+          "path": "/qapps/Commerce/Customers/RequestDetail"
+        },
+        {
+          "label": "BOSS_CS_SO_DELIVERED",
+          "path": "/qapps/Commerce/Orders/OrderDetail"
+        }
+      ]
+    },
+    {
+      "label": "Open request",
+      "path": "/qapps/Commerce/Customers/RequestDetail",
+      "text": "Request\nCustomers\nSubscriptions\nRequests\nCase BOSS_CS_CASE_FILTERS · When do the replacement filters ship?\n\nJoe Q Public · queue Support · due 2026-12-01 23:00\n\nSubmitted\nsticky_note_2\nInternal note\nCustomer\nDescription\nexpand_less\n\nJoe asks when the filters he wants to order will be in stock.\n\nConversation · 0\nexpand_less\nWhen\n\t\nKind\n\t\nFrom\n\t\nMessage\n\nNothing said on this case yet.",
+      "links": [
+        {
+          "label": "Customer",
+          "path": "/Customers/Customer360"
+        }
+      ]
+    },
+    {
+      "label": "Back",
+      "path": "/qapps/Commerce/Customers/Requests",
+      "text": "Customers\nSubscriptions\nRequests\nRequests\nStore\narrow_drop_down\nCase or subject\nShow\narrow_drop_down\nFind\nexpand_less\n1-4 / 4\nCase\n\t\nCustomer\n\t\nOrder\n\t\nStatus\n\t\nQueue\n\t\nAssignee\n\t\nDue\n\n\n100004 · Order of filters short by one box\n\t\nJoe & Joe's Distributing\n\t\n \n\t\nSubmitted\n\t\nSupport\n\t\n\t\n2026-12-09 15:36\n\n\nBOSS_CS_CASE_FILTERS · When do the replacement filters ship?\n\t\nJoe Q Public\n\t\n \n\t\nSubmitted\n\t\nSupport\n\t\n\t\n2026-12-01 23:00\n\n\nBOSS_CS_CASE_PICK · Status of order awaiting pick\n\t\nJoe & Joe's Distributing\n\t\nBOSS_CS_SO_PICK\n\t\nWaiting for customer\n\t\nSupport\n\t\nService Agent receiver\n\t\n2026-12-01 23:00\n\n\nBOSS_CS_CASE_THERMO · Thermostat shows the wrong temperature\n\t\nJoe Q Public\n\t\nBOSS_CS_SO_DELIVERED\n\t\nSubmitted\n\t\nSupport\n\t\nService Agent\n\t\n2026-11-30 23:00\n1-4 / 4",
+      "links": [
+        {
+          "label": "100004 · Order of filters short by one box",
+          "path": "/qapps/Commerce/Customers/RequestDetail"
+        },
+        {
+          "label": "BOSS_CS_CASE_FILTERS · When do the replacement filters ship?",
+          "path": "/qapps/Commerce/Customers/RequestDetail"
+        },
+        {
+          "label": "BOSS_CS_CASE_PICK · Status of order awaiting pick",
+          "path": "/qapps/Commerce/Customers/RequestDetail"
+        },
+        {
+          "label": "BOSS_CS_SO_PICK",
+          "path": "/qapps/Commerce/Orders/OrderDetail"
+        },
+        {
+          "label": "BOSS_CS_CASE_THERMO · Thermostat shows the wrong temperature",
+          "path": "/qapps/Commerce/Customers/RequestDetail"
+        },
+        {
+          "label": "BOSS_CS_SO_DELIVERED",
+          "path": "/qapps/Commerce/Orders/OrderDetail"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "requestedColorScheme": "light"
+}

@@ -1,0 +1,67 @@
+{
+  "url": "/qapps/Warehouse/Transfers/Transfers",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Transfers\nMove\nRepack\nStock requests\nadd\nNew transfer\nhandshake\nCustody at supplier\nschedule\nOverdue\nTransfers\nexpand_less\nview_list\nview_kanban\ncalendar_month\nsearch\nFind Options\nview_column\nColumns\n1-2 / 2\nTransfer\n\t\nKind\n\t\nFrom\n\t\nTo\n\t\nShipped\n\t\nReceived\n\t\nIn transit\n\t\nDue\n\t\nStatus\n\t\nWork and service\n\n\nBOSS_WH_SHIP_TRANSFER\n\t\nTransfer\n\t\nZiziwork Retail Warehouse\n\t\nZiziwork Retail East Warehouse\n\t\nSent 0 of 6\n\t\nReceived 0 of 0\n\t\n0\n\t\n2026-11-04\n\t\nInput\n\t\n\n\nBOSS_WH_SHIP_SUB\n\t\nSubcontract dispatch\n\t\nZiziwork Retail Warehouse\n\t\nZiddleman coating (custody)\n\t\nSent 0 of 2\n\t\nReceived 0 of 0\n\t\n0\n\t\nNot set\n\t\nInput\n\t\nBOSS_WH_RUN_OP · BOSS_WH_SUB_PO:01\n1-2 / 2",
+  "links": [
+    [
+      "handshake\nCustody at supplier",
+      "/qapps/Warehouse/Transfers/Transfers?custody=Y"
+    ],
+    [
+      "schedule\nOverdue",
+      "/qapps/Warehouse/Transfers/Transfers?overdue=Y"
+    ],
+    [
+      "BOSS_WH_SHIP_TRANSFER",
+      "/qapps/Warehouse/Transfers/TransferShipmentDetail?shipmentId=BOSS_WH_SHIP_TRANSFER"
+    ],
+    [
+      "BOSS_WH_SHIP_SUB",
+      "/qapps/Warehouse/Transfers/SubcontractShipmentDetail?shipmentId=BOSS_WH_SHIP_SUB"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "add\nNew transfer"
+    ],
+    [
+      null,
+      "handshake\nCustody at supplier"
+    ],
+    [
+      null,
+      "schedule\nOverdue"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "view_list"
+    ],
+    [
+      null,
+      "view_kanban"
+    ],
+    [
+      null,
+      "calendar_month"
+    ],
+    [
+      null,
+      "search\nFind Options"
+    ],
+    [
+      null,
+      "view_column\nColumns"
+    ]
+  ],
+  "user": "warehouse.move",
+  "errors": [],
+  "date": "2026-12-04T16:23:45.180Z"
+}

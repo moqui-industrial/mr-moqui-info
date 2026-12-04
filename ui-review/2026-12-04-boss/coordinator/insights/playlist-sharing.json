@@ -1,0 +1,26 @@
+{
+  "id": "playlist-sharing",
+  "user": "insights.author",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "options": [],
+      "alerts": [],
+      "name": "New playlist in author register",
+      "path": "/qapps/Insights/Playlists",
+      "text": "Playlists\nopen_in_new\nNew playlist\nPlaylist\n\t\nDashboards\n\t\nSeconds each\n\t\nWall displays\n\t\n\t\n\t\n\t\n\n\nDecember review playlist\n\t\n1\n\t\n30\n\t\nShare with wall displays\n\t\nEdit\n\t\nPlay full screen\n\t\n\t"
+    },
+    {
+      "options": [],
+      "alerts": [
+        "check_circle\nShared\nX"
+      ],
+      "name": "Playlist sharing outcome",
+      "path": "/qapps/Insights/Playlists",
+      "text": "Playlists\nopen_in_new\nNew playlist\nPlaylist\n\t\nDashboards\n\t\nSeconds each\n\t\nWall displays\n\t\n\t\n\t\n\t\n\n\nDecember review playlist\n\t\n1\n\t\n30\n\t\nStop sharing with wall displays\n\t\nEdit\n\t\nPlay full screen\n\t\n\t"
+    }
+  ]
+}

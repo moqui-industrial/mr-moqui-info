@@ -1,0 +1,43 @@
+{
+  "path": "/qapps/Manufacturing/Reports",
+  "body": "All reports\nStatus\nMaterials\nPerformance\nLoss\nQuality\nCost\nBOM variance\nPlanning\nReports\nReport\n\t\nPurpose\n\t\nDates\n\n\nWork order status\n\t\nTarget, good and remaining quantity, days late and what blocks each work order\n\t\nDue and completion dates\n\n\nMaterials\n\t\nRequired, issued, returned and net material, and good and held output, with lots\n\t\nIssued and received\n\n\nOperation performance\n\t\nOEE by work center: availability, performance and quality, with downtime by reason\n\t\nA period, the last week by default\n\n\nLoss\n\t\nScrap, process loss and rework against good output; their cost needs financial read\n\t\nLoss date\n\n\nQuality\n\t\nProduction inspections: samples, readings, failure rate, holds and time to disposition\n\t\nInspection date\n\n\nProduction cost\n\t\nThe cost close state of each work order; its amounts need financial read\n\t\nCompletion date, or open now\n\n\nBOM variance\n\t\nPlanned against issued material, substitutes, yield and time\n\t\nRelease date\n\n\nPlanning\n\t\nRequired, available, held, suggested and converted quantities with their provenance\n\t\nThe current supply plans",
+  "links": [
+    [
+      "Work order status",
+      "/qapps/Manufacturing/Reports/WorkOrderStatusReport"
+    ],
+    [
+      "Materials",
+      "/qapps/Manufacturing/Reports/MaterialReport"
+    ],
+    [
+      "Operation performance",
+      "/qapps/Manufacturing/Reports/OperationPerformanceReport"
+    ],
+    [
+      "Loss",
+      "/qapps/Manufacturing/Reports/LossReport"
+    ],
+    [
+      "Quality",
+      "/qapps/Manufacturing/Reports/QualityReport"
+    ],
+    [
+      "Production cost",
+      "/qapps/Manufacturing/Reports/ProductionCostReport?basis=Completion+date%2C+or+open+now"
+    ],
+    [
+      "BOM variance",
+      "/qapps/Manufacturing/Reports/BillOfMaterialsVarianceReport"
+    ],
+    [
+      "Planning",
+      "/qapps/Manufacturing/Reports/PlanningReport"
+    ]
+  ],
+  "reviewer": "manufacturing.cost",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

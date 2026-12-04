@@ -1,0 +1,19 @@
+{
+  "path": "/qapps/Manufacturing/WorkCenters",
+  "body": "Centers\nEquipment\nCalendar\nDowntime\nWork centers\n\nLoad from 2026-12-04 15:37 to 2026-12-18 15:37: the booked hours of released operations against the available hours (the slots over the work hours, less holidays and downtime).\n\nadd\nNew work center\nsearch\nFind Options\nview_column\nColumns\n1-2 / 2\nWork center\n\t\nPlant\n\t\nSlots\n\t\nCapacity\n\t\nEfficiency %\n\t\nOperations\n\t\nLoad hours\n\t\nNominal hours\n\t\nAvailable hours\n\t\nNext available\n\t\nOffline reason\n\t\nUtilization\n\t\nMissing data\n\n\nAssembly line A\n\t\nZiziwork Retail Warehouse\n\t\n2\n\t\n30 ea per hr · DEMO_1_1 Demo Product One-One\n\t\n100\n\t\n0\n\t\n0\n\t\n672\n\t\n160\n\t\n2026-12-04 15:37\n\t\n\t\n0%\n\t\n\n\nAssembly line B\n\t\nZiziwork Retail Warehouse\n\t\n1 (not set)\n\t\n\t\n90\n\t\n0\n\t\n0\n\t\n302.4\n\t\n302.4\n\t\n2026-12-04 15:37\n\t\n\t\n0%\n\t\nNo work calendar: its hours count around the clock, less holidays; No parallel slots set: it counts as one\n1-2 / 2",
+  "links": [
+    [
+      "Assembly line A",
+      "/qapps/Manufacturing/WorkCenters/FacilityDetail/Overview?facilityId=BOSS_MFG_LINE_A"
+    ],
+    [
+      "Assembly line B",
+      "/qapps/Manufacturing/WorkCenters/FacilityDetail/Overview?facilityId=BOSS_MFG_LINE_B"
+    ]
+  ],
+  "reviewer": "manufacturing.read",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

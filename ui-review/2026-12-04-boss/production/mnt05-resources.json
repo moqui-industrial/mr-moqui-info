@@ -1,0 +1,43 @@
+{
+  "path": "/qapps/Maintenance/Scheduling/Resources",
+  "body": "Resources\nBooking requests\nBlackouts\nResource calendar\nResources\n\nRooms and equipment people book in Commons, with the rules each is booked by. A resource with no policy is booked as before: at once, or by its approvers.\n\nevent_busy\nBlackouts\nKind\narrow_drop_down\nName\nInside\narrow_drop_down\nPolicy\narrow_drop_down\nFind\n1-7 / 7\nResource\n\t\nCapacity\n\t\nBooking rule\n\t\nBlocked\n\t\n\n\nBoard room\nRoom · Main office\n\t\nHolds 16\n\t\nNot managed: approved by its approvers\nApprovers: Bob Developer\n\t\n1 request(s) waiting\n\t\ntoggle_on\nBookability\n\n\nMaple meeting room\nRoom · Main office\n\t\nHolds 8\n\t\nNot managed: booked at once\n\t\n\t\ntoggle_on\nBookability\n\n\nPortable projector\nComputer Hardware · Main office\n\t\nHolds 1\n\t\nNot managed: booked at once\n\t\n\t\ntoggle_on\nBookability\n\n\nRoom 101 Huddle\nRoom · Service Center floor 1\n\t\nHolds 8\nDisplay screen, Video conference\n\t\nManaged: approved by Maintenance Resource approver, at most 2 hours, up to 90 days ahead\nApprovers: Maintenance Resource approver\n\t\n\t\ntoggle_on\nBookability\n\n\nRoom 103 Focus\nRoom · Service Center floor 1\n\t\nHolds 4\n\t\nNot managed: booked at once\n\t\n\t\ntoggle_on\nBookability\n\n\nRoom 201 Workshop\nRoom · Service Center floor 2\n\t\nHolds 9\nProjector, Whiteboard, Step-free access\n\t\nNot managed: booked at once\n\t\nOut of service\n\t\ntoggle_on\nBookability\n\n\nVideo conference kit\nComputer Hardware · Main office\n\t\nHolds 1\n\t\nNot managed: approved by its approvers\nApprovers: Bob Developer\n\t\n\t\ntoggle_on\nBookability\n1-7 / 7",
+  "links": [
+    [
+      "event_busy Blackouts",
+      "/qapps/Maintenance/Scheduling/Blackouts"
+    ],
+    [
+      "Board room",
+      "/qapps/Maintenance/Scheduling/ResourcePolicyDetail?facilityId=BOSS_DEMO_ROOM_BOARD"
+    ],
+    [
+      "Maple meeting room",
+      "/qapps/Maintenance/Scheduling/ResourcePolicyDetail?facilityId=BOSS_DEMO_ROOM_MAPLE"
+    ],
+    [
+      "Portable projector",
+      "/qapps/Maintenance/Scheduling/ResourcePolicyDetail?assetId=BOSS_DEMO_PROJECTOR"
+    ],
+    [
+      "Room 101 Huddle",
+      "/qapps/Maintenance/Scheduling/ResourcePolicyDetail?facilityId=BOSS_MNT_ROOM_101"
+    ],
+    [
+      "Room 103 Focus",
+      "/qapps/Maintenance/Scheduling/ResourcePolicyDetail?facilityId=BOSS_MNT_ROOM_103"
+    ],
+    [
+      "Room 201 Workshop",
+      "/qapps/Maintenance/Scheduling/ResourcePolicyDetail?facilityId=BOSS_MNT_ROOM_201"
+    ],
+    [
+      "Video conference kit",
+      "/qapps/Maintenance/Scheduling/ResourcePolicyDetail?assetId=BOSS_DEMO_VC_KIT"
+    ]
+  ],
+  "reviewer": "maint.resources",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

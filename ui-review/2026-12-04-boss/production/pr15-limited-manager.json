@@ -1,0 +1,10 @@
+{
+  "path": "/qapps/Projects/Settings/Code",
+  "body": "Code\n\nHow new repositories start, how commits and branches tie to work items, and who uses git over SSH at Ziziwork Services.\n\nRepository defaults\nexpand_less\nStorage of project repositories\nOn disk, for code\nIn the database, with the backup\nDefault branch\nDefault merge method\nMerge commit\nSquash\nDefault branch rule\nProtect the default branch from force pushes and deletes\nChanges to it only through merge requests\nApprovals a merge needs\nA new push sets the approvals back\nSave\n\nThe branch rule applies when Protect is on, to repositories made from now on; each repository's own rules are in its Settings.\n\nCommit and branch conventions\nexpand_less\nFixes, Closes or Resolves PROJ-12 completes the item when the commit reaches the default branch\nBranch name of a work item (<id>, <KEY>, <n>, <words>, <type>)\nMerge requests move their items: opened to In Review, merged to Complete\nSave\nSSH access\nexpand_less\n\nMembers of a group that may use SSH clone and push with a key; everyone may use HTTPS with an access token.\n\nUser group\n\t\nSSH\n\t\n\n\nProject managers (IronStone Projects): project, delivery and resource managers, and who bills the work\nBOSS_PROJECT_MANAGER\n\t\nAllowed\n\t\nChanged in Admin\n\n\nProject team (IronStone Projects): employees and contractors who do project work\nBOSS_PROJECT_TEAM\n\t\nAllowed\n\t\nChanged in Admin\n\n\nProjects administrator\nBOSS_PROJECTS_ADMIN\n\t\n—\n\t\nChanged in Admin\n\n\nAdministrators (full access)\nADMIN\n\t\nAllowed\n\t\nChanged in Admin",
+  "links": [],
+  "reviewer": "review.project.manager",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

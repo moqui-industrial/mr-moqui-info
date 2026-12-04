@@ -1,0 +1,65 @@
+{
+  "id": "smtp-digest",
+  "user": "insights.distributor",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "options": [],
+      "alerts": [
+        "check_circle\nDigest saved\nX"
+      ],
+      "name": "Shared seven-day digest and preview",
+      "path": "/qapps/Insights/ManagementDigest",
+      "text": "December recipient recovery digest\n\nThe last 7 days · 1 dashboard · Shared\n\nschedule\nSchedule\nadd\nNew digest\nedit\nEdit\nShow on Home\nYour preview\nDownload as PDF\nexpand_less\n\nThe digest as you read it now, for the last 7 days. Each person it is delivered to is checked to read the same.\n\nWeekly view of the local synthetic Management board\n\nManagement board\nManagement board\nLast 7 days\nOpen in Dashboards\nAbout\nCSV\nXLSX\nInspect\nMenu\n\nThe week at a glance.\n\nDigests\nexpand_less\nDigest\n\t\nPeriod\n\t\nDashboards\n\t\nSharing\n\n\nDecember recipient recovery digest\n\t\nThe last 7 days\n\t\n1\n\t\nYours · Shared\n\n\nWeekly campaign digest\n\t\nThe last 7 days\n\t\n1\n\t\nShared with you · Private\n\n\nWeekly management digest\n\t\nThe last 7 days\n\t\n1\n\t\nShared with you · Private\n\n\nWeekly sales pipeline digest\n\t\nThe last 7 days\n\t\n1\n\t\nShared with you · Private"
+    },
+    {
+      "options": [],
+      "alerts": [
+        "check_circle\nDigest saved\nX"
+      ],
+      "name": "Schedule identifies digest",
+      "path": "/qapps/Insights/ScheduledReports/Schedules",
+      "text": "New schedule\nclose\n\nThe report is rendered as you and sent by email. Other people receive it only when they may read exactly what you read; each gets a message of their own.\n\nReport\nDecember recipient recovery digest (digest)\narrow_drop_down\nWhen\nWeekly on Monday at 6 AM\narrow_drop_down\nFormat\nPDF\narrow_drop_down\nSubject\nSend to\nOnly me\nPeople and groups\nPeople\narrow_drop_down\nGroups\narrow_drop_down\nSave schedule"
+    },
+    {
+      "options": [
+        "Insights Administrator",
+        "Insights Author",
+        "Insights Dataset steward",
+        "Insights Distributor",
+        "Insights Financial reader",
+        "Insights Flow editor",
+        "Insights Reader",
+        "Insights Service manager",
+        "Insights Services reader",
+        "Insights Warehouse reader"
+      ],
+      "alerts": [
+        "check_circle\nDigest saved\nX"
+      ],
+      "name": "Permitted synthetic people",
+      "path": "/qapps/Insights/ScheduledReports/Schedules",
+      "text": "New schedule\nclose\n\nThe report is rendered as you and sent by email. Other people receive it only when they may read exactly what you read; each gets a message of their own.\n\nReport\nDecember recipient recovery digest (digest)\narrow_drop_down\nWhen\nWeekly on Monday at 6 AM\narrow_drop_down\nFormat\nPDF\narrow_drop_down\nSubject\nSend to\nOnly me\nPeople and groups\nPeople\narrow_drop_down\nGroups\narrow_drop_down\nSave schedule\nInsights Administrator\nInsights Author\nInsights Dataset steward\nInsights Distributor\nInsights Financial reader\nInsights Flow editor\nInsights Reader\nInsights Service manager\nInsights Services reader\nInsights Warehouse reader"
+    },
+    {
+      "options": [],
+      "alerts": [
+        "check_circle\nSchedule saved\nX",
+        "check_circle\nDigest saved\nX"
+      ],
+      "name": "Recipient schedule save",
+      "path": "/qapps/Insights/ScheduledReports/ScheduledReportDetail",
+      "text": "December management digest recovery\n\nDecember recipient recovery digest · At 06:00, on Monday. · PDF · Group, to 2 people\n\nActive\n\nNot yet run\n\nsend\nSend now\npause\nPause\nAll schedules\nTiming and output\nexpand_less\nWhen\nWeekly on Monday at 6 AM\narrow_drop_down\nFormat\nPDF\narrow_drop_down\nevent\nFrom\naccess_time\nevent\nThrough\naccess_time\nSkip when empty\nYes\nNo\nSubject\nSave\nRecipients\nopen_in_new\nChange recipients\nexpand_less\n\nSent to each of these separately, one message each.\n\n2 of 2 may receive it; at most 50 recipients.\n\nRecipient\n\t\nKind\n\n\nInsights Author\n\t\nPerson\n\n\nInsights Reader\n\t\nPerson\nPerson\n\t\nHow\n\t\nResult\n\n\nInsights Author\n\t\nNamed\n\t\nMay receive it\n\n\nInsights Reader\n\t\nNamed\n\t\nMay receive it\nYour preview\nDownload as PDF\nexpand_less\n\nThis is the report as you read it now. Every recipient is checked to read the same before each delivery.\n\nManagement board\nLast 7 days\nOpen in Dashboards\nAbout\nCSV\nXLSX\nInspect\nMenu\n\nThe week at a glance.\n\nRuns\nexpand_less\n\nNot yet run."
+    },
+    {
+      "options": [],
+      "alerts": [],
+      "name": "Receipt with controlled mailbox refusal and independent local delivery",
+      "path": "/qapps/Insights/ScheduledReports/ReportDelivery",
+      "text": "December recipient recovery digest\n\nRun 2026-12-04 16:25 · PDF · Sent now\n\nIncomplete\n\n1 sent, 1 failed\n\nGroup · Schedule revision 2, report version 1 · 1 render\n\ndownload\n Export status\nThe schedule\nRecipients\nexpand_less\n\nEach recipient has a message and a result of their own. A reason says why one was not sent, never what the report held.\n\nmore_vert\n\t\nRecipient\n\t\nResult\n\t\nWhy\n\t\nAttempted\n\t\n\n\n\t\nInsights Author\n\t\nFailed\n\t\nThe message was not accepted for delivery\n\t\n2026-12-04 16:25\n\t\n\n\n\t\nInsights Reader\n\t\nSent\n\t\n\t\n2026-12-04 16:25\n\t"
+    }
+  ]
+}

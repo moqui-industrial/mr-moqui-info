@@ -1,0 +1,31 @@
+{
+  "path": "/qapps/Manufacturing/Reports/WorkOrderStatusReport",
+  "body": "All reports\nStatus\nMaterials\nPerformance\nLoss\nQuality\nCost\nBOM variance\nPlanning\nWork order status\n\nEach work order's target, good and remaining quantity in its stock unit, its due date and how\nlate it is, and what blocks it. Totals are per unit.\n\nOrganization\narrow_drop_down\nPlant or work center\nZiziwork Retail Warehouse\ncancel\narrow_drop_down\nStatus\narrow_drop_down\nProduct\narrow_drop_down\nAssignee\narrow_drop_down\nevent\nDue from\nevent\nDue through\nevent\nCompleted from\nevent\nCompleted through\nShow report\n\nAs of 2026-12-04 15:42 · Ziziwork Retail & Wholesale, Ziziwork Returns Center · Ziziwork Retail Warehouse\n\nUnits: ea\n\nprint\n Print\nTotals\nexpand_less\nUnit\n\t\nWork orders\n\t\nTarget\n\t\nGood\n\t\nRemaining\n\t\nLate\n\t\nBlocked\n\n\nea\n\t\n3\n\t\n7\n\t\n0\n\t\n7\n\t\n1\n\t\n0\n\n\nNo unit\n\t\n1\n\t\n\t\n0\n\t\n0\n\t\n1\n\t\n0\nWork orders\nexpand_less\nview_column\nColumns\ndownload\nExport\narrow_drop_down\n1-4 / 4\nWork order\n\t\nName\n\t\nProduct\n\t\nFacility\n\t\nStatus\n\t\nTarget\n\t\nGood\n\t\nRemaining\n\t\nUnit\n\t\nDue\n\t\nCompleted\n\t\nLate by\n\t\nBlocked by\n\n\nBOSS_MFG_RUN_Q\n\t\nWelded frames\n\t\nDemo Product One-One\n\t\nAssembly line A\n\t\nIn Progress\n\t\n2\n\t\n0\n\t\n2\n\t\nea\n\t\n2026-11-06 22:00\n\t\n\t\n28 days\n\t\n\n\nBOSS_MFG_RUN_A\n\t\nDemo assemblies\n\t\n\t\nAssembly line A\n\t\nIn Planning\n\t\n\t\n0\n\t\n0\n\t\nNo unit\n\t\n2026-11-12 22:00\n\t\n\t\n22 days\n\t\n\n\n100016\n\t\nMake 1 Demo Product One-One\n\t\nDemo Product One-One\n\t\nAssembly line A\n\t\nApproved\n\t\n1\n\t\n0\n\t\n1\n\t\nea\n\t\n\t\n\t\n\t\n\n\nBOSS_WH_RUN\n\t\nCoated filters\n\t\nCoated filter\n\t\nZiziwork Retail Warehouse\n\t\nApproved\n\t\n4\n\t\n0\n\t\n4\n\t\nea\n\t\n\t\n\t\n\t\n1-4 / 4\nBy status\nexpand_less\nStatus\n\t\nWork orders\n\n\nIn Progress\n\t\n1\n\n\nIn Planning\n\t\n1\n\n\nApproved\n\t\n2",
+  "links": [
+    [
+      "print Print",
+      "/qapps/Manufacturing/Reports/WorkOrderStatusReport?renderMode=html-print&lastStandalone=true&pageNoLimit=true"
+    ],
+    [
+      "BOSS_MFG_RUN_Q",
+      "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/Overview?workEffortId=BOSS_MFG_RUN_Q"
+    ],
+    [
+      "BOSS_MFG_RUN_A",
+      "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/Overview?workEffortId=BOSS_MFG_RUN_A"
+    ],
+    [
+      "100016",
+      "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/Overview?workEffortId=100016"
+    ],
+    [
+      "BOSS_WH_RUN",
+      "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/Overview?workEffortId=BOSS_WH_RUN"
+    ]
+  ],
+  "reviewer": "manufacturing.cost",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

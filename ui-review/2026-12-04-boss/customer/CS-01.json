@@ -1,0 +1,116 @@
+{
+  "id": "CS-01",
+  "user": "customerservice.agent",
+  "route": "CustomerService/Home",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/CustomerService/Home",
+      "text": "Customer Service\nadd\nNew case\nassignment_return\nRequest return\n\nService health, 4 Nov 2026 – 4 Dec 2026, as of 4 Dec 2026 15:40\n\nOpen\n4\ninbox\nOverdue\n3\nschedule\nUnassigned\n2\nperson_off\nSLA compliance\n25% on time\nverified\nFirst response\n0% on time\nreply\nResolution\n40% on time\ntask_alt\nCSAT\n100%\nsentiment_satisfied\nMeasure\n\t\nMy cases\n\t\nTeam\n\t\nTeam basis\n\n\nOpen\n\t\n1\n\t\n4\n\t\n1 queues, now\n\n\nOverdue\n\t\n1\n\t\n3\n\t\n1 queues, now\n\n\nSLA compliance\n\t\n0% on time\n\t\n25% on time\n\t\n2 of 8 clocks\n\n\nFirst response\n\t\n0% on time\n\t\n0% on time\n\t\n0 of 3 clocks\n\n\nResolution\n\t\n0% on time\n\t\n40% on time\n\t\n2 of 5 clocks\nMy cases\nAll my cases\nexpand_less\nCase\n\t\nCustomer\n\t\nPriority\n\t\nStatus\n\t\nDue\n\n\nBOSS_CS_CASE_THERMO\nThermostat shows the wrong temperature\n\t\nJoe Q Public\n\t\nHigh (3)\n\t\nNew\n\t\n30 Nov 2026 23:00\nTeam queues\nexpand_less\nQueue\n\t\nOpen\n\t\nUnassigned\n\t\nBreached\n\n\nSupport\nRetail support team\n\t\n4\n\t\n2\n\t\n3",
+      "links": [
+        {
+          "label": "add\nNew case",
+          "path": "/qapps/CustomerService/Cases/NewCase"
+        },
+        {
+          "label": "assignment_return\nRequest return",
+          "path": "/qapps/CustomerService/Returns/NewReturn"
+        },
+        {
+          "label": "All my cases",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "BOSS_CS_CASE_THERMO",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "Support",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        }
+      ]
+    },
+    {
+      "label": "Open work queue",
+      "path": "/qapps/CustomerService/Cases/Cases",
+      "text": "Cases\nNew case\nChannel sessions\nCases\n\nAssigned to me\n\nadd\nNew case\ncheck\nAssigned to me\nNew/unassigned\nWaiting for customer\nNeeds response\nSLA risk\nRecently resolved\nAll permitted\nexpand_less\nview_list\nview_kanban\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\nmore_vert\n\t\nCase \narrow_drop_up\n \narrow_drop_down\n\t\nCustomer\n\t\nQueue\n\t\nStatus\n\t\nPriority\n\t\nAssignee\n\t\nType\n\t\nChannel\n\t\nDue\n\t\nService level\n\t\nUpdated\n\t\nTags\n\t\n\n\n\t\nBOSS_CS_CASE_THERMO\nThermostat shows the wrong temperature\n\t\nJoe Q Public\n\t\nSupport\n\t\nNew\n\t\nHigh (3)\n\t\nService Agent\n\t\nSupport\n\t\nPhone\n\t\n30 Nov 2026 23:00\n\t\nResponse overdue since 27 Nov 2026 17:00\n\t\n4 Dec 2026 15:36\n\t\nProduct issue\n\t\nflag\nChange status",
+      "links": [
+        {
+          "label": "add\nNew case",
+          "path": "/qapps/CustomerService/Cases/NewCase"
+        },
+        {
+          "label": "check\nAssigned to me",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "New/unassigned",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "Waiting for customer",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "Needs response",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "SLA risk",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "Recently resolved",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "All permitted",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "arrow_drop_up",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "arrow_drop_down",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "BOSS_CS_CASE_THERMO",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        }
+      ]
+    },
+    {
+      "label": "Back",
+      "path": "/qapps/CustomerService/Home",
+      "text": "Customer Service\nadd\nNew case\nassignment_return\nRequest return\n\nService health, 4 Nov 2026 – 4 Dec 2026, as of 4 Dec 2026 15:40\n\nOpen\n4\ninbox\nOverdue\n3\nschedule\nUnassigned\n2\nperson_off\nSLA compliance\n25% on time\nverified\nFirst response\n0% on time\nreply\nResolution\n40% on time\ntask_alt\nCSAT\n100%\nsentiment_satisfied\nMeasure\n\t\nMy cases\n\t\nTeam\n\t\nTeam basis\n\n\nOpen\n\t\n1\n\t\n4\n\t\n1 queues, now\n\n\nOverdue\n\t\n1\n\t\n3\n\t\n1 queues, now\n\n\nSLA compliance\n\t\n0% on time\n\t\n25% on time\n\t\n2 of 8 clocks\n\n\nFirst response\n\t\n0% on time\n\t\n0% on time\n\t\n0 of 3 clocks\n\n\nResolution\n\t\n0% on time\n\t\n40% on time\n\t\n2 of 5 clocks\nMy cases\nAll my cases\nexpand_less\nCase\n\t\nCustomer\n\t\nPriority\n\t\nStatus\n\t\nDue\n\n\nBOSS_CS_CASE_THERMO\nThermostat shows the wrong temperature\n\t\nJoe Q Public\n\t\nHigh (3)\n\t\nNew\n\t\n30 Nov 2026 23:00\nTeam queues\nexpand_less\nQueue\n\t\nOpen\n\t\nUnassigned\n\t\nBreached\n\n\nSupport\nRetail support team\n\t\n4\n\t\n2\n\t\n3",
+      "links": [
+        {
+          "label": "add\nNew case",
+          "path": "/qapps/CustomerService/Cases/NewCase"
+        },
+        {
+          "label": "assignment_return\nRequest return",
+          "path": "/qapps/CustomerService/Returns/NewReturn"
+        },
+        {
+          "label": "All my cases",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "BOSS_CS_CASE_THERMO",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "Support",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "requestedColorScheme": "light"
+}

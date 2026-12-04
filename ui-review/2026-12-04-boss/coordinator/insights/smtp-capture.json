@@ -1,0 +1,62 @@
+{
+  "relay": "receive-only SMTP on loopback; no forwarding",
+  "unavailableInitially": "insights.author@ziziwork.example",
+  "eventsInOrder": [
+    {
+      "result": "550 rejected at RCPT",
+      "to": "insights.author@ziziwork.example"
+    },
+    {
+      "result": "250 captured locally",
+      "to": [
+        "insights.reader@ziziwork.example"
+      ],
+      "subject": "December two recipients review",
+      "attachmentTypes": [
+        "application/pdf"
+      ],
+      "ccCount": 0,
+      "bccCount": 0
+    },
+    {
+      "result": "550 rejected at RCPT",
+      "to": "insights.author@ziziwork.example"
+    },
+    {
+      "result": "250 captured locally",
+      "to": [
+        "insights.reader@ziziwork.example"
+      ],
+      "subject": "December management digest recovery",
+      "attachmentTypes": [
+        "application/pdf"
+      ],
+      "ccCount": 0,
+      "bccCount": 0
+    },
+    {
+      "result": "250 captured locally",
+      "to": [
+        "insights.author@ziziwork.example"
+      ],
+      "subject": "December management digest recovery",
+      "attachmentTypes": [
+        "application/pdf"
+      ],
+      "ccCount": 0,
+      "bccCount": 0
+    },
+    {
+      "result": "250 captured locally",
+      "to": [
+        "insights.author@ziziwork.example"
+      ],
+      "subject": "December two recipients review",
+      "attachmentTypes": [
+        "application/pdf"
+      ],
+      "ccCount": 0,
+      "bccCount": 0
+    }
+  ]
+}

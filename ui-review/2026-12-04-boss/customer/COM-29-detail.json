@@ -1,0 +1,44 @@
+{
+  "id": "COM-29-detail",
+  "user": "commerce.channel",
+  "route": "Commerce/Integrations/Integrations",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/Commerce/Integrations/Integrations",
+      "text": "Integrations\nChannel import\nFeeds\nIntegrations\nadd\nNew integration\nStore\narrow_drop_down\nConnector\narrow_drop_down\nIntake\narrow_drop_down\nHealth\narrow_drop_down\nFind\nexpand_less\nIntegration\n\t\nStore\n\t\nIntake\n\t\nLast success\n\t\nFailures\n\t\nConflicts\n\t\nHealth\n\n\nZiziwork Marketplace orders\nChannel orders (API and import)\n\t\nZiziwork Retail Store\n\t\nStopped\nCredentials: Not set\n\t\n\t\n0\n\t\n0\n\t\nIntake stopped",
+      "links": [
+        {
+          "label": "Ziziwork Marketplace orders",
+          "path": "/qapps/Commerce/Integrations/IntegrationDetail"
+        }
+      ]
+    },
+    {
+      "label": "Open connector",
+      "path": "/qapps/Commerce/Integrations/IntegrationDetail",
+      "text": "Integration\nIntegrations\nChannel import\nFeeds\nZiziwork Marketplace orders\nChannel orders (API and import) · Ziziwork Retail Store\nIntake stopped\nIntake stopped · Credentials: Not set · Authentication: HMAC SHA-256 · Last success: none · 0 failed, 0 conflicts\nBinding\nexpand_less\nName\nIntake\nStopped\narrow_drop_down\nSave\n\nThe endpoint, authentication and credentials are the operator's (System tools); Commerce never shows or takes them. Orders arrive at /rest/sm/StoreChannelOrders/BOSS_COM_MARKETPLACE.\n\nMapping\nexpand_less\nMapping version\nVersion 1\narrow_drop_down\nCustomer\nZiziwork Marketplace\ncancel\narrow_drop_down\nSales channel\nWeb External\ncancel\narrow_drop_down\nSave mapping\nMessages\nexpand_less\nState\narrow_drop_down\nExternal or message ID\nFind\nMessage\n\t\nKind\n\t\nExternal ID\n\t\nState\n\t\nAttempts\n\t\nReceived\n\t\nError\n\nNo messages yet.",
+      "links": []
+    },
+    {
+      "label": "Back",
+      "path": "/qapps/Commerce/Integrations/Integrations",
+      "text": "Integrations\nChannel import\nFeeds\nIntegrations\nadd\nNew integration\nStore\narrow_drop_down\nConnector\narrow_drop_down\nIntake\narrow_drop_down\nHealth\narrow_drop_down\nFind\nexpand_less\nIntegration\n\t\nStore\n\t\nIntake\n\t\nLast success\n\t\nFailures\n\t\nConflicts\n\t\nHealth\n\n\nZiziwork Marketplace orders\nChannel orders (API and import)\n\t\nZiziwork Retail Store\n\t\nStopped\nCredentials: Not set\n\t\n\t\n0\n\t\n0\n\t\nIntake stopped",
+      "links": [
+        {
+          "label": "Ziziwork Marketplace orders",
+          "path": "/qapps/Commerce/Integrations/IntegrationDetail"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "renderedTheme": "dev qapps desktop no-touch body--light",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "requestedColorScheme": "light"
+}

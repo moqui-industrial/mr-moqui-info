@@ -1,0 +1,74 @@
+{
+  "id": "MKT-08-detail",
+  "user": "marketing.author",
+  "route": "Marketing/Sends/Sends",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/Marketing/Sends/Sends",
+      "text": "Sends\nTemplates\nSends\nadd\nNew send\nperson\nMine\napproval\nAwaiting approval\nview_list\nEvery state\nexpand_less\nview_list\nview_kanban\ncalendar_month\nsearch\nFind Options\nview_column\nColumns\ndownload\nExport\narrow_drop_down\n1-4 / 4\nSend\nCampaign\n\t\nState\n\t\nSubject\nTopic\n\t\nChannel\n\t\nSchedule\n\t\nEligible\n\t\nOrganization\n\n\nSpring sale subject test\nSpring garden launch\n\t\nDraft\n\t\nThe spring sale is on, ${firstName}\nGarden newsletter\n\t\nEmail\n\t\nAt release\n\t\nNot prepared\n\t\nZiziwork Retail & Wholesale\n\n\nSpring preview invitation\nSpring garden launch\n\t\nDraft\n\t\nYou are invited, ${firstName}\nSpring VIP preview\n\t\nEmail\n\t\nAt release\n\t\nNot prepared\n\t\nZiziwork Retail & Wholesale\n\n\nGarden newsletter, December\nSpring garden launch\n\t\nApproved\n\t\nGarden news for ${firstName}\nGarden newsletter\n\t\nEmail\n\t\n2026-12-20 14:00\n\t\n1\n\t\nZiziwork Retail & Wholesale\n\n\nGarden newsletter, November\nSpring garden launch\n\t\nApproved\n\t\nGarden news for ${firstName}\nGarden newsletter\n\t\nEmail\n\t\nAt release\n\t\n1\n\t\nZiziwork Retail & Wholesale\n1-4 / 4",
+      "links": [
+        {
+          "label": "person\nMine",
+          "path": "/qapps/Marketing/Sends/Sends"
+        },
+        {
+          "label": "approval\nAwaiting approval",
+          "path": "/qapps/Marketing/Sends/Sends"
+        },
+        {
+          "label": "view_list\nEvery state",
+          "path": "/qapps/Marketing/Sends/Sends"
+        },
+        {
+          "label": "Spring sale subject test",
+          "path": "/qapps/Marketing/Sends/SendDetail"
+        },
+        {
+          "label": "Spring preview invitation",
+          "path": "/qapps/Marketing/Sends/SendDetail"
+        },
+        {
+          "label": "Garden newsletter, December",
+          "path": "/qapps/Marketing/Sends/SendDetail"
+        },
+        {
+          "label": "Garden newsletter, November",
+          "path": "/qapps/Marketing/Sends/SendDetail"
+        }
+      ]
+    },
+    {
+      "label": "Open sample send",
+      "path": "/qapps/Marketing/Sends/SendDetail",
+      "text": "Send\nSends\nTemplates\nBOSS_MKT_SEND_ABTEST\nSpring sale subject test\nSpring garden launch · topic Garden newsletter · Ziziwork Retail & Wholesale · revision 1\nsubject The spring sale is on, ${firstName} · from Retail news · schedule: At release\nNot prepared yet\nDraft\nplaylist_add_check\nPrepare\nmore_horiz\nMore\narrow_drop_down\nSummary\nexpand_less\n\nCampaign: Spring garden launch · topic: Garden newsletter (Marketing Email) · channel: Email\n\nFrom Retail news, ready\n\nContent from Garden newsletter, copied when the send was started: a later change of the template does not reach it.\n\nBefore approval\nStill needed\n\n\nit needs to be prepared at its current revision\nDraft content\nedit_note\nEdit in Compose\nexpand_less\n\nSubject: The spring sale is on, Alex\n\nSeeds and tools\n\nSample values: a recipient's own first and last name take their place\n\nHello Alex,\n\nThe autumn planting days are here: bulbs, mulch and the last of the perennials are on the shelves this week.\n\nSee you in the garden centre,\nZiziwork Retail\n\nAudience\ngroups\nPreview the audience\nedit\nEdit audience\nexpand_less\n\nFinds: All the topic members · leaves out: None\n\nCounted when it is prepared: the topic's members, each in one bucket.\n\nSchedule\nschedule\nSchedule\nexpand_less\n\nAt release\n\nA/B test\nscience\nOpen the test\nexpand_less\n\nNot sent yet · 20% sample split equally, the rest held for the winner · Unique click rate, observed 24 h\n\nVariant\n\t\nSubject\n\t\nIts own parts\n\n\nVariant A\n\t\nThe spring sale is on, ${firstName}\n\t\nnone: the send's content\n\n\nVariant B: Urgent\n\t\nLast days of the spring sale, ${firstName}\n\t\nsubject\nDecisions\nexpand_less\n\nNo approval asked yet.\n\nActivity\nexpand_less\nopen_in_new\nChatter\nCampaign Send BOSS_MKT_SEND_ABTEST\nforum\nDiscuss\nexpand_less\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nedit_note\nLog\nOnly people who can see this record\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\n7 MIN AGO\nhistory\nperson\nSystem · Change\nStatus\nSet to Draft\nFiles\nexpand_less\nopen_in_new\nFiles (0)\nupload\nUpload\nexpand_less\nNo files yet. Drop files here or use Upload.",
+      "links": [
+        {
+          "label": "edit_note\nEdit in Compose",
+          "path": "/qapps/Marketing/Sends/Compose"
+        },
+        {
+          "label": "groups\nPreview the audience",
+          "path": "/qapps/Marketing/Audiences/AudiencePreview"
+        },
+        {
+          "label": "science\nOpen the test",
+          "path": "/qapps/Marketing/Sends/ExperimentDetail"
+        }
+      ]
+    },
+    {
+      "label": "Open experiment",
+      "unavailable": "Experiment"
+    }
+  ],
+  "http": 200,
+  "renderedTheme": "dev qapps desktop no-touch body--light",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "requestedColorScheme": "light"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "COM-04-saved",
+  "user": "commerce.manager",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "name": "Clone preview and section counts",
+      "path": "/qapps/Commerce/Stores/StoreDetail/General",
+      "fixtureId": {
+        "productStoreId": "100000"
+      },
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Clone Review December 4 199554 store\nclose\n\nThe clone starts unpublished, with no site, customers, promotions, gateways or credentials.\n\nSection\n\t\nCopied\n\t\nLeft out\n\t\n\n\nCategories\n\t\n0\n\t\n0\n\t\nIn effect or starting later\n\n\nEmails\n\t\n0\n\t\n0\n\t\nTheir templates are shared\n\n\nFacilities\n\t\n1\n\t\n0\n\t\n\n\nStaff\n\t\n0\n\t\n0\n\t\n\n\nSettings\n\t\n0\n\t\n0\n\t\n\n\nCustomer and other party rows\n\t\n0\n\t\n0\n\t\nNever copied\n\n\nPublished products\n\t\n0\n\t\n0\n\t\nThe clone starts unpublished\n\n\nPromotions\n\t\n0\n\t\n0\n\t\nNever copied\n\n\nPayment and shipping gateways, ship options\n\t\n0\n\t\n0\n\t\nSet the clone's checkout yourself\n\n\nOrder checks\n\t\n0\n\t\n0\n\t\nNot copied\n\n\nSearch and content bindings\n\t\n0\n\t\n0\n\t\nNot copied\n\n\nSite mounts\n\t\n0\n\t\n0\n\t\nA site operator mounts the clone\n\nIt carries these, which you approve\n\nKind\n\t\nName\n\n\nFacility\n\t\nZiziwork Retail East Warehouse\nName of the clone\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nCategories\nFacilities\nStaff\nEmails\nSettings\nI approve the facilities, staff and gateways it carries\nClone"
+    },
+    {
+      "name": "Cloned store detail and site readiness",
+      "path": "/qapps/Commerce/Stores/StoreDetail",
+      "fixtureId": {
+        "productStoreId": "100001"
+      },
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Store\nStores\nStore groups\n100001\nReview December 4 434293 clone\n\nZiziwork Retail & Wholesale · Web · USD · en_US\n\nchecklist\n5 things to fix\nChanged 2026-12-04 15:46\nmore_horiz\nMore\narrow_drop_down\nGeneral\nSites\nFacilities\nStaff\nEmails\nOrder checks\nSearch and content\nSettings\nHistory\nReadiness\nexpand_less\nCheck\n\t\nState\n\t\nFinding\n\t\n\n\nOrganization\n\t\nReady\n\t\nSells for an internal organization\n\t\n \n\n\nCurrency\n\t\nReady\n\t\nPrices in USD\n\t\n \n\n\nSite\n\t\nTo fix\n\t\nNo site sells from this store; a site operator mounts the shop for it\n\t\nbuild\n Fix\n\n\nFulfillment\n\t\nReady\n\t\nShips from its facilities\n\t\n \n\n\nTax\n\t\nTo fix\n\t\nNo tax gateway is set\n\t\nbuild\n Fix\n\n\nOrder notice\n\t\nTo fix\n\t\nNo order placed email is bound\n\t\nbuild\n Fix\n\n\nPayments\n\t\nTo fix\n\t\nNo payment gateway takes the store's payments\n\t\nbuild\n Fix\n\n\nDelivery\n\t\nCheck\n\t\nNo shipping gateway rates its deliveries; a store of digital items only needs none\n\t\nbuild\n Fix\n\n\nSupport queue\n\t\nTo fix\n\t\nNo support queue is chosen for the store's customers\n\t\nbuild\n Fix\nGeneral\nexpand_less\nName\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nCurrency\nUnited States Dollar (USD)\ncancel\narrow_drop_down\nLanguage and region\nEnglish (United States)\ncancel\narrow_drop_down\nSales channel\nWeb\ncancel\narrow_drop_down\nApproval delay (minutes)\nTax gateway\narrow_drop_down\nEmail domain\nCustomers need the customer role\narrow_drop_down\nPromotions off by default\narrow_drop_down\nShipping calculation off by default\narrow_drop_down\nTax calculation off by default\narrow_drop_down\nReason for the change\nSave\nReservation\nopen_in_new\n Open in Warehouse\nexpand_less\n\nWarehouse sets how this store's orders reserve stock.\n\nInventory facility\nReservation order\nReserves\nRequire inventory"
+    },
+    {
+      "name": "Clone after reload",
+      "path": "/qapps/Commerce/Stores/StoreDetail",
+      "fixtureId": {
+        "productStoreId": "100001"
+      },
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Store\nStores\nStore groups\n100001\nReview December 4 434293 clone\n\nZiziwork Retail & Wholesale · Web · USD · en_US\n\nchecklist\n5 things to fix\nChanged 2026-12-04 15:46\nmore_horiz\nMore\narrow_drop_down\nGeneral\nSites\nFacilities\nStaff\nEmails\nOrder checks\nSearch and content\nSettings\nHistory\nReadiness\nexpand_less\nCheck\n\t\nState\n\t\nFinding\n\t\n\n\nOrganization\n\t\nReady\n\t\nSells for an internal organization\n\t\n \n\n\nCurrency\n\t\nReady\n\t\nPrices in USD\n\t\n \n\n\nSite\n\t\nTo fix\n\t\nNo site sells from this store; a site operator mounts the shop for it\n\t\nbuild\n Fix\n\n\nFulfillment\n\t\nReady\n\t\nShips from its facilities\n\t\n \n\n\nTax\n\t\nTo fix\n\t\nNo tax gateway is set\n\t\nbuild\n Fix\n\n\nOrder notice\n\t\nTo fix\n\t\nNo order placed email is bound\n\t\nbuild\n Fix\n\n\nPayments\n\t\nTo fix\n\t\nNo payment gateway takes the store's payments\n\t\nbuild\n Fix\n\n\nDelivery\n\t\nCheck\n\t\nNo shipping gateway rates its deliveries; a store of digital items only needs none\n\t\nbuild\n Fix\n\n\nSupport queue\n\t\nTo fix\n\t\nNo support queue is chosen for the store's customers\n\t\nbuild\n Fix\nGeneral\nexpand_less\nName\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nCurrency\nUnited States Dollar (USD)\ncancel\narrow_drop_down\nLanguage and region\nEnglish (United States)\ncancel\narrow_drop_down\nSales channel\nWeb\ncancel\narrow_drop_down\nApproval delay (minutes)\nTax gateway\narrow_drop_down\nEmail domain\nCustomers need the customer role\narrow_drop_down\nPromotions off by default\narrow_drop_down\nShipping calculation off by default\narrow_drop_down\nTax calculation off by default\narrow_drop_down\nReason for the change\nSave\nReservation\nopen_in_new\n Open in Warehouse\nexpand_less\n\nWarehouse sets how this store's orders reserve stock.\n\nInventory facility\nReservation order\nReserves\nRequire inventory"
+    }
+  ]
+}

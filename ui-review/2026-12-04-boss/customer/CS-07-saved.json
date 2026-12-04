@@ -1,0 +1,54 @@
+{
+  "id": "CS-07-saved",
+  "user": "customerservice.manager",
+  "route": "CustomerService/Settings/SavedReplies",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/CustomerService/Settings/SavedReplies",
+      "text": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nSaved replies\nadd_comment\nNew reply\n\nThe variables a reply may use: {{customerName}} {{contactName}} {{contactFirstName}} {{caseId}} {{caseSubject}} {{queueName}} {{organizationName}} {{agentName}} {{statusLabel}}. Any other is refused, and so is one the case has no value for.\n\nReplies you may use\nFind\nFind\nexpand_less\nReply\n\t\nShortcut\n\t\nShared with\n\t\nLanguage\n\t\nActions\n\t\nState\n\n\nFilters ship soon\nHello {{contactName}}, Replacement filters ship within two working days when they are in stock; we will write again when yours ship. {{agentName}}, {{organizati\n\t\n/filters\n\t\nEvery service agent of Ziziwork Retail & Wholesale\n\t\nen\n\t\nAssign to me\n\t\nOffered\n\n\nNeed more details\nHello {{contactName}}, Thank you for contacting {{organizationName}} about case {{caseId}}. So we can help, please send us a photo of the display and what a roo\n\t\n/details\n\t\nRetail support team\n\t\nen\n\t\nAdd the tag Follow up; Set the status to Waiting for customer\n\t\nOffered\n\n\nSupport acknowledgement\nThank you for writing to Ziziwork Retail. Your case ${requestId}, ${requestName}, is open in our ${queueName} queue; we will answer within one business day. To\n\t\n\t\nEvery service agent of Ziziwork Retail & Wholesale\n\t\n\t\nNo action\n\t\nOffered",
+      "links": [
+        {
+          "label": "Filters ship soon",
+          "path": "/qapps/CustomerService/Settings/SavedReplies"
+        },
+        {
+          "label": "Need more details",
+          "path": "/qapps/CustomerService/Settings/SavedReplies"
+        },
+        {
+          "label": "Support acknowledgement",
+          "path": "/qapps/CustomerService/Settings/SavedReplies"
+        }
+      ]
+    },
+    {
+      "label": "Open saved reply",
+      "path": "/qapps/CustomerService/Settings/SavedReplies",
+      "text": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nSaved replies\nadd_comment\nNew reply\n\nThe variables a reply may use: {{customerName}} {{contactName}} {{contactFirstName}} {{caseId}} {{caseSubject}} {{queueName}} {{organizationName}} {{agentName}} {{statusLabel}}. Any other is refused, and so is one the case has no value for.\n\nReplies you may use\nFind\nFind\nexpand_less\nReply\n\t\nShortcut\n\t\nShared with\n\t\nLanguage\n\t\nActions\n\t\nState\n\n\nFilters ship soon\nHello {{contactName}}, Replacement filters ship within two working days when they are in stock; we will write again when yours ship. {{agentName}}, {{organizati\n\t\n/filters\n\t\nEvery service agent of Ziziwork Retail & Wholesale\n\t\nen\n\t\nAssign to me\n\t\nOffered\n\n\nNeed more details\nHello {{contactName}}, Thank you for contacting {{organizationName}} about case {{caseId}}. So we can help, please send us a photo of the display and what a roo\n\t\n/details\n\t\nRetail support team\n\t\nen\n\t\nAdd the tag Follow up; Set the status to Waiting for customer\n\t\nOffered\n\n\nSupport acknowledgement\nThank you for writing to Ziziwork Retail. Your case ${requestId}, ${requestName}, is open in our ${queueName} queue; we will answer within one business day. To\n\t\n\t\nEvery service agent of Ziziwork Retail & Wholesale\n\t\n\t\nNo action\n\t\nOffered\nNeed more details · Retail support team\nexpand_less\nTitle\nShortcut\nShared with\nRetail support team\narrow_drop_down\nFor\nZiziwork Retail & Wholesale\ncancel\narrow_drop_down\nLanguage\nSubject\nText\nNot offered on cases\nNot offered on cases\nSave reply\nCase actions, in order\nadd\nAdd action\nexpand_less\n#\n\t\nAction\n\t\n\n\n1\n\t\nAdd the tag Follow up\n\t\ndelete\nRemove\n\n\n2\n\t\nSet the status to Waiting for customer\n\t\ndelete\nRemove\nPreview on a case\nexpand_less\nCase\narrow_drop_down\nPreview",
+      "links": [
+        {
+          "label": "Filters ship soon",
+          "path": "/qapps/CustomerService/Settings/SavedReplies"
+        },
+        {
+          "label": "Need more details",
+          "path": "/qapps/CustomerService/Settings/SavedReplies"
+        },
+        {
+          "label": "Support acknowledgement",
+          "path": "/qapps/CustomerService/Settings/SavedReplies"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "renderedTheme": "dev qapps desktop no-touch body--light",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "requestedColorScheme": "light"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "SAL-09",
+  "user": "sales.agreement",
+  "route": "Sales/Agreements/Agreements",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/Sales/Agreements/Agreements",
+      "text": "Agreements\nRecurring orders\nSubscriptions\nAgreements\n\nCustomer terms and negotiated prices: a quote for the customer takes an agreement's prices while it is active.\n\nadd\nNew agreement\nOpen\nActive\nExpiring\nDrafts\nEnded\nTemplates\nsearch\nFind Options\nview_column\nColumns\nAgreement\nId\n\t\nCustomer\n\t\nState\n\t\nIn effect\n\t\nCurrency\n\t\nOrganization\n\n\nContoso supply terms\nSales\nBOSS_SAL_AGR_CONTOSO\n\t\nContoso Labs\n\t\nActive\n\t\n1 Nov 2026 – 1 Nov 2027\n\t\nUSD\n\t\nZiziwork Retail & Wholesale",
+      "links": [
+        {
+          "label": "Open",
+          "path": "/qapps/Sales/Agreements/Agreements"
+        },
+        {
+          "label": "Active",
+          "path": "/qapps/Sales/Agreements/Agreements"
+        },
+        {
+          "label": "Expiring",
+          "path": "/qapps/Sales/Agreements/Agreements"
+        },
+        {
+          "label": "Drafts",
+          "path": "/qapps/Sales/Agreements/Agreements"
+        },
+        {
+          "label": "Ended",
+          "path": "/qapps/Sales/Agreements/Agreements"
+        },
+        {
+          "label": "Templates",
+          "path": "/qapps/Sales/Agreements/Agreements"
+        },
+        {
+          "label": "Contoso supply terms",
+          "path": "/qapps/Sales/Agreements/AgreementDetail"
+        }
+      ]
+    },
+    {
+      "label": "Open agreement",
+      "path": "/qapps/Sales/Agreements/AgreementDetail",
+      "text": "Agreement\nAgreements\nRecurring orders\nSubscriptions\nBOSS_SAL_AGR_CONTOSO\nContoso supply terms\nContoso Labs · Ziziwork Retail & Wholesale · USD · 1 Nov 2026 – 1 Nov 2027\nActive\nautorenew\nRenew\nadd\nAdd item\nmore_horiz\nMore\narrow_drop_down\nOverview\nexpand_less\nType\n\t\nSales\n\n\nCustomer\n\t\nContoso Labs\n\n\nOrganization\n\t\nZiziwork Retail & Wholesale\n\n\nCurrency\n\t\nUSD\n\n\nIn effect\n\t\n1 Nov 2026 – 1 Nov 2027\n\n\nAgreed\n\t\n28 Oct 2026\n\n\nRevision\n\t\n5\n\n\nText\n\t\nRetail East supplies Contoso Labs at the negotiated prices below for the agreement's term.\nParties · 1\nexpand_less\nParty\n\t\n\n\nDana Morales\nCustomer · Agreement signer\n\t\ndelete\nRemove\nItems and prices · 2\nexpand_less\nItem\n\t\nNegotiated price\n\t\n\n\nDemo Product One-One\nDEMO_1_1\n\t\n$17.50\n\t\nedit\nPrice\ndelete\nRemove\n\n\nDemo Product One-Two\nDEMO_1_2\n\t\n$10,800.00\n\t\nedit\nPrice\ndelete\nRemove\nTerms · 1\nexpand_less\nTerm\n\t\nValue\n\t\n\n\nPayment (net days)\nNet 30 days from invoice\n\t\n30\n\t\ndelete\nRemove\nLinked quotes and orders · 0\nexpand_less\nQuote or order\n\t\nProduct\n\t\nPrice\n\nNo quote or order you can see is priced from it.\n\nDocuments · 1\nexpand_less\nDocument\n\n\nSigned by Dana Morales, Oct 28\nDocument · 28 Oct 2026 · no file\nHistory · 6\nexpand_less\nWhen\n\t\nChange\n\t\nFrom and to\n\t\nReason\n\t\nBy\n\n\n2026-12-04 15:36\n\t\nStatus\n\t\n— → Active\n\t\n\t\n\n\n2026-12-04 15:36\n\t\nCustomer\n\t\n— → BOSS_SAL_ACC_CONTOSO\n\t\n\t\n\n\n2026-12-04 15:36\n\t\nFrom\n\t\n— → 2026-11-01T05:00:00.000Z\n\t\n\t\n\n\n2026-12-04 15:36\n\t\nThrough\n\t\n— → 2027-11-01T05:00:00.000Z\n\t\n\t\n\n\n2026-12-04 15:36\n\t\nCurrency\n\t\n— → USD\n\t\n\t\n\n\n2026-12-04 15:36\n\t\nRevision\n\t\n— → 5\n\t\n\t\nConversation\nexpand_less\nopen_in_new\nChatter\nAgreement BOSS_SAL_AGR_CONTOSO\nforum\nDiscuss\nexpand_less\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nedit_note\nLog\nOnly people who can see this record\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 1\ndraft\n(no file)\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\n3 MIN AGO\nhistory\nperson\nSystem · Change\nStatus\nSet to Active\nOCT 28 15:00\nattach_file\nSK\nSales Agreement keeper · File added\nmore_horiz\nA file\nSigned by Dana Morales, Oct 28\nFiles\nexpand_less\nopen_in_new\nFiles (1)\nupload\nUpload\nadd_link\nfolder_open\nexpand_less\ndraft\n(no file)\nAcntDocument\nSales Agreement keeper · Oct 28\nSigned by Dana Morales, Oct 28\ndelete",
+      "links": [
+        {
+          "label": "A file",
+          "path": "/qapps/Sales/Agreements/AgreementDetail"
+        }
+      ]
+    },
+    {
+      "label": "Back",
+      "path": "/qapps/Sales/Agreements/Agreements",
+      "text": "Agreements\nRecurring orders\nSubscriptions\nAgreements\n\nCustomer terms and negotiated prices: a quote for the customer takes an agreement's prices while it is active.\n\nadd\nNew agreement\nOpen\nActive\nExpiring\nDrafts\nEnded\nTemplates\nsearch\nFind Options\nview_column\nColumns\nAgreement\nId\n\t\nCustomer\n\t\nState\n\t\nIn effect\n\t\nCurrency\n\t\nOrganization\n\n\nContoso supply terms\nSales\nBOSS_SAL_AGR_CONTOSO\n\t\nContoso Labs\n\t\nActive\n\t\n1 Nov 2026 – 1 Nov 2027\n\t\nUSD\n\t\nZiziwork Retail & Wholesale",
+      "links": [
+        {
+          "label": "Open",
+          "path": "/qapps/Sales/Agreements/Agreements"
+        },
+        {
+          "label": "Active",
+          "path": "/qapps/Sales/Agreements/Agreements"
+        },
+        {
+          "label": "Expiring",
+          "path": "/qapps/Sales/Agreements/Agreements"
+        },
+        {
+          "label": "Drafts",
+          "path": "/qapps/Sales/Agreements/Agreements"
+        },
+        {
+          "label": "Ended",
+          "path": "/qapps/Sales/Agreements/Agreements"
+        },
+        {
+          "label": "Templates",
+          "path": "/qapps/Sales/Agreements/Agreements"
+        },
+        {
+          "label": "Contoso supply terms",
+          "path": "/qapps/Sales/Agreements/AgreementDetail"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "renderedTheme": "dev qapps desktop no-touch body--light",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "requestedColorScheme": "light"
+}

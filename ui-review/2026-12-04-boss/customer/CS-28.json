@@ -1,0 +1,80 @@
+{
+  "id": "CS-28",
+  "user": "customerservice.manager",
+  "route": "CustomerService/Reports/ReportsHome",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/CustomerService/Reports/ReportsHome",
+      "text": "Reports\nService level compliance\nResponse times\nCase volumes\nReturn analysis\nService reports\n\nEach report reads your organizations and the queues of the teams you report on, as of the time it is run; its export holds the same rows.\n\nReport\n\t\nWhat it shows\n\t\nFilters\n\t\nExport\n\n\nService level compliance\n\t\nClocks met, missed and still open past due, by queue, team, priority, policy or channel; cancellations apart.\n\t\nperiod, organization, queue, team, priority, policy, channel, clock, grouping\n\t\nCSV\n\n\nResponse times\n\t\nFirst response and resolution: count, median, p90 and mean in business and elapsed time, and open age.\n\t\nperiod, organization, queue, team, priority, channel, metric, grouping\n\t\nCSV\n\n\nCase volumes\n\t\nReceived, resolved, reopened, cancelled and merged cases, assignments and the open backlog.\n\t\nperiod, organization, queue, team, type, channel, grouping\n\t\nCSV\n\n\nReturn analysis\n\t\nReturns by reason, product, response or customer: requested, received, accepted, credited, amounts per currency.\n\t\nperiod, organization, customer, reason, response, product, grouping\n\t\nCSV\n\n\nCSAT results\n\t\nFeedback answers of one form and period: response rate, score distribution and the answers.\n\t\nform, period, queue, team, customer, score\n\t\n\n\n Case analytics\n\t\nOne case's clocks and events; opened from a case's Service level tab.\n\t\ncase\n\t",
+      "links": [
+        {
+          "label": "Service level compliance",
+          "path": "/qapps/CustomerService/Reports/ServiceLevelCompliance"
+        },
+        {
+          "label": "Response times",
+          "path": "/qapps/CustomerService/Reports/ResponseTimes"
+        },
+        {
+          "label": "Case volumes",
+          "path": "/qapps/CustomerService/Reports/CaseVolumes"
+        },
+        {
+          "label": "Return analysis",
+          "path": "/qapps/CustomerService/Reports/ReturnAnalysis"
+        },
+        {
+          "label": "CSAT results",
+          "path": "/qapps/CustomerService/Reports/SatisfactionResults"
+        }
+      ]
+    },
+    {
+      "label": "Open case volumes",
+      "path": "/qapps/CustomerService/Reports/CaseVolumes",
+      "text": "Reports\nService level compliance\nResponse times\nCase volumes\nReturn analysis\nCase volumes\n\nIntake (received, resolved, reopened, cancelled, merged) is counted in the period; the backlog is the cases open at the as-of time, a merged case once.\n\narrow_back\nAll reports\nOrganization\narrow_drop_down\nQueue\narrow_drop_down\nTeam\narrow_drop_down\nType\narrow_drop_down\nChannel\narrow_drop_down\nevent\nFrom\nevent\nThrough\nevent\nAs of\naccess_time\nBy\nQueue\narrow_drop_down\nShow report\n\nAs of 4 Dec 2026 15:40 · 2026-11-05 to 2026-12-04 (UTC) · Organizations: Ziziwork Retail & Wholesale, Ziziwork Returns Center · Queues: Support\n\ndownload\n Export CSV\nAll cases\nexpand_less\nScope\n\t\nReceived\n\t\nOf which split off\n\t\nResolved\n\t\nReopened\n\t\nCancelled\n\t\nMerged\n\t\nAssignments\n\t\nOpen at the as-of time\n\n\nAll\n\t\n3\n\t\n0\n\t\n2\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n4\nBy queue\nexpand_less\nQueue\n\t\nReceived\n\t\nOf which split off\n\t\nResolved\n\t\nReopened\n\t\nCancelled\n\t\nMerged\n\t\nAssignments\n\t\nOpen at the as-of time\n\n\nSupport\n\t\n3\n\t\n0\n\t\n2\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n4",
+      "links": [
+        {
+          "label": "arrow_back\nAll reports",
+          "path": "/qapps/CustomerService/Reports/ReportsHome"
+        },
+        {
+          "label": "download\n Export CSV",
+          "path": "/apps/CustomerService/Reports/CaseVolumes/exportCsv"
+        }
+      ]
+    },
+    {
+      "label": "Back",
+      "path": "/qapps/CustomerService/Reports/ReportsHome",
+      "text": "Reports\nService level compliance\nResponse times\nCase volumes\nReturn analysis\nService reports\n\nEach report reads your organizations and the queues of the teams you report on, as of the time it is run; its export holds the same rows.\n\nReport\n\t\nWhat it shows\n\t\nFilters\n\t\nExport\n\n\nService level compliance\n\t\nClocks met, missed and still open past due, by queue, team, priority, policy or channel; cancellations apart.\n\t\nperiod, organization, queue, team, priority, policy, channel, clock, grouping\n\t\nCSV\n\n\nResponse times\n\t\nFirst response and resolution: count, median, p90 and mean in business and elapsed time, and open age.\n\t\nperiod, organization, queue, team, priority, channel, metric, grouping\n\t\nCSV\n\n\nCase volumes\n\t\nReceived, resolved, reopened, cancelled and merged cases, assignments and the open backlog.\n\t\nperiod, organization, queue, team, type, channel, grouping\n\t\nCSV\n\n\nReturn analysis\n\t\nReturns by reason, product, response or customer: requested, received, accepted, credited, amounts per currency.\n\t\nperiod, organization, customer, reason, response, product, grouping\n\t\nCSV\n\n\nCSAT results\n\t\nFeedback answers of one form and period: response rate, score distribution and the answers.\n\t\nform, period, queue, team, customer, score\n\t\n\n\n Case analytics\n\t\nOne case's clocks and events; opened from a case's Service level tab.\n\t\ncase\n\t",
+      "links": [
+        {
+          "label": "Service level compliance",
+          "path": "/qapps/CustomerService/Reports/ServiceLevelCompliance"
+        },
+        {
+          "label": "Response times",
+          "path": "/qapps/CustomerService/Reports/ResponseTimes"
+        },
+        {
+          "label": "Case volumes",
+          "path": "/qapps/CustomerService/Reports/CaseVolumes"
+        },
+        {
+          "label": "Return analysis",
+          "path": "/qapps/CustomerService/Reports/ReturnAnalysis"
+        },
+        {
+          "label": "CSAT results",
+          "path": "/qapps/CustomerService/Reports/SatisfactionResults"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "requestedColorScheme": "light"
+}

@@ -1,0 +1,71 @@
+{
+  "url": "/qapps/Purchasing/Requests",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Purchase requests\n\nAll\n\nadd\nNew purchase request\ncheck\nMy requests\nAwaiting sourcing\nDue\nexpand_less\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\nRequest \narrow_drop_up\n \narrow_drop_down\n\t\nRequester\n\t\nBuying organization\n\t\nFacility\n\t\nDue\n\t\nStatus\n\t\nApproval\n\t\nLines\n\t\nSourced\n\t\nTo source\n\n\nBOSS_PUR_REQ_A\nWorkshop fasteners\n\t\nPurchasing Requester\n\t\nZiziwork Retail & Wholesale\n\t\nZiziwork Retail Warehouse\n\t\n2026-11-25 05:00\n\t\nIn Progress\n\t\nApproved\n\t\n1\n\t\n0 of 12\n\t\n12",
+  "links": [
+    [
+      "check\nMy requests",
+      "/qapps/Purchasing/Requests/PurchaseRequests"
+    ],
+    [
+      "Awaiting sourcing",
+      "/qapps/Purchasing/Requests/PurchaseRequests?view=sourcing"
+    ],
+    [
+      "Due",
+      "/qapps/Purchasing/Requests/PurchaseRequests?view=due"
+    ],
+    [
+      "arrow_drop_up",
+      "/qapps/Purchasing/Requests/PurchaseRequests?orderByField=requestId"
+    ],
+    [
+      "arrow_drop_down",
+      "/qapps/Purchasing/Requests/PurchaseRequests?orderByField=-requestId"
+    ],
+    [
+      "BOSS_PUR_REQ_A",
+      "/qapps/Purchasing/Requests/RequestDetail?requestId=BOSS_PUR_REQ_A"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "add\nNew purchase request"
+    ],
+    [
+      null,
+      "check\nMy requests"
+    ],
+    [
+      null,
+      "Awaiting sourcing"
+    ],
+    [
+      null,
+      "Due"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "search\nFind Options"
+    ],
+    [
+      null,
+      "view_column\nColumns"
+    ],
+    [
+      null,
+      "find_in_page\nSaved Finds"
+    ]
+  ],
+  "user": "purchasing.requester",
+  "errors": [],
+  "date": "2026-12-04T15:41:57.602Z"
+}

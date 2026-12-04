@@ -1,0 +1,18 @@
+ManufacturingSubcontracting
+before: 7 features: 3 passed, 1 failed, 0 ignored, 3 skipped; 1 specs in 19.89s
+after: 7 features: 7 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 20.20s
+
+CustomerServiceWarranty
+before: 1 features: 0 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 19.54s
+after: 1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 19.85s
+
+ManufacturingWorkOrders before: 3 features: 2 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 31.28s
+MaintenanceWorkOrders before: 7 features: 6 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 24.21s
+ManufacturingWorkOrders and MaintenanceWorkOrders after: 10 features: 10 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 23.72s
+
+Final screen expression lint
+Screen expression lint
+files scanned: 2449 (excluded: 0)
+expression sites: 71549
+parse failures: 0 (site: 0, other: 0)
+sites with a Groovy idiom, hazard or failure: 177

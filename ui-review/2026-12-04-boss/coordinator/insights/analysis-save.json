@@ -1,0 +1,26 @@
+{
+  "id": "analysis-save",
+  "user": "insights.author",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "options": [],
+      "alerts": [],
+      "name": "Save analysis choices",
+      "path": "/qapps/Insights/ReportBuilder/Analysis",
+      "text": "Save analysis\nclose\nName\nShow as\nTable\narrow_drop_down\nShare with\narrow_drop_down\nAdd to dashboard\narrow_drop_down\nSave analysis"
+    },
+    {
+      "options": [],
+      "alerts": [
+        "check_circle\nSubmit successful\nX"
+      ],
+      "name": "Saved report",
+      "path": "/qapps/Insights/PanelDetail",
+      "text": "Business measure\nexpand_less\n\nNo registered measure: the panel is an analysis, not a certified measure.\n\nMeasure\narrow_drop_down\nSave measure\nMake a copy\nexpand_less\nNew ID\nCopy ti\n…\nVersion\n\t\nNote\n\t\nChanged Date\n\n\n1\n\t\nSaved from Analysis\n\t\n2026-12-04 16:15:48\nUsed in\nTitle\n\t\nType\nCompare version\n1\narrow_drop_down\nWith version\n1\narrow_drop_down\nCompare versions\n\t[\n\t  {\n\t    \"op\": \"add\",\n\t    \"path\": \"/body\",\n\t    \"value\": {\n\t      \"queries\": [\n\t        {\n\t          \"aggregations\": [],\n\t          \"datasetId\": \"mantle-inventory\"\n\t        }\n\t      ],\n\t      \"title\": \"December inventory review\",\n\t      \"visualization\": \"table\"\n\t    }\n\t  },\n\t  {\n\t    \"op\": \"add\",\n\t    \"path\": \"/title\",\n\t    \"value\": \"December inventory review\"\n\t  },\n\t  {\n\t    \"op\": \"add\",\n\t    \"path\": \"/type\",\n\t    \"value\": \"panel\"\n\t  },\n\t  {\n\t    \"op\": \"add\",\n\t    \"path\": \"/userGroupId\",\n\t    \"value\": null\n\t"
+    }
+  ]
+}

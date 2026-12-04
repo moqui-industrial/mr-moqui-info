@@ -1,0 +1,92 @@
+{
+  "id": "CS-02-overview-reader",
+  "user": "customerservice.read",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "name": "First opened customer record",
+      "path": "/qapps/CustomerService/Customers/Customer360",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Customer\nCustomers\nJoe Public\n\nPerson · CustJqp · Ziziwork Retail & Wholesale\n\nNew case\nadd\nmore_horiz\nMore\narrow_drop_down\nOpen cases\n0\nsupport_agent\nOpen orders\n4\nreceipt_long\nOpen invoices\n1\nrequest_quote\nHeld orders\n1\npause_circle\nOverview\nCases\nOrders and shipments\nBilling\nActivities\nService\nFiles\n\nContact is not offered here.",
+      "controls": [
+        {
+          "label": "New case\nadd",
+          "role": "BUTTON"
+        },
+        {
+          "label": "More",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Open cases\n0\nsupport_agent",
+          "role": "A"
+        },
+        {
+          "label": "Open orders\n4\nreceipt_long",
+          "role": "A"
+        },
+        {
+          "label": "Open invoices\n1\nrequest_quote",
+          "role": "A"
+        },
+        {
+          "label": "Held orders\n1\npause_circle",
+          "role": "A"
+        }
+      ]
+    },
+    {
+      "name": "Explicit Overview tab on the same customer",
+      "path": "/qapps/CustomerService/Customers/Customer360/ServiceOverview",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Customer\nCustomers\nJoe Public\n\nPerson · CustJqp · Ziziwork Retail & Wholesale\n\nNew case\nadd\nmore_horiz\nMore\narrow_drop_down\nOpen cases\n0\nsupport_agent\nOpen orders\n4\nreceipt_long\nOpen invoices\n1\nrequest_quote\nHeld orders\n1\npause_circle\nOverview\nCases\nOrders and shipments\nBilling\nActivities\nService\nFiles\nContact information\nexpand_less\nKind\n\t\nValue\n\t\nPurpose\n\n\nEmail Address\n\t\njoe@public.com\n\t\nEmailPrimary\n\n\nPhone Number\n\t\n1 702 234-5678\n\t\nPhonePrimary\n\n\nPostal Address\n\t\nJoe Q. Public, 1350 E. Flamingo Rd., Las Vegas, 89119\n\t\nPostalPrimary\nContacts · 0\nexpand_less\nName\n\t\nRole\n\t\nEmail\n\nNo contact people.\n\nOrders on hold\nexpand_less\nOrder BOSS_CS_SO_HELD\n\nThe hold and its reason show on the order; a credit hold is released in Accounting.",
+      "controls": [
+        {
+          "label": "New case\nadd",
+          "role": "BUTTON"
+        },
+        {
+          "label": "More",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Open cases\n0\nsupport_agent",
+          "role": "A"
+        },
+        {
+          "label": "Open orders\n4\nreceipt_long",
+          "role": "A"
+        },
+        {
+          "label": "Open invoices\n1\nrequest_quote",
+          "role": "A"
+        },
+        {
+          "label": "Held orders\n1\npause_circle",
+          "role": "A"
+        },
+        {
+          "label": "Collapse Contact information",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Contacts · 0",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Orders on hold",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Order BOSS_CS_SO_HELD",
+          "role": "A"
+        }
+      ]
+    }
+  ]
+}

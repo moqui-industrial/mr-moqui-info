@@ -1,0 +1,89 @@
+{
+  "id": "CS-27-csat",
+  "user": "customerservice.manager",
+  "route": "CustomerService/Reports/ReportsHome",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/CustomerService/Reports/ReportsHome",
+      "text": "Reports\nService level compliance\nResponse times\nCase volumes\nReturn analysis\nService reports\n\nEach report reads your organizations and the queues of the teams you report on, as of the time it is run; its export holds the same rows.\n\nReport\n\t\nWhat it shows\n\t\nFilters\n\t\nExport\n\n\nService level compliance\n\t\nClocks met, missed and still open past due, by queue, team, priority, policy or channel; cancellations apart.\n\t\nperiod, organization, queue, team, priority, policy, channel, clock, grouping\n\t\nCSV\n\n\nResponse times\n\t\nFirst response and resolution: count, median, p90 and mean in business and elapsed time, and open age.\n\t\nperiod, organization, queue, team, priority, channel, metric, grouping\n\t\nCSV\n\n\nCase volumes\n\t\nReceived, resolved, reopened, cancelled and merged cases, assignments and the open backlog.\n\t\nperiod, organization, queue, team, type, channel, grouping\n\t\nCSV\n\n\nReturn analysis\n\t\nReturns by reason, product, response or customer: requested, received, accepted, credited, amounts per currency.\n\t\nperiod, organization, customer, reason, response, product, grouping\n\t\nCSV\n\n\nCSAT results\n\t\nFeedback answers of one form and period: response rate, score distribution and the answers.\n\t\nform, period, queue, team, customer, score\n\t\n\n\n Case analytics\n\t\nOne case's clocks and events; opened from a case's Service level tab.\n\t\ncase\n\t",
+      "links": [
+        {
+          "label": "Service level compliance",
+          "path": "/qapps/CustomerService/Reports/ServiceLevelCompliance"
+        },
+        {
+          "label": "Response times",
+          "path": "/qapps/CustomerService/Reports/ResponseTimes"
+        },
+        {
+          "label": "Case volumes",
+          "path": "/qapps/CustomerService/Reports/CaseVolumes"
+        },
+        {
+          "label": "Return analysis",
+          "path": "/qapps/CustomerService/Reports/ReturnAnalysis"
+        },
+        {
+          "label": "CSAT results",
+          "path": "/qapps/CustomerService/Reports/SatisfactionResults"
+        }
+      ]
+    },
+    {
+      "label": "Open CSAT results",
+      "path": "/qapps/CustomerService/Reports/SatisfactionResults",
+      "text": "CSAT results\nReports\nService level compliance\nResponse times\nCase volumes\nReturn analysis\nSatisfaction results\nexpand_less\nForm\nRetail case feedback · Ziziwork Retail & Wholesale\narrow_drop_down\nVersion\nVersion 1: 4 Dec 2026 to now\narrow_drop_down\nQueue\narrow_drop_down\nTeam\narrow_drop_down\nCustomer\narrow_drop_down\nScore\narrow_drop_down\nState\narrow_drop_down\nFind\nCounts\nexpand_less\nInvited\n\t\n2\n\n\nDelivered\n\t\n1\n\n\nAnswered\n\t\n1\n\n\nResponse rate\n\t\n100%\n\n\nAverage score\n\t\n4.00\n\n\nIn the top two scores\n\t\n100%\n\n\nWith a comment\n\t\n1\n\n\nScale\n\t\n1–5 (raw scale, not normalized)\nScores\nexpand_less\nScore\n\t\nAnswers\n\t\nShare\n\n\n5\n\t\n0\n\t\n0%\n\n\n4\n\t\n1\n\t\n100%\n\n\n3\n\t\n0\n\t\n0%\n\n\n2\n\t\n0\n\t\n0%\n\n\n1\n\t\n0\n\t\n0%\nInvitations\nexpand_less\nCase\n\t\nState\n\t\nSent\n\t\nAnswered\n\t\nScore\n\t\nComment\n\t\nFollow-up\n\n\nClient walk thermostat 1796398638018 (100011)\nJoe Public · Resolution 1 · Met\n\t\nScheduled\n\t\n\t\n\t\n \n\t\n\t\n\n\nReplacement filter arrived damaged (100003)\nJoe Public · Resolution 1 · Met\n\t\nAnswered\n\t\n\t\n4 Dec 2026\n\t\n4 / 5\n\t\nThe new filter came the next day. Thanks.\n\t\nNone",
+      "links": [
+        {
+          "label": "Client walk thermostat 1796398638018 (100011)",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "Replacement filter arrived damaged (100003)",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "4 / 5",
+          "path": "/qapps/CustomerService/Reports/ResponseDetail"
+        }
+      ]
+    },
+    {
+      "label": "Back",
+      "path": "/qapps/CustomerService/Reports/ReportsHome",
+      "text": "Reports\nService level compliance\nResponse times\nCase volumes\nReturn analysis\nService reports\n\nEach report reads your organizations and the queues of the teams you report on, as of the time it is run; its export holds the same rows.\n\nReport\n\t\nWhat it shows\n\t\nFilters\n\t\nExport\n\n\nService level compliance\n\t\nClocks met, missed and still open past due, by queue, team, priority, policy or channel; cancellations apart.\n\t\nperiod, organization, queue, team, priority, policy, channel, clock, grouping\n\t\nCSV\n\n\nResponse times\n\t\nFirst response and resolution: count, median, p90 and mean in business and elapsed time, and open age.\n\t\nperiod, organization, queue, team, priority, channel, metric, grouping\n\t\nCSV\n\n\nCase volumes\n\t\nReceived, resolved, reopened, cancelled and merged cases, assignments and the open backlog.\n\t\nperiod, organization, queue, team, type, channel, grouping\n\t\nCSV\n\n\nReturn analysis\n\t\nReturns by reason, product, response or customer: requested, received, accepted, credited, amounts per currency.\n\t\nperiod, organization, customer, reason, response, product, grouping\n\t\nCSV\n\n\nCSAT results\n\t\nFeedback answers of one form and period: response rate, score distribution and the answers.\n\t\nform, period, queue, team, customer, score\n\t\n\n\n Case analytics\n\t\nOne case's clocks and events; opened from a case's Service level tab.\n\t\ncase\n\t",
+      "links": [
+        {
+          "label": "Service level compliance",
+          "path": "/qapps/CustomerService/Reports/ServiceLevelCompliance"
+        },
+        {
+          "label": "Response times",
+          "path": "/qapps/CustomerService/Reports/ResponseTimes"
+        },
+        {
+          "label": "Case volumes",
+          "path": "/qapps/CustomerService/Reports/CaseVolumes"
+        },
+        {
+          "label": "Return analysis",
+          "path": "/qapps/CustomerService/Reports/ReturnAnalysis"
+        },
+        {
+          "label": "CSAT results",
+          "path": "/qapps/CustomerService/Reports/SatisfactionResults"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "renderedTheme": "dev qapps desktop no-touch body--light",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "requestedColorScheme": "light"
+}

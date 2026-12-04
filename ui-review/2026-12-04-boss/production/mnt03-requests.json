@@ -1,0 +1,39 @@
+{
+  "path": "/qapps/Maintenance/Requests/Find",
+  "body": "Requests\nreport_problem\nReport a problem\ninbox\nUntriaged\nexpand_less\nsearch\nFind Options\nview_column\nColumns\ndownload\nExport\narrow_drop_down\n1-3 / 3\nRequest\n\t\nProblem\n\t\nEquipment or facility\n\t\nReported by\n\t\nPriority\n\t\nReported\n\t\nWork order\n\t\nStatus\n\n\nBOSS_MNT_REQ_COMP\n\t\nCompressor leaking oil\n\t\nCompressor C-1\n\t\nMaintenance Requester\n\t\n2\n\t\n2026-11-11 12:50\n\t\n \n\t\nSubmitted\n\n\nBOSS_MNT_REQ_AHU\n\t\nAir handler dripping water\n\t\nAir handler AHU-2\n\t\nMaintenance Requester\n\t\n2\n\t\n2026-11-10 13:30\n\t\nAir handler coil leak · In Progress\n\t\nReviewed\n\n\nBOSS_MNT_REQ_AHU2\n\t\nAir handler rattles\n\t\nAir handler AHU-2\n\t\nMaintenance Reader\n\t\n5\n\t\n2026-11-10 13:45\n\t\nAir handler coil leak · In Progress\n\t\nReviewed\n1-3 / 3",
+  "links": [
+    [
+      "report_problem Report a problem",
+      "/qapps/Commons/ReportProblem"
+    ],
+    [
+      "inbox Untriaged",
+      "/qapps/Maintenance/Requests/Find?statusId=untriaged"
+    ],
+    [
+      "BOSS_MNT_REQ_COMP",
+      "/qapps/Maintenance/Requests/RequestDetail?requestId=BOSS_MNT_REQ_COMP"
+    ],
+    [
+      "BOSS_MNT_REQ_AHU",
+      "/qapps/Maintenance/Requests/RequestDetail?requestId=BOSS_MNT_REQ_AHU"
+    ],
+    [
+      "Air handler coil leak · In Progress",
+      "/qapps/Maintenance/WorkOrders/WorkOrderDetail?workEffortId=BOSS_MNT_WO_AHU"
+    ],
+    [
+      "BOSS_MNT_REQ_AHU2",
+      "/qapps/Maintenance/Requests/RequestDetail?requestId=BOSS_MNT_REQ_AHU2"
+    ],
+    [
+      "Air handler coil leak · In Progress",
+      "/qapps/Maintenance/WorkOrders/WorkOrderDetail?workEffortId=BOSS_MNT_WO_AHU"
+    ]
+  ],
+  "reviewer": "maint.planner",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

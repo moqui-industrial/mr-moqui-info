@@ -1,0 +1,23 @@
+{
+  "path": "/qapps/Maintenance/Equipment/Downtime",
+  "body": "Equipment\nAsset tags\nDowntime\nEquipment import\nDowntime\n\nEquipment and facilities out of service, from a production stop, a work order or a report. Completing work does not restore a resource; Restore does.\n\nreport\nRecord outage\nEquipment\nCompressor C-1 (AC200-0042)\ncancel\narrow_drop_down\nFacility\narrow_drop_down\nReason\narrow_drop_down\nPlanned\narrow_drop_down\nShow\nRestored\ncancel\narrow_drop_down\nSource\narrow_drop_down\nFind\n1-2 / 2\nResource\n\t\nState\n\t\nSince\n\t\nUntil\n\t\nElapsed\n\t\nReason\n\t\nSource\n\t\nWork orders\n\t\nWhat happened\n\t\n\n\nCompressor C-1 \nRoom 102 Mechanical\n\t\nRestored\nRestored 2026-12-04 16:10 by Maintenance Supervisor, available for use\n\t\n2026-12-04 16:05\n\t\n2026-12-04 16:10\n\t\n5 min\n\t\nEquipment fault\nUnplanned\n\t\nProduction stop\nServices kit line · Review compressor fault\n\t\n\t\nReview compressor temperature trip, December 4\nRecorded by John Doe 2026-12-04 16:05\n\t\nedit_note\nCorrect\n  \n\n\nCompressor C-1 \nRoom 102 Mechanical\n\t\nRestored\nRestored 2026-10-20 16:00 by Maintenance Supervisor, available for use\n\t\n2026-10-20 12:30\n\t\n2026-10-20 16:00\n\t\n3 h 30 min\n\t\nEquipment fault\nUnplanned\n\t\nWork order\n\t\nBOSS_MNT_WO_COMP_BELT Compressor drive belt squeal (Complete)\n\t\nDrive belt squealing, then slipping under load\nRecorded by Maintenance Technician 2026-10-20 12:35\n\t\nedit_note\nCorrect\n  \n1-2 / 2",
+  "links": [
+    [
+      "Compressor C-1",
+      "/qapps/Maintenance/Equipment/EquipmentDetail/Identity?assetId=BOSS_MNT_COMPRESSOR&organizationPartyId=ORG_ZIZI_SERVICES"
+    ],
+    [
+      "Compressor C-1",
+      "/qapps/Maintenance/Equipment/EquipmentDetail/Identity?assetId=BOSS_MNT_COMPRESSOR&organizationPartyId=ORG_ZIZI_SERVICES"
+    ],
+    [
+      "BOSS_MNT_WO_COMP_BELT Compressor drive belt squeal (Complete)",
+      "/qapps/Maintenance/WorkOrders/WorkOrderDetail/Overview?workEffortId=BOSS_MNT_WO_COMP_BELT"
+    ]
+  ],
+  "reviewer": "maint.supervisor",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

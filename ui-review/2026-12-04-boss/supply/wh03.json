@@ -1,0 +1,38 @@
+{
+  "url": "/qapps/Warehouse/Settings/StockPolicies",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Settings\nStock policies\nReservation policies\nAsset pools\nFacility\narrow_drop_down\nOrganization\narrow_drop_down\nShow policy\nOperations\nTracking\nProduct exceptions\nPreview\nCount schedule\nOperations at Ziziwork Retail & Wholesale, every facility\nChange operations\nexpand_less\n\nReceipt and delivery steps choose the default locations and the work queues that show.\n\nSetting\n\t\nIn effect\n\t\nSource\n\t\nSince\n\n\nReceipt steps\n\t\n1 step: receive to the putaway location\n\t\nBuilt-in default\n\t\n\n\nDelivery steps\n\t\n3 steps: pick, pack, then ship\n\t\nFacility:\n\t\n2026-01-01 05:00\n\n\nReceiving location\n\t\nNot set\n\t\nBuilt-in default\n\t\n\n\nQuarantine location\n\t\nNot set\n\t\nBuilt-in default\n\t\n\n\nStaging location\n\t\nNot set\n\t\nBuilt-in default\n\t\n\n\nOver-receipt tolerance\n\t\n0%\n\t\nBuilt-in default\n\t\n\n\nOver-shipment tolerance\n\t\n0%\n\t\nBuilt-in default\n\t\n\n\nShort quantity\n\t\nKeep the remainder on backorder\n\t\nFacility:\n\t\n2026-01-01 05:00\n\n\nBlind counts\n\t\nNo\n\t\nBuilt-in default\n\t\n\n\nPrint documents automatically\n\t\nNo\n\t\nBuilt-in default\n\t\n\n\ninventoryRequestCheck\n\t\nYes\n\t\nFacility:\n\t\n2026-01-01 05:00\nOperation policies set here\nexpand_less\n\nEach change starts a dated policy and ends the one before it; earlier policies stay as they were.\n\nFrom\n\t\nThrough\n\t\nSet here\n\t\nReason\n\n\n2026-01-01 05:00\n\t\nOpen\n\t\nDelivery steps: 3 steps: pick, pack, then ship; Short quantity: Keep the remainder on backorder\n\t\nWarehouse demo: every order is picked, packed and shipped; stock requests name a facility",
+  "links": [],
+  "controls": [
+    [
+      null,
+      "Facility"
+    ],
+    [
+      null,
+      "Organization"
+    ],
+    [
+      "submit",
+      "Show policy"
+    ],
+    [
+      null,
+      "Change operations"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ]
+  ],
+  "user": "warehouse.planner",
+  "errors": [],
+  "date": "2026-12-04T15:42:17.199Z"
+}

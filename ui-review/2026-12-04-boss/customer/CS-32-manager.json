@@ -1,0 +1,271 @@
+{
+  "id": "CS-32-manager",
+  "user": "morgan@joesdist.example.com",
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "steps": [
+    {
+      "label": "Support landing",
+      "path": "/support",
+      "text": "Skip to content\nZiziwork customers and suppliers\nHelp\nSign in\nHelp from Ziziwork Retail & Wholesale\nSearch our help \n\nType a few words about your question.\n\nSearch\nHelp articles\n\nNo article matches. Our team can help you directly.\n\nStill need help?\n\nSign in to contact us and follow your requests and returns.\n\nIronStone PASS",
+      "links": [
+        {
+          "label": "Skip to content",
+          "path": "/support"
+        },
+        {
+          "label": "Help",
+          "path": "/support/SupportHome"
+        },
+        {
+          "label": "Sign in",
+          "path": "/account/Login"
+        },
+        {
+          "label": "Sign in",
+          "path": "/account/Login"
+        }
+      ],
+      "fields": [
+        {
+          "name": "q",
+          "type": "search",
+          "placeholder": ""
+        }
+      ]
+    },
+    {
+      "label": "Account entry",
+      "path": "/account/Login",
+      "text": "Skip to content\nZiziwork customers and suppliers\nSign in\nSign in\nSign in\nEmail or username\nPassword\nSign in\nSend recovery instructions\nEmail\nSend recovery instructions\nIronStone PASS",
+      "links": [
+        {
+          "label": "Skip to content",
+          "path": "/account/Login"
+        },
+        {
+          "label": "Sign in",
+          "path": "/account/Login"
+        }
+      ],
+      "fields": [
+        {
+          "name": "username",
+          "type": "text",
+          "placeholder": ""
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "placeholder": ""
+        },
+        {
+          "name": "emailAddress",
+          "type": "email",
+          "placeholder": ""
+        }
+      ]
+    },
+    {
+      "label": "Sign-in result",
+      "path": "/support",
+      "text": "Skip to content\nZiziwork customers and suppliers\nHelp\nMy cases\nMy returns\nContact support\nInvoices\nSupplier documents\nMy account\nHelp from Ziziwork Retail & Wholesale\nSearch our help \n\nType a few words about your question.\n\nSearch\nHelp articles\nReplacement filter schedule\nThermostat reads the wrong temperature\nThermostat temperatura incorrecta\nStill need help?\n\nContact support\n\nMy cases · My returns\n\nIronStone PASS",
+      "links": [
+        {
+          "label": "Skip to content",
+          "path": "/support"
+        },
+        {
+          "label": "Help",
+          "path": "/support/SupportHome"
+        },
+        {
+          "label": "My cases",
+          "path": "/support/MyCases"
+        },
+        {
+          "label": "My returns",
+          "path": "/support/MyReturns"
+        },
+        {
+          "label": "Contact support",
+          "path": "/support/NewCustomerCase"
+        },
+        {
+          "label": "Invoices",
+          "path": "/billing/Invoices"
+        },
+        {
+          "label": "Supplier documents",
+          "path": "/supplier/SupplierHome"
+        },
+        {
+          "label": "My account",
+          "path": "/account/Home"
+        },
+        {
+          "label": "Replacement filter schedule",
+          "path": "/support/CustomerArticle"
+        },
+        {
+          "label": "Thermostat reads the wrong temperature",
+          "path": "/support/CustomerArticle"
+        },
+        {
+          "label": "Thermostat temperatura incorrecta",
+          "path": "/support/CustomerArticle"
+        },
+        {
+          "label": "Contact support",
+          "path": "/support/NewCustomerCase"
+        },
+        {
+          "label": "My cases",
+          "path": "/support/MyCases"
+        },
+        {
+          "label": "My returns",
+          "path": "/support/MyReturns"
+        }
+      ],
+      "fields": [
+        {
+          "name": "q",
+          "type": "search",
+          "placeholder": ""
+        }
+      ]
+    },
+    {
+      "label": "Support after sign-in",
+      "path": "/support",
+      "text": "Skip to content\nZiziwork customers and suppliers\nHelp\nMy cases\nMy returns\nContact support\nInvoices\nSupplier documents\nMy account\nHelp from Ziziwork Retail & Wholesale\nSearch our help \n\nType a few words about your question.\n\nSearch\nHelp articles\nReplacement filter schedule\nThermostat reads the wrong temperature\nThermostat temperatura incorrecta\nStill need help?\n\nContact support\n\nMy cases · My returns\n\nIronStone PASS",
+      "links": [
+        {
+          "label": "Skip to content",
+          "path": "/support"
+        },
+        {
+          "label": "Help",
+          "path": "/support/SupportHome"
+        },
+        {
+          "label": "My cases",
+          "path": "/support/MyCases"
+        },
+        {
+          "label": "My returns",
+          "path": "/support/MyReturns"
+        },
+        {
+          "label": "Contact support",
+          "path": "/support/NewCustomerCase"
+        },
+        {
+          "label": "Invoices",
+          "path": "/billing/Invoices"
+        },
+        {
+          "label": "Supplier documents",
+          "path": "/supplier/SupplierHome"
+        },
+        {
+          "label": "My account",
+          "path": "/account/Home"
+        },
+        {
+          "label": "Replacement filter schedule",
+          "path": "/support/CustomerArticle"
+        },
+        {
+          "label": "Thermostat reads the wrong temperature",
+          "path": "/support/CustomerArticle"
+        },
+        {
+          "label": "Thermostat temperatura incorrecta",
+          "path": "/support/CustomerArticle"
+        },
+        {
+          "label": "Contact support",
+          "path": "/support/NewCustomerCase"
+        },
+        {
+          "label": "My cases",
+          "path": "/support/MyCases"
+        },
+        {
+          "label": "My returns",
+          "path": "/support/MyReturns"
+        }
+      ],
+      "fields": [
+        {
+          "name": "q",
+          "type": "search",
+          "placeholder": ""
+        }
+      ]
+    },
+    {
+      "label": "Customer administrator cases",
+      "path": "/support/MyCases",
+      "text": "Skip to content\nZiziwork customers and suppliers\nHelp\nMy cases\nMy returns\nContact support\nInvoices\nSupplier documents\nMy account\nMy cases\n\nNew request\n\nSearch \nShow \nAll\nOpen\nResolved or cancelled\nFind\nOrder of filters short by one box\n\nReceived\n\nCase 100004 · opened 4 Dec 2026 · updated 4 Dec 2026\n\nStatus of order awaiting pick\n\nWaiting for your reply · Needs your reply\n\nCase BOSS_CS_CASE_PICK · opened 3 Nov 2026 · updated 4 Dec 2026\n\nIronStone PASS",
+      "links": [
+        {
+          "label": "Skip to content",
+          "path": "/support/MyCases"
+        },
+        {
+          "label": "Help",
+          "path": "/support/SupportHome"
+        },
+        {
+          "label": "My cases",
+          "path": "/support/MyCases"
+        },
+        {
+          "label": "My returns",
+          "path": "/support/MyReturns"
+        },
+        {
+          "label": "Contact support",
+          "path": "/support/NewCustomerCase"
+        },
+        {
+          "label": "Invoices",
+          "path": "/billing/Invoices"
+        },
+        {
+          "label": "Supplier documents",
+          "path": "/supplier/SupplierHome"
+        },
+        {
+          "label": "My account",
+          "path": "/account/Home"
+        },
+        {
+          "label": "New request",
+          "path": "/support/NewCustomerCase"
+        },
+        {
+          "label": "Order of filters short by one box",
+          "path": "/support/CustomerCase"
+        },
+        {
+          "label": "Status of order awaiting pick",
+          "path": "/support/CustomerCase"
+        }
+      ],
+      "fields": [
+        {
+          "name": "q",
+          "type": "search",
+          "placeholder": ""
+        }
+      ]
+    }
+  ],
+  "http": 200
+}

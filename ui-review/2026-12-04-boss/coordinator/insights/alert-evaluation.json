@@ -1,0 +1,36 @@
+{
+  "id": "alert-evaluation",
+  "user": "insights.author",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "options": [],
+      "alerts": [],
+      "name": "Copied rule and threshold",
+      "path": "/qapps/Insights/Alerts/AlertDetail",
+      "text": "Campaign complaints or failures spike\n\nboss-marketing-deliveries · fires when deliveries above 5 · tells Its owner\n\nNot active yet\n\nFires when an organization's campaign deliveries of the last day have more complaints than the threshold (5 by default), among the organizations its owner reads. A template: copy it in Insights › Business alerts, set the threshold and the audience, then activate it; it tells its subscribers when it starts firing, not at every check.\n\nplay_arrow\nActivate\nscience\nTest\ndelete\nDelete\nAll alerts\nReading and condition\nexpand_less\nName\nMeasure\ndeliveries\ncancel\narrow_drop_down\nOf each series\nLatest value\narrow_drop_down\nEvaluated\nHourly\narrow_drop_down\nRange read\nThe last day\narrow_drop_down\nFires when it is\nAbove\narrow_drop_down\nThreshold\nRange from\nRange to\nRecovers at\nPending seconds\nKeep firing seconds\nSave\nAudience\nopen_in_new\nChange audience\nexpand_less\n\nTells its owner alone, in the app.\n\nState\nexpand_less\n\nThe state of each series as its owner reads it. No data and Error mean the health is not known, never Normal.\n\nNot evaluated yet.\n\nDeliveries\nexpand_less\n\nEach recipient was told separately; this is the last outcome of each. A failed notification is tried again at the next evaluation.\n\nNobody has been told yet."
+    },
+    {
+      "options": [],
+      "alerts": [
+        "check_circle\nThe reading ran as you: 0 series. Nothing was sent.\nX"
+      ],
+      "name": "Test against current metric",
+      "path": "/qapps/Insights/Alerts/AlertDetail",
+      "text": "Campaign complaints or failures spike\n\nboss-marketing-deliveries · fires when deliveries above 5 · tells Its owner\n\nNot active yet\n\nFires when an organization's campaign deliveries of the last day have more complaints than the threshold (5 by default), among the organizations its owner reads. A template: copy it in Insights › Business alerts, set the threshold and the audience, then activate it; it tells its subscribers when it starts firing, not at every check.\n\nplay_arrow\nActivate\nscience\nTest\ndelete\nDelete\nAll alerts\nReading and condition\nexpand_less\nName\nMeasure\ndeliveries\ncancel\narrow_drop_down\nOf each series\nLatest value\narrow_drop_down\nEvaluated\nHourly\narrow_drop_down\nRange read\nThe last day\narrow_drop_down\nFires when it is\nAbove\narrow_drop_down\nThreshold\nRange from\nRange to\nRecovers at\nPending seconds\nKeep firing seconds\nSave\nAudience\nopen_in_new\nChange audience\nexpand_less\n\nTells its owner alone, in the app.\n\nState\nexpand_less\n\nThe state of each series as its owner reads it. No data and Error mean the health is not known, never Normal.\n\nNot evaluated yet.\n\nDeliveries\nexpand_less\n\nEach recipient was told separately; this is the last outcome of each. A failed notification is tried again at the next evaluation.\n\nNobody has been told yet."
+    },
+    {
+      "options": [],
+      "alerts": [
+        "check_circle\n1 alert activated\nX",
+        "check_circle\nThe reading ran as you: 0 series. Nothing was sent.\nX"
+      ],
+      "name": "Activated copied rule",
+      "path": "/qapps/Insights/Alerts/AlertDetail",
+      "text": "Campaign complaints or failures spike\n\nboss-marketing-deliveries · fires when deliveries above 5 · tells Its owner\n\nNot evaluated yet\n\nFires when an organization's campaign deliveries of the last day have more complaints than the threshold (5 by default), among the organizations its owner reads. A template: copy it in Insights › Business alerts, set the threshold and the audience, then activate it; it tells its subscribers when it starts firing, not at every check.\n\nscience\nTest\npause\nPause\ndelete\nDelete\nAll alerts\nReading and condition\nexpand_less\nName\nMeasure\ndeliveries\ncancel\narrow_drop_down\nOf each series\nLatest value\narrow_drop_down\nEvaluated\nHourly\narrow_drop_down\nRange read\nThe last day\narrow_drop_down\nFires when it is\nAbove\narrow_drop_down\nThreshold\nRange from\nRange to\nRecovers at\nPending seconds\nKeep firing seconds\nSave\nAudience\nopen_in_new\nChange audience\nexpand_less\n\nTells its owner alone, in the app.\n\nState\nexpand_less\n\nThe state of each series as its owner reads it. No data and Error mean the health is not known, never Normal.\n\nNot evaluated yet.\n\nDeliveries\nexpand_less\n\nEach recipient was told separately; this is the last outcome of each. A failed notification is tried again at the next evaluation.\n\nNobody has been told yet."
+    }
+  ]
+}

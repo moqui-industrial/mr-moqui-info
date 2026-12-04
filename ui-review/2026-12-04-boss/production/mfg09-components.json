@@ -1,0 +1,19 @@
+{
+  "path": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/Components",
+  "body": "100016\nMake 1 Demo Product One-One\nDemo Product One-One · planned 1, good 0, remaining 1 · Assembly line A\nReleased 2026-12-04 15:39 · revision 2\nApproved\nconversion_path\nLifecycle\nmore_horiz\nMore\narrow_drop_down\nOverview\nComponents\nMaterials\nOperations\nQuantities\nCosts\nBy-products\nQuality\nCost close\nNotes and files\nChanges\nComponents · 3\ninput\nIssue and return\nmove_down\nStage stock\nexpand_less\n\nManual issue · When the operation starts\n\nComponent\n\t\nOperation\n\t\nRequired\n\t\nIssued\n\t\nReturned\n\t\nRemaining\n\t\nFree\n\t\nStock\n\t\nHeld\n\t\n\n\nDEMO_SA_1 · Demo Sub Assembly One\n\t\nAssemble\n\t\n1 ea\n\t\n0\n\t\n0\n\t\n1\n\t\n1\n\t\nCovered\n\t\n\t\n  \n\n\nDEMO_SA_2 · Demo Sub Assembly Two\n\t\nAssemble\n\t\n2 ea\n\t\n0\n\t\n0\n\t\n2\n\t\n2\n\t\nCovered\n\t\n\t\n  \n\n\nDEMO_RM_1 · Demo Raw Material 1\n\t\nTest and pack\n\t\n4.2 ea\n\t\n0\n\t\n0\n\t\n4.2\n\t\n4.2\n\t\nCovered\n\t\n\t\n  ",
+  "links": [
+    [
+      "input Issue and return",
+      "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/MaterialIssueReceipt?workEffortId=100016"
+    ],
+    [
+      "move_down Stage stock",
+      "/qapps/Warehouse/Transfers/Move?workEffortId=100016&facilityId=BOSS_MFG_LINE_A"
+    ]
+  ],
+  "reviewer": "manufacturing.material",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

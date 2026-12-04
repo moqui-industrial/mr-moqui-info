@@ -1,0 +1,40 @@
+{
+  "id": "group-outcomes",
+  "user": "insights.distributor",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "options": [],
+      "alerts": [],
+      "name": "Reopened group schedule and recorded outcome",
+      "path": "/qapps/Insights/ScheduledReports/ScheduledReportDetail",
+      "text": "December two recipients review\n\nManagement board · At 06:00, on Monday. · PDF · Group, to 2 people\n\nActive\n\n2026-12-04 16:19\n\nsend\nSend now\npause\nPause\nAll schedules\nTiming and output\nexpand_less\nWhen\nWeekly on Monday at 6 AM\narrow_drop_down\nFormat\nPDF\narrow_drop_down\nevent\nFrom\naccess_time\nevent\nThrough\naccess_time\nSkip when empty\nYes\nNo\nSubject\nSave\nRecipients\nopen_in_new\nChange recipients\nexpand_less\n\nSent to each of these separately, one message each.\n\n2 of 2 may receive it; at most 50 recipients.\n\nRecipient\n\t\nKind\n\n\nInsights Author\n\t\nPerson\n\n\nInsights Reader\n\t\nPerson\nPerson\n\t\nHow\n\t\nResult\n\n\nInsights Author\n\t\nNamed\n\t\nMay receive it\n\n\nInsights Reader\n\t\nNamed\n\t\nMay receive it\nYour preview\nDownload as PDF\nexpand_less\n\nThis is the report as you read it now. Every recipient is checked to read the same before each delivery.\n\nManagement board\nLast 7 days\nOpen in Dashboards\nAbout\nCSV\nXLSX\nInspect\nMenu\n\nThe week at a glance.\n\nRuns\nexpand_less\nRun\n\t\nHow\n\t\nState\n\t\nRecipients\n\n\n2026-12-04 16:19\n\t\nSent now\n\t\nIncomplete\n\t\n0 sent, 1 failed, 1 not known"
+    },
+    {
+      "options": [],
+      "alerts": [],
+      "name": "Recipient outcomes and available recovery",
+      "path": "/qapps/Insights/ScheduledReports/ReportDelivery",
+      "text": "Management board\n\nRun 2026-12-04 16:19 · PDF · Sent now\n\nIncomplete\n\n0 sent, 1 failed, 1 not known\n\nGroup · Schedule revision 2, report version 1 · 1 render\n\ndownload\n Export status\nThe schedule\nRecipients\nexpand_less\n\nEach recipient has a message and a result of their own. A reason says why one was not sent, never what the report held.\n\nmore_vert\n\t\nRecipient\n\t\nResult\n\t\nWhy\n\t\nAttempted\n\t\n\n\n\t\nInsights Author\n\t\nFailed\n\t\nThe message was not accepted for delivery\n\t\n2026-12-04 16:19\n\t\n\n\n\t\nInsights Reader\n\t\nNot known\n\t\nWhether the message was sent is not known\n\t\n2026-12-04 16:19\n\t\nReconcile"
+    },
+    {
+      "options": [],
+      "alerts": [
+        "priority_high\n0 recipients sent on retry\nX"
+      ],
+      "name": "Selected recipient retry outcome",
+      "path": "/qapps/Insights/ScheduledReports/ReportDelivery",
+      "text": "Management board\n\nRun 2026-12-04 16:19 · PDF · Sent now\n\nIncomplete\n\n0 sent, 1 failed, 1 not known\n\nGroup · Schedule revision 2, report version 1 · 2 renders\n\ndownload\n Export status\nThe schedule\nRecipients\nexpand_less\n\nEach recipient has a message and a result of their own. A reason says why one was not sent, never what the report held.\n\nmore_vert\n\t\nRecipient\n\t\nResult\n\t\nWhy\n\t\nAttempted\n\t\n\n\n\t\nInsights Author\n\t\nFailed\n\t\nThe message was not accepted for delivery\n\t\n2026-12-04 16:20 (2 attempts)\n\t\n\n\n\t\nInsights Reader\n\t\nNot known\n\t\nWhether the message was sent is not known\n\t\n2026-12-04 16:19\n\t\nReconcile"
+    },
+    {
+      "options": [],
+      "alerts": [],
+      "name": "Reopened attempts for both people",
+      "path": "/qapps/Insights/ScheduledReports/ReportDelivery",
+      "text": "Management board\n\nRun 2026-12-04 16:19 · PDF · Sent now\n\nIncomplete\n\n0 sent, 1 failed, 1 not known\n\nGroup · Schedule revision 2, report version 1 · 2 renders\n\ndownload\n Export status\nThe schedule\nRecipients\nexpand_less\n\nEach recipient has a message and a result of their own. A reason says why one was not sent, never what the report held.\n\nmore_vert\n\t\nRecipient\n\t\nResult\n\t\nWhy\n\t\nAttempted\n\t\n\n\n\t\nInsights Author\n\t\nFailed\n\t\nThe message was not accepted for delivery\n\t\n2026-12-04 16:20 (2 attempts)\n\t\n\n\n\t\nInsights Reader\n\t\nNot known\n\t\nWhether the message was sent is not known\n\t\n2026-12-04 16:19\n\t\nReconcile"
+    }
+  ]
+}

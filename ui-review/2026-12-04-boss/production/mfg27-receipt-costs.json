@@ -1,0 +1,27 @@
+{
+  "path": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/ProductionCosts",
+  "body": "100016\nMake 1 Demo Product One-One\nDemo Product One-One · planned 1, good 0.5, remaining 0.5 · Assembly line A\nReleased 2026-12-04 15:39 · revision 3\nIn Progress\nconversion_path\nLifecycle\nmore_horiz\nMore\narrow_drop_down\nOverview\nComponents\nMaterials\nOperations\nQuantities\nCosts\nBy-products\nQuality\nCost close\nNotes and files\nChanges\nNot requested\nFrozen estimate\nexpand_less\n\nNo approved estimate was in effect when this work order was released.\n\nActual cost\nexpand_less\n\nIssued 0.875, returned 0, relieved by output 0.375; left in work in process 1.25 USD\n\nComponent\n\t\nActual\n\n\nMaterial\n\t\n$0.88\n\n\nOutput\n\t\n-$0.38\n\n\nOutside processing\n\t\n$0.75\nCost events\nexpand_less\n\nEvery material issue, return and output receipt of this work order, with the stock movement it came from.\n\nNeeds attention: 1 awaiting the cost close.\n\nEvent\n\t\nProduct\n\t\nQuantity\n\t\nComponent\n\t\nState\n\t\nAmount\n\t\nLedger\n\n\nMaterial issued · 2026-12-04 15:47\n\t\nDemo Sub Assembly One\n\t\n1\n\t\nMaterial\n\t\nPosted with its stock movement\n\t\n$0.50\n\t\n100051\n\n\nOutput received · 2026-12-04 15:50\n\t\nDemo Product One-One\n\t\n0.25\n\t\nOutput\n\t\nPosted with its stock movement\n\t\n-$0.12\n\t\n100052\n\n\nMaterial issued · 2026-12-04 16:11\n\t\nDemo Sub Assembly Two\n\t\n0.5\n\t\nMaterial\n\t\nPosted with its stock movement\n\t\n$0.38\n\t\n100054\n\n\nOutput received · 2026-12-04 16:11\n\t\nDemo Product One-One\n\t\n0.25\n\t\nOutput\n\t\nPosted with its stock movement\n\t\n-$0.25\n\t\n100055\n\n\nOutside processing accepted · 2026-12-04 16:11\n\t\nFilter coating service\n\t\n0.25\n\t\nOutside processing\n\t\nAwaiting the cost close\n\t\n$0.75\n\t",
+  "links": [
+    [
+      "100051",
+      "/qapps/Accounting/GeneralLedger/JournalEntryDetail?amountUomId=USD&recordId=100051&organizationPartyId=ORG_ZIZI_RETAIL"
+    ],
+    [
+      "100052",
+      "/qapps/Accounting/GeneralLedger/JournalEntryDetail?amountUomId=USD&recordId=100052&organizationPartyId=ORG_ZIZI_RETAIL"
+    ],
+    [
+      "100054",
+      "/qapps/Accounting/GeneralLedger/JournalEntryDetail?amountUomId=USD&recordId=100054&organizationPartyId=ORG_ZIZI_RETAIL"
+    ],
+    [
+      "100055",
+      "/qapps/Accounting/GeneralLedger/JournalEntryDetail?amountUomId=USD&recordId=100055&organizationPartyId=ORG_ZIZI_RETAIL"
+    ]
+  ],
+  "reviewer": "manufacturing.finance",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

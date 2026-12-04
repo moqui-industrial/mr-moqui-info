@@ -1,0 +1,31 @@
+{
+  "id": "COM-01-appearance",
+  "user": "commerce.manager",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "steps": [
+    {
+      "name": "Home in confirmed dark mode",
+      "path": "/qapps/Commerce/Home",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--dark",
+      "text": "Commerce\nStore\narrow_drop_down\nPeriod\nThis month\narrow_drop_down\nShow\n\nAll your stores, 1 Dec 2026 – 31 Dec 2026\n\nWork to do\nexpand_less\nTo approve\n0\napproval\nPayment holds\n0\nfront_hand\nTo fulfill\n1\nlocal_shipping\nUnpaid\n2\ncredit_card_off\nOpen carts\n0\nshopping_cart\nPlacements waiting\n0\npending_actions\nNotices not delivered\n0\nmail_lock\nReviews\nNot configured\nreviews\nIntegration errors\n—\nsync_problem\nThis period against the previous one\nexpand_less\nOrders (USD)\n4\nreceipt_long\nNet sales (USD)\n$178.00\npayments\nTop product (USD)\nService demo air filter\nstar\n\nBefore (1 Nov 2026 – 30 Nov 2026): 0 orders, $0.00 net sales\n\nVisits\n0\ntravel_explore\n\nBefore (1 Nov 2026 – 30 Nov 2026): 0"
+    },
+    {
+      "name": "Order total drill at phone width",
+      "path": "/qapps/Commerce/Reports/OnlineSales",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--dark",
+      "text": "Reports\nOnline sales\nCart recovery\nPromotion use\nChannel health\nchevron_right\nOnline sales\n\nOrders placed (an open cart is no order) and net sales invoiced, as Sales and Accounting count them, for your stores.\n\narrow_back\nAll reports\nStore\narrow_drop_down\nCurrency\narrow_drop_down\nPeriod\nMonth\narrow_drop_down\nevent\nHolding the day\nPeriods shown\n6\narrow_drop_down\nShow report\n\nAs of 4 Dec 2026 15:46 · 1 Dec 2026 – 31 Dec 2026 against the month before (UTC) · Stores: Review December 4 199554 store, Ziziwork Retail Store\n\nAmounts are per currency, never added across currencies.\n\ndownload\n Export CSV\nAll these stores\nexpand_less\nMonth\nOrders\n\t\nNet sales\nNet invoiced\n\n\n1 Dec 2026 – 31 Dec 2026\n4\n\t\n$249.00\n$178.00\n\n\n1 Nov 2026 – 30 Nov 2026\n0\n\t\n$0.00\n$0.00\n\n\n1 Oct 2026 – 31 Oct 2026\n0\n\t\n$0.00\n$0.00\n\n\n1 Sep 2026 – 30 Sep 2026\n0\n\t\n$0.00\n$0.00\n\n\n1 Aug 2026 – 31 Aug 2026\n0\n\t\n$0.00\n$0.00\n\n\n1 Jul 2026 – 31 Jul 2026\n0\n\t\n$0.00\n$0.00\nVisits and campaign orders\nexpand_less\n\nVisits of these stores' sites (a visitor key once), the orders placed and those whose primary attribution is a Marketing campaign, their value by currency.\n\nMonth\nVisits\n\t\nOrders\nFrom campaigns\n\n\n1 Dec 2026 – 31 Dec 2026\n0\n\t\n4\n0\n\n\n1 Nov 2026 – 30 Nov 2026\n0\n\t\n0\n0\n\n\n1 Oct 2026 – 31 Oct 2026\n0\n\t\n0\n0\n\n\n1 Sep 2026 – 30 Sep 2026\n0\n\t\n0\n0\n\n\n1 Aug 2026 – 31 Aug 2026\n0\n\t\n0\n0\n\n\n1 Jul 2026 – 31 Jul 2026\n0\n\t\n0\n0\nBy store\nexpand_less\nStore\nMonth\n\t\nOrders\nNet sales\n\n\nZiziwork Retail Store\n1 Dec 2026 – 31 Dec 2026\n\t\n4\n$249.00\nTop products this month\nexpand_less\nName\n\t\nSales\n\n\nService demo air filter\n\t\n$129.00\n\n\nService demo smart thermostat\n\t\n$120.00"
+    },
+    {
+      "name": "Return to Home",
+      "path": "/qapps/Commerce/Home",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--dark",
+      "text": "Commerce\nStore\narrow_drop_down\nPeriod\nThis month\narrow_drop_down\nShow\n\nAll your stores, 1 Dec 2026 – 31 Dec 2026\n\nWork to do\nexpand_less\nTo approve\n0\napproval\nPayment holds\n0\nfront_hand\nTo fulfill\n1\nlocal_shipping\nUnpaid\n2\ncredit_card_off\nOpen carts\n0\nshopping_cart\nPlacements waiting\n0\npending_actions\nNotices not delivered\n0\nmail_lock\nReviews\nNot configured\nreviews\nIntegration errors\n—\nsync_problem\nThis period against the previous one\nexpand_less\nOrders (USD)\n4\nreceipt_long\nNet sales (USD)\n$178.00\npayments\nTop product (USD)\nService demo air filter\nstar\n\nBefore (1 Nov 2026 – 30 Nov 2026): 0 orders, $0.00 net sales\n\nVisits\n0\ntravel_explore\n\nBefore (1 Nov 2026 – 30 Nov 2026): 0"
+    }
+  ]
+}

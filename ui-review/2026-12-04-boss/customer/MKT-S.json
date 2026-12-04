@@ -1,0 +1,212 @@
+{
+  "id": "MKT-S",
+  "user": "marketing.author",
+  "route": "Marketing/Campaigns/Campaigns",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/Marketing/Campaigns/Campaigns",
+      "text": "Campaigns\nadd\nNew campaign\nperson\nMine\nview_list\nEvery status\nexpand_less\nview_list\nview_kanban\ncalendar_month\nsearch\nFind Options\nview_column\nColumns\ndownload\nExport\narrow_drop_down\n1-3 / 3\nCampaign\nPart of\n\t\nStatus\n\t\nDates\n\t\nBudget\nActual\n\t\nManager\n\t\nOrganization\n\n\nSpring launch evening\nSpring garden launch\n\t\nPlanned\n\t\n2027-01-29 06:00 to 2027-01-31 06:00\n\t\n$2,000.00\n\t\nMarketing Author\n\t\nZiziwork Retail & Wholesale\n\n\nHoliday gift guide\n\t\nPlanned\n\t\n2026-12-20 06:00 to 2027-01-19 06:00\n\t\n$8,000.00\n\t\nMarketing Author\n\t\nZiziwork Retail & Wholesale\n\n\nSpring garden launch\n\t\nIn progress\n\t\n2026-11-20 06:00 to 2027-02-19 06:00\n\t\n$12,000.00\n$0.00\n\t\nMarketing Author\n\t\nZiziwork Retail & Wholesale\n1-3 / 3",
+      "links": [
+        {
+          "label": "person\nMine",
+          "path": "/qapps/Marketing/Campaigns/Campaigns"
+        },
+        {
+          "label": "view_list\nEvery status",
+          "path": "/qapps/Marketing/Campaigns/Campaigns"
+        },
+        {
+          "label": "Spring launch evening",
+          "path": "/qapps/Marketing/Campaigns/CampaignDetail"
+        },
+        {
+          "label": "Holiday gift guide",
+          "path": "/qapps/Marketing/Campaigns/CampaignDetail"
+        },
+        {
+          "label": "Spring garden launch",
+          "path": "/qapps/Marketing/Campaigns/CampaignDetail"
+        }
+      ]
+    },
+    {
+      "label": "Open campaign",
+      "path": "/qapps/Marketing/Campaigns/CampaignDetail",
+      "text": "Campaign\nCampaigns\nBOSS_MKT_CMP_SPRING\nSpring garden launch\nZiziwork Retail & Wholesale · 2026-11-20 06:00 to 2027-02-19 06:00 · revision 1\nbudget $12,000.00 · actual $0.00 · managed by Marketing Author\nIn progress\nflag\nComplete\nmore_horiz\nMore\narrow_drop_down\nSummary\nedit\nEdit\nexpand_less\n\nThe spring garden range: newsletter, store promotion and a launch event\n\nStarted 2026-11-21 15:00\n\nRelated campaigns\nCampaign\n\t\nStatus\n\t\nDates\n\n\nSpring launch evening\n\t\nPlanned\n\t\n2027-01-29 06:00 to 2027-01-31 06:00\nPeople\nperson_add\nAdd\nexpand_less\nWho\n\t\nRole\n\t\nSince\n\t\n\n\nZiziwork Retail & Wholesale\n\t\nOrganization\n\t\n2026-10-15 14:00\n\t\n\n\nMarketing Author\n\t\nManager\n\t\n2026-10-15 14:00\n\t\nperson_remove\nEnd\nBudget and costs\nreceipt_long\nRecord a cost\nexpand_less\n\nBudget $12,000.00 · actual $0.00 · left $12,000.00\n\nExpected spend $10,000.00\n\nNo costs recorded yet.\n\nLinks\nlink\nLink a list or segment\nexpand_less\nKind\n\t\nName\n\t\nPurpose\n\t\nSince\n\t\n\n\nForm\n\t\nBOSS_MKT_PUB_VISIT\n\t\nSurvey\n\t\n2026-10-10 13:30\n\t\nlink_off\nEnd\n\n\nForm\n\t\nBOSS_MKT_PUB_VISIT_INVITED\n\t\nSurvey\n\t\n2026-11-05 14:30\n\t\nlink_off\nEnd\n\n\nForm\n\t\nBOSS_MKT_PUB_QUOTE\n\t\nSurvey\n\t\n2026-11-01 16:00\n\t\nlink_off\nEnd\n\n\nEvent\n\t\nSpring planting webinar\n\t\nEvent\n\t\n2026-11-01 16:00\n\t\nlink_off\nEnd\n\n\nEvent\n\t\nRose pruning workshop\n\t\nEvent\n\t\n2026-11-01 16:00\n\t\nlink_off\nEnd\nSends\nadd\nNew send\nlist\nAll its sends\nexpand_less\nSend\n\t\nState\n\t\nSubject\n\t\nSchedule\n\t\nEligible\n\n\nWalk: garden news 655653\n\t\nCompleted\n\t\nGarden news for ${firstName}\n\t\nAt release\n\t\n1\n\n\nSpring sale subject test\n\t\nDraft\n\t\nThe spring sale is on, ${firstName}\n\t\nAt release\n\t\nNot prepared\n\n\nSpring preview invitation\n\t\nDraft\n\t\nYou are invited, ${firstName}\n\t\nAt release\n\t\nNot prepared\n\n\nGarden newsletter, December\n\t\nApproved\n\t\nGarden news for ${firstName}\n\t\n2026-12-20 14:00\n\t\n1\n\n\nInvitation: visit survey\n\t\nCompleted\n\t\nHow was your visit, ${firstName}?\n\t\nAt release\n\t\nNot prepared\n\n\nGarden newsletter, November\n\t\nApproved\n\t\nGarden news for ${firstName}\n\t\nAt release\n\t\n1\nAutomations\nadd\nNew automation\nexpand_less\nAutomation\n\t\nState\n\t\nTrigger\n\t\nActive\n\t\nCompleted\n\n\nGarden newsletter welcome\n\t\nActive\n\t\nConfirmed subscription\n\t\n1\n\t\n0\nResults\nexpand_less\n\nLeads from its forms: 0 new leads · 1 failed\n\n1 answers captured · 0 handed to Sales\n\nLead rules\nContent\nadd_link\nLink content\nexpand_less\nContent\n\t\nKind\n\t\nUse\n\t\nIntended\n\t\nPublication\n\n\nPruning roses in early spring\n\t\nBlog post\n\t\nNewsletter article\n\t\n2026-12-11 15:36\n\t\nPublished\n\n\nSpring in the garden\n\t\nLanding page\n\t\nLanding page\n\t\n2026-11-29 15:36\n\t\nPublished\nTracking links\nadd_link\nNew link\nexpand_less\nLink\n\t\nDestination\n\t\nSource / medium\n\t\nClicks\n\t\nState\n\n\nGarden newsletter: the spring page\n\t\nhttps://shop.zizi.localhost/marketing/pages/spring-garden\n\t\nnewsletter / email\n\t\n0\n\t\nActive\n\n\nSpring garden poster (QR code)\n\t\nLanding page: pages/spring-garden\n\t\nposter / qr / spring-garden\n\t\n0\n\t\nActive\nEvents\nlink\nLink an event\nexpand_less\nEvent\n\t\nWhen\n\t\nPlaces\n\t\nRegistration\n\n\nSpring planting webinar\n\t\n2027-02-18 18:00\n\t\n0 / 100\n\t\nPublished\n\n\nRose pruning workshop\n\t\n2027-04-03 09:00\n\t\n0 / 12\n\t\nPublished\nDecisions\nexpand_less\nWhen\n\t\nDecision\n\t\nRevision\n\t\nBy\n\t\nReason\n\t\nState\n\n\n2026-10-21 20:00\n\t\nApproved\n\t\n1\n\t\nMarketing Approver\n\t\nWithin the season's budget\n\t\nCurrent\n\n\n2026-10-20 15:00\n\t\nApproval requested\n\t\n1\n\t\nMarketing Author\n\t\n\t\nCurrent\nActivity\nexpand_less\nopen_in_new\nChatter\nCampaign BOSS_MKT_CMP_SPRING\nforum\nDiscuss\nexpand_less\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nedit_note\nLog\nOnly people who can see this record\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\n7 MIN AGO\nhistory\nperson\nSystem · Change\nStatus\nSet to In Progress\nFiles\nexpand_less\nopen_in_new\nFiles (0)\nupload\nUpload\nexpand_less\nNo files yet. Drop files here or use Upload.",
+      "links": [
+        {
+          "label": "Spring launch evening",
+          "path": "/qapps/Marketing/Campaigns/CampaignDetail"
+        },
+        {
+          "label": "list\nAll its sends",
+          "path": "/qapps/Marketing/Sends/Sends"
+        },
+        {
+          "label": "Walk: garden news 655653",
+          "path": "/qapps/Marketing/Sends/SendDetail"
+        },
+        {
+          "label": "Spring sale subject test",
+          "path": "/qapps/Marketing/Sends/SendDetail"
+        },
+        {
+          "label": "Spring preview invitation",
+          "path": "/qapps/Marketing/Sends/SendDetail"
+        },
+        {
+          "label": "Garden newsletter, December",
+          "path": "/qapps/Marketing/Sends/SendDetail"
+        },
+        {
+          "label": "Invitation: visit survey",
+          "path": "/qapps/Marketing/Sends/SendDetail"
+        },
+        {
+          "label": "Garden newsletter, November",
+          "path": "/qapps/Marketing/Sends/SendDetail"
+        },
+        {
+          "label": "Garden newsletter welcome",
+          "path": "/qapps/Marketing/Automations/AutomationDetail"
+        },
+        {
+          "label": "Lead rules",
+          "path": "/qapps/Marketing/Leads/LeadRules"
+        },
+        {
+          "label": "Pruning roses in early spring",
+          "path": "/qapps/Marketing/Content/ContentDetail"
+        },
+        {
+          "label": "Spring in the garden",
+          "path": "/qapps/Marketing/Content/ContentDetail"
+        },
+        {
+          "label": "Garden newsletter: the spring page",
+          "path": "/qapps/Marketing/Content/TrackingLinkDetail"
+        },
+        {
+          "label": "Spring garden poster (QR code)",
+          "path": "/qapps/Marketing/Content/TrackingLinkDetail"
+        },
+        {
+          "label": "Spring planting webinar",
+          "path": "/qapps/Marketing/Events/EventDetail"
+        },
+        {
+          "label": "Rose pruning workshop",
+          "path": "/qapps/Marketing/Events/EventDetail"
+        }
+      ]
+    },
+    {
+      "label": "Files",
+      "path": "/qapps/Marketing/Campaigns/CampaignDetail",
+      "text": "Campaign\nCampaigns\nBOSS_MKT_CMP_SPRING\nSpring garden launch\nZiziwork Retail & Wholesale · 2026-11-20 06:00 to 2027-02-19 06:00 · revision 1\nbudget $12,000.00 · actual $0.00 · managed by Marketing Author\nIn progress\nflag\nComplete\nmore_horiz\nMore\narrow_drop_down\nSummary\nedit\nEdit\nexpand_less\n\nThe spring garden range: newsletter, store promotion and a launch event\n\nStarted 2026-11-21 15:00\n\nRelated campaigns\nCampaign\n\t\nStatus\n\t\nDates\n\n\nSpring launch evening\n\t\nPlanned\n\t\n2027-01-29 06:00 to 2027-01-31 06:00\nPeople\nperson_add\nAdd\nexpand_less\nWho\n\t\nRole\n\t\nSince\n\t\n\n\nZiziwork Retail & Wholesale\n\t\nOrganization\n\t\n2026-10-15 14:00\n\t\n\n\nMarketing Author\n\t\nManager\n\t\n2026-10-15 14:00\n\t\nperson_remove\nEnd\nBudget and costs\nreceipt_long\nRecord a cost\nexpand_less\n\nBudget $12,000.00 · actual $0.00 · left $12,000.00\n\nExpected spend $10,000.00\n\nNo costs recorded yet.\n\nLinks\nlink\nLink a list or segment\nexpand_less\nKind\n\t\nName\n\t\nPurpose\n\t\nSince\n\t\n\n\nForm\n\t\nBOSS_MKT_PUB_VISIT\n\t\nSurvey\n\t\n2026-10-10 13:30\n\t\nlink_off\nEnd\n\n\nForm\n\t\nBOSS_MKT_PUB_VISIT_INVITED\n\t\nSurvey\n\t\n2026-11-05 14:30\n\t\nlink_off\nEnd\n\n\nForm\n\t\nBOSS_MKT_PUB_QUOTE\n\t\nSurvey\n\t\n2026-11-01 16:00\n\t\nlink_off\nEnd\n\n\nEvent\n\t\nSpring planting webinar\n\t\nEvent\n\t\n2026-11-01 16:00\n\t\nlink_off\nEnd\n\n\nEvent\n\t\nRose pruning workshop\n\t\nEvent\n\t\n2026-11-01 16:00\n\t\nlink_off\nEnd\nSends\nadd\nNew send\nlist\nAll its sends\nexpand_less\nSend\n\t\nState\n\t\nSubject\n\t\nSchedule\n\t\nEligible\n\n\nWalk: garden news 655653\n\t\nCompleted\n\t\nGarden news for ${firstName}\n\t\nAt release\n\t\n1\n\n\nSpring sale subject test\n\t\nDraft\n\t\nThe spring sale is on, ${firstName}\n\t\nAt release\n\t\nNot prepared\n\n\nSpring preview invitation\n\t\nDraft\n\t\nYou are invited, ${firstName}\n\t\nAt release\n\t\nNot prepared\n\n\nGarden newsletter, December\n\t\nApproved\n\t\nGarden news for ${firstName}\n\t\n2026-12-20 14:00\n\t\n1\n\n\nInvitation: visit survey\n\t\nCompleted\n\t\nHow was your visit, ${firstName}?\n\t\nAt release\n\t\nNot prepared\n\n\nGarden newsletter, November\n\t\nApproved\n\t\nGarden news for ${firstName}\n\t\nAt release\n\t\n1\nAutomations\nadd\nNew automation\nexpand_less\nAutomation\n\t\nState\n\t\nTrigger\n\t\nActive\n\t\nCompleted\n\n\nGarden newsletter welcome\n\t\nActive\n\t\nConfirmed subscription\n\t\n1\n\t\n0\nResults\nexpand_less\n\nLeads from its forms: 0 new leads · 1 failed\n\n1 answers captured · 0 handed to Sales\n\nLead rules\nContent\nadd_link\nLink content\nexpand_less\nContent\n\t\nKind\n\t\nUse\n\t\nIntended\n\t\nPublication\n\n\nPruning roses in early spring\n\t\nBlog post\n\t\nNewsletter article\n\t\n2026-12-11 15:36\n\t\nPublished\n\n\nSpring in the garden\n\t\nLanding page\n\t\nLanding page\n\t\n2026-11-29 15:36\n\t\nPublished\nTracking links\nadd_link\nNew link\nexpand_less\nLink\n\t\nDestination\n\t\nSource / medium\n\t\nClicks\n\t\nState\n\n\nGarden newsletter: the spring page\n\t\nhttps://shop.zizi.localhost/marketing/pages/spring-garden\n\t\nnewsletter / email\n\t\n0\n\t\nActive\n\n\nSpring garden poster (QR code)\n\t\nLanding page: pages/spring-garden\n\t\nposter / qr / spring-garden\n\t\n0\n\t\nActive\nEvents\nlink\nLink an event\nexpand_less\nEvent\n\t\nWhen\n\t\nPlaces\n\t\nRegistration\n\n\nSpring planting webinar\n\t\n2027-02-18 18:00\n\t\n0 / 100\n\t\nPublished\n\n\nRose pruning workshop\n\t\n2027-04-03 09:00\n\t\n0 / 12\n\t\nPublished\nDecisions\nexpand_less\nWhen\n\t\nDecision\n\t\nRevision\n\t\nBy\n\t\nReason\n\t\nState\n\n\n2026-10-21 20:00\n\t\nApproved\n\t\n1\n\t\nMarketing Approver\n\t\nWithin the season's budget\n\t\nCurrent\n\n\n2026-10-20 15:00\n\t\nApproval requested\n\t\n1\n\t\nMarketing Author\n\t\n\t\nCurrent\nActivity\nexpand_less\nopen_in_new\nChatter\nCampaign BOSS_MKT_CMP_SPRING\nforum\nDiscuss\nexpand_less\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nedit_note\nLog\nOnly people who can see this record\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\nNothing of this kind yet\nFiles\nexpand_less\nopen_in_new\nFiles (0)\nupload\nUpload\nexpand_less\nNo files yet. Drop files here or use Upload.",
+      "links": [
+        {
+          "label": "Spring launch evening",
+          "path": "/qapps/Marketing/Campaigns/CampaignDetail"
+        },
+        {
+          "label": "list\nAll its sends",
+          "path": "/qapps/Marketing/Sends/Sends"
+        },
+        {
+          "label": "Walk: garden news 655653",
+          "path": "/qapps/Marketing/Sends/SendDetail"
+        },
+        {
+          "label": "Spring sale subject test",
+          "path": "/qapps/Marketing/Sends/SendDetail"
+        },
+        {
+          "label": "Spring preview invitation",
+          "path": "/qapps/Marketing/Sends/SendDetail"
+        },
+        {
+          "label": "Garden newsletter, December",
+          "path": "/qapps/Marketing/Sends/SendDetail"
+        },
+        {
+          "label": "Invitation: visit survey",
+          "path": "/qapps/Marketing/Sends/SendDetail"
+        },
+        {
+          "label": "Garden newsletter, November",
+          "path": "/qapps/Marketing/Sends/SendDetail"
+        },
+        {
+          "label": "Garden newsletter welcome",
+          "path": "/qapps/Marketing/Automations/AutomationDetail"
+        },
+        {
+          "label": "Lead rules",
+          "path": "/qapps/Marketing/Leads/LeadRules"
+        },
+        {
+          "label": "Pruning roses in early spring",
+          "path": "/qapps/Marketing/Content/ContentDetail"
+        },
+        {
+          "label": "Spring in the garden",
+          "path": "/qapps/Marketing/Content/ContentDetail"
+        },
+        {
+          "label": "Garden newsletter: the spring page",
+          "path": "/qapps/Marketing/Content/TrackingLinkDetail"
+        },
+        {
+          "label": "Spring garden poster (QR code)",
+          "path": "/qapps/Marketing/Content/TrackingLinkDetail"
+        },
+        {
+          "label": "Spring planting webinar",
+          "path": "/qapps/Marketing/Events/EventDetail"
+        },
+        {
+          "label": "Rose pruning workshop",
+          "path": "/qapps/Marketing/Events/EventDetail"
+        }
+      ]
+    },
+    {
+      "label": "Back",
+      "path": "/qapps/Marketing/Campaigns/Campaigns",
+      "text": "Campaigns\nadd\nNew campaign\nperson\nMine\nview_list\nEvery status\nexpand_less\nview_list\nview_kanban\ncalendar_month\nsearch\nFind Options\nview_column\nColumns\ndownload\nExport\narrow_drop_down\n1-3 / 3\nCampaign\nPart of\n\t\nStatus\n\t\nDates\n\t\nBudget\nActual\n\t\nManager\n\t\nOrganization\n\n\nSpring launch evening\nSpring garden launch\n\t\nPlanned\n\t\n2027-01-29 06:00 to 2027-01-31 06:00\n\t\n$2,000.00\n\t\nMarketing Author\n\t\nZiziwork Retail & Wholesale\n\n\nHoliday gift guide\n\t\nPlanned\n\t\n2026-12-20 06:00 to 2027-01-19 06:00\n\t\n$8,000.00\n\t\nMarketing Author\n\t\nZiziwork Retail & Wholesale\n\n\nSpring garden launch\n\t\nIn progress\n\t\n2026-11-20 06:00 to 2027-02-19 06:00\n\t\n$12,000.00\n$0.00\n\t\nMarketing Author\n\t\nZiziwork Retail & Wholesale\n1-3 / 3",
+      "links": [
+        {
+          "label": "person\nMine",
+          "path": "/qapps/Marketing/Campaigns/Campaigns"
+        },
+        {
+          "label": "view_list\nEvery status",
+          "path": "/qapps/Marketing/Campaigns/Campaigns"
+        },
+        {
+          "label": "Spring launch evening",
+          "path": "/qapps/Marketing/Campaigns/CampaignDetail"
+        },
+        {
+          "label": "Holiday gift guide",
+          "path": "/qapps/Marketing/Campaigns/CampaignDetail"
+        },
+        {
+          "label": "Spring garden launch",
+          "path": "/qapps/Marketing/Campaigns/CampaignDetail"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "renderedTheme": "dev qapps desktop no-touch body--light",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "requestedColorScheme": "light"
+}

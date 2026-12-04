@@ -1,0 +1,24 @@
+{
+  "id": "MKT-01-delivery",
+  "user": "marketing.dispatch",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "name": "Completed campaign send and delivery basis",
+      "path": "/qapps/Marketing/Sends/SendDetail",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Send\nSends\n100000\nWalk: garden news 655653\nSpring garden launch · topic Garden newsletter · Ziziwork Retail & Wholesale · revision 1\nsubject Garden news for ${firstName} · from Retail news · schedule: At release\nPrepared 2026-12-04 15:37 by Marketing Author: 1 eligible, 1 untracked\nCompleted\nmore_horiz\nMore\narrow_drop_down\nDelivery\noutgoing_mail\nDelivery and recipients\nexpand_less\n\nReleased 2026-12-04 15:37 by Marketing Dispatcher to 1 recipients.\n\n1 handed off: 1 sent, 0 in flight, 0 failed, 0 uncertain, 0 suppressed · 0 waiting · 0 skipped at dispatch\n\nCompleted 2026-12-04 15:37\n\nSummary\nexpand_less\n\nCampaign: Spring garden launch · topic: Garden newsletter (Marketing Email) · channel: Email\n\nFrom Retail news, ready\n\nContent from Garden newsletter, copied when the send was started: a later change of the template does not reach it.\n\nContent time 2026-12-04 15:37; policy in effect since 2026-01-01 06:00.\n\nPrepared content\nedit_note\nOpen Compose\nexpand_less\n\nSubject: Garden news for Alex\n\nAutumn planting days\n\nSample values: a recipient's own first and last name take their place\n\nHello Alex,\n\nThe autumn planting days are here: bulbs, mulch and the last of the perennials are on the shelves this week.\n\nSee you in the garden centre,\nZiziwork Retail\n\nAudience\ngroups\nPreview the audience\nexpand_less\n\nFinds: All the topic members · leaves out: None\n\nBucket\n\t\nPeople\n\n\nNot available\n\t\n0\n\n\nNo valid address\n\t\n0\n\n\nSuppressed\n\t\n1\n\n\nWithdrawn or not subscribed\n\t\n1\n\n\nNeeds evidence\n\t\n1\n\n\nDuplicate address\n\t\n0\n\n\nEligible\n\t\n1\nSchedule\nexpand_less\n\nAt release\n\nDecisions\nexpand_less\nWhen\n\t\nDecision\n\t\nRevision\n\t\nBy\n\t\nReason\n\t\nState\n\n\n2026-12-04 15:37\n\t\nApproved\n\t\n1\n\t\nMarketing Approver\n\t\n\t\nCurrent\n\n\n2026-12-04 15:37\n\t\nApproval requested\n\t\n1\n\t\nMarketing Author\n\t\n\t\nCurrent\nActivity\nexpand_less\nopen_in_new\nChatter\nCampaign Send 100000\nforum\nDiscuss\nexpand_less\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nedit_note\nLog\nOnly people who can see this record\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\n21 MIN AGO\nhistory\nMD\nMarketing Dispatcher · Change\nStatus\nSending → Completed\nEvery recipient handed off and settled\n21 MIN AGO\nhistory\nMD\nMarketing Dispatcher · Change\nStatus\nApproved → Sending\nReleased by marketing.dispatch\n22 MIN AGO\nhistory\nMA\nMarketing Approver · Change\nStatus\nAwaiting approval → Approved\nApproved by marketing.approver\n22 MIN AGO\nhistory\nMA\nMarketing Author · Change\nStatus\nDraft → Awaiting approval\nApproval asked by marketing.author\n22 MIN AGO\nhistory\nMA\nMarketing Author · Change\nStatus\nSet to Draft\nFiles\nexpand_less\nopen_in_new\nFiles (0)\nexpand_less\nNo fi"
+    },
+    {
+      "name": "Recipient delivery drill",
+      "path": "/qapps/Marketing/Sends/CampaignDelivery",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Delivery\nSends\nDelivery of Walk: garden news 655653\nCompleted · 1 handed off: 1 sent, 0 in flight, 0 failed, 0 uncertain, 0 suppressed · 0 waiting · 0 skipped at dispatch\nforward_to_inbox\nOpen the send\n\nAddresses are masked: whole addresses and names are for Marketing's audience readers.\n\nexpand_less\nsearch\nFind Options\nview_column\nColumns\ndownload\nExport\narrow_drop_down\nRecipient\nAddress\n\t\nName\n\t\nRecipient\nDelivery\n\t\nAttempts\nLatest report\n\t\nReason\nVariant\n\t\nHanded off\nSent\n\n\n100000\nm***@zizi-customers.example\n\t\n\t\nHanded off\nSent\n\t\n1\n\t\n\t\n2026-12-04 15:37\n2026-12-04 15:37"
+    }
+  ]
+}

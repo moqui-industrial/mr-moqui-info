@@ -1,0 +1,35 @@
+{
+  "id": "MKT-02-create",
+  "user": "marketing.author",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "name": "New campaign fields",
+      "path": "/qapps/Marketing/Campaigns/Campaigns",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "New campaign\nclose\nName\nOrganization\narrow_drop_down\nManager\narrow_drop_down\nPart of\narrow_drop_down\nevent\nFrom\nevent\nThrough\nCurrency\narrow_drop_down\nBudget\nSummary\nCreate campaign"
+    },
+    {
+      "name": "New campaign detail",
+      "path": "/qapps/Marketing/Campaigns/CampaignDetail",
+      "fixtureId": {
+        "marketingCampaignId": "100000"
+      },
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Campaign\nCampaigns\n100000\nReview December 4 302092 campaign\nZiziwork Retail & Wholesale · no dates yet · revision 1\nno budget · actual $0.00 · managed by Marketing Author\nBefore approval: it needs its dates\nPlanned\nmore_horiz\nMore\narrow_drop_down\nSummary\nedit\nEdit\nexpand_less\n\nNo summary yet.\n\nPeople\nperson_add\nAdd\ncorporate_fare\nChange organization\nexpand_less\nWho\n\t\nRole\n\t\nSince\n\t\n\n\nZiziwork Retail & Wholesale\n\t\nOrganization\n\t\n2026-12-04 15:48\n\t\n\n\nMarketing Author\n\t\nManager\n\t\n2026-12-04 15:48\n\t\nperson_remove\nEnd\nBudget and costs\naccount_balance_wallet\nEdit budget\nreceipt_long\nRecord a cost\nexpand_less\n\nBudget not set · actual $0.00\n\nNo costs recorded yet.\n\nLinks\nlink\nLink a list or segment\nexpand_less\n\nNo lists or segments linked yet.\n\nSends\nadd\nNew send\nexpand_less\n\nNo sends yet.\n\nAutomations\nadd\nNew automation\nexpand_less\n\nNo automations yet.\n\nResults\nexpand_less\n\nLeads from its forms: No answers handed off yet\n\nLead rules\nContent\nadd_link\nLink content\nexpand_less\n\nNo content planned yet.\n\nTracking links\nadd_link\nNew link\nexpand_less\n\nNo tracking link yet.\n\nEvents\nlink\nLink an event\nexpand_less\n\nNo event yet.\n\nDecisions\nexpand_less\n\nNo approval asked yet.\n\nActivity\nexpand_less\nopen_in_new\nChatter\nCampaign 100000\nforum\nDiscuss\nexpand_less\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nedit_note\nLog\nOnly people who can see this record\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\nJUST NOW\nhistory\nMA\nMarketing Author · Change\nStatus\nSet to Planned\nFiles\nexpand_less\nopen_in_new\nFiles (0)\nupload\nUpload\nexpand_less\nNo files yet. Drop files here or use Upload."
+    },
+    {
+      "name": "Draft persisted",
+      "path": "/qapps/Marketing/Campaigns/CampaignDetail",
+      "fixtureId": {
+        "marketingCampaignId": "100000"
+      },
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Campaign\nCampaigns\n100000\nReview December 4 302092 campaign\nZiziwork Retail & Wholesale · no dates yet · revision 1\nno budget · actual $0.00 · managed by Marketing Author\nBefore approval: it needs its dates\nPlanned\nmore_horiz\nMore\narrow_drop_down\nSummary\nedit\nEdit\nexpand_less\n\nNo summary yet.\n\nPeople\nperson_add\nAdd\ncorporate_fare\nChange organization\nexpand_less\nWho\n\t\nRole\n\t\nSince\n\t\n\n\nZiziwork Retail & Wholesale\n\t\nOrganization\n\t\n2026-12-04 15:48\n\t\n\n\nMarketing Author\n\t\nManager\n\t\n2026-12-04 15:48\n\t\nperson_remove\nEnd\nBudget and costs\naccount_balance_wallet\nEdit budget\nreceipt_long\nRecord a cost\nexpand_less\n\nBudget not set · actual $0.00\n\nNo costs recorded yet.\n\nLinks\nlink\nLink a list or segment\nexpand_less\n\nNo lists or segments linked yet.\n\nSends\nadd\nNew send\nexpand_less\n\nNo sends yet.\n\nAutomations\nadd\nNew automation\nexpand_less\n\nNo automations yet.\n\nResults\nexpand_less\n\nLeads from its forms: No answers handed off yet\n\nLead rules\nContent\nadd_link\nLink content\nexpand_less\n\nNo content planned yet.\n\nTracking links\nadd_link\nNew link\nexpand_less\n\nNo tracking link yet.\n\nEvents\nlink\nLink an event\nexpand_less\n\nNo event yet.\n\nDecisions\nexpand_less\n\nNo approval asked yet.\n\nActivity\nexpand_less\nopen_in_new\nChatter\nCampaign 100000\nforum\nDiscuss\nexpand_less\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nedit_note\nLog\nOnly people who can see this record\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\nJUST NOW\nhistory\nMA\nMarketing Author · Change\nStatus\nSet to Planned\nFiles\nexpand_less\nopen_in_new\nFiles (0)\nupload\nUpload\nexpand_less\nNo files yet. Drop files here or use Upload."
+    }
+  ]
+}

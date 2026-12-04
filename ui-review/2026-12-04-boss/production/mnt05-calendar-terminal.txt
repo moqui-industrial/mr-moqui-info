@@ -1,0 +1,60 @@
+path /apps/Maintenance/Scheduling/ResourceCalendarTui
+title Maintenance ▸ Scheduling ▸ Resource calendar
+focus list ResourceCalendarTuiResources "ResourceCalendarTuiResources"
+overlay none
+ ≡ Maintenance ▸ Scheduling ▸ Resource calendar                                                maint.booking  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Resources  2:Booking requests  3:Blackouts  4:Resource calendar
+ ┌─ Rooms and equipment ──────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Name            Type Where                  Booking rule                                                         │
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────│
+ │ ▌ Room 101 Huddle Room Service Center floor 1 Managed: approved by Maintenance Resource approver, at most 2 hours… │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ On Friday, Dec 4, 2026
+ Day before  Today  Day after
+   When Resource State What
+ ───────────────────────────
+   No rows match
+   Rows 0 of 0
+ Nothing booked or blocked on this day.
+ Booking a room or equipment is in the browser and in Commons.
+  (20 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+path /apps/Maintenance/Scheduling/ResourceCalendarTui
+title Maintenance ▸ Scheduling ▸ Resource calendar
+focus list ResourceCalendarTuiResources "ResourceCalendarTuiResources"
+overlay none
+ ≡ Maintenance ▸ Scheduling ▸ Resource calendar                                                maint.booking  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Resources  2:Booking requests  3:Blackouts  4:Resource calendar
+ ┌─ Rooms and equipment ──────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Name            Type Where                  Booking rule                                                         │
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────│
+ │ ▌ Room 101 Huddle Room Service Center floor 1 Managed: approved by Maintenance Resource approver, at most 2 hours… │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ On Friday, Dec 4, 2026
+ Day before  Today  Day after
+   When Resource State What
+ ───────────────────────────
+   No rows match
+   Rows 0 of 0
+ Nothing booked or blocked on this day.
+ Booking a room or equipment is in the browser and in Commons.
+  (20 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+>#1 list      ResourceCalendarTuiResources ResourceCalendarTuiResources (1 rows)
+ #2 link      widgets/container/link[0]    Day before
+ #3 link      widgets/container/link[1]    Today
+ #4 link      widgets/container/link[2]    Day after
+ #5 list      ResourceCalendarTuiIntervals ResourceCalendarTuiIntervals (0 rows)
+--- ok
+closed
+--- ok

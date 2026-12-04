@@ -1,0 +1,35 @@
+{
+  "path": "/qapps/Manufacturing/WorkCenters/Equipment",
+  "body": "Centers\nEquipment\nCalendar\nDowntime\nEquipment\nsearch\nFind Options\nview_column\nColumns\n1-3 / 3\nEquipment\n\t\nSerial\n\t\nType\n\t\nAt\n\t\nAssigned operation\n\t\nAvailability\n\t\nNext service\n\n\nAssembly Bot 4 1234\n\t\n1234\n\t\nEquipment\n\t\nZiziwork Retail Warehouse\n\t\n\t\nAvailable\n\t\n\n\nAssembly Bot 4 2345\n\t\n2345\n\t\nEquipment\n\t\nZiziwork Retail Warehouse\n\t\n\t\nAvailable\n\t\n\n\nForklift 2\n\t\nFL-2026-002\n\t\nEquipment\n\t\nZiziwork Retail Warehouse\n\t\n\t\nIn Use\n\t\n1-3 / 3",
+  "links": [
+    [
+      "Assembly Bot 4 1234",
+      "/qapps/Manufacturing/WorkCenters/EquipmentDetail/Identity?assetId=EQUIP_AB4_1"
+    ],
+    [
+      "Ziziwork Retail Warehouse",
+      "/qapps/Manufacturing/WorkCenters/FacilityDetail/Overview?facilityId=ZIRET_WH"
+    ],
+    [
+      "Assembly Bot 4 2345",
+      "/qapps/Manufacturing/WorkCenters/EquipmentDetail/Identity?assetId=EQUIP_AB4_2"
+    ],
+    [
+      "Ziziwork Retail Warehouse",
+      "/qapps/Manufacturing/WorkCenters/FacilityDetail/Overview?facilityId=ZIRET_WH"
+    ],
+    [
+      "Forklift 2",
+      "/qapps/Manufacturing/WorkCenters/EquipmentDetail/Identity?assetId=BOSS_WH_FORKLIFT"
+    ],
+    [
+      "Ziziwork Retail Warehouse",
+      "/qapps/Manufacturing/WorkCenters/FacilityDetail/Overview?facilityId=ZIRET_WH"
+    ]
+  ],
+  "reviewer": "manufacturing.resource",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

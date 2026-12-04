@@ -1,0 +1,55 @@
+{
+  "path": "/qapps/Projects/Resources/Allocations",
+  "body": "Allocations\ngroup_work\nTeam planner\nadd\nNew allocation\napproval\nRequested · 2\nperson_search\nUnstaffed · 1\nperson\nMine · 10\nevent_available\nAllocated · 8\nselect_all\nAll · 10\nRequested · 2\nexpand_less\nsearch\nFind Options\nview_column\nColumns\ndownload\nExport\narrow_drop_down\nmore_vert\n\t\nPerson\nProject\n\t\nFrom\nThru\n\t\nHours\nStatus\n\t\nRequested, decided\nNote\n\t\n\n\n\t\nperson_search\nUI Designer (UI design)\nTo staff\nAcme customer portal\n\t\nDec 14, 2026\nFeb 5, 2027\n\t\n20 h a week\nRequested\n\t\nJohn Doe\nA second designer for the portal's mobile pages\n\t\ntask_alt\nApprove\nperson_search\nStaff\nedit\ncancel\ngroup_work\n\n\n\t\nBD\nBob Developer\nQuality Analyst\nAcme customer portal\n\t\nDec 21, 2026\nJan 29, 2027\n\t\n8 h a week\nRequested\n\t\nJohn Doe\nTesting the portal before the launch\n\t\ntask_alt\nApprove\nedit\ncancel\ngroup_work",
+  "links": [
+    [
+      "group_work Team planner",
+      "/qapps/Projects/Resources/TeamPlanner"
+    ],
+    [
+      "approval Requested · 2",
+      "/qapps/Projects/Resources/Allocations?list=requested"
+    ],
+    [
+      "person_search Unstaffed · 1",
+      "/qapps/Projects/Resources/Allocations?list=unstaffed"
+    ],
+    [
+      "person Mine · 10",
+      "/qapps/Projects/Resources/Allocations?list=mine"
+    ],
+    [
+      "event_available Allocated · 8",
+      "/qapps/Projects/Resources/Allocations?list=allocated"
+    ],
+    [
+      "select_all All · 10",
+      "/qapps/Projects/Resources/Allocations?list=all"
+    ],
+    [
+      "Acme customer portal",
+      "/qapps/Projects/Projects/ProjectDetail?workEffortId=ACME"
+    ],
+    [
+      "group_work",
+      "/qapps/Projects/Resources/TeamPlanner?rootWorkEffortId=ACME&fromDate=2026-12-14"
+    ],
+    [
+      "Bob Developer",
+      "/qapps/Projects/Resources/PersonDetail?partyId=ORG_ZIZI_BD"
+    ],
+    [
+      "Acme customer portal",
+      "/qapps/Projects/Projects/ProjectDetail?workEffortId=ACME"
+    ],
+    [
+      "group_work",
+      "/qapps/Projects/Resources/TeamPlanner?rootWorkEffortId=ACME&fromDate=2026-12-21"
+    ]
+  ],
+  "reviewer": "john.doe",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

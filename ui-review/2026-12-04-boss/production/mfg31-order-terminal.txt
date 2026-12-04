@@ -1,0 +1,151 @@
+path /apps/Manufacturing/WorkOrders/WorkOrderDetail/Notes?workEffortId=100016
+title Manufacturing ▸ Work orders ▸ Work order ▸ Notes and files
+focus dialog LifecycleDialog "Lifecycle of work order 100016"
+overlay none
+ ≡ Manufacturing ▸ Work orders ▸ Work order ▸ Notes and files                             manufacturing.read  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 100016
+ Make 1 Demo Product One-One
+ Demo Product One-One · planned 1, good 0, remaining 1 · Assembly line A
+ Released 2026-12-04 15:39 · revision 3
+ In Progress
+ [[[ Lifecycle… ]]]  [ More ▾ ]
+ 1:Overview  2:Components  3:Materials  4:Operations  5:Quantities  6:Costs  7:By-products  8:Quality  9:Cost close
+ [[Notes and files]]  Changes
+ Conversation
+ Event: Make 1 Demo Product One-One
+ ┌─ Log note ─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Note  : │                                                                                                          │
+ │         │                                                                                                          │
+ │         │                                                                                                          │
+ │         │                                                                                                          │
+ │ < Log note >                                                                                                       │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+   When             Who                      What                        Text
+ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   2026-12-04 15:43 Manufacturing Supervisor Change: Production revision 2 → 3
+   2026-12-04 15:43 Manufacturing Supervisor Change: Status              Approved → In Progress
+   2026-12-04 15:42 Manufacturing Operator   Note                        December 4 production review of assembly and …
+   2026-12-04 15:39 Manufacturing Planner    Change: Production revision 1 → 2
+   2026-12-04 15:39 Manufacturing Planner    Change: Status              In Planning → Approved
+   2026-12-04 15:39 Manufacturing Planner    Change: Status              Set to In Planning
+   Rows 1–6 of 6 · Page 1/1
+ Files
+ Event: Make 1 Demo Product One-One
+   File Type Description Size Added
+ ───────────────────────────────────
+   No rows match
+   Rows 0 of 0
+ No files yet.
+ Adding, removing and the versions of files are in the browser.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Manufacturing/WorkOrders/WorkOrderDetail/Notes?workEffortId=100016
+title Manufacturing ▸ Work orders ▸ Work order ▸ Notes and files
+focus dialog LifecycleDialog "Lifecycle of work order 100016"
+overlay none
+ ≡ Manufacturing ▸ Work orders ▸ Work order ▸ Notes and files                             manufacturing.read  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 100016
+ Make 1 Demo Product One-One
+ Demo Product One-One · planned 1, good 0, remaining 1 · Assembly line A
+ Released 2026-12-04 15:39 · revision 3
+ In Progress
+ [[[ Lifecycle… ]]]  [ More ▾ ]
+ 1:Overview  2:Components  3:Materials  4:Operations  5:Quantities  6:Costs  7:By-products  8:Quality  9:Cost close
+ [[Notes and files]]  Changes
+ Conversation
+ Event: Make 1 Demo Product One-One
+ ┌─ Log note ─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Note  : │                                                                                                          │
+ │         │                                                                                                          │
+ │         │                                                                                                          │
+ │         │                                                                                                          │
+ │ < Log note >                                                                                                       │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+   When             Who                      What                        Text
+ ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   2026-12-04 15:43 Manufacturing Supervisor Change: Production revision 2 → 3
+   2026-12-04 15:43 Manufacturing Supervisor Change: Status              Approved → In Progress
+   2026-12-04 15:42 Manufacturing Operator   Note                        December 4 production review of assembly and …
+   2026-12-04 15:39 Manufacturing Planner    Change: Production revision 1 → 2
+   2026-12-04 15:39 Manufacturing Planner    Change: Status              In Planning → Approved
+   2026-12-04 15:39 Manufacturing Planner    Change: Status              Set to In Planning
+   Rows 1–6 of 6 · Page 1/1
+ Files
+ Event: Make 1 Demo Product One-One
+   File Type Description Size Added
+ ───────────────────────────────────
+   No rows match
+   Rows 0 of 0
+ No files yet.
+ Adding, removing and the versions of files are in the browser.
+
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+>#1 dialog    LifecycleDialog              Lifecycle of work order 100016
+ #2 menu      widgets/container/container[1]/container/button-menu More
+ #3 text      WorkOrderConversation/ChatterTui/ChatterTuiNote.body Note = ""
+ #4 button    WorkOrderConversation/ChatterTui/ChatterTuiNote.submitButton Log note
+ #5 list      WorkOrderConversation/ChatterTui/ChatterTuiTimeline ChatterTuiTimeline (6 rows)
+ #6 list      WorkOrderFiles/RecordFilesTui/RecordFilesTuiList RecordFilesTuiList (0 rows)
+--- ok
+path /apps/Manufacturing/WorkOrders/WorkOrderDetail/Operations?workEffortId=100016
+title Manufacturing ▸ Work orders ▸ Work order ▸ Operations
+focus dialog LifecycleDialog "Lifecycle of work order 100016"
+overlay none
+ ≡ Manufacturing ▸ Work orders ▸ Work order ▸ Operations                                  manufacturing.read  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 100016
+ Make 1 Demo Product One-One
+ Demo Product One-One · planned 1, good 0, remaining 1 · Assembly line A
+ Released 2026-12-04 15:39 · revision 3
+ In Progress
+ [[[ Lifecycle… ]]]  [ More ▾ ]
+ 1:Overview  2:Components  3:Materials  [[4:Operations]]  5:Quantities  6:Costs  7:By-products  8:Quality  9:Cost close
+ Notes and files  Changes
+    # Operation     Work center     After    Planned Actual Materials Status   Readiness
+ ────────────────────────────────────────────────────────────────────────────────────────────────────
+   10 Assemble      Assembly line A                                 2 Approved Ready
+   20 Test and pack Assembly line B Assemble                        1 Approved Waiting for Assemble
+   Rows 1–2 of 2 · Page 1/1
+  (22 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Manufacturing/WorkOrders/WorkOrderDetail/Operations?workEffortId=100016
+title Manufacturing ▸ Work orders ▸ Work order ▸ Operations
+focus dialog LifecycleDialog "Lifecycle of work order 100016"
+overlay none
+ ≡ Manufacturing ▸ Work orders ▸ Work order ▸ Operations                                  manufacturing.read  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 100016
+ Make 1 Demo Product One-One
+ Demo Product One-One · planned 1, good 0, remaining 1 · Assembly line A
+ Released 2026-12-04 15:39 · revision 3
+ In Progress
+ [[[ Lifecycle… ]]]  [ More ▾ ]
+ 1:Overview  2:Components  3:Materials  [[4:Operations]]  5:Quantities  6:Costs  7:By-products  8:Quality  9:Cost close
+ Notes and files  Changes
+    # Operation     Work center     After    Planned Actual Materials Status   Readiness
+ ────────────────────────────────────────────────────────────────────────────────────────────────────
+   10 Assemble      Assembly line A                                 2 Approved Ready
+   20 Test and pack Assembly line B Assemble                        1 Approved Waiting for Assemble
+   Rows 1–2 of 2 · Page 1/1
+  (22 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+>#1 dialog    LifecycleDialog              Lifecycle of work order 100016
+ #2 menu      widgets/container/container[1]/container/button-menu More
+ #3 list      RunOperations                RunOperations (2 rows)
+--- ok
+closed
+--- ok

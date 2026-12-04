@@ -1,0 +1,15 @@
+{
+  "path": "/qapps/Manufacturing/WorkOrders/NewWorkOrder",
+  "body": "New work order\ntask_alt\nWork orders\n1 Identity\n2 Method\n3 Review\nTo make\n1\nprecision_manufacturing\nProducible now\n75\ninventory_2\nShort components\n0\nwarning\nReview: 1 Demo Product One-One at Assembly line A\nexpand_less\n\nBOM BOSS_MFG_BOM_PILOT (PILOT), released 2026-11-01 04:00; routing BOSS_MFG_ROUTING_A\n\nComponent\n\t\nRequired\n\t\nUnit\n\t\nFree now\n\t\nShort\n\n\nDemo Sub Assembly One\n\t\n1\n\t\nEach/Piece\n\t\n100\n\t\n\n\nDemo Sub Assembly Two\n\t\n2\n\t\nEach/Piece\n\t\n150\n\t\n\n\nDemo Raw Material 1\n\t\n4.2\n\t\nEach/Piece\n\t\n500\n\t\nadd_task\nCreate draft\narrow_back\nBack",
+  "links": [
+    [
+      "task_alt Work orders",
+      "/qapps/Manufacturing/WorkOrders/Find?facilityId=BOSS_MFG_LINE_A&productId=DEMO_1_1"
+    ]
+  ],
+  "reviewer": "manufacturing.plan",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

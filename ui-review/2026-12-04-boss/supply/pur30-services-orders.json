@@ -1,0 +1,127 @@
+{
+  "url": "/qapps/Purchasing/Orders/PurchaseOrders",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Purchase orders\nAcknowledgements\nPurchase orders\n\nAll\n\ncheck\nAll\nDraft\nAwaiting approval\nApproved, not sent\nOpen\nLate\nOn hold\nReceived, not billed\nDrop-ship\nClosed\nexpand_less\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\n1-2 / 2\nOrder \narrow_drop_up\n \narrow_drop_down\n\t\nSupplier\n\t\nBuying organization\n\t\nStatus\n\t\nEntered\n\t\nDue\n\t\nOrdered\n\t\nReceived\n\t\nTotal\n\t\nBilled\n\t\nBalance\n\n\nBOSS_MNT_PO_REWIND\nCompressor motor rewind\n\t\nDelta Motor Rewinds\n\t\nZiziwork Services\n\t\nPlaced by Customer\n\t\n2026-11-11 16:00\n\t\n2026-11-20 06:00\n\t\n1\n\t\n0\n\t\nWithheld\n\t\nWithheld\n\t\nWithheld\n\n\nBOSS_PUR_PO_SVC\nServices office restock\n\t\nServices Office Supply\n\t\nZiziwork Services\n\t\nOpen (Tentative)\n\t\n2026-11-02 05:00\n\t\n\t\n4\n\t\n0\n\t\nWithheld\n\t\nWithheld\n\t\nWithheld\n1-2 / 2",
+  "links": [
+    [
+      "check\nAll",
+      "/qapps/Purchasing/Orders/PurchaseOrders"
+    ],
+    [
+      "Draft",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=draft"
+    ],
+    [
+      "Awaiting approval",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=approval"
+    ],
+    [
+      "Approved, not sent",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=unsent"
+    ],
+    [
+      "Open",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=open"
+    ],
+    [
+      "Late",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=late"
+    ],
+    [
+      "On hold",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=held"
+    ],
+    [
+      "Received, not billed",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=unbilled"
+    ],
+    [
+      "Drop-ship",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=dropship"
+    ],
+    [
+      "Closed",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=closed"
+    ],
+    [
+      "arrow_drop_up",
+      "/qapps/Purchasing/Orders/PurchaseOrders?orderByField=orderId"
+    ],
+    [
+      "arrow_drop_down",
+      "/qapps/Purchasing/Orders/PurchaseOrders?orderByField=-orderId"
+    ],
+    [
+      "BOSS_MNT_PO_REWIND",
+      "/qapps/Purchasing/Orders/OrderDetail?orderId=BOSS_MNT_PO_REWIND"
+    ],
+    [
+      "BOSS_PUR_PO_SVC",
+      "/qapps/Purchasing/Orders/OrderDetail?orderId=BOSS_PUR_PO_SVC"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "check\nAll"
+    ],
+    [
+      null,
+      "Draft"
+    ],
+    [
+      null,
+      "Awaiting approval"
+    ],
+    [
+      null,
+      "Approved, not sent"
+    ],
+    [
+      null,
+      "Open"
+    ],
+    [
+      null,
+      "Late"
+    ],
+    [
+      null,
+      "On hold"
+    ],
+    [
+      null,
+      "Received, not billed"
+    ],
+    [
+      null,
+      "Drop-ship"
+    ],
+    [
+      null,
+      "Closed"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "search\nFind Options"
+    ],
+    [
+      null,
+      "view_column\nColumns"
+    ],
+    [
+      null,
+      "find_in_page\nSaved Finds"
+    ]
+  ],
+  "user": "purchasing.services",
+  "errors": [],
+  "date": "2026-12-04T15:37:40.334Z"
+}

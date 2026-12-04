@@ -1,0 +1,15 @@
+{
+  "path": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/MaterialIssueReceipt",
+  "body": "100016\nMake 1 Demo Product One-One\nDemo Product One-One · planned 1, good 0, remaining 1 · Assembly line A\nReleased 2026-12-04 15:39 · revision 3\nIn Progress\nconversion_path\nLifecycle\nmore_horiz\nMore\narrow_drop_down\nOverview\nComponents\nMaterials\nOperations\nQuantities\nCosts\nBy-products\nQuality\nCost close\nNotes and files\nChanges\n\nManual issue · When the operation starts\n\nmove_down\nStage stock\nComponents · 3\nexpand_less\nComponent\n\t\nOperation\n\t\nNeeded\n\t\nIssued\n\t\nReturned\n\t\nLeft\n\t\nStock\n\t\n\n\nDemo Sub Assembly One\n\t\nAssemble\n\t\n1\n\t\n1\n\t\n0\n\t\n0\n\t\n\t\n\nDemo Sub Assembly Two\n\t\nAssemble\n\t\n2\n\t\n0\n\t\n0\n\t\n2\n\t\n\t\ninventory_2\nIssue\n\n\nDemo Raw Material 1\n\t\nTest and pack\n\t\n4.2\n\t\n0\n\t\n0\n\t\n4.2\n\t\n\t\ninventory_2\nIssue\nOutput · 1\nexpand_less\nProduct\n\t\nRole\n\t\nPlanned\n\t\nReceived\n\t\nLeft\n\t\n\n\nDemo Product One-One\n\t\nOutput\n\t\n1\n\t\n0\n\t\n1\n\t\nmove_to_inbox\nReceive\nTracking · 0\nexpand_less\n\nNo output is received yet.\n\nAsset\n\t\nSerial\n\t\nLot\n\t\nQuantity\n\t\nStatus\n\t\nCost\n\t\nInspection\nUnused returns · 1\nexpand_less\nComponent\n\t\nIssued from\n\t\nOperation\n\t\nReturnable\n\t\n\n\nDemo Sub Assembly One\n\t\nDEMO_SA_1A\n\t\nAssemble\n\t\n1\n\t\nundo\nReturn\nPosted issues and receipts · 1\nexpand_less\nMovement\n\t\nProduct\n\t\nAsset\n\t\nLot\n\t\nQuantity\n\t\nDate\n\n\nIssue\n\t\nDemo Sub Assembly One\n\t\nDEMO_SA_1A\n\t\n\t\n1\n\t\n2026-12-04\nFiles\nexpand_less\nopen_in_new\nFiles (0)\nupload\nUpload\nadd_link\nfolder_open\nexpand_less\nNo files yet. Drop files here or use Upload.",
+  "links": [
+    [
+      "move_down Stage stock",
+      "/qapps/Warehouse/Transfers/Move?workEffortId=100016&facilityId=BOSS_MFG_LINE_A"
+    ]
+  ],
+  "reviewer": "manufacturing.material",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

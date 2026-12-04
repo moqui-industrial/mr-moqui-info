@@ -1,0 +1,28 @@
+{
+  "id": "COM-03-bind",
+  "user": "commerce.manager",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "name": "Selected facility for the disposable store",
+      "path": "/qapps/Commerce/Stores/StoreDetail/Facilities",
+      "fixtureId": {
+        "productStoreId": "100000"
+      },
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Add a facility\nclose\nFacility\nZiziwork Retail East Warehouse\narrow_drop_down\nPriority\nevent\nFrom\naccess_time\nevent\nThrough\naccess_time\nAdd facility"
+    },
+    {
+      "name": "Facility association after reload",
+      "path": "/qapps/Commerce/Stores/StoreDetail/Facilities",
+      "fixtureId": {
+        "productStoreId": "100000"
+      },
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Store\nStores\nStore groups\n100000\nReview December 4 199554 store\n\nZiziwork Retail & Wholesale · Web · USD · en_US\n\nchecklist\n5 things to fix\nChanged 2026-12-04 15:46\nmore_horiz\nMore\narrow_drop_down\nGeneral\nSites\nFacilities\nStaff\nEmails\nOrder checks\nSearch and content\nSettings\nHistory\nFulfillment facilities\nadd\nAdd facility\nexpand_less\nFacility\n\t\nPriority\n\t\nFrom\n\t\nThrough\n\t\nState\n\t\n\n\nZiziwork Retail East Warehouse\n\t\n\t\n2026-12-04 15:48\n\t\n\t\nCurrent\n\t\nblock\nEnd"
+    }
+  ]
+}

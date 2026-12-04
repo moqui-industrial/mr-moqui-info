@@ -1,0 +1,23 @@
+{
+  "path": "/qapps/Maintenance/WorkOrders/WorkOrderDetail/Parts",
+  "body": "Work order\nWork orders\n100022\nReview: compressor intake filters\nCompressor C-1 · Ziziwork Services · Corrective, Corrective Maintenance · priority 5\nIn Progress\nplay_arrow\nComplete\nconversion_path\nLifecycle\nvideo_call\nAdd video call\nmore_horiz\nMore\narrow_drop_down\nOverview\nProcedure\nTime\nParts\nPurchasing\nDowntime\nFiles\nConversation\nHistory\nPlanned parts · 2\ninput\nIssue and return\nexpand_less\nPart\n\t\nFor\n\t\nPlanned\n\t\nNeeded by\n\t\nIssue from\n\t\nIssued\n\t\nUsed\n\t\nLeft\n\t\n\n\nAC-200 intake filter\n\t\nWork order\n\t\n1\n\t\n\t\n\t\n0\n\t\n0\n\t\n1\n\t\ninventory\n Stock\n\n\nAC-200 drive belt\n\t\nWork order\n\t\n2\n\t\n\t\n\t\n0\n\t\n0\n\t\n2\n\t\ninventory\n Stock\nParts used · 0\nexpand_less\n\nNothing is issued to this work order yet.\n\nPart\n\t\nUsed, net of returns\nMovement\n\t\nPart\n\t\nFor\n\t\nQuantity\n\t\nDate",
+  "links": [
+    [
+      "input Issue and return",
+      "/qapps/Maintenance/WorkOrders/MaterialIssueReceipt?workEffortId=100022"
+    ],
+    [
+      "inventory Stock",
+      "/qapps/Maintenance/WorkOrders/InventoryAvailability/Summary?appRoot=Maintenance&organizationPartyId=ORG_ZIZI_SERVICES&productId=BOSS_MNT_PART_FILTER"
+    ],
+    [
+      "inventory Stock",
+      "/qapps/Maintenance/WorkOrders/InventoryAvailability/Summary?appRoot=Maintenance&organizationPartyId=ORG_ZIZI_SERVICES&productId=BOSS_MNT_PART_BELT"
+    ]
+  ],
+  "reviewer": "maint.tech",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

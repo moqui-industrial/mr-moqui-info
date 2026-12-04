@@ -1,0 +1,60 @@
+title Products ▸ Pricing & costs ▸ Standard costs
+focus text StandardCostFind.productId "Product ID"
+overlay none
+ ≡ Products ▸ Pricing & costs ▸ Standard costs                                             catalog.cost.read  Fri 09:49
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Prices  2:Price lists  3:Explain price  4:Price history  [[5:Standard costs]]  6:Cost roll-up  7:Cost history
+ Standard costs
+
+ Product ID . . . . : [[[ _____________________________]]]
+ Facility . . . . . : [                         ▾]
+ State  . . . . . . : [           ▾]
+ As of date . . . . : [__________________]
+ Include all dates  : [Yes        ▾]
+ < Find estimates >
+ [ Cost history ]
+   Product      State Effective from Through Batch Unit Material Labor Machine Overhead Total Unit estimate Currency  ▸
+ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   BOSS_PRD_OWN draft Draft                  1     ea   6.25     0     0       0        $6.25         $6.25 USD
+   Rows 1–1 of 1 · Page 1/1
+  (21 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Product ID
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+path /apps/Products/Prices/StandardCosts/Index
+title Products ▸ Pricing & costs ▸ Standard costs
+focus text StandardCostFind.productId "Product ID"
+overlay none
+ ≡ Products ▸ Pricing & costs ▸ Standard costs                                             catalog.cost.read  Fri 09:49
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Prices  2:Price lists  3:Explain price  4:Price history  [[5:Standard costs]]  6:Cost roll-up  7:Cost history
+ Standard costs
+
+ Product ID . . . . : [[[ _____________________________]]]
+ Facility . . . . . : [                         ▾]
+ State  . . . . . . : [           ▾]
+ As of date . . . . : [__________________]
+ Include all dates  : [Yes        ▾]
+ < Find estimates >
+ [ Cost history ]
+   Product      State Effective from Through Batch Unit Material Labor Machine Overhead Total Unit estimate Currency  ▸
+ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   BOSS_PRD_OWN draft Draft                  1     ea   6.25     0     0       0        $6.25         $6.25 USD
+   Rows 1–1 of 1 · Page 1/1
+  (21 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Product ID
+ F1=Help  Alt+Enter=Save  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+>#1 text      StandardCostFind.productId   Product ID = ""
+ #2 drop-down StandardCostFind.facilityId  Facility = ""
+ #3 drop-down StandardCostFind.state       State = ""
+ #4 text      StandardCostFind.asOfDate    As of date = ""
+ #5 drop-down StandardCostFind.includeHistory Include all dates = "true"
+ #6 button    StandardCostFind.submitButton Find estimates
+ #7 link      widgets/link[1]              Cost history
+ #8 list      StandardCosts                StandardCosts (1 rows)
+--- ok
+closed
+--- ok

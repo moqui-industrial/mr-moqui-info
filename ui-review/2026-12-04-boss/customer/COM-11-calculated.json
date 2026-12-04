@@ -1,0 +1,17 @@
+{
+  "id": "COM-11-calculated",
+  "user": "commerce.merchandiser",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "name": "Retail price calculation for the selected product",
+      "path": "/qapps/Commerce/Merchandising/PriceExplain",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Assortment\nStore categories\nDocuments\nPrice lists\nExplain price\nReviews\nTransaction price context\nexpand_less\nProduct ID\nOrganization\nZiziwork Retail & Wholesale (ORG_ZIZI_RETAIL)\narrow_drop_down\nDirection\nSales\narrow_drop_down\nVendor ID\nCustomer ID\nCurrency\nUSD · United States Dollar\narrow_drop_down\nQuantity\nQuantity unit\narrow_drop_down\nevent\nEffective date\naccess_time\nExplicit price list\narrow_drop_down\nAgreement ID\nAgreement item\nStore ID\nTerm unit ID\nShip-to country ID\nBill-to country ID\nCalculate price\n\nProduct DEMO_1_1 · Organization ORG_ZIZI_RETAIL · Quantity 1 stock units · sales\n\nResolved price\nexpand_less\nAvailable\nUnit price\nCurrency\nList price\nSource\nBase price row\nPrice list\nDated rule\nTax included\n\nOrder promotions and final tax calculation are excluded.\n\nPrice explanation\nexpand_less\nStep\n\t\nAction\n\t\nSource\n\t\nEligible\n\t\nReason\n\t\nQuantity\n\t\nUnit\n\t\nCurrency\n\t\nBefore\n\t\nOperation\n\t\nOperand\n\t\nAfter\n\n\n1\n\t\nbase-candidate\n\t\nDEMO_1_1_CLT\n\t\nYes\n\t\nEligible\n\t\n1\n\t\n \n\t\nUSD\n\t\n\t\n\t\n\t\n18.99\n\n\n2\n\t\nbase-candidate\n\t\nDEMO_1_1_CTL\n\t\nNo\n\t\nDifferent productStoreId\n\t\n1\n\t\n \n\t\nUSD\n\t\n\t\n\t\n\t\n16.99\n\n\n3\n\t\nbase-candidate\n\t\nBOSS_SAL_PRICE_WINGTIP\n\t\nNo\n\t\nDifferent customerPartyId\n\t\n1\n\t\n \n\t\nUSD\n\t\n\t\n\t\n\t\n17.5\n\n\n4\n\t\nbase-candidate\n\t\nBOSS_SAL_AGR_CONTOSO_01\n\t\nNo\n\t\nDifferent customerPartyId\n\t\n1\n\t\n \n\t\nUSD\n\t\n\t\n\t\n\t\n17.5\n\n\n5\n\t\nbase-candidate\n\t\nDEMO_1_1_L\n\t\nYes\n\t\nEligible\n\t\n1\n\t\n \n\t\nUSD\n\t\n\t\n\t\n\t\n19.99\n\n\n6\n\t\nbase-selected\n\t\nDEMO_1_1_CLT\n\t\nYes\n\t\nSelected dated base price\n\t\n1\n\t\n \n\t\nUSD\n\t\n\t\n\t\n\t\n18.99"
+    }
+  ]
+}

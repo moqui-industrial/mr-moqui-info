@@ -1,0 +1,27 @@
+{
+  "path": "/qapps/Manufacturing/Planning/Capacity",
+  "body": "Supply planning\nProduction schedule\nCapacity\nCapacity\n\n2026-12-04 to 2026-12-18 · UTC\n\nview_timeline\nProduction schedule\nPlant\nZiziwork Retail Warehouse\ncancel\narrow_drop_down\nWork center\nevent\nFrom\nevent\nThrough\nBy\nThe whole range\narrow_drop_down\nShow load\n\nUtilization is booked hours over available hours (calendar-adjusted hours less downtime); it is not OEE. Calendar-adjusted hours are the slots over the work hours less holidays, at the center's efficiency; downtime is the work hours it is offline (stops and outages); booked hours prorate each released operation's standard hours over the work hours of its dates.\n\nprint\n Print\nview_column\nColumns\ndownload\nExport\narrow_drop_down\n1-2 / 2\nWork center\n\t\nPeriod\n\t\nSlots\n\t\nNominal\n\t\nCalendar-adjusted\n\t\nDowntime\n\t\nAvailable\n\t\nBooked\n\t\nOverload\n\t\nUtilization\n\t\nMissing data\n\n\nAssembly line A\n\t\n2026-12-04 00:00 to 2026-12-18 00:00\n\t\n2\n\t\n672\n\t\n160\n\t\n0\n\t\n160\n\t\n0.05\n\t\n0\n\t\n0.03%\n\t\n1 operations without dates, counted whole\n\n\nAssembly line B\n\t\n2026-12-04 00:00 to 2026-12-18 00:00\n\t\n1 (not set)\n\t\n302.4\n\t\n302.4\n\t\n0\n\t\n302.4\n\t\n0.15\n\t\n0\n\t\n0.05%\n\t\nNo work calendar: its hours count around the clock, less holidays; No parallel slots set: it counts as one; 1 operations without dates, counted whole\n1-2 / 2\nMissing data\nexpand_less\nWork center\n\t\nWhat is missing\n\n\nAssembly line A\n\t\n1 operations without dates, counted whole\n\n\nAssembly line B\n\t\nNo work calendar: its hours count around the clock, less holidays; No parallel slots set: it counts as one; 1 operations without dates, counted whole",
+  "links": [
+    [
+      "view_timeline Production schedule",
+      "/qapps/Manufacturing/Planning/ProductionSchedule?plantId=ZIRET_WH&fromDay=2026-12-04"
+    ],
+    [
+      "print Print",
+      "/qapps/Manufacturing/Planning/Capacity?renderMode=html-print&lastStandalone=true&pageNoLimit=true"
+    ],
+    [
+      "Assembly line A",
+      "/qapps/Manufacturing/WorkCenters/FacilityDetail/Overview?facilityId=BOSS_MFG_LINE_A"
+    ],
+    [
+      "Assembly line B",
+      "/qapps/Manufacturing/WorkCenters/FacilityDetail/Overview?facilityId=BOSS_MFG_LINE_B"
+    ]
+  ],
+  "reviewer": "manufacturing.schedule",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

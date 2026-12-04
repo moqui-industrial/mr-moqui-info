@@ -1,0 +1,95 @@
+{
+  "id": "CS-31",
+  "user": "customerservice.manager",
+  "route": "CustomerService/Customers/Customers",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/CustomerService/Customers/Customers",
+      "text": "Customers\nexpand_less\nCustomer\nFind\nCustomers · 0\nexpand_less\nCustomer\n\t\nEmail\n\t\nPhone\n\t\nOpen cases\n\t\nLatest order\n\t\nHold\n\nEnter a name, email, phone or id",
+      "links": []
+    },
+    {
+      "label": "Find Joe",
+      "path": "/qapps/CustomerService/Customers/Customers",
+      "text": "Customers\nexpand_less\nCustomer\nFind\nCustomers · 2\nexpand_less\nCustomer\n\t\nEmail\n\t\nPhone\n\t\nOpen cases\n\t\nLatest order\n\t\nHold\n\n\nJoe Public\n\t\njoe@public.com\n\t\n702 234-5678\n\t\n2\n\t\nBOSS_CS_SO_HELD · 4 Dec 2026\n\t\nManual: Waiting for the customer to confirm the delivery address\n\n\nJoe & Joe's Distributing\n\t\njoe@public.com\n\t\n702 234-5678\n\t\n2\n\t\nBOSS_CS_SO_PACKED · 4 Dec 2026\n\t",
+      "links": [
+        {
+          "label": "Joe Public",
+          "path": "/qapps/CustomerService/Customers/Customer360"
+        },
+        {
+          "label": "BOSS_CS_SO_HELD · 4 Dec 2026",
+          "path": "/qapps/CustomerService/Orders/OrderDetail"
+        },
+        {
+          "label": "Joe & Joe's Distributing",
+          "path": "/qapps/CustomerService/Customers/Customer360"
+        },
+        {
+          "label": "BOSS_CS_SO_PACKED · 4 Dec 2026",
+          "path": "/qapps/CustomerService/Orders/OrderDetail"
+        }
+      ]
+    },
+    {
+      "label": "Open company",
+      "path": "/qapps/CustomerService/Customers/Customer360",
+      "text": "Customer\nCustomers\nJoe & Joe's Distributing\n\nOrganization · JoeDist · Ziziwork Retail & Wholesale\n\nadd\nNew case\nmap\nView map\nmore_horiz\nMore\narrow_drop_down\nOpen cases\n2\nsupport_agent\nOpen orders\n1\nreceipt_long\nOpen invoices\n2\nrequest_quote\nHeld orders\n0\npause_circle\nOverview\nCases\nOrders and shipments\nBilling\nReturns\nActivities\nDelivered items\nService\nFiles\n\nContact is not offered here.",
+      "links": [
+        {
+          "label": "add\nNew case",
+          "path": "/qapps/CustomerService/Cases/NewCase"
+        },
+        {
+          "label": "Open cases\n2\nsupport_agent",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceCases"
+        },
+        {
+          "label": "Open orders\n1\nreceipt_long",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceOrders"
+        },
+        {
+          "label": "Open invoices\n2\nrequest_quote",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceBilling"
+        },
+        {
+          "label": "Held orders\n0\npause_circle",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceOrders"
+        }
+      ]
+    },
+    {
+      "label": "Back",
+      "path": "/qapps/CustomerService/Customers/Customers",
+      "text": "Customers\nexpand_less\nCustomer\nFind\nCustomers · 2\nexpand_less\nCustomer\n\t\nEmail\n\t\nPhone\n\t\nOpen cases\n\t\nLatest order\n\t\nHold\n\n\nJoe Public\n\t\njoe@public.com\n\t\n702 234-5678\n\t\n2\n\t\nBOSS_CS_SO_HELD · 4 Dec 2026\n\t\nManual: Waiting for the customer to confirm the delivery address\n\n\nJoe & Joe's Distributing\n\t\njoe@public.com\n\t\n702 234-5678\n\t\n2\n\t\nBOSS_CS_SO_PACKED · 4 Dec 2026\n\t",
+      "links": [
+        {
+          "label": "Joe Public",
+          "path": "/qapps/CustomerService/Customers/Customer360"
+        },
+        {
+          "label": "BOSS_CS_SO_HELD · 4 Dec 2026",
+          "path": "/qapps/CustomerService/Orders/OrderDetail"
+        },
+        {
+          "label": "Joe & Joe's Distributing",
+          "path": "/qapps/CustomerService/Customers/Customer360"
+        },
+        {
+          "label": "BOSS_CS_SO_PACKED · 4 Dec 2026",
+          "path": "/qapps/CustomerService/Orders/OrderDetail"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "renderedTheme": "dev qapps desktop no-touch body--light",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "requestedColorScheme": "light"
+}

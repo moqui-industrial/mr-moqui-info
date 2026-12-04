@@ -1,0 +1,19 @@
+{
+  "path": "/qapps/Manufacturing/WorkCenters/Downtime",
+  "body": "Centers\nEquipment\nCalendar\nDowntime\nDowntime\n\nStops of your work centers: no material, no operator, waiting for quality, changeovers and equipment faults.\n\nreport\nReport stop\nCompressor C-1 stopped with Review compressor fault\nbuild\nRequest maintenance\nexpand_less\n\nAn equipment fault: request maintenance if the equipment needs repair. Ending the stop does not restore it.\n\nsearch\nFind Options\nview_column\nColumns\nWork center\n\t\nEquipment\n\t\nWork\n\t\nReason\n\t\nStopped\n\t\nRestarted\n\t\nDuration\n\t\nState\n\t\nMaintenance\n\t\n\n\nServices kit line\n\t\nCompressor C-1\n\t\n\t\nReview compressor fault\n\t\n2026-12-04 10:05\n\t\n\t\nOpen 0 min\n\t\nOpen\n\t\n \nOut of service\n\t\nplay_circle\nEnd stop\nbuild\nRequest maintenance\nedit_note\nCorrect",
+  "links": [
+    [
+      "Services kit line",
+      "/qapps/Manufacturing/WorkCenters/Downtime?assetId=BOSS_MNT_COMPRESSOR&facilityId=BOSS_MFG_SVC_LINE&open=true&productionDowntimeId=100000&reasonCode=REVIEW_EQUIP_FAULT"
+    ],
+    [
+      "Compressor C-1",
+      "/qapps/Manufacturing/WorkCenters/EquipmentDetail/Identity?assetId=BOSS_MNT_COMPRESSOR&organizationPartyId=ORG_ZIZI_SERVICES"
+    ]
+  ],
+  "reviewer": "john.doe",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "url": "/qapps/Purchasing/Suppliers",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Suppliers\nSupplier prices\nExplain price\nSuppliers\n\nBuying profiles of Ziziwork Retail & Wholesale\n\nadd\nNew supplier\nperson_add\nNew individual supplier\npending\nPending approval\nblock\nBlocked\nexpand_less\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\n1-10 / 10\nmore_vert\n\t\nSupplier \narrow_drop_up\n \narrow_drop_down\nID\n\t\nContact\n\t\nBuyer\n\t\nCategory\n\t\nApproval\nPurchase block\n\t\nCurrency\n\t\nOwner\n\n\n\t\nDemo Consultant\nBOSS_ACCT_1099_NOTIN\n\t\n\t\n\t\n\t\nNot set\n\t\n\t\nShared\n\n\n\t\nDemo Contractor\nBOSS_ACCT_1099_VENDOR\n\t\n\t\n\t\n\t\nNot set\n\t\n\t\nShared\n\n\n\t\nAccounting Demo Freight\nBOSS_ACCT_CARRIER\n\t\n\t\n\t\n\t\nNot set\n\t\n\t\nShared\n\n\n\t\nAccounting Demo Supplier\nBOSS_ACCT_SUPPLIER\n\t\n\t\n\t\n\t\nNot set\n\t\n\t\nShared\n\n\n\t\nBrightline Components\nBRIGHTLINE\n\t\norders@brightline.example.com\n\t\nPurchasing Buyer\n\t\nComponents\n\t\nApproved\n\t\nUSD\n\t\nZiziwork Retail & Wholesale\n\n\n\t\nHalvorsen Metals\nHALVORSEN\n\t\n\t\n\t\nRaw metals\n\t\nApproved\nBlocked: Quality hold: failed incoming inspection\n\t\nUSD\n\t\nZiziwork Retail & Wholesale\n\n\n\t\nCommon Fasteners Co\nCOMMONFAST\n\t\n\t\n\t\n\t\nNot set\n\t\n\t\nShared\n\n\n\t\nNorthwind Packaging\nNORTHWIND\n\t\n\t\n\t\nPackaging\n\t\nPending approval\n\t\nUSD\n\t\nZiziwork Retail & Wholesale\n\n\n\t\nPrecision Calibration Services\nPRECISECAL\n\t\n\t\n\t\nServices\n\t\nNot set\n\t\n\t\nZiziwork Retail & Wholesale\n\n\n\t\nZiddleman & Sons Suppliers Inc.\nZiddlemanInc\n\t\norders@ziddleman.example.com\n\t\nPurchasing Buyer\n\t\nComponents\n\t\nApproved\n\t\nUSD\n\t\nShared\n1-10 / 10",
+  "links": [
+    [
+      "pending\nPending approval",
+      "/qapps/Purchasing/Suppliers/SupplierList?approvalStatusId=SupaPending"
+    ],
+    [
+      "block\nBlocked",
+      "/qapps/Purchasing/Suppliers/SupplierList?blocked=Y"
+    ],
+    [
+      "arrow_drop_up",
+      "/qapps/Purchasing/Suppliers/SupplierList?orderByField=supplierName"
+    ],
+    [
+      "arrow_drop_down",
+      "/qapps/Purchasing/Suppliers/SupplierList?orderByField=-supplierName"
+    ],
+    [
+      "Demo Consultant",
+      "/qapps/Purchasing/Suppliers/Supplier360/Overview?appRoot=Purchasing&vendorPartyId=BOSS_ACCT_1099_NOTIN"
+    ],
+    [
+      "Demo Contractor",
+      "/qapps/Purchasing/Suppliers/Supplier360/Overview?appRoot=Purchasing&vendorPartyId=BOSS_ACCT_1099_VENDOR"
+    ],
+    [
+      "Accounting Demo Freight",
+      "/qapps/Purchasing/Suppliers/Supplier360/Overview?appRoot=Purchasing&vendorPartyId=BOSS_ACCT_CARRIER"
+    ],
+    [
+      "Accounting Demo Supplier",
+      "/qapps/Purchasing/Suppliers/Supplier360/Overview?appRoot=Purchasing&vendorPartyId=BOSS_ACCT_SUPPLIER"
+    ],
+    [
+      "Brightline Components",
+      "/qapps/Purchasing/Suppliers/Supplier360/Overview?appRoot=Purchasing&vendorPartyId=BOSS_PUR_SUP_B"
+    ],
+    [
+      "Halvorsen Metals",
+      "/qapps/Purchasing/Suppliers/Supplier360/Overview?appRoot=Purchasing&vendorPartyId=BOSS_PUR_SUP_BLOCKED"
+    ],
+    [
+      "Common Fasteners Co",
+      "/qapps/Purchasing/Suppliers/Supplier360/Overview?appRoot=Purchasing&vendorPartyId=BOSS_PUR_SUP_C"
+    ],
+    [
+      "Northwind Packaging",
+      "/qapps/Purchasing/Suppliers/Supplier360/Overview?appRoot=Purchasing&vendorPartyId=BOSS_PUR_SUP_PENDING"
+    ],
+    [
+      "Precision Calibration Services",
+      "/qapps/Purchasing/Suppliers/Supplier360/Overview?appRoot=Purchasing&vendorPartyId=BOSS_PUR_SUP_SERVICE"
+    ],
+    [
+      "Ziddleman & Sons Suppliers Inc.",
+      "/qapps/Purchasing/Suppliers/Supplier360/Overview?appRoot=Purchasing&vendorPartyId=ZiddlemanInc"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "add\nNew supplier"
+    ],
+    [
+      null,
+      "person_add\nNew individual supplier"
+    ],
+    [
+      null,
+      "pending\nPending approval"
+    ],
+    [
+      null,
+      "block\nBlocked"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "search\nFind Options"
+    ],
+    [
+      null,
+      "view_column\nColumns"
+    ],
+    [
+      null,
+      "find_in_page\nSaved Finds"
+    ],
+    [
+      null,
+      "more_vert"
+    ]
+  ],
+  "user": "purchasing.buyer",
+  "errors": [],
+  "date": "2026-12-04T15:41:35.447Z"
+}

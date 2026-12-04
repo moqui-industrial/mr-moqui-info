@@ -1,0 +1,62 @@
+{
+  "id": "MKT-09-profile",
+  "user": "marketing.admin",
+  "route": "Marketing/Settings/SendingProfiles",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/Marketing/Settings/SendingProfiles",
+      "text": "Settings\nAdoption\nCampaign defaults\nVocabularies\nSending profiles\nSending profiles\n\nWhich approved relay and sender each organization's mail goes out from, its limits and bounce address. Relays, domains and credentials are Admin's.\n\nexpand_less\n1-3 / 3\nProfile\n\t\nOrganization\n\t\nSender\n\t\nChannel\n\t\nPurpose\n\t\nLimits\n\t\nReadiness\n\n\nRetail news\n\t\nZiziwork Retail & Wholesale\n\t\nnews@retail.example\n\t\nEmail\n\t\nPromotional\n\t\n2000 an hour\n\t\nReady\n\n\nRetail notices\n\t\nZiziwork Retail & Wholesale\n\t\nhello@retail.example\n\t\nEmail\n\t\nTransactional\n\t\nNone\n\t\nReady\n\n\nServices notices\n\t\nZiziwork Services\n\t\nhello@services.example\n\t\nEmail\n\t\nPromotional and transactional\n\t\nNone\n\t\nNot ready\n1-3 / 3\nNew profile\nexpand_less\nName\nOrganization\nAccounting Demo Company\narrow_drop_down\nRelay\nBOSS_ACCOUNTING_DEMO\narrow_drop_down\nPurpose\narrow_drop_down\nSender address\nSender name\nReply-to\nBounce domain\nAt most an hour\nTracking\nNo tracking\narrow_drop_down\nQuiet from\nQuiet until\nTime zone\nSite\nSave profile\nNew text message profile\nexpand_less\n\nNo organization of yours has a messaging number yet: add the number to the organization's contact information, and give it a messaging bridge in System, Voice, Numbers.",
+      "links": [
+        {
+          "label": "Retail news",
+          "path": "/qapps/Marketing/Settings/SendingProfiles"
+        },
+        {
+          "label": "Retail notices",
+          "path": "/qapps/Marketing/Settings/SendingProfiles"
+        },
+        {
+          "label": "Services notices",
+          "path": "/qapps/Marketing/Settings/SendingProfiles"
+        }
+      ]
+    },
+    {
+      "label": "Open Retail profile",
+      "path": "/qapps/Marketing/Settings/SendingProfiles",
+      "text": "Settings\nAdoption\nCampaign defaults\nVocabularies\nSending profiles\nSending profiles\n\nWhich approved relay and sender each organization's mail goes out from, its limits and bounce address. Relays, domains and credentials are Admin's.\n\nadd\nNew profile\nexpand_less\n1-2 / 2\nProfile\n\t\nOrganization\n\t\nSender\n\t\nChannel\n\t\nPurpose\n\t\nLimits\n\t\nReadiness\n\n\nRetail news\n\t\nZiziwork Retail & Wholesale\n\t\nnews@retail.example\n\t\nEmail\n\t\nPromotional\n\t\n2000 an hour\n\t\nReady\n\n\nRetail notices\n\t\nZiziwork Retail & Wholesale\n\t\nhello@retail.example\n\t\nEmail\n\t\nTransactional\n\t\nNone\n\t\nReady\n1-2 / 2\nReadiness of Retail news\nrefresh\nCheck again\nexpand_less\n\nReady: mail may go out from this profile.\n\nCheck\n\t\nState\n\t\nFinding\n\t\nFix in\n\n\nIn effect\n\t\nready\n\t\nIn effect\n\t\n\n\nTransport\n\t\nwarning\n\t\nThe relay BOSS_COM_DEMO_MAIL is available, not tested in Admin\n\t\nAdmin: mail relays\n\n\nSender\n\t\nready\n\t\nIts domain retail.example is signed by this server\n\t\n\n\nBounce address\n\t\nready\n\t\nBounces come back to bounces@bounce.retail.example and are read\n\t\n\n\nUnsubscribe page\n\t\nready\n\t\nThe server's own unsubscribe page\n\t\nProfile Retail news\nexpand_less\nName\nOrganization\nRelay\nBOSS_COM_DEMO_MAIL\narrow_drop_down\nPurpose\nPromotional\ncancel\narrow_drop_down\nSender address\nSender name\nReply-to\nBounce domain\nAt most an hour\nTracking\nLinks and opens of recipients who allow tracking\narrow_drop_down\nQuiet from\nQuiet until\nTime zone\nSite\nSave profile",
+      "links": [
+        {
+          "label": "add\nNew profile",
+          "path": "/qapps/Marketing/Settings/SendingProfiles"
+        },
+        {
+          "label": "Retail news",
+          "path": "/qapps/Marketing/Settings/SendingProfiles"
+        },
+        {
+          "label": "Retail notices",
+          "path": "/qapps/Marketing/Settings/SendingProfiles"
+        },
+        {
+          "label": "refresh\nCheck again",
+          "path": "/qapps/Marketing/Settings/SendingProfiles/checkProfile"
+        },
+        {
+          "label": "Admin: mail relays",
+          "path": "/qapps/Admin/Protocols/MailRelays"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "renderedTheme": "dev qapps desktop no-touch body--light",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "requestedColorScheme": "light"
+}

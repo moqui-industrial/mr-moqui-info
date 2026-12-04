@@ -1,0 +1,19 @@
+{
+  "path": "/qapps/Maintenance/WorkOrders/Find",
+  "body": "Work orders\nNew work order\nadd\nperson\nMy work\nexpand_less\nview_list\nview_kanban\ncalendar_month\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\ndownload\nExport\narrow_drop_down\nWork order\n\t\nName\n\t\nEquipment or facility\n\t\nPriority\n\t\nAssigned to\n\t\nPlanned\n\t\nDue\n\t\nHeld for\n\t\nStatus\n\n\n100011\n\t\nWarranty repair of serial MNT_SPEC_VISIT-SN · claim MNT_SPEC_VISIT_CLAIM\n\t\nRepair spec unit VISIT\n\t\n5\n\t\nRepair spec mnt.spec.visit.tech\n\t\n\t\n\t\n\t\nApproved",
+  "links": [
+    [
+      "person My work",
+      "/qapps/Maintenance/WorkOrders/Find?savedFind=mine"
+    ],
+    [
+      "100011",
+      "/qapps/Maintenance/WorkOrders/WorkOrderDetail/Overview?workEffortId=100011"
+    ]
+  ],
+  "reviewer": "mnt.spec.visit.tech",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

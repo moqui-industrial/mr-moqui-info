@@ -1,0 +1,109 @@
+{
+  "id": "CS-34-ar",
+  "user": "customerservice.returnsar",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "name": "Home actions and queue scope",
+      "path": "/qapps/CustomerService/Home",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Customer Service\nassignment_return\nRequest return\n\nService health, 4 Nov 2026 – 4 Dec 2026, as of 4 Dec 2026 16:01\n\nOpen\n0\ninbox\nOverdue\n0\nschedule\nUnassigned\n0\nperson_off\nSLA compliance\nNo clocks decided\nverified\nFirst response\nNo clocks decided\nreply\nResolution\nNo clocks decided\ntask_alt\nCSAT\n100%\nsentiment_satisfied\nReturns awaiting approval\nexpand_less\nReturn\n\t\nCustomer\n\t\nRequested\n\t\nValid until\n\t\nException\n\n\nBOSS_WH_RETURN\n\t\nJoe Q Public\n\t\n2026-10-01 04:00\n\t\n2027-01-03 16:01\n\t\nApprovals waiting\nexpand_less\nDecision\n\t\nSince\n\nNo decision waits for you.",
+      "controls": [
+        {
+          "label": "assignment_return\nRequest return",
+          "role": "A"
+        },
+        {
+          "label": "assignment_return\nRequest return",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Returns awaiting approval",
+          "role": "BUTTON"
+        },
+        {
+          "label": "BOSS_WH_RETURN",
+          "role": "A"
+        },
+        {
+          "label": "Collapse Approvals waiting",
+          "role": "BUTTON"
+        }
+      ]
+    },
+    {
+      "name": "Name lookup through this actor’s ordinary customer search",
+      "path": "/qapps/CustomerService/Customers/Customers",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Customers\nexpand_less\nCustomer\nFind\nCustomers · 2\nexpand_less\nCustomer\n\t\nEmail\n\t\nPhone\n\t\nOpen cases\n\t\nLatest order\n\t\nHold\n\n\nJoe Public\n\t\njoe@public.com\n\t\n702 234-5678\n\t\n0\n\t\nBOSS_CS_SO_HELD · 4 Dec 2026\n\t\nManual: Waiting for the customer to confirm the delivery address\n\n\nJoe & Joe's Distributing\n\t\njoe@public.com\n\t\n702 234-5678\n\t\n0\n\t\nBOSS_CS_SO_PACKED · 4 Dec 2026\n\t",
+      "controls": [
+        {
+          "label": "Collapse section",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Find",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Customers · 2",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Joe Public",
+          "role": "A"
+        },
+        {
+          "label": "BOSS_CS_SO_HELD · 4 Dec 2026",
+          "role": "A"
+        },
+        {
+          "label": "Joe & Joe's Distributing",
+          "role": "A"
+        },
+        {
+          "label": "BOSS_CS_SO_PACKED · 4 Dec 2026",
+          "role": "A"
+        }
+      ]
+    },
+    {
+      "name": "Joe Public visible summary, identifiers and available actions",
+      "path": "/qapps/CustomerService/Customers/Customer360",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Customer\nCustomers\nJoe Public\n\nPerson · CustJqp · Ziziwork Retail & Wholesale\n\nNew case\nadd\nmore_horiz\nMore\narrow_drop_down\nOpen cases\n0\nsupport_agent\nOpen orders\n4\nreceipt_long\nOpen invoices\n1\nrequest_quote\nHeld orders\n1\npause_circle\nOverview\nCases\nOrders and shipments\nBilling\nReturns\nActivities\nService\nFiles\n\nContact is not offered here.",
+      "controls": [
+        {
+          "label": "New case\nadd",
+          "role": "BUTTON"
+        },
+        {
+          "label": "More",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Open cases\n0\nsupport_agent",
+          "role": "A"
+        },
+        {
+          "label": "Open orders\n4\nreceipt_long",
+          "role": "A"
+        },
+        {
+          "label": "Open invoices\n1\nrequest_quote",
+          "role": "A"
+        },
+        {
+          "label": "Held orders\n1\npause_circle",
+          "role": "A"
+        }
+      ]
+    }
+  ]
+}

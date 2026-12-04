@@ -1,0 +1,43 @@
+{
+  "url": "/qapps/Warehouse/Receiving/Receive?shipmentId=BOSS_PUR_RCV_SHIP",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Receipts\nReceive\nPutaway\nReceive\nPurchase receipt BOSS_PUR_RCV_SHIP · Ziddleman & Sons Suppliers Inc.\ndescription\nReceipt\nexpand_less\n\nZiziwork Retail Warehouse · Received to each product's location · 10 due\n\nProduct\n\t\nDue\n\t\nReceived\n\t\nUnit\n\n\nDemo Product One-One\n\t\n10\n\t\n0\n\t\nopen_in_new\nFinish receipt\nopen_in_new\nReceive all as expected\nadd_box\nReceive without an order",
+  "links": [
+    [
+      "description\nReceipt",
+      "/qapps/Warehouse/Receiving/ReceiptDetail?shipmentId=BOSS_PUR_RCV_SHIP"
+    ],
+    [
+      "Demo Product One-One",
+      "/qapps/Warehouse/Receiving/Receive?productId=DEMO_1_1&shipmentId=BOSS_PUR_RCV_SHIP"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "description\nReceipt"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "open_in_new\nFinish receipt"
+    ],
+    [
+      null,
+      "open_in_new\nReceive all as expected"
+    ],
+    [
+      null,
+      "add_box\nReceive without an order"
+    ]
+  ],
+  "user": "warehouse.receive",
+  "errors": [],
+  "date": "2026-12-04T15:42:30.327Z"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "COM-28",
+  "user": "commerce.subscriptions",
+  "route": "Commerce/Customers/Subscriptions",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/Commerce/Customers/Subscriptions",
+      "text": "Customers\nSubscriptions\nRequests\nSubscriptions\nStore\narrow_drop_down\nState\narrow_drop_down\nCustomer ID\nProduct ID\nFind\nResource ID\nevent\nRenews from\nevent\nRenews before\nexpand_less\nContract\n\t\nCustomer\n\t\nProduct\n\t\nStore\n\t\nPaid through\n\t\nNext charge\n\t\nBilling\n\t\nAccess\n\t\nLast renewal\n\nNo customer has subscribed in your stores yet.",
+      "links": []
+    },
+    {
+      "label": "Open contract",
+      "unavailable": "Zizi|subscription|active|paid|contract"
+    }
+  ],
+  "http": 200,
+  "requestedColorScheme": "light"
+}

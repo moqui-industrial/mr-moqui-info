@@ -1,0 +1,15 @@
+{
+  "path": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/Quantities",
+  "body": "100016\nMake 1 Demo Product One-One\nDemo Product One-One · planned 1, good 0, remaining 1 · Assembly line A\nReleased 2026-12-04 15:39 · revision 3\nIn Progress\nconversion_path\nLifecycle\nmore_horiz\nMore\narrow_drop_down\nOverview\nComponents\nMaterials\nOperations\nQuantities\nCosts\nBy-products\nQuality\nCost close\nNotes and files\nChanges\n1 of Demo Product One-One are still to produce (target 1, good 0, loss 0); receive them, record their loss, or finish the remainder with an approved loss\nadd_task\nRecord quantities\ndelete_sweep\nRecord loss\nlabel\nLabels\nOutput plan\nexpand_less\nProduct\n\t\nPlanned\n\t\nGood\n\t\nHeld\n\t\nProcess loss\n\t\nScrap\n\t\nRework\n\t\nRemaining\n\t\nOver\n\t\nUnit\n\n\nDemo Product One-One · Output\n\t\n1\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n1\n\t\n0\n\t\nOTH_ea\nMaterials\nexpand_less\n\nRequired material against what was issued less unused returns; scrap in work in process does not lower what is required.\n\nComponent\n\t\nRequired\n\t\nIssued\n\t\nReturned\n\t\nScrapped\n\t\nTo issue\n\t\nUnit\n\n\nDemo Sub Assembly One\n\t\n1\n\t\n1\n\t\n0\n\t\n0\n\t\n0\n\t\nOTH_ea\n\n\nDemo Sub Assembly Two\n\t\n2\n\t\n0\n\t\n0\n\t\n0\n\t\n2\n\t\nOTH_ea\n\n\nDemo Raw Material 1\n\t\n4.2\n\t\n0\n\t\n0\n\t\n0\n\t\n4.2\n\t\nOTH_ea\nLosses\nexpand_less\n\nNo loss recorded.\n\nQuantity events\nexpand_less\n\nNo quantity recorded yet.",
+  "links": [
+    [
+      "label Labels",
+      "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/OutputLabels?workEffortId=100016&renderMode=html-print&lastStandalone=true"
+    ]
+  ],
+  "reviewer": "manufacturing.material",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

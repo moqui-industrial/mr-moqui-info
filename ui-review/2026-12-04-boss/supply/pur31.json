@@ -1,0 +1,59 @@
+{
+  "url": "/qapps/Purchasing/Orders/OrderDetail?orderId=BOSS_PUR_PO_RCV",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Order\nPurchase orders\nAcknowledgements\nPurchase order BOSS_PUR_PO_RCV\nZiddleman & Sons Suppliers Inc.\nLate restock · Ziziwork Retail & Wholesale · Revision 3 · total Withheld\ncheck\nOpen (Tentative)\nchevron_right\ncheck\nPlaced by Customer\nchevron_right\nApproved\nchevron_right\nSent\nchevron_right\nCompleted\nDetails\nexpand_less\nBuyer: Ziziwork Retail & Wholesale\nSupplier: Ziddleman & Sons Suppliers Inc.\nReceive at: Ziziwork Retail Warehouse\nCurrency: USD\nEntered 2026-10-15 04:00\nPlaced 2026-10-15 04:00\nApprovals · 0\nexpand_less\nDecision\n\t\nRevision\n\t\nBy\n\t\nWhen\n\nNo approval decision yet.\n\nLines · 1\nexpand_less\n#\n\t\nProduct\n\t\nOrdered\n\t\nCancelled\n\t\nReceived\n\t\nBilled\n\t\nPrice\n\t\nAmount\n\t\nRequired by\n\t\n\n\n01\n\t\nDEMO_1_1 · Demo Product One-One\nDemo product one-one\n\t\n10\n\t\n\t\n0\n\t\n0\n\t\nWithheld\n\t\nWithheld\n\t\n2026-10-25 04:00\n\t\n \nTotal Withheld\nRevisions · 3\nexpand_less\nRevision\n\t\nWhen\n\t\nChanges\n\t\nSent\n\n\nRevision 3 (current)\n\t\n2026-12-04 15:36\n\t\n\t\n \n\n\nRevision 2\n\t\n2026-12-04 15:36\n\t\n\t\n \n\n\nRevision 1\n\t\n2026-10-15 04:00\n\t\nAs entered\n\t\n \nSupplier acknowledgement\nexpand_less\nNot acknowledged yet\n#\n\t\nProduct\n\t\nOrdered\n\t\nRequired by\n\t\nPromised\n\t\n\n\n01\n\t\nDEMO_1_1 · Demo Product One-One\n\t\n10\n\t\n2026-10-25 04:00\n\t\n\t\nReceipts and inspection\nlocal_shipping\nExpected receipt (ASN)\nexpand_less\nLine\n\t\nProduct\n\t\nReceipt\n\t\nExpected\n\t\nReceived\n\t\nAccepted\n\t\nRejected\n\t\nHeld\n\t\nTo come\n\t\nUnit\n\t\nState\n\n\nBOSS_PUR_PO_RCV:01\n\t\nDemo Product One-One\n\t\nBOSS_PUR_RCV_SHIP\n\t\n10\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n10\n\t\n\t\nLate\nBills and match · 0\nexpand_less\nBill\n\t\nStatus\n\t\nMatch\n\t\nBill date\n\t\nTotal\n\t\nUnpaid\n\nNo bill is matched to this order yet.\n\nDocuments and emails\nexpand_less\nDocument\n\t\nKind\n\t\nStored\nSent revision\n\t\nTo\n\t\nStatus\n\t\nWhen\n\nNot sent yet; its PDF is kept here once it is.\n\nHistory\nexpand_less\nWhen\n\t\nChanged\n\t\nFrom\n\t\nTo\n\t\nBy\n\n\n2026-12-04 15:36\n\t\nRevision\n\t\n2\n\t\n3\n\t\n\n\n2026-12-04 15:36\n\t\nRevision\n\t\n\t\n2\n\t\n\n\n2026-12-04 15:36\n\t\nStatus\n\t\n\t\nApproved\n\t\n\n\n2026-12-04 15:36\n\t\nLine 01 Description\n\t\n\t\nDemo product one-one\n\t\n\n\n2026-12-04 15:36\n\t\nLine 01 Quantity\n\t\n\t\n10\n\t\n\n\n2026-12-04 15:36\n\t\nLine 01 Price\n\t\nWithheld\n\t\nWithheld\n\t",
+  "links": [
+    [
+      "BOSS_PUR_RCV_SHIP",
+      "/qapps/Purchasing/Receiving/ShipmentDetail?shipmentId=BOSS_PUR_RCV_SHIP"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "local_shipping\nExpected receipt (ASN)"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ]
+  ],
+  "user": "purchasing.read",
+  "errors": [],
+  "date": "2026-12-04T15:42:04.593Z"
+}

@@ -1,0 +1,125 @@
+{
+  "id": "CS-08-scope",
+  "user": "customerservice.manager",
+  "route": "CustomerService/Reports/ServiceLevelCompliance",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/CustomerService/Reports/ServiceLevelCompliance",
+      "text": "Reports\nService level compliance\nResponse times\nCase volumes\nReturn analysis\nService level compliance\n\nClocks started in the period, as they stood at the as-of time. The rate is met over met, missed, closed without it and open past due; cancelled cases are shown apart, never in the rate.\n\narrow_back\nAll reports\nOrganization\narrow_drop_down\nQueue\narrow_drop_down\nTeam\narrow_drop_down\nPriority\narrow_drop_down\nPolicy\narrow_drop_down\nChannel\narrow_drop_down\nClock\narrow_drop_down\nevent\nFrom\nevent\nThrough\nevent\nAs of\naccess_time\nBy\nQueue\narrow_drop_down\nShow report\n\nAs of 4 Dec 2026 15:57 · 2026-11-05 to 2026-12-04 (UTC) · Organizations: Ziziwork Retail & Wholesale, Ziziwork Returns Center · Queues: Support\n\ndownload\n Export CSV\nAll clocks\nexpand_less\nScope\n\t\nCounted\n\t\nMet\n\t\nMissed\n\t\nClosed without it\n\t\nOpen past due\n\t\nOpen within target\n\t\nCompliance\n\t\nDecided\n\t\nCancelled (not in the rate)\n\t\nPaused\n\n\nAll\n\t\n7\n\t\n2\n\t\n0\n\t\n0\n\t\n0\n\t\n5\n\t\n100%\n\t\n2\n\t\n0\n\t\n0 min\nBy queue\nexpand_less\nQueue\n\t\nCounted\n\t\nMet\n\t\nMissed\n\t\nClosed without it\n\t\nOpen past due\n\t\nOpen within target\n\t\nCompliance\n\t\nDecided\n\t\nCancelled (not in the rate)\n\t\nPaused\n\n\nSupport\n\t\n7\n\t\n2\n\t\n0\n\t\n0\n\t\n0\n\t\n5\n\t\n100%\n\t\n2\n\t\n0\n\t\n0 min",
+      "links": [
+        {
+          "label": "arrow_back\nAll reports",
+          "path": "/qapps/CustomerService/Reports/ReportsHome"
+        },
+        {
+          "label": "download\n Export CSV",
+          "path": "/apps/CustomerService/Reports/ServiceLevelCompliance/exportCsv"
+        },
+        {
+          "label": "Support",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        }
+      ]
+    },
+    {
+      "label": "Open Support cases",
+      "path": "/qapps/CustomerService/Cases/Cases",
+      "text": "Cases\nNew case\nChannel sessions\nCases\n\nAll permitted\n\nadd\nNew case\nAssigned to me\nNew/unassigned\nWaiting for customer\nNeeds response\nSLA risk\nRecently resolved\ncheck\nAll permitted\nexpand_less\nview_list\nview_kanban\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\n1-6 / 6\nQueue: BOSS_CS_Q_SUPPORT\nclear\nmore_vert\n\t\nCase \narrow_drop_up\n \narrow_drop_down\n\t\nCustomer\n\t\nQueue\n\t\nStatus\n\t\nPriority\n\t\nAssignee\n\t\nType\n\t\nChannel\n\t\nDue\n\t\nService level\n\t\nUpdated\n\t\nTags\n\t\n\n\n\t\n100011\nClient walk thermostat 1796398638018\n\t\nJoe Q Public\n\t\nSupport\n\t\nIn progress\n\t\nNormal (5)\n\t\nUnassigned\n\t\nSupport\n\t\nPhone\n\t\n9 Dec 2026 15:48\n\t\nResolution due 9 Dec 2026 15:48\n\t\n4 Dec 2026 15:48\n\t\n\t\nflag\nChange status\n\n\n\t\n100004\nOrder of filters short by one box\n\t\nJoe & Joe's Distributing\n\t\nSupport\n\t\nNew\n\t\nNormal (5)\n\t\nUnassigned\n\t\nSupport\n\t\nWeb\n\t\n9 Dec 2026 15:36\n\t\nResponse due 4 Dec 2026 19:36\n\t\n4 Dec 2026 15:36\n\t\n\t\nflag\nChange status\n\n\n\t\n100003\nReplacement filter arrived damaged\n\t\nJoe Q Public\n\t\nSupport\n\t\nResolved\n\t\nNormal (5)\n\t\nUnassigned\n\t\nSupport\n\t\n\t\n9 Dec 2026 15:36\n\t\n\t\n4 Dec 2026 15:36\n\t\n\t\nflag\nChange status\n\n\n\t\nBOSS_CS_CASE_FILTERS\nWhen do the replacement filters ship?\n\t\nJoe Q Public\n\t\nSupport\n\t\nNew\n\t\nNormal (5)\n\t\nUnassigned\n\t\nSupport\n\t\nE-Mail\n\t\n1 Dec 2026 23:00\n\t\nResponse overdue since 27 Nov 2026 19:00\n\t\n4 Dec 2026 15:36\n\t\n\t\nflag\nChange status\n\n\n\t\nBOSS_CS_CASE_PICK\nStatus of order awaiting pick\n\t\nJoe & Joe's Distributing\n\t\nSupport\n\t\nWaiting for customer\n\t\nNormal (6)\n\t\nService Agent receiver\n\t\nSupport\n\t\nPhone\n\t\n1 Dec 2026 23:00\n\t\nResponse overdue since 27 Nov 2026 19:00\n\t\n4 Dec 2026 15:36\n\t\n\t\nflag\nChange status\n\n\n\t\nBOSS_CS_CASE_THERMO\nThermostat shows the wrong temperature\n\t\nJoe Q Public\n\t\nSupport\n\t\nNew\n\t\nHigh (3)\n\t\nService Agent\n\t\nSupport\n\t\nPhone\n\t\n30 Nov 2026 23:00\n\t\nResponse overdue since 27 Nov 2026 17:00\n\t\n4 Dec 2026 15:36\n\t\nProduct issue\n\t\nflag\nChange status\n1-6 / 6",
+      "links": [
+        {
+          "label": "add\nNew case",
+          "path": "/qapps/CustomerService/Cases/NewCase"
+        },
+        {
+          "label": "Assigned to me",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "New/unassigned",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "Waiting for customer",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "Needs response",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "SLA risk",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "Recently resolved",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "check\nAll permitted",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "arrow_drop_up",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "arrow_drop_down",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "100011",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "100004",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "100003",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "BOSS_CS_CASE_FILTERS",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "BOSS_CS_CASE_PICK",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "BOSS_CS_CASE_THERMO",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        }
+      ]
+    },
+    {
+      "label": "Back",
+      "path": "/qapps/CustomerService/Reports/ServiceLevelCompliance",
+      "text": "Reports\nService level compliance\nResponse times\nCase volumes\nReturn analysis\nService level compliance\n\nClocks started in the period, as they stood at the as-of time. The rate is met over met, missed, closed without it and open past due; cancelled cases are shown apart, never in the rate.\n\narrow_back\nAll reports\nOrganization\narrow_drop_down\nQueue\narrow_drop_down\nTeam\narrow_drop_down\nPriority\narrow_drop_down\nPolicy\narrow_drop_down\nChannel\narrow_drop_down\nClock\narrow_drop_down\nevent\nFrom\nevent\nThrough\nevent\nAs of\naccess_time\nBy\nQueue\narrow_drop_down\nShow report\n\nAs of 4 Dec 2026 15:57 · 2026-11-05 to 2026-12-04 (UTC) · Organizations: Ziziwork Retail & Wholesale, Ziziwork Returns Center · Queues: Support\n\ndownload\n Export CSV\nAll clocks\nexpand_less\nScope\n\t\nCounted\n\t\nMet\n\t\nMissed\n\t\nClosed without it\n\t\nOpen past due\n\t\nOpen within target\n\t\nCompliance\n\t\nDecided\n\t\nCancelled (not in the rate)\n\t\nPaused\n\n\nAll\n\t\n7\n\t\n2\n\t\n0\n\t\n0\n\t\n0\n\t\n5\n\t\n100%\n\t\n2\n\t\n0\n\t\n0 min\nBy queue\nexpand_less\nQueue\n\t\nCounted\n\t\nMet\n\t\nMissed\n\t\nClosed without it\n\t\nOpen past due\n\t\nOpen within target\n\t\nCompliance\n\t\nDecided\n\t\nCancelled (not in the rate)\n\t\nPaused\n\n\nSupport\n\t\n7\n\t\n2\n\t\n0\n\t\n0\n\t\n0\n\t\n5\n\t\n100%\n\t\n2\n\t\n0\n\t\n0 min",
+      "links": [
+        {
+          "label": "arrow_back\nAll reports",
+          "path": "/qapps/CustomerService/Reports/ReportsHome"
+        },
+        {
+          "label": "download\n Export CSV",
+          "path": "/apps/CustomerService/Reports/ServiceLevelCompliance/exportCsv"
+        },
+        {
+          "label": "Support",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "renderedTheme": "dev qapps desktop no-touch body--light",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "requestedColorScheme": "light"
+}

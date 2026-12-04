@@ -1,0 +1,55 @@
+{
+  "url": "/qapps/Warehouse/Picking/Pick?workEffortId=BOSS_WH_LOAD",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Picklists\nCreate picklists\nPick\nPick-face moves\nPick\n\nMorning picks · Ziziwork Retail Warehouse\n\n1 lines to pick\nlist_alt\nPicklist\ntask_alt\nFinish\nPick demo bracket: 2 to pick at 01020201\nexpand_less\n\nShipment BOSS_WH_SHIP_PICK · bin 1 · reserved at 01020201 (3)\n\nLocation\nQuantity\nPick\nreport\nShort\nLines · 1\nexpand_less\nLocation\n\t\nProduct\n\t\nShipment\n\t\nBin\n\t\nTo pick\n\t\nPicked\n\t\nShort\n\t\nStatus\n\n\n01020201 (3)\n\t\nPick demo bracket\n\t\nBOSS_WH_SHIP_PICK\n\t\n1\n\t\n2\n\t\n1\n\t\n0\n\t\nTo pick",
+  "links": [
+    [
+      "list_alt\nPicklist",
+      "/qapps/Warehouse/Picking/PicklistDetail?workEffortId=BOSS_WH_LOAD"
+    ],
+    [
+      "Pick demo bracket",
+      "/qapps/Warehouse/Picking/Pick?shipmentId=BOSS_WH_SHIP_PICK&workEffortId=BOSS_WH_LOAD&lineId=BOSS_WH_SIS_PICK"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "list_alt\nPicklist"
+    ],
+    [
+      null,
+      "task_alt\nFinish"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      "locationSeqId",
+      "Location"
+    ],
+    [
+      "quantity",
+      "Quantity"
+    ],
+    [
+      "submit",
+      "Pick"
+    ],
+    [
+      null,
+      "report\nShort"
+    ],
+    [
+      null,
+      "expand_less"
+    ]
+  ],
+  "user": "warehouse.pick",
+  "errors": [],
+  "date": "2026-12-04T15:44:41.069Z"
+}

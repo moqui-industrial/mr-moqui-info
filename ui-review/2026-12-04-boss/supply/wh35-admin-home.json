@@ -1,0 +1,111 @@
+{
+  "url": "/qapps/Warehouse/Home",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Warehouse\nFacility\narrow_drop_down\nChoose facility\nReceiving\nUnavailable\ninbox\nPutaway\nUnavailable\nshelves\nInspection\nUnavailable\nverified\nPicking\nUnavailable\nshopping_cart\nPacking\nUnavailable\npackage_2\nShipping\nUnavailable\nlocal_shipping\nReturns\nUnavailable\nassignment_return\nTransfers\nUnavailable\nswap_horiz\nCounts\n1 ready · 0 waiting · 11 late\nfact_check\nOperation queues\nexpand_less\nOperation\n\t\nReady\n\t\nWaiting\n\t\nLate\n\t\nBackorder\n\n\nReceiving\n\t\nUnavailable\n\t\nUnavailable\n\t\nUnavailable\n\t\nUnavailable\n\n\nPutaway\n\t\nUnavailable\n\t\nUnavailable\n\t\nUnavailable\n\t\nUnavailable\n\n\nInspection\n\t\nUnavailable\n\t\nUnavailable\n\t\nUnavailable\n\t\nUnavailable\n\n\nPicking\n\t\nUnavailable\n\t\nUnavailable\n\t\nUnavailable\n\t\nUnavailable\n\n\nPacking\n\t\nUnavailable\n\t\nUnavailable\n\t\nUnavailable\n\t\nUnavailable\n\n\nShipping\n\t\nUnavailable\n\t\nUnavailable\n\t\nUnavailable\n\t\nUnavailable\n\n\nReturns\n\t\nUnavailable\n\t\nUnavailable\n\t\nUnavailable\n\t\nUnavailable\n\n\nTransfers\n\t\nUnavailable\n\t\nUnavailable\n\t\nUnavailable\n\t\nUnavailable\n\n\nCounts\n\t\n1\n\t\n0\n\t\n11\n\t\nUnavailable\nYour work\nexpand_less\n\nNothing is assigned to you.\n\nDocument\n\t\nStep\n\t\nDue\n\t\nException\nScan or look up\nexpand_less\nbarcode_scanner\nCode",
+  "links": [
+    [
+      "Receiving\nUnavailable\ninbox",
+      "/qapps/Warehouse/Receiving/Receipts"
+    ],
+    [
+      "Putaway\nUnavailable\nshelves",
+      "/qapps/Warehouse/Receiving/Putaway"
+    ],
+    [
+      "Inspection\nUnavailable\nverified",
+      "/qapps/Warehouse/Inspection/Inspections"
+    ],
+    [
+      "Picking\nUnavailable\nshopping_cart",
+      "/qapps/Warehouse/Picking/Picklists"
+    ],
+    [
+      "Packing\nUnavailable\npackage_2",
+      "/qapps/Warehouse/Shipping/Pack"
+    ],
+    [
+      "Shipping\nUnavailable\nlocal_shipping",
+      "/qapps/Warehouse/Shipping/Ship"
+    ],
+    [
+      "Returns\nUnavailable\nassignment_return",
+      "/qapps/Warehouse/Returns/Returns"
+    ],
+    [
+      "Transfers\nUnavailable\nswap_horiz",
+      "/qapps/Warehouse/Transfers/Transfers"
+    ],
+    [
+      "Counts\n1 ready · 0 waiting · 11 late\nfact_check",
+      "/qapps/Warehouse/Counts/Counts"
+    ],
+    [
+      "Receiving",
+      "/qapps/Warehouse/Receiving/Receipts"
+    ],
+    [
+      "Putaway",
+      "/qapps/Warehouse/Receiving/Putaway"
+    ],
+    [
+      "Inspection",
+      "/qapps/Warehouse/Inspection/Inspections"
+    ],
+    [
+      "Picking",
+      "/qapps/Warehouse/Picking/Picklists"
+    ],
+    [
+      "Packing",
+      "/qapps/Warehouse/Shipping/Pack"
+    ],
+    [
+      "Shipping",
+      "/qapps/Warehouse/Shipping/Ship"
+    ],
+    [
+      "Returns",
+      "/qapps/Warehouse/Returns/Returns"
+    ],
+    [
+      "Transfers",
+      "/qapps/Warehouse/Transfers/Transfers"
+    ],
+    [
+      "Counts",
+      "/qapps/Warehouse/Counts/Counts"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "Facility"
+    ],
+    [
+      "submit",
+      "Choose facility"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      "scanText_scanText",
+      "Code"
+    ]
+  ],
+  "user": "warehouse.admin",
+  "errors": [],
+  "date": "2026-12-04T15:37:41.516Z"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "digest-sharing",
+  "user": "insights.distributor",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "options": [
+        "Insights app users (the launcher)",
+        "Insights distributor",
+        "IronStone BOSS users"
+      ],
+      "alerts": [],
+      "name": "Permitted groups on the digest",
+      "path": "/qapps/Insights/ManagementDigest",
+      "text": "Edit\nclose\nName\nDashboards\nManagement board\ncancel\ncancel\narrow_drop_down\nPeriod\nThe last 7 days\narrow_drop_down\nCommentary\nShare with\narrow_drop_down\nSave digest\nInsights app users (the launcher)\nInsights distributor\nIronStone BOSS users"
+    },
+    {
+      "options": [],
+      "alerts": [
+        "check_circle\nDigest saved\nX"
+      ],
+      "name": "Shared digest reloaded",
+      "path": "/qapps/Insights/ManagementDigest",
+      "text": "December local board digest\n\nThe last 7 days · 1 dashboard · Shared\n\nschedule\nSchedule\nadd\nNew digest\nedit\nEdit\nShow on Home\nYour preview\nDownload as PDF\nexpand_less\n\nThe digest as you read it now, for the last 7 days. Each person it is delivered to is checked to read the same.\n\nLocal dated review of the Management board\n\nManagement board\nManagement board\nLast 7 days\nOpen in Dashboards\nAbout\nCSV\nXLSX\nInspect\nMenu\n\nThe week at a glance.\n\nDigests\nexpand_less\nDigest\n\t\nPeriod\n\t\nDashboards\n\t\nSharing\n\n\nDecember local board digest\n\t\nThe last 7 days\n\t\n1\n\t\nYours · Shared\n\n\nWeekly campaign digest\n\t\nThe last 7 days\n\t\n1\n\t\nShared with you · Private\n\n\nWeekly management digest\n\t\nThe last 7 days\n\t\n1\n\t\nShared with you · Private\n\n\nWeekly sales pipeline digest\n\t\nThe last 7 days\n\t\n1\n\t\nShared with you · Private"
+    },
+    {
+      "options": [],
+      "alerts": [
+        "check_circle\nDigest saved\nX"
+      ],
+      "name": "Schedule under the selected digest",
+      "path": "/qapps/Insights/ScheduledReports/Schedules",
+      "text": "New schedule\nclose\n\nThe report is rendered as you and sent by email. Other people receive it only when they may read exactly what you read; each gets a message of their own.\n\nReport\nDecember local board digest (digest)\narrow_drop_down\nWhen\nWeekly on Monday at 6 AM\narrow_drop_down\nFormat\nPDF\narrow_drop_down\nSubject\nSend to\nOnly me\nPeople and groups\nPeople\narrow_drop_down\nGroups\narrow_drop_down\nSave schedule"
+    }
+  ]
+}

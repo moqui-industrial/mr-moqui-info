@@ -1,0 +1,15 @@
+{
+  "path": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/Quantities",
+  "body": "100016\nMake 1 Demo Product One-One\nDemo Product One-One · planned 1, good 0.5, remaining 0.5 · Assembly line A\nReleased 2026-12-04 15:39 · revision 3\nIn Progress\nconversion_path\nLifecycle\nmore_horiz\nMore\narrow_drop_down\nOverview\nComponents\nMaterials\nOperations\nQuantities\nCosts\nBy-products\nQuality\nCost close\nNotes and files\nChanges\n1 loss waits for a supervisor's approval\ntask_alt\nComplete\nlabel\nLabels\nOutput plan\nexpand_less\nProduct\n\t\nPlanned\n\t\nGood\n\t\nHeld\n\t\nProcess loss\n\t\nScrap\n\t\nRework\n\t\nRemaining\n\t\nOver\n\t\nUnit\n\n\nDemo Product One-One · Output\n\t\n1\n\t\n0.5\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n0.5\n\t\n0\n\t\nOTH_ea\nWaiting for your approval\nexpand_less\nRequest\n\t\nDecision\n\t\nReason\n\t\n\n\nLoss: Issued component scrapped: 0.1 Demo Sub Assembly One · Damaged in handling: Damaged during staged local production review\n\t\nDecision\nApprove\narrow_drop_down\n\t\nReason\n\t\nDecide\nMaterials\nexpand_less\n\nRequired material against what was issued less unused returns; scrap in work in process does not lower what is required.\n\nComponent\n\t\nRequired\n\t\nIssued\n\t\nReturned\n\t\nScrapped\n\t\nTo issue\n\t\nUnit\n\n\nDemo Sub Assembly One\n\t\n1\n\t\n1\n\t\n0\n\t\n0\n\t\n0\n\t\nOTH_ea\n\n\nDemo Sub Assembly Two\n\t\n2\n\t\n0.5\n\t\n0\n\t\n0\n\t\n1.5\n\t\nOTH_ea\n\n\nDemo Raw Material 1\n\t\n4.2\n\t\n0\n\t\n0\n\t\n0\n\t\n4.2\n\t\nOTH_ea\nLosses\nexpand_less\nLoss\n\t\nProduct\n\t\nQuantity\n\t\nReason\n\t\nEffect\n\t\nStatus\n\n\nIssued component scrapped · 2026-12-04 16:16\n\t\nDemo Sub Assembly One\n\t\n0.1\n\t\nDamaged in handling: Damaged during staged local production review\n\t\nScrap cost event, no stock movement\n\t\nWaiting for a supervisor\nQuantity events\nexpand_less\nEvent\n\t\nQuantity\n\t\nReason\n\t\nApproval\n\n\nGood · 2026-12-04 15:50\n\t\n0.25\n\t\nReview partial receipt\n\t",
+  "links": [
+    [
+      "label Labels",
+      "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/OutputLabels?workEffortId=100016&renderMode=html-print&lastStandalone=true"
+    ]
+  ],
+  "reviewer": "manufacturing.supervise",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

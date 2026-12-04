@@ -1,0 +1,20 @@
+[
+  {
+    "label": "Print resolved prices",
+    "path": "/apps/Sales/Agreements/PriceLists/PriceListDetail/effectiveOutput",
+    "status": 200,
+    "type": "text/html;charset=UTF-8",
+    "bytes": 1061,
+    "pdf": false,
+    "containsProduct": true
+  },
+  {
+    "label": "Download resolved prices PDF",
+    "path": "/apps/Sales/Agreements/PriceLists/PriceListDetail/effectiveOutput",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 31355,
+    "pdf": true,
+    "containsProduct": false
+  }
+]

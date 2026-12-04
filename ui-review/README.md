@@ -4,6 +4,8 @@ Evidence of the UI review passes ([docs/dev/UI-Review.md](https://github.com/moq
 screenshots, captured responses, logs and manifests. The findings are in mr-moqui's `plans/ui-review-*.md` and
 [plans/archive/UI-Refinement.md](https://github.com/moqui/mr-moqui/blob/master/plans/archive/UI-Refinement.md).
 
+[December 4 BOSS application review](2026-12-04-boss/README.md) covers the 15 application ledgers, the P1 fixes and their retests.
+
 Until 2026-11-29 this was mr-moqui's ignored `plans/ui-refinement-evidence/`, which the plans and these files still
 name. Each run there is a directory here with its date in front of its name:
 

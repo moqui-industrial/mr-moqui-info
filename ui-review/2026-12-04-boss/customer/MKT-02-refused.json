@@ -1,0 +1,28 @@
+{
+  "id": "MKT-02-refused",
+  "user": "marketing.approver",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "name": "Refusal with the approver reason",
+      "path": "/qapps/Marketing/Campaigns/CampaignDetail",
+      "fixtureId": {
+        "marketingCampaignId": "100000"
+      },
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Decide on Review December 4 302092 campaign, revision 2\nclose\nDecision\nApprove\nRefuse\nReason\nDecide"
+    },
+    {
+      "name": "Campaign state and decision history after reload",
+      "path": "/qapps/Marketing/Campaigns/CampaignDetail",
+      "fixtureId": {
+        "marketingCampaignId": "100000"
+      },
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Campaign\nCampaigns\nApprovals\n100000\nReview December 4 302092 campaign\nZiziwork Retail & Wholesale · 2026-12-05 to 2026-12-19 · revision 2\nno budget · actual $0.00 · managed by Marketing Author\nPlanned\nmore_horiz\nMore\narrow_drop_down\nSummary\nexpand_less\n\nNo summary yet.\n\nPeople\nexpand_less\nWho\n\t\nRole\n\t\nSince\n\t\n\n\nZiziwork Retail & Wholesale\n\t\nOrganization\n\t\n2026-12-04 15:48\n\t\n\n\nMarketing Author\n\t\nManager\n\t\n2026-12-04 15:48\n\t\nBudget and costs\nexpand_less\n\nBudget not set · actual $0.00\n\nNo costs recorded yet.\n\nLinks\nexpand_less\n\nNo lists or segments linked yet.\n\nSends\nexpand_less\n\nNo sends yet.\n\nAutomations\nexpand_less\n\nNo automations yet.\n\nResults\nexpand_less\n\nLeads from its forms: No answers handed off yet\n\nContent\nexpand_less\n\nNo content planned yet.\n\nTracking links\nexpand_less\n\nNo tracking link yet.\n\nEvents\nexpand_less\n\nNo event yet.\n\nDecisions\nexpand_less\nWhen\n\t\nDecision\n\t\nRevision\n\t\nBy\n\t\nReason\n\t\nState\n\n\n2026-12-04 15:57\n\t\nRefused\n\t\n2\n\t\nMarketing Approver\n\t\nAdd the dates for the December review\n\t\nCurrent\n\n\n2026-12-04 15:57\n\t\nApproval requested\n\t\n2\n\t\nMarketing Author\n\t\nDisposable review campaign\n\t\nCurrent\nActivity\nexpand_less\nopen_in_new\nChatter\nCampaign 100000\nforum\nDiscuss\nexpand_less\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nedit_note\nLog\nOnly people who can see this record\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\n8 MIN AGO\nhistory\nMA\nMarketing Author · Change\nStatus\nSet to Planned\nFiles\nexpand_less\nopen_in_new\nFiles (0)\nexpand_less\nNo files yet."
+    }
+  ]
+}

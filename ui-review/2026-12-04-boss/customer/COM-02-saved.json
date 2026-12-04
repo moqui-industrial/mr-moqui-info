@@ -1,0 +1,35 @@
+{
+  "id": "COM-02-saved",
+  "user": "commerce.manager",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "name": "Named store before creation",
+      "path": "/qapps/Commerce/Stores/Stores",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "New store\nclose\nName\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nSales channel\nWeb\ncancel\narrow_drop_down\nFulfillment facility\narrow_drop_down\nCurrency\narrow_drop_down\nLanguage and region\narrow_drop_down\nStart the store\n\nThe store starts with no site and no payment or shipping setup; its readiness lists what it needs."
+    },
+    {
+      "name": "New store readiness",
+      "path": "/qapps/Commerce/Stores/StoreDetail",
+      "fixtureId": {
+        "productStoreId": "100000"
+      },
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Store\nStores\nStore groups\n100000\nReview December 4 199554 store\n\nZiziwork Retail & Wholesale · Web · USD · en_US\n\nchecklist\n5 things to fix\nChanged 2026-12-04 15:46\nmore_horiz\nMore\narrow_drop_down\nGeneral\nSites\nFacilities\nStaff\nEmails\nOrder checks\nSearch and content\nSettings\nHistory\nReadiness\nexpand_less\nCheck\n\t\nState\n\t\nFinding\n\t\n\n\nOrganization\n\t\nReady\n\t\nSells for an internal organization\n\t\n \n\n\nCurrency\n\t\nReady\n\t\nPrices in USD\n\t\n \n\n\nSite\n\t\nTo fix\n\t\nNo site sells from this store; a site operator mounts the shop for it\n\t\nbuild\n Fix\n\n\nFulfillment\n\t\nCheck\n\t\nNo facility fulfills its orders; a store of digital items only needs none\n\t\nbuild\n Fix\n\n\nTax\n\t\nTo fix\n\t\nNo tax gateway is set\n\t\nbuild\n Fix\n\n\nOrder notice\n\t\nTo fix\n\t\nNo order placed email is bound\n\t\nbuild\n Fix\n\n\nPayments\n\t\nTo fix\n\t\nNo payment gateway takes the store's payments\n\t\nbuild\n Fix\n\n\nDelivery\n\t\nCheck\n\t\nNo shipping gateway rates its deliveries; a store of digital items only needs none\n\t\nbuild\n Fix\n\n\nSupport queue\n\t\nTo fix\n\t\nNo support queue is chosen for the store's customers\n\t\nbuild\n Fix\nGeneral\nexpand_less\nName\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nCurrency\nUnited States Dollar (USD)\ncancel\narrow_drop_down\nLanguage and region\nEnglish (United States)\ncancel\narrow_drop_down\nSales channel\nWeb\ncancel\narrow_drop_down\nApproval delay (minutes)\nTax gateway\narrow_drop_down\nEmail domain\nCustomers need the customer role\narrow_drop_down\nPromotions off by default\narrow_drop_down\nShipping calculation off by default\narrow_drop_down\nTax calculation off by default\narrow_drop_down\nReason for the change\nSave\nReservation\nopen_in_new\n Open in Warehouse\nexpand_less\n\nWarehouse sets how this store's orders reserve stock.\n\nInventory facility\nReservation order\nReserves\nRequire inventory"
+    },
+    {
+      "name": "Store and missing requirements after reload",
+      "path": "/qapps/Commerce/Stores/StoreDetail",
+      "fixtureId": {
+        "productStoreId": "100000"
+      },
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Store\nStores\nStore groups\n100000\nReview December 4 199554 store\n\nZiziwork Retail & Wholesale · Web · USD · en_US\n\nchecklist\n5 things to fix\nChanged 2026-12-04 15:46\nmore_horiz\nMore\narrow_drop_down\nGeneral\nSites\nFacilities\nStaff\nEmails\nOrder checks\nSearch and content\nSettings\nHistory\nReadiness\nexpand_less\nCheck\n\t\nState\n\t\nFinding\n\t\n\n\nOrganization\n\t\nReady\n\t\nSells for an internal organization\n\t\n \n\n\nCurrency\n\t\nReady\n\t\nPrices in USD\n\t\n \n\n\nSite\n\t\nTo fix\n\t\nNo site sells from this store; a site operator mounts the shop for it\n\t\nbuild\n Fix\n\n\nFulfillment\n\t\nCheck\n\t\nNo facility fulfills its orders; a store of digital items only needs none\n\t\nbuild\n Fix\n\n\nTax\n\t\nTo fix\n\t\nNo tax gateway is set\n\t\nbuild\n Fix\n\n\nOrder notice\n\t\nTo fix\n\t\nNo order placed email is bound\n\t\nbuild\n Fix\n\n\nPayments\n\t\nTo fix\n\t\nNo payment gateway takes the store's payments\n\t\nbuild\n Fix\n\n\nDelivery\n\t\nCheck\n\t\nNo shipping gateway rates its deliveries; a store of digital items only needs none\n\t\nbuild\n Fix\n\n\nSupport queue\n\t\nTo fix\n\t\nNo support queue is chosen for the store's customers\n\t\nbuild\n Fix\nGeneral\nexpand_less\nName\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nCurrency\nUnited States Dollar (USD)\ncancel\narrow_drop_down\nLanguage and region\nEnglish (United States)\ncancel\narrow_drop_down\nSales channel\nWeb\ncancel\narrow_drop_down\nApproval delay (minutes)\nTax gateway\narrow_drop_down\nEmail domain\nCustomers need the customer role\narrow_drop_down\nPromotions off by default\narrow_drop_down\nShipping calculation off by default\narrow_drop_down\nTax calculation off by default\narrow_drop_down\nReason for the change\nSave\nReservation\nopen_in_new\n Open in Warehouse\nexpand_less\n\nWarehouse sets how this store's orders reserve stock.\n\nInventory facility\nReservation order\nReserves\nRequire inventory"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "MKT-10",
+  "user": "marketing.author",
+  "route": "Marketing/Content/TrackingLinks",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/Marketing/Content/TrackingLinks",
+      "text": "Content\nBlog posts\nLanding pages\nKnowledge\nTracking links\nTracking links\n\nCampaign links and QR codes: each goes to its registered destination and counts the visits it brings.\n\nadd_link\nNew link\nFind\nCampaign\narrow_drop_down\nSource\narrow_drop_down\nMedium\narrow_drop_down\nEnded\nInclude ended\nFind\nexpand_less\nview_column\nColumns\n1-2 / 2\nLink\n\t\nCampaign\n\t\nDestination\n\t\nSource / medium / content\n\t\nAddress\n\t\nClicks\n\t\nState\n\n\nGarden newsletter: the spring page\n\t\nSpring garden launch\n\t\nhttps://shop.zizi.localhost/marketing/pages/spring-garden\n\t\nnewsletter / email\n\t\nhttps://shop.zizi.localhost/trk/ZIZI_SHOP/SpringNews2026\n\t\n0\n\t\nActive\n\n\nSpring garden poster (QR code)\n\t\nSpring garden launch\n\t\nLanding page: pages/spring-garden\n\t\nposter / qr / spring-garden\n\t\nhttps://shop.zizi.localhost/trk/ZIZI_SHOP/SpringQr2026\n\t\n0\n\t\nActive\n1-2 / 2",
+      "links": [
+        {
+          "label": "Garden newsletter: the spring page",
+          "path": "/qapps/Marketing/Content/TrackingLinkDetail"
+        },
+        {
+          "label": "Spring garden launch",
+          "path": "/qapps/Marketing/Campaigns/CampaignDetail"
+        },
+        {
+          "label": "Spring garden poster (QR code)",
+          "path": "/qapps/Marketing/Content/TrackingLinkDetail"
+        },
+        {
+          "label": "Spring garden launch",
+          "path": "/qapps/Marketing/Campaigns/CampaignDetail"
+        }
+      ]
+    },
+    {
+      "label": "Open link",
+      "path": "/qapps/Marketing/Content/TrackingLinkDetail",
+      "text": "Tracking link\nContent\nBlog posts\nLanding pages\nKnowledge\nTracking links\nBOSS_MKT_TRK_NEWS\nGarden newsletter: the spring page\n\nSpring garden launch · Ziziwork Retail Store · newsletter / email\n\nActive\nSpring garden launchFrom 2026-10-01 14:00\nedit\nEdit link\nLink\nexpand_less\n\nGoes to: https://shop.zizi.localhost/marketing/pages/spring-garden?utm_source=newsletter&utm_medium=email&utm_campaign=BOSS_MKT_CMP_SPRING\n\nDestination: https://shop.zizi.localhost/marketing/pages/spring-garden\n\nWhen ended: a page saying the link is not available\n\nSource, medium and content: newsletter / email\n\nShare\nexpand_less\n\nhttps://shop.zizi.localhost/trk/ZIZI_SHOP/SpringNews2026\n\nqr_code_2\n Download QR code\nObservations, last 30 days\nexpand_less\nClicks\n0\nads_click\nPage visits\n0\ntravel_explore\nVisitors\n0\ngroup\nRecipients who clicked\n0\nmark_email_read\nAutomated fetches\n0\nsmart_toy\n\nVisitors counts each visitor key once and each visit without a key on its own (None yet). Automated fetches (link scanners, previews) are set apart and are never a conversion. In all: 0 clicks, 0 visitors.",
+      "links": [
+        {
+          "label": "Spring garden launch",
+          "path": "/qapps/Marketing/Campaigns/CampaignDetail"
+        },
+        {
+          "label": "qr_code_2\n Download QR code",
+          "path": "/apps/Marketing/Content/TrackingLinkDetail/qrCode"
+        }
+      ]
+    },
+    {
+      "label": "Back",
+      "path": "/qapps/Marketing/Content/TrackingLinks",
+      "text": "Content\nBlog posts\nLanding pages\nKnowledge\nTracking links\nTracking links\n\nCampaign links and QR codes: each goes to its registered destination and counts the visits it brings.\n\nadd_link\nNew link\nFind\nCampaign\narrow_drop_down\nSource\narrow_drop_down\nMedium\narrow_drop_down\nEnded\nInclude ended\nFind\nexpand_less\nview_column\nColumns\n1-2 / 2\nLink\n\t\nCampaign\n\t\nDestination\n\t\nSource / medium / content\n\t\nAddress\n\t\nClicks\n\t\nState\n\n\nGarden newsletter: the spring page\n\t\nSpring garden launch\n\t\nhttps://shop.zizi.localhost/marketing/pages/spring-garden\n\t\nnewsletter / email\n\t\nhttps://shop.zizi.localhost/trk/ZIZI_SHOP/SpringNews2026\n\t\n0\n\t\nActive\n\n\nSpring garden poster (QR code)\n\t\nSpring garden launch\n\t\nLanding page: pages/spring-garden\n\t\nposter / qr / spring-garden\n\t\nhttps://shop.zizi.localhost/trk/ZIZI_SHOP/SpringQr2026\n\t\n0\n\t\nActive\n1-2 / 2",
+      "links": [
+        {
+          "label": "Garden newsletter: the spring page",
+          "path": "/qapps/Marketing/Content/TrackingLinkDetail"
+        },
+        {
+          "label": "Spring garden launch",
+          "path": "/qapps/Marketing/Campaigns/CampaignDetail"
+        },
+        {
+          "label": "Spring garden poster (QR code)",
+          "path": "/qapps/Marketing/Content/TrackingLinkDetail"
+        },
+        {
+          "label": "Spring garden launch",
+          "path": "/qapps/Marketing/Campaigns/CampaignDetail"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "renderedTheme": "dev qapps desktop no-touch body--light",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "requestedColorScheme": "light"
+}

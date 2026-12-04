@@ -1,0 +1,17 @@
+{
+  "id": "CS-19-lines",
+  "user": "customerservice.agent",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "name": "Return policy and delivered order lines",
+      "path": "/qapps/CustomerService/Returns/NewReturn",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Returns\nNew return\nWarranty\nNew return\n1. The customer and the sale\nexpand_less\nCustomer\nJoe Public · joe@public.com · 702 234-5678\narrow_drop_down\nSale\nBOSS_CS_SO_DELIVERED · Thermostat and filters\ncancel\narrow_drop_down\nShow the returnable lines\n2. What comes back\nexpand_less\n#\n\t\nProduct\n\t\nLeft to return\n\t\nReturning\n\t\nReason\n\t\nAsked for\n\t\n\n\n01\n\t\nCS-THERMO · Service demo smart thermostat\nShipped 1 · invoiced 1 · on other returns 0\n\t\n1\n\t\nReturning\n\t\nReason\nDefective\narrow_drop_down\n\t\nAsked for\nCredit\narrow_drop_down\n\t\n\n02\n\t\nCS-FILTER · Service demo air filter\nShipped 2 · invoiced 2 · on other returns 0\n\t\n2\n\t\nReturning\n\t\nReason\nDefective\narrow_drop_down\n\t\nAsked for\nCredit\narrow_drop_down\n\t\n\nPreview the return"
+    }
+  ]
+}

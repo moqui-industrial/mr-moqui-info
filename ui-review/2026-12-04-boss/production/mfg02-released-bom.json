@@ -1,0 +1,23 @@
+{
+  "path": "/qapps/Manufacturing/BillsOfMaterials/BillOfMaterialsDetail/Overview",
+  "body": "PILOT\nLine A pilot assembly\n\nBase 1 Each/Piece · Routing Line A assembly\n\nReleased\nMethod\nPILOT · Line A pilot assembly\ncancel\narrow_drop_down\nevent\nReview at date\naccess_time\nShow method\nsend\nRequest release\nmore_horiz\nMore\narrow_drop_down\nCompare dates\nExplosion\nMethod\nRouting\nWhere used\nReleased components and outputs\nexpand_less\nComponent\n\t\nRole\n\t\nQuantity\n\t\nUnit\n\t\nScrap factor\n\t\nOperation\n\t\nConditions\n\t\nEffective from\n\t\nEffective until\n\t\n\n\nDemo Sub Assembly One\n\t\nConsume\n\t\n1\n\t\nEach/Piece\n\t\n0\n\t\nBOSS_MFG_ROUTING_A_10\n\t\n\t\n2026-11-01 04:00:00\n\t\n\t\nStage change\n\n\nDemo Sub Assembly Two\n\t\nConsume\n\t\n2\n\t\nEach/Piece\n\t\n0\n\t\nBOSS_MFG_ROUTING_A_10\n\t\n\t\n2026-11-01 04:00:00\n\t\n\t\nStage change\n\n\nDemo Raw Material 1\n\t\nConsume\n\t\n4\n\t\nEach/Piece\n\t\n0.05\n\t\nBOSS_MFG_ROUTING_A_20\n\t\n\t\n2026-11-01 04:00:00\n\t\n\t\nStage change\nDraft changes\nadd\nAdd component\nexpand_less\n\nReleased values and draft edits are separate. Approval starts the dated lines; it does not change stock or released runs.\n\nComponent\n\t\nRole\n\t\nQuantity\n\t\nUnit\n\t\nScrap factor\n\t\nRemove\n\t\nReplaces\n\t\nApproval history\nexpand_less\nEffective from\n\t\nApprover\n\t\nReason\n\t\nDecision\n\n\n2026-11-01 04:00:00\n\t\nManufacturing Method approver\n\t\nDemo method released\n\t\nBOSS_MFG_MRD_BOM_PILOT\nMethod discussion and files\nexpand_less\nopen_in_new\nFiles (0)\nupload\nUpload\nexpand_less\nNo files yet. Drop files here or use Upload.\nopen_in_new\nChatter\nBill of materials BOSS_MFG_BOM_PILOT\nforum\nDiscuss\nexpand_less\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nedit_note\nLog\nOnly people who can see this record\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\nNo messages yet",
+  "links": [
+    [
+      "Stage change",
+      "/qapps/Manufacturing/BillsOfMaterials/BillOfMaterialsDetail/Overview?appRoot=Manufacturing&organizationPartyId=ORG_ZIZI_RETAIL&productBomId=BOSS_MFG_BOM_PILOT&productId=DEMO_1_1&workEffortId=BOSS_MFG_ROUTING_A&selectedBomItemId=BOSS_MFG_BOM_PILOT_1&_openDialog=BomItemDialog"
+    ],
+    [
+      "Stage change",
+      "/qapps/Manufacturing/BillsOfMaterials/BillOfMaterialsDetail/Overview?appRoot=Manufacturing&organizationPartyId=ORG_ZIZI_RETAIL&productBomId=BOSS_MFG_BOM_PILOT&productId=DEMO_1_1&workEffortId=BOSS_MFG_ROUTING_A&selectedBomItemId=BOSS_MFG_BOM_PILOT_2&_openDialog=BomItemDialog"
+    ],
+    [
+      "Stage change",
+      "/qapps/Manufacturing/BillsOfMaterials/BillOfMaterialsDetail/Overview?appRoot=Manufacturing&organizationPartyId=ORG_ZIZI_RETAIL&productBomId=BOSS_MFG_BOM_PILOT&productId=DEMO_1_1&workEffortId=BOSS_MFG_ROUTING_A&selectedBomItemId=BOSS_MFG_BOM_PILOT_3&_openDialog=BomItemDialog"
+    ]
+  ],
+  "reviewer": "manufacturing.method",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

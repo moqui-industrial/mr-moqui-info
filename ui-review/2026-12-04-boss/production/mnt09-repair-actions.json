@@ -1,0 +1,19 @@
+{
+  "path": "/qapps/Maintenance/WorkOrders/WorkOrderDetail/Overview",
+  "body": "Work order\nWork orders\n100011\nWarranty repair of serial MNT_SPEC_VISIT-SN · claim MNT_SPEC_VISIT_CLAIM\nRepair spec unit VISIT · Repair spec VISIT · Corrective, Warranty repair · priority 5\nCustomer repair for Repair spec customer VISIT · claim MNT_SPEC_VISIT_CLAIM\nApproved\nplay_arrow\nStart\nconversion_path\nLifecycle\nvideo_call\nAdd video call\nshare_location\nShare my location with the customer\nmore_horiz\nMore\narrow_drop_down\nOverview\nProcedure\nTime\nParts\nPurchasing\nDowntime\nFiles\nConversation\nHistory\nWork\nexpand_less\n\nTest and replace the start capacitor\n\nFact\n\t\nValue\n\n\nEquipment\n\t\nRepair spec unit VISIT\n\n\nOrganization\n\t\nRepair spec VISIT\n\n\nKind\n\t\nCorrective\n\n\nType\n\t\nWarranty repair\n\n\nSource\n\t\nCustomer repair\n\n\nPriority\n\t\n5\n\n\nEstimated hours\n\t\nNot estimated\n\n\nMaintenance record\n\t\nCreated\nCustomer repair\ndescription\n Intervention report\nexpand_less\nFact\n\t\nValue\n\n\nCustomer\n\t\nRepair spec customer VISIT\n\n\nClaim\n\t\nMNT_SPEC_VISIT_CLAIM · Repair spec VISIT: the unit trips on start (Submitted)\n\n\nDecision\n\t\nRejected\n\n\nCharge\n\t\nThe customer agreed\n\n\nEquipment\n\t\nBOSS_MNT_COMP_MODEL · Air compressor AC-200 · serial MNT_SPEC_VISIT-SN\n\n\nOwner\n\t\nRepair spec customer VISIT (the customer keeps it)\n\n\nIntervention report\n\t\nNot stored yet\nTeam and technicians\nexpand_less\nAssigned\n\t\nAs\n\t\nSince\n\n\nRepair spec mnt.spec.visit.tech\n\t\nTechnician\n\t\n2026-12-04 15:57",
+  "links": [
+    [
+      "share_location Share my location with the customer",
+      "/qapps/Maintenance/WorkOrders/ShareLocation?workEffortId=100011"
+    ],
+    [
+      "description Intervention report",
+      "/qapps/Maintenance/WorkOrders/InterventionReport?workEffortId=100011"
+    ]
+  ],
+  "reviewer": "mnt.spec.visit.tech",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "path": "/qapps/Maintenance/WorkOrders/InterventionReport",
+  "body": "Intervention report\nWork orders\narrow_back\n Back to the work order\nprint\nPrint\npicture_as_pdf\nPDF\ninventory\nStored report\nsave\nStore for the customer\n\nStored 2026-12-04 16:15: Customer Service sends it from the claim.\n\nIntervention report\n\nRepair spec LOCAL · Work order 100022\n\nCustomer\tRepair spec customer LOCAL\nClaim\tMNT_SPEC_LOCAL_CLAIM · Repair spec LOCAL: the unit trips on start (Rejected)\nEquipment\tRepair spec unit LOCAL · BOSS_MNT_COMP_MODEL · Air compressor AC-200 · serial MNT_SPEC_LOCAL-SN\nTechnicians\tRepair spec mnt.spec.local.tech\nStarted\t2026-12-04 16:15\nFinished\t2026-12-04 16:15\nStatus\tComplete\nWork done\n\nWarranty repair of serial MNT_SPEC_LOCAL-SN · claim MNT_SPEC_LOCAL_CLAIM\n\nReplace capacitor for the synthetic service visit\n\nOutcome: Repaired · The equipment is Available for use\n\nParts\n\nNo part was used.\n\nLabor\n\nNo time is recorded.\n\nAcknowledgment\n\nNo acknowledgment is attached.\n\nAs of 2026-12-04 16:15 · mnt.spec.local.tech",
+  "links": [
+    [
+      "arrow_back Back to the work order",
+      "/qapps/Maintenance/WorkOrders/WorkOrderDetail/Overview?workEffortId=100022"
+    ],
+    [
+      "print Print",
+      "/qapps/Maintenance/WorkOrders/InterventionReport?workEffortId=100022&renderMode=html-print"
+    ],
+    [
+      "picture_as_pdf PDF",
+      "/apps/Maintenance/WorkOrders/InterventionReport/reportPdf?workEffortId=100022"
+    ],
+    [
+      "inventory Stored report",
+      "/apps/Maintenance/WorkOrders/InterventionReport/reportPdf?workEffortId=100022&stored=true"
+    ]
+  ],
+  "reviewer": "mnt.spec.local.tech",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

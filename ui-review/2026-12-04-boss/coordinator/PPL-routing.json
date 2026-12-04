@@ -1,0 +1,23 @@
+{
+  "before": {
+    "actor": "people.payroll",
+    "rendered_links": [
+      "Run link //People/Payroll/PayRunDetail?payrollRunId=100000",
+      "Back link //People/Payroll/PayRuns"
+    ],
+    "destinations": [],
+    "network": "Requests outside the isolated origin were blocked by the review browser."
+  },
+  "after": {
+    "actor": "people.payroll",
+    "rendered_links": [
+      "Before click /qapps/People/Payroll/PayRunDetail?payrollRunId=100000&state=PrnReview",
+      "Back /qapps/People/Payroll/PayRuns"
+    ],
+    "destinations": [
+      "/qapps/People/Payroll/PayRunDetail",
+      "/qapps/People/Payroll/PayRuns"
+    ],
+    "network": "Requests outside the isolated origin were blocked by the review browser."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "CS-26-published",
+  "user": "customerservice.admin",
+  "route": "CustomerService/Settings/FeedbackForms",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/CustomerService/Settings/FeedbackForms",
+      "text": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nFeedback forms\n\nThe questions a customer answers once a case is resolved. A form changes by dated questions and options, so earlier answers keep the questions they answered.\n\nadd\nNew feedback form\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nexpand_less\nForm\n\t\nPurpose\n\t\nState\n\t\nVersion\n\t\nRating\n\t\nAssigned\n\t\nAnswers\n\n\nRetail case feedback\nAsked an hour after a case is resolved\n\t\nCase feedback\n\t\nPublished\n\t\nVersion 1 · since 4 Dec 2026\n\t\n1–5\n\t\nSent for resolved cases\n\t\n1",
+      "links": [
+        {
+          "label": "Retail case feedback",
+          "path": "/qapps/CustomerService/Settings/FeedbackFormDetail"
+        }
+      ]
+    },
+    {
+      "label": "Open published form",
+      "path": "/qapps/CustomerService/Settings/FeedbackFormDetail",
+      "text": "Survey form\nSettings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nFeedback form\nRetail case feedback\nCase feedback · rating 1–5 · published 4 Dec 2026 15:36 · sent for resolved cases\nPublished\nmore_horiz\nMore\narrow_drop_down\nAll feedback forms\nQuestions\nadd\nAdd question\nexpand_less\nQuestion\n\t\nOptions\n\t\nState\n\t\n\n\nHow satisfied are you with how we handled your request?\nChoice buttons · Required\n\t\n1 - Very dissatisfied, 2 - Dissatisfied, 3 - Neither, 4 - Satisfied, 5 - Very satisfied\n\t\nSince 4 Dec 2026 15:36\n\t\nedit\nEdit\nblock\nEnd\n\n\nWhat mattered most?\nChoice list\n\t\nWhether my problem was solved, How quickly it was handled, How we kept me informed, Something else\n\t\nSince 4 Dec 2026 15:36\n\t\nedit\nEdit\nblock\nEnd\n\n\nAnything you would like to tell us?\nLong text\n\t\n\t\nSince 4 Dec 2026 15:36\n\t\nedit\nEdit\nblock\nEnd\n\n\nYou may contact me about my answer\nCheckboxes\n\t\nYes\n\t\nSince 4 Dec 2026 15:36\n\t\nedit\nEdit\nblock\nEnd\nOptions and scores\nexpand_less\nQuestion\n\t\nValue\n\t\nLabel\n\t\nScore\n\t\nState\n\t\n\n\nHow satisfied are you with how we handled your request?\n\t\n1\n\t\n1 - Very dissatisfied\n\t\n1\n\t\nPublished\n\t\nblock\nEnd\n\n\nHow satisfied are you with how we handled your request?\n\t\n2\n\t\n2 - Dissatisfied\n\t\n2\n\t\nPublished\n\t\nblock\nEnd\n\n\nHow satisfied are you with how we handled your request?\n\t\n3\n\t\n3 - Neither\n\t\n3\n\t\nPublished\n\t\nblock\nEnd\n\n\nHow satisfied are you with how we handled your request?\n\t\n4\n\t\n4 - Satisfied\n\t\n4\n\t\nPublished\n\t\nblock\nEnd\n\n\nHow satisfied are you with how we handled your request?\n\t\n5\n\t\n5 - Very satisfied\n\t\n5\n\t\nPublished\n\t\nblock\nEnd\n\n\nWhat mattered most?\n\t\nsolved\n\t\nWhether my problem was solved\n\t\n\t\nPublished\n\t\nblock\nEnd\n\n\nWhat mattered most?\n\t\nspeed\n\t\nHow quickly it was handled\n\t\n\t\nPublished\n\t\nblock\nEnd\n\n\nWhat mattered most?\n\t\ncommunication\n\t\nHow we kept me informed\n\t\n\t\nPublished\n\t\nblock\nEnd\n\n\nWhat mattered most?\n\t\nother\n\t\nSomething else\n\t\n\t\nPublished\n\t\nblock\nEnd\n\n\nYou may contact me about my answer\n\t\nY\n\t\nYes\n\t\n\t\nPublished\n\t\nblock\nEnd\nRules\nexpand_less\n\t\nQuestion\n\t\nWhen\n\t\n\t\nValue\n\t\nState\n\t\n\t\n\n\nShow\narrow_drop_down\n\t\nQuestion\nHow satisfied are you with how we handled your request?\narrow_drop_down\n\t\nWhen\nHow satisfied are you with how we handled your request?\narrow_drop_down\n\t\nis answered\narrow_drop_down\n\t\nValue\narrow_drop_down\n\t\n\t\nAdd\n\t\nPreview: what the customer answers\nexpand_less\nHow satisfied are you with how we handled your request?\n1 - Very dissatisfied\n2 - Dissatisfied\n3 - Neither\n4 - Satisfied\n5 - Very satisfied\nWhat mattered most?\nWhether my problem was solved\narrow_drop_down\nAnything you would like to tell us?\nYou may contact me about my answer\nYes\n\nThe customer's page (the Support app's Feedback) asks the published questions with these rules, and the server checks the answer again.\n\nWho may change and read it\nexpand_less\nWho\n\t\nMay\n\t\nBy\n\n\nService administrators of its organization\n\t\nChange and publish the form\n\t\nSupport policy edit (SUPPORT_POLICY_EDIT)\n\n\nService managers\n\t\nRead the answers and their comments, follow up low scores\n\t\nSupport case manage (SUPPORT_CASE_MANAGE)\n\n\nThe follow-up team\n\t\nRead the answers of the follow-ups it is given; comments only when the customer agreed to be contacted\n\t\nIts team membership\n\n\nThe customer\n\t\nAnswer once, from the invitation link\n\t\nThe invitation link (Support app, Feedback)",
+      "links": [
+        {
+          "label": "All feedback forms",
+          "path": "/qapps/CustomerService/Settings/FeedbackForms"
+        }
+      ]
+    },
+    {
+      "label": "Back",
+      "path": "/qapps/CustomerService/Settings/FeedbackForms",
+      "text": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nFeedback forms\n\nThe questions a customer answers once a case is resolved. A form changes by dated questions and options, so earlier answers keep the questions they answered.\n\nadd\nNew feedback form\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nexpand_less\nForm\n\t\nPurpose\n\t\nState\n\t\nVersion\n\t\nRating\n\t\nAssigned\n\t\nAnswers\n\n\nRetail case feedback\nAsked an hour after a case is resolved\n\t\nCase feedback\n\t\nPublished\n\t\nVersion 1 · since 4 Dec 2026\n\t\n1–5\n\t\nSent for resolved cases\n\t\n1",
+      "links": [
+        {
+          "label": "Retail case feedback",
+          "path": "/qapps/CustomerService/Settings/FeedbackFormDetail"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "renderedTheme": "dev qapps desktop no-touch body--light",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "requestedColorScheme": "light"
+}

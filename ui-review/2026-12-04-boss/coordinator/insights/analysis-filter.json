@@ -1,0 +1,36 @@
+{
+  "id": "analysis-filter",
+  "user": "insights.author",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "options": [
+        "assetId",
+        "assetTypeEnumId",
+        "availableToPromiseTotal",
+        "expectedEndOfLife",
+        "facilityId",
+        "locationSeqId",
+        "ownerPartyId",
+        "productId",
+        "quantityOnHandTotal",
+        "receivedDate",
+        "statusId"
+      ],
+      "alerts": [],
+      "name": "Filter choices for the loaded Inventory dataset",
+      "path": "/qapps/Insights/ReportBuilder/Analysis",
+      "text": "Explore\nAnalysis\nDatasets\nSource\nexpand_less\nDataset\nInventory\ncancel\narrow_drop_down\nMeasure\nCount of records\narrow_drop_down\nOf\narrow_drop_down\nOver time\narrow_drop_down\nGroup by\narrow_drop_down\nThen by\narrow_drop_down\nOnly where\narrow_drop_down\nIs\nFrom\nThrough\nRun"
+    },
+    {
+      "options": [],
+      "alerts": [],
+      "name": "Filtered result across accessible Inventory records",
+      "path": "/qapps/Insights/ReportBuilder/Analysis",
+      "text": "Explore\nAnalysis\nDatasets\nSource\nexpand_less\nDataset\nInventory\ncancel\narrow_drop_down\nMeasure\nCount of records\narrow_drop_down\nOf\narrow_drop_down\nOver time\narrow_drop_down\nGroup by\narrow_drop_down\nThen by\narrow_drop_down\nOnly where\nfacilityId\ncancel\narrow_drop_down\nIs\nFrom\nThrough\nRun\nResult\nopen_in_new\nSave analysis\nexpand_less\n\nComputed from 2 records you may read, 2026-11-04 to 2026-12-04.\n\nGroup\n\t\nValue\n\n\nAll records\n\t\ncount 2"
+    }
+  ]
+}

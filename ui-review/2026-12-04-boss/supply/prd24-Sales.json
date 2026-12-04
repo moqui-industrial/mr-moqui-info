@@ -1,0 +1,99 @@
+{
+  "url": "/qapps/Sales/Agreements/PriceLists/PriceListDetail?priceListId=BOSS_PRICE_LIST&productIds=BOSS_PRD_OWN&runEffectivePrices=true",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Agreements\nCustomer prices\nPrice lists\nRecurring orders\nSubscriptions\nServices catalog policy\n\nEffective policy at 2026-12-04 16:11:26\n\npublished\nmore_horiz\nMore\narrow_drop_down\nList policy\nexpand_less\nList ID\nName\nOrganization\nDirection\nCurrency\nPurpose\nState\nEffective from\nThrough\nStore\nAgreement\nAgreement item\nVendor\nCustomer\nParty classification\nGeography\nRules effective at the selected date\nexpand_less\nevent\nAs of\naccess_time\nInclude all dates\narrow_drop_down\nRead rules\nSequence\n\t\nRule ID\n\t\nSelection\n\t\nMin qty\n\t\nMax qty\n\t\nUnit\n\t\nBase\n\t\nPercent\n\t\nAdjustment\n\t\nRounding\n\t\nFloor\n\t\nCeiling\n\t\nFrom\n\t\nThrough\n\t\n\n\n10\n\t\nBOSS_PRICE_RULE\n\t\nBOSS_PRD_OWN\n\t\n1\n\t\n\t\nEach/Piece\n\t\nPptCurrent\n\t\n-10\n\t\n0\n\t\n0.05\n\t\n\t\n\t\n2026-01-01 05:00:00\n\t\n\t\nExplain a transaction price\nResolved product prices\nexpand_less\nevent\nAs of\naccess_time\nQuantity\nQuantity unit\nProduct IDs\nResolve prices\n\n1 product · 2026-12-04T16:11:26.401Z · quantity 1\n\nPrint resolved prices\nDownload resolved prices PDF\nProduct\n\t\nName\n\t\nQuantity\n\t\nUnit\n\t\nPrice\n\t\nCurrency\n\t\nResult\n\n\nBOSS_PRD_OWN\n\t\nServices catalog sample\n\t\n1\n\t\nEach/Piece\n\t\n13.5\n\t\nUSD\n\t\nAvailable",
+  "links": [
+    [
+      "Explain a transaction price",
+      "/qapps/Sales/Products/PriceExplain?appRoot=Sales&priceListId=BOSS_PRICE_LIST&organizationPartyId=ORG_ZIZI_SERVICES&direction=sales"
+    ],
+    [
+      "Print resolved prices",
+      "/apps/Sales/Agreements/PriceLists/PriceListDetail/effectiveOutput?priceListId=BOSS_PRICE_LIST&asOfDate=1796400686400&quantity=1&productIds=BOSS_PRD_OWN&quantityUomId="
+    ],
+    [
+      "Download resolved prices PDF",
+      "/apps/Sales/Agreements/PriceLists/PriceListDetail/effectiveOutput?priceListId=BOSS_PRICE_LIST&asOfDate=1796400686400&quantity=1&productIds=BOSS_PRD_OWN&quantityUomId=&outputFormat=pdf"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "more_horiz\nMore\narrow_drop_down"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "event"
+    ],
+    [
+      "asOfDate",
+      "As of"
+    ],
+    [
+      null,
+      "access_time"
+    ],
+    [
+      null,
+      "Include all dates"
+    ],
+    [
+      "submitButton",
+      "Read rules"
+    ],
+    [
+      null,
+      "Explain a transaction price"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "event"
+    ],
+    [
+      "asOfDate",
+      "As of"
+    ],
+    [
+      null,
+      "access_time"
+    ],
+    [
+      "quantity",
+      "Quantity"
+    ],
+    [
+      "quantityUomId",
+      "Quantity unit"
+    ],
+    [
+      "submitButton",
+      "Resolve prices"
+    ],
+    [
+      null,
+      "Print resolved prices"
+    ],
+    [
+      null,
+      "Download resolved prices PDF"
+    ]
+  ],
+  "user": "catalog.price.read",
+  "errors": [],
+  "date": "2026-12-04T16:11:27.039Z"
+}

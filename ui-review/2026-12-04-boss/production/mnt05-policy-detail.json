@@ -1,0 +1,23 @@
+{
+  "path": "/qapps/Maintenance/Scheduling/ResourcePolicyDetail",
+  "body": "Booking policy\nResources\nBooking requests\nBlackouts\nResource calendar\nBoard room\n\nNot managed: approved by its approvers\n\nFacility recordBlackouts\nBooking policy\nexpand_less\n\nNot managed: it is booked at once, or by its approvers when it has any. Save a policy to manage it.\n\nBookable\nBookable\narrow_drop_down\nBooked\nApproved by its approvers\narrow_drop_down\nLongest booking (minutes)\nBooked up to (days ahead)\nTime zone\narrow_drop_down\nOver another booking\nNever\narrow_drop_down\nevent\nFrom\naccess_time\nWhy it changes\nSave policy\nApprovers\nperson_add\nAdd approver\nexpand_less\nApprover\n\t\nFrom\n\t\nUntil\n\t\n\n\nBob Developer\n\t\n2026-11-04 06:00\n\t\n\t\nperson_remove\nEnd\nAvailability in the next two weeks\nevent_busy\n Blackouts\nexpand_less\nState\n\t\nWhat\n\t\nFrom\n\t\nUntil\n\n\nPending approval\n\t\nBusy\n\t\n2026-12-06 15:00\n\t\n2026-12-06 17:00",
+  "links": [
+    [
+      "Facility record",
+      "/qapps/Maintenance/Facilities/FacilityDetail/Overview?facilityId=BOSS_DEMO_ROOM_BOARD"
+    ],
+    [
+      "Blackouts",
+      "/qapps/Maintenance/Scheduling/Blackouts?facilityId=BOSS_DEMO_ROOM_BOARD"
+    ],
+    [
+      "event_busy Blackouts",
+      "/qapps/Maintenance/Scheduling/Blackouts?facilityId=BOSS_DEMO_ROOM_BOARD"
+    ]
+  ],
+  "reviewer": "maint.resources",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

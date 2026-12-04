@@ -1,0 +1,115 @@
+{
+  "path": "/qapps/Projects/Requests/List",
+  "body": "Requests\nsupport\nNew request\nfiber_new\nNew · 2\nperson\nAssigned to me · 3\nrate_review\nTo review · 4\nthumb_up\nAccepted · 2\npending\nIn progress · 1\nedit_note\nMine · 0\ninventory\nClosed · 0\nselect_all\nAll · 7\nNew · 2\nexpand_less\nview_list\nview_kanban\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\ndownload\nExport\narrow_drop_down\n1-2 / 2\nmore_vert\n\t\nId \narrow_drop_up\n \narrow_drop_down\n\t\nRequest \narrow_drop_up\n \narrow_drop_down\nType\n\t\nStatus \narrow_drop_up\n \narrow_drop_down\nPriority \narrow_drop_up\n \narrow_drop_down\n\t\nCustomer\nAssignee\n\t\nProject \narrow_drop_up\n \narrow_drop_down\nChannel\n\t\nDue \narrow_drop_up\n \narrow_drop_down\nWork\n\t\nUpdated \narrow_drop_up\n \narrow_drop_down\n\n\n\t\nBOSS_DEMO_PREQ_ACME2\n\t\nThe sign-in page is slow on phones\nBug Fix\n\t\nSubmitted\n3\n\t\nAnother Company Making Everything\nUnassigned\n\t\nAcme customer portal\napps\nApp\n\t\n\t\nDec 4\n\n\n\t\nBOSS_DEMO_PREQ_TRIAGE\n\t\nBring over the tickets of the old tracker\nProposal\n\t\nSubmitted\n5\n\t\nUnassigned\n\t\n—\napps\nApp\n\t\n\t\nDec 4\n1-2 / 2",
+  "links": [
+    [
+      "fiber_new New · 2",
+      "/qapps/Projects/Requests/List?list=new"
+    ],
+    [
+      "person Assigned to me · 3",
+      "/qapps/Projects/Requests/List?list=assigned"
+    ],
+    [
+      "rate_review To review · 4",
+      "/qapps/Projects/Requests/List?list=review"
+    ],
+    [
+      "thumb_up Accepted · 2",
+      "/qapps/Projects/Requests/List?list=accepted"
+    ],
+    [
+      "pending In progress · 1",
+      "/qapps/Projects/Requests/List?list=progress"
+    ],
+    [
+      "edit_note Mine · 0",
+      "/qapps/Projects/Requests/List?list=mine"
+    ],
+    [
+      "inventory Closed · 0",
+      "/qapps/Projects/Requests/List?list=closed"
+    ],
+    [
+      "select_all All · 7",
+      "/qapps/Projects/Requests/List?list=all"
+    ],
+    [
+      "arrow_drop_up",
+      "/qapps/Projects/Requests/List?list=new&orderByField=requestId"
+    ],
+    [
+      "arrow_drop_down",
+      "/qapps/Projects/Requests/List?list=new&orderByField=-requestId"
+    ],
+    [
+      "arrow_drop_up",
+      "/qapps/Projects/Requests/List?list=new&orderByField=requestName"
+    ],
+    [
+      "arrow_drop_down",
+      "/qapps/Projects/Requests/List?list=new&orderByField=-requestName"
+    ],
+    [
+      "arrow_drop_up",
+      "/qapps/Projects/Requests/List?list=new&orderByField=statusId"
+    ],
+    [
+      "arrow_drop_down",
+      "/qapps/Projects/Requests/List?list=new&orderByField=-statusId"
+    ],
+    [
+      "arrow_drop_up",
+      "/qapps/Projects/Requests/List?list=new&orderByField=priority"
+    ],
+    [
+      "arrow_drop_down",
+      "/qapps/Projects/Requests/List?list=new&orderByField=-priority"
+    ],
+    [
+      "arrow_drop_up",
+      "/qapps/Projects/Requests/List?list=new&orderByField=rootWorkEffortId"
+    ],
+    [
+      "arrow_drop_down",
+      "/qapps/Projects/Requests/List?list=new&orderByField=-rootWorkEffortId"
+    ],
+    [
+      "arrow_drop_up",
+      "/qapps/Projects/Requests/List?list=new&orderByField=responseRequiredDate"
+    ],
+    [
+      "arrow_drop_down",
+      "/qapps/Projects/Requests/List?list=new&orderByField=-responseRequiredDate"
+    ],
+    [
+      "arrow_drop_up",
+      "/qapps/Projects/Requests/List?list=new&orderByField=lastUpdatedStamp"
+    ],
+    [
+      "arrow_drop_down",
+      "/qapps/Projects/Requests/List?list=new&orderByField=-lastUpdatedStamp"
+    ],
+    [
+      "BOSS_DEMO_PREQ_ACME2",
+      "/qapps/Projects/Requests/RequestDetail?requestId=BOSS_DEMO_PREQ_ACME2"
+    ],
+    [
+      "The sign-in page is slow on phones",
+      "/qapps/Projects/Requests/RequestDetail?requestId=BOSS_DEMO_PREQ_ACME2"
+    ],
+    [
+      "BOSS_DEMO_PREQ_TRIAGE",
+      "/qapps/Projects/Requests/RequestDetail?requestId=BOSS_DEMO_PREQ_TRIAGE"
+    ],
+    [
+      "Bring over the tickets of the old tracker",
+      "/qapps/Projects/Requests/RequestDetail?requestId=BOSS_DEMO_PREQ_TRIAGE"
+    ]
+  ],
+  "reviewer": "john.doe",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

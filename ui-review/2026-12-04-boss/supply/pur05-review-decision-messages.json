@@ -1,0 +1,24 @@
+{
+  "form": "ApprovePurchaseRequest",
+  "fields": [
+    {
+      "form": "ApprovePurchaseRequest",
+      "disabled": false
+    }
+  ],
+  "seen": [
+    "warning\nError: OPERATION_KEY_REQUIRED: An operation key of at most 40 characters is required\nX",
+    "warning\nError: OPERATION_KEY_REQUIRED: An operation key of at most 40 characters is required\nX",
+    "warning\nError: OPERATION_KEY_REQUIRED: An operation key of at most 40 characters is required\nX"
+  ],
+  "request": [
+    [
+      "/apps/Purchasing/Requests/RequestDetail/decidePurchaseRequest",
+      400
+    ]
+  ],
+  "dialog": [
+    "Approve purchase request 100013\nclose\nBudget override reason\nApprove (one approval)"
+  ],
+  "current": "/qapps/Purchasing/Requests/RequestDetail"
+}

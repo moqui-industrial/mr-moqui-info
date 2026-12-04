@@ -1,0 +1,42 @@
+{
+  "id": "CS-14-version",
+  "user": "customerservice.admin",
+  "route": "CustomerService/Settings/CaseTemplates",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/CustomerService/Settings/CaseTemplates",
+      "text": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nCase templates\n\nThe fields a case of a queue asks for, each customer-visible or internal, and the conditions that show or require them.\n\nadd\nNew template\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nexpand_less\nTemplate\n\t\nState\n\t\nUsed by\n\t\nFields\n\t\nPublished\n\t\nChanged\n\n\nDefective product\nA product that does not work: what it is, its serial and when it started.\n\t\nPublished\n\t\nSupport\n\t\n3 customer-visible, 1 internal\n\t\n1 Jan 1970 00:00\n\t\n4 Dec 2026 15:36\n\n\nWarranty claim\nA product under warranty that does not work: its serial, the fault and how it was used.\n\t\nPublished\n\t\n\t\n3 customer-visible, 1 internal\n\t\n1 Jan 1970 00:00\n\t\n4 Dec 2026 15:36",
+      "links": [
+        {
+          "label": "Defective product",
+          "path": "/qapps/CustomerService/Settings/CaseTemplates"
+        },
+        {
+          "label": "Warranty claim",
+          "path": "/qapps/CustomerService/Settings/CaseTemplates"
+        }
+      ]
+    },
+    {
+      "label": "Open template",
+      "path": "/qapps/CustomerService/Settings/CaseTemplates",
+      "text": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nCase template\nDefective product\nUsed by Support · published 1 Jan 1970 00:00\nPublished\nmore_horiz\nMore\narrow_drop_down\nAll case templates\nFields\nadd\nAdd field\nexpand_less\nField\n\t\nWho sees it\n\t\nOptions\n\t\nState\n\t\n\n\nWhat kind of product is it?\nChoice buttons\n\t\nCustomer-visible\n\t\nEquipment (a thermostat or controller), A filter or supply, Something else\n\t\nSince 1 Jan 1970 00:00\n\t\nedit\nEdit\nblock\nEnd\n\n\nSerial number\nShort text\n\t\nCustomer-visible\n\t\n\t\nSince 1 Jan 1970 00:00\n\t\nedit\nEdit\nblock\nEnd\n\n\nWhen did the problem start?\nDate\n\t\nCustomer-visible\n\t\n\t\nSince 1 Jan 1970 00:00\n\t\nedit\nEdit\nblock\nEnd\n\n\nFirst assessment\nLong text\n\t\nInternal\n\t\n\t\nSince 1 Jan 1970 00:00\n\t\nedit\nEdit\nblock\nEnd\nConditions\nexpand_less\n\t\nField\n\t\nWhen\n\t\n\t\nValue\n\t\nState\n\t\n\t\n\n\nShow\narrow_drop_down\n\t\nField\nSerial number\narrow_drop_down\n\t\nWhen\nWhat kind of product is it?\narrow_drop_down\n\t\nis\narrow_drop_down\n\t\nValue\nEquipment (a thermostat or controller)\ncancel\narrow_drop_down\n\t\nSince 1 Jan 1970 00:00\n\t\nSave\n\t\nblock\nEnd\n\n\nRequire\narrow_drop_down\n\t\nField\nSerial number\narrow_drop_down\n\t\nWhen\nWhat kind of product is it?\narrow_drop_down\n\t\nis\narrow_drop_down\n\t\nValue\nEquipment (a thermostat or controller)\ncancel\narrow_drop_down\n\t\nSince 1 Jan 1970 00:00\n\t\nSave\n\t\nblock\nEnd\n\n\nShow\narrow_drop_down\n\t\nField\nWhat kind of product is it?\narrow_drop_down\n\t\nWhen\nWhat kind of product is it?\narrow_drop_down\n\t\nis\narrow_drop_down\n\t\nValue\narrow_drop_down\n\t\n\t\nAdd\n\t\nPreview: the agent's form\nexpand_less\nWhat kind of product is it?\nEquipment (a thermostat or controller)\nA filter or supply\nSomething else\nevent\nWhen did the problem start?\nFirst assessment\nCheck these values\nPreview: the customer's form\nexpand_less\nCustomer-visible field\n\t\nKind\n\n\nWhat kind of product is it?\n\t\nChoice buttons\n\n\nSerial number\n\t\nShort text\n\n\nWhen did the problem start?\n\t\nDate\n\n1 internal field(s) are never shown or sent to the customer.",
+      "links": [
+        {
+          "label": "All case templates",
+          "path": "/qapps/CustomerService/Settings/CaseTemplates"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "renderedTheme": "dev qapps desktop no-touch body--light",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "requestedColorScheme": "light"
+}

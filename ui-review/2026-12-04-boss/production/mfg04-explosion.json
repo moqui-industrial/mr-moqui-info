@@ -1,0 +1,15 @@
+{
+  "path": "/qapps/Manufacturing/BillsOfMaterials/BillOfMaterialsDetail/BillOfMaterialsExplosion",
+  "body": "PILOT\nLine A pilot assembly\n\nBase 1 Each/Piece · Routing Line A assembly\n\nReleased\nMethod\nPILOT · Line A pilot assembly\ncancel\narrow_drop_down\nevent\nReview at date\naccess_time\nShow method\nsend\nRequest release\nmore_horiz\nMore\narrow_drop_down\nCompare dates\nExplosion\nMethod\nRouting\nWhere used\nBOM explosion\nprint\nPrint\nevent\nAs of date\naccess_time\nRequired output\nOutput unit\nEach/Piece\ncancel\narrow_drop_down\nStock facility\narrow_drop_down\nRequirements\nStop at stocked subassemblies\narrow_drop_down\nShow report\nRecord\n\t\nFinding\naccount_tree\nview_list\nunfold_more\nExpand\narrow_drop_down\nComponent\tLevel\tName\tNet\tWith scrap\tUnit\tInventory quantity\tInventory unit\tConversion\tChosen method\tStocked subassembly\tRequirement\tComplete\tStandard estimate\tCost currency\n\nchevron_right\nDEMO_SA_1\n\t\n1\n\t\nDemo Sub Assembly One\n\t\n1\n\t\n1\n\t\nEach/Piece\n\t\n1\n\t\nOTH_ea\n\t\n1\n\t\n\t\nfalse\n\t\ntrue\n\t\ntrue\n\t\t\n\nchevron_right\nDEMO_SA_2\n\t\n1\n\t\nDemo Sub Assembly Two\n\t\n2\n\t\n2\n\t\nEach/Piece\n\t\n2\n\t\nOTH_ea\n\t\n1\n\t\n\t\nfalse\n\t\ntrue\n\t\ntrue\n\t\t\n\nchevron_right\nDEMO_RM_1\n\t\n1\n\t\nDemo Raw Material 1\n\t\n4\n\t\n4.20\n\t\nEach/Piece\n\t\n4.20\n\t\nOTH_ea\n\t\n1\n\t\n\t\nfalse\n\t\ntrue\n\t\ntrue\n\t\t\n\nBuildable from selected facility: Unavailable\n\nQuantities only. The report creates no supply and does not post stock.",
+  "links": [
+    [
+      "print Print",
+      "/qapps/Manufacturing/BillsOfMaterials/BillOfMaterialsDetail/BillOfMaterialsExplosion?appRoot=Manufacturing&asOfDate=2026-12-04+15%3A42%3A19&organizationPartyId=ORG_ZIZI_RETAIL&productBomId=BOSS_MFG_BOM_PILOT&productId=DEMO_1_1&quantity=1&quantityUomId=OTH_ea&workEffortId=BOSS_MFG_ROUTING_A&renderMode=html-print"
+    ]
+  ],
+  "reviewer": "manufacturing.method",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

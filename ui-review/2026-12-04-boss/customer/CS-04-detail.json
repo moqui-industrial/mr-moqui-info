@@ -1,0 +1,169 @@
+{
+  "id": "CS-04-detail",
+  "user": "customerservice.agent",
+  "route": "CustomerService/Cases/Cases",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/CustomerService/Cases/Cases",
+      "text": "Cases\nNew case\nChannel sessions\nCases\n\nAssigned to me\n\nadd\nNew case\ncheck\nAssigned to me\nNew/unassigned\nWaiting for customer\nNeeds response\nSLA risk\nRecently resolved\nAll permitted\nexpand_less\nview_list\nview_kanban\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\nmore_vert\n\t\nCase \narrow_drop_up\n \narrow_drop_down\n\t\nCustomer\n\t\nQueue\n\t\nStatus\n\t\nPriority\n\t\nAssignee\n\t\nType\n\t\nChannel\n\t\nDue\n\t\nService level\n\t\nUpdated\n\t\nTags\n\t\n\n\n\t\nBOSS_CS_CASE_THERMO\nThermostat shows the wrong temperature\n\t\nJoe Q Public\n\t\nSupport\n\t\nNew\n\t\nHigh (3)\n\t\nService Agent\n\t\nSupport\n\t\nPhone\n\t\n30 Nov 2026 23:00\n\t\nResponse overdue since 27 Nov 2026 17:00\n\t\n4 Dec 2026 15:36\n\t\nProduct issue\n\t\nflag\nChange status",
+      "links": [
+        {
+          "label": "add\nNew case",
+          "path": "/qapps/CustomerService/Cases/NewCase"
+        },
+        {
+          "label": "check\nAssigned to me",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "New/unassigned",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "Waiting for customer",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "Needs response",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "SLA risk",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "Recently resolved",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "All permitted",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "arrow_drop_up",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "arrow_drop_down",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "BOSS_CS_CASE_THERMO",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        }
+      ]
+    },
+    {
+      "label": "Open assigned case",
+      "path": "/qapps/CustomerService/Cases/CaseDetail",
+      "text": "Request\nCases\nNew case\nChannel sessions\narrow_back\n Cases\nBOSS_CS_CASE_THERMO\nThermostat shows the wrong temperature\nJoe Q Public · Support · Support · by Phone · opened 2 Nov 2026 15:30\nNew\nThe customer sees: Received\nCustomer\nJoe Q Public\nPriority\nHigh (3)\nQueue\nSupport\nAssignee\nService Agent\nDue\n30 Nov 2026 23:00\ntask_alt\nResolve\nperson_add\nAssign\nmore_horiz\nMore\narrow_drop_down\nFirst response: Breached\nDue Fri 27 Nov 2026 11:00\n0 min left\nResolution: Breached\nDue Mon 30 Nov 2026 17:00\n0 min left\ncheck\nConversation\nSaved reply\nOverview\nWork\nFiles\nService level\nKnowledge\ncall\nLog a call\nopen_in_new\nChatter\nRequest BOSS_CS_CASE_THERMO\nforum\nDiscuss\nexpand_less\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nTo (people here)\narrow_drop_down\nSubject\nMessage\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nsend\nSend\nmail\nEmail…\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\n6 MIN AGO\nhistory\nperson\nSystem · Change\nStatus\nSet to Submitted\nNOV 2 16:20\nsticky_note_2\nSA\nService Agent · Note\nmore_horiz\n\nInternal: this is the October batch; if calibrating does not help, replace it.\n\nNOV 2 16:15\nmail\nSA\nService Agent · Email → Joe Public\nSent\nmore_horiz\nYour thermostat reading\n\nHello Joe Public,\n\nA new thermostat can read up to three degrees high on its first day. If it still does, open Settings, choose Calibrate and enter the temperature of a room thermometer.\n\nWe can also replace it under order BOSS_CS_SO_DELIVERED.\n\nRecent cases of Joe Q Public\nexpand_less\nCase\n\t\nStatus\n\n\n100011\nClient walk thermostat 1796398638018\n\t\nResolved\n\n\n100003\nReplacement filter arrived damaged\n\t\nResolved\n\n\nBOSS_CS_CASE_FILTERS\nWhen do the replacement filters ship?\n\t\nNew",
+      "links": [
+        {
+          "label": "arrow_back\n Cases",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "check\nConversation",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "Saved reply",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "Overview",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "Work",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "Files",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "Service level",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "Knowledge",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "100011",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "100003",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "BOSS_CS_CASE_FILTERS",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        }
+      ]
+    },
+    {
+      "label": "Back",
+      "path": "/qapps/CustomerService/Cases/Cases",
+      "text": "Cases\nNew case\nChannel sessions\nCases\n\nAssigned to me\n\nadd\nNew case\ncheck\nAssigned to me\nNew/unassigned\nWaiting for customer\nNeeds response\nSLA risk\nRecently resolved\nAll permitted\nexpand_less\nview_list\nview_kanban\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\nmore_vert\n\t\nCase \narrow_drop_up\n \narrow_drop_down\n\t\nCustomer\n\t\nQueue\n\t\nStatus\n\t\nPriority\n\t\nAssignee\n\t\nType\n\t\nChannel\n\t\nDue\n\t\nService level\n\t\nUpdated\n\t\nTags\n\t\n\n\n\t\nBOSS_CS_CASE_THERMO\nThermostat shows the wrong temperature\n\t\nJoe Q Public\n\t\nSupport\n\t\nNew\n\t\nHigh (3)\n\t\nService Agent\n\t\nSupport\n\t\nPhone\n\t\n30 Nov 2026 23:00\n\t\nResponse overdue since 27 Nov 2026 17:00\n\t\n4 Dec 2026 15:36\n\t\nProduct issue\n\t\nflag\nChange status",
+      "links": [
+        {
+          "label": "add\nNew case",
+          "path": "/qapps/CustomerService/Cases/NewCase"
+        },
+        {
+          "label": "check\nAssigned to me",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "New/unassigned",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "Waiting for customer",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "Needs response",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "SLA risk",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "Recently resolved",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "All permitted",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "arrow_drop_up",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "arrow_drop_down",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "BOSS_CS_CASE_THERMO",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "renderedTheme": "dev qapps desktop no-touch body--light",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "requestedColorScheme": "light"
+}

@@ -1,0 +1,119 @@
+path /apps/Manufacturing/Planning/ProductionScheduleTui
+title Manufacturing ▸ Planning ▸ Production schedule
+focus dialog ScheduleTuiMoveDialog "Move operation"
+overlay none
+ ≡ Manufacturing ▸ Planning ▸ Production schedule                                     manufacturing.schedule  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Supply planning  2:Production schedule  3:Capacity
+ Production schedule
+ 2026-12-04 00:00 to 2026-12-18 00:00 · Ziziwork Retail Warehouse
+ [[[ Move… ]]]  Show conflicts (0)
+ ┌─ Work centers ─────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Work center     Slots Calendar         Offline                                                                   │
+ │ ─────────────────────────────────────────────────                                                                  │
+ │   Assembly line A 2     Work calendar                                                                              │
+ │   Assembly line B 1     No work calendar                                                                           │
+ │   Rows 1–2 of 2 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Operations by work center ────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Work center     Operation     Work order                  When          Hours Status   Conflicts                 │
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────                │
+ │   Assembly line A Assemble      Make 1 Demo Product One-One Not scheduled  0.05 Approved                           │
+ │   Assembly line B Test and pack Make 1 Demo Product One-One Not scheduled  0.15 Approved                           │
+ │   Rows 1–2 of 2 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ Dragging bars is in the browser's schedule; Move here previews and applies the same change.
+  (16 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Manufacturing/Planning/ProductionScheduleTui
+title Manufacturing ▸ Planning ▸ Production schedule
+focus dialog ScheduleTuiMoveDialog "Move operation"
+overlay none
+ ≡ Manufacturing ▸ Planning ▸ Production schedule                                     manufacturing.schedule  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Supply planning  2:Production schedule  3:Capacity
+ Production schedule
+ 2026-12-04 00:00 to 2026-12-18 00:00 · Ziziwork Retail Warehouse
+ [[[ Move… ]]]  Show conflicts (0)
+ ┌─ Work centers ─────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Work center     Slots Calendar         Offline                                                                   │
+ │ ─────────────────────────────────────────────────                                                                  │
+ │   Assembly line A 2     Work calendar                                                                              │
+ │   Assembly line B 1     No work calendar                                                                           │
+ │   Rows 1–2 of 2 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Operations by work center ────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Work center     Operation     Work order                  When          Hours Status   Conflicts                 │
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────                │
+ │   Assembly line A Assemble      Make 1 Demo Product One-One Not scheduled  0.05 Approved                           │
+ │   Assembly line B Test and pack Make 1 Demo Product One-One Not scheduled  0.15 Approved                           │
+ │   Rows 1–2 of 2 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ Dragging bars is in the browser's schedule; Move here previews and applies the same change.
+  (16 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+>#1 dialog    ScheduleTuiMoveDialog        Move operation
+ #2 link      widgets/container/link       Show conflicts (0)
+ #3 list      ScheduleTuiLanes             ScheduleTuiLanes (2 rows)
+ #4 list      ScheduleTuiRows              ScheduleTuiRows (2 rows)
+--- ok
+path /apps/Manufacturing/WorkCenters/ResourceCalendarTui
+title Manufacturing ▸ Work centers ▸ Calendar
+focus list ResourceAgenda "ResourceAgenda"
+overlay none
+ ≡ Manufacturing ▸ Work centers ▸ Calendar                                            manufacturing.schedule  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Centers  2:Equipment  3:Calendar  4:Downtime
+ Work centers at Ziziwork Retail Warehouse: 2026-12-04 to 2026-12-17
+   When             What       Title
+ ──────────────────────────────────────────────────────────
+ ▌ 2026-12-04 11:00 Work hours Day shift · Assembly line A
+   2026-12-07 11:00 Work hours Day shift · Assembly line A
+   2026-12-08 11:00 Work hours Day shift · Assembly line A
+   2026-12-09 11:00 Work hours Day shift · Assembly line A
+   2026-12-10 11:00 Work hours Day shift · Assembly line A
+   2026-12-11 11:00 Work hours Day shift · Assembly line A
+   2026-12-14 11:00 Work hours Day shift · Assembly line A
+   2026-12-15 11:00 Work hours Day shift · Assembly line A
+   2026-12-16 11:00 Work hours Day shift · Assembly line A
+   Rows 1–9 of 9 · Page 1/1
+  (21 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+path /apps/Manufacturing/WorkCenters/ResourceCalendarTui
+title Manufacturing ▸ Work centers ▸ Calendar
+focus list ResourceAgenda "ResourceAgenda"
+overlay none
+ ≡ Manufacturing ▸ Work centers ▸ Calendar                                            manufacturing.schedule  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Centers  2:Equipment  3:Calendar  4:Downtime
+ Work centers at Ziziwork Retail Warehouse: 2026-12-04 to 2026-12-17
+   When             What       Title
+ ──────────────────────────────────────────────────────────
+ ▌ 2026-12-04 11:00 Work hours Day shift · Assembly line A
+   2026-12-07 11:00 Work hours Day shift · Assembly line A
+   2026-12-08 11:00 Work hours Day shift · Assembly line A
+   2026-12-09 11:00 Work hours Day shift · Assembly line A
+   2026-12-10 11:00 Work hours Day shift · Assembly line A
+   2026-12-11 11:00 Work hours Day shift · Assembly line A
+   2026-12-14 11:00 Work hours Day shift · Assembly line A
+   2026-12-15 11:00 Work hours Day shift · Assembly line A
+   2026-12-16 11:00 Work hours Day shift · Assembly line A
+   Rows 1–9 of 9 · Page 1/1
+  (21 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+>#1 list      ResourceAgenda               ResourceAgenda (9 rows)
+--- ok
+closed
+--- ok

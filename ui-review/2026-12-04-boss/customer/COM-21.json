@@ -1,0 +1,47 @@
+{
+  "id": "COM-21",
+  "user": "commerce.manager",
+  "route": "Commerce/Promotions/Promotions",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/Commerce/Promotions/Promotions",
+      "text": "Promotions\nPromotion codes\nPromotions\nadd\nNew promotion\nStore\narrow_drop_down\nDescription or ID\nRule\narrow_drop_down\nCode\narrow_drop_down\nState\narrow_drop_down\nFind\nexpand_less\n1-2 / 2\nPromotion\n\t\nStore\n\t\nRule\n\t\nFrom\n\t\nThrough\n\t\nOrder\n\t\nUse limits\n\t\nUses\n\t\nState\n\n\nBuy 1 Get 1 Half Off\n\t\nZiziwork Retail Store\n\t\nBuy X Get Y at Z% Discount\n\t\n\t\n\t\n10\n\t\n2 uses per order · 4 uses per customer · 10 uses in all\n\t\n0\n\t\nCurrent\n\n\n20% Discount for New Customers\n\t\nZiziwork Retail Store\n\t\nNew Customer Discount\n\t\n\t\n\t\n99\n\t\nNo limit\n\t\n0\n\t\nCurrent\n1-2 / 2",
+      "links": [
+        {
+          "label": "Buy 1 Get 1 Half Off",
+          "path": "/qapps/Commerce/Promotions/PromotionDetail"
+        },
+        {
+          "label": "20% Discount for New Customers",
+          "path": "/qapps/Commerce/Promotions/PromotionDetail"
+        }
+      ]
+    },
+    {
+      "label": "Open offer",
+      "path": "/qapps/Commerce/Promotions/PromotionDetail",
+      "text": "Promotion\nPromotions\nPromotion codes\nPopcNewCustomer\n20% Discount for New Customers\n\nZiziwork Retail Store · New Customer Discount · No code needed\n\nCurrent\nNo limit · 0 uses on 0 orders · changed 2026-12-04 15:36\nmore_horiz\nMore\narrow_drop_down\nPromotion\nexpand_less\nDescription\nOrder\nevent\nFrom\naccess_time\nevent\nThrough\naccess_time\nNeeds a promotion code\nFree ground shipping\nUses per order\nUses per customer\nUses in all\nReason for a change\nSave\n\nEach limit is counted again over the placed orders when an order is placed; an order past one is refused until it is repriced.\n\nRule values\nexpand_less\nValue\n\t\nWhat it does\n\t\nSet to\n\t\n\n\ndiscountPercent\n\t\nRequired. Discount percent for new customers as a plain number like 10 or 25.\n\t\n20\n\t\nedit\nSet\n\n\nitemsWithPromo\n\t\nIf true apply to product item quantities that already have another promotion (defaults to false)\n\t\n\t\nedit\nSet\n\n\nincludeNonConsumer\n\t\nIf true apply when customer has a customer classification other than Consumer (defaults to false)\n\t\n\t\nedit\nSet\n\n\nrequireAccountForWeb\n\t\nIf true (default) for Web orders only apply if the customer has a User Account\n\t\n\t\nedit\nSet\nProducts\nadd\nAdd product\nexpand_less\nProduct\n\t\nID\n\t\nApplies\n\t\n\nNo product is named: the rule applies to every product.\n\nRedemptions\nexpand_less\nOrder\n\t\nPlaced\n\t\nCustomer\n\t\nCode\n\t\nUses\n\t\nDiscount\n\t\nStatus\n\nNo placed order has used this promotion.",
+      "links": []
+    },
+    {
+      "label": "Back",
+      "path": "/qapps/Commerce/Promotions/Promotions",
+      "text": "Promotions\nPromotion codes\nPromotions\nadd\nNew promotion\nStore\narrow_drop_down\nDescription or ID\nRule\narrow_drop_down\nCode\narrow_drop_down\nState\narrow_drop_down\nFind\nexpand_less\n1-2 / 2\nPromotion\n\t\nStore\n\t\nRule\n\t\nFrom\n\t\nThrough\n\t\nOrder\n\t\nUse limits\n\t\nUses\n\t\nState\n\n\nBuy 1 Get 1 Half Off\n\t\nZiziwork Retail Store\n\t\nBuy X Get Y at Z% Discount\n\t\n\t\n\t\n10\n\t\n2 uses per order · 4 uses per customer · 10 uses in all\n\t\n0\n\t\nCurrent\n\n\n20% Discount for New Customers\n\t\nZiziwork Retail Store\n\t\nNew Customer Discount\n\t\n\t\n\t\n99\n\t\nNo limit\n\t\n0\n\t\nCurrent\n1-2 / 2",
+      "links": [
+        {
+          "label": "Buy 1 Get 1 Half Off",
+          "path": "/qapps/Commerce/Promotions/PromotionDetail"
+        },
+        {
+          "label": "20% Discount for New Customers",
+          "path": "/qapps/Commerce/Promotions/PromotionDetail"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "requestedColorScheme": "light"
+}

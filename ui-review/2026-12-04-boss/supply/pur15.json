@@ -1,0 +1,103 @@
+{
+  "url": "/qapps/Purchasing/Orders/OrderDetail?orderId=BOSS_PUR_PO_ACK",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Order\nPurchase orders\nAcknowledgements\nPurchase order BOSS_PUR_PO_ACK\nBrightline Components\nFastener restock · Ziziwork Retail & Wholesale · Revision 3 · total $200.00\ncheck\nOpen (Tentative)\nchevron_right\ncheck\nPlaced by Customer\nchevron_right\ncheck\nApproved\nchevron_right\nSent\nchevron_right\nCompleted\noutgoing_mail\nSend\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nDetails\nexpand_less\nBuyer: Ziziwork Retail & Wholesale\nSupplier: Brightline Components\nReceive at: Ziziwork Retail Warehouse\nCurrency: USD\nEntered 2026-10-28 04:00\nPlaced 2026-10-28 04:00\nApproved 2026-10-29 04:00\nApprovals · 0\nexpand_less\n\nBudget withheld\n\nStep\n\t\nApprover\n\t\nState\n\n\nstep 1 of 1\n\t\nA purchase approver\n\t\nWaiting\nDecision\n\t\nRevision\n\t\nBy\n\t\nWhen\n\nNo approval decision yet.\n\nLines · 1\nexpand_less\n#\n\t\nProduct\n\t\nOrdered\n\t\nCancelled\n\t\nReceived\n\t\nBilled\n\t\nPrice\n\t\nAmount\n\t\nRequired by\n\t\n\n\n01\n\t\nDEMO_1_1 · Demo Product One-One\nDemo product one-one\n\t\n20\n\t\n\t\n0\n\t\n0\n\t\n$10.00\n\t\n$200.00\n\t\n2026-11-20 05:00\n\t\n \nTotal $200.00\nRevisions · 3\nedit_note\nChange order\nexpand_less\nRevision\n\t\nWhen\n\t\nChanges\n\t\nSent\n\n\nRevision 3 (current)\n\t\n2026-12-04 15:36\n\t\n\t\n \n\n\nRevision 2\n\t\n2026-12-04 15:36\n\t\n\t\n \n\n\nRevision 1\n\t\n2026-12-04 15:36\n\t\nAs entered\n\t\n \nSupplier acknowledgement\nmark_email_read\nRecord acknowledgement\nnotifications\nSend reminder\nexpand_less\nNot acknowledged yet\n#\n\t\nProduct\n\t\nOrdered\n\t\nRequired by\n\t\nPromised\n\t\n\n\n01\n\t\nDEMO_1_1 · Demo Product One-One\n\t\n20\n\t\n2026-11-20 05:00\n\t\n\t\nevent\nPromise\nReceipts and inspection\nlocal_shipping\nExpected receipt (ASN)\nexpand_less\nLine\n\t\nProduct\n\t\nReceipt\n\t\nExpected\n\t\nReceived\n\t\nAccepted\n\t\nRejected\n\t\nHeld\n\t\nTo come\n\t\nUnit\n\t\nState\n\n\nBOSS_PUR_PO_ACK:01\n\t\nDemo Product One-One\n\t\n \n\t\n20\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n20\n\t\n\t\nLate\nBills and match · 0\nupload_file\nUpload supplier bill\nexpand_less\nBill\n\t\nStatus\n\t\nMatch\n\t\nBill date\n\t\nTotal\n\t\nUnpaid\n\nNo bill is matched to this order yet.\n\nReturns\nassignment_return\nReturn to supplier\nexpand_less\n\nNothing of this order has gone back to the supplier.\n\nReturn\n\t\nStatus\n\t\nQuantity\n\t\nDispatch\n\t\nCredit and replacement\nDocuments and emails\nexpand_less\nDocument\n\t\nKind\n\t\nStored\nSent revision\n\t\nTo\n\t\nStatus\n\t\nWhen\n\nNot sent yet; its PDF is kept here once it is.\n\nHistory\nexpand_less\nWhen\n\t\nChanged\n\t\nFrom\n\t\nTo\n\t\nBy\n\n\n2026-12-04 15:36\n\t\nRevision\n\t\n2\n\t\n3\n\t\n\n\n2026-12-04 15:36\n\t\nRevision\n\t\n\t\n1\n\t\n\n\n2026-12-04 15:36\n\t\nLine 01 Description\n\t\n\t\nDemo product one-one\n\t\n\n\n2026-12-04 15:36\n\t\nStatus\n\t\n\t\nSent\n\t\n\n\n2026-12-04 15:36\n\t\nLine 01 Price\n\t\n\t\n10\n\t\n\n\n2026-12-04 15:36\n\t\nRevision\n\t\n1\n\t\n2\n\t\n\n\n2026-12-04 15:36\n\t\nLine 01 Quantity\n\t\n\t\n20\n\t",
+  "links": [
+    [
+      "print\nPrint",
+      "/apps/Purchasing/Orders/OrderDetail/printOrder?orderId=BOSS_PUR_PO_ACK"
+    ],
+    [
+      "assignment_return\nReturn to supplier",
+      "/qapps/Purchasing/Returns/SupplierReturns?orderId=BOSS_PUR_PO_ACK&newOrderId=BOSS_PUR_PO_ACK"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "outgoing_mail\nSend"
+    ],
+    [
+      null,
+      "print\nPrint"
+    ],
+    [
+      null,
+      "more_horiz\nMore\narrow_drop_down"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "edit_note\nChange order"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "mark_email_read\nRecord acknowledgement"
+    ],
+    [
+      null,
+      "notifications\nSend reminder"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "event\nPromise"
+    ],
+    [
+      null,
+      "local_shipping\nExpected receipt (ASN)"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "upload_file\nUpload supplier bill"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "assignment_return\nReturn to supplier"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ]
+  ],
+  "user": "purchasing.buyer",
+  "errors": [],
+  "date": "2026-12-04T15:41:44.434Z"
+}

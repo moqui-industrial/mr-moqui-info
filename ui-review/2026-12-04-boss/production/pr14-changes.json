@@ -1,0 +1,15 @@
+{
+  "path": "/qapps/Projects/Code/MergeRequestDetail/Changes",
+  "body": "merge\n!1\nExpand and collapse rows (IRON-3)\ncheck\nDraft\nchevron_right\nOpen\nchevron_right\nMerged\nfolder_data\niron\ncall_split\nIRON-3-expand-collapse\narrow_forward\ncall_merge\nmain\nJD\nJoe Developer\nopened Dec 3, 2026 10:36 AM\nmore_horiz\nMore\narrow_drop_down\nOverview\nCommits\nChanges\n2 files+10−1· 1 open thread· 0/2 viewed\nUnified\nSide by side\nrate_review\nSubmit review\nplay_arrow\nfolder\nsrc\nadd_box\nkeys.js\n+5\n−0\ndraft\ntree.js\n1\n+5\n−1\nexpand_more\nsrc/keys.js\nAdded\n+5\n−0\nViewed\n@@ −0,0 +1,5 @@\n\t\nadd\n1\t+\t// the tree's keys\n\t\nadd\n2\t+\texport function onKey(event, row, toggle) {\n\t\nadd\n3\t+\t    if (event.key === 'ArrowRight' && !row.expanded) toggle(row)\n\t\nadd\n4\t+\t    if (event.key === 'ArrowLeft' && row.expanded) toggle(row)\n\t\nadd\n5\t+\t}\nexpand_more\nsrc/tree.js\nModified\n+5\n−1\nViewed\n@@ −4,8 +4,12 @@\n4\t\nadd\n4\t\t        .then((response) => response.json())\n5\t\nadd\n5\t\t}\n6\t\nadd\n6\t\t\n7\t\nadd\n\t−\t// a row opens to its children and closes again\n\t\nadd\n7\t+\tconst expanded = new Set(JSON.parse(localStorage.getItem('tree.expanded') || '[]'))\n\nJD\nJohn Doe Dec 3, 10:36 PM\n\nShould the open rows be kept per project? Two projects' trees share this key now.\n\nJD\nJoe Developer Dec 4, 3:24 AM\n\nGood point: I will add the project to the key.\n\nreply\nReply\ncheck\nResolve\n\n\t\nadd\n8\t+\t\n\t\nadd\n9\t+\t// a row opens to its children and closes again, and is remembered\n8\t\nadd\n10\t\texport function toggle(row) {\n9\t\nadd\n11\t\t    row.expanded = !row.expanded\n\t\nadd\n12\t+\t    if (row.expanded) expanded.add(row.id); else expanded.delete(row.id)\n\t\nadd\n13\t+\t    localStorage.setItem('tree.expanded', JSON.stringify([...expanded]))\n10\t\nadd\n14\t\t    return row.expanded ? loadLevel(row.id) : Promise.resolve([])\n11\t\nadd\n15\t\t}",
+  "links": [
+    [
+      "folder_data iron",
+      "/qapps/Projects/Code/RepositoryDetail?repositoryId=iron"
+    ]
+  ],
+  "reviewer": "joe.developer",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

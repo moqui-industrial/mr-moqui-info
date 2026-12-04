@@ -1,0 +1,59 @@
+{
+  "url": "/qapps/Warehouse/Counts/CountEntry?physicalInventoryId=BOSS_WH_COUNT",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Count\nCounts\nEnter counts\narrow_back\n Count BOSS_WH_COUNT\nBOSS_WH_COUNT\nCycle count: location 01020301\n\nZiziwork Retail Warehouse · Blind · Assigned to Warehouse Counts · Planned 2026-10-15 04:00 · Planned\n\n0 of 1 lines counted\n\nIn Progress\nadd_box\nFound stock\nupload_file\nImport counts\nsend\nSubmit for review\nLocation\narrow_drop_down\nProduct\narrow_drop_down\nNot yet counted\nNot yet counted\nShow lines\nLine\n\t\nLocation\n\t\nProduct\n\t\nStock\n\t\nCounted\n\t\nSkip because\n\t\nComments\n\t\nState\n\t\n\n\n100000\n\t\n01020301\n\t\nLot-tracked sealant\n\t\nBOSS_WH_LOT_AVAIL · lot SEAL-2026-A\n\t\nCounted\n\t\nSkip because\narrow_drop_down\n\t\nComments\n\t\nTo count\n\t\n\nSave counts",
+  "links": [
+    [
+      "arrow_back\n Count BOSS_WH_COUNT",
+      "/qapps/Warehouse/Counts/CountDetail?physicalInventoryId=BOSS_WH_COUNT"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "add_box\nFound stock"
+    ],
+    [
+      null,
+      "upload_file\nImport counts"
+    ],
+    [
+      null,
+      "send\nSubmit for review"
+    ],
+    [
+      null,
+      "Location"
+    ],
+    [
+      null,
+      "Product"
+    ],
+    [
+      "submit",
+      "Show lines"
+    ],
+    [
+      "quantity_0",
+      "Counted"
+    ],
+    [
+      null,
+      "Skip because"
+    ],
+    [
+      "comments_0",
+      "Comments"
+    ],
+    [
+      "submitButton",
+      "Save counts"
+    ]
+  ],
+  "user": "warehouse.count",
+  "errors": [],
+  "date": "2026-12-04T15:44:38.554Z"
+}

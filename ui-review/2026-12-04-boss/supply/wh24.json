@@ -1,0 +1,54 @@
+{
+  "url": "/qapps/Warehouse/Shipping/Ship?shipmentId=BOSS_WH_SHIP_SHIP",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Shipments\nPack\nShip\nPackage tracking\nShip\n\nShipment BOSS_WH_SHIP_SHIP to Joe Q Public\n\nPacked · 2 packages\n· Test Carrier Ground Parcel\nmore_horiz\nMore\narrow_drop_down\n\nNot ready to ship: Package 01, 02 has no label or tracking code\n\nAddresses\nfact_check\nCheck address\nexpand_less\n\nFrom Ziziwork Retail Warehouse: Ziziwork Retail & Wholesale, 51 W. Center St., Orem, USA_UT, 84057, USA\n\nTo: Joe Q. Public, 1350 E. Flamingo Rd., Las Vegas, USA_NV, 89119, USA · Not checked\n\nGateway: Test carrier (deterministic rates and labels) (test)\n\nRates · 6\nexpand_less\nCarrier\n\t\nMethod\n\t\nRate\n\t\nDays\n\t\nRated by\n\t\n\n\nTest Carrier\n\t\nGround Parcel\n\t\n14 USD\n\t\n3 days\n\t\nTest carrier (deterministic rates and labels) (test)\n\t\nlabel\nBuy labels\n\n\nTest Carrier\n\t\nSecond Day\n\t\n28.4 USD\n\t\n2 days\n\t\nTest carrier (deterministic rates and labels) (test)\n\t\nlabel\nBuy labels\n\n\nTest Carrier\n\t\nNext Day Standard\n\t\n52 USD\n\t\n1 day\n\t\nTest carrier (deterministic rates and labels) (test)\n\t\nlabel\nBuy labels\n\n\nNo carrier\n\t\nCustomer Pick Up\n\t\n0 USD\n\t\n\t\nLocal rules\n\t\n\n\nNo carrier\n\t\nGround Parcel\n\t\n0 USD\n\t\n\t\nLocal rules\n\t\n\n\nNo carrier\n\t\nNext Day Standard\n\t\n0 USD\n\t\n\t\nLocal rules\n\t\nLabels · 0 of 2\nlabel\nBuy labels\nassignment_return\nReturn labels\nexpand_less\nPackage\n\t\nBox\n\t\nWeight\n\t\nContents\n\t\nLabel\n\t\nTracking\n\t\nLast request\n\t\nLast print\n\t\n\n\n01\n\t\nSmall carton\n\t\n1.5 lb\n\t\n1 × Ship demo bracket\n\t\nNo label\n\t\n\t\n\t\n\t\n\n\n02\n\t\nSmall carton\n\t\n2 lb\n\t\n1 × Ship demo bracket\n\t\nNo label\n\t\n\t\n\t\n\t",
+  "links": [],
+  "controls": [
+    [
+      null,
+      "more_horiz\nMore\narrow_drop_down"
+    ],
+    [
+      "submit",
+      "fact_check\nCheck address"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      "submit",
+      "label\nBuy labels"
+    ],
+    [
+      "submit",
+      "label\nBuy labels"
+    ],
+    [
+      "submit",
+      "label\nBuy labels"
+    ],
+    [
+      "submit",
+      "label\nBuy labels"
+    ],
+    [
+      "submit",
+      "assignment_return\nReturn labels"
+    ],
+    [
+      null,
+      "expand_less"
+    ]
+  ],
+  "user": "warehouse.ship",
+  "errors": [],
+  "date": "2026-12-04T15:42:49.492Z"
+}

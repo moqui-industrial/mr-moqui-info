@@ -1,0 +1,94 @@
+{
+  "id": "SAL-04-hold",
+  "user": "sales.rep",
+  "route": "Sales/Orders/Orders",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/Sales/Orders/Orders",
+      "text": "Orders\nadd\nNew order\nRecent\nAwaiting approval\nHeld\nTo fulfill\nPart fulfilled\nTo invoice\nDrafts\nCancelled\nsearch\nFind Options\nview_column\nColumns\nNo results found\nList: Recent\nclear\nmore_vert\n\t\nOrder\nId\n\t\nCustomer\n\t\nKind\n\t\nState\n\t\nTotal\n\t\nShipped\nBilled\n\t\nPlaced\n\t\nOwner\n\t\nOrganization\n\nNo orders in this list · Create one with New order",
+      "links": [
+        {
+          "label": "Recent",
+          "path": "/qapps/Sales/Orders/Orders"
+        },
+        {
+          "label": "Awaiting approval",
+          "path": "/qapps/Sales/Orders/Orders"
+        },
+        {
+          "label": "Held",
+          "path": "/qapps/Sales/Orders/Orders"
+        },
+        {
+          "label": "To fulfill",
+          "path": "/qapps/Sales/Orders/Orders"
+        },
+        {
+          "label": "Part fulfilled",
+          "path": "/qapps/Sales/Orders/Orders"
+        },
+        {
+          "label": "To invoice",
+          "path": "/qapps/Sales/Orders/Orders"
+        },
+        {
+          "label": "Drafts",
+          "path": "/qapps/Sales/Orders/Orders"
+        },
+        {
+          "label": "Cancelled",
+          "path": "/qapps/Sales/Orders/Orders"
+        }
+      ]
+    },
+    {
+      "label": "Orders held",
+      "path": "/qapps/Sales/Orders/Orders",
+      "text": "Orders\nadd\nNew order\nRecent\nAwaiting approval\nHeld\nTo fulfill\nPart fulfilled\nTo invoice\nDrafts\nCancelled\nsearch\nFind Options\nview_column\nColumns\nNo results found\nList: Held\nclear\nmore_vert\n\t\nOrder\nId\n\t\nCustomer\n\t\nKind\n\t\nState\n\t\nTotal\n\t\nShipped\nBilled\n\t\nPlaced\n\t\nOwner\n\t\nOrganization\n\nNo orders in this list · Create one with New order",
+      "links": [
+        {
+          "label": "Recent",
+          "path": "/qapps/Sales/Orders/Orders"
+        },
+        {
+          "label": "Awaiting approval",
+          "path": "/qapps/Sales/Orders/Orders"
+        },
+        {
+          "label": "Held",
+          "path": "/qapps/Sales/Orders/Orders"
+        },
+        {
+          "label": "To fulfill",
+          "path": "/qapps/Sales/Orders/Orders"
+        },
+        {
+          "label": "Part fulfilled",
+          "path": "/qapps/Sales/Orders/Orders"
+        },
+        {
+          "label": "To invoice",
+          "path": "/qapps/Sales/Orders/Orders"
+        },
+        {
+          "label": "Drafts",
+          "path": "/qapps/Sales/Orders/Orders"
+        },
+        {
+          "label": "Cancelled",
+          "path": "/qapps/Sales/Orders/Orders"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "renderedTheme": "dev qapps desktop no-touch body--light",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "requestedColorScheme": "light"
+}

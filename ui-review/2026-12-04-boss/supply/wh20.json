@@ -1,0 +1,42 @@
+{
+  "url": "/qapps/Warehouse/Picking/PickLocationMoves",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Picklists\nCreate picklists\nPick\nPick-face moves\nPick-face moves\n\nChoose a facility on Warehouse Home to see its pick faces.\n\nBelow minimum · 0\nexpand_less\nProduct\n\t\nPick face\n\t\nOn hand\n\t\nMinimum\n\t\nFrom bulk\n\t\nMove\n\t\n\nNo pick face is below its minimum with bulk stock to refill it.\n\nReserved outside pick locations · 0\nexpand_less\nOrder\n\t\nProduct\n\t\nFrom\n\t\nPick face\n\t\nAt the pick face\n\t\nReserved\n\t\n\nEvery reservation is at a pick location.\n\nQuick move to a pick face\nexpand_less\nAsset\nQuantity\nPick face\nMove",
+  "links": [],
+  "controls": [
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      "assetId",
+      "Asset"
+    ],
+    [
+      "quantity",
+      "Quantity"
+    ],
+    [
+      "toLocationSeqId",
+      "Pick face"
+    ],
+    [
+      "submit",
+      "Move"
+    ]
+  ],
+  "user": "warehouse.move",
+  "errors": [],
+  "date": "2026-12-04T15:42:25.122Z"
+}

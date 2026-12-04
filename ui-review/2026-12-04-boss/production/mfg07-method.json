@@ -1,0 +1,15 @@
+{
+  "path": "/qapps/Manufacturing/WorkOrders/NewWorkOrder",
+  "body": "New work order\ntask_alt\nWork orders\n1 Identity\n2 Method\n3 Review\nThe method of Demo Product One-One\nexpand_less\nBOM\nPILOT · Line A pilot assembly\narrow_drop_down\nevent\nMethod as of\naccess_time\nNext: review\n\nRouting: BOSS_MFG_ROUTING_A\n\narrow_back\nBack",
+  "links": [
+    [
+      "task_alt Work orders",
+      "/qapps/Manufacturing/WorkOrders/Find?facilityId=BOSS_MFG_LINE_A&productId=DEMO_1_1"
+    ]
+  ],
+  "reviewer": "manufacturing.plan",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

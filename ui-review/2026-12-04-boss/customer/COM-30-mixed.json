@@ -1,0 +1,24 @@
+{
+  "id": "COM-30-mixed",
+  "user": "commerce.channel",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "name": "Staged two synthetic rows and inspected preview",
+      "path": "/qapps/Commerce/Integrations/ChannelImport",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Integrations\nChannel import\nFeeds\nChannel import\nupload_file\nNew import\nBatch 100003: december-synthetic-orders.csv\nZiziwork Marketplace orders · Ziziwork Retail Store · Channel orders, CSV (one row per line) · Staged, not committed · prepared 2026-12-04 16:02\n1 new order, 1 will fail\n2. Preview\nexpand_less\nExternal ID\n\t\nOutcome\n\t\nOrder\n\t\nDetail\n\n\nDEC4-REVIEW-VALID-2\n\t\nNew order\n\t\n \n\t\n\n\nDEC4-REVIEW-INVALID-2\n\t\nWill fail\n\t\n \n\t\nLine 01: product NOT-A-DEMO-PRODUCT is not known\n3. Commit\nexpand_less\nReason\nCommit the batch"
+    },
+    {
+      "name": "Committed import result",
+      "path": "/qapps/Commerce/Integrations/ChannelImport",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Integrations\nChannel import\nFeeds\nChannel import\nupload_file\nNew import\nBatch 100003: december-synthetic-orders.csv\nZiziwork Marketplace orders · Ziziwork Retail Store · Channel orders, CSV (one row per line) · Consumed · prepared 2026-12-04 16:02 · committed 2026-12-04 16:02 by Commerce Channel operator\nReason: Disposable mixed import review\n1 applied, 1 failed\nResult\nexpand_less\nExternal ID\n\t\nOutcome\n\t\nOrder\n\t\nDetail\n\n\nDEC4-REVIEW-VALID-2\n\t\nApplied\n\t\n 100055\n\t\n\n\nDEC4-REVIEW-INVALID-2\n\t\nFailed, waiting to retry\n\t\n \n\t\nITEM_UNKNOWN: Line 01: product NOT-A-DEMO-PRODUCT is not known\nOpen the integration to retry failed orders"
+    }
+  ]
+}

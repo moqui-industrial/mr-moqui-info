@@ -1,0 +1,95 @@
+{
+  "url": "/qapps/Products/Prices/StandardCosts/Index?appRoot=Products&productStandardCostId=100000",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Prices\nPrice lists\nExplain price\nPrice history\nStandard costs\nCost roll-up\nCost history\nStandard costs\nProduct ID\nFacility\narrow_drop_down\nState\narrow_drop_down\nevent\nAs of date\naccess_time\nInclude all dates\nYes\narrow_drop_down\nFind estimates\nRoll up estimate\nCost history\nopen_in_new\nNew draft\nProduct\n\t\nState\n\t\nEffective from\n\t\nThrough\n\t\nBatch\n\t\nUnit\n\t\nMaterial\n\t\nLabor\n\t\nMachine\n\t\nOverhead\n\t\nTotal\n\t\nUnit estimate\n\t\nCurrency\n\t\nEstimate\n\n\nBOSS_PRD_OWN\n\t\napproved\n\t\n2026-12-04 15:55:09\n\t\n2026-12-04 15:57:44\n\t\n1\n\t\nea\n\t\n6.25\n\t\n0\n\t\n0\n\t\n0\n\t\n$6.25\n\t\n$6.25\n\t\nUSD\n\t\nOpen estimate\n\n\nBOSS_PRD_OWN\n\t\napproved\n\t\n2026-12-04 15:57:44\n\t\n\t\n1\n\t\nea\n\t\n6.25\n\t\n0\n\t\n0\n\t\n0\n\t\n$6.25\n\t\n$6.25\n\t\nUSD\n\t\nOpen estimate\nEstimate 100000 · approved\n\nCompare author approval under current catalog policy\n\nType\n\t\nComponent / source\n\t\nPath\n\t\nQuantity\n\t\nUnit\n\t\nRate\n\t\nAmount\n\t\nCurrency\n\t\nSource type\n\t\nSource\n\t\nEdit\n\t\nOutput allocation\n\n\nMaterial\n\t\nPlanned material\n\t\n\t\n1\n\t\nea\n\t\n6.25\n\t\n6.25\n\t\nUSD\n\t\n\t\n\t\n \n\t\nopen_in_new\nClone estimate\nApproved PDF\nPrint estimate",
+  "links": [
+    [
+      "Roll up estimate",
+      "/qapps/Products/Prices/CostRollup/Index?productId=BOSS_PRD_OWN&organizationPartyId=ORG_ZIZI_SERVICES"
+    ],
+    [
+      "Cost history",
+      "/qapps/Products/Prices/CostHistory/Index?productId=BOSS_PRD_OWN&organizationPartyId=ORG_ZIZI_SERVICES"
+    ],
+    [
+      "Open estimate",
+      "/qapps/Products/Prices/StandardCosts/Index?appRoot=Products&fromDate=1796399709437&organizationPartyId=ORG_ZIZI_SERVICES&priceUomId=USD&productId=BOSS_PRD_OWN&productStandardCostId=BOSS_COST_SAMPLE&state=approved&thruDate=1796399864712"
+    ],
+    [
+      "Open estimate",
+      "/qapps/Products/Prices/StandardCosts/Index?appRoot=Products&fromDate=1796399864712&organizationPartyId=ORG_ZIZI_SERVICES&priceUomId=USD&productId=BOSS_PRD_OWN&productStandardCostId=100000&state=approved"
+    ],
+    [
+      "Approved PDF",
+      "/apps/Products/Prices/StandardCosts/Index/approvedPdf?appRoot=Products&organizationPartyId=ORG_ZIZI_SERVICES&productId=BOSS_PRD_OWN&productStandardCostId=100000"
+    ],
+    [
+      "Print estimate",
+      "/apps/Products/Prices/StandardCosts/Index/estimatePrint?appRoot=Products&organizationPartyId=ORG_ZIZI_SERVICES&productId=BOSS_PRD_OWN&productStandardCostId=100000"
+    ]
+  ],
+  "controls": [
+    [
+      "productId",
+      "Product ID"
+    ],
+    [
+      null,
+      "Facility"
+    ],
+    [
+      null,
+      "State"
+    ],
+    [
+      null,
+      "event"
+    ],
+    [
+      "asOfDate",
+      "As of date"
+    ],
+    [
+      null,
+      "access_time"
+    ],
+    [
+      null,
+      "Include all dates"
+    ],
+    [
+      "submitButton",
+      "Find estimates"
+    ],
+    [
+      null,
+      "Roll up estimate"
+    ],
+    [
+      null,
+      "Cost history"
+    ],
+    [
+      null,
+      "open_in_new\nNew draft"
+    ],
+    [
+      null,
+      "open_in_new\nClone estimate"
+    ],
+    [
+      null,
+      "Approved PDF"
+    ],
+    [
+      null,
+      "Print estimate"
+    ]
+  ],
+  "user": "catalog.cost.approve",
+  "errors": [],
+  "date": "2026-12-04T15:57:46.364Z"
+}

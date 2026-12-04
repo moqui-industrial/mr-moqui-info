@@ -1,0 +1,39 @@
+{
+  "path": "/qapps/Manufacturing/WorkOrders",
+  "body": "Work orders\nNew work order\nadd\nplay_circle\nReady\nschedule\nLate\nblock\nBlocked\nperson\nMine\nDisassembly\nundo\nexpand_less\nview_list\nview_kanban\ncalendar_month\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\ndownload\nExport\narrow_drop_down\n1-3 / 3\nWork order\n\t\nName\n\t\nProduct\n\t\nPlanned\n\t\nGood\n\t\nRemaining\n\t\nDue\n\t\nPlant or line\n\t\nReadiness\n\t\nStatus\n\n\nBOSS_MFG_RUN_Q\n\t\nWelded frames\n\t\nDemo Product One-One\n\t\n2\n\t\n0\n\t\n2\n\t\n2026-11-06 22:00\n\t\nAssembly line A\n\t\n\t\nIn Progress\n\n\nBOSS_MFG_RUN_A\n\t\nDemo assemblies\n\t\n\t\n\t\n0\n\t\n0\n\t\n2026-11-12 22:00\n\t\nAssembly line A\n\t\nDraft\n\t\nIn Planning\n\n\nBOSS_WH_RUN\n\t\nCoated filters\n\t\nCoated filter\n\t\n4\n\t\n0\n\t\n4\n\t\n\t\nZiziwork Retail Warehouse\n\t\nReady\n\t\nApproved\n1-3 / 3",
+  "links": [
+    [
+      "play_circle Ready",
+      "/qapps/Manufacturing/WorkOrders/Find?ready=Y"
+    ],
+    [
+      "schedule Late",
+      "/qapps/Manufacturing/WorkOrders/Find?late=Y"
+    ],
+    [
+      "block Blocked",
+      "/qapps/Manufacturing/WorkOrders/Find?blocked=Y"
+    ],
+    [
+      "person Mine",
+      "/qapps/Manufacturing/WorkOrders/Find?mine=Y"
+    ],
+    [
+      "BOSS_MFG_RUN_Q",
+      "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/Overview?workEffortId=BOSS_MFG_RUN_Q"
+    ],
+    [
+      "BOSS_MFG_RUN_A",
+      "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/Overview?workEffortId=BOSS_MFG_RUN_A"
+    ],
+    [
+      "BOSS_WH_RUN",
+      "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/Overview?workEffortId=BOSS_WH_RUN"
+    ]
+  ],
+  "reviewer": "manufacturing.operate",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

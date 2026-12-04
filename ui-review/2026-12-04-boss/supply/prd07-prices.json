@@ -1,0 +1,107 @@
+{
+  "url": "/qapps/Products/Prices",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Prices\nPrice lists\nExplain price\nPrice history\nExplain price\nPrice scope\nexpand_less\nProduct\narrow_drop_down\nDirection\narrow_drop_down\nOrganization\narrow_drop_down\nType\narrow_drop_down\nPurpose\narrow_drop_down\nCurrency\narrow_drop_down\nevent\nEffective as of\naccess_time\nRows\nEffective rows\narrow_drop_down\nFind prices\nNew sales price\nNew supplier price\nPrice rows\nexpand_less\nview_column\nColumns\nfind_in_page\nSaved Finds\ndownload\nExport\narrow_drop_down\n1-3 / 3\nProduct\nName\n\t\nDirection\nType\n\t\nPrice\nCurrency\n\t\nMinimum quantity\nQuantity unit\n\t\nVendor\nCustomer\n\t\nStore\nAgreement\n\t\nEffective from\nThrough\n\t\nState\n\t\nStandard estimate\nMargin\nMargin %\n\t\nHistory\n\n\nBOSS_COM_PAID_MONTH\nMonthly membership\n\t\nsales\nCurrent Price\n\t\n$9.00\nUSD\n\t\n1\n \n\t\n \n \n\t\n \n\t\n2010-02-03 08:00:00\n\t\nEffective\n\t\t\nHistory\n\n\nBOSS_PRD_OWN\nServices catalog sample\n\t\nsales\nCurrent Price\n\t\n$15.00\nUSD\n\t\n0\nEach/Piece\n\t\nZISER: Ziziwork Services\n \n\t\n \n\t\n2026-01-01 05:00:00\n2027-02-01 06:00:00\n\t\nEffective\n\t\t\nHistory\n\n\nDEMO_DIG_SER\nDemo Serialized Digital Asset\n\t\nsales\nCurrent Price\n\t\n$100.00\nUSD\n\t\n1\n \n\t\n \n \n\t\n \n\t\n2010-02-03 08:00:00\n\t\nEffective\n\t\t\nHistory\n1-3 / 3",
+  "links": [
+    [
+      "Explain price",
+      "/qapps/Products/Prices/PriceExplain/Index"
+    ],
+    [
+      "History",
+      "/qapps/Products/Prices/PriceHistory?direction=sales&fromDate=1265184000000&priceUomId=USD&productId=BOSS_COM_PAID_MONTH&productPriceId=BOSS_COM_PAID_MONTH_P"
+    ],
+    [
+      "History",
+      "/qapps/Products/Prices/PriceHistory?direction=sales&fromDate=1767243600000&priceUomId=USD&productId=BOSS_PRD_OWN&productPriceId=BOSS_PRICE_SALES&thruDate=1801461600000"
+    ],
+    [
+      "History",
+      "/qapps/Products/Prices/PriceHistory?direction=sales&fromDate=1265184000000&priceUomId=USD&productId=DEMO_DIG_SER&productPriceId=DEMO_DIG_SER_P"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "Explain price"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "Product"
+    ],
+    [
+      null,
+      "Direction"
+    ],
+    [
+      null,
+      "Organization"
+    ],
+    [
+      null,
+      "Type"
+    ],
+    [
+      null,
+      "Purpose"
+    ],
+    [
+      null,
+      "Currency"
+    ],
+    [
+      null,
+      "event"
+    ],
+    [
+      "asOfDate",
+      "Effective as of"
+    ],
+    [
+      null,
+      "access_time"
+    ],
+    [
+      null,
+      "Rows"
+    ],
+    [
+      "submitButton",
+      "Find prices"
+    ],
+    [
+      null,
+      "New sales price"
+    ],
+    [
+      null,
+      "New supplier price"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "view_column\nColumns"
+    ],
+    [
+      null,
+      "find_in_page\nSaved Finds"
+    ],
+    [
+      null,
+      "download\nExport\narrow_drop_down"
+    ]
+  ],
+  "user": "catalog.price.read",
+  "errors": [],
+  "date": "2026-12-04T15:37:43.740Z"
+}

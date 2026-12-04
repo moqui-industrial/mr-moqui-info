@@ -1,0 +1,23 @@
+{
+  "path": "/qapps/Warehouse/Transfers/SubcontractShipmentDetail",
+  "body": "Shipment\nTransfers\nMove\nRepack\nStock requests\nSubcontract dispatch 100052\n\nfrom Ziziwork Retail Warehouse · to Ziddleman coating (custody) · ships not set · due not set · reference Dec 4 review 100017 dispatch · held by Ziddleman & Sons Suppliers Inc.\n\nDelivered\n\n1 to send · 1 sent ·\n0 in transit · 1 received\n\nprint\nTransfer sheet\nswap_horiz\nTransfers\nItems\nexpand_less\nProduct\n\t\nQuantity\n\t\nPicked\n\t\nSent\n\t\nIn transit\n\t\nReceived\n\t\nRejected\n\t\nTo send\n\t\nLine\n\n\nDemo Sub Assembly One\n\t\n1\n\t\n0\n\t\n1\n\t\n0\n\t\n1\n\t\n0\n\t\n0\n\t\nPacked\nOrigin pick and ship · Ziziwork Retail Warehouse\nexpand_less\n\nSent; nothing more goes on this transfer.\n\nStock\n\t\nProduct\n\t\nLot\n\t\nSent\n\t\nWhen\nTransit · 0 on the way\nexpand_less\n\n0 sent from Ziziwork Retail Warehouse and not yet received\nat Ziddleman coating (custody): on the books at the origin's cost, not usable at the\ndestination until it is received.\n\nDestination receive · Ziddleman coating (custody)\nexpand_less\n\nReceived in full.\n\nStock\n\t\nProduct\n\t\nAccepted\n\t\nRejected\n\t\nLocation\n\t\nStatus\n\t\nWhen\nCustody at supplier\nexpand_less\n\nHeld by Ziddleman & Sons Suppliers Inc. · run Make 1 Demo Product One-One (100016) · operation Assemble (100017) · service order item 100052:01\n\nThe components stay the organization's stock at their\ncost in the vendor-custody facility. Unused components come back on a subcontract return from Ziddleman coating (custody). The output is received on the production run\nbelow: the components it used are issued from the vendor facility.\n\nFrom stock\n\t\nNow\n\t\nProduct\n\t\nMoved\n\t\nTo\n\t\nWhen\n\n\nDEMO_SA_1A\n\t\n100052\n\t\nDemo Sub Assembly One\n\t\n1\n\t\nV0101\n\t\n2026-12-04 16:05\nOutput receipt · Demo Product One-One\nexpand_less\n\n0.25 of 1 received on run 100016 · 0.75 left · 0 of 1 accepted\n\nAt the vendor: Demo Sub Assembly One 1 of 1; Demo Sub Assembly Two 2 of 2; Demo Raw Material 1 4.2 of 4.2\n\nprecision_manufacturing\nRun materials\nmove_to_inbox\nReceive output\nFiles\nexpand_less\nopen_in_new\nFiles (0)\nupload\nUpload\nadd_link\nfolder_open\nexpand_less\nNo files yet. Drop files here or use Upload.\nConversation\nexpand_less\nopen_in_new\nChatter\nShipment 100052\nforum\nDiscuss\nexpand_less\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nedit_note\nLog\nOnly people who can see this record\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\n5 MIN AGO\nhistory\nWM\nWarehouse Moves · Change\nStatus\nShipped → Delivered\n5 MIN AGO\nhistory\nWM\nWarehouse Moves · Change\nStatus\nInput → Shipped\n9 MIN AGO\nhistory\nWM\nWarehouse Moves · Change\nStatus\nSet to Input",
+  "links": [
+    [
+      "print Transfer sheet",
+      "/apps/Warehouse/Transfers/TransferSheet?renderMode=html-print&shipmentId=100052"
+    ],
+    [
+      "swap_horiz Transfers",
+      "/qapps/Warehouse/Transfers/Transfers"
+    ],
+    [
+      "precision_manufacturing Run materials",
+      "/qapps/Warehouse/Inventory/MaterialIssueReceipt?sourceType=productionRun&sourceId=100016"
+    ]
+  ],
+  "reviewer": "manufacturing.material",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

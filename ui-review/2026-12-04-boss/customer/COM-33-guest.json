@@ -1,0 +1,169 @@
+{
+  "id": "COM-33-guest",
+  "user": "commerce.operator",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "name": "Store customer context and offered actions",
+      "path": "/qapps/Commerce/Customers/Customer360/Contact",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Customer\nCustomers\nSubscriptions\nRequests\nJoe & Joe's Distributing\n\nJoeDist · Ziziwork Retail Store · Guest\n\nmap\nView map\nmore_horiz\nMore\narrow_drop_down\nOrders\n2\nreceipt_long\nOpen carts\n0\nshopping_cart\nCases\n2\nsupport_agent\nReturns\n0\nassignment_return\nAccount\nexpand_less\n\nGuest · joe@public.com\n\nNo self access until its email is verified.\n\nAddresses · 2\nexpand_less\nUse\n\t\nAddress\n\n\nPostalBilling\n\t\n1350 E. Flamingo Rd., Las Vegas, USA_NV, 89119, USA\n\n\nPostalPrimary\n\t\n1350 E. Flamingo Rd., Las Vegas, USA_NV, 89119, USA\nPayment methods · 2\nexpand_less\nMethod\n\n\nBank Account\n\n\nVisa ending 1111\nOrders · 2\nexpand_less\nOrder\n\t\nPlaced\n\t\nStatus\n\t\nTotal\n\n\nBOSS_CS_SO_PACKED\n\t\n2026-12-04 15:36\n\t\nCompleted\n\t\n$28.00\n\n\nBOSS_CS_SO_PICK\n\t\n2026-12-04 15:36\n\t\nApproved\n\t\n$56.00\nCarts · 0\nexpand_less\nCart\n\t\nState\n\t\nValue\n\nNo open cart.\n\nCases · 2\nexpand_less\nCase\n\t\nStatus\n\n\n100004 · Order of filters short by one box\n\t\nSubmitted\n\n\nBOSS_CS_CASE_PICK · Status of order awaiting pick\n\t\nWaiting for customer\nReturns · 0\nexpand_less\nReturn\n\t\nStatus\n\nNo return.\n\nSubscriptions · 0\nexpand_less\nSubscription\n\t\nBilling\n\t\nAccess\n\t\nPaid through\n\nNo subscription.",
+      "controls": [
+        {
+          "label": "map\nView map",
+          "role": "BUTTON"
+        },
+        {
+          "label": "More",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Account",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Addresses · 2",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Payment methods · 2",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Orders · 2",
+          "role": "BUTTON"
+        },
+        {
+          "label": "BOSS_CS_SO_PACKED",
+          "role": "A"
+        },
+        {
+          "label": "BOSS_CS_SO_PICK",
+          "role": "A"
+        },
+        {
+          "label": "Collapse Carts · 0",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Cases · 2",
+          "role": "BUTTON"
+        },
+        {
+          "label": "100004 · Order of filters short by one box",
+          "role": "A"
+        },
+        {
+          "label": "BOSS_CS_CASE_PICK · Status of order awaiting pick",
+          "role": "A"
+        },
+        {
+          "label": "Collapse Returns · 0",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Subscriptions · 0",
+          "role": "BUTTON"
+        }
+      ]
+    },
+    {
+      "name": "Customer map and address label",
+      "path": "/qapps/Commerce/Customers/Customer360/Contact",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Joe & Joe's Distributing\nclose\nJoe & Joe's Distributing\n\nThis record has no location on the map yet.\n\n+\n–\ni\n5000 km\nmy_location\nLocate me",
+      "controls": [
+        {
+          "label": "Close dialog",
+          "role": "BUTTON"
+        },
+        {
+          "label": "+",
+          "role": "BUTTON"
+        },
+        {
+          "label": "–",
+          "role": "BUTTON"
+        },
+        {
+          "label": "i",
+          "role": "BUTTON"
+        },
+        {
+          "label": "my_location\nLocate me",
+          "role": "BUTTON"
+        }
+      ]
+    },
+    {
+      "name": "Map dismissed in the same customer context",
+      "path": "/qapps/Commerce/Customers/Customer360/Contact",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Customer\nCustomers\nSubscriptions\nRequests\nJoe & Joe's Distributing\n\nJoeDist · Ziziwork Retail Store · Guest\n\nmap\nView map\nmore_horiz\nMore\narrow_drop_down\nOrders\n2\nreceipt_long\nOpen carts\n0\nshopping_cart\nCases\n2\nsupport_agent\nReturns\n0\nassignment_return\nAccount\nexpand_less\n\nGuest · joe@public.com\n\nNo self access until its email is verified.\n\nAddresses · 2\nexpand_less\nUse\n\t\nAddress\n\n\nPostalBilling\n\t\n1350 E. Flamingo Rd., Las Vegas, USA_NV, 89119, USA\n\n\nPostalPrimary\n\t\n1350 E. Flamingo Rd., Las Vegas, USA_NV, 89119, USA\nPayment methods · 2\nexpand_less\nMethod\n\n\nBank Account\n\n\nVisa ending 1111\nOrders · 2\nexpand_less\nOrder\n\t\nPlaced\n\t\nStatus\n\t\nTotal\n\n\nBOSS_CS_SO_PACKED\n\t\n2026-12-04 15:36\n\t\nCompleted\n\t\n$28.00\n\n\nBOSS_CS_SO_PICK\n\t\n2026-12-04 15:36\n\t\nApproved\n\t\n$56.00\nCarts · 0\nexpand_less\nCart\n\t\nState\n\t\nValue\n\nNo open cart.\n\nCases · 2\nexpand_less\nCase\n\t\nStatus\n\n\n100004 · Order of filters short by one box\n\t\nSubmitted\n\n\nBOSS_CS_CASE_PICK · Status of order awaiting pick\n\t\nWaiting for customer\nReturns · 0\nexpand_less\nReturn\n\t\nStatus\n\nNo return.\n\nSubscriptions · 0\nexpand_less\nSubscription\n\t\nBilling\n\t\nAccess\n\t\nPaid through\n\nNo subscription.",
+      "controls": [
+        {
+          "label": "map\nView map",
+          "role": "BUTTON"
+        },
+        {
+          "label": "More",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Account",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Addresses · 2",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Payment methods · 2",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Orders · 2",
+          "role": "BUTTON"
+        },
+        {
+          "label": "BOSS_CS_SO_PACKED",
+          "role": "A"
+        },
+        {
+          "label": "BOSS_CS_SO_PICK",
+          "role": "A"
+        },
+        {
+          "label": "Collapse Carts · 0",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Cases · 2",
+          "role": "BUTTON"
+        },
+        {
+          "label": "100004 · Order of filters short by one box",
+          "role": "A"
+        },
+        {
+          "label": "BOSS_CS_CASE_PICK · Status of order awaiting pick",
+          "role": "A"
+        },
+        {
+          "label": "Collapse Returns · 0",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Subscriptions · 0",
+          "role": "BUTTON"
+        }
+      ]
+    }
+  ]
+}

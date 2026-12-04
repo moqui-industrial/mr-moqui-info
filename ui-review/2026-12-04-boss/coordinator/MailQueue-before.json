@@ -1,0 +1,38 @@
+{
+  "user": "admin.operations",
+  "route": "Protocols/MailQueue",
+  "requests": [
+    [
+      "/apps/Admin/actions",
+      200
+    ],
+    [
+      "/apps/Admin/Protocols/actions",
+      403
+    ]
+  ],
+  "lines": [
+    "menu",
+    "Admin",
+    "arrow_drop_down",
+    "Mail and protocols",
+    "/",
+    "Mail queue",
+    "search",
+    "Search",
+    "Ctrl K",
+    "add",
+    "today",
+    "chat",
+    "notifications",
+    "mail",
+    "forum",
+    "phone_missed",
+    "AO",
+    "Built on MR Moqui 0.1.0",
+    "Site Map",
+    "warning",
+    "User BOSS_ADM_OPERATIONS is not authorized for AT_XML_SCREEN_TRANS [component://mr-boss/screen/Admin/Protocols.xml/actions] action view",
+    "X"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "path": "/qapps/Manufacturing/ShopFloor/OperationExecution",
+  "body": "barcode_scanner\nScan\nOpen\n100017\nAssemble\nWork order 100016 · Make 1 Demo Product One-One · Demo Product One-One\nAssembly line A · released 2026-12-04 15:39 · revision 3\nIn progress\nIn Progress\nplay_arrow\nStart\ntask_alt\nComplete\npause\nPause\nmenu_book\nInstructions\nmore_horiz\nMore\narrow_drop_down\nStart checks\nexpand_less\nCheck\n\t\nState\n\t\nDetail\n\n\nWork order running\n\t\nOK\n\t\nWork order 100016 is running\n\n\nOperation open\n\t\nOK\n\t\nOperation Assemble is In Progress\n\n\nPredecessors\n\t\nOK\n\t\nThe operations before it have started\n\n\nQuality gate\n\t\nOK\n\t\nNo quality gate holds it\n\n\nMaterial\n\t\nOK\n\t\nIts material is not held back\n\n\nEquipment\n\t\nOK\n\t\nIts equipment is available\n\n\nOperator\n\t\nOK\n\t\nYou may run it\n\n\nSkills\n\t\nOK\n\t\nQualified in Assembly\n\n\nInstructions\n\t\nOK\n\t\nNo instruction to acknowledge\nPerson timer\nexpand_less\n\nNo timer of yours is running.\n\nMachine runtime\nexpand_less\nprecision_manufacturing\nStart machine\nmore_time\nRecord runtime\n\nMachine runtime is recorded apart from your time; none yet.\n\nEquipment\n\t\nMode\n\t\nFrom\n\t\nThrough\n\t\nHours\n\t\nCost\nMaterial of this operation\nexpand_less\nComponent\n\t\nQuantity\n\n\nDemo Sub Assembly One\n\t\n1\n\n\nDemo Sub Assembly Two\n\t\n2",
+  "links": [
+    [
+      "menu_book Instructions",
+      "/qapps/Manufacturing/ShopFloor/Instructions?operationWorkEffortId=100017"
+    ]
+  ],
+  "reviewer": "manufacturing.operate",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

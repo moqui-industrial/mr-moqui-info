@@ -1,0 +1,99 @@
+{
+  "url": "/qapps/Purchasing/Bills/MatchExceptions",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Supplier bills\nMatch exceptions\nMatch exceptions\n\nHeld bills\n\ncheck\nHeld bills\nMatch variances\nReceived, not billed\nBilled, not received\nSupplier\narrow_drop_down\nPurchase order\narrow_drop_down\nFind\nexpand_less\nmore_vert\n\t\nBill\n\t\nSupplier\n\t\nException\n\t\nHeld since\n\t\nAge\n\t\nNext\n\t\nTotal\n\t\n\nNo bill of your organizations is held.\n\nLink earlier bills\nexpand_less\n\nLink earlier bills to their orders and receipts from the billing links and receipts they already have. A line whose\nevidence points to more than one order line is named, not linked, and a quantity the\nevidence does not explain stays unmatched.\n\nBuying organization\nZiziwork Retail & Wholesale\narrow_drop_down\nSupplier\narrow_drop_down\nevent\nBills from\nevent\nBefore\nPreview links",
+  "links": [
+    [
+      "check\nHeld bills",
+      "/qapps/Purchasing/Bills/MatchExceptions?view=held"
+    ],
+    [
+      "Match variances",
+      "/qapps/Purchasing/Bills/MatchExceptions?view=variance"
+    ],
+    [
+      "Received, not billed",
+      "/qapps/Purchasing/Bills/MatchExceptions?view=receivedNotBilled"
+    ],
+    [
+      "Billed, not received",
+      "/qapps/Purchasing/Bills/MatchExceptions?view=billedNotReceived"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "check\nHeld bills"
+    ],
+    [
+      null,
+      "Match variances"
+    ],
+    [
+      null,
+      "Received, not billed"
+    ],
+    [
+      null,
+      "Billed, not received"
+    ],
+    [
+      null,
+      "Supplier"
+    ],
+    [
+      null,
+      "Purchase order"
+    ],
+    [
+      "submitButton",
+      "Find"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "more_vert"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "Buying organization"
+    ],
+    [
+      null,
+      "Supplier"
+    ],
+    [
+      null,
+      "event"
+    ],
+    [
+      "fromDate",
+      "Bills from"
+    ],
+    [
+      null,
+      "event"
+    ],
+    [
+      "thruDate",
+      "Before"
+    ],
+    [
+      "submitButton",
+      "Preview links"
+    ]
+  ],
+  "user": "purchasing.buymatch",
+  "errors": [],
+  "date": "2026-12-04T15:42:01.715Z"
+}

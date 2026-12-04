@@ -1,0 +1,89 @@
+{
+  "id": "CS-09-linked",
+  "user": "customerservice.manager",
+  "route": "CustomerService/Cases/ChannelSessions",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/CustomerService/Cases/ChannelSessions",
+      "text": "Cases\nNew case\nChannel sessions\nChannel sessions\n\nCalls, chats and mail with customers and on your cases.\n\ncall\nLog a call\nexpand_less\nCustomer\narrow_drop_down\nChannel\narrow_drop_down\nAgent\narrow_drop_down\nevent\nFrom\nevent\nBefore\nOn a case\narrow_drop_down\nFind\nexpand_less\nWhen\n\t\nDirection\n\t\nWith\n\t\nChannel\n\t\nDuration\n\t\nWho sees it\n\t\nCase\n\t\nRecording\n\n\n2 Nov 2026 16:15\nYour thermostat reading\n\t\nOut\n\t\nJoe Public\n\t\nEmail\n\t\n\t\nWith the customer\n\t\nBOSS_CS_CASE_THERMO\n\t\nThrough Comms only",
+      "links": [
+        {
+          "label": "BOSS_CS_CASE_THERMO",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        }
+      ]
+    },
+    {
+      "label": "Open linked case",
+      "path": "/qapps/CustomerService/Cases/CaseDetail",
+      "text": "Request\nCases\nNew case\nChannel sessions\narrow_back\n Cases\nBOSS_CS_CASE_THERMO\nThermostat shows the wrong temperature\nJoe Q Public · Support · Support · by Phone · opened 2 Nov 2026 15:30\nNew\nThe customer sees: Received\nCustomer\nJoe Q Public\nPriority\nHigh (3)\nQueue\nSupport\nAssignee\nService Agent\nDue\n30 Nov 2026 23:00\ntask_alt\nResolve\nperson_add\nAssign\nmore_horiz\nMore\narrow_drop_down\nFirst response: Breached\nDue Fri 27 Nov 2026 11:00\n0 min left\nResolution: Breached\nDue Mon 30 Nov 2026 17:00\n0 min left\ncheck\nConversation\nSaved reply\nOverview\nWork\nFiles\nService level\nKnowledge\ncall\nLog a call\nopen_in_new\nChatter\nRequest BOSS_CS_CASE_THERMO\nforum\nDiscuss\nexpand_less\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nTo (people here)\narrow_drop_down\nSubject\nMessage\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nsend\nSend\nmail\nEmail…\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\n20 MIN AGO\nhistory\nperson\nSystem · Change\nStatus\nSet to Submitted\nNOV 2 16:20\nsticky_note_2\nSA\nService Agent · Note\nmore_horiz\n\nInternal: this is the October batch; if calibrating does not help, replace it.\n\nNOV 2 16:15\nmail\nSA\nService Agent · Email → Joe Public\nSent\nmore_horiz\nYour thermostat reading\n\nHello Joe Public,\n\nA new thermostat can read up to three degrees high on its first day. If it still does, open Settings, choose Calibrate and enter the temperature of a room thermometer.\n\nWe can also replace it under order BOSS_CS_SO_DELIVERED.\n\nRecent cases of Joe Q Public\nexpand_less\nCase\n\t\nStatus\n\n\n100011\nClient walk thermostat 1796398638018\n\t\nIn progress\n\n\n100003\nReplacement filter arrived damaged\n\t\nResolved\n\n\nBOSS_CS_CASE_FILTERS\nWhen do the replacement filters ship?\n\t\nNew",
+      "links": [
+        {
+          "label": "arrow_back\n Cases",
+          "path": "/qapps/CustomerService/Cases/Cases"
+        },
+        {
+          "label": "check\nConversation",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "Saved reply",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "Overview",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "Work",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "Files",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "Service level",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "Knowledge",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "100011",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "100003",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        },
+        {
+          "label": "BOSS_CS_CASE_FILTERS",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        }
+      ]
+    },
+    {
+      "label": "Back",
+      "path": "/qapps/CustomerService/Cases/ChannelSessions",
+      "text": "Cases\nNew case\nChannel sessions\nChannel sessions\n\nCalls, chats and mail with customers and on your cases.\n\ncall\nLog a call\nexpand_less\nCustomer\narrow_drop_down\nChannel\narrow_drop_down\nAgent\narrow_drop_down\nevent\nFrom\nevent\nBefore\nOn a case\narrow_drop_down\nFind\nexpand_less\nWhen\n\t\nDirection\n\t\nWith\n\t\nChannel\n\t\nDuration\n\t\nWho sees it\n\t\nCase\n\t\nRecording\n\n\n2 Nov 2026 16:15\nYour thermostat reading\n\t\nOut\n\t\nJoe Public\n\t\nEmail\n\t\n\t\nWith the customer\n\t\nBOSS_CS_CASE_THERMO\n\t\nThrough Comms only",
+      "links": [
+        {
+          "label": "BOSS_CS_CASE_THERMO",
+          "path": "/qapps/CustomerService/Cases/CaseDetail"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "renderedTheme": "dev qapps desktop no-touch body--light",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "requestedColorScheme": "light"
+}

@@ -1,0 +1,60 @@
+{
+  "user": "admin.operations",
+  "route": "Integrations/SystemMessages",
+  "requests": [
+    [
+      "/apps/Admin/actions",
+      200
+    ],
+    [
+      "/apps/Admin/Integrations/actions",
+      200
+    ]
+  ],
+  "lines": [
+    "menu",
+    "Admin",
+    "arrow_drop_down",
+    "Integrations",
+    "/",
+    "System messages",
+    "search",
+    "Search",
+    "Ctrl K",
+    "add",
+    "today",
+    "chat",
+    "notifications",
+    "mail",
+    "forum",
+    "phone_missed",
+    "AO",
+    "System messages",
+    "What became of the messages this instance sends to and receives from other systems: what failed, what is tried again, and what may or may not have gone through. Sent or consumed is only what a send or a consume succeeded in: what a person reported of an unknown outcome is listed as settled. A message's content is not shown here.",
+    "State",
+    "Needs attention",
+    "arrow_drop_down",
+    "Type",
+    "arrow_drop_down",
+    "Direction",
+    "arrow_drop_down",
+    "Reference",
+    "event",
+    "From",
+    "event",
+    "Before",
+    "Find",
+    "No message matches.",
+    "Message",
+    "Type and remote",
+    "State",
+    "Since",
+    "Attempts",
+    "References",
+    "Last failure, or who settled it",
+    "Owner",
+    "Next step",
+    "Built on MR Moqui 0.1.0",
+    "Site Map"
+  ]
+}

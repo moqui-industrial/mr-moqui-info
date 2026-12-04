@@ -1,0 +1,91 @@
+{
+  "url": "/qapps/Purchasing/Sourcing/Quotes",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "RFQs\nQuotes\nSupplier quotes\n\nAll\n\nadd\nNew supplier quote\ncheck\nAll\nAwaiting the supplier\nQuoted\nExpiring\nExpired\nexpand_less\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\nQuote \narrow_drop_up\n \narrow_drop_down\n\t\nRFQ\n\t\nTheir reference\n\t\nStatus\n\t\nValid\n\t\nReceived by\n\t\nAmount\n\n\nBOSS_PUR_PORTAL_QUOTE\nZiddleman & Sons Suppliers Inc.\n\t\nBOSS_PUR_PORTAL_RFQ\n\t\n\t\nAwaiting the supplier\n\t\n\t\n\t",
+  "links": [
+    [
+      "check\nAll",
+      "/qapps/Purchasing/Sourcing/Quotes"
+    ],
+    [
+      "Awaiting the supplier",
+      "/qapps/Purchasing/Sourcing/Quotes?view=requested"
+    ],
+    [
+      "Quoted",
+      "/qapps/Purchasing/Sourcing/Quotes?view=proposed"
+    ],
+    [
+      "Expiring",
+      "/qapps/Purchasing/Sourcing/Quotes?view=expiring"
+    ],
+    [
+      "Expired",
+      "/qapps/Purchasing/Sourcing/Quotes?view=expired"
+    ],
+    [
+      "arrow_drop_up",
+      "/qapps/Purchasing/Sourcing/Quotes?orderByField=orderId"
+    ],
+    [
+      "arrow_drop_down",
+      "/qapps/Purchasing/Sourcing/Quotes?orderByField=-orderId"
+    ],
+    [
+      "BOSS_PUR_PORTAL_QUOTE",
+      "/qapps/Purchasing/Sourcing/QuoteDetail?orderId=BOSS_PUR_PORTAL_QUOTE"
+    ],
+    [
+      "BOSS_PUR_PORTAL_RFQ",
+      "/qapps/Purchasing/Sourcing/QuoteRequestDetail?requestId=BOSS_PUR_PORTAL_RFQ"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "add\nNew supplier quote"
+    ],
+    [
+      null,
+      "check\nAll"
+    ],
+    [
+      null,
+      "Awaiting the supplier"
+    ],
+    [
+      null,
+      "Quoted"
+    ],
+    [
+      null,
+      "Expiring"
+    ],
+    [
+      null,
+      "Expired"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "search\nFind Options"
+    ],
+    [
+      null,
+      "view_column\nColumns"
+    ],
+    [
+      null,
+      "find_in_page\nSaved Finds"
+    ]
+  ],
+  "user": "purchasing.buyer",
+  "errors": [],
+  "date": "2026-12-04T15:41:40.284Z"
+}

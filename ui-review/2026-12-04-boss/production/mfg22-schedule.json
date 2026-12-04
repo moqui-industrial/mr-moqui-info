@@ -1,0 +1,23 @@
+{
+  "path": "/qapps/Manufacturing/Planning/ProductionSchedule",
+  "body": "Supply planning\nProduction schedule\nCapacity\nProduction schedule\nPlant\nZiziwork Retail Warehouse\ncancel\narrow_drop_down\nevent\nFrom\nWeek\n2 weeks\n4 weeks\nToday\nDays\nWeeks\nMonths\nwarning\nShow conflicts (0)\nprint\nSnapshot\nWork center\nDecember 2026\n4 Fri\n5 Sat\n6 Sun\n7 Mon\n8 Tue\n9 Wed\n10 Thu\n11 Fri\n12 Sat\n13 Sun\n14 Mon\n15 Tue\n16 Wed\n17 Thu\nAssembly line A\n2 slots · 0 operations\nAssembly line B\n1 slot · no work calendar · 0 operations\nNot scheduled\nAssemble\nMake 1 Demo Product One-One · 0.05 hours\nSchedule\nTest and pack\nMake 1 Demo Product One-One · 0.15 hours\nSchedule\n Not working\n Holiday\n Offline\nwarning\n Conflict\nlock\n Started: actual work pins it\nDrag a bar to preview a move; the Move dialog applies it.",
+  "links": [
+    [
+      "print Snapshot",
+      "/qapps/Manufacturing/Planning/ScheduleSnapshot?renderMode=html-print&lastStandalone=true&plantId=ZIRET_WH&fromDay=&days=14"
+    ],
+    [
+      "Assemble",
+      "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/Operations?workEffortId=100016&selectedOperationId=100017"
+    ],
+    [
+      "Test and pack",
+      "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/Operations?workEffortId=100016&selectedOperationId=100018"
+    ]
+  ],
+  "reviewer": "manufacturing.schedule",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

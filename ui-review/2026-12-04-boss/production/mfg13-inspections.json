@@ -1,0 +1,19 @@
+{
+  "path": "/qapps/Manufacturing/Quality/Inspections",
+  "body": "Inspections\nTemplates\nScrap and loss\nInspections\nbarcode_reader\n Inspection station\n\nIn-process inspections gate the operations after them; final inspections hold the output until their disposition releases it. A failed result stays in history when the work is inspected again.\n\nsearch\nFind Options\nInspection\n\t\nWork order\n\t\nProduct\n\t\nQuantity\n\t\nInspector\n\t\nDue\n\t\nState\n\n\nBOSS_MFG_INSP\n\t\nBOSS_MFG_RUN_Q · Weld\n\t\nDemo Product One-One\n\t\n2 (sample 2)\n\t\nManufacturing Quality inspector\n\t\n\t\nDraft",
+  "links": [
+    [
+      "barcode_reader Inspection station",
+      "/qapps/Manufacturing/Quality/InspectionStation/Scan"
+    ],
+    [
+      "BOSS_MFG_INSP",
+      "/qapps/Manufacturing/Quality/QualityInspection?qualityInspectionId=BOSS_MFG_INSP"
+    ]
+  ],
+  "reviewer": "manufacturing.inspect",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

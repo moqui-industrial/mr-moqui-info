@@ -1,0 +1,70 @@
+{
+  "url": "/qapps/Warehouse/Reports/OperationsHistory",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "All reports\nStock at date\nCount variance\nOperations history\nInventory valuation\nOperations history\n\nReceipts, shipments, returns and transfers with their quantities and dates. A row's quantities are its\nwhole document's, whichever dates chose it; delivered shows once the shipment is. Totals are per unit.\n\nOperation\narrow_drop_down\nDates\nReceived or shipped\narrow_drop_down\nevent\nFrom\nevent\nThrough\nFacility\narrow_drop_down\nParty\narrow_drop_down\nProduct\narrow_drop_down\nCarrier\narrow_drop_down\nShow history\n\nReceived or shipped from 2026-11-05\nthrough 2026-12-04.\n\nUnit\n\t\nLines\n\t\nExpected\n\t\nAccepted\n\t\nRejected\n\t\nPicked\n\t\nShipped\n\t\nDelivered\nDocuments\nexpand_less\n\nNo receipt, shipment, return or transfer in this period.\n\nview_column\nColumns\ndownload\nExport\narrow_drop_down\nNo results found\nDocument\n\t\nOperation\n\t\nStatus\n\t\nParty\n\t\nFacility\n\t\nCarrier\n\t\nProduct\n\t\nExpected on\n\t\nActual\n\t\nDays late\n\t\nExpected\n\t\nAccepted\n\t\nRejected\n\t\nPicked\n\t\nShipped\n\t\nDelivered\n\t\nUnit\n\t",
+  "links": [],
+  "controls": [
+    [
+      null,
+      "Operation"
+    ],
+    [
+      null,
+      "Dates"
+    ],
+    [
+      null,
+      "event"
+    ],
+    [
+      "fromDate",
+      "From"
+    ],
+    [
+      null,
+      "event"
+    ],
+    [
+      "thruDate",
+      "Through"
+    ],
+    [
+      null,
+      "Facility"
+    ],
+    [
+      null,
+      "Party"
+    ],
+    [
+      null,
+      "Product"
+    ],
+    [
+      null,
+      "Carrier"
+    ],
+    [
+      "submit",
+      "Show history"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "view_column\nColumns"
+    ],
+    [
+      null,
+      "download\nExport\narrow_drop_down"
+    ]
+  ],
+  "user": "warehouse.read",
+  "errors": [],
+  "date": "2026-12-04T15:42:12.512Z"
+}

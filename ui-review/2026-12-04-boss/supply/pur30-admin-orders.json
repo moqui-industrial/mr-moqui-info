@@ -1,0 +1,155 @@
+{
+  "url": "/qapps/Purchasing/Orders/PurchaseOrders",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Purchase orders\nAcknowledgements\nPurchase orders\n\nAll\n\nadd\nNew purchase order\ncall_split\nRelease from agreement\ncheck\nAll\nDraft\nAwaiting approval\nApproved, not sent\nOpen\nLate\nOn hold\nReceived, not billed\nDrop-ship\nClosed\nexpand_less\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\n1-6 / 6\nmore_vert\n\t\nOrder \narrow_drop_up\n \narrow_drop_down\n\t\nSupplier\n\t\nBuying organization\n\t\nStatus\n\t\nEntered\n\t\nDue\n\t\nOrdered\n\t\nReceived\n\t\nTotal\n\t\nBilled\n\t\nBalance\n\n\n\t\n100000\nPortal demo shelving restock\n\t\nZiddleman & Sons Suppliers Inc.\n\t\nZiziwork Retail & Wholesale\n\t\nApproved\n\t\n2026-12-04 15:36\n\t\n\t\n4\n\t\n0\n\t\n$480.00\n\t\n$0.00\n\t\n$480.00\n\n\n\t\nBOSS_PUR_PO_A\nBrightline restock\n\t\nBrightline Components\n\t\nZiziwork Retail & Wholesale\n\t\nOpen (Tentative)\n\t\n2026-11-02 05:00\n\t\n\t\n25\n\t\n0\n\t\n$250.00\n\t\n$0.00\n\t\n$250.00\n\n\n\t\nBOSS_PUR_PO_ACK\nFastener restock\n\t\nBrightline Components\n\t\nZiziwork Retail & Wholesale\n\t\nSent\n\t\n2026-10-28 04:00\n\t\n2026-11-20 05:00\n\t\n20\n\t\n0\n\t\n$200.00\n\t\n$0.00\n\t\n$200.00\n\n\n\t\nBOSS_WH_SUB_PO\n\t\nZiddleman & Sons Suppliers Inc.\n\t\nZiziwork Retail & Wholesale\n\t\nPlaced by Customer\n\t\n2026-10-25 04:00\n\t\n\t\n4\n\t\n0\n\t\n$12.00\n\t\n$0.00\n\t\n$12.00\n\n\n\t\nBOSS_WH_PO\n\t\nZiddleman & Sons Suppliers Inc.\n\t\nZiziwork Retail & Wholesale\n\t\nApproved\n\t\n2026-10-20 04:00\n\t\n\t\n23\n\t\n0\n\t\n$180.00\n\t\n$0.00\n\t\n$180.00\n\n\n\t\nBOSS_PUR_PO_RCV\nLate restock\n\t\nZiddleman & Sons Suppliers Inc.\n\t\nZiziwork Retail & Wholesale\n\t\nApproved\n\t\n2026-10-15 04:00\n\t\n2026-10-25 04:00\n\t\n10\n\t\n0\n\t\n$90.00\n\t\n$0.00\n\t\n$90.00\n1-6 / 6",
+  "links": [
+    [
+      "check\nAll",
+      "/qapps/Purchasing/Orders/PurchaseOrders"
+    ],
+    [
+      "Draft",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=draft"
+    ],
+    [
+      "Awaiting approval",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=approval"
+    ],
+    [
+      "Approved, not sent",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=unsent"
+    ],
+    [
+      "Open",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=open"
+    ],
+    [
+      "Late",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=late"
+    ],
+    [
+      "On hold",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=held"
+    ],
+    [
+      "Received, not billed",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=unbilled"
+    ],
+    [
+      "Drop-ship",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=dropship"
+    ],
+    [
+      "Closed",
+      "/qapps/Purchasing/Orders/PurchaseOrders?view=closed"
+    ],
+    [
+      "arrow_drop_up",
+      "/qapps/Purchasing/Orders/PurchaseOrders?orderByField=orderId"
+    ],
+    [
+      "arrow_drop_down",
+      "/qapps/Purchasing/Orders/PurchaseOrders?orderByField=-orderId"
+    ],
+    [
+      "100000",
+      "/qapps/Purchasing/Orders/OrderDetail?orderId=100000"
+    ],
+    [
+      "BOSS_PUR_PO_A",
+      "/qapps/Purchasing/Orders/OrderDetail?orderId=BOSS_PUR_PO_A"
+    ],
+    [
+      "BOSS_PUR_PO_ACK",
+      "/qapps/Purchasing/Orders/OrderDetail?orderId=BOSS_PUR_PO_ACK"
+    ],
+    [
+      "BOSS_WH_SUB_PO",
+      "/qapps/Purchasing/Orders/OrderDetail?orderId=BOSS_WH_SUB_PO"
+    ],
+    [
+      "BOSS_WH_PO",
+      "/qapps/Purchasing/Orders/OrderDetail?orderId=BOSS_WH_PO"
+    ],
+    [
+      "BOSS_PUR_PO_RCV",
+      "/qapps/Purchasing/Orders/OrderDetail?orderId=BOSS_PUR_PO_RCV"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "add\nNew purchase order"
+    ],
+    [
+      null,
+      "call_split\nRelease from agreement"
+    ],
+    [
+      null,
+      "check\nAll"
+    ],
+    [
+      null,
+      "Draft"
+    ],
+    [
+      null,
+      "Awaiting approval"
+    ],
+    [
+      null,
+      "Approved, not sent"
+    ],
+    [
+      null,
+      "Open"
+    ],
+    [
+      null,
+      "Late"
+    ],
+    [
+      null,
+      "On hold"
+    ],
+    [
+      null,
+      "Received, not billed"
+    ],
+    [
+      null,
+      "Drop-ship"
+    ],
+    [
+      null,
+      "Closed"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "search\nFind Options"
+    ],
+    [
+      null,
+      "view_column\nColumns"
+    ],
+    [
+      null,
+      "find_in_page\nSaved Finds"
+    ],
+    [
+      null,
+      "more_vert"
+    ]
+  ],
+  "user": "purchasing.admin",
+  "errors": [],
+  "date": "2026-12-04T15:37:39.601Z"
+}

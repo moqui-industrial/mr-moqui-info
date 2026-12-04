@@ -1,0 +1,22 @@
+{
+  "form": "ReviewCount",
+  "fields": [
+    {
+      "form": "ReviewCount",
+      "disabled": false
+    }
+  ],
+  "seen": [
+    "check_circle\nReviewed: 1 approved, 0 with stock moved, 0 not counted\nX",
+    "check_circle\nReviewed: 1 approved, 0 with stock moved, 0 not counted\nX",
+    "check_circle\nReviewed: 1 approved, 0 with stock moved, 0 not counted\nX"
+  ],
+  "request": [
+    [
+      "/apps/Warehouse/Counts/CountReview/reviewCount",
+      200
+    ]
+  ],
+  "dialog": [],
+  "current": "/qapps/Warehouse/Counts/CountReview"
+}

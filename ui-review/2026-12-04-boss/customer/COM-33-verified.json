@@ -1,0 +1,148 @@
+{
+  "id": "COM-33-verified",
+  "user": "commerce.operator",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "name": "Store customer context and offered actions",
+      "path": "/qapps/Commerce/Customers/Customer360/Contact",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Customer\nCustomers\nSubscriptions\nRequests\nJoe Q Public\n\nCustJqp · Ziziwork Retail Store · Verified account\n\nmore_horiz\nMore\narrow_drop_down\nOrders\n2\nreceipt_long\nOpen carts\n0\nshopping_cart\nCases\n3\nsupport_agent\nReturns\n0\nassignment_return\nAccount\nexpand_less\n\nVerified account · joe@public.com\n\nSees its own orders, invoices and cases on the site.\n\nAddresses · 1\nexpand_less\nUse\n\t\nAddress\n\n\nPostalPrimary\n\t\n1350 E. Flamingo Rd., Las Vegas, USA_NV, 89119, USA\nPayment methods · 1\nexpand_less\nMethod\n\n\nVisa ending 1111\nOrders · 2\nexpand_less\nOrder\n\t\nPlaced\n\t\nStatus\n\t\nTotal\n\n\nBOSS_CS_SO_HELD\n\t\n2026-12-04 15:36\n\t\nHeld\n\t\n$15.00\n\n\nBOSS_CS_SO_DELIVERED\n\t\n2026-12-04 15:36\n\t\nCompleted\n\t\n$150.00\nCarts · 0\nexpand_less\nCart\n\t\nState\n\t\nValue\n\nNo open cart.\n\nCases · 4\nexpand_less\nCase\n\t\nStatus\n\n\n100011 · Client walk thermostat 1796398638018\n\t\nIn Progress\n\n\n100003 · Replacement filter arrived damaged\n\t\nCompleted\n\n\nBOSS_CS_CASE_FILTERS · When do the replacement filters ship?\n\t\nSubmitted\n\n\nBOSS_CS_CASE_THERMO · Thermostat shows the wrong temperature\n\t\nSubmitted\nReturns · 0\nexpand_less\nReturn\n\t\nStatus\n\nNo return.\n\nSubscriptions · 0\nexpand_less\nSubscription\n\t\nBilling\n\t\nAccess\n\t\nPaid through\n\nNo subscription.",
+      "controls": [
+        {
+          "label": "More",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Account",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Addresses · 1",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Payment methods · 1",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Orders · 2",
+          "role": "BUTTON"
+        },
+        {
+          "label": "BOSS_CS_SO_HELD",
+          "role": "A"
+        },
+        {
+          "label": "BOSS_CS_SO_DELIVERED",
+          "role": "A"
+        },
+        {
+          "label": "Collapse Carts · 0",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Cases · 4",
+          "role": "BUTTON"
+        },
+        {
+          "label": "100011 · Client walk thermostat 1796398638018",
+          "role": "A"
+        },
+        {
+          "label": "100003 · Replacement filter arrived damaged",
+          "role": "A"
+        },
+        {
+          "label": "BOSS_CS_CASE_FILTERS · When do the replacement filters ship?",
+          "role": "A"
+        },
+        {
+          "label": "BOSS_CS_CASE_THERMO · Thermostat shows the wrong temperature",
+          "role": "A"
+        },
+        {
+          "label": "Collapse Returns · 0",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Subscriptions · 0",
+          "role": "BUTTON"
+        }
+      ]
+    },
+    {
+      "name": "Additional available customer actions",
+      "path": "/qapps/Commerce/Customers/Customer360/Contact",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Customer\nCustomers\nSubscriptions\nRequests\nJoe Q Public\n\nCustJqp · Ziziwork Retail Store · Verified account\n\nmore_horiz\nMore\narrow_drop_down\nOrders\n2\nreceipt_long\nOpen carts\n0\nshopping_cart\nCases\n3\nsupport_agent\nReturns\n0\nassignment_return\nAccount\nexpand_less\n\nVerified account · joe@public.com\n\nSees its own orders, invoices and cases on the site.\n\nAddresses · 1\nexpand_less\nUse\n\t\nAddress\n\n\nPostalPrimary\n\t\n1350 E. Flamingo Rd., Las Vegas, USA_NV, 89119, USA\nPayment methods · 1\nexpand_less\nMethod\n\n\nVisa ending 1111\nOrders · 2\nexpand_less\nOrder\n\t\nPlaced\n\t\nStatus\n\t\nTotal\n\n\nBOSS_CS_SO_HELD\n\t\n2026-12-04 15:36\n\t\nHeld\n\t\n$15.00\n\n\nBOSS_CS_SO_DELIVERED\n\t\n2026-12-04 15:36\n\t\nCompleted\n\t\n$150.00\nCarts · 0\nexpand_less\nCart\n\t\nState\n\t\nValue\n\nNo open cart.\n\nCases · 4\nexpand_less\nCase\n\t\nStatus\n\n\n100011 · Client walk thermostat 1796398638018\n\t\nIn Progress\n\n\n100003 · Replacement filter arrived damaged\n\t\nCompleted\n\n\nBOSS_CS_CASE_FILTERS · When do the replacement filters ship?\n\t\nSubmitted\n\n\nBOSS_CS_CASE_THERMO · Thermostat shows the wrong temperature\n\t\nSubmitted\nReturns · 0\nexpand_less\nReturn\n\t\nStatus\n\nNo return.\n\nSubscriptions · 0\nexpand_less\nSubscription\n\t\nBilling\n\t\nAccess\n\t\nPaid through\n\nNo subscription.",
+      "controls": [
+        {
+          "label": "More",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Account",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Addresses · 1",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Payment methods · 1",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Orders · 2",
+          "role": "BUTTON"
+        },
+        {
+          "label": "BOSS_CS_SO_HELD",
+          "role": "A"
+        },
+        {
+          "label": "BOSS_CS_SO_DELIVERED",
+          "role": "A"
+        },
+        {
+          "label": "Collapse Carts · 0",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Cases · 4",
+          "role": "BUTTON"
+        },
+        {
+          "label": "100011 · Client walk thermostat 1796398638018",
+          "role": "A"
+        },
+        {
+          "label": "100003 · Replacement filter arrived damaged",
+          "role": "A"
+        },
+        {
+          "label": "BOSS_CS_CASE_FILTERS · When do the replacement filters ship?",
+          "role": "A"
+        },
+        {
+          "label": "BOSS_CS_CASE_THERMO · Thermostat shows the wrong temperature",
+          "role": "A"
+        },
+        {
+          "label": "Collapse Returns · 0",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Subscriptions · 0",
+          "role": "BUTTON"
+        }
+      ]
+    }
+  ]
+}

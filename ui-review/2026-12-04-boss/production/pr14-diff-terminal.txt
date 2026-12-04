@@ -1,0 +1,176 @@
+path /apps/Projects/Code/RepositoryDetail/Files?repositoryId=iron
+title Projects ▸ Code ▸ Repository ▸ Files
+focus drop-down RefPicker.ref "Branch or tag"
+overlay none
+ ≡ Projects ▸ Code ▸ Repository ▸ Files                Today 4  Email 1  Overdue 3  Updates 1  joe.developer  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ iron
+ IronStone Projects, the app
+ [ Clone… ]  [ New merge request ]
+ In the database · Default branch: main · IRON
+ [[1:Files]]  2:Commits  3:Branches  4:Tags  5:Merge requests  6:Activity  7:Settings
+ Branch or tag  : [[[main (default)         ▾]]]
+ < Go >
+ iron
+ ┌─ iron · main ──────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   docs/      Sign-in users                    Dec 4, 2026                                                          │
+ │   screen/    Start the IronStone Projects app Dec 4, 2026                                                          │
+ │   src/       IRON-3 Expand and collapse rows  Dec 4, 2026                                                          │
+ │   .gitignore Start the IronStone Projects app Dec 4, 2026  14 B                                                    │
+ │   README.md  Start the IronStone Projects app Dec 4, 2026 363 B                                                    │
+ │   Rows 1–5 of 5 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ README.md ────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ IronStone Projects                                                                                                 │
+ │ The app for project managers, software teams, consultants and their clients: projects and work items, code, time   │
+ │ and billing in one place.                                                                                          │
+ │ Layout                                                                                                             │
+ │ • screen/ the screens                                                                                              │
+ │ • service/ the services                                                                                            │
+ │ • data/ the seed and demo data                                                                                     │
+ │ Work items are keyed by the project, as IRON-12; name one in a commit message to link the commit to it.            │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (9 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Branch or tag
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+path /apps/Projects/Code/RepositoryDetail/Files?repositoryId=iron
+title Projects ▸ Code ▸ Repository ▸ Files
+focus drop-down RefPicker.ref "Branch or tag"
+overlay none
+ ≡ Projects ▸ Code ▸ Repository ▸ Files                Today 4  Email 1  Overdue 3  Updates 1  joe.developer  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ iron
+ IronStone Projects, the app
+ [ Clone… ]  [ New merge request ]
+ In the database · Default branch: main · IRON
+ [[1:Files]]  2:Commits  3:Branches  4:Tags  5:Merge requests  6:Activity  7:Settings
+ Branch or tag  : [[[main (default)         ▾]]]
+ < Go >
+ iron
+ ┌─ iron · main ──────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   docs/      Sign-in users                    Dec 4, 2026                                                          │
+ │   screen/    Start the IronStone Projects app Dec 4, 2026                                                          │
+ │   src/       IRON-3 Expand and collapse rows  Dec 4, 2026                                                          │
+ │   .gitignore Start the IronStone Projects app Dec 4, 2026  14 B                                                    │
+ │   README.md  Start the IronStone Projects app Dec 4, 2026 363 B                                                    │
+ │   Rows 1–5 of 5 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ README.md ────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ IronStone Projects                                                                                                 │
+ │ The app for project managers, software teams, consultants and their clients: projects and work items, code, time   │
+ │ and billing in one place.                                                                                          │
+ │ Layout                                                                                                             │
+ │ • screen/ the screens                                                                                              │
+ │ • service/ the services                                                                                            │
+ │ • data/ the seed and demo data                                                                                     │
+ │ Work items are keyed by the project, as IRON-12; name one in a commit message to link the commit to it.            │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (9 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Branch or tag
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+ #1 dialog    RepositoryCloneDialog        Clone iron
+ #2 link      widgets/container/container[0]/container[1]/link New merge request
+>#3 drop-down RefPicker.ref                Branch or tag = "main"
+ #4 button    RefPicker.submitButton       Go
+ #5 link      widgets/container/container[1]/link iron
+ #6 list      TreeList                     TreeList (5 rows)
+--- ok
+path /apps/Projects/Code/MergeRequestDetail/ChangesTui?mergeRequestId=100000
+title Projects ▸ Code ▸ Merge request ▸ Changes
+focus list ChangesTuiFiles "ChangesTuiFiles"
+overlay none
+ ≡ Projects ▸ Code ▸ Merge request ▸ Changes           Today 4  Email 1  Overdue 3  Updates 1  joe.developer  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ !1
+ Expand and collapse rows (IRON-3)
+ ✓ Draft ─ ● Open ─ ○ Merged
+ iron · IRON-3-expand-collapse -> main · Joe Developer · opened Dec 3, 2026 10:36 AM
+ [ More ▾ ]
+ 1:Overview  2:Commits  3:Changes
+ ┌─ Files · 2 files · +10 -1 ─────────────────────────────────────────────────────────────────────────────────────────┐
+ │   File        Change   Lines Threads                                                                               │
+ │ ───────────────────────────────────────────                                                                        │
+ │ ▌ src/keys.js Added    +5 -0 0       shown                                                                         │
+ │   src/tree.js Modified +5 -1 1                                                                                     │
+ │   Rows 1–2 of 2 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ src/keys.js ──────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Old New Line                                                                                                     │
+ │ ─────────────────────────────────────────────────────────────────────────────                                      │
+ │           @@ -0,0 +1,5 @@                                                                                          │
+ │       1   + // the tree's keys                                                                                     │
+ │       2   + export function onKey(event, row, toggle) {                                                            │
+ │       3   +     if (event.key === 'ArrowRight' && !row.expanded) toggle(row)                                       │
+ │       4   +     if (event.key === 'ArrowLeft' && row.expanded) toggle(row)                                         │
+ │       5   + }                                                                                                      │
+ │   Rows 1–6 of 6 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ [ Comment on a line… ]  [ Reply to a thread… ]
+ ┌─ Review threads ───────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Line          State Code                                        Comments                                         │
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────│
+ │   src/tree.js:7 Open  const expanded = new Set(JSON.parse(localS… John Doe: Should the open rows be kept … Resolve │
+ │                                                                   Joe Developer: Good point: I will add t…         │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (3 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+path /apps/Projects/Code/MergeRequestDetail/ChangesTui?mergeRequestId=100000
+title Projects ▸ Code ▸ Merge request ▸ Changes
+focus list ChangesTuiFiles "ChangesTuiFiles"
+overlay none
+ ≡ Projects ▸ Code ▸ Merge request ▸ Changes           Today 4  Email 1  Overdue 3  Updates 1  joe.developer  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ !1
+ Expand and collapse rows (IRON-3)
+ ✓ Draft ─ ● Open ─ ○ Merged
+ iron · IRON-3-expand-collapse -> main · Joe Developer · opened Dec 3, 2026 10:36 AM
+ [ More ▾ ]
+ 1:Overview  2:Commits  3:Changes
+ ┌─ Files · 2 files · +10 -1 ─────────────────────────────────────────────────────────────────────────────────────────┐
+ │   File        Change   Lines Threads                                                                               │
+ │ ───────────────────────────────────────────                                                                        │
+ │ ▌ src/keys.js Added    +5 -0 0       shown                                                                         │
+ │   src/tree.js Modified +5 -1 1                                                                                     │
+ │   Rows 1–2 of 2 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ src/keys.js ──────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Old New Line                                                                                                     │
+ │ ─────────────────────────────────────────────────────────────────────────────                                      │
+ │           @@ -0,0 +1,5 @@                                                                                          │
+ │       1   + // the tree's keys                                                                                     │
+ │       2   + export function onKey(event, row, toggle) {                                                            │
+ │       3   +     if (event.key === 'ArrowRight' && !row.expanded) toggle(row)                                       │
+ │       4   +     if (event.key === 'ArrowLeft' && row.expanded) toggle(row)                                         │
+ │       5   + }                                                                                                      │
+ │   Rows 1–6 of 6 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ [ Comment on a line… ]  [ Reply to a thread… ]
+ ┌─ Review threads ───────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Line          State Code                                        Comments                                         │
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────│
+ │   src/tree.js:7 Open  const expanded = new Set(JSON.parse(localS… John Doe: Should the open rows be kept … Resolve │
+ │                                                                   Joe Developer: Good point: I will add t…         │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (3 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+ #1 menu      widgets/container/container[1]/container[1]/button-menu More
+>#2 list      ChangesTuiFiles              ChangesTuiFiles (2 rows)
+ #3 list      ChangesTuiLines              ChangesTuiLines (6 rows)
+ #4 dialog    ChangesTuiCommentDialog      Comment on a line of src/keys.js
+ #5 dialog    ChangesTuiReplyDialog        Reply to a review thread
+ #6 list      ChangesTuiThreads            ChangesTuiThreads (1 rows)
+--- ok
+closed
+--- ok

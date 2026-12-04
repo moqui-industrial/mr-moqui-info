@@ -1,0 +1,38 @@
+{
+  "user": "admin.backup",
+  "route": "Data/Backups",
+  "requests": [
+    [
+      "/apps/Admin/actions",
+      200
+    ],
+    [
+      "/apps/Admin/Data/actions",
+      403
+    ]
+  ],
+  "lines": [
+    "menu",
+    "Admin",
+    "arrow_drop_down",
+    "Data",
+    "/",
+    "Backups",
+    "search",
+    "Search",
+    "Ctrl K",
+    "add",
+    "today",
+    "chat",
+    "notifications",
+    "mail",
+    "forum",
+    "phone_missed",
+    "AO",
+    "Built on MR Moqui 0.1.0",
+    "Site Map",
+    "warning",
+    "User BOSS_ADM_BACKUP is not authorized for AT_XML_SCREEN_TRANS [component://mr-boss/screen/Admin/Data.xml/actions] action view",
+    "X"
+  ]
+}

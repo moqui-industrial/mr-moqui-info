@@ -1,0 +1,19 @@
+{
+  "path": "/qapps/Manufacturing/Routings/RoutingDetail",
+  "body": "Routing\nRoutings\nOperation templates\nLine A assembly\n\nRouting BOSS_MFG_ROUTING_A · 2 released operations\n\nReleased\nsend\nRequest release\nmore_horiz\nMore\narrow_drop_down\nReleased operations\nexpand_less\nOperation\n\t\nName\n\t\nSequence\n\t\nSetup\n\t\nRun per batch\n\t\nTime unit\n\t\nBatch quantity\n\t\nOutput unit\n\t\nWork center\n\t\nPredecessors\n\t\nResources\n\t\nResource durations\n\t\n\n\nBOSS_MFG_ROUTING_A_10\n\t\nAssemble\n\t\n10\n\t\n0.25\n\t\n0.1\n\t\nHour\n\t\n1\n\t\nEach/Piece\n\t\nBOSS_MFG_LINE_A\n\t\n\t\n\t\n\t\nStage standards\n\n\nBOSS_MFG_ROUTING_A_20\n\t\nTest and pack\n\t\n20\n\t\n0.1\n\t\n0.05\n\t\nHour\n\t\n1\n\t\nEach/Piece\n\t\nBOSS_MFG_LINE_B\n\t\nBOSS_MFG_ROUTING_A_10\n\t\n\t\n\t\nStage standards\nDraft operations\nadd\nAdd operation\nhandyman\nAdd requirement\nexpand_less\nOperation\n\t\nName\n\t\nSetup\n\t\nRun\n\t\nRemove\n\t\nResources\n\t\nResource durations\n\t\nNotes and files\nexpand_less\nopen_in_new\nChatter\nTask BOSS_MFG_ROUTING_A\nforum\nDiscuss\nexpand_less\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nTo (people here)\narrow_drop_down\nSubject\nMessage\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nsend\nSend\nmail\nEmail…\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\nNo messages yet\nopen_in_new\nFiles (0)\nupload\nUpload\nadd_link\nfolder_open\nexpand_less\nNo files yet. Drop files here or use Upload.",
+  "links": [
+    [
+      "Stage standards",
+      "/qapps/Manufacturing/Routings/RoutingDetail?appRoot=Manufacturing&asOfDate=1796398940284&organizationPartyId=ORG_ZIZI_RETAIL&workEffortId=BOSS_MFG_ROUTING_A&selectedOperationId=BOSS_MFG_ROUTING_A_10&_openDialog=RoutingOperationDialog"
+    ],
+    [
+      "Stage standards",
+      "/qapps/Manufacturing/Routings/RoutingDetail?appRoot=Manufacturing&asOfDate=1796398940284&organizationPartyId=ORG_ZIZI_RETAIL&workEffortId=BOSS_MFG_ROUTING_A&selectedOperationId=BOSS_MFG_ROUTING_A_20&_openDialog=RoutingOperationDialog"
+    ]
+  ],
+  "reviewer": "manufacturing.method",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

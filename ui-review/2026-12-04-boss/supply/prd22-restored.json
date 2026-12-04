@@ -1,0 +1,99 @@
+{
+  "url": "/qapps/Products/Settings/Index?organizationPartyId=ORG_ZIZI_SERVICES",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Catalog\nVariant settings\nPricing settings\nIdentification types\nCatalog settings\nrule\nCatalog checks\nexpand_less\n\nZiziwork Services · effective from 2026-12-04 15:53\n\nevent\nPolicy as of\naccess_time\nShow policy\nevent\nEffective from\naccess_time\nReason\nDefault product type\nAsset (Good)\ncancel\narrow_drop_down\nDefault amount unit\nEach/Piece\ncancel\narrow_drop_down\nDefault currency\nRequired activation fields\nID policy\nInternal generation or manual\ncancel\narrow_drop_down\nVariants\nEnabled\ncancel\narrow_drop_down\nPackaging\nEnabled\ncancel\narrow_drop_down\nPrice lists\nEnabled\ncancel\narrow_drop_down\nAllow cost self approval\nEnabled\ncancel\narrow_drop_down\nSave\n\nEach save starts a dated policy and preserves earlier settings. Future policies apply on their start date.\n\nEffective from\n\t\nThrough\n\t\nID policy\n\t\nRequired fields\n\t\nReason\n\n\n1796399602238\n\t\n\t\ninternal\n\t\nproductName, productTypeEnumId, amountUomId\n\t\nRestore defaults after local UI review\n\n\n1796399599772\n\t\n1796399602238\n\t\ninternal\n\t\nproductName, productTypeEnumId, amountUomId\n\t\nLocal UI review: ordinary editor updates packaging\n\n\n1796399597507\n\t\n1796399599772\n\t\ninternal\n\t\nproductName, productTypeEnumId, amountUomId\n\t\nLocal UI review: verify preservation between settings editors",
+  "links": [
+    [
+      "rule\nCatalog checks",
+      "/qapps/Products/CatalogChecks/Index"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "rule\nCatalog checks"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "event"
+    ],
+    [
+      "asOfDate",
+      "Policy as of"
+    ],
+    [
+      null,
+      "access_time"
+    ],
+    [
+      "submitButton",
+      "Show policy"
+    ],
+    [
+      null,
+      "event"
+    ],
+    [
+      "effectiveFromDate",
+      "Effective from"
+    ],
+    [
+      null,
+      "access_time"
+    ],
+    [
+      "changeReason",
+      "Reason"
+    ],
+    [
+      null,
+      "Default product type"
+    ],
+    [
+      null,
+      "Default amount unit"
+    ],
+    [
+      "defaultCurrencyUomId",
+      "Default currency"
+    ],
+    [
+      "requiredFields",
+      "Required activation fields"
+    ],
+    [
+      null,
+      "ID policy"
+    ],
+    [
+      null,
+      "Variants"
+    ],
+    [
+      null,
+      "Packaging"
+    ],
+    [
+      null,
+      "Price lists"
+    ],
+    [
+      null,
+      "Allow cost self approval"
+    ],
+    [
+      "submitButton",
+      "Save"
+    ]
+  ],
+  "user": "catalog.cost.approve",
+  "errors": [],
+  "date": "2026-12-04T15:53:23.674Z"
+}

@@ -1,0 +1,15 @@
+{
+  "path": "/qapps/CustomerService/Returns/WarrantyAssessment",
+  "body": "Warranty claim\nReturns\nNew return\nWarranty\nWarranty claim MNT_SPEC_LOCAL_CLAIM\nCase\n\nRepair spec LOCAL: the unit trips on start\n\nRepair spec customer LOCAL · serial MNT_SPEC_LOCAL-SN · claimed 2026-12-04 16:14 · with Repair spec mnt.spec.local.agent\n\nRejected\nfact_check\nRecord evidence\napproval\nDecide\nbuild\nAdd repair\nmore_horiz\nMore\narrow_drop_down\nEvidence\nexpand_less\n\nNo product recorded.\n\nSerial: serial MNT_SPEC_LOCAL-SN · owned by Repair spec customer LOCAL · Delivered\n\nNo fault described.\n\nCoverage · not covered · No coverage found\nexpand_less\n\nShipped 2026-11-04 on order MNT_SPEC_LOCAL_SO\n\nAs of the claim's date, 2026-12-04.\n\nHow it was read\n\n\nNo service agreement with a warranty term covers it\n\n\nShipped 2026-11-04 on order MNT_SPEC_LOCAL_SO to Repair spec customer LOCAL\n\n\nThe product had no warranty when it was sold\n\n\nNot covered: only goodwill can cover it\nDecisions · 1\nexpand_less\nDecision\n\t\nBy\n\t\nWhen\n\t\nCoverage until\n\t\nReason\n\t\nCharge\n\t\nRevision\n\n\nRejected\n\t\nRepair spec mnt.spec.local.agent\n\t\n2026-12-04 16:14\n\t\n\t\nOut of warranty: repaired at the customer's cost\n\t\n$120.00 · agreed: Phone call\n\t\n0 · Current\nRepairs and returns\nexpand_less\nRepair 100051 · Completed\nexpand_less\n\nReplace capacitor for the synthetic service visit\n\nWork order 100022 · Complete · finished 2026-12-04 16:15 · Repaired · Repair spec mnt.spec.local.tech · report stored\n\nsend\nSend intervention report",
+  "links": [
+    [
+      "Case",
+      "/qapps/CustomerService/Cases/CaseDetail?requestId=MNT_SPEC_LOCAL_CLAIM"
+    ]
+  ],
+  "reviewer": "mnt.spec.local.agent",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

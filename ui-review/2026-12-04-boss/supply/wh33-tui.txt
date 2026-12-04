@@ -1,0 +1,32 @@
+path /apps/Warehouse/Handheld/Receive
+title Warehouse ▸ Handheld ▸ Receive
+focus drop-down ScanReceipt.receiptCode "Receipt"
+overlay none
+ ≡ Warehouse ▸ Handheld ▸ Receive                                                          warehouse.receive  Fri 09:49
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Home  2:Move  [[3:Receive]]  4:Putaway  5:Pick  6:Pack  7:Count  8:Pick-face moves
+ Choose a receipt to receive, or receive stock without an order below.
+ Receipt  : [[[                               ▾]]]
+  (32 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Receipt
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+path /apps/Warehouse/Handheld/Receive
+title Warehouse ▸ Handheld ▸ Receive
+focus drop-down ScanReceipt.receiptCode "Receipt"
+overlay none
+ ≡ Warehouse ▸ Handheld ▸ Receive                                                          warehouse.receive  Fri 09:49
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Home  2:Move  [[3:Receive]]  4:Putaway  5:Pick  6:Pack  7:Count  8:Pick-face moves
+ Choose a receipt to receive, or receive stock without an order below.
+ Receipt  : [[[                               ▾]]]
+  (32 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Receipt
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+>#1 drop-down ScanReceipt.receiptCode      Receipt = ""
+--- ok
+closed
+--- ok

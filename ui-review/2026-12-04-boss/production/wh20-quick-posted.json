@@ -1,0 +1,10 @@
+{
+  "reviewer": "warehouse.move",
+  "route": "/qapps/Warehouse/Picking/PickLocationMoves?facilityId=ZIRET_WH",
+  "body": "Picklists\nCreate picklists\nPick\nPick-face moves\nPick-face moves\nBelow minimum · 0\nexpand_less\nProduct\n\t\nPick face\n\t\nOn hand\n\t\nMinimum\n\t\nFrom bulk\n\t\nMove\n\t\n\nNo pick face is below its minimum with bulk stock to refill it.\n\nReserved outside pick locations · 0\nexpand_less\nOrder\n\t\nProduct\n\t\nFrom\n\t\nPick face\n\t\nAt the pick face\n\t\nReserved\n\t\n\nEvery reservation is at a pick location.\n\nQuick move to a pick face\nexpand_less\nAsset\nQuantity\nPick face\nMove",
+  "dialog": "",
+  "notifications": [
+    "check_circleMoved 1 of DEMO_SA_2 to 01010501X",
+    "infoMoved 1 from Asset DEMO_SA_2A from 01010502  [01:01:05:02: ] Bulk to Asset 100056 01010501  [01:01:05:01: ] Pick.X"
+  ]
+}

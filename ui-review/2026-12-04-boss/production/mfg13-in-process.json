@@ -1,0 +1,19 @@
+{
+  "path": "/qapps/Manufacturing/Quality/QualityInspection",
+  "body": "Inspection\nInspections\nTemplates\nScrap and loss\nBOSS_MFG_INSP\nDemo Product One-One\n\nProduction run, run BOSS_MFG_RUN_Q · Assembly line A · 2 inspected\n\nDraft\n\nInspector Manufacturing Quality inspector · template Weld check\n\ntask_alt\nSubmit result\nmore_horiz\nMore\narrow_drop_down\nHeader\nexpand_less\n\nProduction · Production run, run BOSS_MFG_RUN_Q\n\nSample of 2 from 2, template Weld check as of 2026-11-02 13:00\n\nNo stock held for it\n\nprecision_manufacturing\n Open the work order\ntask_alt\n Open the operation\n\nIn-process gate · Weld · template as of the release 2026-11-02 13:00\n\nCreated by Manufacturing Quality inspector on 2026-11-02 15:00\n\nReadings\nexpand_less\nCharacteristic\n\t\nCheck\n\t\nReadings\n\t\nState\n\t\n\n\nWeld bead even\n\t\nPass or fail\n\t\n\t\nReading needed\n\t\nedit_note\nRecord reading\nResult\nexpand_less\n\nNot submitted yet. Readings are needed for Weld bead even.\n\nDisposition\nexpand_less\n\nNothing is disposed yet. A verified inspection's quantity is released, kept in quarantine,\nreturned or scrapped here.\n\nDisposition\n\t\nQuantity\n\t\nStock\n\t\nReserved\n\t\nWhen\n\t\nReason\nHistory\nexpand_less\nWhen\n\t\nWho\n\t\nWhat\n\t\nDetail\n\n\n2026-12-04 15:36\n\t\n\t\nChanged statusId\n\t\n— → QiDraft\n\n\n2026-12-04 15:36\n\t\n\t\nChanged quantity\n\t\n— → 2\n\n\n2026-12-04 15:36\n\t\n\t\nChanged heldQuantity\n\t\n— → 0\n\n\n2026-12-04 15:36\n\t\n\t\nChanged sampleSize\n\t\n— → 2\n\n\n2026-12-04 15:36\n\t\n\t\nChanged inspectionTemplateId\n\t\n— → BOSS_MFG_QTMPL\n\n\n2026-12-04 15:36\n\t\n\t\nChanged inspectorPartyId\n\t\n— → BOSS_MFG_INSPECT\nEvidence\nexpand_less\nopen_in_new\nConversation\nexpand_less\nopen_in_new",
+  "links": [
+    [
+      "precision_manufacturing Open the work order",
+      "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/Quality?workEffortId=BOSS_MFG_RUN_Q"
+    ],
+    [
+      "task_alt Open the operation",
+      "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/Operations?selectedOperationId=BOSS_MFG_RUN_Q_10&workEffortId=BOSS_MFG_RUN_Q"
+    ]
+  ],
+  "reviewer": "manufacturing.inspect",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

@@ -1,0 +1,19 @@
+2026-12-04, disposable local review instance, release binary.
+moqui test-client mr-boss --server http://127.0.0.1:8191 --spec PurchasingOrdersWalk,WarehouseReceivingWalk,ProductsWalk
+ProductsWalk > a catalog editor creates and activates a draft, then assigns an identifier and customer code  PASSED (7.41s)
+WarehouseReceivingWalk > a receiver opens the part's receipt with New receipt, and a second New receipt opens the same one  PASSED (4.83s)
+PurchasingOrdersWalk > a buyer creates and places a purchase order, an approver approves it, and the buyer sends it  PASSED (6.98s)
+3 features: 3 passed, 0 failed, 0 ignored, 0 skipped; 3 specs in 21.01s
+
+PUR-UI-001, existing PurchasingOrdersWalk extended with Find by order ID. 1 passed, 0 failed; 7.49s.
+PUR-UI-002, existing PurchasingRequests extended with both decision key lengths.
+PurchasingRequests > Requests: a requester lists their own requests only, a buyer the organization's by view; the list's one html render  PASSED (0.33s)
+PurchasingRequests > RequestDetail in Purchasing: the approver's one html render shows Approve, the line and the approval waiting  PASSED (0.42s)
+PurchasingRequests > RequestSourcing: the buyer's one html render shows the demo request's supplier group ready; the Items tab's link is a buyer's  PASSED (0.23s)
+PurchasingRequests > Home counts the unsourced requests, and Today offers the buyer the requests due to source  PASSED (0.17s)
+4 features: 4 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 21.55s
+
+WH-UI-001, moqui-core focused unit regressions.
+test screen::tests::statics::include_screen_and_section_include_are_written_inline_with_their_actions_in_the_package ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2566 filtered out; finished in 0.12s
+screen::tests::statics::cached_templates_get_request_and_row_specific_disabled_controls passed; 1 passed, 0 failed (0.24s).

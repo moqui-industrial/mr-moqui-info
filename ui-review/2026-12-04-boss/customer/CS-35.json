@@ -1,0 +1,158 @@
+{
+  "id": "CS-35",
+  "user": "customerservice.read",
+  "route": "CustomerService/Customers/Customers",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/CustomerService/Customers/Customers",
+      "text": "Customers\nexpand_less\nCustomer\nFind\nCustomers · 0\nexpand_less\nCustomer\n\t\nEmail\n\t\nPhone\n\t\nOpen cases\n\t\nLatest order\n\t\nHold\n\nEnter a name, email, phone or id",
+      "links": []
+    },
+    {
+      "label": "Find Joe",
+      "path": "/qapps/CustomerService/Customers/Customers",
+      "text": "Customers\nexpand_less\nCustomer\nFind\nCustomers · 2\nexpand_less\nCustomer\n\t\nEmail\n\t\nPhone\n\t\nOpen cases\n\t\nLatest order\n\t\nHold\n\n\nJoe Public\n\t\njoe@public.com\n\t\n702 234-5678\n\t\n0\n\t\nBOSS_CS_SO_HELD · 4 Dec 2026\n\t\nManual: Waiting for the customer to confirm the delivery address\n\n\nJoe & Joe's Distributing\n\t\njoe@public.com\n\t\n702 234-5678\n\t\n0\n\t\nBOSS_CS_SO_PACKED · 4 Dec 2026\n\t",
+      "links": [
+        {
+          "label": "Joe Public",
+          "path": "/qapps/CustomerService/Customers/Customer360"
+        },
+        {
+          "label": "BOSS_CS_SO_HELD · 4 Dec 2026",
+          "path": "/qapps/CustomerService/Orders/OrderDetail"
+        },
+        {
+          "label": "Joe & Joe's Distributing",
+          "path": "/qapps/CustomerService/Customers/Customer360"
+        },
+        {
+          "label": "BOSS_CS_SO_PACKED · 4 Dec 2026",
+          "path": "/qapps/CustomerService/Orders/OrderDetail"
+        }
+      ]
+    },
+    {
+      "label": "Open customer",
+      "path": "/qapps/CustomerService/Customers/Customer360",
+      "text": "Customer\nCustomers\nJoe Public\n\nPerson · CustJqp · Ziziwork Retail & Wholesale\n\nNew case\nadd\nmore_horiz\nMore\narrow_drop_down\nOpen cases\n0\nsupport_agent\nOpen orders\n4\nreceipt_long\nOpen invoices\n1\nrequest_quote\nHeld orders\n1\npause_circle\nOverview\nCases\nOrders and shipments\nBilling\nActivities\nService\nFiles\n\nContact is not offered here.",
+      "links": [
+        {
+          "label": "Open cases\n0\nsupport_agent",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceCases"
+        },
+        {
+          "label": "Open orders\n4\nreceipt_long",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceOrders"
+        },
+        {
+          "label": "Open invoices\n1\nrequest_quote",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceBilling"
+        },
+        {
+          "label": "Held orders\n1\npause_circle",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceOrders"
+        }
+      ]
+    },
+    {
+      "label": "Open orders",
+      "path": "/qapps/CustomerService/Customers/Customer360/ServiceOrders",
+      "text": "Customer\nCustomers\nJoe Public\n\nPerson · CustJqp · Ziziwork Retail & Wholesale\n\nNew case\nadd\nmore_horiz\nMore\narrow_drop_down\nOpen cases\n0\nsupport_agent\nOpen orders\n4\nreceipt_long\nOpen invoices\n1\nrequest_quote\nHeld orders\n1\npause_circle\nOverview\nCases\nOrders and shipments\nBilling\nActivities\nService\nFiles\nOrder\n\t\nName\n\t\nOrdered\n\t\nStatus\n\t\nFulfillment\n\t\nPayment\n\t\nTotal\n\n\nBOSS_CS_SO_HELD\n\t\nReplacement filter\n\t\n4 Dec 2026\n\t\nHeld\n\t\nNot shipped\n\t\nNot invoiced\n\t\nWithheld\n\n\nBOSS_CS_SO_DELIVERED\n\t\nThermostat and filters\n\t\n4 Dec 2026\n\t\nCompleted\n\t\nDelivered\n\t\nPaid\n\t\nWithheld\n\n\nBOSS_WH_SO_SHIP\n\t\n\t\n26 Oct 2026\n\t\nCompleted\n\t\nPacked\n\t\nNot paid\n\t\nWithheld\n\n\nBOSS_WH_SO_KIT\n\t\n\t\n25 Oct 2026\n\t\nApproved\n\t\nPreparing\n\t\nNot invoiced\n\t\nWithheld\n\n\nBOSS_WH_SO_PACK\n\t\n\t\n25 Oct 2026\n\t\nApproved\n\t\nPreparing\n\t\nNot invoiced\n\t\nWithheld\n\n\nBOSS_WH_SO\n\t\n\t\n18 Oct 2026\n\t\nApproved\n\t\nPreparing\n\t\nNot invoiced\n\t\nWithheld\nShipments\nShipment\n\t\nOrder\n\t\nStatus\n\t\nExpected\n\n\n100004\n\t\nBOSS_CS_SO_DELIVERED\n\t\nDelivered\n\t\n\n\nBOSS_WH_SHIP_SHIP\n\t\nBOSS_WH_SO_SHIP\n\t\nPacked\n\t\n\n\nBOSS_WH_SHIP_KIT\n\t\nBOSS_WH_SO_KIT\n\t\nPicked\n\t\n\n\nBOSS_WH_SHIP_PACK\n\t\nBOSS_WH_SO_PACK\n\t\nPicked\n\t\n\n\nBOSS_WH_SHIP_PICK\n\t\nBOSS_WH_SO\n\t\nScheduled\n\t",
+      "links": [
+        {
+          "label": "Open cases\n0\nsupport_agent",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceCases"
+        },
+        {
+          "label": "Open orders\n4\nreceipt_long",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceOrders"
+        },
+        {
+          "label": "Open invoices\n1\nrequest_quote",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceBilling"
+        },
+        {
+          "label": "Held orders\n1\npause_circle",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceOrders"
+        },
+        {
+          "label": "BOSS_CS_SO_HELD",
+          "path": "/qapps/CustomerService/Orders/OrderDetail"
+        },
+        {
+          "label": "BOSS_CS_SO_DELIVERED",
+          "path": "/qapps/CustomerService/Orders/OrderDetail"
+        },
+        {
+          "label": "BOSS_WH_SO_SHIP",
+          "path": "/qapps/CustomerService/Orders/OrderDetail"
+        },
+        {
+          "label": "BOSS_WH_SO_KIT",
+          "path": "/qapps/CustomerService/Orders/OrderDetail"
+        },
+        {
+          "label": "BOSS_WH_SO_PACK",
+          "path": "/qapps/CustomerService/Orders/OrderDetail"
+        },
+        {
+          "label": "BOSS_WH_SO",
+          "path": "/qapps/CustomerService/Orders/OrderDetail"
+        },
+        {
+          "label": "100004",
+          "path": "/qapps/CustomerService/Orders/ShipmentDetail"
+        },
+        {
+          "label": "BOSS_WH_SHIP_SHIP",
+          "path": "/qapps/CustomerService/Orders/ShipmentDetail"
+        },
+        {
+          "label": "BOSS_WH_SHIP_KIT",
+          "path": "/qapps/CustomerService/Orders/ShipmentDetail"
+        },
+        {
+          "label": "BOSS_WH_SHIP_PACK",
+          "path": "/qapps/CustomerService/Orders/ShipmentDetail"
+        },
+        {
+          "label": "BOSS_WH_SHIP_PICK",
+          "path": "/qapps/CustomerService/Orders/ShipmentDetail"
+        }
+      ]
+    },
+    {
+      "label": "Back",
+      "path": "/qapps/CustomerService/Customers/Customer360",
+      "text": "Customer\nCustomers\nJoe Public\n\nPerson · CustJqp · Ziziwork Retail & Wholesale\n\nNew case\nadd\nmore_horiz\nMore\narrow_drop_down\nOpen cases\n0\nsupport_agent\nOpen orders\n4\nreceipt_long\nOpen invoices\n1\nrequest_quote\nHeld orders\n1\npause_circle\nOverview\nCases\nOrders and shipments\nBilling\nActivities\nService\nFiles\n\nContact is not offered here.",
+      "links": [
+        {
+          "label": "Open cases\n0\nsupport_agent",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceCases"
+        },
+        {
+          "label": "Open orders\n4\nreceipt_long",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceOrders"
+        },
+        {
+          "label": "Open invoices\n1\nrequest_quote",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceBilling"
+        },
+        {
+          "label": "Held orders\n1\npause_circle",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceOrders"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "renderedTheme": "dev qapps desktop no-touch body--light",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "requestedColorScheme": "light"
+}

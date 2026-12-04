@@ -1,0 +1,27 @@
+{
+  "path": "/qapps/Projects/Code/MergeRequestDetail/Overview",
+  "body": "merge\n!1\nExpand and collapse rows (IRON-3)\ncheck\nDraft\nchevron_right\nOpen\nchevron_right\nMerged\nfolder_data\niron\ncall_split\nIRON-3-expand-collapse\narrow_forward\ncall_merge\nmain\nJD\nJoe Developer\nopened Dec 3, 2026 10:36 AM\nmore_horiz\nMore\narrow_drop_down\nOverview\nCommits\nChanges\nDescription\nexpand_less\n\nThe tree remembers which rows are open, and the arrow keys open and close them.\n\nCloses IRON-3\n\n2 commits · 2 files · +10 −1\nSee the changes · 1 open and 0 resolved review threads\nMerge\nexpand_less\nChecks\nci/build\nBuild and tests passed\n\t\ncheck_circle\nPassed\n\t\nopen_in_new\n Run\nhow_to_reg\n0 of 1 approvals\nmerge_type\nNo merge conflicts (fast-forward possible)\nBefore it merges\nerror\n0 of 1 approvals\nWork items\nlink\nLink\nexpand_less\nIRON-3\nExpand and collapse rows\nIn Review · Joe Developer · Completes on merge\n\t\nlink_off\nReviewers · 0 of 1 approvals\nperson_add\nAdd\nexpand_less\nJD\nJohn Doe\nDec 4, 10:36 AM\n\t\npending\nReview requested\n\t\nperson_remove\nopen_in_new\nChatter\nMerge request 100000\nforum\nDiscuss\nexpand_less\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nTo (people here)\narrow_drop_down\nSubject\nMessage\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nsend\nSend\nmail\nEmail…\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\nTODAY 03:24\nsticky_note_2\nJD\nJoe Developer · Note\nmore_horiz\nReview of !1\nGood point: I will add the project to the key.\nYESTERDAY 22:36\nsticky_note_2\nJD\nJohn Doe · Note\nmore_horiz\nReview of !1 src/tree.js:7\nShould the open rows be kept **per project**? Two projects' trees share this key now.\nYESTERDAY 10:36\nhistory\nJD\nJoe Developer · Change\nStatus\nSet to Open",
+  "links": [
+    [
+      "folder_data iron",
+      "/qapps/Projects/Code/RepositoryDetail?repositoryId=iron"
+    ],
+    [
+      "See the changes · 1 open and 0 resolved review threads",
+      "/qapps/Projects/Code/MergeRequestDetail/Changes?mergeRequestId=100000"
+    ],
+    [
+      "open_in_new Run",
+      "https://ci.example.com/iron/builds/44"
+    ],
+    [
+      "IRON-3",
+      "/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-3"
+    ]
+  ],
+  "reviewer": "joe.developer",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

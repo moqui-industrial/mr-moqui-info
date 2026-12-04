@@ -1,0 +1,68 @@
+{
+  "id": "COM-23",
+  "user": "commerce.operator",
+  "route": "Commerce/Orders/Orders",
+  "width": 1920,
+  "height": 1080,
+  "steps": [
+    {
+      "label": "entry",
+      "path": "/qapps/Commerce/Orders/Orders",
+      "text": "Orders\nCarts\nReturns\nOrders\nStore\narrow_drop_down\nOrder, name or reference\nStatus\narrow_drop_down\nAttention\narrow_drop_down\nPayment\narrow_drop_down\nFind\nexpand_less\n1-4 / 4\nOrder\n\t\nCustomer\n\t\nStore\n\t\nPlaced\n\t\nStatus\n\t\nPayment\n\t\nFulfillment\n\t\nTotal\n\n\nBOSS_CS_SO_HELD\nReplacement filter\n\t\nJoe Q Public\n\t\nZiziwork Retail Store\n\t\n2026-12-04 15:36\n\t\nHeld\nOn hold: Manual\n\t\nUnpaid\n\t\nNot shipped\n\t\n$15.00\n\n\nBOSS_CS_SO_PACKED\nFilters for the showroom\n\t\nJoe & Joe's Distributing\n\t\nZiziwork Retail Store\n\t\n2026-12-04 15:36\n\t\nCompleted\n\t\nUnpaid\n\t\nPacked\n\t\n$28.00\n\n\nBOSS_CS_SO_PICK\nFilters restock\n\t\nJoe & Joe's Distributing\n\t\nZiziwork Retail Store\n\t\n2026-12-04 15:36\n\t\nApproved\n\t\nUnpaid\n\t\nNot shipped\n\t\n$56.00\n\n\nBOSS_CS_SO_DELIVERED\nThermostat and filters\n\t\nJoe Q Public\n\t\nZiziwork Retail Store\n\t\n2026-12-04 15:36\n\t\nCompleted\n\t\nPaid\n\t\nDelivered\n\t\n$150.00\n1-4 / 4",
+      "links": [
+        {
+          "label": "BOSS_CS_SO_HELD",
+          "path": "/qapps/Commerce/Orders/OrderDetail"
+        },
+        {
+          "label": "BOSS_CS_SO_PACKED",
+          "path": "/qapps/Commerce/Orders/OrderDetail"
+        },
+        {
+          "label": "BOSS_CS_SO_PICK",
+          "path": "/qapps/Commerce/Orders/OrderDetail"
+        },
+        {
+          "label": "BOSS_CS_SO_DELIVERED",
+          "path": "/qapps/Commerce/Orders/OrderDetail"
+        }
+      ]
+    },
+    {
+      "label": "Open order",
+      "path": "/qapps/Commerce/Orders/OrderDetail",
+      "text": "Order\nOrders\nCarts\nReturns\nOrder BOSS_CS_SO_HELD\nJoe Q Public\n\nReplacement filter · Ziziwork Retail Store · placed 2026-12-04 15:36\n\nHeld\nreplay\nOrder again\nmore_horiz\nMore\narrow_drop_down\nOn hold · Manual\nexpand_less\n\nWaiting for the customer to confirm the delivery address\n\nHeld 2026-12-04 15:36. Read only: its owner releases it.\n\nTotal\n$15.00\nshopping_cart\nPayment\nUnpaid\npayments\nFulfillment\nNot shipped\nlocal_shipping\nCases\n0\nsupport_agent\nItems · 1\nexpand_less\n#\n\t\nItem\n\t\nOrdered\n\t\nCancelled\n\t\nShipped or delivered\n\t\nPrice\n\t\nAmount\n\n\n01\n\t\nService demo air filter\nProduct\n\t\n1\n\t\n\t\n0\n\t\n$15.00\n\t\n$15.00\nPayments · 0\nexpand_less\nPayment\n\t\nStatus\n\t\nAmount\n\nNo payment recorded.\n\nShipments · 0\nexpand_less\nShipment\n\t\nStatus\n\t\nTracking\n\nNothing shipped.\n\nInvoices · 0\nexpand_less\nInvoice\n\t\nStatus\n\t\nTotal\n\nNot invoiced yet.\n\nCases · 0\nexpand_less\nCase\n\t\nStatus\n\nNo case about this order.\n\nReturns · 0\nexpand_less\nReturn\n\t\nStatus\n\t\nRequested\n\nNo return of this order.\n\nNotices · 0\nexpand_less\nNotice\n\t\nTo\n\t\nState\n\nNo notice on the delivery ledger.",
+      "links": [
+        {
+          "label": "Joe Q Public",
+          "path": "/Customers/Customer360"
+        }
+      ]
+    },
+    {
+      "label": "Back",
+      "path": "/qapps/Commerce/Orders/Orders",
+      "text": "Orders\nCarts\nReturns\nOrders\nStore\narrow_drop_down\nOrder, name or reference\nStatus\narrow_drop_down\nAttention\narrow_drop_down\nPayment\narrow_drop_down\nFind\nexpand_less\n1-4 / 4\nOrder\n\t\nCustomer\n\t\nStore\n\t\nPlaced\n\t\nStatus\n\t\nPayment\n\t\nFulfillment\n\t\nTotal\n\n\nBOSS_CS_SO_HELD\nReplacement filter\n\t\nJoe Q Public\n\t\nZiziwork Retail Store\n\t\n2026-12-04 15:36\n\t\nHeld\nOn hold: Manual\n\t\nUnpaid\n\t\nNot shipped\n\t\n$15.00\n\n\nBOSS_CS_SO_PACKED\nFilters for the showroom\n\t\nJoe & Joe's Distributing\n\t\nZiziwork Retail Store\n\t\n2026-12-04 15:36\n\t\nCompleted\n\t\nUnpaid\n\t\nPacked\n\t\n$28.00\n\n\nBOSS_CS_SO_PICK\nFilters restock\n\t\nJoe & Joe's Distributing\n\t\nZiziwork Retail Store\n\t\n2026-12-04 15:36\n\t\nApproved\n\t\nUnpaid\n\t\nNot shipped\n\t\n$56.00\n\n\nBOSS_CS_SO_DELIVERED\nThermostat and filters\n\t\nJoe Q Public\n\t\nZiziwork Retail Store\n\t\n2026-12-04 15:36\n\t\nCompleted\n\t\nPaid\n\t\nDelivered\n\t\n$150.00\n1-4 / 4",
+      "links": [
+        {
+          "label": "BOSS_CS_SO_HELD",
+          "path": "/qapps/Commerce/Orders/OrderDetail"
+        },
+        {
+          "label": "BOSS_CS_SO_PACKED",
+          "path": "/qapps/Commerce/Orders/OrderDetail"
+        },
+        {
+          "label": "BOSS_CS_SO_PICK",
+          "path": "/qapps/Commerce/Orders/OrderDetail"
+        },
+        {
+          "label": "BOSS_CS_SO_DELIVERED",
+          "path": "/qapps/Commerce/Orders/OrderDetail"
+        }
+      ]
+    }
+  ],
+  "http": 200,
+  "requestedColorScheme": "light"
+}

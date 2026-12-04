@@ -1,0 +1,72 @@
+{
+  "id": "CS-34-services",
+  "user": "customerservice.services",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "name": "Home actions and queue scope",
+      "path": "/qapps/CustomerService/Home",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Customer Service\nadd\nNew case\nassignment_return\nRequest return\n\nService health, 4 Nov 2026 – 4 Dec 2026, as of 4 Dec 2026 16:01\n\nOpen\n1\ninbox\nOverdue\n0\nschedule\nUnassigned\n1\nperson_off\nSLA compliance\nNot configured\nverified\nFirst response\nNot configured\nreply\nResolution\nNot configured\ntask_alt\nCSAT\nNot configured\nsentiment_satisfied\nMeasure\n\t\nMy cases\n\t\nTeam\n\t\nTeam basis\n\n\nOpen\n\t\n0\n\t\n1\n\t\n1 queues, now\n\n\nOverdue\n\t\n0\n\t\n0\n\t\n1 queues, now\nMy cases\nAll my cases\nexpand_less\nCase\n\t\nCustomer\n\t\nPriority\n\t\nStatus\n\t\nDue\n\nNo open case is assigned to you.\n\nTeam queues\nexpand_less\nQueue\n\t\nOpen\n\t\nUnassigned\n\t\nBreached\n\n\nServices support\nServices support team\n\t\n1\n\t\n1\n\t\n0",
+      "controls": [
+        {
+          "label": "add\nNew case",
+          "role": "A"
+        },
+        {
+          "label": "add\nNew case",
+          "role": "BUTTON"
+        },
+        {
+          "label": "assignment_return\nRequest return",
+          "role": "A"
+        },
+        {
+          "label": "assignment_return\nRequest return",
+          "role": "BUTTON"
+        },
+        {
+          "label": "All my cases",
+          "role": "A"
+        },
+        {
+          "label": "Collapse My cases",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Team queues",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Services support",
+          "role": "A"
+        }
+      ]
+    },
+    {
+      "name": "Name lookup through this actor’s ordinary customer search",
+      "path": "/qapps/CustomerService/Customers/Customers",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Customers\nexpand_less\nCustomer\nFind\nCustomers · 0\nexpand_less\nCustomer\n\t\nEmail\n\t\nPhone\n\t\nOpen cases\n\t\nLatest order\n\t\nHold\n\nNo customer matches",
+      "controls": [
+        {
+          "label": "Collapse section",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Find",
+          "role": "BUTTON"
+        },
+        {
+          "label": "Collapse Customers · 0",
+          "role": "BUTTON"
+        }
+      ]
+    }
+  ]
+}

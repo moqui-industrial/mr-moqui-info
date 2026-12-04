@@ -1,0 +1,63 @@
+{
+  "url": "/qapps/Warehouse/Inventory/AssetDetail/Files?assetId=EQUIP_AB4_1",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Asset\nAssets\nMovements\nLots\nContainers\nTraceability\nAdjustments\narrow_back\n Assets\nEQUIP_AB4_1\nAssembly Bot 4 1234\n\nSerial 1234 · Equipment · Ziziwork Retail & Wholesale\n\nAvailable\ninventory_2\nStock of Assembly Bot 4000\naccount_tree\nTrace\nqr_code\nSerial label\nOn hand\n1\ninventory_2\nAvailable to promise\n1\ncheck_circle\nLocation\nZiziwork Retail Warehouse\nshelves\nLedger\nReservations\nAudit\nFiles\nNotes\nopen_in_new\nFiles (0)\nupload\nUpload\nadd_link\nfolder_open\nexpand_less\nNo files yet. Drop files here or use Upload.",
+  "links": [
+    [
+      "arrow_back\n Assets",
+      "/qapps/Warehouse/Inventory/Assets"
+    ],
+    [
+      "inventory_2\nStock of Assembly Bot 4000",
+      "/qapps/Warehouse/Inventory/Availability/Summary?appRoot=Warehouse&productId=EQUIP_AB4"
+    ],
+    [
+      "account_tree\nTrace",
+      "/qapps/Warehouse/Inventory/Traceability?rootType=asset&rootId=EQUIP_AB4_1"
+    ],
+    [
+      "qr_code\nSerial label",
+      "/qapps/Warehouse/Shipping/LabelSheet?kind=serial&ids=EQUIP_AB4_1&renderMode=html-print"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "inventory_2\nStock of Assembly Bot 4000"
+    ],
+    [
+      null,
+      "account_tree\nTrace"
+    ],
+    [
+      null,
+      "qr_code\nSerial label"
+    ],
+    [
+      null,
+      "open_in_new"
+    ],
+    [
+      null,
+      "upload\nUpload"
+    ],
+    [
+      null,
+      "add_link"
+    ],
+    [
+      null,
+      "folder_open"
+    ],
+    [
+      null,
+      "expand_less"
+    ]
+  ],
+  "user": "warehouse.read",
+  "errors": [],
+  "date": "2026-12-04T15:42:14.127Z"
+}

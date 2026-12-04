@@ -1,0 +1,95 @@
+{
+  "url": "/qapps/Warehouse/Home",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Warehouse\nFacility\nZiziwork Retail Warehouse\ncancel\narrow_drop_down\nChoose facility\nReceiving\n1 waiting · 2 late\ninbox\nPutaway\n2 ready · 2 late\nshelves\nShipping\n2 ready · 0 waiting · 1 late\nlocal_shipping\nReturns\n2 ready · 1 waiting\nassignment_return\nTransfers\n2 ready · 0 waiting · 1 late\nswap_horiz\nOperation queues at Ziziwork Retail Warehouse\nexpand_less\nOperation\n\t\nReady\n\t\nWaiting\n\t\nLate\n\t\nBackorder\n\n\nReceiving\n\t\nUnavailable\n\t\n1\n\t\n2\n\t\nUnavailable\n\n\nPutaway\n\t\n2\n\t\nUnavailable\n\t\n2\n\t\nUnavailable\n\n\nShipping\n\t\n2\n\t\n0\n\t\n1\n\t\nUnavailable\n\n\nReturns\n\t\n2\n\t\n1\n\t\nUnavailable\n\t\nUnavailable\n\n\nTransfers\n\t\n2\n\t\n0\n\t\n1\n\t\nUnavailable\nYour work\nexpand_less\n\nNothing is assigned to you.\n\nDocument\n\t\nStep\n\t\nDue\n\t\nException\nScan or look up\nexpand_less\nbarcode_scanner\nCode\nStock at Ziziwork Retail Warehouse\nProducts in stock\n20\ninventory_2\nStock lines on hold\n2\npause_circle\nStock lines in quarantine\n2\nblock\nReports\nStock at date, history, valuation\nbar_chart",
+  "links": [
+    [
+      "Receiving\n1 waiting · 2 late\ninbox",
+      "/qapps/Warehouse/Receiving/Receipts"
+    ],
+    [
+      "Putaway\n2 ready · 2 late\nshelves",
+      "/qapps/Warehouse/Receiving/Putaway"
+    ],
+    [
+      "Shipping\n2 ready · 0 waiting · 1 late\nlocal_shipping",
+      "/qapps/Warehouse/Shipping/Ship"
+    ],
+    [
+      "Returns\n2 ready · 1 waiting\nassignment_return",
+      "/qapps/Warehouse/Returns/Returns"
+    ],
+    [
+      "Transfers\n2 ready · 0 waiting · 1 late\nswap_horiz",
+      "/qapps/Warehouse/Transfers/Transfers"
+    ],
+    [
+      "Receiving",
+      "/qapps/Warehouse/Receiving/Receipts"
+    ],
+    [
+      "Putaway",
+      "/qapps/Warehouse/Receiving/Putaway"
+    ],
+    [
+      "Shipping",
+      "/qapps/Warehouse/Shipping/Ship"
+    ],
+    [
+      "Returns",
+      "/qapps/Warehouse/Returns/Returns"
+    ],
+    [
+      "Transfers",
+      "/qapps/Warehouse/Transfers/Transfers"
+    ],
+    [
+      "Products in stock\n20\ninventory_2",
+      "/qapps/Warehouse/Inventory/Assets?groupBy=product"
+    ],
+    [
+      "Stock lines on hold\n2\npause_circle",
+      "/qapps/Warehouse/Inventory/Assets?statusId=AstOnHold"
+    ],
+    [
+      "Stock lines in quarantine\n2\nblock",
+      "/qapps/Warehouse/Inventory/Assets?statusId=AstQuarantine"
+    ],
+    [
+      "Reports\nStock at date, history, valuation\nbar_chart",
+      "/qapps/Warehouse/Reports/ReportIndex"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "Facility"
+    ],
+    [
+      "submit",
+      "Choose facility"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      "scanText_scanText",
+      "Code"
+    ]
+  ],
+  "user": "warehouse.move",
+  "errors": [],
+  "date": "2026-12-04T15:59:30.071Z"
+}

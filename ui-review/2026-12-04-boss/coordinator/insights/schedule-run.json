@@ -1,0 +1,24 @@
+{
+  "id": "schedule-run",
+  "user": "insights.distributor",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "options": [],
+      "alerts": [],
+      "name": "Send now confirmation or service outcome",
+      "path": "/qapps/Insights/ScheduledReports/ScheduledReportDetail",
+      "text": "Confirm action\nSend December review local report now to You? This is a new run, not a repeat of an earlier one.\nCancel\nConfirm"
+    },
+    {
+      "options": [],
+      "alerts": [],
+      "name": "Service result and listed runs",
+      "path": "/qapps/Insights/ScheduledReports/ScheduledReportDetail",
+      "text": "December review local report\n\nManagement board · At 06:00, on Monday. · PDF · Personal, to You\n\nActive\n\n2026-12-04 16:15\n\nsend\nSend now\npause\nPause\nAll schedules\nTiming and output\nexpand_less\nWhen\nWeekly on Monday at 6 AM\narrow_drop_down\nFormat\nPDF\narrow_drop_down\nevent\nFrom\naccess_time\nevent\nThrough\naccess_time\nSkip when empty\nYes\nNo\nSubject\nSave\nRecipients\nopen_in_new\nChange recipients\nexpand_less\n\nSent to you alone.\n\nYour preview\nDownload as PDF\nexpand_less\n\nThis is the report as you read it now. Every recipient is checked to read the same before each delivery.\n\nManagement board\nLast 7 days\nOpen in Dashboards\nAbout\nCSV\nXLSX\nInspect\nMenu\n\nThe week at a glance.\n\nRuns\nexpand_less\nRun\n\t\nHow\n\t\nState\n\t\nRecipients\n\n\n2026-12-04 16:15\n\t\nScheduled\n\t\nSkipped\n\t\n0 sent · The report had no data, so nothing was sent"
+    }
+  ]
+}

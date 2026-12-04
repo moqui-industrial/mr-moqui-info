@@ -1,0 +1,71 @@
+{
+  "url": "/qapps/Products/Prices/StandardCosts/Index?appRoot=Products&organizationPartyId=ORG_ZIZI_SERVICES&priceUomId=USD&productId=BOSS_PRD_OWN&productStandardCostId=BOSS_COST_SAMPLE&state=draft",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Prices\nPrice lists\nExplain price\nPrice history\nStandard costs\nCost roll-up\nCost history\nStandard costs\nProduct ID\nFacility\narrow_drop_down\nState\nDraft\ncancel\narrow_drop_down\nevent\nAs of date\naccess_time\nInclude all dates\nYes\narrow_drop_down\nFind estimates\nCost history\nProduct\n\t\nState\n\t\nEffective from\n\t\nThrough\n\t\nBatch\n\t\nUnit\n\t\nMaterial\n\t\nLabor\n\t\nMachine\n\t\nOverhead\n\t\nTotal\n\t\nUnit estimate\n\t\nCurrency\n\t\nEstimate\n\n\nBOSS_PRD_OWN\n\t\ndraft\n\t\nDraft\n\t\n\t\n1\n\t\nea\n\t\n6.25\n\t\n0\n\t\n0\n\t\n0\n\t\n$6.25\n\t\n$6.25\n\t\nUSD\n\t\nOpen estimate\nEstimate BOSS_COST_SAMPLE · draft\n\nPlanned sample material estimate\n\nType\n\t\nComponent / source\n\t\nPath\n\t\nQuantity\n\t\nUnit\n\t\nRate\n\t\nAmount\n\t\nCurrency\n\t\nSource type\n\t\nSource\n\t\nEdit\n\t\nOutput allocation\n\n\nMaterial\n\t\nPlanned material\n\t\n\t\n1\n\t\nea\n\t\n6.25\n\t\n6.25\n\t\nUSD\n\t\n\t\n\t\n \n\t\nopen_in_new\nApprove estimate\nPrint estimate",
+  "links": [
+    [
+      "Cost history",
+      "/qapps/Products/Prices/CostHistory/Index?productId=BOSS_PRD_OWN&organizationPartyId=ORG_ZIZI_SERVICES"
+    ],
+    [
+      "Open estimate",
+      "/qapps/Products/Prices/StandardCosts/Index?appRoot=Products&organizationPartyId=ORG_ZIZI_SERVICES&priceUomId=USD&productId=BOSS_PRD_OWN&productStandardCostId=BOSS_COST_SAMPLE&state=draft"
+    ],
+    [
+      "Print estimate",
+      "/apps/Products/Prices/StandardCosts/Index/estimatePrint?appRoot=Products&organizationPartyId=ORG_ZIZI_SERVICES&priceUomId=USD&productId=BOSS_PRD_OWN&productStandardCostId=BOSS_COST_SAMPLE&state=draft"
+    ]
+  ],
+  "controls": [
+    [
+      "productId",
+      "Product ID"
+    ],
+    [
+      null,
+      "Facility"
+    ],
+    [
+      null,
+      "State"
+    ],
+    [
+      null,
+      "event"
+    ],
+    [
+      "asOfDate",
+      "As of date"
+    ],
+    [
+      null,
+      "access_time"
+    ],
+    [
+      null,
+      "Include all dates"
+    ],
+    [
+      "submitButton",
+      "Find estimates"
+    ],
+    [
+      null,
+      "Cost history"
+    ],
+    [
+      null,
+      "open_in_new\nApprove estimate"
+    ],
+    [
+      null,
+      "Print estimate"
+    ]
+  ],
+  "user": "catalog.cost.approve",
+  "errors": [],
+  "date": "2026-12-04T15:46:44.784Z"
+}

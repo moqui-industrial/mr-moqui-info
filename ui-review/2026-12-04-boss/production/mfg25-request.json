@@ -1,0 +1,31 @@
+{
+  "path": "/qapps/Manufacturing/Subcontracting/SubcontractOperations",
+  "body": "Outside processing\nadd\nNew outside processing\nerror\nExceptions\nexpand_less\nsearch\nFind Options\nview_column\nColumns\nState\n\t\nOperation\n\t\nWork order\n\t\nSupplier\n\t\nService\n\t\nPurchase order\n\t\nQuantity\n\t\nDispatches\n\t\nOutput received\n\t\nAccepted\n\t\nDue\n\t\nPlant or line\n\n\nComponents sent\n\t\nCoating at Ziddleman\n\t\nBOSS_WH_RUN\n\t\nZiddleman & Sons Suppliers Inc.\n\t\nFilter coating service\n\t\nBOSS_WH_SUB_PO\nPlaced by Customer\n\t\n4\n\t\n1\n\t\n0\n\t\n0\n\t\n2026-11-06 05:00\n\t\nZiziwork Retail Warehouse",
+  "links": [
+    [
+      "error Exceptions",
+      "/qapps/Manufacturing/Subcontracting/SubcontractOperations?exceptionsOnly=Y"
+    ],
+    [
+      "Coating at Ziddleman",
+      "/qapps/Manufacturing/Subcontracting/SubcontractDetail?workEffortId=BOSS_WH_RUN_OP"
+    ],
+    [
+      "BOSS_WH_RUN",
+      "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/Overview?workEffortId=BOSS_WH_RUN"
+    ],
+    [
+      "Ziddleman & Sons Suppliers Inc.",
+      "/qapps/Manufacturing/Subcontracting/Supplier360/Overview?appRoot=Manufacturing&vendorPartyId=ZiddlemanInc"
+    ],
+    [
+      "BOSS_WH_SUB_PO",
+      "/qapps/Manufacturing/Subcontracting/OrderDetail?orderId=BOSS_WH_SUB_PO"
+    ]
+  ],
+  "reviewer": "manufacturing.plan",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

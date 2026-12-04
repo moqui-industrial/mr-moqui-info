@@ -1,0 +1,10 @@
+{
+  "path": "/qapps/Projects/Code/GitAccess",
+  "body": "Git access\nSSH keys\nadd\nAdd SSH key\nexpand_less\nKey\n\t\nAdded\n\t\n\nNo SSH keys. Add the public key of a key pair to clone and push over SSH.\n\nAccess tokens\nkey\nNew access token\nexpand_less\nFor\n\t\nMade\n\t\nExpires\n\t\n\nNo access tokens. A token is the password for git over HTTPS and for git's REST API (posting checks), and signs in nowhere else.\n\nHow to clone\nexpand_less\n\nOver HTTPS, as joe.developer, with an access token (or an app password of Commons Settings, Sync) as the password:\n\ngit clone http://production.localhost:8191/git/DRIVE_BOSS_DEMO_WEB.git\n\nOver SSH, with a key added here:\n\ngit clone ssh://joe.developer@this-server/repository.git\n\nEach repository shows its own addresses under Clone.\n\nSo your commits show as yours, commit with your account's email:\n\ngit config --global user.name \"Joe Developer\"\ngit config --global user.email \"joe.developer@test.com\"\n\nA work item's key in a commit message (IRON-12) links the commit to it; Fixes IRON-12 completes it when the commit reaches the default branch.",
+  "links": [],
+  "reviewer": "joe.developer",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}

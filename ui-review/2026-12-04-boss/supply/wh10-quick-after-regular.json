@@ -1,0 +1,71 @@
+{
+  "url": "/qapps/Warehouse/Receiving/Receipts",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Receipts\nPutaway\nadd\nNew receipt\nschedule\nOverdue\nReceipts\nexpand_less\nview_list\nview_kanban\ncalendar_month\nsearch\nFind Options\nview_column\nColumns\n1-5 / 5\nReceipt\n\t\nSource\n\t\nFrom\n\t\nOrders\n\t\nFacility\n\t\nExpected\n\t\nStatus\n\t\nExpected qty\n\t\nReceived\n\t\nRejected\n\t\nDue\n\n\nBOSS_PUR_RCV_SHIP\n\t\nPurchase receipt\n\t\nZiddleman & Sons Suppliers Inc.\n\t\nBOSS_PUR_PO_RCV\n\t\nZiziwork Retail Warehouse\n\t\n2026-10-25\n\t\nScheduled\n\t\n10\n\t\n0\n\t\n0\n\t\n10\n\n\nBOSS_WH_SHIP_TRANSFER\n\t\nTransfer in\n\t\nZiziwork Retail & Wholesale\n\t\n\t\nZiziwork Retail East Warehouse\n\t\n2026-11-04\n\t\nInput\n\t\n6\n\t\n0\n\t\n0\n\t\n6\n\n\nBOSS_WH_RMA_SHIP\n\t\nCustomer return\n\t\nJoe Q Public\n\t\nBOSS_WH_RMA\n\t\nZiziwork Retail Warehouse\n\t\nNot set\n\t\nInput\n\t\n3\n\t\n0\n\t\n0\n\t\n3\n\n\nBOSS_WH_SHIP_IN\n\t\nPurchase receipt\n\t\nZiddleman & Sons Suppliers Inc.\n\t\n\t\nZiziwork Retail Warehouse\n\t\nNot set\n\t\nScheduled\n\t\n0\n\t\n40\n\t\n0\n\t\n0\n\n\nBOSS_WH_SHIP_SUB\n\t\nTransfer in\n\t\nZiziwork Retail & Wholesale\n\t\n\t\nZiddleman coating (custody)\n\t\nNot set\n\t\nInput\n\t\n2\n\t\n0\n\t\n0\n\t\n2\n1-5 / 5",
+  "links": [
+    [
+      "schedule\nOverdue",
+      "/qapps/Warehouse/Receiving/Receipts?overdue=Y"
+    ],
+    [
+      "BOSS_PUR_RCV_SHIP",
+      "/qapps/Warehouse/Receiving/ReceiptDetail?shipmentId=BOSS_PUR_RCV_SHIP"
+    ],
+    [
+      "BOSS_WH_SHIP_TRANSFER",
+      "/qapps/Warehouse/Receiving/ReceiptDetail?shipmentId=BOSS_WH_SHIP_TRANSFER"
+    ],
+    [
+      "BOSS_WH_RMA_SHIP",
+      "/qapps/Warehouse/Receiving/ReceiptDetail?shipmentId=BOSS_WH_RMA_SHIP"
+    ],
+    [
+      "BOSS_WH_SHIP_IN",
+      "/qapps/Warehouse/Receiving/ReceiptDetail?shipmentId=BOSS_WH_SHIP_IN"
+    ],
+    [
+      "BOSS_WH_SHIP_SUB",
+      "/qapps/Warehouse/Receiving/ReceiptDetail?shipmentId=BOSS_WH_SHIP_SUB"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "add\nNew receipt"
+    ],
+    [
+      null,
+      "schedule\nOverdue"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "view_list"
+    ],
+    [
+      null,
+      "view_kanban"
+    ],
+    [
+      null,
+      "calendar_month"
+    ],
+    [
+      null,
+      "search\nFind Options"
+    ],
+    [
+      null,
+      "view_column\nColumns"
+    ]
+  ],
+  "user": "warehouse.receive",
+  "errors": [],
+  "date": "2026-12-04T16:23:47.464Z"
+}

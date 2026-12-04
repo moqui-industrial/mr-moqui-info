@@ -1,0 +1,31 @@
+{
+  "id": "CS-12-complete",
+  "user": "customerservice.agent",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "steps": [
+    {
+      "name": "Resolved case created by this review",
+      "path": "/qapps/CustomerService/Cases/CaseDetail",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Request\nCases\nNew case\nChannel sessions\narrow_back\n Cases\n100011\nClient walk thermostat 1796398638018\nJoe Q Public · Support · Support · by Phone · opened 4 Dec 2026 15:37\nResolved\nThe customer sees: Resolved\nCustomer\nJoe Q Public\nPriority\nNormal (5)\nQueue\nSupport\nAssignee\nUnassigned\nDue\n9 Dec 2026 15:37\nreplay\nReopen\nFirst response: Closed without it\nDue was Fri 4 Dec 2026 13:37\nResolution: Met\nDone Fri 4 Dec 2026 09:37\ncheck\nConversation\nOverview\nWork\nFiles\nService level\nKnowledge\nopen_in_new\nChatter\nRequest 100011\nforum\nDiscuss\nexpand_less\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nTo (people here)\narrow_drop_down\nSubject\nMessage\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nsend\nSend\nmail\nEmail…\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\n11 MIN AGO\nhistory\nSA\nService Agent · Change\nRequest resolution\nRrUnresolved → RrCompleted\n11 MIN AGO\nhistory\nSA\nService Agent · Change\nStatus\nSubmitted → Completed\n11 MIN AGO\nhistory\nSA\nService Agent · Change\nStatus\nSet to Submitted\nRecent cases of Joe Q Public\nexpand_less\nCase\n\t\nStatus\n\n\n100003\nReplacement filter arrived damaged\n\t\nResolved\n\n\nBOSS_CS_CASE_FILTERS\nWhen do the replacement filters ship?\n\t\nNew\n\n\nBOSS_CS_CASE_THERMO\nThermostat shows the wrong temperature\n\t\nNew"
+    },
+    {
+      "name": "Reopen dialog",
+      "path": "/qapps/CustomerService/Cases/CaseDetail",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Reopen case 100011\nclose\nReason\nReopen"
+    },
+    {
+      "name": "Case state after reopening and reloading",
+      "path": "/qapps/CustomerService/Cases/CaseDetail",
+      "fixtureId": {},
+      "theme": "dev qapps desktop no-touch body--light",
+      "text": "Request\nCases\nNew case\nChannel sessions\narrow_back\n Cases\n100011\nClient walk thermostat 1796398638018\nJoe Q Public · Support · Support · by Phone · opened 4 Dec 2026 15:37\nIn progress\nThe customer sees: In progress\nCustomer\nJoe Q Public\nPriority\nNormal (5)\nQueue\nSupport\nAssignee\nUnassigned\nDue\n9 Dec 2026 15:48\ntask_alt\nResolve\nperson_add\nAssign\nmore_horiz\nMore\narrow_drop_down\nFirst response: Closed without it\nDue was Fri 4 Dec 2026 13:37\nResolution 2: Running\nDue Wed 9 Dec 2026 09:48\n23 h 59 min left\ncheck\nConversation\nSaved reply\nOverview\nWork\nFiles\nService level\nKnowledge\ncall\nLog a call\nopen_in_new\nChatter\nRequest 100011\nforum\nDiscuss\nexpand_less\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nTo (people here)\narrow_drop_down\nSubject\nMessage\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nsend\nSend\nmail\nEmail…\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\nJUST NOW\nsticky_note_2\nSA\nService Agent · Note\nmore_horiz\nSynthetic follow-up for the December 4 review\nJUST NOW\nhistory\nSA\nService Agent · Change\nResponse required date\n2026-12-09T15:37:21.554Z → 2026-12-09T15:48:36.022Z\nJUST NOW\nhistory\nSA\nService Agent · Change\nRequest resolution\nRrCompleted → RrUnresolved\nJUST NOW\nhistory\nSA\nService Agent · Change\nStatus\nCompleted → In Progress\n11 MIN AGO\nhistory\nSA\nService Agent · Change\nRequest resolution\nRrUnresolved → RrCompleted\n11 MIN AGO\nhistory\nSA\nService Agent · Change\nStatus\nSubmitted → Completed\n11 MIN AGO\nhistory\nSA\nService Agent · Change\nStatus\nSet to Submitted\nRecent cases of Joe Q Public\nexpand_less\nCase\n\t\nStatus\n\n\n100003\nReplacement filter arrived damaged\n\t\nResolved\n\n\nBOSS_CS_CASE_FILTERS\nWhen do the replacement filters ship?\n\t\nNew\n\n\nBOSS_CS_CASE_THERMO\nThermostat shows the wrong temperature\n\t\nNew"
+    }
+  ]
+}

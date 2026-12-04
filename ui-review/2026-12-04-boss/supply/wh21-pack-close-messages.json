@@ -1,0 +1,24 @@
+{
+  "form": "CompletePack",
+  "fields": [
+    {
+      "form": "CompletePack",
+      "disabled": false
+    }
+  ],
+  "seen": [
+    "warning\nError: WEIGHT_REQUIRED: Weigh package 01 first\nX",
+    "warning\nError: WEIGHT_REQUIRED: Weigh package 01 first\nX",
+    "warning\nError: WEIGHT_REQUIRED: Weigh package 01 first\nX"
+  ],
+  "request": [
+    [
+      "/apps/Warehouse/Shipping/Pack/completePack",
+      400
+    ]
+  ],
+  "dialog": [
+    "Complete packing shipment BOSS_WH_SHIP_PACK\nclose\n\n4 packed in 1 package.\nThe shipment goes to shipping; no label is bought here.\n\nComplete pack"
+  ],
+  "current": "/qapps/Warehouse/Shipping/Pack"
+}

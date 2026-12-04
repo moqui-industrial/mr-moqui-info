@@ -1,0 +1,99 @@
+{
+  "url": "/qapps/Products/Prices/List?productId=BOSS_PRD_OWN&includeHistory=false&submitButton=submitButton",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "body": "Prices\nPrice lists\nExplain price\nPrice history\nExplain price\nPrice scope\nexpand_less\nProduct\nServices catalog sample (BOSS_PRD_OWN)\ncancel\narrow_drop_down\nDirection\narrow_drop_down\nOrganization\narrow_drop_down\nType\narrow_drop_down\nPurpose\narrow_drop_down\nCurrency\narrow_drop_down\nevent\nEffective as of\naccess_time\nRows\nEffective rows\narrow_drop_down\nFind prices\nNew sales price\nNew supplier price\nPrice rows\nexpand_less\nview_column\nColumns\nfind_in_page\nSaved Finds\ndownload\nExport\narrow_drop_down\nProduct\nName\n\t\nDirection\nType\n\t\nPrice\nCurrency\n\t\nMinimum quantity\nQuantity unit\n\t\nVendor\nCustomer\n\t\nStore\nAgreement\n\t\nEffective from\nThrough\n\t\nState\n\t\nStandard estimate\nMargin\nMargin %\n\t\nHistory\n\n\nBOSS_PRD_OWN\nServices catalog sample\n\t\nsales\nCurrent Price\n\t\n$15.00\nUSD\n\t\n0\nEach/Piece\n\t\nZISER: Ziziwork Services\n \n\t\n \n\t\n2026-01-01 05:00:00\n2027-02-01 06:00:00\n\t\nEffective\n\t\t\nHistory",
+  "links": [
+    [
+      "Explain price",
+      "/qapps/Products/Prices/PriceExplain/Index?productId=BOSS_PRD_OWN"
+    ],
+    [
+      "History",
+      "/qapps/Products/Prices/PriceHistory?direction=sales&fromDate=1767243600000&priceUomId=USD&productId=BOSS_PRD_OWN&productPriceId=BOSS_PRICE_SALES&thruDate=1801461600000"
+    ]
+  ],
+  "controls": [
+    [
+      null,
+      "Explain price"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "Product"
+    ],
+    [
+      null,
+      "Direction"
+    ],
+    [
+      null,
+      "Organization"
+    ],
+    [
+      null,
+      "Type"
+    ],
+    [
+      null,
+      "Purpose"
+    ],
+    [
+      null,
+      "Currency"
+    ],
+    [
+      null,
+      "event"
+    ],
+    [
+      "asOfDate",
+      "Effective as of"
+    ],
+    [
+      null,
+      "access_time"
+    ],
+    [
+      null,
+      "Rows"
+    ],
+    [
+      "submitButton",
+      "Find prices"
+    ],
+    [
+      null,
+      "New sales price"
+    ],
+    [
+      null,
+      "New supplier price"
+    ],
+    [
+      null,
+      "expand_less"
+    ],
+    [
+      null,
+      "view_column\nColumns"
+    ],
+    [
+      null,
+      "find_in_page\nSaved Finds"
+    ],
+    [
+      null,
+      "download\nExport\narrow_drop_down"
+    ]
+  ],
+  "user": "catalog.price.read",
+  "errors": [],
+  "date": "2026-12-04T15:39:23.771Z"
+}

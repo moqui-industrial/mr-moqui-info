@@ -1,0 +1,197 @@
+path /apps/Manufacturing/ShopFloor/Station
+title Manufacturing ▸ Shop floor ▸ Station
+focus component  "board"
+overlay none
+ ≡ Manufacturing ▸ Shop floor ▸ Station                                                manufacturing.operate  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Running · 0
+ Ready · 1
+   [[Assemble · Make 1 Demo Product One-One                                                                              ]]
+   Ready · Assembly line A
+ Paused · 0
+ Blocked · 3
+   Pack · Welded frames
+   Blocked: inspection BOSS_MFG_INSP (the inspection of Weld) is pending · Assembly line A · 2026-11-06 22:00
+   Coating at Ziddleman · Coated filters
+   Work order not started · Ziziwork Retail Warehouse
+   Test and pack · Make 1 Demo Product One-One
+   Waiting for Assemble · Assembly line B
+  (23 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Manufacturing/ShopFloor/Station
+title Manufacturing ▸ Shop floor ▸ Station
+focus component  "board"
+overlay none
+ ≡ Manufacturing ▸ Shop floor ▸ Station                                                manufacturing.operate  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Running · 0
+ Ready · 1
+   [[Assemble · Make 1 Demo Product One-One                                                                              ]]
+   Ready · Assembly line A
+ Paused · 0
+ Blocked · 3
+   Pack · Welded frames
+   Blocked: inspection BOSS_MFG_INSP (the inspection of Weld) is pending · Assembly line A · 2026-11-06 22:00
+   Coating at Ziddleman · Coated filters
+   Work order not started · Ziziwork Retail Warehouse
+   Test and pack · Make 1 Demo Product One-One
+   Waiting for Assemble · Assembly line B
+  (23 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+>#1 component                              board
+--- ok
+path /apps/Manufacturing/ShopFloor/OperationExecution?operationWorkEffortId=100017
+title Manufacturing ▸ Shop floor ▸ Operation
+focus drop-down OperationScan.scannedOperationId "Scan"
+overlay none
+ ≡ Manufacturing ▸ Shop floor ▸ Operation                                              manufacturing.operate  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Scan  : [[[                               ▾]]]
+ < Open >
+ 100017
+ Assemble
+ Work order 100016 · Make 1 Demo Product One-One · Demo Product One-One
+ Assembly line A · released 2026-12-04 15:39 · revision 3
+ Ready
+ Approved
+ [ Start… ]  Instructions  [ More ▾ ]
+ ┌─ Start checks ─────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Check              State Detail                                                                                  │
+ │ ─────────────────────────────────────────────────────────────────                                                  │
+ │   Work order running OK    Work order 100016 is running                                                            │
+ │   Operation open     OK    Operation Assemble is Approved                                                          │
+ │   Predecessors       OK    The operations before it have started                                                   │
+ │   Quality gate       OK    No quality gate holds it                                                                │
+ │   Material           OK    Its material is not held back                                                           │
+ │   Equipment          OK    Its equipment is available                                                              │
+ │   Operator           OK    You may run it                                                                          │
+ │   Skills             OK    Qualified in Assembly                                                                   │
+ │   Instructions       OK    No instruction to acknowledge                                                           │
+ │   Rows 1–9 of 9 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Person timer ─────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ No timer of yours is running.                                                                                      │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Machine runtime ──────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ < Start machine >                                                                                                  │
+ │ [ Record runtime… ]                                                                                                │
+ │ Machine runtime is recorded apart from your time; none yet.                                                        │
+ │   Equipment Mode From Through Hours Cost                                                                           │
+ │ ─────────────────────────────────────────                                                                          │
+ │   No rows match                                                                                                    │
+ │   Rows 0 of 0                                                                                                      │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Scan
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+path /apps/Manufacturing/ShopFloor/OperationExecution?operationWorkEffortId=100017
+title Manufacturing ▸ Shop floor ▸ Operation
+focus drop-down OperationScan.scannedOperationId "Scan"
+overlay none
+ ≡ Manufacturing ▸ Shop floor ▸ Operation                                              manufacturing.operate  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Scan  : [[[                               ▾]]]
+ < Open >
+ 100017
+ Assemble
+ Work order 100016 · Make 1 Demo Product One-One · Demo Product One-One
+ Assembly line A · released 2026-12-04 15:39 · revision 3
+ Ready
+ Approved
+ [ Start… ]  Instructions  [ More ▾ ]
+ ┌─ Start checks ─────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Check              State Detail                                                                                  │
+ │ ─────────────────────────────────────────────────────────────────                                                  │
+ │   Work order running OK    Work order 100016 is running                                                            │
+ │   Operation open     OK    Operation Assemble is Approved                                                          │
+ │   Predecessors       OK    The operations before it have started                                                   │
+ │   Quality gate       OK    No quality gate holds it                                                                │
+ │   Material           OK    Its material is not held back                                                           │
+ │   Equipment          OK    Its equipment is available                                                              │
+ │   Operator           OK    You may run it                                                                          │
+ │   Skills             OK    Qualified in Assembly                                                                   │
+ │   Instructions       OK    No instruction to acknowledge                                                           │
+ │   Rows 1–9 of 9 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Person timer ─────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ No timer of yours is running.                                                                                      │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Machine runtime ──────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ < Start machine >                                                                                                  │
+ │ [ Record runtime… ]                                                                                                │
+ │ Machine runtime is recorded apart from your time; none yet.                                                        │
+ │   Equipment Mode From Through Hours Cost                                                                           │
+ │ ─────────────────────────────────────────                                                                          │
+ │   No rows match                                                                                                    │
+ │   Rows 0 of 0                                                                                                      │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Scan
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+>#1 drop-down OperationScan.scannedOperationId Scan = ""
+ #2 button    OperationScan.submit         Open
+ #3 dialog    StartDialog                  Start Assemble
+ #4 link      widgets/container/container[1]/link Instructions
+ #5 menu      widgets/container/container[1]/button-menu More
+ #6 list      StartChecks                  StartChecks (9 rows)
+ #7 button    MachineForm.submit           Start machine
+ #8 dialog    MachineIntervalDialog        Record machine runtime of Assemble
+ #9 list      MachineRuntimeList           MachineRuntimeList (0 rows)
+ #10 list      OperationMaterial            OperationMaterial (2 rows)
+--- ok
+path /apps/Manufacturing/ShopFloor/Instructions?operationWorkEffortId=100017
+title Manufacturing ▸ Shop floor ▸ Instructions
+focus link widgets/container/container[1]/link[0] "Back to the operation"
+overlay none
+ ≡ Manufacturing ▸ Shop floor ▸ Instructions                                           manufacturing.operate  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Instructions: Assemble
+ Work order 100016 · Make 1 Demo Product One-One · as released 2026-12-04 15:39
+ [[Back to the operation]]  Print
+ This operation has no published instruction to acknowledge.
+ ┌─ Evidence: Photo of the fastened assembly ─────────────────────────────────────────────────────────────────────────┐
+ │ * Photo of the fas… : [______________________________]                                                             │
+ │ Note  . . . . . . . : [______________________________]                                                             │
+ │ < Record evidence >                                                                                                │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (26 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Manufacturing/ShopFloor/Instructions?operationWorkEffortId=100017
+title Manufacturing ▸ Shop floor ▸ Instructions
+focus link widgets/container/container[1]/link[0] "Back to the operation"
+overlay none
+ ≡ Manufacturing ▸ Shop floor ▸ Instructions                                           manufacturing.operate  Fri 09:46
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Instructions: Assemble
+ Work order 100016 · Make 1 Demo Product One-One · as released 2026-12-04 15:39
+ [[Back to the operation]]  Print
+ This operation has no published instruction to acknowledge.
+ ┌─ Evidence: Photo of the fastened assembly ─────────────────────────────────────────────────────────────────────────┐
+ │ * Photo of the fas… : [______________________________]                                                             │
+ │ Note  . . . . . . . : [______________________________]                                                             │
+ │ < Record evidence >                                                                                                │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (26 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+>#1 link      widgets/container/container[1]/link[0] Back to the operation
+ #2 link      widgets/container/container[1]/link[1] Print
+ #3 text      EvidenceForm.valueText       Photo of the fastened assembly = "" [required]
+ #4 text      EvidenceForm.comments        Note = ""
+ #5 button    EvidenceForm.submit          Record evidence
+--- ok
+closed
+--- ok

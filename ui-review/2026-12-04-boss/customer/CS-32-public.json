@@ -1,0 +1,41 @@
+{
+  "id": "CS-32-public",
+  "user": "anonymous",
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "steps": [
+    {
+      "label": "Support landing",
+      "path": "/support",
+      "text": "Skip to content\nZiziwork customers and suppliers\nHelp\nSign in\nHelp from Ziziwork Retail & Wholesale\nSearch our help \n\nType a few words about your question.\n\nSearch\nHelp articles\n\nNo article matches. Our team can help you directly.\n\nStill need help?\n\nSign in to contact us and follow your requests and returns.\n\nIronStone PASS",
+      "links": [
+        {
+          "label": "Skip to content",
+          "path": "/support"
+        },
+        {
+          "label": "Help",
+          "path": "/support/SupportHome"
+        },
+        {
+          "label": "Sign in",
+          "path": "/account/Login"
+        },
+        {
+          "label": "Sign in",
+          "path": "/account/Login"
+        }
+      ],
+      "fields": [
+        {
+          "name": "q",
+          "type": "search",
+          "placeholder": ""
+        }
+      ]
+    }
+  ],
+  "http": 200
+}
