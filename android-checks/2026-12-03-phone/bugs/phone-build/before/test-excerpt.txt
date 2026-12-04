@@ -1,0 +1,9 @@
+Excerpt of the plugin's JVM tests (:tauri-plugin-sim-dialer:testDebugUnitTest) on the code before the fix (f09059c66).
+The file path is shortened to the repository's; the task list is left out.
+
+> Task :tauri-plugin-sim-dialer:compileDebugKotlin FAILED
+e: file:///.../crates/tauri-plugin-sim-dialer/android/src/main/java/org/moqui/simdialer/SimCalls.kt:118:71 Unresolved reference 'createLaunchEmergencyDialerIntent'.
+
+FAILURE: Build failed with an exception.
+
+BUILD FAILED in 790ms

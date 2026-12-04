@@ -1,0 +1,14 @@
+Excerpts of the tests on the code before the fix: the tests' lines only.
+
+ShellSimCompose (basic-comms client spec), on the Chat before the fix:
+ShellSimCompose > a compose to a thread's number opens that thread, with its messages and the compose's text  PASSED (0.09s)
+ShellSimCompose > two composes in a row to numbers with no thread: each puts its own text in the new thread's composer  FAILED (5.02s)
+    waited for the composer with "The second link's text" (it has "The first link's text")
+2 features: 1 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 5.58s
+
+cargo test -p moqui-client --test android_settings, on the activity before the fix:
+running 1 test
+test a_compose_from_android_names_its_numbers_in_e164 ... FAILED
+thread 'a_compose_from_android_names_its_numbers_in_e164' panicked at crates/moqui-client/tests/android_settings.rs:1932:47:
+each number made E.164
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 38 filtered out; finished in 0.00s

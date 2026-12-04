@@ -1,0 +1,8 @@
+Excerpt of cargo test -p moqui-client --test android_settings on the code before the fix: the test's lines only.
+
+running 1 test
+test a_sim_texts_notification_goes_after_its_reply_on_android_15 ... FAILED
+---- a_sim_texts_notification_goes_after_its_reply_on_android_15 stdout ----
+thread 'a_sim_texts_notification_goes_after_its_reply_on_android_15' panicked at crates/moqui-client/tests/android_settings.rs:1939:5:
+the Reply takes the notification off by replied()
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 37 filtered out; finished in 0.00s

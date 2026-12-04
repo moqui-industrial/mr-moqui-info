@@ -1,0 +1,7 @@
+Excerpt of cargo test -p moqui-client --test android_settings on the code before the fix: the test's lines only.
+
+running 1 test
+test the_call_screen_is_not_made_again_each_second ... FAILED
+thread 'the_call_screen_is_not_made_again_each_second' panicked at crates/moqui-client/tests/android_settings.rs:1931:50:
+the shape compared with the last
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 39 filtered out; finished in 0.00s

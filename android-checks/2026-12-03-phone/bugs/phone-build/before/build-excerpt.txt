@@ -1,0 +1,14 @@
+Excerpt of the output of ./moq android build --phone on the code before the fix (f09059c66).
+The file paths are shortened to the repository's; the rest of the build's output is left out.
+
+e: file:///.../crates/tauri-plugin-sim-dialer/android/src/main/java/org/moqui/simdialer/SimCalls.kt:118:71 Unresolved reference 'createLaunchEmergencyDialerIntent'.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':tauri-plugin-sim-dialer:compileDebugKotlin' (registered by plugin 'org.jetbrains.kotlin.android').
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+BUILD FAILED in 14s
+moq: cargo tauri android build failed

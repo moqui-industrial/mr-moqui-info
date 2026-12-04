@@ -18,6 +18,8 @@ Layout:
   the run (`layout`, `layout-after`, `notify`, `notify-after`, `calls`, `msg`, `msg2`, and after the fix rounds
   `back-check` and `notify-r7`), and the numbers are that run's.
 - `bugs/`: the five bugs, each with its before and after.
+- `ntfy-rerun/`: the notification cases, the ring on a locked phone and reminders run again later the same day over a
+  local ntfy server, in place of ntfy.sh (below).
 
 Some steps keep only `note.txt`: their screen was the launcher or a dark screen (the app in the background, the
 screen off, Doze), which shows nothing of the check. This is so for every step of `walk/notify-r7` and of the
@@ -217,12 +219,49 @@ The notes of the blocked re-runs are in `walk/notify-after/`: `01-notify-burst` 
 `03-notify-actions` and `04-notify-offline` no notification came. They do not count either way: the quota ran out
 during these runs.
 
+## Again over a local ntfy server (`ntfy-rerun/`)
+
+Later the same day, with the A4 checks (`../2026-12-03-phone`), the server could push to a local ntfy server:
+`push/web@allow-loopback` (`cd1ed201b`, off by default, and refused on a production instance since `4a772a8f9`), and
+a debug build of the app takes a plain http distributor endpoint on the phone's own loopback. The steps blocked by
+the quota ran again over a local ntfy server 2.38.3 on the host, reached through `adb reverse` on port 18680, with
+no ntfy.sh. Same AVD, WebView and ntfy app 1.25.2 as above.
+
+Two runs, each with its own `device.txt`:
+
+- `ntfy-rerun/notify/`: the app at `bbceed5fc`, mr-boss `0f710c25`.
+- `ntfy-rerun/calls/`: the app at `864846e52`, mr-boss `ce26dea8`. It ran the walk's two fixes from the first run
+  (`15987e836`: the walk gives ntfy's `adb reverse` back after the reboot, and opens the group's chevron before
+  Reply), and repeats those two steps.
+
+Both are on the branch of the A4 checks, merged to mr-moqui master in `d3b8c723c`. Each step has its `note.txt`, the
+walk's own output as written. Screens are kept where they show the check (`notify/04`, `notify/13`, `calls/04` to
+`calls/09`); the others were the launcher or a dark screen. No logcat, server log, ntfy server log or full
+`dumpsys notification` is published; `notify/12-notify-sealed/notification-excerpt.txt` is an excerpt (the encrypted
+room's notification: its header, actions and text lines). The screens of the calls show the app's "Contacts on this
+phone" question over the call; it is asked after a sign-in and is not part of these checks.
+
+| Check | Result | Files |
+| --- | --- | --- |
+| Notifications: four states | Pass: 12 messages by the local ntfy server and 12 by the debug injector with the app open, in the background, swiped away and in Doze (deep IDLE). All shown; by ntfy the median 0.3 s from send to notification and at most 0.85 s (the first after the swipe) | `notify/04-notify-open`, `05-notify-background`, `06-notify-swiped`, `07-notify-doze` |
+| Notifications: after a reboot | Pass: 12 of 12 by ntfy, 11 within 3 s and the first at 4.68 s (the walk marks it DIFFERS for that one); 12 of 12 by the debug injector. The first run's reboot showed 3 of 12 by ntfy: the pushes sent before the walk gave ntfy's `adb reverse` back were lost (a walk fault, fixed in `15987e836`) | `calls/13-notify-reboot`; `notify/08-notify-reboot` (first run) |
+| Notifications: a burst | Pass: 30 messages sent in 0.7 s; the notification ended on "Burst 30 of 30", shown 0.57 s after the last send | `notify/09-notify-burst` |
+| Notifications: read on the desktop | Pass: three messages, each shown in about 0.31 s and gone 0.05 to 0.06 s after the read on the desktop | `notify/10-notify-read` |
+| Notifications: offline catch-up | Pass in part: after 3 minutes offline, one notification per room with its newest message, but without a count (`number: 1`), which stays open | `notify/11-notify-offline` |
+| Notifications: encrypted room | Pass: "A3 Sealed: Pat Peer", "New message: open the app to read it"; the message's text is not in the dump | `notify/12-notify-sealed` |
+| Notifications: Reply and Mark read | Pass: Reply in the shade sent the reply as the user's ("Answered from the shade …"); Mark read read the room on the server (unread 1 to 0) and took the notification off. The first run's step did not find the Reply button (the group's chevron was not opened: a walk fault, fixed in `15987e836`) | `calls/04-notify-actions-replied`, `calls/05-notify-actions`; `notify/13-notify-actions-replied`, `notify/14-notify-actions` (first run) |
+| Calls: a ring on a locked phone | Pass: a voice call from Chromium rang over the locked phone in 3.1 s by the local ntfy server, and connected 0.6 s after Answer, with audio both ways. The browser's video on, then off: the phone received video, then none, in the same Telecom call with no new ring. An end-to-end encrypted video call (`e2ee-sframe`) rang in 2.7 s, with audio and video both ways and no frames failing to decrypt | `calls/06-call-lock-voice`, `07-call-lock-video`, `08-call-lock-voice-again`, `09-call-lock-e2ee`, `10-call-lock` (note only) |
+| Reminders | Not shown: a reminder set with the app swiped away did not show. The walk's server ran no reminder job (`send#DueReminders`), so this says nothing of the app; filed in mr-moqui's `plans/Remaining-Work.md` with Send later's. The reminder during Do not disturb was not reached (`12-reminder-failed`: the walk found no page on the app's DevTools port) | `calls/11-reminder-closed`, `calls/12-reminder-failed` (notes only) |
+
+The local ntfy server's endpoints are capability URLs; none is published.
+
 ## Open
 
 - Offline catch-up: one notification per room, but without the count of its messages.
 - Send later in a plain room: the message never went in 5 minutes, on the walk's server (`moqui test --serve`).
   Whether its every-minute job runs there is not known.
-- Not done for the quota: the lock-screen ring re-check, reminders, and notifications over ntfy after the fix.
+- Done later over a local ntfy server (`ntfy-rerun/`): the lock-screen ring re-check and the notifications over
+  ntfy after the fix. Reminders were not shown there: the walk's server ran no reminder job.
 - Notification faces: an outside sender's avatar, and the removal of cached faces at sign-out.
 - The calling-account row's `on` and `disabled` states, on Android 11, 13 and 15.
 - After a renderer crash, the browser keeps the phone's side of the call until the server's timeout.

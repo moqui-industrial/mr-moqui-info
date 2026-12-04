@@ -1,0 +1,6 @@
+Excerpt of the client spec with the fix (committed as db345ace0): the spec's lines only.
+(ShellSimCompose's checks later moved into ShellSync, f99ba04b6.)
+
+ShellSimCompose > a compose to a thread's number opens that thread, with its messages and the compose's text  PASSED (0.10s)
+ShellSimCompose > two composes in a row to numbers with no thread: each puts its own text in the new thread's composer  PASSED (0.02s)
+2 features: 2 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 0.64s
