@@ -1,0 +1,57 @@
+{
+  "activity": "CS-31",
+  "observations": [
+    {
+      "walk": "CS-31-accept",
+      "actor": "customerservice.manager",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Support contact invitation with allowed address",
+          "path": "/qapps/CustomerService/Customers/ContactDetail",
+          "visibleText": "Invite this contact of Joe & Joe's Distributing to the Support app\nclose\n\nThe contact signs in to see and file their own cases and returns with you, and nothing else; a customer administrator sees all of the customer's cases.\n\nContact's email\n[fixture address]\narrow_drop_down\nCustomer administrator\nCustomer administrator\nInvite",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-31-invitation",
+      "observation": {
+        "made": true,
+        "hasPublicUrl": true,
+        "expiryDisplayed": true,
+        "targetHostname": "portal.zizi.localhost",
+        "automaticSendReported": false
+      }
+    },
+    {
+      "walk": "CS-31-invite",
+      "actor": "customerservice.manager",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Support contact invitation with allowed address",
+          "path": "/qapps/CustomerService/Customers/ContactDetail",
+          "visibleText": "Invite this contact of Joe & Joe's Distributing to the Support app\nclose\n\nThe contact signs in to see and file their own cases and returns with you, and nothing else; a customer administrator sees all of the customer's cases.\n\nContact's email\n[fixture address]\narrow_drop_down\nCustomer administrator\nCustomer administrator\nInvite",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-31-landing",
+      "observation": {
+        "statusText": "Skip to content\nZiziwork customers and suppliers\nSign in\nInvitation\n\nTo accept, sign in with the invited address, or register with it first, and accept on this page. An invitation to a mailing list then sends you every post of the list.\n\nNo items to display.\n\nAccept invitation\nInvitation code\nAccept invitation\nIronStone PASS",
+        "origin": "portal.zizi.localhost"
+      }
+    },
+    {
+      "walk": "CS-31-redeemed",
+      "observation": {
+        "signedIn": true,
+        "acceptControl": true,
+        "result": "Skip to content\nZiziwork customers and suppliers\nInvoices\nSupplier documents\nMy account\nInvitation\n\nYour change was saved.\n\nNo items to display.\n\nAccept invitation\nInvitation code\nAccept invitation\nIronStone PASS",
+        "support": "Skip to content\nZiziwork customers and suppliers\nHelp\nMy cases\nMy returns\nContact support\nInvoices\nSupplier documents\nMy account\nHelp from Ziziwork Retail & Wholesale\nSearch our help \n\nType a few words about your question.\n\nSearch\nHelp articles\nReplacement filter schedule\nThermostat reads the wrong temperature\nThermostat temperatura incorrecta\nStill need help?\n\nContact support\n\nMy cases · My returns\n\nIronStone PASS"
+      }
+    }
+  ]
+}

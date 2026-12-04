@@ -1,0 +1,23 @@
+{
+  "run": "subscription-forecast",
+  "mode": "individual named acceptance scenarios, fresh local database",
+  "selected": [
+    "SalesRecurrenceScenarios",
+    "SalesForecastScenarios"
+  ],
+  "exit": 0,
+  "suites": {
+    "SalesForecastScenarios": {
+      "a rep submits a forecast for the quarter beside the calculated pipeline": "passed",
+      "the manager's roll-up drills to the same deals, each once, and never adds the rep's forecast to its own": "passed",
+      "a manager sets a target measured on placed orders through Targets": "passed",
+      "attainment against a won-deal target never adds order or invoice amounts to it": "passed"
+    },
+    "SalesRecurrenceScenarios": {
+      "an agreement keeper makes an approved order a monthly base in Recurring orders": "passed",
+      "the job places the month's order once; a second run and a retry add none": "passed",
+      "a paused base skips its month, and resuming does not make it late": "passed",
+      "Sales' Subscriptions shows a storeless subscription beside a store contract it can only follow up": "passed"
+    }
+  }
+}

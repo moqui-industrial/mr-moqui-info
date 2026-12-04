@@ -1,0 +1,43 @@
+{
+  "role": "commerce.merchandiser",
+  "date": "2026-12-04",
+  "original": [
+    "PopcBrowseRoot",
+    "DEMO_ONE",
+    "DEMO_TWO",
+    "DEMO_THREE",
+    "PopcFeatured",
+    "PopcHome",
+    "PopcNew",
+    "PopcDeals",
+    "PopcAllProducts"
+  ],
+  "prompt": "Confirm action\nMove Demo Category One down? It changes Ziziwork Retail Store, Walk outlet store.\nCancel\nConfirm",
+  "afterCancel": [
+    "PopcBrowseRoot",
+    "DEMO_ONE",
+    "DEMO_TWO",
+    "DEMO_THREE",
+    "PopcFeatured",
+    "PopcHome",
+    "PopcNew",
+    "PopcDeals",
+    "PopcAllProducts"
+  ],
+  "outletTree": [
+    "DEMO_ONE"
+  ],
+  "selectionCleared": true,
+  "outletSelection": true,
+  "afterReopen": [
+    "PopcBrowseRoot",
+    "DEMO_ONE",
+    "DEMO_TWO",
+    "DEMO_THREE",
+    "PopcFeatured",
+    "PopcHome",
+    "PopcNew",
+    "PopcDeals",
+    "PopcAllProducts"
+  ]
+}

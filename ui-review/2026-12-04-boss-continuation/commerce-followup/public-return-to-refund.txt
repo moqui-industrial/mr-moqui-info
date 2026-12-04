@@ -1,0 +1,22 @@
+Before correction. The public mixed-order claim disabled its guest and left the return pointing to it.
+2026-12-04 18:48:07.452  WARN   [main] core::script::host::logger  RMA audit id 100000 vendor ORG_ZIZI_RETAIL customer 100051 partyOwner _NA_ disabled Y roles Customer orderVendor ORG_ZIZI_RETAIL state ReturnRequested
+2026-12-04 18:48:07.495  ERROR  [main] core::service::call  Service ironstone.customerservice.ReturnServices.get#ReturnDetail failed: Error: RECORD_UNAVAILABLE: Return 100000 is not available
+ShopCustomer > a guest's link and a verified account read their own orders; another order is refused alike; unverified sees none  FAILED (0.43s)  mr-mantle/test/party/ShopCustomer.spec.js:305
+FAILED ShopCustomer > a guest's link and a verified account read their own orders; another order is refused alike; unverified sees none
+    r.claimedReturn.customerPartyId == ids.buyer
+7 features: 6 passed, 1 failed, 0 ignored, 0 skipped; 1 specs in 19.85s
+After correction. The regression and the actual same-order public-to-owner workflow ran on separate disposable databases.
+ShopCustomer > a guest's link and a verified account read their own orders; another order is refused alike; unverified sees none  PASSED (0.47s)
+7 features: 7 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 20.90s
+2026-12-04 18:57:51.710  WARN   [main] core::script::host::logger  RMA audit id 100000 vendor ORG_ZIZI_RETAIL customer PASS_ACC_PETRA partyOwner _NA_ disabled N roles Customer orderVendor ORG_ZIZI_RETAIL state ReturnRequested
+2026-12-04 18:57:51.816  WARN   [main] core::script::host::logger  Commerce request 100011: blank note refused; corrected internal comment 100051
+2026-12-04 18:57:52.372  WARN   [main] core::script::host::logger  Refund preview $7.77 eligible true 
+2026-12-04 18:57:52.508  WARN   [main] core::script::host::logger  Refund after settle 100053 payment state PmntDelivered invoiced 1
+2026-12-04 18:57:52.872  WARN   [main] core::script::host::logger  Commerce RMA 100000 on paid Shop order 100053 authorized, received on 100052 and settled with 1 billing row(s); state ReturnManResp
+ReviewPublicReturnToSettlement > the public mixed-order RMA is authorized, received, settled and reopened as one Commerce return  PASSED (1.24s)
+7 features: 7 passed, 0 failed, 0 ignored, 0 skipped; 3 specs in 24.43s
+Independent controls. The returns/receivables role alone lacked authority to issue the refund. A fully refunded order had no remaining refundable balance. A gateway without a refund method declined instead of delivering the refund.
+2026-12-04 18:53:56.586  WARN   [main] core::script::host::logger  Refund preview $7.77 eligible false PAYMENT_EDIT authority is required
+2026-12-04 18:52:22.045  WARN   [main] core::script::host::logger  Refund preview $7.77 eligible false A refund stays within what the customer paid on the order and was not refunded
+2026-12-04 18:55:15.656  WARN   [main] core::script::host::logger  Not refunding Payment 100051, no refundServiceName in PaymentGatewayConfig [ZIZI_SHOP_HOSTED]
+2026-12-04 18:55:15.732  WARN   [main] core::script::host::logger  Refund after settle 100053 payment state PmntDeclined invoiced 1

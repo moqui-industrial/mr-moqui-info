@@ -1,0 +1,45 @@
+{
+  "run": "people-pay",
+  "mode": "individual named acceptance scenarios, fresh local database",
+  "selected": [
+    "PeopleExpensesUsable",
+    "PeoplePayRunsUsable",
+    "PeoplePayInputsUsable",
+    "PeoplePayslipsUsable",
+    "PeopleKioskUsable",
+    "PeopleAttendanceUsable"
+  ],
+  "exit": 0,
+  "suites": {
+    "PeopleAttendanceUsable": {
+      "Tomas clocks in and out from his self-service on his phone, and his attendance shows the day": "passed",
+      "a door file has Tomas in with no out; he asks to correct the day and Hannah approves it from Approvals, the punch kept": "passed",
+      "a device file imported twice through Time import adds its rows once and names the bad one": "passed"
+    },
+    "PeopleExpensesUsable": {
+      "Tomas asks an advance; Hannah approves it from Approvals; finance approves its bill in Expense posting and a run pays it": "passed",
+      "Tomas makes a claim on his phone, adds an expense with its receipt photo and one read from a receipt, and submits it": "passed",
+      "Hannah approves the claim from Approvals, leaving it with finance; finance approves it in Expense posting and applies the advance; People shows what is left": "passed"
+    },
+    "PeopleKioskUsable": {
+      "a display account for Retail with the kiosk bundle is made, and admin.access registers the tablet and reads its code once": "passed",
+      "HR issues Tomas's and Ines's badges from Employee360 and prints each once; Kenji's is issued at Ziziwork Services": "passed",
+      "as the tablet, with no one signed in: Tomas and Ines clock in by badge and PIN, Kenji is refused, and nothing else opens": "passed",
+      "revoking the tablet in Admin refuses its next request": "passed"
+    },
+    "PeoplePayInputsUsable": {
+      "the payroll operator reconciles and prepares March: Tomas's hours and leave become inputs once, Ines's unapproved week blocks her alone": "passed",
+      "a bonus made on Pay adjustments waits for the payroll approver, who approves it from To decide; the period still makes nothing twice": "passed",
+      "a worker invoice for Tomas's paid time is refused, and his week, once its pay is finalized, is not reopened": "passed"
+    },
+    "PeoplePayRunsUsable": {
+      "the payroll operator creates the month's run, calculates it with Leon in error, fixes him and calculates only him": "passed",
+      "the payroll operator asks for approval and may not approve; the payroll approver approves the exact totals": "passed"
+    },
+    "PeoplePayslipsUsable": {
+      "an approved run's results are preview slips: payroll reads each line explained; the employee sees none": "passed",
+      "a correction run links to the original slip, which stays, with the net effect; the employee still sees nothing": "passed",
+      "issued (the acceptance fixture's final slips), the employee is told with no amount and reads both on SelfService": "passed"
+    }
+  }
+}

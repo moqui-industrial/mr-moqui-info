@@ -1,0 +1,23 @@
+{
+  "review": "CS-09",
+  "release": true,
+  "provider": "local disposable POP3 mailbox",
+  "outcome": "A local POP3 provider delayed UIDL beyond the actual client timeout. The failed sync stored no message. Reconnecting fetched the thermostat mail and filed one service case. A third sync received no new mail, and rerunning routing retained one case link.",
+  "firstSession": {
+    "commands": [
+      "CAPA",
+      "USER",
+      "PASS",
+      "UIDL"
+    ],
+    "result": "Read timed out before the unique ID list arrived"
+  },
+  "secondSession": {
+    "result": "One RETR; one new message"
+  },
+  "thirdSession": {
+    "result": "Known UID; zero new messages"
+  },
+  "subject": "Retail thermostat via loopback provider",
+  "asserted": "After the mailbox provider times out before delivery a recovered fetch files the message just once"
+}

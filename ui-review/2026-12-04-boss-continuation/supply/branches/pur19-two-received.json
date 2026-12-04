@@ -1,0 +1,14 @@
+{
+  "actor": "purchasing.buyreceive",
+  "viewport": {
+    "width": 1680,
+    "height": 1000
+  },
+  "route": "/qapps/Purchasing/Receiving/ShipmentDetail?shipmentId=100052",
+  "body": "Shipment\nReceipts\nInspections\nReceipt 100052\n\nFrom Ziddleman & Sons Suppliers Inc. · to Ziziwork Retail Warehouse · expected Not set · order 100055\n\nInput\nopen_in_new\nFinish receipt\nopen_in_new\nReceive all as expected\nmore_horiz\nMore\narrow_drop_down\nItems and sources\nexpand_less\nOrder line\n\t\nProduct\n\t\nExpected\n\t\nReceived\n\t\nAccepted\n\t\nRejected\n\t\nHeld\n\t\nDue\n\t\nUnit\n\t\n\n\n100055:01\n\t\nWalk made-to-order part\n\t\n3\n\t\n2\n\t\n2\n\t\n0\n\t\n0\n\t\n1\n\t\nea\n\t\nmove_to_inbox\nReceive\nReceipts\nexpand_less\nReceived\n\t\nOrder line\n\t\nProduct\n\t\nAccepted\n\t\nRejected\n\t\nReason\n\t\nBy\n\n\n2026-12-04 17:48\n\t\n100055:01\n\t\nWalk made-to-order part\n\t\n2\n\t\n0\n\t\n\t\nPurchasing Buyer receiver\nBought for customer orders\nexpand_less\nCustomer order\n\t\nCustomer\n\t\nProduct\n\t\nReceived\n\t\nTo ship\n\t\nWaiting for stock\n\t\nReserved here\n\t\nState\n\t\n\n\n100053 line 01\n\t\nJoe Q Public\n\t\nBOSS_PUR_WALK_PEG\n\t\n2\n\t\n3\n\t\n3\n\t\n0\n\t\nWaiting for stock\n\t\nlock\nReserve for this order\nFiles\nexpand_less\nopen_in_new\nFiles\nexpand_less\nConversation\nexpand_less\nopen_in_new\nChatter\nexpand_less",
+  "dialogs": [],
+  "notices": [
+    "check_circle\nReceived 2 accepted and 0 rejected of BOSS_PUR_WALK_PEG\nX"
+  ],
+  "errors": []
+}

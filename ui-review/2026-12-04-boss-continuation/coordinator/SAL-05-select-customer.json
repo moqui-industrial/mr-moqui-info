@@ -1,0 +1,57 @@
+{
+  "id": "SAL-05-select-customer",
+  "actors": [
+    "sales.reader"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "choices",
+      "fact": [
+        "Adatum Corp · Ziziwork Retail & Wholesale",
+        "Adatum Corporation · Ziziwork Retail & Wholesale",
+        "Another Company Making Everything · Shared",
+        "Bluth Corp · Shared",
+        "Brightwater Dental Group · Shared",
+        "Contoso Labs · Ziziwork Retail & Wholesale",
+        "Granite Peak Supply · Shared",
+        "Joe & Joe's Distributing · Ziziwork Retail & Wholesale",
+        "Payment customer · Shared",
+        "Quinn Consulting · Shared",
+        "Quinn Consulting LLC · Shared",
+        "Settlement customer · Shared",
+        "Summit Retail · Shared",
+        "Wasatch Outfitters · Shared",
+        "Wingtip Group · Ziziwork Retail & Wholesale",
+        "Wingtip Traders · Ziziwork Retail & Wholesale",
+        "Ziziwork Marketplace · Ziziwork Retail & Wholesale",
+        "Taylor Brooks · Shared",
+        "Jordan Lee · Shared",
+        "Casey Morgan · Shared",
+        "Kim Park · Ziziwork Retail & Wholesale",
+        "Sam Patel · Shared",
+        "Joe Public · Ziziwork Retail & Wholesale",
+        "Pat Quinn · Shared",
+        "Patricia Quinn · Shared",
+        "Dana Reyes · Shared",
+        "Alex Rivera · Shared"
+      ]
+    },
+    {
+      "step": "selected non-subscribing customer",
+      "route": "/qapps/Sales/Agreements/Subscriptions",
+      "text": "Agreements\nRecurring orders\nSubscriptions\nSubscriptions\nAccess customers pay for: store contracts beside subscriptions of orders with no store. Commerce and Accounting change them; follow up renewals here.\nFind Options\nNo results found\nCustomer: Adatum Corp · Ziziwork Retail & Wholesale\nclear\nSubscription\nCustomer\nPeriod\nBilling\nAccess\nOrder\nRecurring order\nAgreement\nNo subscription matches."
+    },
+    {
+      "step": "restored unfiltered list",
+      "route": "/qapps/Sales/Agreements/Subscriptions",
+      "text": "Agreements\nRecurring orders\nSubscriptions\nSubscriptions\nAccess customers pay for: store contracts beside subscriptions of orders with no store. Commerce and Accounting change them; follow up renewals here.\nFind Options\n1-2 / 2\nSubscription\nCustomer\nPeriod\nBilling\nAccess\nOrder\nRecurring order\nAgreement\nDemo Product One-One\nStore contract · Ziziwork Retail Store · BR_DEC_CONTRACT\nWingtip Traders\nRenews automatically\nNo access now\nDemo Product One-One\nOrder · BR_DEC_SUB\nWingtip Traders\n2026-12-01 06:00 – 2027-01-01 06:00\nNo billing link\nAccess\n100051\n1-2 / 2"
+    },
+    {
+      "step": "Restored both",
+      "fact": true
+    }
+  ],
+  "finished": true
+}

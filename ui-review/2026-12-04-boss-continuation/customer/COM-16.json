@@ -1,0 +1,59 @@
+{
+  "activity": "COM-16",
+  "observations": [
+    {
+      "walk": "COM-16-import",
+      "actor": "commerce.designer",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Package upload with separate store and draft name",
+          "path": "/qapps/Commerce/Website/Themes",
+          "visibleText": "Import a theme package\nclose\n\nA .tar.gz of a js-fancy theme: theme.json, layouts, templates, sections, snippets, settings, locales and assets. It becomes a draft; nothing is published. Liquid themes and scripts are refused.\n\nStore\nZiziwork Retail Store · Ziziwork Retail & Wholesale\narrow_drop_down\nName\nPackage\nattach_file\nImport as a draft",
+          "notifications": []
+        },
+        {
+          "step": "Imported separate package and resulting theme state",
+          "path": "/qapps/Commerce/Website/ThemeDetail",
+          "visibleText": "Theme\nPages\nNavigation\nThemes\nZiziwork Retail Store\nDecember imported storefront\n\njs-fancy · view API 1 · draft revision 1\n\nrule\nNot validated\nNot live on a site\npalette\nEdit theme\nrule\nValidate\nTheme\nexpand_less\nName\nDescription\nSave\nWhere it is used\nexpand_less\nSite\n\t\nShop at\n\t\nShows\n\t\n\n\nZiziwork Retail Store\n\t\n/\n\t\nNo published theme\n\t\nReleases\nexpand_less\nRelease\n\t\nPublished\n\t\nBy\n\t\nEngine\n\t\nManifest\n\t\nActive on\n\t\n\nNot published yet.",
+          "notifications": [
+            "check_circle\nImported December imported storefront as a draft of 48 files; validate it before publishing.\nX"
+          ]
+        },
+        {
+          "step": "Imported theme reopened",
+          "path": "/qapps/Commerce/Website/ThemeDetail",
+          "visibleText": "Theme\nPages\nNavigation\nThemes\nZiziwork Retail Store\nDecember imported storefront\n\njs-fancy · view API 1 · draft revision 1\n\nrule\nNot validated\nNot live on a site\npalette\nEdit theme\nrule\nValidate\nTheme\nexpand_less\nName\nDescription\nSave\nWhere it is used\nexpand_less\nSite\n\t\nShop at\n\t\nShows\n\t\n\n\nZiziwork Retail Store\n\t\n/\n\t\nNo published theme\n\t\nReleases\nexpand_less\nRelease\n\t\nPublished\n\t\nBy\n\t\nEngine\n\t\nManifest\n\t\nActive on\n\t\n\nNot published yet.",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "COM-16-library",
+      "actor": "commerce.designer",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Theme library and design actions",
+          "path": "/qapps/Commerce/Website/Themes",
+          "visibleText": "Pages\nNavigation\nThemes\nThemes\nupload\nImport theme\nadd\nNew theme\nStore\narrow_drop_down\nName\nShown\narrow_drop_down\nFind\nexpand_less\nTheme\n\t\nStore\n\t\nEngine\n\t\nDraft\n\t\nLive\n\t\nLatest release\n\t\nReleased\n\n\nZiziwork Retail theme\n\t\nZiziwork Retail Store\n\t\njs-fancy\n\t\nNot validated\n\t\n\t\n\t",
+          "notifications": []
+        },
+        {
+          "step": "New theme form",
+          "path": "/qapps/Commerce/Website/Themes",
+          "visibleText": "New theme\nclose\nStore\nZiziwork Retail Store · Ziziwork Retail & Wholesale\narrow_drop_down\nName\nCopy\nA starter theme\nA release of this store's\nStarter\nmr-pass/starter\narrow_drop_down\nRelease\narrow_drop_down\nCreate theme",
+          "notifications": []
+        },
+        {
+          "step": "Separate theme draft",
+          "path": "/qapps/Commerce/Website/ThemeDetail",
+          "visibleText": "Theme\nPages\nNavigation\nThemes\nZiziwork Retail Store\nDecember shop draft\n\njs-fancy · view API 1 · draft revision 1 · from mr-pass/starter\n\nrule\nNot validated\nNot live on a site\npalette\nEdit theme\nrule\nValidate\nTheme\nexpand_less\nName\nDescription\nSave\nWhere it is used\nexpand_less\nSite\n\t\nShop at\n\t\nShows\n\t\n\n\nZiziwork Retail Store\n\t\n/\n\t\nNo published theme\n\t\nReleases\nexpand_less\nRelease\n\t\nPublished\n\t\nBy\n\t\nEngine\n\t\nManifest\n\t\nActive on\n\t\n\nNot published yet.",
+          "notifications": [
+            "check_circle\nTheme December shop draft is a draft of 48 files; arrange it, then publish it.\nX"
+          ]
+        }
+      ]
+    }
+  ]
+}

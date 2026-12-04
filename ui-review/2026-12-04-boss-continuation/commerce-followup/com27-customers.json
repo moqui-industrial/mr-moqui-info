@@ -1,0 +1,30 @@
+{
+  "actor": "commerce.operator",
+  "viewport": {
+    "width": 1680,
+    "height": 1000
+  },
+  "route": "/qapps/Commerce/Customers/Customers?productStoreId=POPC_DEFAULT",
+  "body": "Customers\nSubscriptions\nRequests\nCustomers\nStore\nZiziwork Retail Store · Ziziwork Retail & Wholesale\ncancel\narrow_drop_down\nName or ID\nFind\nexpand_less\n1-4 / 4\nCustomer\n\t\nStores\n\t\nLast order\n\t\nOrders\n\t\nOpen carts\n\t\nAccount\n\n\nJoe Q Public\n\t\nZiziwork Retail Store\n\t\n2026-12-04 18:30\n\t\n2\n\t\n0\n\t\nVerified account\n\n\nJoe & Joe's Distributing\n\t\nZiziwork Retail Store\n\t\n2026-12-04 18:30\n\t\n2\n\t\n0\n\t\nGuest\n\n\nShopper Browser\n\t\nZiziwork Retail Store\n\t\n \n\t\n0\n\t\n1\n\t\nAccount, email not verified\n\n\nShopper Remote\n\t\nZiziwork Retail Store\n\t\n \n\t\n0\n\t\n1\n\t\nAccount, email not verified\n1-4 / 4",
+  "dialogs": [],
+  "notices": [],
+  "errors": [],
+  "links": [
+    [
+      "Joe Q Public",
+      "/qapps/Commerce/Customers/Customer360/Contact?appRoot=Commerce&customerPartyId=CustJqp"
+    ],
+    [
+      "Joe & Joe's Distributing",
+      "/qapps/Commerce/Customers/Customer360/Contact?appRoot=Commerce&customerPartyId=JoeDist"
+    ],
+    [
+      "Shopper Browser",
+      "/qapps/Commerce/Customers/Customer360/Contact?appRoot=Commerce&customerPartyId=PASS_HTTP_SHOPPER"
+    ],
+    [
+      "Shopper Remote",
+      "/qapps/Commerce/Customers/Customer360/Contact?appRoot=Commerce&customerPartyId=PASS_HTTP_SHOPPER_R"
+    ]
+  ]
+}

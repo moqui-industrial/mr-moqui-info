@@ -1,0 +1,57 @@
+{
+  "id": "ADM-05-import-register",
+  "actors": [
+    "admin.data"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "admin import register",
+      "route": "/qapps/Admin/Data/Imports",
+      "text": "Imports\nImport\nExports\nExport data\nBackups\nImports\nWhat each import came to, for every registered target. An owner's own imports are listed as far as you may read them in its app, and open there. Times are in UTC.\nTarget\nOrganization\nState\nFrom\nBefore\nFind\nNo import matches.\nStarted\nTarget\nImport\nOrganization\nState\nRows\nBy\nOwner\nImport targets\nWhat can be imported, each by its owner's own rules. One imported in a wizard is started from here where this app has the wizard; an owner's own wizard opens in its app.\nTarget\nOwner\nWhat it imports\nWhat applying it does\nImported in\nRuns\nupload_file\nProduct import\nProducts\nProducts, identifiers, categories, features, prices and supplier prices, by import kind\nEach ready row creates or updates one catalog record through its own service, with its permission and effective dates.\nThe import wizard\nListed here\nStaff invitations\nAdmin\nInvitations of staff to an organization, each with the access it proposes\nEach row sends one invitation by email, as Invite users does. A person gets the organization and the access when they accept.\nThe import wizard, with ADMIN_TRANSFER_RUN and ADMIN_IDENTITY_MANAGE\nListed here\nopen_in_new\nChannel orders\nCommerce\nOrder files of a sales channel, previewed and committed in Commerce's ChannelImport\nEach order is received through the store's channel intake, as an order the channel sent.\nCommerce's own wizard\nListed here\nEmployees\nPeople\nEmployees hired into an employer, each with the first assignment\nEach row hires one person into the employer, as Hire employee does: a new person or one People knows, one employment, its first assignment. No account is made. A first salary is set only for an importer who may change pay; for anyone else its columns are\nThe import wizard, with PEOPLE_IMPORT and PEOPLE_HR_EDIT\nListed here\nopen_in_new\nBank statements\nAccounting\nStatement files of a bank account (BAI2, OFX, CSV), reviewed and committed in Accounting's Banking\nCommitted lines become bank lines of the account, to reconcile; nothing is posted by the import.\nAccounting's own wizard\nListed here\nopen_in_new\nOpening open items\nAccounting\nThe open customer invoices and supplier bills at an organization's cutover, a step of Accounting's setup\nEach row becomes an open invoice or bill dated before the opening date; the setup run keeps the latest import's result.\nAccounting's own wizard\nListed here\nopen_in_new\nTime and attendance\nPeople\nClock events of a device or time system (worker, time, in or out), previewed and recorded in People's Time import\nEach new event becomes a raw attendance punch of the worker's employment; events already recorded are skipped. Nothing is approved and no timesheet changes.\nPeople's own wizard\nListed here\nopen_in_new\nPayroll history and processor results\nPeople\nA former system's pay records before the cutover, or an external processor's signed-off results of a pay group's period, previewed, reconciled and imported in People's Payroll exchange\nHistory becomes read-only historical pay records and makes no invoice; a day People paid is refused. A processor's results become a pay run of the period, approved and finalized as any run. Rows recorded already are skipped.\nPeople's own wizard\nListed here\nEquipment\nMaintenance\nEquipment registered in an organization, with its location, custodian, supplier warranty and starting meter reading\nEach row registers one piece of equipment, or changes the one its source key or ID names, as New equipment does: its location, custodian and starting reading. No cost, book value or maintenance history is imported.\nThe import wizard, with MAINTENANCE_IMPORT and MAINTENANCE_RESOURCE_EDIT\nListed here\nLeads and opportunities\nSales\nLeads and opportunities of an organization, each with its stage, owner, account and amount\nEach row makes one lead or opportunity, or changes the one its source key or ID names when you choose to update matched deals, as New lead and New opportunity do. No account is made: a row names an existing account or none.\nThe import wizard, with SALES_IMPORT and SALES_OPPORTUNITY_EDIT and SALES_TEAM_MANAGE\nListed here\nopen_in_new\nContacts\nCommons\nContacts from a vCard or CSV file, into a personal or a shared contact book, in Commons' own wizard\nEach contact is created or merged by Commons' contact import; no run is kept yet.\nCommons's own wizard\nKeeps no runs yet\nopen_in_new\nWork items\nProjects\nTasks and other work items of a project from a CSV file, in Projects' own wizard\nEach row becomes a work item of the chosen project; no run is kept yet.\nProjects's own wizard\nKeeps no runs yet\nopen_in_new\nMarketing audience members\nMarketing\nContacts for a Marketing list, with their consent evidence, previewed and imported in Marketing's audience import\nEach row files one subscription request for the list, pending until the person confirms or accepted with the evidence you give; a withdrawal or a suppression is never cleared. A contact is matched by the list's address alone, or made.\nMarketing's own wizard\nListed here\nMessage translations\nFramework\nTranslations of the messages people see, by original text and locale\nEach row saves one translation, replacing the one there; none is removed. The audit log keeps the text before and after.\nThe import wizard, with ADMIN_TRANSFER_RUN and ADMIN_SETTINGS_MANAGE\nListed here"
+    },
+    {
+      "step": "Import detail links",
+      "fact": [
+        {
+          "text": "upload_file\n Product import",
+          "path": "/qapps/Admin/Data/DataImport"
+        },
+        {
+          "text": "open_in_new\n Channel orders",
+          "path": "/qapps/Commerce/Integrations/ChannelImport"
+        },
+        {
+          "text": "open_in_new\n Bank statements",
+          "path": "/qapps/Accounting/Banking/StatementImport"
+        },
+        {
+          "text": "open_in_new\n Opening open items",
+          "path": "/qapps/Accounting/Settings/Setup/OpenItems"
+        },
+        {
+          "text": "open_in_new\n Time and attendance",
+          "path": "/qapps/People/Time/TimeImport"
+        },
+        {
+          "text": "open_in_new\n Payroll history and processor results",
+          "path": "/qapps/People/Payroll/PayrollExchange"
+        },
+        {
+          "text": "open_in_new\n Contacts",
+          "path": "/qapps/Commons/Contacts/Import"
+        },
+        {
+          "text": "open_in_new\n Work items",
+          "path": "/qapps/Projects/WorkItems/Import"
+        },
+        {
+          "text": "open_in_new\n Marketing audience members",
+          "path": "/qapps/Marketing/Audiences/AudienceImport"
+        }
+      ]
+    }
+  ],
+  "finished": true
+}

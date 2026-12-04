@@ -1,0 +1,62 @@
+{
+  "activity": "CS-18",
+  "observations": [
+    {
+      "walk": "CS-18-apply",
+      "actor": "customerservice.orderdesk",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Order-change list for the known short pick",
+          "path": "/qapps/CustomerService/Orders/OrderChanges",
+          "visibleText": "Orders\nChanges\nOrder changes\nexpand_less\nOrder\nCustomer\narrow_drop_down\nState\narrow_drop_down\nevent\nAsked from\nevent\nAsked before\nFind\nexpand_less\nview_column\nColumns\nChange\n\t\nOrder\n\t\nCustomer\n\t\nKind\n\t\nRequested\n\t\nReason\n\t\nAsked by\n\t\nAsked\n\t\nDecided\n\t\nApprover\n\t\nHold or conflict\n\t\nState\n\n\n100011\n\t\nBOSS_CS_SO_PICK · rev 3\n\t\nJoe & Joe's Distributing\n\t\nCancel the open remainder\n\t\nCancel 1 × CS-FILTER · Service demo air filter (line 01)\n\t\nCustomer continuation: one fewer filter\n\t\nService Agent\n\t\n2026-12-04 17:10\n\t\nApproved 2026-12-04 17:12\n\t\nService Manager\n\t\n\t\nApproved",
+          "notifications": []
+        },
+        {
+          "step": "Proposal, affected line and role actions",
+          "path": "/qapps/CustomerService/Orders/OrderChangeDetail",
+          "visibleText": "Order change\nOrders\nChanges\nOrder change 100011\nOrder BOSS_CS_SO_PICK\n\nCancel the open remainder · Joe & Joe's Distributing · Ziziwork Retail & Wholesale · asked 2026-12-04 17:10 by Service Agent\n\nApproved\npublished_with_changes\nApply\nmore_horiz\nMore\narrow_drop_down\nProposal\nexpand_less\n\nCustomer continuation: one fewer filter\n\nRevision of 2026-12-04 17:10 · made against order revision 3\n\nDecisions · 1\nexpand_less\nDecision\n\t\nBy\n\t\nWhen\n\t\nRevision\n\t\nHolds until\n\t\nReason\n\n\nApproved\n\t\nService Manager\n\t\n2026-12-04 17:12\n\t\n2026-12-04 17:10\n\t\n2026-12-11 17:12\n\t\nThe customer requested one fewer filter\nImpact\nexpand_less\nLine\n\t\nChange\n\t\nProduct\n\t\nBefore\n\t\nAfter\n\t\nReserved\n\t\nPicked\n\t\nPacked\n\t\nShipped\n\t\nBilled\n\t\nSubstitute\n\t\nOff the package\n\n\n01\n\t\nCancel\n\t\nCS-FILTER · Service demo air filter\n\t\n4\n\t\n3\n\t\n4\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n\t",
+          "notifications": []
+        },
+        {
+          "step": "Reopened proposal and decision history",
+          "path": "/qapps/CustomerService/Orders/OrderChangeDetail",
+          "visibleText": "Order change\nOrders\nChanges\nOrder change 100011\nOrder BOSS_CS_SO_PICK\n\nCancel the open remainder · Joe & Joe's Distributing · Ziziwork Retail & Wholesale · asked 2026-12-04 17:10 by Service Agent\n\nApplied\nforward_to_inbox\nSend confirmation\nmore_horiz\nMore\narrow_drop_down\nProposal\nexpand_less\n\nCustomer continuation: one fewer filter\n\nRevision of 2026-12-04 17:10 · made against order revision 3 (the order is at 7 now) · applied 2026-12-04 17:13\n\nDecisions · 1\nexpand_less\nDecision\n\t\nBy\n\t\nWhen\n\t\nRevision\n\t\nHolds until\n\t\nReason\n\n\nApproved\n\t\nService Manager\n\t\n2026-12-04 17:12\n\t\n2026-12-04 17:10\n\t\n2026-12-11 17:12\n\t\nThe customer requested one fewer filter\nImpact\nexpand_less\nLine\n\t\nChange\n\t\nProduct\n\t\nBefore\n\t\nAfter\n\t\nReserved\n\t\nPicked\n\t\nPacked\n\t\nShipped\n\t\nBilled\n\t\nSubstitute\n\t\nOff the package\n\n\n01\n\t\nCancel\n\t\nCS-FILTER · Service demo air filter\n\t\n3\n\t\n2\n\t\n3\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n\t\nexpand_less\n\nOrder BOSS_CS_SO_PICK is at revision 7, the proposal was made at revision 3",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-18-decide",
+      "actor": "customerservice.manager",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Order-change list for the known short pick",
+          "path": "/qapps/CustomerService/Orders/OrderChanges",
+          "visibleText": "Orders\nChanges\nOrder changes\nexpand_less\nOrder\nCustomer\narrow_drop_down\nState\narrow_drop_down\nevent\nAsked from\nevent\nAsked before\nFind\nexpand_less\nview_column\nColumns\nChange\n\t\nOrder\n\t\nCustomer\n\t\nKind\n\t\nRequested\n\t\nReason\n\t\nAsked by\n\t\nAsked\n\t\nDecided\n\t\nApprover\n\t\nHold or conflict\n\t\nState\n\n\n100011\n\t\nBOSS_CS_SO_PICK · rev 3\n\t\nJoe & Joe's Distributing\n\t\nCancel the open remainder\n\t\nCancel 1 × CS-FILTER · Service demo air filter (line 01)\n\t\nCustomer continuation: one fewer filter\n\t\nService Agent\n\t\n2026-12-04 17:10\n\t\n\t\n\t\n\t\nRequested",
+          "notifications": []
+        },
+        {
+          "step": "Proposal, affected line and role actions",
+          "path": "/qapps/CustomerService/Orders/OrderChangeDetail",
+          "visibleText": "Order change\nOrders\nChanges\nOrder change 100011\nOrder BOSS_CS_SO_PICK\n\nCancel the open remainder · Joe & Joe's Distributing · Ziziwork Retail & Wholesale · asked 2026-12-04 17:10 by Service Agent\n\nRequested\napproval\nDecide\nmore_horiz\nMore\narrow_drop_down\nProposal\nexpand_less\n\nCustomer continuation: one fewer filter\n\nRevision of 2026-12-04 17:10 · made against order revision 3\n\nDecisions · 0\nexpand_less\nDecision\n\t\nBy\n\t\nWhen\n\t\nRevision\n\t\nHolds until\n\t\nReason\n\nNot decided yet.\n\nImpact\nexpand_less\nLine\n\t\nChange\n\t\nProduct\n\t\nBefore\n\t\nAfter\n\t\nReserved\n\t\nPicked\n\t\nPacked\n\t\nShipped\n\t\nBilled\n\t\nSubstitute\n\t\nOff the package\n\n\n01\n\t\nCancel\n\t\nCS-FILTER · Service demo air filter\n\t\n4\n\t\n3\n\t\n4\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n\t",
+          "notifications": []
+        },
+        {
+          "step": "Reopened proposal and decision history",
+          "path": "/qapps/CustomerService/Orders/OrderChangeDetail",
+          "visibleText": "Order change\nOrders\nChanges\nOrder change 100011\nOrder BOSS_CS_SO_PICK\n\nCancel the open remainder · Joe & Joe's Distributing · Ziziwork Retail & Wholesale · asked 2026-12-04 17:10 by Service Agent\n\nApproved\nmore_horiz\nMore\narrow_drop_down\nProposal\nexpand_less\n\nCustomer continuation: one fewer filter\n\nRevision of 2026-12-04 17:10 · made against order revision 3\n\nDecisions · 1\nexpand_less\nDecision\n\t\nBy\n\t\nWhen\n\t\nRevision\n\t\nHolds until\n\t\nReason\n\n\nApproved\n\t\nService Manager\n\t\n2026-12-04 17:12\n\t\n2026-12-04 17:10\n\t\n2026-12-11 17:12\n\t\nThe customer requested one fewer filter\nImpact\nexpand_less\nLine\n\t\nChange\n\t\nProduct\n\t\nBefore\n\t\nAfter\n\t\nReserved\n\t\nPicked\n\t\nPacked\n\t\nShipped\n\t\nBilled\n\t\nSubstitute\n\t\nOff the package\n\n\n01\n\t\nCancel\n\t\nCS-FILTER · Service demo air filter\n\t\n4\n\t\n3\n\t\n4\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n\t",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-18-terminal",
+      "actor": "customerservice.orderdesk",
+      "viewport": "120×40",
+      "actualTui": true,
+      "visibleText": "path \ntitle \nfocus none\noverlay login\n ≡                                                                                                            Fri 11:13\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n  (14 empty rows)\n                                       ┌─ Log in ──────────────────────────────┐\n                                       │ > Username . : [                    ] │\n                                       │   Code . . . : [                    ] │\n                                       │                                       │\n                                       │ Enter=Log in  Tab=Next  Esc=Cancel    │\n                                       └───────────────────────────────────────┘\n  (14 empty rows)\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse\n--- ok\npath \ntitle \nfocus none\noverlay login\n ≡                                                              "
+    }
+  ]
+}

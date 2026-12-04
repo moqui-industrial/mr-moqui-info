@@ -1,0 +1,17 @@
+December 4, 2026 • isolated Android API 36 emulator, synthetic GPS
+Moqui Android branded debug build 0.1.0, org.moqui.logoreview. The existing LocationShareWalk phone script used its actual app ID and launcher class and a separate AVD, ports and scratch directory. Uses the Maps family fixture, separate from the BOSS repair recipient browser case.
+
+== the device half (after 13 s)
+[   0.2s] signed in as loc.walk.ann at http://localhost:18294
+[   3.4s] Browse open in the app, moquiDesktop.location there
+[   4.0s] Share my location: Walk family, 1 h, exact
+[   6.5s] the app asks: 'Send your location from this phone to Walk family (2 members) until 18:59? It goes on while the app is in the background, with a notification and Stop.'
+[   8.4s] Send tapped
+[   9.2s] share 100000: sent from this phone
+[   9.3s] notification: 'Sharing your location | Sharing your location with Walk family (2 members) until 18:59 | Sharing your location with Walk family (2 members) until 18:59'
+[  13.0s] Ben sees 'Ann Walker' at the phone's position
+[  18.8s] moved with the app in the background: Ben sees the new position
+[  22.3s] the notification's Stop tapped
+[  22.5s] stopped: Ben sees it no more, the notification is gone, Ann has no active share
+[  22.5s] PASSED: LocationShareWalk (the phone)
+LocationShareWalk (the phone) passed in 35 s

@@ -1,0 +1,4 @@
+ReviewDocumentRemoval > prepare a Retail cross-mount catalog owner, a Services offer manager and a removable document  PASSED (0.35s)
+2026-12-04 18:53:52.477  WARN   [main] core::script::host::logger  Selected then removed 100000 in disposable fixture; Commerce/Products before [{"document":true,"errors":""},{"document":true,"errors":""}] after [{"document":false,"errors":"Error: Catalog document is not available\nError: Error: Catalog document is not available"},{"document":false,"errors":"Error: Catalog document is not available\nError: Error: Catalog document is not available"}]
+ReviewDocumentRemoval > a removed disposable document returns a usable empty state in both mounts  PASSED (0.26s)
+2 features: 2 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 23.10s

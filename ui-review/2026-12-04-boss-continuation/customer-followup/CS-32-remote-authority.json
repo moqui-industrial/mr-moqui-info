@@ -1,0 +1,39 @@
+{
+  "staffCase": "BOSS_CS_CASE_THERMO",
+  "visitor": "Customer-issued CaseView link",
+  "release": "Separate PASS-only frontend and REST authority, loopback",
+  "before": {
+    "http": 200,
+    "visibleAttachments": 27,
+    "presentation": "Single case attachment list",
+    "sampleDownloads": [
+      {
+        "filename": "case-file-01.txt",
+        "http": 200,
+        "bytes": 23,
+        "sha256": "96455319c764ce2a893ad6adbce28861dac3594fd4fdba1c02a306ff2606badc"
+      },
+      {
+        "filename": "case-file-14.txt",
+        "http": 200,
+        "bytes": 24,
+        "sha256": "4861e508efbca9f50a73bf67dc18076a03c738089b40b836004a822a1d90025e"
+      },
+      {
+        "filename": "case-file-27.txt",
+        "http": 200,
+        "bytes": 24,
+        "sha256": "b286962a622109ddd39a2c32c223d8e308eef95392d65bee588f44a18a5e79dd"
+      }
+    ]
+  },
+  "unavailable": {
+    "http": 200,
+    "visitorText": "Ziziwork Retail Store Skip to content Ziziwork Retail Store Shop Help Sign in Your case This is not available right now. Try again later. IronStone PASS",
+    "visibleCaseFiles": 0
+  },
+  "retry": {
+    "http": 200,
+    "visibleAttachments": 27
+  }
+}

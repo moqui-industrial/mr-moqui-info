@@ -1,0 +1,57 @@
+{
+  "activity": "CS-08",
+  "observations": [
+    {
+      "walk": "CS-08-clock-after",
+      "actor": "customerservice.manager",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Thermostat case clock episodes before a manager correction",
+          "path": "/qapps/CustomerService/Cases/CaseDetail",
+          "visibleText": "Request\nCases\nNew case\nChannel sessions\narrow_back\n Cases\nBOSS_CS_CASE_THERMO\nThermostat shows the wrong temperature\nJoe Q Public · Support · Support · by Phone · opened 2 Nov 2026 15:30\nNew\nThe customer sees: Received\nCustomer\nJoe Q Public\nPriority\nHigh (3)\nQueue\nSupport\nAssignee\nService Agent\nDue\n30 Nov 2026 23:00\ntask_alt\nResolve\nperson_add\nAssign\nmore_horiz\nMore\narrow_drop_down\nFirst response: Breached\nDue Fri 27 Nov 2026 11:00\n0 min left\nResolution: Breached\nDue Mon 30 Nov 2026 17:00\n0 min left\nConversation\nSaved reply\nOverview\nWork\nFiles\ncheck\nService level\nKnowledge\nClocks\nmonitoring\n Case analytics\nexpand_less\nClock\n\t\nState\n\t\nStarted\n\t\nDue\n\t\nDone\n\t\nBusiness time\n\t\nPaused\n\t\nTarget\n\t\n\n\nFirst response\nRetail standard · Retail support team working hours\n\t\nBreached\n\t\nMon 2 Nov 2026 09:30\n\t\nFri 27 Nov 2026 11:00\n\t\n\t\n1 d 19 h 34 min\n\t\n0 min\n\t\n2 h business time\n\t\nedit_calendar\nCorrect\n\n\nResolution\nRetail standard · Retail support team working hours\n\t\nBreached\n\t\nMon 2 Nov 2026 09:30\n\t\nMon 30 Nov 2026 17:00\n\t\n\t\n1 d 19 h 34 min\n\t\n0 min\n\t\n16 h business time\n\t\nedit_calendar\nCorrect\nWhat happened\nexpand_less\nWhen\n\t\nEvent\n\t\nDetail\n\t\nReason\n\t\nBy\n\n\nMon 2 Nov 2026 09:30\n\t\nReceived\n\t\nSubmitted\n\t\n\t\n\n\nFri 27 Nov 2026 11:00\n\t\nBreached\nFirst response\n\t\ndue Fri 27 Nov 2026 11:00\n\t\n\t\n\n\nMon 30 Nov 2026 17:00\n\t\nBreached\nResolution\n\t\ndue Mon 30 Nov 2026 17:00\n\t\n\t\nRecent cases of Joe Q Public\nexpand_less\nCase\n\t\nStatus\n\n\n100003\nReplacement filter arrived damaged\n\t\nResolved\n\n\nBOSS_CS_CASE_FILTERS\nWhen do the replacement filters ship?\n\t\nNew",
+          "notifications": []
+        },
+        {
+          "step": "Correction inputs with prior due time",
+          "path": "/qapps/CustomerService/Cases/CaseDetail",
+          "visibleText": "Correct First response of case BOSS_CS_CASE_THERMO\nclose\nevent\nDue\naccess_time\nReason\nCorrect",
+          "notifications": []
+        },
+        {
+          "step": "Clock history after the dated manager correction",
+          "path": "/qapps/CustomerService/Cases/CaseDetail",
+          "visibleText": "Request\nCases\nNew case\nChannel sessions\narrow_back\n Cases\nBOSS_CS_CASE_THERMO\nThermostat shows the wrong temperature\nJoe Q Public · Support · Support · by Phone · opened 2 Nov 2026 15:30\nNew\nThe customer sees: Received\nCustomer\nJoe Q Public\nPriority\nHigh (3)\nQueue\nSupport\nAssignee\nService Agent\nDue\n30 Nov 2026 23:00\ntask_alt\nResolve\nperson_add\nAssign\nmore_horiz\nMore\narrow_drop_down\nFirst response: Running\nDue Sun 6 Dec 2026 09:30\n4 h 25 min left\nResolution: Breached\nDue Mon 30 Nov 2026 17:00\n0 min left\nConversation\nSaved reply\nOverview\nWork\nFiles\ncheck\nService level\nKnowledge\nClocks\nmonitoring\n Case analytics\nexpand_less\nClock\n\t\nState\n\t\nStarted\n\t\nDue\n\t\nDone\n\t\nBusiness time\n\t\nPaused\n\t\nTarget\n\t\n\n\nFirst response\nRetail standard · Retail support team working hours\n\t\nRunning\n\t\nMon 2 Nov 2026 09:30\n\t\nSun 6 Dec 2026 09:30\n\t\n\t\n1 d 19 h 34 min\n\t\n0 min\n\t\n2 h business time\n\t\nedit_calendar\nCorrect\n\n\nResolution\nRetail standard · Retail support team working hours\n\t\nBreached\n\t\nMon 2 Nov 2026 09:30\n\t\nMon 30 Nov 2026 17:00\n\t\n\t\n1 d 19 h 34 min\n\t\n0 min\n\t\n16 h business time\n\t\nedit_calendar\nCorrect\nWhat happened\nexpand_less\nWhen\n\t\nEvent\n\t\nDetail\n\t\nReason\n\t\nBy\n\n\nMon 2 Nov 2026 09:30\n\t\nReceived\n\t\nSubmitted\n\t\n\t\n\n\nFri 27 Nov 2026 11:00\n\t\nBreached\nFirst response\n\t\ndue Fri 27 Nov 2026 11:00\n\t\n\t\n\n\nMon 30 Nov 2026 17:00\n\t\nBreached\nResolution\n\t\ndue Mon 30 Nov 2026 17:00\n\t\n\t\n\n\nFri 4 Dec 2026 12:34\n\t\nCorrected\nFirst response\n\t\ndue Fri 27 Nov 2026 11:00 → Sun 6 Dec 2026 09:30\n\t\nDecember customer review adjusted deadline\n\t\nService Manager\nRecent cases of Joe Q Public\nexpand_less\nCase\n\t\nStatus\n\n\n100003\nReplacement filter arrived damaged\n\t\nResolved\n\n\nBOSS_CS_CASE_FILTERS\nWhen do the replacement filters ship?\n\t\nNew",
+          "notifications": [
+            "check_circle\nCorrected the clock of case BOSS_CS_CASE_THERMO\nX"
+          ]
+        },
+        {
+          "step": "Case analytics for the same case after correction",
+          "path": "/qapps/CustomerService/Reports/CaseAnalytics",
+          "visibleText": "Case analytics\nReports\nService level compliance\nResponse times\nCase volumes\nReturn analysis\nBOSS_CS_CASE_THERMO\nThermostat shows the wrong temperature\nMeasured as of 4 Dec 2026 18:34; times in each clock's zone\narrow_back\nOpen the case\nFirst response: Running\nexpand_less\nStarted\nDue\nDone\nBreached\nTarget\nBusiness time\nPaused\nPriority\nPolicy\nCalendar\nTime zone\nResolution: Breached\nexpand_less\nStarted\nDue\nDone\nBreached\nTarget\nBusiness time\nPaused\nPriority\nPolicy\nCalendar\nTime zone\nEvents\nexpand_less\nWhen\n\t\nEvent\n\t\nClock\n\t\nDetail\n\t\nReason\n\t\nBy\n\n\nMon 2 Nov 2026 09:30\n\t\nReceived\n\t\n\t\nSubmitted\n\t\n\t\n\n\nFri 27 Nov 2026 11:00\n\t\nBreached\n\t\nFirst response\n\t\ndue Fri 27 Nov 2026 11:00\n\t\n\t\n\n\nMon 30 Nov 2026 17:00\n\t\nBreached\n\t\nResolution\n\t\ndue Mon 30 Nov 2026 17:00\n\t\n\t\n\n\nFri 4 Dec 2026 12:34\n\t\nCorrected\n\t\nFirst response\n\t\ndue Fri 27 Nov 2026 11:00 → Sun 6 Dec 2026 09:30\n\t\nDecember customer review adjusted deadline\n\t\nService Manager",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-08-clock-correction",
+      "actor": "customerservice.manager",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Thermostat case clock episodes before a manager correction",
+          "path": "/qapps/CustomerService/Cases/CaseDetail",
+          "visibleText": "Request\nCases\nNew case\nChannel sessions\narrow_back\n Cases\nBOSS_CS_CASE_THERMO\nThermostat shows the wrong temperature\nJoe Q Public · Support · Support · by Phone · opened 2 Nov 2026 15:30\nNew\nThe customer sees: Received\nCustomer\nJoe Q Public\nPriority\nHigh (3)\nQueue\nSupport\nAssignee\nService Agent\nDue\n30 Nov 2026 23:00\ntask_alt\nResolve\nperson_add\nAssign\nmore_horiz\nMore\narrow_drop_down\nFirst response: Breached\nDue Fri 27 Nov 2026 11:00\n0 min left\nResolution: Breached\nDue Mon 30 Nov 2026 17:00\n0 min left\nConversation\nSaved reply\nOverview\nWork\nFiles\ncheck\nService level\nKnowledge\nClocks\nmonitoring\n Case analytics\nexpand_less\nClock\n\t\nState\n\t\nStarted\n\t\nDue\n\t\nDone\n\t\nBusiness time\n\t\nPaused\n\t\nTarget\n\t\n\n\nFirst response\nRetail standard · Retail support team working hours\n\t\nBreached\n\t\nMon 2 Nov 2026 09:30\n\t\nFri 27 Nov 2026 11:00\n\t\n\t\n1 d 19 h 27 min\n\t\n0 min\n\t\n2 h business time\n\t\nedit_calendar\nCorrect\n\n\nResolution\nRetail standard · Retail support team working hours\n\t\nBreached\n\t\nMon 2 Nov 2026 09:30\n\t\nMon 30 Nov 2026 17:00\n\t\n\t\n1 d 19 h 27 min\n\t\n0 min\n\t\n16 h business time\n\t\nedit_calendar\nCorrect\nWhat happened\nexpand_less\nWhen\n\t\nEvent\n\t\nDetail\n\t\nReason\n\t\nBy\n\n\nMon 2 Nov 2026 09:30\n\t\nReceived\n\t\nSubmitted\n\t\n\t\n\n\nFri 27 Nov 2026 11:00\n\t\nBreached\nFirst response\n\t\ndue Fri 27 Nov 2026 11:00\n\t\n\t\n\n\nMon 30 Nov 2026 17:00\n\t\nBreached\nResolution\n\t\ndue Mon 30 Nov 2026 17:00\n\t\n\t\n\n\nFri 4 Dec 2026 12:00\n\t\nDue soon\nFirst response\n\t\ndue Fri 27 Nov 2026 11:00\n\t\n\t\n\n\nFri 4 Dec 2026 12:00\n\t\nDue soon\nResolution\n\t\ndue Mon 30 Nov 2026 17:00\n\t\n\t\nRecent cases of Joe Q Public\nexpand_less\nCase\n\t\nStatus\n\n\n100003\nReplacement filter arrived damaged\n\t\nResolved\n\n\nBOSS_CS_CASE_FILTERS\nWhen do the replacement filters ship?\n\t\nNew",
+          "notifications": []
+        },
+        {
+          "step": "Correction inputs with prior due time",
+          "path": "/qapps/CustomerService/Cases/CaseDetail",
+          "visibleText": "Correct First response of case BOSS_CS_CASE_THERMO\nclose\n\nYou do not have permission to submit this form, so its fields are read-only.\n\nevent\nDue\naccess_time\nReason\nCorrect",
+          "notifications": []
+        }
+      ]
+    }
+  ]
+}

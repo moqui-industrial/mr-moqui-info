@@ -1,0 +1,5 @@
+2026-12-04 17:36:39.346  WARN   [main] core::script::host::logger  KIT_REVIEW held=true counted=true quantity=1 was=1 prior-preview=true
+KitReviewRefusals > held and counted kit refusals leave each original balance unchanged  PASSED (0.22s)
+2026-12-04 17:36:39.428  WARN   [main] core::script::host::logger  KIT_REVIEW changed=true quantity=2 was=2
+KitReviewRefusals > a changed component requirement is refused without moving the other kit  PASSED (0.08s)
+2 features: 2 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 31.08s

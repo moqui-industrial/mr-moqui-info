@@ -1,0 +1,14 @@
+{
+  "actor": "purchasing.buymatch",
+  "viewport": {
+    "width": 1680,
+    "height": 1000
+  },
+  "route": "/qapps/Purchasing/Bills/InvoiceDetail?invoiceId=100051",
+  "body": "Invoice\nSupplier bills\nMatch exceptions\nBill 100051\nZiddleman & Sons Suppliers Inc.\nSupplier bill Review Retail AP matching-1796406433974 · Ziziwork Retail & Wholesale · total $76.00\nIncoming\nMatch: Exception\nHeld\njoin_inner\nMatch\n\nHeld: Match exception: Price $9.50 is $0.50 over order line 100052:01 at $9.00, outside the price tolerance of the default match policy (0% or $0.00); 1 of line 01 (8) is not matched, outside the quantity tolerance of the default match policy. No payment is made while a hold is open; finance releases it.\n\nTotal\n$76.00\nreceipt_long\nUnpaid\n$76.00\naccount_balance_wallet\nDue\n—\nevent\nMatch\nException\njoin_inner\nDetails\nexpand_less\nSupplier\n\t\nZiddleman & Sons Suppliers Inc.\n\n\nBuying organization\n\t\nZiziwork Retail & Wholesale\n\n\nSupplier bill number\n\t\nReview Retail AP matching-1796406433974\n\n\nBill date\n\t\n2026-12-04 17:47\n\n\nCurrency\n\t\nUSD\n\n\nDescription\n\t\nBill for order 100052\nMatch\nexpand_less\n\nException. Price $9.50 is $0.50 over order line 100052:01 at $9.00, outside the price tolerance of the default match policy (0% or $0.00). 1 of line 01 (8) is not matched, outside the quantity tolerance of the default match policy\n\nLine\n\t\nException\n\t\nDetail\n\n\n01\n\t\nPrice variance\n\t\nPrice $9.50 is $0.50 over order line 100052:01 at $9.00, outside the price tolerance of the default match policy (0% or $0.00)\n\n\n01\n\t\nQuantity variance\n\t\n1 of line 01 (8) is not matched, outside the quantity tolerance of the default match policy\nHolds · 1\nexpand_less\nHold\n\t\nPlaced\n\t\nRelease asked for\n\t\nReleased\n\t\n\n\nMatch exception\nPrice $9.50 is $0.50 over order line 100052:01 at $9.00, outside the price tolerance of the default match policy (0% or $0.00); 1 of line 01 (8) is not matched, outside the quantity tolerance of the default match policy\n\t\n2026-12-04 17:47 · Purchasing Buyer matcher\n\t\nAsked by Purchasing Buyer matcher: Agreed price correction on receipt; request Finance release\n\t\n\t\nLines · 1\nexpand_less\n#\n\t\nDescription\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\n01\n\t\nDEMO_1_1 · Demo Product One-One\n\t\n8\n\t\n$9.50\n\t\n$76.00\nOrders and receipts billed\nexpand_less\nOrder line\n\t\nReceipt\n\t\nQuantity\n\t\nPrice\n\n\n100052:01\nBill line 01\n\t\n100051 · 2026-12-04 17:47\n\t\n7\n\t\n$9.50\nPayments\nexpand_less\nPayment\n\t\nApplied\n\t\nAmount\n\nNo payment is applied yet.\n\nDocuments\nexpand_less\nDocument\n\t\nStored\n\nNo file is attached.",
+  "dialogs": [],
+  "notices": [
+    "check_circle\nRelease of the hold asked for; finance decides it\nX"
+  ],
+  "errors": []
+}

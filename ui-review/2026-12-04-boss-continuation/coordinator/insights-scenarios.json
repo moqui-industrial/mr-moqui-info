@@ -1,0 +1,53 @@
+{
+  "run": "insights",
+  "mode": "individual named acceptance scenarios, fresh local database",
+  "selected": [
+    "InsightsDrillUsable",
+    "InsightsDatasetsUsable",
+    "InsightsWallDisplayUsable",
+    "InsightsAlertsUsable",
+    "InsightsDeliveryUsable",
+    "InsightsFlowMapsUsable"
+  ],
+  "exit": 0,
+  "suites": {
+    "InsightsAlertsUsable": {
+      "the distributor copies the service level breach template, and the copy tells nobody until it is activated": "passed",
+      "an equivalent colleague is added and the rule activated; the Services reader cannot be added, with the reason": "passed",
+      "a breach in a Retail queue tells the two of them separately with the value, and each reads their own state": "passed",
+      "an outage of the source shows Error, not Normal and not a recovery": "passed"
+    },
+    "InsightsDatasetsUsable": {
+      "the steward finds the sales and inventory datasets waiting for review": "passed",
+      "Admit is refused while the inventory index is not built; the steward rebuilds it, sees its lag and admits it": "passed",
+      "the steward admits the sales datasets, whose organization filter is bound": "passed",
+      "the Sales dashboard reads ORG_ZIZI_RETAIL's orders for insights.reader and only Services' for the Services reader": "passed",
+      "the author's export of the sales orders holds the rows they read": "passed"
+    },
+    "InsightsDeliveryUsable": {
+      "a distributor schedules the weekly digest to two Retail colleagues; the Services reader is refused with the reason": "passed",
+      "each recipient gets a message of their own and reads their own delivery; one failed delivery is retried alone": "passed",
+      "disabling the distributor in Admin pauses the schedule until a second distributor takes it and resumes it": "passed",
+      "a copied scheduled find stays its user's own: listed under Mine, personal, and nobody else's to open": "passed"
+    },
+    "InsightsDrillUsable": {
+      "insights.reader drills an orders bar to ORG_ZIZI_RETAIL's orders and opens one in Insights' OrderDetail, with no Approve": "passed",
+      "an analysis summing amounts across currencies is refused until grouped by currency, then saved as a library panel": "passed",
+      "a price list published for ORG_ZIZI_RETAIL is a marker on the suite's order value panel for its reader only": "passed"
+    },
+    "InsightsFlowMapsUsable": {
+      "the flow editor copies the customer flow for Ziziwork Retail, and the copy records its source": "passed",
+      "they rename a step and link a Knowledge page they read": "passed",
+      "a reader of every app sees the step's count, Commerce's own, and opens Commerce's orders from it": "passed",
+      "a Customer Service manager opens the cases and the procedure from the map, and nothing of Commerce; a plain reader no link": "passed",
+      "a later version of the template leaves the copy as it is, and the map says its source has changed": "passed",
+      "the flow editor removes the copy; the template stays": "passed"
+    },
+    "InsightsWallDisplayUsable": {
+      "an author makes Retail's operations playlist and shares it and its dashboard with the wall displays": "passed",
+      "a display account for Retail is made, and admin.access registers the plant wall from Playlists and reads its code once": "passed",
+      "the plant wall plays the playlist with no one signed in, Retail's numbers only, and opens nothing else": "passed",
+      "with Retail's membership of the display account ended the wall shows no one's numbers, and revoking it ends the display": "passed"
+    }
+  }
+}

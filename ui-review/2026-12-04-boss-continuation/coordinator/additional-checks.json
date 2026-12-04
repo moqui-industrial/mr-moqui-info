@@ -1,0 +1,73 @@
+{
+  "mr-boss.client.InsightsDashboardsUsable": {
+    "the author copies Store operations, edits, saves and shares it in Insights; its unadmitted panels are not available": "passed",
+    "the Tools Dashboards app is unchanged for ADMIN": "passed",
+    "a playlist of two dashboards plays in kiosk mode": "passed"
+  },
+  "mr-boss.client.PeoplePhoneWalk": {
+    "the self-service employee's SelfService, Leave requests and Expense claims fit a phone": "passed",
+    "the manager's My team shows each report's name and availability on a phone, and Approvals fits it": "passed",
+    "the HR officer's directory shows each person's name and state on a phone": "passed"
+  },
+  "branch-fixture.client.CancelBeforeThreshold": {
+    "the initiating holder cancels before a second share and the member can see its cancellation": "passed"
+  },
+  "mr-pass.client.SalesQuoteHttp": {
+    "the customer opens the mailed link at 390 px, reads the offer and its PDF, accepts with a PO and sees the receipt twice": "passed",
+    "the invited contact finds its quote under My quotes; a forged link, another's link and another's quote are not available": "passed"
+  },
+  "mr-boss.SalesRecurrence": {
+    "Recurring orders shows a monthly base to its keeper; Subscriptions shows a storeless subscription to a rep": "passed"
+  },
+  "mr-boss.AdminProtocolsUsable": {
+    "ProtocolsHome tells SMTP reception that is off, the web protocols and a protocol not in the build apart": "failed"
+  },
+  "branch-fixture.ReadRestoredRow": {
+    "the restored review database contains the returned and resubmitted synthetic expense and its original line": "passed"
+  },
+  "branch-fixture.DueCalcGrid": {
+    "a due CalcGrid schedule delivers its scoped workbook once and its next dispatch skips the same occurrence": "passed"
+  },
+  "branch-fixture.CorrectRejectedRows": {
+    "only the two rejected staff rows are corrected; each staff identity is invited once and the audit reader finds its batch": "passed"
+  },
+  "branch-fixture.LocalProviderRetry": {
+    "a failed send shows in MailQueue with its owner link and no body, and is sent again as itself; an uncertain one is settled": "passed"
+  },
+  "branch-fixture.ResumeInvitation": {
+    "the invited member resumes factor setup and confirms their own authenticator and reaches the completion screen": "passed"
+  },
+  "branch-fixture.ScopedReportBranches": {
+    "a Retail reader follows an owning order link and returns to the same report; an empty filter and ungranted export disclose no rows": "passed"
+  },
+  "branch-fixture.WithdrawQuantity": {
+    "the requester withdraws a quantity proposal before it changes the original order": "passed"
+  },
+  "mr-boss.InsightsDatasetsUsable": {
+    "the steward finds the sales and inventory datasets waiting for review": "passed",
+    "Admit is refused while the inventory index is not built; the steward rebuilds it, sees its lag and admits it": "passed",
+    "the steward admits the sales datasets, whose organization filter is bound": "passed",
+    "the Sales dashboard reads ORG_ZIZI_RETAIL's orders for insights.reader and only Services' for the Services reader": "passed",
+    "the author's export of the sales orders holds the rows they read": "passed"
+  },
+  "branch-fixture.ReturnedApproval": {
+    "sales.admin publishes a discount rule for Retail's quotes through ApprovalPolicies": "passed",
+    "a rep's entered price over the rule waits for sales.approver; the rep cannot approve it; a direct call cannot propose it": "passed",
+    "the approver returns a discount draft, the representative revises the same line and requests approval again": "passed"
+  },
+  "branch-fixture.AlertSource": {
+    "the distributor copies the service level breach template, and the copy tells nobody until it is activated": "passed",
+    "an equivalent colleague is added and the rule activated; the Services reader cannot be added, with the reason": "passed",
+    "a breach in a Retail queue tells the two of them separately with the value, and each reads their own state": "passed",
+    "an outage of the source shows Error, not Normal and not a recovery": "passed"
+  },
+  "branch-fixture.EmptyDepartment": {
+    "the grouped Retail report and CSV omit the empty department and keep the populated departments; the ordinary team manager has no employer report": "passed"
+  },
+  "mr-boss.VaultCommons": {
+    "a single-secret vault refuses a member and a recovery key; left out, the same parameters make one": "passed",
+    "a private contact in the user's vault never reaches their address book over CardDAV": "passed",
+    "a recovery key's holders and the recovery groups are not told to a user without VAULT_RECOVERY": "passed",
+    "the recovery register answers the holder and group pickers' POST searches": "passed"
+  }
+}

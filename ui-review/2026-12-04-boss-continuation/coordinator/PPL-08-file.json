@@ -1,0 +1,72 @@
+{
+  "id": "PPL-08-file",
+  "actors": [
+    "people.case",
+    "people.manager",
+    "people.recruiter"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "Case register rows",
+      "fact": 1
+    },
+    {
+      "step": "Case present for handler",
+      "fact": 1
+    },
+    {
+      "step": "Case detail opened",
+      "fact": {
+        "path": "/qapps/People/Employees/RequestDetail",
+        "expected": true
+      }
+    },
+    {
+      "step": "File controls",
+      "fact": [
+        "play_arrow\nStart",
+        "more_horiz\nMore\narrow_drop_down",
+        "expand_less",
+        "expand_less",
+        "open_in_new",
+        "forum\nDiscuss",
+        "expand_less",
+        "format_bold",
+        "format_italic",
+        "link",
+        "format_list_bulleted",
+        "code",
+        "edit_note\nLog",
+        "notifications_off\nUnfollow",
+        "group_add",
+        "add\nAdd",
+        "more_horiz",
+        "more_horiz",
+        "expand_less",
+        "expand_less",
+        "expand_less",
+        "open_in_new",
+        "upload\nUpload",
+        "add_link",
+        "folder_open",
+        "expand_less",
+        "delete"
+      ]
+    },
+    {
+      "step": "Retained filename",
+      "fact": true
+    },
+    {
+      "step": "Manager list omits case",
+      "fact": true
+    },
+    {
+      "step": "Second manager outside intake sees no case",
+      "fact": true
+    }
+  ],
+  "finished": true
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ADM-01-session-cancel",
+  "actors": [
+    "admin.admin"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "Initial state",
+      "fact": {
+        "firefox": true,
+        "chrome": true,
+        "ended": false,
+        "signOutCount": 1,
+        "buyer": true
+      }
+    },
+    {
+      "step": "Membership form",
+      "fact": 1
+    },
+    {
+      "step": "After cancelling membership",
+      "fact": {
+        "firefox": true,
+        "chrome": true,
+        "ended": false,
+        "signOutCount": 1,
+        "buyer": true
+      }
+    },
+    {
+      "step": "After cancelling sign out",
+      "fact": {
+        "firefox": true,
+        "chrome": true,
+        "ended": false,
+        "signOutCount": 1,
+        "buyer": true
+      }
+    },
+    {
+      "step": "After ending just Firefox",
+      "fact": {
+        "firefox": true,
+        "chrome": true,
+        "ended": true,
+        "signOutCount": 1,
+        "buyer": true
+      }
+    },
+    {
+      "step": "Second session still had its sign-out confirmation",
+      "fact": true
+    }
+  ],
+  "finished": true
+}

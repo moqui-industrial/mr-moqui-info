@@ -1,0 +1,12 @@
+{
+  "activity": "WH-16",
+  "build": "Release",
+  "database": "Disposable database with seed and demo data",
+  "observed": "Two assets in the same blind count shared one scanned serial. Both scans returned the two choices without on-hand quantity. Saving the selected line twice with the same operation key left it at 10 and the other line uncounted.",
+  "features": [
+    {
+      "check": "A repeated blind scan returns both same-serial assets and records only the chosen count line once",
+      "result": "passed"
+    }
+  ]
+}

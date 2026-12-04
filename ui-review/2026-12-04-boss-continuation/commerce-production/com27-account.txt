@@ -1,0 +1,12 @@
+2026-12-04. ShopCustomer, dedicated public-account service and local test payment gateway.
+ShopCustomer > a guest's link and a verified account read their own orders; another order is refused alike; unverified sees none  PASSED (0.49s)
+ShopCustomer > reorder rebuilds the lines in a cart at today's price; addresses are the account's own  PASSED (0.36s)
+ShopCustomer > an account's address and card setup posts count against its requester (SEC-PSS-67)  PASSED (0.13s)
+ShopCustomer > a card is added through the gateway's hosted setup once; ending one names the recurring order it pays  PASSED (0.24s)
+ShopCustomer > a signed-in customer turns a store's cart reminders on and off; a guest never has them; a list link goes to the site  PASSED (0.48s)
+ShopCustomer > a site's preferences page shows and ends only the lists of the organizations the site serves  PASSED (0.09s)
+ShopCustomer > a pending choice is declined by its decline box, not an unchecked save; an unverified account's own choice is confirmed once it verifies  PASSED (0.36s)
+7 features: 7 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 10.93s
+
+The address feature added 2 Account Lane, changed it at its reviewed revision to 3 Account Lane, and ended the owned address. The payment feature checked the hosted setup return, masked last four 1111, the recurring order affected, and the confirmed end.
+The separately archived ShopOrderScenarios steps in customer/scenario-results.json also verified that the signed-in buyer could read the claimed order, its invoice and its case from the PASS hub. The two-store Chromium profile belongs to the existing demo Commerce customer.

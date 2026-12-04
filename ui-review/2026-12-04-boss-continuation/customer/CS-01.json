@@ -1,0 +1,124 @@
+{
+  "activity": "CS-01",
+  "observations": [
+    {
+      "walk": "CS-01-home-outage",
+      "observation": {
+        "method": "isolated local queue-count provider fault, Standard server rendering",
+        "actor": "customerservice.agent",
+        "before": {
+          "status": 200,
+          "case": true,
+          "queue": true,
+          "empty": false
+        },
+        "during": {
+          "status": 200,
+          "case": false,
+          "queue": false,
+          "empty": false
+        },
+        "after": {
+          "status": 200,
+          "case": true,
+          "queue": true,
+          "empty": false
+        },
+        "ordinaryCasesDuringOutage": {
+          "status": 200,
+          "case": true,
+          "errors": []
+        },
+        "caseDetailDuringOutage": {
+          "status": 200,
+          "case": true,
+          "errors": []
+        },
+        "homeReportedProviderError": true
+      }
+    },
+    {
+      "walk": "CS-01-manager",
+      "actor": "customerservice.manager",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Service home in the actor’s normal organization and queue",
+          "path": "/qapps/CustomerService/Home",
+          "visibleText": "Customer Service\nadd\nNew case\nassignment_return\nRequest return\n\nService health, 4 Nov 2026 – 4 Dec 2026, as of 4 Dec 2026 17:24\n\nOpen\n4\ninbox\nOverdue\n3\nschedule\nUnassigned\n2\nperson_off\nSLA compliance\n14% on time\nverified\nFirst response\n0% on time\nreply\nResolution\n25% on time\ntask_alt\nCSAT\n100%\nsentiment_satisfied\nMeasure\n\t\nMy cases\n\t\nTeam\n\t\nTeam basis\n\n\nOpen\n\t\n0\n\t\n4\n\t\n1 queues, now\n\n\nOverdue\n\t\n0\n\t\n3\n\t\n1 queues, now\n\n\nSLA compliance\n\t\nNo clocks decided\n\t\n14% on time\n\t\n1 of 7 clocks\n\n\nFirst response\n\t\nNo clocks decided\n\t\n0% on time\n\t\n0 of 3 clocks\n\n\nResolution\n\t\nNo clocks decided\n\t\n25% on time\n\t\n1 of 4 clocks\nMy cases\nAll my cases\nexpand_less\nCase\n\t\nCustomer\n\t\nPriority\n\t\nStatus\n\t\nDue\n\nNo open case is assigned to you.\n\nTeam queues\nexpand_less\nQueue\n\t\nOpen\n\t\nUnassigned\n\t\nBreached\n\n\nSupport\nRetail support team\n\t\n4\n\t\n2\n\t\n3\nReturns awaiting approval\nexpand_less\nReturn\n\t\nCustomer\n\t\nRequested\n\t\nValid until\n\t\nException\n\n\nBOSS_WH_RETURN\n\t\nJoe Q Public\n\t\n2026-10-01 04:00\n\t\n2027-01-03 17:24\n\t\nApprovals waiting\nexpand_less\nDecision\n\t\nSince\n\nNo decision waits for you.",
+          "notifications": []
+        },
+        {
+          "step": "Keyboard-opened case queue for this role",
+          "path": "/qapps/CustomerService/Cases/NewCase",
+          "visibleText": "Cases\nNew case\nChannel sessions\nNew case\n1. Customer and type\nexpand_less\nCustomer\narrow_drop_down\nType\nHelp with a product or order\narrow_drop_down\nWhat is it about?\nTemplate\nDefective product\ncancel\narrow_drop_down\nContinue",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-01-organizations",
+      "actor": "john.doe",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Home for user with multiple organization grants",
+          "path": "/qapps/CustomerService/Home",
+          "visibleText": "Customer Service\nadd\nNew case\nassignment_return\nRequest return\n\nService health, 4 Nov 2026 – 4 Dec 2026, as of 4 Dec 2026 12:32\n\nOpen\n5\ninbox\nOverdue\n3\nschedule\nUnassigned\n3\nperson_off\nSLA compliance\n14% on time\nverified\nFirst response\n0% on time\nreply\nResolution\n25% on time\ntask_alt\nCSAT\n100%\nsentiment_satisfied\nMeasure\n\t\nMy cases\n\t\nTeam\n\t\nTeam basis\n\n\nOpen\n\t\n0\n\t\n5\n\t\n2 queues, now\n\n\nOverdue\n\t\n0\n\t\n3\n\t\n2 queues, now\n\n\nSLA compliance\n\t\nNo clocks decided\n\t\n14% on time\n\t\n1 of 7 clocks\n\n\nFirst response\n\t\nNo clocks decided\n\t\n0% on time\n\t\n0 of 3 clocks\n\n\nResolution\n\t\nNo clocks decided\n\t\n25% on time\n\t\n1 of 4 clocks\nMy cases\nAll my cases\nexpand_less\nCase\n\t\nCustomer\n\t\nPriority\n\t\nStatus\n\t\nDue\n\nNo open case is assigned to you.\n\nTeam queues\nexpand_less\nQueue\n\t\nOpen\n\t\nUnassigned\n\t\nBreached\n\n\nServices support\nServices support team\n\t\n1\n\t\n1\n\t\n0\n\n\nSupport\nRetail support team\n\t\n4\n\t\n2\n\t\n3\nReturns awaiting approval\nexpand_less\nReturn\n\t\nCustomer\n\t\nRequested\n\t\nValid until\n\t\nException\n\n\nBOSS_WH_RETURN\n\t\nJoe Q Public\n\t\n2026-09-30 23:00\n\t\n2027-01-03 12:32\n\t\nApprovals waiting\nexpand_less\nDecision\n\t\nSince\n\n\nApprove Cancel the open remainder of order BOSS_CS_SO_PICK for Joe & Joe's Distributing (Service Agent)\n\t\n4 Dec 11:55\nOpen Approvals",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-01-reader",
+      "actor": "customerservice.read",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Service home in the actor’s normal organization and queue",
+          "path": "/qapps/CustomerService/Home",
+          "visibleText": "Customer Service\n\nService health, 4 Nov 2026 – 4 Dec 2026, as of 4 Dec 2026 17:24\n\nOpen\n0\ninbox\nOverdue\n0\nschedule\nUnassigned\n0\nperson_off\nSLA compliance\nNo clocks decided\nverified\nFirst response\nNo clocks decided\nreply\nResolution\nNo clocks decided\ntask_alt\nCSAT\n100%\nsentiment_satisfied",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-01-scope-pickers",
+      "actor": "john.doe",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Selected Services in the administrator settings",
+          "path": "/qapps/CustomerService/Settings/AssignmentRules",
+          "visibleText": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nchevron_right\nAssignment rules\nadd\nNew rule\nOrganization\nZiziwork Services\narrow_drop_down\nRules by queue\nexpand_less\nRule\n\t\nQueue\n\t\nOrder\n\t\nGives cases\n\t\nState\n\t\nLast result\n\nNo assignment rule yet: every case stays unassigned until an agent takes it. Make one with New rule.\n\nPreview: who would a case go to now?\nexpand_less\nQueue\nServices support\narrow_drop_down\nCase type\narrow_drop_down\nPriority\n5 (normal)\narrow_drop_down\nChannel\narrow_drop_down\nCustomer\narrow_drop_down\nPreview",
+          "notifications": []
+        },
+        {
+          "step": "Switched from Services back to Retail in the same session",
+          "path": "/qapps/CustomerService/Settings/AssignmentRules",
+          "visibleText": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nchevron_right\nAssignment rules\nadd\nNew rule\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nRules by queue\nexpand_less\nRule\n\t\nQueue\n\t\nOrder\n\t\nGives cases\n\t\nState\n\t\nLast result\n\nNo assignment rule yet: every case stays unassigned until an agent takes it. Make one with New rule.\n\nPreview: who would a case go to now?\nexpand_less\nQueue\nPrivacy\narrow_drop_down\nCase type\narrow_drop_down\nPriority\n5 (normal)\narrow_drop_down\nChannel\narrow_drop_down\nCustomer\narrow_drop_down\nPreview",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-01-services",
+      "actor": "customerservice.services",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Service home in the actor’s normal organization and queue",
+          "path": "/qapps/CustomerService/Home",
+          "visibleText": "Customer Service\nadd\nNew case\nassignment_return\nRequest return\n\nService health, 4 Nov 2026 – 4 Dec 2026, as of 4 Dec 2026 17:24\n\nOpen\n1\ninbox\nOverdue\n0\nschedule\nUnassigned\n1\nperson_off\nSLA compliance\nNot configured\nverified\nFirst response\nNot configured\nreply\nResolution\nNot configured\ntask_alt\nCSAT\nNot configured\nsentiment_satisfied\nMeasure\n\t\nMy cases\n\t\nTeam\n\t\nTeam basis\n\n\nOpen\n\t\n0\n\t\n1\n\t\n1 queues, now\n\n\nOverdue\n\t\n0\n\t\n0\n\t\n1 queues, now\nMy cases\nAll my cases\nexpand_less\nCase\n\t\nCustomer\n\t\nPriority\n\t\nStatus\n\t\nDue\n\nNo open case is assigned to you.\n\nTeam queues\nexpand_less\nQueue\n\t\nOpen\n\t\nUnassigned\n\t\nBreached\n\n\nServices support\nServices support team\n\t\n1\n\t\n1\n\t\n0",
+          "notifications": []
+        },
+        {
+          "step": "Keyboard-opened case queue for this role",
+          "path": "/qapps/CustomerService/Cases/NewCase",
+          "visibleText": "Cases\nNew case\nChannel sessions\nNew case\n1. Customer and type\nexpand_less\nCustomer\narrow_drop_down\nType\narrow_drop_down\nWhat is it about?\nContinue",
+          "notifications": []
+        }
+      ]
+    }
+  ]
+}

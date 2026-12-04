@@ -1,0 +1,25 @@
+{
+  "id": "ADM-04-protocol-settings",
+  "actors": [
+    "admin.integrations"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "SMTP configuration",
+      "route": "/qapps/Admin/Protocols/ServerConfiguration",
+      "text": "Protocols\nMail relays\nMail queue\nServer configuration\nServer configuration\nThe configuration the protocols run with, and the checks that can be run on them. A value is changed in the deployment's configuration, by whoever operates the server.\nProtocol\nMail reception\ncancel\nShow\nMail reception: Off · smtp-server@enabled is false\nChecks\nProtocol\nCheck\nExpected\nLast result\nFinding and time\nMail reception (Off)\nConfiguration\nThe protocol is built, turned on and started, and what it trusts holds\nNot run\nplay_arrow\nRun\nMail reception (Off)\nListener\nThe address the server binds accepts a connection from this server\nNot run\nplay_arrow\nRun\nEffective settings\nSetting\nProtocol\nValue\nFrom\nA change applies\nWhat it does\nHow it is changed\nSMTP listener\nMail reception\nfalse\nDefault\nWhile it runs\nWhether the listener for hosted and shared mail accounts runs; off by default\nSet moqui_conf__smtp_server__enabled=true (or false) in the environment or runtime/.env, or the attribute in the runtime conf, and reload the conf; it starts or stops at once, and turned off it tells its sessions 421 after 5 seconds\nSMTP listener port\nMail reception\n2525\nDefault\nWhile it runs\nThe port the listener for hosted and shared mail accounts binds while it is on, 2525 by default\nSet moqui_conf__smtp_server__listen_port in the environment or runtime/.env, or the attribute in the runtime conf, and reload the conf; it binds the new port at once\nSMTP listener address\nMail reception\n127.0.0.1\nDefault\nWhile it runs\nThe address the listener binds; this machine only by default\nSet moqui_conf__smtp_server__listen_host in the environment or runtime/.env, or the attribute in the runtime conf, and reload the conf; it binds the new address at once\nGateway addresses allowed\nMail reception\nNot set\nDefault\nWhile it runs\nThe addresses and ranges of the edge gateway, the only ones that may deliver; empty never starts the listener\nSet moqui_conf__smtp_server__allowed_addresses in the environment or runtime/.env, or the attribute in the runtime conf, and reload the conf; each new connection is checked against it\nGateway authentication name\nMail reception\nNot set\nDefault\nWhile it runs\nThe authserv-id of the gateway's Authentication-Results, the only ones kept; empty keeps them all as they came\nSet moqui_conf__smtp_server__authserv_id in the environment or runtime/.env, or the attribute in the runtime conf, and reload the conf; each new connection reads it\nSMTP greeting name\nMail reception\nNot set\nDefault\nWhile it runs\nThe name in the greeting and the Received field; the public host name when empty\nSet moqui_conf__smtp_server__hostname in the environment or runtime/.env, or the attribute in the runtime conf, and reload the conf; each new connection reads it (with STARTTLS from runtime/cert it binds again, for the certificate)\nMail taken from the internet\nMail reception\nfalse\nDefault\nWhile it runs\nWhether the listener takes mail from any sender and checks it itself, with no gateway in front\nSet moqui_conf__smtp_server__internet in the environment or runtime/.env, or the attribute in the runtime conf, and reload the conf; each new connection reads it (it binds again when it turns STARTTLS on or off)\nSMTP certificate file\nMail reception\nNot set\nDefault\nWhile it runs\nThe certificate the listener offers for STARTTLS\nSet moqui_conf__smtp_server__tls_cert_file in the environment or runtime/.env, or the attribute in the runtime conf, and reload the conf; it binds again with the certificate"
+    },
+    {
+      "step": "Visible settings table",
+      "fact": {
+        "settings": true,
+        "changeTiming": false,
+        "whileRunning": true,
+        "headings": []
+      }
+    }
+  ],
+  "finished": true
+}

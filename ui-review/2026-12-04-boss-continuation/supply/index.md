@@ -1,0 +1,19 @@
+# Purchasing continuation evidence
+
+All 31 Purchasing activities have live evidence. All 31 fulfilled their primary business transaction and recorded recovery across the two passes. The [business-branch follow-up](branches/index.md) records detailed owner results, including the return-print repair. The [Purchasing ledger](../../../../mr-moqui/runtime/components/addon/mr-boss/plan/ui-review-purchasing.md) lists each activity, result, evidence filename and outstanding work. The [named scenarios](purchasing-scenarios.md) give 78 passed features across 15 individually selected scenarios. The [framework validation record](framework-validation.md) documents checkpoint `68c56ec03` and its outstanding environmental and timing failures.
+
+| Evidence | Observed result |
+| --- | --- |
+| `pur09-comparison.{csv,pdf}`, `pur09-comparison-corrected.{csv,pdf}` | PUR-UI-004 before and after. On eight units at USD 8.75 and 9.50 the two original files showed USD 105/114 for 12. The corrected files carry eight and USD 70/76 and preserve the original offers of 12. `PurchasingSourcing` passed 5/5. |
+| `pur04-exports.json`, `pur04-export-menu.json`, `pur04-supplier-offers.{csv,xlsx}` | Both supplier-offer formats contained DEMO_1_1 and Ziddleman. The spreadsheet menu says XLS but the actual valid workbook is XLSX. This is open P3 PUR-UI-005. The earlier cancellation-strip P2 PUR-UI-003 also remains open. |
+| `pur08-edited-tier.json`, `pur04-resolved-published.json`, `pur08-tier-consumed-order.json` | Published a supplier price from quote 100052, verified the exact price row 100000, and bought 20 for USD 165. |
+| `pur10-placed-reopen.json`, `pur06-sourced-return.json`, `pur16-reopened-balance.json`, `pur17-converted.json` | Two placed award groups, duplicate-covered request, USD 982 agreement balance and a real converted shortage draft line. |
+| `pur20-purchasing-final.json`, `pur21-ordinary-acceptance.json`, `pur22-release-request-reopened.json` | Purchasing read back seven released and one scrapped, two of three non-stock services accepted, and a recorded Finance hold-release request. |
+| `pur28-{quote-submitted,acknowledged,bill-submitted,internal-quote}.json` | Browser supplier signed in, sent 25 units at USD 8.75, acknowledged revision 3 of BOSS_WH_PO and sent a synthetic USD 180 PDF bill for review. Purchasing saw the quote. |
+| `pur26-spend.csv`, `pur27-{changed,nine-day-rfq,restored}.json`, `pur29-version-restored.json`, `pur31-{buyer,reader}-saved-location.json`, `purchasing-terminal-100x32.txt` | Real report output, a Retail-wide policy consumer followed by restoring prior defaults, restored RFQ attachment version, saved supplier coordinate as both roles, and an actual four-screen terminal session. |
+
+## Runtime and scope
+
+Desktop app `supply.localhost:8195` used `target/br2s`, local mail capture and a disposable database. The independent public app `portal.zizi.localhost:8295/supplier` used `target/bpsp`, an explicit PASS Supplier mount and its own fresh database. A subsequent fresh database on 8295 gave the Retail buyer supplier-price editing and set Ziddleman’s synthetic business point. Record numbers repeat between these independent databases. The supplier price tier and other synthetic business mutations exist only in those disposable databases. The location used fictional coordinates for the supplier. Both servers stopped gracefully and their fresh databases were removed. The locally stored terminal login was removed. An initial map setup assertion failed before its server was allowed to start. The corrected setup read back the stored coordinate and passed 4/4 before the browser checks.
+
+The business-branch follow-up supersedes the earlier local gap list. External production mail, carrier delivery and remote site authority require separate infrastructure. Additional client and viewport samples are distinct from the recorded business results.

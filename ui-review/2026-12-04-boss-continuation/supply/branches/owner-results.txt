@@ -1,0 +1,184 @@
+PurchaseApprovalBudgetWalk
+PurchaseApprovalBudgetWalk > under a Warn budget control an order over its budget is approved with the warning and its commitment reserved  PASSED (0.36s)
+PurchaseApprovalBudgetWalk > closing the order's remainder with nothing received releases its unused commitment  PASSED (0.07s)
+2 features: 2 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 22.28s
+
+PurchaseApprovals
+PurchaseApprovals > an administrator stores a two-band approval policy; a buyer, an overlapping band, a second row for one step, a step no eligible approver can take and another organization are refused; a change ends the row and starts the next  PASSED (0.52s)
+PurchaseApprovals > a purchase order over the first band takes two approvers in sequence: the first step's approval leaves it placed and sends the second step, approve#Order is held by the gate, the first approver cannot take the second step, and the second approves it  PASSED (0.43s)
+PurchaseApprovals > a line's change after the first step's decision supersedes it and sends the first step again; the topic's handler refuses the old revision naming the current one, and a refusal with its reason rejects the order  PASSED (0.35s)
+PurchaseApprovals > a budget under Stop refuses the approval, an overrider's reason passes it with the commitment reserved at the order's revision, and the cancel releases it  PASSED (0.80s)
+PurchaseApprovals > a new supplier starts Pending with its notice to the approvers; a buyer may not decide it, a refusal needs a reason and rejects it; resubmitted, the topic's handler refuses a stale revision and approves the current one; a suspension blocks it  PASSED (0.45s)
+5 features: 5 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 23.79s
+
+ReplenishmentRoutes
+ReplenishmentRoutes > under the request policy a buy becomes a submitted purchase request, a line per customer line and one for the rest; a competitor is DemandAlreadyCovered and an order route refused  PASSED (0.33s)
+ReplenishmentRoutes > an approved purchase request's demand is not suggested again; its drop-ship line moves the customer line (F-P10-7); a cancelled request's coverage ends  PASSED (0.58s)
+ReplenishmentRoutes > the drop-ship route moves a customer-order shortage's sales line to the supplier and buys it; no customer line and an order not approved are refused  PASSED (0.20s)
+ReplenishmentRoutes > a customer-order shortage converted to a draft order keeps its sales line, and its receipt reserves the received stock for it  PASSED (0.50s)
+ReplenishmentRoutes > held stock of a bought product is netted within its supplier's lead time where the schedule says so  PASSED (0.12s)
+ReplenishmentRoutes > an approved request line in another unit is supply in the stock unit (F-P14b-4)  PASSED (0.22s)
+6 features: 6 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 23.30s
+
+SupplyPlanning
+SupplyPlanning > a sales demand yields a make suggestion, the sub-assembly netted against its stock, and buys for the components  PASSED (0.17s)
+SupplyPlanning > an obsolete product and a product with no source are exceptions, never a silent zero  PASSED (0.02s)
+SupplyPlanning > the demand and supply of a suggestion explain it, the kit assembly run shown and not netted  PASSED (0.08s)
+SupplyPlanning > converting the make suggestion creates a draft run with its supply links; a second conversion answers that run  PASSED (0.17s)
+SupplyPlanning > conversion needs PRODUCTION_PLAN, a run needs SUPPLY_PLAN_RUN, and another organization's plan is unavailable  PASSED (0.29s)
+SupplyPlanning > a new run nets the draft run on the line and supersedes the last, whose suggestions are refused as stale  PASSED (0.18s)
+SupplyPlanning > the schedule's option nets held quantity whose inspection is due within the lead time; off, it is not netted  PASSED (0.31s)
+SupplyPlanning > a second facility's surplus is a transfer suggestion, shown and not converted here  PASSED (0.16s)
+SupplyPlanning > an active schedule that is due runs as the user who kept it, and its next run moves on by its interval  PASSED (0.13s)
+SupplyPlanning > a reservation's unavailable part and a transfer in transit are each counted once  PASSED (0.23s)
+SupplyPlanning > a schedule whose user can no longer sign in is named on it, the other schedules still run, and a runner without METHOD_VIEW gets the made product named  PASSED (0.33s)
+11 features: 11 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 23.93s
+
+schedule-run
+ReviewScheduleDispatch > run a due Retail schedule, immediately poll before its next interval, and retain one planning run  PASSED (0.22s)
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 17.93s
+
+domain-branches
+DropShip > a line reserved at the drop-ship facility makes an approved purchase order to the supplier on the sales order's approval, shipping to the customer and emailed; the warehouse line stays; a retry answers the same order  PASSED (0.70s)
+DropShip > confirming delivery ships the purchase order's delivery and the sales shipment with the tracking code, invoices the customer once, moves the cost to COGS and completes the order; a retry changes nothing; a user without PURCHASE_ORDER_EDIT or of another organization is refused  PASSED (0.25s)
+DropShip > the supplier's bill for the drop-ship order matches against the confirmed delivery  PASSED (0.07s)
+DropShip > with the approval gate on the drop-ship order waits at Placed for the approvers and goes out once an approver decides it  PASSED (0.38s)
+DropShip > the sales order approves while its drop-ship lines wait: a line with no supplier price leaves its order Open, unsent, and a line at a supplier the buying policy blocks is passed over and named  PASSED (0.27s)
+DropShip > Drop-ship from supplier moves a warehouse line of an approved order to the supplier with its share of the promised payment and buys it; a product without a drop-ship price, a line already dropped and a user without PURCHASE_ORDER_EDIT are refused; the setup of another organization's supplier is refused  PASSED (0.42s)
+PurchaseOrders > a buyer creates a draft from the supplier and adds a line at its price; an obsolete product, a blocked or another organization's supplier and a user without PURCHASE_ORDER_EDIT are refused  PASSED (0.31s)
+PurchaseOrders > with the approval gate off (no policy row) Mantle's approval is unchanged: an ORDER_APPROVE holder approves a placed purchase order directly  PASSED (0.32s)
+PurchaseOrders > with the gate on a placed prepaid order is not auto-approved; approve#Order needs PURCHASE_ORDER_APPROVE and a decision; its placer may not decide it; an approver decides it at its revision  PASSED (0.33s)
+PurchaseOrders > a buyer holds the sent order, which un-sends it, and cannot release it; a purchase approver releases it to Approved and another order's credit hold stays  PASSED (0.14s)
+PurchaseOrders > send mails the PDF to the supplier's order address, stores it on the order and marks it Sent; a second send of the revision mails no one  PASSED (0.16s)
+PurchaseOrders > the commercial revision: a note keeps the revision where the flag is on and moves it where it is off (Mantle's default), while the issued PDF and Approved to Sent never move it; a send's retry still answers its first result  PASSED (0.05s)
+PurchaseOrders > the print as of a time reads a line's earlier quantity, unit and description back from the audit log  PASSED (0.14s)
+PurchaseOrders > cancel refuses without a reason and cancels with one; clone makes a new draft of the lines  PASSED (0.12s)
+PurchaseRequests > a requester files a request of their organization with a line's unit and cost centre; another organization, another requester's request and a decision on a changed request are refused; the topic's approval makes one requirement per line with the organization's role and reserves the maximum  PASSED (0.54s)
+PurchaseRequests > a refusal leaves the request submitted with the refused decision; its approvers are told the line with no amount  PASSED (0.17s)
+PurchaseRequests > sourcing makes one draft order per supplier with the line's cost centre and names the line with no supplier; the retry after its supplier is chosen makes only its order; another conversion is refused as already sourced; nothing is placed  PASSED (0.52s)
+PurchaseRequests > approving a sourced purchase order converts the request's commitment, so the amount is not counted twice  PASSED (0.23s)
+PurchaseRequests > completing a partly sourced request needs a reason and releases the unsourced rest and its commitment  PASSED (0.38s)
+PurchaseRequests > a cancel releases the unsourced demand and its commitment, and names the orders made from the request  PASSED (0.24s)
+PurchaseRequests > a project's work item linked to a purchase request completes and the request stays in progress, while a Purchase-type project request with no organization completes (CX-REQUEST)  PASSED (0.28s)
+PurchaseReturns > a buyer authorizes a supplier return with the supplier's RMA; the refusals name their reason  PASSED (0.27s)
+PurchaseReturns > a replacement is an approved purchase order at no price with its expected receipt, at most what the item leaves  PASSED (0.26s)
+PurchaseReturns > released stock sent back unbilled leaves the bill match: a bill for the eight received holds, six eligible  PASSED (0.34s)
+PurchaseReturns > a billed return credited and an unbilled return replaced leave their bills matched  PASSED (0.71s)
+SourcingAwards > The comparison in the demand's unit: the pack per each first, the tier price, a currency without a rate Not comparable  PASSED (0.20s)
+SourcingAwards > An award places A's group with its supply while blocked D's fails by name; the same key answers the first result  PASSED (0.13s)
+SourcingAwards > B's pack covers the rest and the requirement is Ordered; more than the demand is refused; the awarded price publishes  PASSED (0.16s)
+SourcingAwards > The close cancels C, D and unanswered E as Not awarded with a regret notice per recipient, revokes C's link and completes the RFQ  PASSED (0.10s)
+SourcingAwards > Under an award approval policy the award waits for its approver, who places it  PASSED (0.27s)
+SourcingAwards > With the gate on an approved award's quote waits for its PO approval; a quote changed while the award waits fails by name  PASSED (0.55s)
+SupplierScorecards > an administrator keeps the scorecard basis, criteria and response rules as dated rows; others are refused  PASSED (0.12s)
+SupplierScorecards > an evaluation scores on-time delivery from the first acknowledged date, quality from dispositions and price variance; under five receipts is Insufficient data; a recalculation keeps the earlier one  PASSED (0.06s)
+SupplierScorecards > the supplier check is unchanged without a response rule; a rule warns on a low score, Insufficient data draws nothing, and a risk rule blocks  PASSED (0.16s)
+SupplierScorecards > an evaluation needs SUPPLIER_SCORECARD_EDIT in the organization and a valid period; a supplier it cannot evaluate is named and the others go on  PASSED (0.05s)
+35 features: 35 passed, 0 failed, 0 ignored, 0 skipped; 6 specs in 28.07s
+
+PurchasingReturns
+PurchasingReturns > a new supplier return takes a receipt's quantity with the RMA; past its eligibility, or without buy, it is refused  PASSED (0.20s)
+PurchasingReturns > SupplierReturns lists the return by view, order and supplier; its html render offers New supplier return  PASSED (0.23s)
+PurchasingReturns > ReturnDetail shows the eligible receipts and the item by receipt; the buyer authorizes it with the RMA  PASSED (0.25s)
+3 features: 3 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 18.28s
+
+owner2
+AccountingMatching > the match policy is effective-dated rows that only finance administration changes  PASSED (0.11s)
+AccountingMatching > a bill against a partial accepted receipt matches; excess and already-billed quantity is refused  PASSED (0.32s)
+AccountingMatching > a price outside tolerance holds the bill, naming the rule, and the bill is not approved  PASSED (0.12s)
+AccountingMatching > a changed bill line or receipt marks the match stale; the job re-evaluates it and releases no hold  PASSED (0.04s)
+AccountingMatching > unapplying reverses the billing link and the receipt, and the bill's hold stays  PASSED (0.03s)
+AccountingMatching > quantity in quarantine is left out of the match  PASSED (0.16s)
+AccountingMatching > the legacy backfill links unambiguous evidence and names an ambiguous line, matching no unexplained balance  PASSED (0.35s)
+AccountingMatching > one bill cannot bill the same source twice, across its lines or across receipts of one order line  PASSED (0.39s)
+AccountingMatching > an approver's release of a price hold stays released when the order line is touched again  PASSED (0.23s)
+AccountingMatching > two bills share a receipt; unapplying one leaves the receipt with the other, so its order does not bill it again  PASSED (0.20s)
+AccountingMatching > a source in another currency is refused, and a failed re-evaluation is recorded and moved back  PASSED (0.11s)
+AccountingMatching > the quantity tolerance is a share of the source, across successive bills, as a percent or a fixed quantity  PASSED (0.56s)
+AccountingMatching > a released price hold is placed again when the price changes further, not when nothing changed  PASSED (0.22s)
+AccountingMatching > the legacy backfill reads past bills without evidence until it links one  PASSED (0.16s)
+PurchaseAgreements > a buyer stores a blanket agreement; a non-holder and another organization are refused; an approver activates it and its PDF is stored; a template is neither approved nor released  PASSED (0.71s)
+PurchaseAgreements > releases make draft purchase order lines at the agreement's price; one over the remaining value is refused, one within the tolerance passes, and a cancelled line gives its quantity back  PASSED (0.37s)
+PurchaseAgreements > a changed cap counts the revision and takes no release until its approval; a released line takes no more than its release; the agreement's price changes only on the agreement; an item without it and an expired agreement take no release  PASSED (0.61s)
+PurchasePolicy > with no policy row the approval gate and supplier approval are off, and a supplier without a profile is usable  PASSED (0.09s)
+PurchasePolicy > an administrator starts a dated policy row; a later row ends it and both stay; a buyer and a stale form are refused  PASSED (0.07s)
+PurchasePolicy > a buyer sets the profile's buying fields and is refused its terms; finance sets the terms and is refused the buying fields  PASSED (0.08s)
+PurchasePolicy > a dated purchase block stops the supplier and cancels nothing; an unapproved supplier gets the policy's Warn, then its Stop  PASSED (0.09s)
+PurchasePolicy > a new supplier starts Pending where the policy requires approval, and the buyer is a dated relationship  PASSED (0.07s)
+PurchaseReceipts > a line keeps expected, received, accepted, rejected and held apart, and is late only while something is due  PASSED (0.01s)
+PurchaseReceipts > the late-receipt notice tells the organization's buyers once per order part and due date  PASSED (0.02s)
+PurchaseRevisions > a buyer starts a change of the sent order, which holds it with a Change reason; one without PURCHASE_ORDER_EDIT is refused, and a change nothing was applied under is let go, even when the order's count moved  PASSED (0.34s)
+PurchaseRevisions > the preview shows the received quantity and names a cut below it, a supplier change on the received part and a substitute the policy does not allow; an apply of the cut is refused  PASSED (0.21s)
+PurchaseRevisions > a receipt posted since the preview fails the apply with RECEIPT_IN_PROGRESS, and nothing changes  PASSED (0.04s)
+PurchaseRevisions > the apply writes the lower quantity with its reason, counts the next revision once, sets the open receipt to the new remainder and releases the lowered line's commitment to what it still needs; the order stays held for its approval  PASSED (0.21s)
+PurchaseRevisions > the approval of the new revision releases the Change hold to Approved; the resend stores its PDF and mails it; the print as of before the apply shows the earlier revision's quantity  PASSED (0.32s)
+PurchaseRevisions > the supplier's phone confirmation with a later promised date is recorded: the requested date stays, no revision moves and the history is the audit log; an older revision is refused naming the current one  PASSED (0.06s)
+PurchaseRevisions > reminders to three suppliers with one bad address name it and send the other two; the same occurrence sends no one twice, and an acknowledged order is named  PASSED (0.44s)
+PurchaseRevisions > a draft's delivery date, payment term and incoterm are edited on it, logged for its print as of a time; an unknown term is refused  PASSED (0.10s)
+PurchaseRevisions > with the approval gate on, an ORDER_CHANGE_HOLD_RELEASE holder's release#OrderHold of an applied revision's Change hold returns the order to Placed for its approval, not to Approved  PASSED (0.24s)
+PurchaseRevisions > a drop-ship purchase order may ship to its sales order's customer's address, which no other order may (SEC-BAP-92)  PASSED (0.08s)
+Sourcing > An RFQ goes to three suppliers as three requested quotes; the stopped supplier, a reader and another organization are refused  PASSED (0.43s)
+Sourcing > The send publishes the PDF on the RFQ and mails two suppliers; the bad address is named; a retry answers the first result  PASSED (0.12s)
+Sourcing > A material change after the send moves the revision; the requested quotes follow; a new send; the earlier print  PASSED (0.25s)
+Sourcing > A buyer enters a supplier's answer with channel, evidence, validity and prices; a price change is in the line's history  PASSED (0.19s)
+Sourcing > Publishing a quoted price makes the supplier price with its dates and source; a buyer is refused; an expired quote is refused  PASSED (0.17s)
+Sourcing > The RFQ type is never triaged or converted to a project  PASSED (0.03s)
+Sourcing > Quotes are never supply: not netted by the supply plan, never reserved, approved or placed  PASSED (0.28s)
+WarehouseQuality > a change to a published template item starts a new row, and an earlier inspection keeps the items it used  PASSED (0.52s)
+WarehouseQuality > a receipt that needs inspection lands in quarantine with its inspection, and its held quantity goes to matching  PASSED (0.37s)
+WarehouseQuality > an inspector saves readings and submits; an inspector cannot verify, and nobody verifies what they submitted  PASSED (0.65s)
+WarehouseQuality > a quality manager releases part, reserved to the waiting order, and scraps the rest  PASSED (0.22s)
+WarehouseQuality > pegged demand is reserved before an earlier waiting order, and scrap#Asset keeps its own permission  PASSED (0.25s)
+WarehouseQuality > a forged demand peg is refused, and a pegged order that already holds reservations keeps them  PASSED (0.27s)
+WarehouseQuality > stock a disposition keeps held is inspected again, and a draft is cancelled with its reason  PASSED (0.28s)
+48 features: 48 passed, 0 failed, 0 ignored, 0 skipped; 7 specs in 29.79s
+
+request-routing2
+ReviewMultipleRequestSteps > the Retail administrator saves two sequential request approval steps through Settings  PASSED (0.14s)
+ReviewMultipleRequestSteps > a requester files a request for Retail with three lines, two with suppliers, and submits it for approval  PASSED (0.35s)
+2026-12-04 18:08:25.102  WARN   [main] core::script::host::logger  Sequential request 100011 ReqSubmitted then ReqInProgress with 3 requirements
+ReviewMultipleRequestSteps > one approval leaves the request submitted; independent second signoff releases its three requirements  PASSED (0.14s)
+3 features: 3 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 23.43s
+
+rfq-retry
+MaintenancePurchases > a planner without Purchasing's grant asks for a rewind from the work, once under its key, and cannot approve or source it  PASSED (0.31s)
+MaintenancePurchases > Purchasing sources it; the order line is the work's, never required work, and the work shows it without its price  PASSED (0.44s)
+MaintenancePurchases > at completion the supervisor accepts the service with the technician's photo, once under its key; no order line completes  PASSED (0.30s)
+ReviewRfqRetry > an RFQ from an approved request goes to three suppliers; the bad address is named, two are sent, the PDF is on the RFQ  PASSED (1.37s)
+2026-12-04 18:12:28.484  WARN   [main] core::script::host::logger  RFQ 100013 recovered recipient  sends 1 per supplier 1,1,1
+ReviewRfqRetry > correct the failed supplier address and reissue only its unsent invitation, then replay once  PASSED (0.13s)
+5 features: 5 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 24.68s
+
+prices
+ProductPriceLists > a purchase lookup cannot select the public sales row and an explicit zero remains available  PASSED (0.04s)
+ProductPriceLists > the single list modifier applies ordered declarative steps and returns the selected row and rule  PASSED (0.04s)
+ProductPriceLists > rules change by dated identities and duplicate effective sequence or base cycles are rejected  PASSED (0.03s)
+ProductPriceLists > publication pins reviewed scope and a missing typed base is a named failure  PASSED (0.03s)
+ProductPriceLists > anonymous callers receive the public price without internal lists, supplier values or trace  PASSED (0.04s)
+ProductPriceLists > agreement and term matches outrank generic rows and dimensional quantities convert without using pack counts  PASSED (0.05s)
+ProductPriceLists > direct create add and re-price retain the exact dated rule including a zero-price successor  PASSED (0.10s)
+ProductPriceLists > list scope combines dated counterparty roles classifications and a geography group  PASSED (0.05s)
+ProductPriceLists > pricing defaults are audited dated rows with optimistic checks and do not change an existing price  PASSED (0.03s)
+ProductPriceLists > nested list currency is converted once and selected virtual extras apply once in a typed rule  PASSED (0.06s)
+ProductPricePolicy > sales and supplier directions are explicit and pack units cannot masquerade as quantities  PASSED (0.02s)
+ProductPricePolicy > equal-precedence overlaps are refused while distinct quantity tiers and disjoint dates remain usable  PASSED (0.03s)
+ProductPricePolicy > a successor closes only its source tier and records the reason and interval in the audit log  PASSED (0.03s)
+ProductPricePolicy > a referenced row requires a successor and stale corrections cannot replace a newer edit  PASSED (0.03s)
+ProductPricePolicy > a reviewed bulk change rounds to the currency, replaces each pinned row once and refuses a changed preview  PASSED (0.02s)
+15 features: 15 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 19.72s
+
+suppliers-retest
+PurchasingSuppliers > the supplier list shows each supplier's buying profile and finds by approval, block, category and name  PASSED (0.17s)
+PurchasingSuppliers > a new supplier's duplicates are the suppliers in scope by name or email, never another organization's  PASSED (0.16s)
+PurchasingSuppliers > Supplier360 in Purchasing shows a blocked supplier's check, its buying profile with the terms read only, and its history  PASSED (0.22s)
+3 features: 3 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 17.48s
+
+standalone3
+2026-12-04 18:23:54.540  WARN   [main] core::script::host::logger  Standalone matched 100051 from receipt 100051; receive and match {"recv":{"status":302,"errors":""},"match":{"status":302,"errors":""},"count":1}
+ReviewStandaloneActions > receive and match from the Purchasing mount as a buyer without a Warehouse or Accounting launcher  PASSED (0.75s)
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 21.78s
+
+home-failure
+2026-12-04 18:27:17.563  WARN   [main] core::script::host::logger  Home with its spend source unavailable: {"status":200,"errors":[],"drafts":true,"rfq":true,"orders":false,"spend":false}
+ReviewHomeSpendUnavailable > a separate spend source fails; buyer work, drafts and approvals remain available on Home  PASSED (0.28s)
+1 features: 1 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 64.55s

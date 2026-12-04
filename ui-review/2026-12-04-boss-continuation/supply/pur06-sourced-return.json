@@ -1,0 +1,12 @@
+{
+  "actor": "purchasing.buyer",
+  "viewport": {
+    "width": 1680,
+    "height": 1000
+  },
+  "route": "/qapps/Purchasing/Requests/RequestSourcing?requestId=BOSS_PUR_REQ_A",
+  "body": "Source requests\nPurchase requests\narrow_back\n Purchase requests\nSource purchase requests\n\nEach supplier group becomes a draft purchase order; place and approve each on its own.\n\nRequest lines\nexpand_less\nRequest line\n\t\nProduct\n\t\nRequired\n\t\nLeft to source\n\t\nDue\n\t\nSupplier\n\t\nState\n\t\n\n\nBOSS_PUR_REQ_A:01\nWorkshop fasteners\n\t\nDemo Product One-One\n\t\n12\n\t\n0 ea\n\t\n2026-11-25 05:00\n\t\nZiddleman & Sons Suppliers Inc.\n\t\nalready sourced\nPurchase request BOSS_PUR_REQ_A line 01 is already sourced on purchase order 100104\n\t\nSupplier groups\nexpand_less\nSupplier\n\t\nRequest lines\n\t\nQuantity\n\t\nAmount\n\t\nDue\n\t\nResult\n\n\nZiddleman & Sons Suppliers Inc.\nPurchase order\n\t\nBOSS_PUR_REQ_A:01\n\t\n0\n\t\n\t\n\t\nalready sourced\n \nPurchase request BOSS_PUR_REQ_A line 01 is already sourced on purchase order 100104",
+  "dialogs": [],
+  "notices": [],
+  "errors": []
+}

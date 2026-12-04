@@ -1,0 +1,6 @@
+RepairMailReview > the agent records the customer's consent and adds the repair: it is a work order the technician sees as a customer repair  PASSED (1.26s)
+RepairMailReview > the technician starts it, issues a gasket and completes it; the agent is told and the case stays open  PASSED (0.29s)
+RepairMailReview > the technician stores the intervention report; the agent sends it to the customer and closes the case herself  PASSED (1.54s)
+2026-12-04 18:02:46.013  WARN   [main] core::script::host::logger  REPAIR_MAIL {"recipient":"walk.frontdesk@example.com","work":"100011","messages":1,"attachments":["InterventionReport-100011.pdf"],"bodyPresent":true}
+RepairMailReview > the actual recipient envelope includes the stored report for the same repair  PASSED (0.00s)
+4 features: 4 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 81.84s

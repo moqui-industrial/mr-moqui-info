@@ -1,0 +1,32 @@
+{
+  "activity": "CS-19",
+  "observations": [
+    {
+      "walk": "CS-19-changed-policy",
+      "observation": {
+        "method": "isolated native service replay",
+        "staff": "Return policy administrator and service agent",
+        "beforePolicyChange": "Eligible",
+        "separateSuccessorRow": true,
+        "returnReferencesReviewedSuccessorAtSubmission": true,
+        "submittedStatus": "ReturnRequested",
+        "submittedOutcome": "ExceptionRequired",
+        "exceptions": [
+          "REASON_NOT_ALLOWED"
+        ],
+        "persistedExceptionRequests": 1
+      }
+    },
+    {
+      "walk": "CS-19-expired-window",
+      "observation": {
+        "method": "isolated native service replay",
+        "from": "shipment",
+        "windowDays": 30,
+        "atFirstEvaluation": "Eligible",
+        "31DaysLater": "ExceptionRequired",
+        "reason": "OUTSIDE_WINDOW"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "activity": "COM-33",
+  "observations": [
+    {
+      "walk": "COM-33-canvas",
+      "observation": {
+        "actor": "commerce.operator",
+        "mapSurfaces": 2,
+        "coordinates": "32.0000, -96.0000",
+        "source": "disposable Retail customer address fixture"
+      }
+    },
+    {
+      "walk": "COM-33-position",
+      "actor": "commerce.operator",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Customer map with a prepared address position",
+          "path": "/qapps/Commerce/Customers/Customer360/Contact",
+          "visibleText": "Joe & Joe's Distributing\nclose\nJoe & Joe's Distributing\n+\n–\ni\n500 m\nmy_location\nLocate me\nJoe & Joe's Distributing 32.00000, -96.00000\nRecorded location; precision unknown — recorded before provenance\n Copy",
+          "notifications": []
+        },
+        {
+          "step": "Return to the same store customer",
+          "path": "/qapps/Commerce/Customers/Customer360/Contact",
+          "visibleText": "Customer\nCustomers\nSubscriptions\nRequests\nJoe & Joe's Distributing\n\nJoeDist · Ziziwork Retail Store · Guest\n\nmap\nView map\nmore_horiz\nMore\narrow_drop_down\nOrders\n2\nreceipt_long\nOpen carts\n0\nshopping_cart\nCases\n2\nsupport_agent\nReturns\n0\nassignment_return\nAccount\nexpand_less\n\nGuest · [fixture address]\n\nNo self access until its email is verified.\n\nAddresses · 2\nexpand_less\nUse\n\t\nAddress\n\n\nPostalBilling\n\t\n1350 E. Flamingo Rd., Las Vegas, USA_NV, 89119, USA\n\n\nPostalPrimary\n\t\n1350 E. Flamingo Rd., Las Vegas, USA_NV, 89119, USA\nPayment methods · 2\nexpand_less\nMethod\n\n\nBank Account\n\n\nVisa ending 1111\nOrders · 2\nexpand_less\nOrder\n\t\nPlaced\n\t\nStatus\n\t\nTotal\n\n\nBOSS_CS_SO_PACKED\n\t\n2026-12-04 17:10\n\t\nCompleted\n\t\n$28.00\n\n\nBOSS_CS_SO_PICK\n\t\n2026-12-04 17:10\n\t\nApproved\n\t\n$43.92\nCarts · 0\nexpand_less\nCart\n\t\nState\n\t\nValue\n\nNo open cart.\n\nCases · 2\nexpand_less\nCase\n\t\nStatus\n\n\n100004 · Order of filters short by one box\n\t\nSubmitted\n\n\nBOSS_CS_CASE_PICK · Status of order awaiting pick\n\t\nWaiting for customer\nReturns · 0\nexpand_less\nReturn\n\t\nStatus\n\nNo return.\n\nSubscriptions · 0\nexpand_less\nSubscription\n\t\nBilling\n\t\nAccess\n\t\nPaid through\n\nNo subscription.",
+          "notifications": []
+        }
+      ]
+    }
+  ]
+}

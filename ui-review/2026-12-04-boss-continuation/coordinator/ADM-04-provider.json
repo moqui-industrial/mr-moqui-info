@@ -1,0 +1,12 @@
+{
+  "scenarioExit": 0,
+  "provider": "loopback SMTP relay",
+  "receipts": [
+    {
+      "to": "ada@acceptprotocols.example.test",
+      "bytes": 710,
+      "expectedSubject": true,
+      "providerReply": 250
+    }
+  ]
+}

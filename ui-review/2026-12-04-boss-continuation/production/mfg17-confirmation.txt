@@ -1,0 +1,95 @@
+sak_super
+http://production.localhost:8194/qapps/Manufacturing/WorkOrders/Disassembly?assetId=100056&quantity=1
+menu
+Manufacturing
+arrow_drop_down
+Work orders
+arrow_drop_down
+/
+Disassembly
+search
+Search
+Ctrl K
+add
+today
+chat
+notifications
+mail
+forum
+phone_missed
+SS
+Disassembly
+Reverses a pick assembly kit that is still on hand into its components, at the cost it was assembled at. General unbuild of produced output is not done here.
+Assembly
+expand_less
+Kit
+100056 · Demo Bundle One · on hand 1
+arrow_drop_down
+Quantity
+Reason
+Preview
+Preview: 1 of Demo Bundle One from Kit assembly
+undo
+Reverse the kit
+expand_less
+
+On hand 1 of 3 received
+
+Kit value 6, components 6
+
+Component
+	
+Issue
+	
+Stock
+	
+Lot
+	
+Status
+	
+Issued
+	
+Returned
+	
+Value
+
+
+Demo Product One-One
+	
+100053
+	
+100054
+	
+	
+Available
+	
+1
+	
+1
+	
+3
+
+
+Demo Product Two-One
+	
+100054
+	
+100055
+	
+	
+Available
+	
+2
+	
+2
+	
+3
+Built on MR Moqui 0.1.0
+Site Map
+Reverse 1 of kit 100056
+close
+
+The kit leaves stock and each component issue below is cancelled, newest first. Accounting posts the reversing entries dated now; the original postings stay.
+
+Reason
+Reverse the kit

@@ -1,0 +1,105 @@
+boss_pcc_approve
+http://production.localhost:8194/qapps/Accounting/Inventory/ProductionCostClose?workEffortId=100012
+menu
+Accounting
+arrow_drop_down
+Inventory
+/
+Production cost close
+search
+Search
+Ctrl K
+notifications
+BA
+Valuation
+Production cost close
+100012
+Cost close
+
+Complete · review Review requested · accounting date 2026-12-04
+
+Ready to post
+publish
+Post cost close
+more_horiz
+More
+arrow_drop_down
+event
+Accounting date
+Preview at this date
+
+No overhead rate in USD for work center BOSS_PCC_PLANT.
+
+Default policy: overhead Rate per work-center hour, co-products by Quantity in a common unit. Work in process before -$30.00, absorbed $24.00, overhead $0.00, scrap $0.00; to variance -$6.00.
+
+Cost evidence absorbed
+expand_less
+Event
+	
+Component
+	
+Quantity
+	
+Amount
+
+
+null · 2026-12-04 17:31
+	
+Labor
+	
+2
+	
+$24.00
+Output allocation
+expand_less
+Output
+	
+Quantity
+	
+Share %
+	
+Allocated
+	
+Received at
+	
+Variance
+
+
+Cost close assembly · Output
+	
+10
+	
+100
+	
+$44.00
+	
+$50.00
+	
+-$6.00
+Proposed journal entry
+expand_less
+Account
+	
+Debit
+	
+Credit
+
+
+141200000 Work in Progress Inventory
+	
+$30.00
+	
+
+
+517000000 COGS Late Payment Charges
+	
+	
+$24.00
+
+
+519200000 COGS Freight Out
+	
+	
+$6.00
+Built on MR Moqui 0.1.0
+Site Map

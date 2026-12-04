@@ -1,0 +1,44 @@
+{
+  "activity": "COM-28",
+  "observations": [
+    {
+      "walk": "COM-28-cancel",
+      "actor": "commerce.subscriptions",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Active contract and paid-through date",
+          "path": "/qapps/Commerce/Customers/SubscriptionDetail",
+          "visibleText": "Subscription\nCustomers\nSubscriptions\nRequests\nService demo air filter\nJoe Public\n\nDEC_ACTIVE_CONTRACT · Ziziwork Retail Store · Renews automatically · No access now\n\nevent_busy\nCancel renewal\nContract\nexpand_less\nStore\nProduct\nPlan\nBilling\nAccess\nPaid through\nNext charge\nCancelled\nCard\nRenewal consent\nSince\n \nRenewal template\nRenewals · 0\nexpand_less\nPeriod from\n\t\nOrder\n\t\nPayment\n\t\nAttempts\n\t\nOutcome\n\t\nNext retry\n\t\nWhy\n\nNo renewal yet.\n\nAccess · 1\nexpand_less\nResource\n\t\nFrom\n\t\nThru\n\t\nState\n\t\nPaid by\n\n\nZiziwork Digital members' access\n\t\n2026-11-04 17:10\n\t\n2026-12-03 17:10\n\t\nRevoked 2026-12-04 17:12\n\t\n ",
+          "notifications": []
+        },
+        {
+          "step": "Renewal state and paid-through access after reload",
+          "path": "/qapps/Commerce/Customers/SubscriptionDetail",
+          "visibleText": "Subscription\nCustomers\nSubscriptions\nRequests\nService demo air filter\nJoe Public\n\nDEC_ACTIVE_CONTRACT · Ziziwork Retail Store · Renewal cancelled · No access now\n\nContract\nexpand_less\nStore\nProduct\nPlan\nBilling\nAccess\nPaid through\nNext charge\nCancelled\nCard\nRenewal consent\nSince\n \nRenewal template\nRenewals · 0\nexpand_less\nPeriod from\n\t\nOrder\n\t\nPayment\n\t\nAttempts\n\t\nOutcome\n\t\nNext retry\n\t\nWhy\n\nNo renewal yet.\n\nAccess · 1\nexpand_less\nResource\n\t\nFrom\n\t\nThru\n\t\nState\n\t\nPaid by\n\n\nZiziwork Digital members' access\n\t\n2026-11-04 17:10\n\t\n2026-12-03 17:10\n\t\nRevoked 2026-12-04 17:12\n\t\n ",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "COM-28-renew",
+      "actor": "commerce.subscriptions",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Past-due access and unresolved renewal",
+          "path": "/qapps/Commerce/Customers/SubscriptionDetail",
+          "visibleText": "Subscription\nCustomers\nSubscriptions\nRequests\nService demo air filter\nJoe Public\n\nBOSS_COM12_RETAIL · Ziziwork Retail Store · Renewal payment due · No access now\n\nA renewal payment is being processed: cancel and retry wait until it settles.\n\nContract\nexpand_less\nStore\nProduct\nPlan\nBilling\nAccess\nPaid through\nNext charge\nCancelled\nCard\nRenewal consent\nSince\n \nRenewal template\nRenewals · 1\nexpand_less\nPeriod from\n\t\nOrder\n\t\nPayment\n\t\nAttempts\n\t\nOutcome\n\t\nNext retry\n\t\nWhy\n\n\n2026-12-03 17:10\n\t\n \n\t\nPromised\n\t\n1\n\t\nPayment in progress\n\t\n\t\nAccess · 1\nexpand_less\nResource\n\t\nFrom\n\t\nThru\n\t\nState\n\t\nPaid by\n\n\nZiziwork Digital members' access\n\t\n2026-11-04 17:10\n\t\n2026-12-03 17:10\n\t\nRevoked 2026-12-04 17:12\n\t\n ",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "COM-28-terminal",
+      "actor": "commerce.subscriptions",
+      "viewport": "120×40",
+      "actualTui": true,
+      "visibleText": "path \ntitle \nfocus none\noverlay login\n ≡                                                                                                            Fri 11:13\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n  (14 empty rows)\n                                       ┌─ Log in ──────────────────────────────┐\n                                       │ > Username . : [                    ] │\n                                       │   Code . . . : [                    ] │\n                                       │                                       │\n                                       │ Enter=Log in  Tab=Next  Esc=Cancel    │\n                                       └───────────────────────────────────────┘\n  (14 empty rows)\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse\n--- ok\npath \ntitle \nfocus none\noverlay login\n ≡                                                              "
+    }
+  ]
+}

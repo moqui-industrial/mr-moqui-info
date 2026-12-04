@@ -1,0 +1,54 @@
+{
+  "id": "PPL-04-receipt-correction",
+  "actors": [
+    "people.employee",
+    "people.manager"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "Draft claim",
+      "fact": "100102"
+    },
+    {
+      "step": "Saved receipt",
+      "fact": {
+        "link": 1,
+        "filename": true
+      }
+    },
+    {
+      "step": "Return form fields",
+      "fact": [
+        "What to correct"
+      ]
+    },
+    {
+      "step": "returned with receipt",
+      "route": "/qapps/People/Expenses/ExpenseClaimDetail",
+      "text": "Claim 100102: December receipt correction\nTomas Lindqvist · Ziziwork Retail & Wholesale · $12.00\nReturned for correction\narrow_back\nExpense claims\nSubmitted 2026-12-04 17:25\nReturned for correction: Please verify the receipt description\nsend\nSubmit\nmore_horiz\nMore\nClaim\nPurpose\nDated\nSave\nExpenses\ndocument_scanner\nRead receipt\nadd\nAdd expense\nDay\nExpense\nTax\nAmount\nReceipt\n2026-12-04\nTravel Air: Review rail fare\n$12.00\nDecember-train-receipt.txt\nedit\nEdit\ndocument_scanner\nRead receipt\ndelete\nRemove\nFinance and settlement\nReceived: finance codes and approves it after business approval\nSettled through Accounts payable.\nTotal\n$12.00\nreceipt_long\nApplied\n$0.00\npayments\nUnpaid\n$12.00\npending\nApproval\nStep\nWho decides\nState\nOne step\nManager of Tomas Lindqvist: Hannah Okafor\nWaiting\nDecision\nBy\nWhen\nWhy\nRefused\nHannah Okafor\n2026-12-04 17:25\nPlease verify the receipt description"
+    },
+    {
+      "step": "resubmitted with receipt",
+      "route": "/qapps/People/Expenses/ExpenseClaimDetail",
+      "text": "Claim 100102: December receipt correction\nTomas Lindqvist · Ziziwork Retail & Wholesale · $12.00\nWaiting for approval\narrow_back\nExpense claims\nSubmitted 2026-12-04 17:25\nWaiting for approval: Please verify the receipt description\nmore_horiz\nMore\nExpenses\nDay\nExpense\nTax\nAmount\nReceipt\n2026-12-04\nTravel Air: Review rail fare\n$12.00\nDecember-train-receipt.txt\nFinance and settlement\nReceived: finance codes and approves it after business approval\nSettled through Accounts payable.\nTotal\n$12.00\nreceipt_long\nApplied\n$0.00\npayments\nUnpaid\n$12.00\npending\nApproval\nWaiting for Hannah Okafor\nStep\nWho decides\nState\nOne step\nManager of Tomas Lindqvist: Hannah Okafor\nWaiting"
+    },
+    {
+      "step": "Unchanged receipt bytes",
+      "fact": {
+        "status": 200,
+        "match": true
+      }
+    },
+    {
+      "step": "Retained claim amount and description",
+      "fact": {
+        "total": true,
+        "original": true,
+        "draftReplaced": false
+      }
+    }
+  ],
+  "finished": true
+}

@@ -1,0 +1,43 @@
+{
+  "id": "PPL-01-transfer-draft",
+  "actors": [
+    "people.hr",
+    "people.employee"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "Tomas before transfer",
+      "route": "/qapps/People/Employees/Employee360",
+      "text": "Tomas Lindqvist\nSales associate, Ziziwork Retail & Wholesale · Reports to Hannah Okafor\nCurrent\narrow_back\nEmployees\nswap_horiz\nChange employment\nedit\nEdit personal information\nOverview\nWork contact\nWork email\ntomas.lindqvist@ziziwork.example\nWork phone\n+1 801 555-0143\nEmployer\nJob title\nDepartment\nStarted\nState\nZiziwork Retail & Wholesale\nSales associate\nStore Operations\n2023-06-12 13:00\nCurrent\nAssigned equipment\nNo equipment is held.\nSkills and reviews\nQualifications\nSkills matrix\nSkill\nLevel\nFrom\nWhen\nCustomer service\n3 Proficient\nManager's evaluation\n2026-03-02 15:00\nPoint of sale\n3 Proficient\nSelf-declared\n2026-04-10 13:00\nNo qualification is recorded.\nResume\nadd\nAdd resume line\nNo resume line yet.\nClocking badge\nbadge\nIssue badge\nNo badge yet. Issue one so they can clock in and out at a clocking kiosk.\nPersonal information\nNo personal contact is recorded.\nTax and bank details are kept in payroll setup.\nEmergency contacts\nperson_add\nAdd contact\nNo emergency contact is recorded.\nEmployment history\nEmployer\nJob title\nStarted\nEnded\nReason\nState\nZiziwork Retail & Wholesale\nSales associate\n2023-06-12 13:00\nCurrent\nFrom\nThrough\nEmployer\nDepartment\nPosition\nManager\nWork location\nState\nBy\n2023-06-12 13:00\nZiziwork Retail & Wholesale\nStore Operations\nSales associate 1\nHannah Okafor\nWorking\nFiles and activity\nFiles and notes of this employment, seen only by HR of its employer.\nopen_in_new\nFiles (0)\nupload\nUpload\nNo files yet. Drop files here or use Upload.\nopen_in_new\nChatter\nEmployment BOSS_PPL_TOMAS_EMP\nforum\nDiscuss\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\nedit_note\nLog\nOnly people who can see this record\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nNo messages yet"
+    },
+    {
+      "step": "Change choices",
+      "fact": [
+        "move_up\nTransfer\nsupervisor_account\nManager change\nevent_busy\nLeave of absence\nevent_available\nReturn from leave\nlogout\nSeparation"
+      ]
+    },
+    {
+      "step": "transfer choices",
+      "route": "/qapps/People/Employees/EmploymentChange/Change",
+      "text": "Transfer of Tomas Lindqvist\narrow_back\nEmployee record\nZiziwork Retail & Wholesale · employed since 2023-06-12 13:00 · Working\nedit\nChange\nfact_check\nImpact and confirm\nTransfer\nNow: Store Operations · Sales associate 1 · manager Hannah Okafor\nIt waits for approval (by the person's manager unless the employer's rules say otherwise) and takes effect when approved.\nFrom\nDepartment\nStore Operations\ncancel\nPosition\nSales associate 1 (held)\ncancel\nManager\nHannah Okafor\ncancel\nWork location\nWhy\nNext\narrow_forward"
+    },
+    {
+      "step": "confirmation with proposed department",
+      "route": "/qapps/People/Employees/EmploymentChange/ImpactAndConfirm",
+      "text": "Transfer of Tomas Lindqvist\narrow_back\nEmployee record\nZiziwork Retail & Wholesale · employed since 2023-06-12 13:00 · Working\nA change you started 2026-12-04 17:20, resumed\nDiscard it\ncheck\nChange\nedit\nImpact and confirm\nTransfer from 2026-12-05 · Review transfer cancellation\nNow\nFrom the date\nDepartment\nStore Operations\nMerchandising\nPosition\nSales associate 1\nNone\nManager\nHannah Okafor\nHannah Okafor\nWhat else moves\nThe position Sales associate 1 becomes vacant\nMoves from Store Operations to Merchandising\nApproval\nWho decides\nOne step\nManager of Tomas Lindqvist: Hannah Okafor\narrow_back\nBack\nAsk for approval\ncheck"
+    },
+    {
+      "step": "retained department",
+      "route": "/qapps/People/Employees/Employee360",
+      "text": "Tomas Lindqvist\nSales associate, Ziziwork Retail & Wholesale · Reports to Hannah Okafor\nCurrent\narrow_back\nEmployees\nswap_horiz\nChange employment\nedit\nEdit personal information\nOverview\nWork contact\nWork email\ntomas.lindqvist@ziziwork.example\nWork phone\n+1 801 555-0143\nEmployer\nJob title\nDepartment\nStarted\nState\nZiziwork Retail & Wholesale\nSales associate\nStore Operations\n2023-06-12 13:00\nCurrent\nAssigned equipment\nNo equipment is held.\nSkills and reviews\nQualifications\nSkills matrix\nSkill\nLevel\nFrom\nWhen\nCustomer service\n3 Proficient\nManager's evaluation\n2026-03-02 15:00\nPoint of sale\n3 Proficient\nSelf-declared\n2026-04-10 13:00\nNo qualification is recorded.\nResume\nadd\nAdd resume line\nNo resume line yet.\nClocking badge\nbadge\nIssue badge\nNo badge yet. Issue one so they can clock in and out at a clocking kiosk.\nPersonal information\nNo personal contact is recorded.\nTax and bank details are kept in payroll setup.\nEmergency contacts\nperson_add\nAdd contact\nNo emergency contact is recorded.\nEmployment history\nEmployer\nJob title\nStarted\nEnded\nReason\nState\nZiziwork Retail & Wholesale\nSales associate\n2023-06-12 13:00\nCurrent\nFrom\nThrough\nEmployer\nDepartment\nPosition\nManager\nWork location\nState\nBy\n2023-06-12 13:00\nZiziwork Retail & Wholesale\nStore Operations\nSales associate 1\nHannah Okafor\nWorking\nFiles and activity\nFiles and notes of this employment, seen only by HR of its employer.\nopen_in_new\nFiles (0)\nupload\nUpload\nNo files yet. Drop files here or use Upload.\nopen_in_new\nChatter\nEmployment BOSS_PPL_TOMAS_EMP\nforum\nDiscuss\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\nedit_note\nLog\nOnly people who can see this record\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nNo messages yet"
+    },
+    {
+      "step": "employee own view",
+      "route": "/qapps/People/Employees/Employee360",
+      "text": ""
+    }
+  ],
+  "finished": true
+}

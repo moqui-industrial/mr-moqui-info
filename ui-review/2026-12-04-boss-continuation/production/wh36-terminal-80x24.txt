@@ -1,0 +1,200 @@
+Actor manufacturing.material
+/apps/Manufacturing/WorkOrders/WorkOrderDetail/Components?workEffortId=BOSS_WH_RUN
+/apps/Warehouse/Transfers/Move?facilityId=ZIRET_WH
+/apps/Warehouse/Inventory/MaterialIssueReceipt?sourceType=productionRun&sourceId=BOSS_WH_RUN
+path 
+title 
+focus none
+overlay login
+ ≡                                                                    Fri 11:05
+────────────────────────────────────────────────────────────────────────────────
+  (6 empty rows)
+                   ┌─ Log in ──────────────────────────────┐
+                   │ > Username . : [                    ] │
+                   │   Code . . . : [                    ] │
+                   │                                       │
+                   │ Enter=Log in  Tab=Next  Esc=Cancel    │
+                   └───────────────────────────────────────┘
+  (6 empty rows)
+────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+path 
+title 
+focus none
+overlay login
+ ≡                                                                    Fri 11:05
+────────────────────────────────────────────────────────────────────────────────
+  (6 empty rows)
+                  ┌─ Log in ────────────────────────────────┐
+                  │ > Username . : [manufacturing.material] │
+                  │   Code . . . : [                    ]   │
+                  │                                         │
+                  │ Enter=Log in  Tab=Next  Esc=Cancel      │
+                  └─────────────────────────────────────────┘
+  (6 empty rows)
+────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+path 
+title 
+focus none
+overlay login
+ ≡                                                                    Fri 11:05
+────────────────────────────────────────────────────────────────────────────────
+  (6 empty rows)
+                  ┌─ Log in ────────────────────────────────┐
+                  │   Username . : [manufacturing.material] │
+                  │   Code . . . : [                    ]   │
+                  │                                         │
+                  │ Enter=Log in  Tab=Next  Esc=Cancel      │
+                  └─────────────────────────────────────────┘
+  (6 empty rows)
+────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+path /apps/AppList
+title App List
+focus link AppListAppCommons "Commons"
+overlay none
+ ≡ App List                                   manufacturing.material  Fri 11:05
+────────────────────────────────────────────────────────────────────────────────
+ IronStone BOSS
+ Workspace
+ [[[ Commons ]]]  [ Comms ]
+ Supply & Operations
+ [ Warehouse ]  [ Manufacturing ]
+ You are using the terminal UI; the same apps are in the browser under /apps.
+  (13 empty rows)
+────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+path /apps/Manufacturing/WorkOrders/WorkOrderDetail/Components?workEffortId=BOSS_WH_RUN
+title Manufacturing ▸ Work orders ▸ Work order ▸ Components
+focus link widgets/container-box/box-toolbar/link[0] "Issue and return"
+overlay none
+ ≡ Manufacturing ▸ Work orders ▸ Work order ▸ Components              Fri 11:05
+────────────────────────────────────────────────────────────────────────────────
+ BOSS_WH_RUN
+ Coated filters
+ Coated filter · planned 4, good 2, remaining 2 · Ziziwork Retail Warehouse
+ Released 2026-10-25 04:00 · revision 2
+ Approved
+ [ Lifecycle… ]  [ More ▾ ]
+ 1:Overview  [[2:Components]]  3:Materials  4:Operations  5:Quantities  6:Costs
+ 7:By-products  8:Quality  9:Cost close  Notes and files  Changes
+ ┌─ Components · 1 ───────────────────────────────────────────────────────────┐
+ │ [[[ Issue and return ]]]  [ Stage stock ]                                      │
+ │ Manual issue · When the operation starts                                   │
+ │   Component                          Operation            Required Issued ▸│
+ │ ────────────────────────────────────────────────────────────────────────── │
+ │   BOSS_WH_TRF · Transfer demo filter Coating at Ziddleman     4 ea      2  │
+ │   Rows 1–1 of 1 · Page 1/1                                                 │
+ └────────────────────────────────────────────────────────────────────────────┘
+  (3 empty rows)
+────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+path /apps/Warehouse/Transfers/Move?facilityId=ZIRET_WH
+title Warehouse ▸ Transfers ▸ Move
+focus drop-down ScanSelect.scanCode "Scan"
+overlay none
+ ≡ Warehouse ▸ Transfers ▸ Move               manufacturing.material  Fri 11:05
+────────────────────────────────────────────────────────────────────────────────
+ 1:Transfers  [[2:Move]]  3:Repack  4:Stock requests
+ Move stock
+ ┌─ Choose the stock ─────────────────────────────────────────────────────────┐
+ │ Scan                                                                       │
+ │   [[[                               ▾]]]                                       │
+ │ Facility                                                                   │
+ │   [Ziziwork Retail Warehouse ▾]                                            │
+ │ Location                                                                   │
+ │   [                               ▾]                                       │
+ │ Product                                                                    │
+ │   [                               ▾]                                       │
+ │ < Show stock >                                                             │
+ │ Move to another facility                                                   │
+ └────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Your recent moves ────────────────────────────────────────────────────────┐
+ │ You have not moved stock yet.                                              │
+ │   When What Stock Product From To Quantity Result                          │
+ │ ──────────────────────────────────────────────────                         │
+ │   No rows match                                                            │
+────────────────────────────────────────────────────────────────────────────────
+ Scan · An asset, location, container or product
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links
+--- ok
+path /apps/Warehouse/Inventory/MaterialIssueReceipt?sourceId=BOSS_WH_RUN&sourceType=productionRun
+title Warehouse ▸ Inventory ▸ Material issue and receipt
+focus link widgets/link[1] "Stage stock"
+overlay none
+ ≡ Warehouse ▸ Inventory ▸ Material issue and receipt                 Fri 11:05
+────────────────────────────────────────────────────────────────────────────────
+ 1:Assets  2:Movements  3:Lots  4:Containers  5:Traceability  6:Adjustments
+ Production run BOSS_WH_RUN
+ Coated filters · Ziziwork Retail Warehouse · revision 2 · released 2026-10-25
+ 04:00
+ No approved standard: output is received at the issued cost, provisional
+ Approved
+ [[[ Stage stock ]]]  [ Subcontract BOSS_WH_SHIP_SUB ]
+ ┌─ Components · 1 ───────────────────────────────────────────────────────────┐
+ │   Component            Operation            Needed Issued Left             │
+ │ ────────────────────────────────────────────────────────────────────────── │
+ │   Transfer demo filter Coating at Ziddleman      4      2    3 [ Issue… ]  │
+ │   Rows 1–1 of 1 · Page 1/1                                                 │
+ └────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Output · 1 ───────────────────────────────────────────────────────────────┐
+ │   Product       Role   Planned Received Left                               │
+ │ ──────────────────────────────────────────────────────────                 │
+ │   Coated filter Output       4        2    2 [ Receive… ]                  │
+ │   Rows 1–1 of 1 · Page 1/1                                                 │
+ └────────────────────────────────────────────────────────────────────────────┘
+────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+path /apps/Warehouse/Inventory/MaterialIssueReceipt?sourceId=BOSS_WH_RUN&sourceType=productionRun
+title Warehouse ▸ Inventory ▸ Material issue and receipt
+focus link widgets/link[1] "Stage stock"
+overlay none
+ ≡ Warehouse ▸ Inventory ▸ Material issue and receipt                 Fri 11:05
+────────────────────────────────────────────────────────────────────────────────
+ 1:Assets  2:Movements  3:Lots  4:Containers  5:Traceability  6:Adjustments
+ Production run BOSS_WH_RUN
+ Coated filters · Ziziwork Retail Warehouse · revision 2 · released 2026-10-25
+ 04:00
+ No approved standard: output is received at the issued cost, provisional
+ Approved
+ [[[ Stage stock ]]]  [ Subcontract BOSS_WH_SHIP_SUB ]
+ ┌─ Components · 1 ───────────────────────────────────────────────────────────┐
+ │   Component            Operation            Needed Issued Left             │
+ │ ────────────────────────────────────────────────────────────────────────── │
+ │   Transfer demo filter Coating at Ziddleman      4      2    3 [ Issue… ]  │
+ │   Rows 1–1 of 1 · Page 1/1                                                 │
+ └────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Output · 1 ───────────────────────────────────────────────────────────────┐
+ │   Product       Role   Planned Received Left                               │
+ │ ──────────────────────────────────────────────────────────                 │
+ │   Coated filter Output       4        2    2 [ Receive… ]                  │
+ │   Rows 1–1 of 1 · Page 1/1                                                 │
+ └────────────────────────────────────────────────────────────────────────────┘
+────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+>#1 link      widgets/link[1]              Stage stock
+ #2 link      widgets/link[1]~2            Subcontract BOSS_WH_SHIP_SUB
+ #3 list      MaterialLines                MaterialLines (1 rows)
+ #4 list      OutputLines                  OutputLines (1 rows)
+ #5 list      OutputTracking               OutputTracking (1 rows)
+ #6 list      UnusedReturns                UnusedReturns (1 rows)
+ #7 list      MaterialHistory              MaterialHistory (3 rows)
+ #8 list      MaterialFiles~2/RecordFilesTui/RecordFilesTuiList RecordFilesTuiList (0 rows)
+--- ok
+closed
+--- ok

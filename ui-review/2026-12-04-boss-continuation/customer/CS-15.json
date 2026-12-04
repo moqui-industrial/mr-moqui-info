@@ -1,0 +1,256 @@
+{
+  "activity": "CS-15",
+  "observations": [
+    {
+      "walk": "CS-15-billing",
+      "actor": "customerservice.returnsar",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Service billing invoices offered for Joe Distributing",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceBilling",
+          "visibleText": "Customer\nCustomers\nJoe & Joe's Distributing\n\nOrganization · JoeDist · Ziziwork Retail & Wholesale\n\nNew case\nadd\nmap\nView map\nmore_horiz\nMore\narrow_drop_down\nOpen cases\n0\nsupport_agent\nOpen orders\n1\nreceipt_long\nOpen invoices\n2\nrequest_quote\nHeld orders\n0\npause_circle\nOverview\nCases\nOrders and shipments\nBilling\nReturns\nActivities\nService\nFiles\nInvoice\n\t\nDate\n\t\nDue\n\t\nStatus\n\t\nTotal\n\t\nUnpaid\n\n\n100003\n\t\n4 Dec 2026\n\t\n3 Jan 2027\n\t\nFinalized\n\t\n$240.00\n\t\n$240.00\n\n\n100002\n\t\n4 Dec 2026\n\t\n3 Jan 2027\n\t\nFinalized\n\t\n$28.00\n\t\n$28.00\nCredit\nOrganization\n\t\nLimit\n\t\nAvailable\n\t\nCredit holds\n\n\nZiziwork Retail & Wholesale\n\t\nNo limit\n\t\n\t\n\nRead only: the credit policy and its holds are Accounting's.",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-15-captured-copy",
+      "actor": "customerservice.returnsar",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Invoice copy submission on the isolated mail capture",
+          "path": "/qapps/CustomerService/Orders/InvoiceDetail",
+          "visibleText": "Send a copy of invoice 100001\nclose\nTo\nMessage\nSend",
+          "notifications": [
+            "warning\nINVOICE_SEND_STATE_INVALID: This invoice cannot be sent now\nX"
+          ]
+        }
+      ]
+    },
+    {
+      "walk": "CS-15-captured-pdf-check",
+      "observation": {
+        "isolatedSmtpCheck": "Fresh final-revision invoice fixture; local sink accepted only the designated synthetic recipient.",
+        "messages": [
+          {
+            "subject": "Invoice 100004 from Ziziwork Retail & Wholesale",
+            "oneIntendedRecipient": true,
+            "attachments": [
+              {
+                "filename": "Invoice-100004.pdf",
+                "contentType": "application/pdf",
+                "size": 36919,
+                "sha256": "8188d9bb73422875429bab608053ab14cefc5f5696e7b6109d15f56e5769de8f",
+                "pdfSignature": true,
+                "invoiceNumberInPdf": true,
+                "hasTotal": true
+              }
+            ]
+          },
+          {
+            "subject": "Invoice 100003 from Ziziwork Retail & Wholesale",
+            "oneIntendedRecipient": true,
+            "attachments": [
+              {
+                "filename": "Invoice-100003.pdf",
+                "contentType": "application/pdf",
+                "size": 39114,
+                "sha256": "4356188daede6703ce83f6fc3a39d99dca8cdd5e5c2f9e7674bd7f0a87de74fc",
+                "pdfSignature": true,
+                "invoiceNumberInPdf": true,
+                "hasTotal": true
+              }
+            ]
+          },
+          {
+            "subject": "Invoice 100003 from Ziziwork Retail & Wholesale",
+            "oneIntendedRecipient": true,
+            "attachments": [
+              {
+                "filename": "Invoice-100003.pdf",
+                "contentType": "application/pdf",
+                "size": 39114,
+                "sha256": "4356188daede6703ce83f6fc3a39d99dca8cdd5e5c2f9e7674bd7f0a87de74fc",
+                "pdfSignature": true,
+                "invoiceNumberInPdf": true,
+                "hasTotal": true
+              }
+            ]
+          }
+        ],
+        "paidCopiesByteIdentical": true
+      }
+    },
+    {
+      "walk": "CS-15-copy",
+      "actor": "customerservice.returnsar",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Invoice copy confirmation and destination",
+          "path": "/qapps/CustomerService/Orders/InvoiceDetail",
+          "visibleText": "Send a copy of invoice 100001\nclose\nTo\nMessage\nSend",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-15-local-copy-paid-repeat",
+      "actor": "customerservice.returnsar",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Original invoice status and amount",
+          "path": "/qapps/CustomerService/Orders/InvoiceDetail",
+          "visibleText": "Invoice\nOrders\nChanges\nInvoice 100003\nJoe Public\n\nZiziwork Retail & Wholesale · dated 4 Dec 2026 · due 3 Jan 2027\n\nPayment Received\nsend\nSend a copy\nTotal\n$150.00\nrequest_quote\nUnpaid\n$0.00\npayments\nPayment\nPaid\ncheck_circle\nLines · 2\nexpand_less\nItem\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\nService demo smart thermostat\n\t\n1\n\t\n$120.00\n\t\n$120.00\n\n\nService demo air filter\n\t\n2\n\t\n$15.00\n\t\n$30.00\nPayments applied · 1\nexpand_less\nApplied\n\t\nAmount\n\n\n4 Dec 2026\n\t\n$150.00\nOrders and cases\nexpand_less\nOrder BOSS_CS_SO_DELIVERED",
+          "notifications": []
+        },
+        {
+          "step": "Customer Service submitted the invoice copy",
+          "path": "/qapps/CustomerService/Orders/InvoiceDetail",
+          "visibleText": "Invoice\nOrders\nChanges\nInvoice 100003\nJoe Public\n\nZiziwork Retail & Wholesale · dated 4 Dec 2026 · due 3 Jan 2027\n\nPayment Received\nsend\nSend a copy\nTotal\n$150.00\nrequest_quote\nUnpaid\n$0.00\npayments\nPayment\nPaid\ncheck_circle\nLines · 2\nexpand_less\nItem\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\nService demo smart thermostat\n\t\n1\n\t\n$120.00\n\t\n$120.00\n\n\nService demo air filter\n\t\n2\n\t\n$15.00\n\t\n$30.00\nPayments applied · 1\nexpand_less\nApplied\n\t\nAmount\n\n\n4 Dec 2026\n\t\n$150.00\nOrders and cases\nexpand_less\nOrder BOSS_CS_SO_DELIVERED",
+          "notifications": [
+            "check_circle\nA copy of invoice 100003 went to 1 of 1 recipients\nX"
+          ]
+        },
+        {
+          "step": "Finance status after submitting the invoice copy",
+          "path": "/qapps/CustomerService/Orders/InvoiceDetail",
+          "visibleText": "Invoice\nOrders\nChanges\nInvoice 100003\nJoe Public\n\nZiziwork Retail & Wholesale · dated 4 Dec 2026 · due 3 Jan 2027\n\nPayment Received\nsend\nSend a copy\nTotal\n$150.00\nrequest_quote\nUnpaid\n$0.00\npayments\nPayment\nPaid\ncheck_circle\nLines · 2\nexpand_less\nItem\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\nService demo smart thermostat\n\t\n1\n\t\n$120.00\n\t\n$120.00\n\n\nService demo air filter\n\t\n2\n\t\n$15.00\n\t\n$30.00\nPayments applied · 1\nexpand_less\nApplied\n\t\nAmount\n\n\n4 Dec 2026\n\t\n$150.00\nOrders and cases\nexpand_less\nOrder BOSS_CS_SO_DELIVERED",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-15-local-copy-paid",
+      "actor": "customerservice.returnsar",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Original invoice status and amount",
+          "path": "/qapps/CustomerService/Orders/InvoiceDetail",
+          "visibleText": "Invoice\nOrders\nChanges\nInvoice 100003\nJoe Public\n\nZiziwork Retail & Wholesale · dated 4 Dec 2026 · due 3 Jan 2027\n\nPayment Received\nsend\nSend a copy\nTotal\n$150.00\nrequest_quote\nUnpaid\n$0.00\npayments\nPayment\nPaid\ncheck_circle\nLines · 2\nexpand_less\nItem\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\nService demo smart thermostat\n\t\n1\n\t\n$120.00\n\t\n$120.00\n\n\nService demo air filter\n\t\n2\n\t\n$15.00\n\t\n$30.00\nPayments applied · 1\nexpand_less\nApplied\n\t\nAmount\n\n\n4 Dec 2026\n\t\n$150.00\nOrders and cases\nexpand_less\nOrder BOSS_CS_SO_DELIVERED",
+          "notifications": []
+        },
+        {
+          "step": "Customer Service submitted the invoice copy",
+          "path": "/qapps/CustomerService/Orders/InvoiceDetail",
+          "visibleText": "Invoice\nOrders\nChanges\nInvoice 100003\nJoe Public\n\nZiziwork Retail & Wholesale · dated 4 Dec 2026 · due 3 Jan 2027\n\nPayment Received\nsend\nSend a copy\nTotal\n$150.00\nrequest_quote\nUnpaid\n$0.00\npayments\nPayment\nPaid\ncheck_circle\nLines · 2\nexpand_less\nItem\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\nService demo smart thermostat\n\t\n1\n\t\n$120.00\n\t\n$120.00\n\n\nService demo air filter\n\t\n2\n\t\n$15.00\n\t\n$30.00\nPayments applied · 1\nexpand_less\nApplied\n\t\nAmount\n\n\n4 Dec 2026\n\t\n$150.00\nOrders and cases\nexpand_less\nOrder BOSS_CS_SO_DELIVERED",
+          "notifications": [
+            "check_circle\nA copy of invoice 100003 went to 1 of 1 recipients\nX"
+          ]
+        },
+        {
+          "step": "Finance status after submitting the invoice copy",
+          "path": "/qapps/CustomerService/Orders/InvoiceDetail",
+          "visibleText": "Invoice\nOrders\nChanges\nInvoice 100003\nJoe Public\n\nZiziwork Retail & Wholesale · dated 4 Dec 2026 · due 3 Jan 2027\n\nPayment Received\nsend\nSend a copy\nTotal\n$150.00\nrequest_quote\nUnpaid\n$0.00\npayments\nPayment\nPaid\ncheck_circle\nLines · 2\nexpand_less\nItem\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\nService demo smart thermostat\n\t\n1\n\t\n$120.00\n\t\n$120.00\n\n\nService demo air filter\n\t\n2\n\t\n$15.00\n\t\n$30.00\nPayments applied · 1\nexpand_less\nApplied\n\t\nAmount\n\n\n4 Dec 2026\n\t\n$150.00\nOrders and cases\nexpand_less\nOrder BOSS_CS_SO_DELIVERED",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-15-local-copy-sent",
+      "actor": "customerservice.returnsar",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Original invoice status and amount",
+          "path": "/qapps/CustomerService/Orders/InvoiceDetail",
+          "visibleText": "Invoice\nOrders\nChanges\n ",
+          "notifications": []
+        },
+        {
+          "step": "Customer Service submitted the invoice copy",
+          "path": "/qapps/CustomerService/Orders/InvoiceDetail",
+          "visibleText": "Invoice\nOrders\nChanges\nInvoice 100004\nJoe & Joe's Distributing\n\nZiziwork Retail & Wholesale · dated 4 Dec 2026 · due 3 Jan 2027\n\nSent\nsend\nSend a copy\nTotal\n$28.00\nrequest_quote\nUnpaid\n$28.00\npayments\nPayment\nNot paid\ncheck_circle\nLines · 1\nexpand_less\nItem\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\nService demo air filter\n\t\n2\n\t\n$14.00\n\t\n$28.00\nPayments applied · 0\nexpand_less\nApplied\n\t\nAmount\nOrders and cases\nexpand_less\nOrder BOSS_CS_SO_PACKED",
+          "notifications": [
+            "check_circle\nA copy of invoice 100004 went to 1 of 1 recipients\nX"
+          ]
+        },
+        {
+          "step": "Finance status after submitting the invoice copy",
+          "path": "/qapps/CustomerService/Orders/InvoiceDetail",
+          "visibleText": "Invoice\nOrders\nChanges\nInvoice 100004\nJoe & Joe's Distributing\n\nZiziwork Retail & Wholesale · dated 4 Dec 2026 · due 3 Jan 2027\n\nSent\nsend\nSend a copy\nTotal\n$28.00\nrequest_quote\nUnpaid\n$28.00\npayments\nPayment\nNot paid\ncheck_circle\nLines · 1\nexpand_less\nItem\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\nService demo air filter\n\t\n2\n\t\n$14.00\n\t\n$28.00\nPayments applied · 0\nexpand_less\nApplied\n\t\nAmount\nOrders and cases\nexpand_less\nOrder BOSS_CS_SO_PACKED",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-15-order-agent",
+      "actor": "customerservice.agent",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Delivered order and accessible shipments and invoices",
+          "path": "/qapps/CustomerService/Orders/OrderDetail",
+          "visibleText": "Order\nOrders\nChanges\nOrder BOSS_CS_SO_DELIVERED\nJoe Public\n\nThermostat and filters · Ziziwork Retail & Wholesale · placed 4 Dec 2026 17:55\n\nCompleted\nadd\nNew case\nassignment_return\nCreate return\nforward_to_inbox\nResend confirmation\nlink\nLink to case\nmore_horiz\nMore\narrow_drop_down\nTotal\n$150.00\nshopping_cart\nFulfillment\nDelivered\nlocal_shipping\nPayment\nPaid\npayments\nCases\n1\nsupport_agent\nItems · 2\nexpand_less\n#\n\t\nItem\n\t\nOrdered\n\t\nCancelled\n\t\nShipped\n\t\nPrice\n\t\nAmount\n\n\n01\n\t\nService demo smart thermostat\n\t\n1\n\t\n\t\n1\n\t\n$120.00\n\t\n$120.00\n\n\n02\n\t\nService demo air filter\n\t\n2\n\t\n\t\n2\n\t\n$15.00\n\t\n$30.00\nShipments and tracking · 1\nexpand_less\nShipment\n\t\nStatus\n\t\nTracking\n\t\nExpected\n\n\n100000\n\t\nDelivered\n\t\n \n\t\nInvoices · 1\nexpand_less\nInvoice\n\t\nStatus\n\t\nTotal\n\n\n100001\n\t\nPayment Received\n\t\nWithheld\nCases · 1\nexpand_less\nCase\n\t\nStatus\n\n\nBOSS_CS_CASE_THERMO · Thermostat shows the wrong temperature\n\t\nSubmitted\nConfirmation\nexpand_less\n\nNot stored yet: the first resend prints the order as placed and keeps it.\n\nTo\n\t\nWhen\n\t\nVersion\n\t\nResult\nHistory\nexpand_less\nWhen\n\t\nFrom\n\t\nTo\n\n\n4 Dec 2026 17:55\n\t\nApproved\n\t\nCompleted\n\n\n4 Dec 2026 17:55\n\t\nPlaced by Customer\n\t\nApproved\n\n\n4 Dec 2026 17:55\n\t\nOpen (Tentative)\n\t\nPlaced by Customer\n\n\n4 Dec 2026 17:55\n\t\n\t\nOpen (Tentative)",
+          "notifications": []
+        },
+        {
+          "step": "Linked 100000",
+          "path": "/qapps/CustomerService/Orders/ShipmentDetail",
+          "visibleText": "Shipment\nOrders\nChanges\nShipment 100000\nJoe Public\n\nShipment to the customer\n\nDelivered\nItems\nexpand_less\nProduct\n\t\nQuantity\n\n\nService demo smart thermostat\n\t\n1\n\n\nService demo air filter\n\t\n2\nTracking\nexpand_less\nCarrier\n\t\nMethod\n\t\nTracking\n\t\nArrival\n\n\n\t\n\t\n \n\t\n4 Dec 2026\nOrders, returns and cases\nexpand_less\nOrder BOSS_CS_SO_DELIVERED\nDelivery update\nexpand_less\nTo copy into the case's reply",
+          "notifications": []
+        },
+        {
+          "step": "Linked 100001",
+          "path": "/qapps/CustomerService/Orders/InvoiceDetail",
+          "visibleText": "Invoice\nOrders\nChanges\nInvoice 100001\nJoe Public\n\nZiziwork Retail & Wholesale · dated 4 Dec 2026 · due 3 Jan 2027\n\nPayment Received\nTotal\nWithheld\nrequest_quote\nUnpaid\nWithheld\npayments\nPayment\nPaid\ncheck_circle\n\nAmounts are withheld: they show to finance readers.\n\nLines · 2\nexpand_less\nItem\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\nService demo smart thermostat\n\t\n1\n\t\nWithheld\n\t\nWithheld\n\n\nService demo air filter\n\t\n2\n\t\nWithheld\n\t\nWithheld\nOrders and cases\nexpand_less\nOrder BOSS_CS_SO_DELIVERED",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-15-order-read",
+      "actor": "customerservice.read",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Delivered order and accessible shipments and invoices",
+          "path": "/qapps/CustomerService/Orders/OrderDetail",
+          "visibleText": "Order\nOrders\nChanges\nOrder BOSS_CS_SO_DELIVERED\nJoe Public\n\nThermostat and filters · Ziziwork Retail & Wholesale · placed 4 Dec 2026 17:55\n\nCompleted\nmore_horiz\nMore\narrow_drop_down\nTotal\nWithheld\nshopping_cart\nFulfillment\nDelivered\nlocal_shipping\nPayment\nPaid\npayments\nCases\n0\nsupport_agent\nItems · 2\nexpand_less\n#\n\t\nItem\n\t\nOrdered\n\t\nCancelled\n\t\nShipped\n\t\nPrice\n\t\nAmount\n\n\n01\n\t\nService demo smart thermostat\n\t\n1\n\t\n\t\n1\n\t\nWithheld\n\t\nWithheld\n\n\n02\n\t\nService demo air filter\n\t\n2\n\t\n\t\n2\n\t\nWithheld\n\t\nWithheld\nShipments and tracking · 1\nexpand_less\nShipment\n\t\nStatus\n\t\nTracking\n\t\nExpected\n\n\n100000\n\t\nDelivered\n\t\n \n\t\nInvoices · 1\nexpand_less\nInvoice\n\t\nStatus\n\t\nTotal\n\n\n100001\n\t\nPayment Received\n\t\nWithheld\nCases · 0\nexpand_less\nCase\n\t\nStatus\n\nNot on a case you see.\n\nConfirmation\nexpand_less\n\nNot stored yet: the first resend prints the order as placed and keeps it.\n\nTo\n\t\nWhen\n\t\nVersion\n\t\nResult\nHistory\nexpand_less\nWhen\n\t\nFrom\n\t\nTo\n\n\n4 Dec 2026 17:55\n\t\nApproved\n\t\nCompleted\n\n\n4 Dec 2026 17:55\n\t\nPlaced by Customer\n\t\nApproved\n\n\n4 Dec 2026 17:55\n\t\nOpen (Tentative)\n\t\nPlaced by Customer\n\n\n4 Dec 2026 17:55\n\t\n\t\nOpen (Tentative)",
+          "notifications": []
+        },
+        {
+          "step": "Linked 100000",
+          "path": "/qapps/CustomerService/Orders/ShipmentDetail",
+          "visibleText": "Shipment\nOrders\nChanges\nShipment 100000\nJoe Public\n\nShipment to the customer\n\nDelivered\nItems\nexpand_less\nProduct\n\t\nQuantity\n\n\nService demo smart thermostat\n\t\n1\n\n\nService demo air filter\n\t\n2\nTracking\nexpand_less\nCarrier\n\t\nMethod\n\t\nTracking\n\t\nArrival\n\n\n\t\n\t\n \n\t\n4 Dec 2026\nOrders, returns and cases\nexpand_less\nOrder BOSS_CS_SO_DELIVERED\nDelivery update\nexpand_less\nTo copy into the case's reply",
+          "notifications": []
+        },
+        {
+          "step": "Linked 100001",
+          "path": "/qapps/CustomerService/Orders/InvoiceDetail",
+          "visibleText": "Invoice\nOrders\nChanges\nInvoice 100001\nJoe Public\n\nZiziwork Retail & Wholesale · dated 4 Dec 2026 · due 3 Jan 2027\n\nPayment Received\nTotal\nWithheld\nrequest_quote\nUnpaid\nWithheld\npayments\nPayment\nPaid\ncheck_circle\n\nAmounts are withheld: they show to finance readers.\n\nLines · 2\nexpand_less\nItem\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\nService demo smart thermostat\n\t\n1\n\t\nWithheld\n\t\nWithheld\n\n\nService demo air filter\n\t\n2\n\t\nWithheld\n\t\nWithheld\nOrders and cases\nexpand_less\nOrder BOSS_CS_SO_DELIVERED",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-15-order-returnsar",
+      "actor": "customerservice.returnsar",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Delivered order and accessible shipments and invoices",
+          "path": "/qapps/CustomerService/Orders/OrderDetail",
+          "visibleText": "Order\nOrders\nChanges\nOrder BOSS_CS_SO_DELIVERED\nJoe Public\n\nThermostat and filters · Ziziwork Retail & Wholesale · placed 4 Dec 2026 17:55\n\nCompleted\nassignment_return\nCreate return\nmore_horiz\nMore\narrow_drop_down\nTotal\n$150.00\nshopping_cart\nFulfillment\nDelivered\nlocal_shipping\nPayment\nPaid\npayments\nCases\n0\nsupport_agent\nItems · 2\nexpand_less\n#\n\t\nItem\n\t\nOrdered\n\t\nCancelled\n\t\nShipped\n\t\nPrice\n\t\nAmount\n\n\n01\n\t\nService demo smart thermostat\n\t\n1\n\t\n\t\n1\n\t\n$120.00\n\t\n$120.00\n\n\n02\n\t\nService demo air filter\n\t\n2\n\t\n\t\n2\n\t\n$15.00\n\t\n$30.00\nShipments and tracking · 1\nexpand_less\nShipment\n\t\nStatus\n\t\nTracking\n\t\nExpected\n\n\n100000\n\t\nDelivered\n\t\n \n\t\nInvoices · 1\nexpand_less\nInvoice\n\t\nStatus\n\t\nTotal\n\n\n100001\n\t\nPayment Received\n\t\n$150.00\nCases · 0\nexpand_less\nCase\n\t\nStatus\n\nNot on a case you see.\n\nConfirmation\nexpand_less\n\nNot stored yet: the first resend prints the order as placed and keeps it.\n\nTo\n\t\nWhen\n\t\nVersion\n\t\nResult\nHistory\nexpand_less\nWhen\n\t\nFrom\n\t\nTo\n\n\n4 Dec 2026 17:55\n\t\nApproved\n\t\nCompleted\n\n\n4 Dec 2026 17:55\n\t\nPlaced by Customer\n\t\nApproved\n\n\n4 Dec 2026 17:55\n\t\nOpen (Tentative)\n\t\nPlaced by Customer\n\n\n4 Dec 2026 17:55\n\t\n\t\nOpen (Tentative)",
+          "notifications": []
+        },
+        {
+          "step": "Linked 100000",
+          "path": "/qapps/CustomerService/Orders/ShipmentDetail",
+          "visibleText": "Shipment\nOrders\nChanges\nShipment 100000\nJoe Public\n\nShipment to the customer\n\nDelivered\nItems\nexpand_less\nProduct\n\t\nQuantity\n\n\nService demo smart thermostat\n\t\n1\n\n\nService demo air filter\n\t\n2\nTracking\nexpand_less\nCarrier\n\t\nMethod\n\t\nTracking\n\t\nArrival\n\n\n\t\n\t\n \n\t\n4 Dec 2026\nOrders, returns and cases\nexpand_less\nOrder BOSS_CS_SO_DELIVERED\nDelivery update\nexpand_less\nTo copy into the case's reply",
+          "notifications": []
+        },
+        {
+          "step": "Linked 100001",
+          "path": "/qapps/CustomerService/Orders/InvoiceDetail",
+          "visibleText": "Invoice\nOrders\nChanges\nInvoice 100001\nJoe Public\n\nZiziwork Retail & Wholesale · dated 4 Dec 2026 · due 3 Jan 2027\n\nPayment Received\nsend\nSend a copy\nTotal\n$150.00\nrequest_quote\nUnpaid\n$0.00\npayments\nPayment\nPaid\ncheck_circle\nLines · 2\nexpand_less\nItem\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\nService demo smart thermostat\n\t\n1\n\t\n$120.00\n\t\n$120.00\n\n\nService demo air filter\n\t\n2\n\t\n$15.00\n\t\n$30.00\nPayments applied · 1\nexpand_less\nApplied\n\t\nAmount\n\n\n4 Dec 2026\n\t\n$150.00\nOrders and cases\nexpand_less\nOrder BOSS_CS_SO_DELIVERED",
+          "notifications": []
+        }
+      ]
+    }
+  ]
+}

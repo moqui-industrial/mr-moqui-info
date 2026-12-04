@@ -1,0 +1,96 @@
+{
+  "actor": "marketing.author with Retail Sales manager access for the linked Sales record",
+  "customer": "authenticated participant of the Retail garden list",
+  "trigger": "Form answered",
+  "negative": "Before the fix the create transition discarded the publication and approval returned NOT_READY. Neither create nor edit offered the form trigger.",
+  "positive": {
+    "formSubmission": "100000",
+    "enrollment": "100000",
+    "sourceKey": "form:100000",
+    "salesLead": "100051",
+    "receivingQueues": [
+      "Retail East"
+    ],
+    "authorOpenedEnrollment": 200,
+    "sameStaffAccountOpenedSalesLead": 200
+  },
+  "sameAttendee": {
+    "event": "demo garden webinar",
+    "oneConfirmedRegistration": true,
+    "sameAttendeeAndRespondentParty": true,
+    "twoCheckinsAttendanceRows": 1,
+    "surveyResponses": 1,
+    "afterClose": "NotFound",
+    "answersBeforeAndAfterClose": [
+      1,
+      1
+    ],
+    "analystResponsesHttp": 200
+  },
+  "scenarios": {
+    "RegistrationSurvey": [
+      {
+        "case": "an author builds a survey, publishes its questions, and publishes it by invitation and on the shop",
+        "result": "passed"
+      },
+      {
+        "case": "the invitation send is approved and released apart; Mira answers from her own link once",
+        "result": "passed"
+      },
+      {
+        "case": "an anonymous visitor answers the public form; a later option change leaves both responses as submitted; no case feedback",
+        "result": "passed"
+      },
+      {
+        "case": "the invited respondent also confirms the webinar, checks in once and cannot answer a closed distribution",
+        "result": "passed"
+      }
+    ],
+    "OneFormLead": [
+      {
+        "case": "an author builds a lead form, routes it to Retail East with a lead rule and opens it on the shop",
+        "result": "passed"
+      },
+      {
+        "case": "the same identified form answer joins the campaign automation and Retail East receives its lead",
+        "result": "passed"
+      }
+    ],
+    "WithdrawnLanding": [
+      {
+        "case": "an author writes a post with text and one from a page, and adds and removes a category",
+        "result": "passed"
+      },
+      {
+        "case": "the author links the roses post to the campaign and drafts a newsletter; preparation leaves the posts' publication alone",
+        "result": "passed"
+      },
+      {
+        "case": "a storeless landing page is published on the shop's Marketing mount and a visitor subscribes from it",
+        "result": "passed"
+      },
+      {
+        "case": "a private draft linked to the campaign is not public",
+        "result": "passed"
+      },
+      {
+        "case": "a withdrawn campaign landing page stops appearing at the same visitor destination",
+        "result": "passed"
+      }
+    ],
+    "MarketingAutomations": [
+      {
+        "case": "AutomationDetail shows an active automation's rule, steps, simulation, masked enrollments and decision to its dispatcher",
+        "result": "passed"
+      },
+      {
+        "case": "EnrollmentDetail shows a participant's step history to the audience manager, who may stop it",
+        "result": "passed"
+      },
+      {
+        "case": "a form trigger keeps its scoped publication when the author creates and edits a draft automation",
+        "result": "passed"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-04",
+  "actor": "member with a replacement personal key",
+  "recoverySetup": {
+    "action": "Turn recovery on for a shared vault",
+    "reasonShown": "refused: this personal key has not been checked",
+    "comparisonOffered": false,
+    "focusedClientRegressionBeforeFix": "A comparison signed by the prior personal key incorrectly appeared current."
+  },
+  "openingRecoveredVault": {
+    "action": "Open the same vault after both holders completed recovery",
+    "comparisonOffered": "A recovery-key identifier appeared in the person comparison button.",
+    "result": "The comparison dialog had no human fingerprint to verify."
+  }
+}

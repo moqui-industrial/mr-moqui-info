@@ -1,0 +1,16 @@
+Before
+ManufacturingWorkOrders > a planner reviews a draft of DEMO_1_1 with what is producible now, creates it and releases it  FAILED (0.56s)  mr-boss/test/Manufacturing/ManufacturingWorkOrders.spec.js:125
+FAILED ManufacturingWorkOrders > a planner reviews a draft of DEMO_1_1 with what is producible now, creates it and releases it
+    labels.every(result => result.output.includes("/apps/Manufacturing/WorkOrders/WorkOrderDetail/OutputLabels?"))
+    read.json.resource.printUrl.startsWith("/apps/Manufacturing/Planning/ScheduleSnapshot?renderMode=html-print")
+After
+ManufacturingSchedule > the scheduler's drag of an operation to line B previews its conflict, and the Move form commits it at a free time  PASSED (0.37s)
+ManufacturingSchedule > a move over a conflict needs a supervisor: the scheduler asks, the supervisor approves, and line B's capacity is unchanged  PASSED (0.23s)
+ManufacturingSchedule > an offline time on line A previews the operation it moves in FacilityDetail, with Move them as previewed  PASSED (0.48s)
+ManufacturingSchedule > Capacity shows nominal, calendar-adjusted, downtime, booked and available hours and names the missing data  PASSED (0.08s)
+ManufacturingSchedule > the terminal twin previews and applies the same move  PASSED (0.19s)
+ManufacturingSchedule > Reschedule on WorkOrderDetail's Operations previews a move of an operation  PASSED (0.11s)
+ManufacturingWorkOrders > a planner reviews a draft of DEMO_1_1 with what is producible now, creates it and releases it  PASSED (0.63s)
+ManufacturingWorkOrders > a short run waits for a supervisor's staged release; a board move runs the same guard; a bulk release names the blocked run  PASSED (0.40s)
+ManufacturingWorkOrders > Product360's Open runs link, the palette and record links open the work orders  PASSED (0.50s)
+9 features: 9 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 10.79s

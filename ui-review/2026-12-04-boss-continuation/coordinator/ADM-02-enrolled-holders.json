@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-04",
+  "roles": [
+    "disposable maker",
+    "second recovery holder"
+  ],
+  "mode": "two separate Chrome profiles at the Admin register",
+  "outcomes": [
+    {
+      "actor": "ben",
+      "signedIn": true
+    },
+    {
+      "actor": "ben",
+      "personalKeyVisible": true
+    },
+    {
+      "actor": "cal",
+      "signedIn": true
+    },
+    {
+      "actor": "cal",
+      "personalKeyVisible": true
+    },
+    {
+      "pickerEndpoint": {
+        "status": 200,
+        "options": 1
+      }
+    },
+    {
+      "lookupPath": "/apps/Admin/Security/RecoveryKeys/userChoices",
+      "method": "GET",
+      "status": 200,
+      "choices": 1
+    },
+    {
+      "lookupPath": "/apps/Admin/Security/RecoveryKeys/userChoices",
+      "method": "POST",
+      "status": 200,
+      "choices": 0
+    },
+    {
+      "lookupPath": "/apps/Admin/Security/RecoveryKeys/userChoices",
+      "method": "POST",
+      "status": 200,
+      "choices": 1
+    },
+    {
+      "options": 1,
+      "secondHolderOffered": true
+    },
+    {
+      "makerSawRegisteredKey": true,
+      "fingerprintsAgreed": true,
+      "threshold": 2,
+      "holders": 2
+    },
+    {
+      "secondHolderSawRegisteredKey": true
+    }
+  ],
+  "finished": true
+}

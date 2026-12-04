@@ -1,0 +1,110 @@
+{
+  "activity": "COM-31",
+  "observations": [
+    {
+      "walk": "COM-31-feed",
+      "actor": "commerce.channel",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Store and feed choices",
+          "path": "/qapps/Commerce/Integrations/Feeds",
+          "visibleText": "New product feed\nclose\n\nA feed lists the store's public products as its Shop site shows them, in a registered format, at the site's feed address. Nothing is served until you publish a build.\n\nStore\nZiziwork Retail Store · Ziziwork Retail & Wholesale\narrow_drop_down\nShop site\narrow_drop_down\nName\nAddress name\nFormat\nProduct feed (RSS 2.0, Google Merchant fields)\narrow_drop_down\nOnly this category\narrow_drop_down\nSchedule\nWhen asked\narrow_drop_down\nInclude images\nInclude images\nInclude out of stock\nOtherwise a product that cannot be bought now is skipped\nReason\nStart feed",
+          "notifications": []
+        },
+        {
+          "step": "New feed and build action",
+          "path": "/qapps/Commerce/Integrations/FeedDetail",
+          "visibleText": "Feed\nIntegrations\nChannel import\nFeeds\nDecember local product feed\n\nZiziwork Retail Store · Ziziwork Retail Store · Product feed (RSS 2.0, Google Merchant fields) · Not published\n\nServed at /feeds/dec-local-catalog.xml on Ziziwork Retail Store\n\nBuild now\nblock\nEnd feed\nConfiguration\nexpand_less\nName\nAddress name\nShop site\nZiziwork Retail Store\narrow_drop_down\nFormat\nProduct feed (RSS 2.0, Google Merchant fields)\narrow_drop_down\nOnly this category\narrow_drop_down\nSchedule\nWhen asked\narrow_drop_down\nInclude images\nInclude out of stock products\nReason\nSave\n\nLocale en_US and currency USD: the store's, as its Shop shows them.\n\nBuilds\nexpand_less\nBuilt\n\t\nResult\n\t\nGeneration\n\t\nRows\n\t\nDigest\n\t\n\nNot built yet: Build now makes the first one.",
+          "notifications": [
+            "check_circle\nStarted the feed December local product feed. Build it, check the preview, then publish it.\nX"
+          ]
+        },
+        {
+          "step": "Built feed and preview",
+          "path": "/qapps/Commerce/Integrations/FeedDetail",
+          "visibleText": "Feed\nIntegrations\nChannel import\nFeeds\nDecember local product feed\n\nZiziwork Retail Store · Ziziwork Retail Store · Product feed (RSS 2.0, Google Merchant fields) · Not published\n\nServed at /feeds/dec-local-catalog.xml on Ziziwork Retail Store\n\nBuild now\nblock\nEnd feed\nConfiguration\nexpand_less\nName\nAddress name\nShop site\nZiziwork Retail Store\narrow_drop_down\nFormat\nProduct feed (RSS 2.0, Google Merchant fields)\narrow_drop_down\nOnly this category\narrow_drop_down\nSchedule\nWhen asked\narrow_drop_down\nInclude images\nInclude out of stock products\nReason\nSave\n\nLocale en_US and currency USD: the store's, as its Shop shows them.\n\nBuilds\nexpand_less\nBuilt\n\t\nResult\n\t\nGeneration\n\t\nRows\n\t\nDigest\n\t\n\n\n2026-12-04 17:12\n\t\nFailed\n\t\n0\n\t\nThe feed's site is not published with its Shop\n\t\n\t\nPreview of the build of 2026-12-04 17:12\nexpand_less\n\nThis build failed: The feed's site is not published with its Shop. What is published stays as it was.\n\nProduct\n\t\nTitle\n\t\nPrice\n\t\nAvailability\n\t\nAddress",
+          "notifications": [
+            "priority_high\nThe build failed: The feed's site is not published with its Shop. What is published stays as it was.\nX",
+            "check_circle\nStarted the feed December local product feed. Build it, check the preview, then publish it.\nX"
+          ]
+        }
+      ]
+    },
+    {
+      "walk": "COM-31-public",
+      "observation": {
+        "origin": "loopback storefront",
+        "httpStatus": 200,
+        "mime": "application/xml",
+        "bytes": 1491,
+        "rows": 4,
+        "items": [
+          {
+            "title": "Demo Product One-One",
+            "id": "DEMO_1_1",
+            "price": "19.99 USD"
+          },
+          {
+            "title": "Demo Product One Unit",
+            "id": "DEMO_UNIT",
+            "price": "1.00 USD"
+          },
+          {
+            "title": "Demo Product One-Two",
+            "id": "DEMO_1_2",
+            "price": "11119.99 USD"
+          },
+          {
+            "title": "Demo Product Three-One",
+            "id": "DEMO_3_1",
+            "price": "7.77 USD"
+          }
+        ]
+      }
+    },
+    {
+      "walk": "COM-31-published",
+      "actor": "commerce.channel",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Store and feed choices",
+          "path": "/qapps/Commerce/Integrations/Feeds",
+          "visibleText": "New product feed\nclose\n\nA feed lists the store's public products as its Shop site shows them, in a registered format, at the site's feed address. Nothing is served until you publish a build.\n\nStore\nZiziwork Retail Store · Ziziwork Retail & Wholesale\narrow_drop_down\nShop site\narrow_drop_down\nName\nAddress name\nFormat\nProduct feed (RSS 2.0, Google Merchant fields)\narrow_drop_down\nOnly this category\narrow_drop_down\nSchedule\nWhen asked\narrow_drop_down\nInclude images\nInclude images\nInclude out of stock\nOtherwise a product that cannot be bought now is skipped\nReason\nStart feed",
+          "notifications": []
+        },
+        {
+          "step": "New feed and build action",
+          "path": "/qapps/Commerce/Integrations/FeedDetail",
+          "visibleText": "Feed\nIntegrations\nChannel import\nFeeds\nDecember local product feed\n\nZiziwork Retail Store · December published feed site · Product feed (RSS 2.0, Google Merchant fields) · Not published\n\nServed at /feeds/dec-local-catalog.xml on December published feed site\n\nBuild now\nblock\nEnd feed\nConfiguration\nexpand_less\nName\nAddress name\nShop site\nDecember published feed site\narrow_drop_down\nFormat\nProduct feed (RSS 2.0, Google Merchant fields)\narrow_drop_down\nOnly this category\narrow_drop_down\nSchedule\nWhen asked\narrow_drop_down\nInclude images\nInclude out of stock products\nReason\nSave\n\nLocale en_US and currency USD: the store's, as its Shop shows them.\n\nBuilds\nexpand_less\nBuilt\n\t\nResult\n\t\nGeneration\n\t\nRows\n\t\nDigest\n\t\n\nNot built yet: Build now makes the first one.",
+          "notifications": [
+            "check_circle\nStarted the feed December local product feed. Build it, check the preview, then publish it.\nX"
+          ]
+        },
+        {
+          "step": "Built feed and preview",
+          "path": "/qapps/Commerce/Integrations/FeedDetail",
+          "visibleText": "Feed\nIntegrations\nChannel import\nFeeds\nDecember local product feed\n\nZiziwork Retail Store · December published feed site · Product feed (RSS 2.0, Google Merchant fields) · Not published\n\nServed at /feeds/dec-local-catalog.xml on December published feed site\n\nBuild now\nblock\nEnd feed\nConfiguration\nexpand_less\nName\nAddress name\nShop site\nDecember published feed site\narrow_drop_down\nFormat\nProduct feed (RSS 2.0, Google Merchant fields)\narrow_drop_down\nOnly this category\narrow_drop_down\nSchedule\nWhen asked\narrow_drop_down\nInclude images\nInclude out of stock products\nReason\nSave\n\nLocale en_US and currency USD: the store's, as its Shop shows them.\n\nBuilds\nexpand_less\nBuilt\n\t\nResult\n\t\nGeneration\n\t\nRows\n\t\nDigest\n\t\n\n\n2026-12-04 17:16\n\t\nComplete\n\t\n1\n\t\n4 rows, 1 skipped, 0 errors\n\t\nc86624e048aa\n\t\nPreview of the build of 2026-12-04 17:16\ndownload\nDownload\npublish\nPublish this build\nexpand_less\nProduct\n\t\nTitle\n\t\nPrice\n\t\nAvailability\n\t\nAddress\n\n\nDEMO_1_1\n\t\nDemo Product One-One\n\t\n19.99 USD\n\t\nin_stock\n\t\nhttps://feed.zizi.localhost/products/DEMO_1_1/demo-product-one-one\n\n\nDEMO_UNIT\n\t\nDemo Product One Unit\n\t\n1.00 USD\n\t\nin_stock\n\t\nhttps://feed.zizi.localhost/products/DEMO_UNIT/demo-product-one-unit\n\n\nDEMO_1_2\n\t\nDemo Product One-Two\n\t\n11119.99 USD\n\t\nin_stock\n\t\nhttps://feed.zizi.localhost/products/DEMO_1_2/demo-product-one-two\n\n\nDEMO_3_1\n\t\nDemo Product Three-One\n\t\n7.77 USD\n\t\nin_stock\n\t\nhttps://feed.zizi.localhost/products/DEMO_3_1/demo-product-three-one\nSkipped and failed products\nexpand_less\nProduct\n\t\nName\n\t\nWhy\n\n\nDEMO_2_1\n\t\nDemo Product Two-One\n\t\nNOT_PURCHASABLE\nProduct\n\t\nError",
+          "notifications": [
+            "check_circle\nBuilt: 4 products, 1 skipped, 0 errors. Check the preview, then publish it.\nX",
+            "check_circle\nStarted the feed December local product feed. Build it, check the preview, then publish it.\nX"
+          ]
+        },
+        {
+          "step": "Published feed with its last build and address",
+          "path": "/qapps/Commerce/Integrations/FeedDetail",
+          "visibleText": "Feed\nIntegrations\nChannel import\nFeeds\nDecember local product feed\n\nZiziwork Retail Store · December published feed site · Product feed (RSS 2.0, Google Merchant fields) · Serving\n\nServed at /feeds/dec-local-catalog.xml on December published feed site\n\nBuild now\nblock\nEnd feed\nConfiguration\nexpand_less\nName\nAddress name\nShop site\nDecember published feed site\narrow_drop_down\nFormat\nProduct feed (RSS 2.0, Google Merchant fields)\narrow_drop_down\nOnly this category\narrow_drop_down\nSchedule\nWhen asked\narrow_drop_down\nInclude images\nInclude out of stock products\nReason\nSave\n\nLocale en_US and currency USD: the store's, as its Shop shows them.\n\nBuilds\nexpand_less\nBuilt\n\t\nResult\n\t\nGeneration\n\t\nRows\n\t\nDigest\n\t\n\n\n2026-12-04 17:16\n\t\nComplete\n\t\n1\n\t\n4 rows, 1 skipped, 0 errors\n\t\nc86624e048aa\n\t\nServing\nPreview of the build of 2026-12-04 17:16\ndownload\nDownload\nexpand_less\n\nThis build is serving.\n\nProduct\n\t\nTitle\n\t\nPrice\n\t\nAvailability\n\t\nAddress\n\n\nDEMO_1_1\n\t\nDemo Product One-One\n\t\n19.99 USD\n\t\nin_stock\n\t\nhttps://feed.zizi.localhost/products/DEMO_1_1/demo-product-one-one\n\n\nDEMO_UNIT\n\t\nDemo Product One Unit\n\t\n1.00 USD\n\t\nin_stock\n\t\nhttps://feed.zizi.localhost/products/DEMO_UNIT/demo-product-one-unit\n\n\nDEMO_1_2\n\t\nDemo Product One-Two\n\t\n11119.99 USD\n\t\nin_stock\n\t\nhttps://feed.zizi.localhost/products/DEMO_1_2/demo-product-one-two\n\n\nDEMO_3_1\n\t\nDemo Product Three-One\n\t\n7.77 USD\n\t\nin_stock\n\t\nhttps://feed.zizi.localhost/products/DEMO_3_1/demo-product-three-one\nSkipped and failed products\nexpand_less\nProduct\n\t\nName\n\t\nWhy\n\n\nDEMO_2_1\n\t\nDemo Product Two-One\n\t\nNOT_PURCHASABLE\nProduct\n\t\nError",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "COM-31-terminal",
+      "actor": "commerce.channel",
+      "viewport": "120×40",
+      "actualTui": true,
+      "visibleText": "path \ntitle \nfocus none\noverlay login\n ≡                                                                                                            Fri 11:13\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n  (14 empty rows)\n                                       ┌─ Log in ──────────────────────────────┐\n                                       │ > Username . : [                    ] │\n                                       │   Code . . . : [                    ] │\n                                       │                                       │\n                                       │ Enter=Log in  Tab=Next  Esc=Cancel    │\n                                       └───────────────────────────────────────┘\n  (14 empty rows)\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse\n--- ok\npath \ntitle \nfocus none\noverlay login\n ≡                                                              "
+    }
+  ]
+}

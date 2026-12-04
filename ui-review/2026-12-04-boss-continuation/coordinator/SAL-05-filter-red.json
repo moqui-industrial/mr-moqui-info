@@ -1,0 +1,61 @@
+{
+  "id": "SAL-05-filter-red",
+  "actors": [
+    "sales.reader"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "two sources",
+      "route": "/qapps/Sales/Agreements/Subscriptions",
+      "text": "Agreements\nRecurring orders\nSubscriptions\nSubscriptions\nAccess customers pay for: store contracts beside subscriptions of orders with no store. Commerce and Accounting change them; follow up renewals here.\nFind Options\n1-2 / 2\nSubscription\nCustomer\nPeriod\nBilling\nAccess\nOrder\nRecurring order\nAgreement\nDemo Product One-One\nStore contract · Ziziwork Retail Store · BR_DEC_CONTRACT\nWingtip Traders\nRenews automatically\nNo access now\nDemo Product One-One\nOrder · BR_DEC_SUB\nWingtip Traders\n2026-12-01 06:00 – 2027-01-01 06:00\nNo billing link\nAccess\n100051\n1-2 / 2"
+    },
+    {
+      "step": "Initial sources and reader role",
+      "fact": {
+        "native": true,
+        "store": true,
+        "followUp": 0
+      }
+    },
+    {
+      "step": "Inputs",
+      "fact": [
+        "Organization\narrow_drop_down",
+        "Customer\narrow_drop_down",
+        "Agreement\narrow_drop_down",
+        "Source\narrow_drop_down",
+        "Order By\narrow_drop_down"
+      ]
+    },
+    {
+      "step": "Dialog controls",
+      "fact": [
+        "close",
+        "Clear Parameters"
+      ]
+    },
+    {
+      "step": "Selected source",
+      "fact": "Find Options\nclose\nOrganization\narrow_drop_down\nCustomer\narrow_drop_down\nAgreement\narrow_drop_down\nSource\nOrders with no store\ncancel\narrow_drop_down\nOrder By\narrow_drop_down\nClear Parameters"
+    },
+    {
+      "step": "Find available",
+      "fact": false
+    },
+    {
+      "step": "closed dialog",
+      "route": "/qapps/Sales/Agreements/Subscriptions",
+      "text": "Agreements\nRecurring orders\nSubscriptions\nSubscriptions\nAccess customers pay for: store contracts beside subscriptions of orders with no store. Commerce and Accounting change them; follow up renewals here.\nFind Options\n1-2 / 2\nSubscription\nCustomer\nPeriod\nBilling\nAccess\nOrder\nRecurring order\nAgreement\nDemo Product One-One\nStore contract · Ziziwork Retail Store · BR_DEC_CONTRACT\nWingtip Traders\nRenews automatically\nNo access now\nDemo Product One-One\nOrder · BR_DEC_SUB\nWingtip Traders\n2026-12-01 06:00 – 2027-01-01 06:00\nNo billing link\nAccess\n100051\n1-2 / 2"
+    },
+    {
+      "step": "Unapplied filter",
+      "fact": {
+        "bothRemain": true,
+        "urlApplied": false
+      }
+    }
+  ],
+  "finished": true
+}

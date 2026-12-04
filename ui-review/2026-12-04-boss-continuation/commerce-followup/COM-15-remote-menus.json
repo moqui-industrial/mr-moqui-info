@@ -1,0 +1,56 @@
+{
+  "remoteFrontend": true,
+  "sites": {
+    "shop.zizi.localhost": {
+      "path": "/",
+      "http": 200,
+      "title": "Ziziwork Retail Store",
+      "links": [
+        {
+          "label": "Ziziwork Retail Store",
+          "url": "/"
+        },
+        {
+          "label": "Demo Product One-One",
+          "url": "/products/DEMO_1_1/demo-product-one-one"
+        },
+        {
+          "label": "Returns",
+          "url": "/pages/returns"
+        },
+        {
+          "label": "Categories",
+          "url": "/Categories"
+        },
+        {
+          "label": "Search",
+          "url": "/Search"
+        },
+        {
+          "label": "Cart",
+          "url": "/Cart"
+        }
+      ]
+    },
+    "digital.zizi.localhost": {
+      "path": "/shop",
+      "http": 200,
+      "title": "Ziziwork Digital Store",
+      "links": [
+        {
+          "label": "Shop",
+          "url": "/shop"
+        },
+        {
+          "label": "Cart",
+          "url": "/shop/Cart"
+        },
+        {
+          "label": "Account",
+          "url": "/account/Settings"
+        }
+      ]
+    }
+  },
+  "scheduledMenuTest": "SitePages > a scheduled menu version or redirect whose window ended before the job reached it fails, WINDOW_PASSED; one due is live  PASSED (0.20s)"
+}

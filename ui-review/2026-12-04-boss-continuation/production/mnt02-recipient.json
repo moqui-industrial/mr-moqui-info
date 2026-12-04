@@ -1,0 +1,38 @@
+{
+  "source": "Prepared scheduled customer visit",
+  "runtime": "capture-only test server",
+  "workOrder": "100015",
+  "position": "simulated",
+  "guestSession": "fresh Chromium context",
+  "steps": [
+    {
+      "step": "recipient inbox before visit",
+      "empty": true,
+      "status": "Prepared recipient inbox\nNo location email for this prepared recipient."
+    },
+    {
+      "step": "technician started sharing",
+      "message": "Share my location\nWork orders\nShare my location with the customer\nWarranty repair of serial MNT_SPEC_EDGE-SN · claim MNT_SPEC_EDGE_CLAIM · Repair spec customer EDGE · due 2026-12-04 21:36\nshare_location\nSent from this page while it is open, until 12:37 PM\nStop sharing\nThe link went to the customer by email.\nBack to the work order"
+    },
+    {
+      "step": "capture matched one recipient",
+      "localTarget": true,
+      "scheme": "http:",
+      "port": "8294",
+      "hasGuestFragment": true
+    },
+    {
+      "step": "fresh recipient opened delivered link",
+      "status": 200,
+      "text": "mnt.spec.edge.tech\nUpdated just now · 41.88190, -87.62780\n+\n–\ni\n500 m\nmy_location\nLocate me\nmnt.spec.edge.tech 41.88190, -87.62780 Copy"
+    },
+    {
+      "step": "recipient reopened after stop",
+      "text": "This location share has ended."
+    },
+    {
+      "step": "technician finished",
+      "text": "pec customer EDGE · due 2026-12-04 21:36\nThe customer gets a link by email that shows where you are until the time you choose, no later than the work order's planned end. Completing or cancelling the work order ends it.\n30 minutes\n1 hour\n2 hours\nUntil the planned end\nApproximate (about 1 km)\nA note for the customer, such as an arrival time\nShare my location with the customer\nBack to the work order"
+    }
+  ]
+}

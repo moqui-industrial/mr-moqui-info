@@ -1,0 +1,118 @@
+manufacturing.cost
+http://production.localhost:8294/qapps/Manufacturing/WorkOrders/WorkOrderDetail/ProductionCosts?workEffortId=100012
+menu
+Manufacturing
+arrow_drop_down
+Work orders
+arrow_drop_down
+/
+Work order
+/
+Costs
+search
+Search
+Ctrl K
+add
+today
+chat
+notifications
+mail
+forum
+phone_missed
+ME
+100012
+Make 10 Cost close assembly
+Cost close assembly · planned 10, good 10, remaining 0 · Cost close plant
+Released 2026-12-04 18:13 · revision 4
+Complete
+conversion_path
+Lifecycle
+more_horiz
+More
+arrow_drop_down
+Overview
+Components
+Materials
+Operations
+Quantities
+Costs
+By-products
+Quality
+Cost close
+Notes and files
+Changes
+Review requested
+
+Review requested on 2026-12-04 18:17 at revision 4, for 2026-12-04: Reconciled the posted labor allocation and affected run
+
+Frozen estimate
+expand_less
+
+5 USD a unit, 50 USD for 10; approved from 2000-01-01
+
+Component
+	
+Estimate
+
+
+Material
+	
+$20.00
+
+
+Labor
+	
+$30.00
+Cost events
+expand_less
+
+Every material issue, return and output receipt of this work order, with the stock movement it came from.
+
+Needs attention: 1 awaiting the cost close.
+
+Event
+	
+Product
+	
+Quantity
+	
+Component
+	
+State
+
+
+Material issued · 2026-12-04 18:13
+	
+Cost close part
+	
+10
+	
+Material
+	
+Posted with its stock movement
+
+
+Output received · 2026-12-04 18:13
+	
+Cost close assembly
+	
+10
+	
+Output
+	
+Posted with its stock movement
+
+
+null · 2026-12-04 18:13
+	
+	
+2
+	
+Labor
+	
+Awaiting the cost close
+Built on MR Moqui 0.1.0
+Site Map
+check_circle
+Cost review requested for work order 100012
+X

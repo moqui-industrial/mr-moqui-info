@@ -1,0 +1,29 @@
+{
+  "record": "schedule",
+  "user": "manufacturing.schedule",
+  "entry": "/qapps/Manufacturing/Planning/ProductionSchedule?plantId=ZIRET_WH",
+  "control": {
+    "tag": "A",
+    "href": "/qapps/Manufacturing/Planning/ScheduleSnapshot?renderMode=html-print&lastStandalone=true&plantId=ZIRET_WH&fromDay=&days=14",
+    "target": "_blank"
+  },
+  "markup": "<a class=\"q-btn q-btn-item non-selectable no-outline q-btn--flat q-btn--rectangle text-primary q-btn--actionable q-focusable q-hoverable q-btn--no-uppercase q-btn--dense\" tabindex=\"0\" href=\"/qapps/Manufacturing/Planning/ScheduleSnapshot?renderMode=html-print&amp;lastStandalone=true&amp;plantId=ZIRET_WH&amp;fromDay=&amp;days=14\" target=\"_blank\"><span class=\"q-focus-helper\"></span><span class=\"q-btn__content text-center col items-center q-anchor--skip justify-center row\"><i aria-hidden=\"true\" class=\"q-icon on-left notranslate material-symbols-outlined\" role=\"img\"><span aria-hidden=\"true\">print</span></i><span class=\"block\">Snapshot</span></span></a>",
+  "standardRouteCheck": {
+    "status": 200,
+    "text": " Production schedule snapshot Ziziwork Retail Warehouse · 2026-12-04 00:00 to 2026-12-18 00:00 · as of 2026-12-04 18:02 (UTC) 0 operations, 0 conflicts Work center Slots Work calendar Offline Assembly line A 2 Yes Assembly line B 1 No work calendar No operation at these work centers in these days. "
+  },
+  "path": "/qapps/Manufacturing/Planning/ScheduleSnapshot?renderMode=html-print&lastStandalone=true&plantId=ZIRET_WH&fromDay=&days=14",
+  "text": "",
+  "documents": [
+    {
+      "path": "/qapps/Manufacturing/Planning/ScheduleSnapshot",
+      "status": 200
+    }
+  ],
+  "status": 200,
+  "mime": "text/html;charset=UTF-8",
+  "responseBytes": 2563,
+  "htmlPreview": " ",
+  "htmlStructure": "<!DOCTYPE html>\n<html><head><meta charset=\"utf-8\"><title></title>\n<style>\n@page letter-portrait { size: 8.5in 11in; margin: 0.25in; }\n@page letter-landscape { size: 11in 8.5in; margin: 0.25in; }\n@page legal-portrait { size: 8.5in 14in; margin: 0.25in; }\n@page legal-landscape { size: 14in 8.5in; margin: 0.25in; }\n@page tabloid-portrait { size: 11in 17in; margin: 0.25in; }\n@page tabloid-landscape { size: 17in 11in; margin: 0.25in; }\n@page a4-portrait { size: 210mm 297mm; margin: 15mm; }\n@page a4-landscape { size: 297mm 210mm; margin: 15mm; }\n@page a3-portrait { size: 297mm 420mm; margin: 15mm; }\n@page a3-landscape { size: 420mm 297mm; margin: 15mm; }\n@page { size: 8.5in 11in; margin: 0.25in; @bottom-center { content: \"- \" counter(page) \" -\"; ",
+  "rendering": "No printable body yet"
+}

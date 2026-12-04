@@ -1,0 +1,43 @@
+{
+  "run": "admin",
+  "mode": "individual named acceptance scenarios, fresh local database",
+  "selected": [
+    "AdminUsersUsable",
+    "AdminConstitutionUsable",
+    "AdminRecoveryUsable",
+    "AdminImportsUsable",
+    "AdminInvitationsUsable",
+    "AdminProtocolsUsable"
+  ],
+  "exit": 1,
+  "suites": {
+    "AdminConstitutionUsable": {
+      "the delegate customizes Retail's Constitution in Spanish, and the member's next run uses it": "passed",
+      "the delegate adds a rule and moves it up without changing its id, and the member's next run has it there": "passed",
+      "the delegate resets Retail to the instance Constitution, and the member's next run uses that; the member reads without Admin": "passed"
+    },
+    "AdminImportsUsable": {
+      "five staff invitations from a file: a repeated address and an unknown bundle are named, and the three others are sent once": "passed",
+      "a catalog price import through Admin gives the result Products' mount gives": "passed",
+      "Accounting's statement imports appear in Imports with a link to their owner, as far as the reader may read them there": "passed"
+    },
+    "AdminInvitationsUsable": {
+      "an invitation's resend makes the first link no longer valid; the second creates the account, which opens Commons with BOSS users and Purchasing": "passed",
+      "a bundle whose group requires a factor stops the acceptance at the factor step": "passed",
+      "a site account's address needs ADMIN_IDENTITY_GLOBAL to invite; it gets no internal access without the token, and with it is linked": "passed"
+    },
+    "AdminProtocolsUsable": {
+      "ProtocolsHome tells SMTP reception that is off, the web protocols and a protocol not in the build apart": "failed",
+      "a failed send shows in MailQueue with its owner link and no body, and is sent again as itself; an uncertain one is settled": "passed"
+    },
+    "AdminRecoveryUsable": {
+      "the queue lists a failed channel order with its owner, and retries nothing until the operator holds Commerce's own capability": "passed",
+      "a batch of three with one ineligible names it and retries the others through Commerce's action, each keeping its identity": "passed",
+      "a message whose outcome is unknown is offered Settle, never a retry; settled as not sent, it is retried as itself": "passed"
+    },
+    "AdminUsersUsable": {
+      "the Retail operator sends the shared identity a reset, and is refused its account-wide changes and a Services identity": "passed",
+      "a session the operator revokes is gone at once, and Commons Account signs the user's other browser out": "passed"
+    }
+  }
+}

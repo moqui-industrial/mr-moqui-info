@@ -1,0 +1,64 @@
+{
+  "id": "ADM-03-constitution-cancel",
+  "actors": [
+    "admin.configure",
+    "admin.reader"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "Controls after creating local copy",
+      "fact": [
+        "Show",
+        "restart_alt\nReset",
+        "expand_less",
+        "expand_less",
+        "Save",
+        "add\nAdd rule",
+        "expand_less",
+        "edit\nEdit",
+        "tune\nGroup and level",
+        "arrow_downward\nDown",
+        "delete\nRemove",
+        "edit\nEdit",
+        "tune\nGroup and level",
+        "arrow_upward\nUp"
+      ]
+    },
+    {
+      "step": "Original rule after cancel",
+      "fact": {
+        "originalRestored": true
+      }
+    },
+    {
+      "step": "Reset form actions",
+      "fact": [
+        "close",
+        "Use the instance Constitution"
+      ]
+    },
+    {
+      "step": "Inherited after reset",
+      "fact": true
+    },
+    {
+      "step": "Reader Admin/Settings/Constitution",
+      "fact": {
+        "deniedStatus": true,
+        "canCustomize": 0,
+        "hasOrganizationLink": 0
+      }
+    },
+    {
+      "step": "Reader Admin/Settings/Organizations",
+      "fact": {
+        "deniedStatus": true,
+        "canCustomize": 0,
+        "hasOrganizationLink": 0
+      }
+    }
+  ],
+  "finished": true
+}

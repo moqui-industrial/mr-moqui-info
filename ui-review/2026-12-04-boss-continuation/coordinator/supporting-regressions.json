@@ -1,0 +1,101 @@
+{
+  "mode": "Named feature results from the application checkpoint rerun and framework checkpoint validation",
+  "suites": {
+    "AdminImports": {
+      "the catalog target through Admin's DataImport gives what Products' mount gives, by the catalog's own permissions": "passed",
+      "a bulk invite with a password column is refused, and its accepted rows are invite#User's as the importer": "passed",
+      "Imports lists every target's runs with the owner's place and no row, as far as the reader may read them there": "passed"
+    },
+    "InsightsCalcGrid": {
+      "a Sales administrator holds the sales profile under Insights and reads their own organization's orders; a reader with no profile reads nothing": "passed",
+      "a Sales administrator reads a saved document's range as a panel over the dataset calcgrid, past the report engine's deny, and schedules it; a reader with no profile reads none": "passed",
+      "a Sales administrator's dataset listing under Insights offers calcgrid's documents and the sales profile as choices": "passed",
+      "a sales manager and a sales reader who are Insights users hold the sales profile to read, and do not author": "passed",
+      "a saved document an Insights author schedules for themselves is run and sent as its workbook, with their own organization's rows alone": "passed",
+      "an Insights author opens a dataset's documents as a data sheet under the sales profile, the ones of their own groups": "passed"
+    },
+    "PeoplePayslips": {
+      "PayslipDetail's one html render as the payroll operator: a preview slip explained, Correct pay, no Issue statement": "passed",
+      "Payslips' one html render as the payroll approver: the run's slips, the preview and the issued one": "passed",
+      "MyPayslip's one html render as the employee under Commons: their issued slip and its statement, not the line kept off it": "passed"
+    },
+    "InsightsDatasets": {
+      "a sales order of each organization, indexed in Mantle's sales feed": "passed",
+      "the steward admits the sales orders once checked; a reader and an author cannot, and nobody reads them before": "passed",
+      "a reader of ORG_ZIZI_SERVICES reads only its own sales rows, and a Retail reader only Retail's, whatever they send": "passed",
+      "DatasetView's one qvt render shows the author Retail's rows and its export the same rows, audited": "passed",
+      "through Insights' route the steward's new dataset is named insights- and scoped on its organization field; the Dashboards screens' own transitions are not there": "passed",
+      "the steward's own dataset is no way to the log index or past the sales rows' filter (impl-admin F277)": "passed",
+      "the dataset's readiness and index refresh are in Admin's registries, the refresh the steward's": "passed",
+      "the steward adds a field to a dataset over a document only Insights groups read (SEC-TLS-92)": "passed"
+    },
+    "InsightsDelivery": {
+      "through Insights' route a reader schedules for themselves; a distributor's recipients are Insights' readers, checked by the engine, within the organization's cap": "passed",
+      "Send now gives each recipient their own message; each reads their own delivery and report; ScheduledReportDetail renders once": "passed",
+      "a distributor composes a digest of dashboards they read and shows it on Home; a reader composes none": "passed",
+      "Admin's lifecycle finds the schedule through Insights' participant and hands it only to an owner who qualifies": "passed"
+    },
+    "InsightsRecords": {
+      "a euro order of Retail beside the dataset spec's orders, and a library panel of orders by currency shared with readers": "passed",
+      "a drill answers the viewer's own organization's orders, whatever the request sends, each with its Insights record": "passed",
+      "OrderDetail under Insights shows the order read only with its return; another organization's order is not available": "passed",
+      "an analysis summing amounts across currencies is refused until grouped by currency; only an author runs and saves one": "passed",
+      "a business event of the reader's organization is a marker on the panel, and no other organization's is": "passed"
+    },
+    "PeopleAttendance": {
+      "Attendance as the manager: Tomas's day open with its punch as it came, what is missing, his correction and Approve; she approves it from Approvals": "passed",
+      "Time import as HR shows the rows that were not imported and why; Admin's Imports lists the run with People's place": "passed",
+      "the Clock in quick create: offered to the employee who clocks, not to a People user who does not; its screen shows his clock": "passed"
+    },
+    "PeopleKiosk": {
+      "HR prints Tomas's badge once, and a tablet is registered for Retail's clocking kiosk and redeemed": "passed",
+      "as the tablet: the bare page and its form, Tomas clocks in and out by badge and PIN, and nothing else of People opens": "passed",
+      "as an HR officer, not a device: the page says it records nothing here, a punch through it is refused, and the tablet's refusals notice links nowhere for them; a stopped badge's notice opens its worker's SelfService": "passed"
+    },
+    "LeaveRequests": {
+      "a morning and an afternoon of one day are two requests, a second morning is refused, and a preview counts working days": "passed",
+      "an approval the balance cannot hold with the other reservations is refused and records nothing; refused, its reservation goes, and another posts the leave taken once": "passed",
+      "the reason is read on the request by the person, the approver and HR, never in a list, a notice or the team calendar": "passed",
+      "a cancellation the person asks reverses once when approved, and HR's cancellation reverses at once": "passed",
+      "a blocked day is refused, and one an approver may override is a warning the request carries": "passed"
+    },
+    "AdminOrganizations": {
+      "OrganizationDetail shows Retail's profile, contacts, members, defaults and Constitution to its configuration administrator": "passed",
+      "the configuration administrator's organizations are Retail's, never Services'; the reader opens none": "passed"
+    },
+    "SalesQuoteSend": {
+      "QuoteSend shows an issued quote's stored PDF and its recipient, to be sent again": "passed"
+    },
+    "ReportAudience": {
+      "an owner, recipients in and out of the owner's scope, a team and a dashboard over the business dataset": "passed",
+      "a recipient whose row filter differs is refused at save with a reason code, and the cap and the group grant hold": "passed",
+      "each recipient gets a message of their own from one render a locale, and one whose scope changed is skipped at the run": "passed",
+      "a retry sends only the failed recipient, and an uncertain delivery waits to be reconciled": "passed",
+      "an occurrence run again sends to nobody who was sent it, and leaves an outcome that is not known": "passed",
+      "a disabled owner's schedule pauses until a qualified owner takes it and its recipients pass the new owner's check": "passed",
+      "a schedule over a business dataset made by create#Schedule is held to the same check at its run, and changed in its timing alone": "passed",
+      "recipients are proposed and accepted by the engine's rule or among a permission's holders, and a screen schedule is its user's alone": "passed",
+      "a definition is shared with a group of the saver's own, or one their own grant lets them name": "passed",
+      "an owner-mode schedule to another user or a group needs the group delivery grant (SEC-TLS-105)": "passed",
+      "a notification contact reaches another user, a group or another topic only as its saver may name them (SEC-TLS-106)": "passed",
+      "an owner-mode schedule whose owner lacks the group delivery grant sends nothing at its run (SEC-TLS-105)": "passed"
+    },
+    "BusinessAlerts": {
+      "a business rule takes an audience, never a contact point, and is saved only when every recipient may be told": "passed",
+      "one evaluation as the owner tells each equivalent recipient separately with the value, and skips a narrower one": "passed",
+      "a source that cannot be read is Error and an empty result is No Data, never Normal, and a told state is not told twice": "passed",
+      "a copy waits for its owner, and a leaving owner's rule is paused and handed to a qualified owner who resumes it": "passed",
+      "an audience told by email that names no template is sent the framework's REPORT_ALERT, at each recipient's own address": "passed",
+      "a business rule's audience posts under an alert topic only (SEC-TLS-106)": "passed",
+      "an app's topic registered for alerts is taken, and a topic no longer registered posts nothing at the send (SEC-TLS-106)": "passed"
+    },
+    "AdminBackups": {
+      "coverage says what the runs recorded: only a run that wrote its archive without an error is a success": "passed",
+      "a job not paused but outside its from and thru dates is not scheduled, and coverage says so": "passed",
+      "a backup asked for is one run of the job with its stored parameters: nothing of the request, one at a time, bounded": "passed"
+    },
+    "VaultRecovery": {
+      "two of two holders recover a member's vault to the member's new key, which opens it": "passed"
+    }
+  }
+}

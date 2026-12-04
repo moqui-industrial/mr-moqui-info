@@ -1,0 +1,37 @@
+{
+  "activity": "CS-03",
+  "observations": [
+    {
+      "walk": "CS-03-cancel",
+      "actor": "customerservice.agent",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "New case customer, source and cancel controls",
+          "path": "/qapps/CustomerService/Cases/NewCase",
+          "visibleText": "Cases\nNew case\nChannel sessions\nNew case\n1. Customer and type\nexpand_less\nCustomer\nJoe Public\narrow_drop_down\nType\nHelp with a product or order\narrow_drop_down\nWhat is it about?\nTemplate\nDefective product\ncancel\narrow_drop_down\nContinue\nJoe Public has 2 open case(s): is this one of them?\nexpand_less\nCase\n\t\nStatus\n\t\nQueue\n\t\nUpdated\n\n\nBOSS_CS_CASE_FILTERS\nWhen do the replacement filters ship?\n\t\nNew\n\t\nSupport\n\t\n4 Dec 2026 17:55\n\n\nBOSS_CS_CASE_THERMO\nThermostat shows the wrong temperature\n\t\nNew\n\t\nSupport\n\t\n4 Dec 2026 17:55\n\nOpen one of these to add to it, or describe a distinct case below.\n\n2. The case\nexpand_less\n\nDefective product: its fields below; an internal one is never shown to the customer\n\nSubject\nDescription\nWhat kind of product is it?\nEquipment (a thermostat or controller)\nA filter or supply\nSomething else\nevent\nWhen did the problem start?\nFirst assessment\nQueue\nSupport\narrow_drop_down\nPriority\n5 (normal)\narrow_drop_down\nChannel\nPhone\ncancel\narrow_drop_down\nContact\narrow_drop_down\nAssignee\narrow_drop_down\nCreate case",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-03-customer-change",
+      "actor": "customerservice.agent",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Reloaded intake choices and duplicates for the changed customer",
+          "path": "/qapps/CustomerService/Cases/NewCase",
+          "visibleText": "Cases\nNew case\nChannel sessions\nNew case\n1. Customer and type\nexpand_less\nCustomer\nJoe & Joe's Distributing\narrow_drop_down\nType\nHelp with a product or order\narrow_drop_down\nWhat is it about?\nTemplate\nDefective product\ncancel\narrow_drop_down\nContinue\nJoe & Joe's Distributing has 2 open case(s): is this one of them?\nexpand_less\nCase\n\t\nStatus\n\t\nQueue\n\t\nUpdated\n\n\n100004\nOrder of filters short by one box\n\t\nNew\n\t\nSupport\n\t\n4 Dec 2026 17:55\n\n\nBOSS_CS_CASE_PICK\nStatus of order awaiting pick\n\t\nWaiting for customer\n\t\nSupport\n\t\n4 Dec 2026 17:55\n\nOpen one of these to add to it, or describe a distinct case below.\n\n2. The case\nexpand_less\n\nDefective product: its fields below; an internal one is never shown to the customer\n\nSubject\nDescription\nWhat kind of product is it?\nEquipment (a thermostat or controller)\nA filter or supply\nSomething else\nevent\nWhen did the problem start?\nFirst assessment\nQueue\nSupport\narrow_drop_down\nPriority\n5 (normal)\narrow_drop_down\nChannel\nPhone\ncancel\narrow_drop_down\nContact\narrow_drop_down\nAssignee\narrow_drop_down\nCreate case",
+          "notifications": []
+        },
+        {
+          "step": "Exited the changed intake to the case list before creation",
+          "path": "/qapps/CustomerService/Cases",
+          "visibleText": "Cases\nNew case\nChannel sessions\nCases\n\nAssigned to me\n\nadd\nNew case\ncheck\nAssigned to me\nNew/unassigned\nWaiting for customer\nNeeds response\nSLA risk\nRecently resolved\nAll permitted\nexpand_less\nview_list\nview_kanban\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\nmore_vert\n\t\nCase \narrow_drop_up\n \narrow_drop_down\n\t\nCustomer\n\t\nQueue\n\t\nStatus\n\t\nPriority\n\t\nAssignee\n\t\nType\n\t\nChannel\n\t\nDue\n\t\nService level\n\t\nUpdated\n\t\nTags\n\t\n\n\n\t\nBOSS_CS_CASE_THERMO\nThermostat shows the wrong temperature\n\t\nJoe Q Public\n\t\nSupport\n\t\nNew\n\t\nHigh (3)\n\t\nService Agent\n\t\nSupport\n\t\nPhone\n\t\n30 Nov 2026 23:00\n\t\nResponse overdue since 27 Nov 2026 17:00\n\t\n4 Dec 2026 17:55\n\t\nProduct issue\n\t\nflag\nChange status",
+          "notifications": []
+        }
+      ]
+    }
+  ]
+}

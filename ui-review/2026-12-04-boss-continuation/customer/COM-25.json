@@ -1,0 +1,58 @@
+{
+  "activity": "COM-25",
+  "observations": [
+    {
+      "walk": "COM-25-policy",
+      "actor": "commerce.manager",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Consent policy, sender and timing",
+          "path": "/qapps/Commerce/Settings/CheckoutSettings",
+          "visibleText": "Change the cart recovery policy\nclose\nRecovery\nOn\narrow_drop_down\nInactivity delay (minutes)\nSender\nBuilt-in recovery\narrow_drop_down\nMost sends a cart\nRecovery window (days)\nCheckout's optional emails\nNews and offers list\narrow_drop_down\nevent\nFrom\naccess_time\nReason for the change\nSave recovery",
+          "notifications": []
+        },
+        {
+          "step": "Saved policy and readiness",
+          "path": "/qapps/Commerce/Settings/CheckoutSettings",
+          "visibleText": "Checkout settings\nStore\nZiziwork Retail Store · Ziziwork Retail & Wholesale\narrow_drop_down\nReadiness for purchase\nchecklist\n1 thing blocks checkout\nexpand_less\nCheck\n\t\nState\n\t\nFinding\n\n\nLocal rates\n\t\nBlocks checkout\n\t\nBound to the local gateway with no local rate: checkout would ship free; add rates\n\n\nTax\n\t\nReady\n\t\nTaxed through LOCAL\n\n\nPayments\n\t\nReady\n\t\nCredit Card through Local Test: hosted page for Shop, approves a payment with a method (Hosted checkout, Saved methods, Off-session)\n\n\nDelivery\n\t\nReady\n\t\nDelivered by Own delivery\n\n\nTerms page\n\t\nReady\n\t\nEvery site has its published Terms page\n\n\nSupport queue\n\t\nReady\n\t\nCustomers' requests go to Support\n\n\nSupport pages\n\t\nReady\n\t\nEvery site's Support pages serve the store's organization\nCheckout policy\nedit\nChange policy\nexpand_less\nCheckout as\nDestinations\nStock disclosure\nTerms page\nPurchase contact phone\nSupport queue\nShip options\nadd\nAdd option\nexpand_less\nCarrier\n\t\nMethod\n\t\nOrder\n\t\nMarkup\n\t\n\n\nOwn delivery\n\t\nCustomer Pick Up\n\t\n0\n\t\nNone\n\t\ndelete\nRemove\n\n\nOwn delivery\n\t\nGround Parcel\n\t\n1\n\t\nNone\n\t\ndelete\nRemove\n\n\nOwn delivery\n\t\nNext Day Standard\n\t\n2\n\t\nNone\n\t\ndelete\nRemove\nShipping gateways\nadd\nSet gateway\nexpand_less\nCarrier\n\t\nGateway\n\t\nRates\n\t\nCarrier account\n\t\n\n\nOwn delivery\n\t\nLocal gateway for order shipping rate\n\t\nLocal rates\n\t\n\t\ndelete\nRemove\nLocal rates\nadd\nAdd rate\nexpand_less\nSimulator\nCountry\narrow_drop_down\nState or province\nCart value\nWeight (lb)\nQuote\nZone\n\t\nMethod\n\t\nBands\n\t\nCharge\n\t\nPriority\n\t\nFrom\n\t\nThrough\n\t\nState\n\t\n\nNo local rate: a carrier on the local gateway charges nothing, so readiness blocks checkout until rates are added.\n\nPayment gateways\nadd\nSet gateway\nexpand_less\nInstrument\n\t\nGateway\n\t\nCapabilities\n\t\nState\n\t\n\n\nCredit Card\n\t\nLocal Test: hosted page for Shop, approves a payment with a method\n\t\nHosted checkout, Saved methods, Off-session\n\t\nEnabled for the organization\n\t\ndelete\nRemove\nTax\nedit\nChange tax\nexpand_less\nTax gateway\nPrices shown\nOrigin\nPreview\nDestination\narrow_drop_down\nSale amount\nShipping\nPreview tax\nLine\n\t\nAuthority\n\t\nRate %\n\t\nBase\n\t\nTax\nCart recovery\nedit\nChange recovery\nexpand_less\nRecovery\nInactivity delay\nSender\nMost sends a cart\nRecovery window\nRecovery email\nCheckout's optional emails\nNews and offers list\n\nOnly a signed-in customer who turned on this store's cart reminders, with a verified email, is reminded; a guest's cart never is. One reminder per visit to the cart, and none once it checks out.\n\nSubscription offers · 0\nexpand_less\nRenews a kept card\nPayment retry email\nRenewal email\nSubscription address\nOffer\n\t\nPrice\n\t\nRenewal\n\t\nRetry days\n\t\nTerms\n\t\nFrom\n\t\n\nNo subscription offer: Shop sells paid access only as prepaid purchases.\n\nNo product of this store's assortment grants paid access yet: bind one in Product360's Paid access.",
+          "notifications": [
+            "check_circle\nSaved the recovery policy (2 changed)\nX"
+          ]
+        }
+      ]
+    },
+    {
+      "walk": "COM-25-send",
+      "actor": "commerce.operator",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Specific cart, consent and available action",
+          "path": "/qapps/Commerce/Orders/CartDetail",
+          "visibleText": "Cart\nOrders\nCarts\nReturns\nCart DEC_IDLE_CART\nJoe Q Public\n\nZiziwork Retail Store · Shop · started 2026-12-04 17:10\n\nAbandoned\nValue\n$26.53\nshopping_cart\nLines\n1\nlist\nLast activity\n2026-12-04 14:10\nschedule\nCheckout\nNot started\npoint_of_sale\nCart summary · 2\nexpand_less\n#\n\t\nItem\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\n01\n\t\nRecovery spec item\nProduct\n\t\n1\n\t\n$25.00\n\t\n$25.00\n\n\n02\n\t\nUtah Utah\nSales Tax\n\t\n\t\n$1.53\n\t\n$1.53\nTotal $26.53\nCheckout\nexpand_less\n\nNo checkout started.\n\nShop cart since 2026-12-04 17:10.\n\nRecovery history · 0\nforward_to_inbox\nSend recovery\nexpand_less\n\nEligible: idle since 2026-12-04 14:10 · Cart reminders on · to j…@public.com\n\nRecovery On; after 20 minutes idle, at most 1 a cart, within 7 days; Built-in recovery.\n\nNo recovery sent.\n\nQueued\n\t\nTo\n\t\nOutcome\n\t\nSent\n\t\nBy",
+          "notifications": []
+        },
+        {
+          "step": "Selected recovery preview",
+          "path": "/qapps/Commerce/Orders/CartDetail",
+          "visibleText": "Send a recovery of cart DEC_IDLE_CART\nclose\n\nTo j…@public.com · Ziziwork Retail Store notice\n\nYour Ziziwork Retail Store order\n\nYou left items in your cart at Ziziwork Retail Store\n\ncartRevision: 4\nitemsText: Recovery spec item × 1\npreferencesText: You get this because you turned on cart reminders for Ziziwork Retail Store. Turn them off on your email preferences page.\npreferencesUrl: https://shop.zizi.localhost/account/EmailPreferences\nrecoveryUrl: https://shop.zizi.localhost/Recover?recoveryToken=[redacted]\nstoreName: Ziziwork Retail Store\n\nThe link in the message is made when it is sent and works once, for the customer's own signed-in account. Nothing in the cart changes.\n\nReason for the send\nSend recovery",
+          "notifications": []
+        },
+        {
+          "step": "Local send event and repeat eligibility",
+          "path": "/qapps/Commerce/Orders/CartDetail",
+          "visibleText": "Cart\nOrders\nCarts\nReturns\nCart DEC_IDLE_CART\nJoe Q Public\n\nZiziwork Retail Store · Shop · started 2026-12-04 17:10\n\nAbandoned\nValue\n$26.53\nshopping_cart\nLines\n1\nlist\nLast activity\n2026-12-04 14:10\nschedule\nCheckout\nNot started\npoint_of_sale\nCart summary · 2\nexpand_less\n#\n\t\nItem\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\n01\n\t\nRecovery spec item\nProduct\n\t\n1\n\t\n$25.00\n\t\n$25.00\n\n\n02\n\t\nUtah Utah\nSales Tax\n\t\n\t\n$1.53\n\t\n$1.53\nTotal $26.53\nCheckout\nexpand_less\n\nNo checkout started.\n\nShop cart since 2026-12-04 17:10.\n\nRecovery history · 1\nexpand_less\n\nAlready handled for this visit to the cart · Cart reminders on · to j…@public.com\n\nRecovery On; after 20 minutes idle, at most 1 a cart, within 7 days; Built-in recovery.\n\nQueued\n\t\nTo\n\t\nOutcome\n\t\nSent\n\t\nBy\n\n\n2026-12-04 17:12\n\t\nj…@public.com\n\t\nSent\n\t\n2026-12-04 17:12\n\t\nStaff",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "COM-25-terminal",
+      "actor": "commerce.operator",
+      "viewport": "120×40",
+      "actualTui": true,
+      "visibleText": "path \ntitle \nfocus none\noverlay login\n ≡                                                                                                            Fri 11:13\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n  (14 empty rows)\n                                       ┌─ Log in ──────────────────────────────┐\n                                       │ > Username . : [                    ] │\n                                       │   Code . . . : [                    ] │\n                                       │                                       │\n                                       │ Enter=Log in  Tab=Next  Esc=Cancel    │\n                                       └───────────────────────────────────────┘\n  (14 empty rows)\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse\n--- ok\npath \ntitle \nfocus none\noverlay login\n ≡                                                              "
+    }
+  ]
+}

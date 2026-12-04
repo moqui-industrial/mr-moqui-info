@@ -1,0 +1,236 @@
+{
+  "activity": "COM-04",
+  "observations": [
+    {
+      "walk": "COM-04-clone-approved",
+      "actor": "commerce.manager",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Interrupted at the final clone confirmation",
+          "path": "/qapps/Commerce/Stores/StoreDetail/General",
+          "visibleText": "Confirm action\nClone Ziziwork Retail Store?\nCancel\nConfirm",
+          "notifications": []
+        },
+        {
+          "step": "Confirmation canceled without committing the clone",
+          "path": "/qapps/Commerce/Stores/StoreDetail/General",
+          "visibleText": "Clone Ziziwork Retail Store\nclose\n\nThe clone starts unpublished, with no site, customers, promotions, gateways or credentials.\n\nSection\n\t\nCopied\n\t\nLeft out\n\t\n\n\nCategories\n\t\n8\n\t\n0\n\t\nIn effect or starting later\n\n\nEmails\n\t\n6\n\t\n0\n\t\nTheir templates are shared\n\n\nFacilities\n\t\n1\n\t\n0\n\t\n\n\nStaff\n\t\n1\n\t\n0\n\t\n\n\nSettings\n\t\n2\n\t\n2\n\t\nLocations and schedules are left out\n\n\nCustomer and other party rows\n\t\n0\n\t\n0\n\t\nNever copied\n\n\nPublished products\n\t\n0\n\t\n5\n\t\nThe clone starts unpublished\n\n\nPromotions\n\t\n0\n\t\n2\n\t\nNever copied\n\n\nPayment and shipping gateways, ship options\n\t\n0\n\t\n5\n\t\nSet the clone's checkout yourself\n\n\nOrder checks\n\t\n0\n\t\n0\n\t\nNot copied\n\n\nSearch and content bindings\n\t\n0\n\t\n3\n\t\nNot copied\n\n\nSite mounts\n\t\n0\n\t\n1\n\t\nA site operator mounts the clone\n\nIt carries these, which you approve\n\nKind\n\t\nName\n\n\nFacility\n\t\nZiziwork Retail Warehouse\n\n\nStaff member\n\t\nCommerce Store staff\n\n\nInventory facility\n\t\nZIRET_WH\n\n\nTax gateway\n\t\nLOCAL\nName of the clone\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nCategories\nFacilities\nStaff\nEmails\nSettings\nI approve the facilities, staff and gateways it carries\nClone",
+          "notifications": []
+        },
+        {
+          "step": "Exactly one submitted clone opened",
+          "path": "/qapps/Commerce/Stores/StoreDetail",
+          "visibleText": "Store\nStores\nStore groups\n100000\nDecember clone review checkout\n\nZiziwork Retail & Wholesale · USD · en_US\n\nchecklist\n3 things to fix\nChanged 2026-12-04 17:55\nmap\nView map\nmore_horiz\nMore\narrow_drop_down\nGeneral\nSites\nFacilities\nStaff\nEmails\nOrder checks\nSearch and content\nSettings\nHistory\nReadiness\nexpand_less\nCheck\n\t\nState\n\t\nFinding\n\t\n\n\nOrganization\n\t\nReady\n\t\nSells for an internal organization\n\t\n \n\n\nCurrency\n\t\nReady\n\t\nPrices in USD\n\t\n \n\n\nSite\n\t\nTo fix\n\t\nNo site sells from this store; a site operator mounts the shop for it\n\t\nbuild\n Fix\n\n\nFulfillment\n\t\nReady\n\t\nShips from its facilities\n\t\n \n\n\nTax\n\t\nReady\n\t\nTaxed through LOCAL\n\t\n \n\n\nOrder notice\n\t\nReady\n\t\nCustomers get an order confirmation\n\t\n \n\n\nPayments\n\t\nTo fix\n\t\nNo payment gateway takes the store's payments\n\t\nbuild\n Fix\n\n\nDelivery\n\t\nCheck\n\t\nNo shipping gateway rates its deliveries; a store of digital items only needs none\n\t\nbuild\n Fix\n\n\nSupport queue\n\t\nTo fix\n\t\nNo support queue is chosen for the store's customers\n\t\nbuild\n Fix\nGeneral\nexpand_less\nName\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nCurrency\nUnited States Dollar (USD)\ncancel\narrow_drop_down\nLanguage and region\nEnglish (United States)\ncancel\narrow_drop_down\nSales channel\narrow_drop_down\nApproval delay (minutes)\nTax gateway\nLocal gateway for sales tax calc\ncancel\narrow_drop_down\nEmail domain\nCustomers need the customer role\narrow_drop_down\nPromotions off by default\narrow_drop_down\nShipping calculation off by default\narrow_drop_down\nTax calculation off by default\narrow_drop_down\nReason for the change\nSave\nReservation\nopen_in_new\n Open in Warehouse\nexpand_less\n\nWarehouse sets how this store's orders reserve stock.\n\nInventory facility\nReservation order\nReserves\nRequire inventory",
+          "notifications": [
+            "check_circle\nCloned as December clone review checkout. It is unpublished, with no site; its readiness says what it needs.\nX"
+          ]
+        }
+      ]
+    },
+    {
+      "walk": "COM-04-clone-output",
+      "observation": {
+        "http": 200,
+        "visibleSummary": "December clone review checkout (100000)\n\nZiziwork Retail & Wholesale · as of 2026-12-04 18:22 · 3 things to fix\n\nReadiness\nItem\tValue\tState\nOrganization\tSells for an internal organization\tReady\nCurrency\tPrices in USD\tReady\nSite\tNo site sells from this store; a site operator mounts the shop for it\tTo fix\nFulfillment\tShips from its facilities\tReady\nTax\tTaxed through LOCAL\tReady\nOrder notice\tCustomers get an order confirmation\tReady\nPayments\tNo payment gateway takes the store's payments\tTo fix\nDelivery\tNo shipping gateway rates its deliveries; a store of digital items only needs none\tWarning\nSupport queue\tNo support queue is chosen for the store's customers\tTo fix\nGeneral\nItem\tValue\tState\nStore\tDecember clone review checkout (100000)\t\nOrganization\tZiziwork Retail & Wholesale\t\nCurrency\tUnited States Dollar\t\nLocale\ten_US\t\nSales channel\t\t\nInventory facility\tZiziwork Retail Warehouse\t\nRequires inventory\tYes\t\nReservation order\tFIFO Receive\t\nReservation\t\t\nTax gateway\tLocal gateway for sales tax calc\t\nRequires the customer role\t\t\nPromotions off by default\t\t\nShipping calculation off by default\t\t\nTax calculation off by default\t\t\nApproval delay (minutes)\t\t\nStore domain\t\t\nCustomer party rows\t0\t\nChanged\t2026-12-04 17:55\t\nSites\n\nNone.\n\nFacilities\nItem\tValue\tState\nZiziwork Retail Warehouse\tZIRET_WH\tCurrent\nStaff\nItem\tValue\tState\nCommerce Store staff\tStore staff\tCurrent\nEmails\nItem\tValue\tState\nCart Recovery\tZiziwork Retail Store notice\tCurrent\nInvoice Finalized\tZiziwork Retail Store notice\tCurrent\nOrder Approved\tZiziwork Retail Store notice\tCurrent\nOrder Placed\tZiziwork Retail Store notice\tCurrent\nShipment Delivered\tZiziwork Retail Store notice\tCurrent\nShipment Shipped\tZiziwork Retail Store notice\tCurrent\nOrder checks\n\nNone.\n\nSearch and content\n\nNone.\n\nSettings\nItem\tValue\tState\nShip Label From Company\tZiziwork Retail\tCurrent\nShip Label From Name\tZiziwork Retail Store\tCurrent\nCheckout\nItem\tValue\tState\nGuest or account checkout\tGuest or account\t\nDestinations\tAnywhere the rates deliver\t\nStock disclosure\tAvailability bands\t\nTerms acceptance\tRequired\t\nPurchase contact phone\tOptional\t\nSupport queue\tNone chosen\t\nTax gateway\tLocal gateway for sales tax calc\t\nTax display\tPrices exclude tax\t\nTax origin\tNot set\t",
+        "csvHttp": 200,
+        "csvBytes": 2455,
+        "csvHead": [
+          "Store configuration summary,December clone review checkout (100000)\r",
+          "As of,2026-12-04 18:22\r",
+          "Readiness,3 things to fix\r"
+        ],
+        "printAudit": {
+          "paper": "A4",
+          "pages": 2,
+          "nonemptyPages": 2,
+          "pageTextLengths": [
+            2987,
+            1447
+          ],
+          "readinessInPaper": true,
+          "sourceNameInPaper": true,
+          "cloneNameInPaper": true
+        }
+      }
+    },
+    {
+      "walk": "COM-04-finish-group",
+      "actor": "commerce.manager",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Renamed the group without changing the store membership",
+          "path": "/qapps/Commerce/Stores/StoreGroups",
+          "visibleText": "Stores\nStore groups\nStore groups\nadd\nNew group\nexpand_less\nGroup\n\t\nKind\n\t\nOrganization\n\t\nStores\n\n\nDecember regional store group\n\t\n\t\nZiziwork Retail & Wholesale\n\t\n1\nDecember regional store group\nexpand_less\nName\nKind\narrow_drop_down\nSave\n\nOf Ziziwork Retail & Wholesale\n\nStores\nadd\nAdd store\nexpand_less\nStore\n\t\nFrom\n\t\nThrough\n\t\nState\n\t\n\n\nZiziwork Retail Store\n\t\n2026-12-04 18:18\n\t\n\t\nCurrent\n\t\nblock\nEnd\nStaff\nperson_add\nAdd staff member\nexpand_less\nPerson\n\t\nRole\n\t\nFrom\n\t\nState\n\t\n\nNo staff member is named for this group.",
+          "notifications": [
+            "check_circle\nSaved the group December regional store group\nX"
+          ]
+        },
+        {
+          "step": "Added the first eligible person to the group",
+          "path": "/qapps/Commerce/Stores/StoreGroups",
+          "visibleText": "Stores\nStore groups\nStore groups\nadd\nNew group\nexpand_less\nGroup\n\t\nKind\n\t\nOrganization\n\t\nStores\n\n\nDecember regional store group\n\t\n\t\nZiziwork Retail & Wholesale\n\t\n1\nDecember regional store group\nexpand_less\nName\nKind\narrow_drop_down\nSave\n\nOf Ziziwork Retail & Wholesale\n\nStores\nadd\nAdd store\nexpand_less\nStore\n\t\nFrom\n\t\nThrough\n\t\nState\n\t\n\n\nZiziwork Retail Store\n\t\n2026-12-04 18:18\n\t\n\t\nCurrent\n\t\nblock\nEnd\nStaff\nperson_add\nAdd staff member\nexpand_less\nPerson\n\t\nRole\n\t\nFrom\n\t\nState\n\t\n\n\nAdmin Access administrator\n\t\nStore staff\n\t\n2026-12-04 18:21\n\t\nCurrent\n\t\nblock\nEnd",
+          "notifications": [
+            "check_circle\nSaved the group's staff member\nX",
+            "check_circle\nSaved the group December regional store group\nX"
+          ]
+        },
+        {
+          "step": "Ended the store membership with staff membership retained",
+          "path": "/qapps/Commerce/Stores/StoreGroups",
+          "visibleText": "Stores\nStore groups\nStore groups\nadd\nNew group\nexpand_less\nGroup\n\t\nKind\n\t\nOrganization\n\t\nStores\n\n\nDecember regional store group\n\t\n\t\nZiziwork Retail & Wholesale\n\t\n0\nDecember regional store group\nexpand_less\nName\nKind\narrow_drop_down\nSave\n\nOf Ziziwork Retail & Wholesale\n\nStores\nadd\nAdd store\nexpand_less\nStore\n\t\nFrom\n\t\nThrough\n\t\nState\n\t\n\n\nZiziwork Retail Store\n\t\n2026-12-04 18:18\n\t\n2026-12-04 18:21\n\t\nEnded\n\t\n \nStaff\nperson_add\nAdd staff member\nexpand_less\nPerson\n\t\nRole\n\t\nFrom\n\t\nState\n\t\n\n\nAdmin Access administrator\n\t\nStore staff\n\t\n2026-12-04 18:21\n\t\nCurrent\n\t\nblock\nEnd",
+          "notifications": [
+            "check_circle\nSaved the group's store\nX",
+            "check_circle\nSaved the group's staff member\nX",
+            "check_circle\nSaved the group December regional store group\nX"
+          ]
+        },
+        {
+          "step": "Ended the remaining individual membership",
+          "path": "/qapps/Commerce/Stores/StoreGroups",
+          "visibleText": "Stores\nStore groups\nStore groups\nadd\nNew group\nexpand_less\nGroup\n\t\nKind\n\t\nOrganization\n\t\nStores\n\n\nDecember regional store group\n\t\n\t\nZiziwork Retail & Wholesale\n\t\n0\nDecember regional store group\nexpand_less\nName\nKind\narrow_drop_down\nSave\n\nOf Ziziwork Retail & Wholesale\n\nStores\nadd\nAdd store\nexpand_less\nStore\n\t\nFrom\n\t\nThrough\n\t\nState\n\t\n\n\nZiziwork Retail Store\n\t\n2026-12-04 18:18\n\t\n2026-12-04 18:21\n\t\nEnded\n\t\n \nStaff\nperson_add\nAdd staff member\nexpand_less\nPerson\n\t\nRole\n\t\nFrom\n\t\nState\n\t\n\n\nAdmin Access administrator\n\t\nStore staff\n\t\n2026-12-04 18:21\n\t\nEnded\n\t\n ",
+          "notifications": [
+            "check_circle\nSaved the group's store\nX",
+            "check_circle\nSaved the group's staff member\nX\n2",
+            "check_circle\nSaved the group December regional store group\nX"
+          ]
+        }
+      ]
+    },
+    {
+      "walk": "COM-04-group-created",
+      "actor": "commerce.manager",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "New group saved with organization",
+          "path": "/qapps/Commerce/Stores/StoreGroups",
+          "visibleText": "Stores\nStore groups\nStore groups\nadd\nNew group\nexpand_less\nGroup\n\t\nKind\n\t\nOrganization\n\t\nStores\n\n\nDecember regional stores\n\t\n\t\nZiziwork Retail & Wholesale\n\t\n0\nDecember regional stores\nexpand_less\nName\nKind\narrow_drop_down\nSave\n\nOf Ziziwork Retail & Wholesale\n\nStores\nadd\nAdd store\nexpand_less\nStore\n\t\nFrom\n\t\nThrough\n\t\nState\n\t\n\nNo store is in this group.\n\nStaff\nperson_add\nAdd staff member\nexpand_less\nPerson\n\t\nRole\n\t\nFrom\n\t\nState\n\t\n\nNo staff member is named for this group.",
+          "notifications": [
+            "check_circle\nSaved the group December regional stores\nX"
+          ]
+        },
+        {
+          "step": "New group opened for memberships",
+          "path": "/qapps/Commerce/Stores/StoreGroups",
+          "visibleText": "Stores\nStore groups\nStore groups\nadd\nNew group\nexpand_less\nGroup\n\t\nKind\n\t\nOrganization\n\t\nStores\n\n\nDecember regional stores\n\t\n\t\nZiziwork Retail & Wholesale\n\t\n0\nDecember regional stores\nexpand_less\nName\nKind\narrow_drop_down\nSave\n\nOf Ziziwork Retail & Wholesale\n\nStores\nadd\nAdd store\nexpand_less\nStore\n\t\nFrom\n\t\nThrough\n\t\nState\n\t\n\nNo store is in this group.\n\nStaff\nperson_add\nAdd staff member\nexpand_less\nPerson\n\t\nRole\n\t\nFrom\n\t\nState\n\t\n\nNo staff member is named for this group.",
+          "notifications": [
+            "check_circle\nSaved the group December regional stores\nX"
+          ]
+        },
+        {
+          "step": "Added the authorized Retail store to the group",
+          "path": "/qapps/Commerce/Stores/StoreGroups",
+          "visibleText": "Stores\nStore groups\nStore groups\nadd\nNew group\nexpand_less\nGroup\n\t\nKind\n\t\nOrganization\n\t\nStores\n\n\nDecember regional stores\n\t\n\t\nZiziwork Retail & Wholesale\n\t\n1\nDecember regional stores\nexpand_less\nName\nKind\narrow_drop_down\nSave\n\nOf Ziziwork Retail & Wholesale\n\nStores\nadd\nAdd store\nexpand_less\nStore\n\t\nFrom\n\t\nThrough\n\t\nState\n\t\n\n\nZiziwork Retail Store\n\t\n2026-12-04 18:18\n\t\n\t\nCurrent\n\t\nblock\nEnd\nStaff\nperson_add\nAdd staff member\nexpand_less\nPerson\n\t\nRole\n\t\nFrom\n\t\nState\n\t\n\nNo staff member is named for this group.",
+          "notifications": [
+            "check_circle\nSaved the group's store\nX",
+            "check_circle\nSaved the group December regional stores\nX"
+          ]
+        },
+        {
+          "step": "Eligible membership control for staff",
+          "path": "/qapps/Commerce/Stores/StoreGroups",
+          "visibleText": "Add a staff member to December regional stores\nclose\nPerson\narrow_drop_down\nevent\nFrom\naccess_time\nAdd staff member",
+          "notifications": [
+            "check_circle\nSaved the group's store\nX",
+            "check_circle\nSaved the group December regional stores\nX"
+          ]
+        }
+      ]
+    },
+    {
+      "walk": "COM-04-group",
+      "actor": "commerce.manager",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Store group list",
+          "path": "/qapps/Commerce/Stores/StoreGroups",
+          "visibleText": "Stores\nStore groups\nStore groups\nadd\nNew group\nexpand_less\nGroup\n\t\nKind\n\t\nOrganization\n\t\nStores\n\nNo store group yet. A group gathers stores for reports and work done on several at once.",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "COM-04-interruption",
+      "actor": "commerce.manager",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Cloning choices before cancellation",
+          "path": "/qapps/Commerce/Stores/StoreDetail/General",
+          "visibleText": "Clone Ziziwork Retail Store\nclose\n\nThe clone starts unpublished, with no site, customers, promotions, gateways or credentials.\n\nSection\n\t\nCopied\n\t\nLeft out\n\t\n\n\nCategories\n\t\n8\n\t\n0\n\t\nIn effect or starting later\n\n\nEmails\n\t\n6\n\t\n0\n\t\nTheir templates are shared\n\n\nFacilities\n\t\n1\n\t\n0\n\t\n\n\nStaff\n\t\n1\n\t\n0\n\t\n\n\nSettings\n\t\n2\n\t\n2\n\t\nLocations and schedules are left out\n\n\nCustomer and other party rows\n\t\n0\n\t\n0\n\t\nNever copied\n\n\nPublished products\n\t\n0\n\t\n5\n\t\nThe clone starts unpublished\n\n\nPromotions\n\t\n0\n\t\n2\n\t\nNever copied\n\n\nPayment and shipping gateways, ship options\n\t\n0\n\t\n5\n\t\nSet the clone's checkout yourself\n\n\nOrder checks\n\t\n0\n\t\n0\n\t\nNot copied\n\n\nSearch and content bindings\n\t\n0\n\t\n3\n\t\nNot copied\n\n\nSite mounts\n\t\n0\n\t\n1\n\t\nA site operator mounts the clone\n\nIt carries these, which you approve\n\nKind\n\t\nName\n\n\nFacility\n\t\nZiziwork Retail Warehouse\n\n\nStaff member\n\t\nCommerce Store staff\n\n\nInventory facility\n\t\nZIRET_WH\n\n\nTax gateway\n\t\nLOCAL\nName of the clone\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nCategories\nFacilities\nStaff\nEmails\nSettings\nI approve the facilities, staff and gateways it carries\nClone",
+          "notifications": []
+        },
+        {
+          "step": "Canceled the clone on the original Retail store",
+          "path": "/qapps/Commerce/Stores/StoreDetail/General",
+          "visibleText": "Store\nStores\nStore groups\nPOPC_DEFAULT\nZiziwork Retail Store\n\nZiziwork Retail & Wholesale · USD · en_US\n\nchecklist\n1 thing to fix\nChanged 2026-12-04 17:55\nmap\nView map\nmore_horiz\nMore\narrow_drop_down\nGeneral\nSites\nFacilities\nStaff\nEmails\nOrder checks\nSearch and content\nSettings\nHistory\nReadiness\nexpand_less\nCheck\n\t\nState\n\t\nFinding\n\t\n\n\nOrganization\n\t\nReady\n\t\nSells for an internal organization\n\t\n \n\n\nCurrency\n\t\nReady\n\t\nPrices in USD\n\t\n \n\n\nSite\n\t\nReady\n\t\nSold on ZIZI_SHOP\n\t\n \n\n\nSite address\n\t\nReady\n\t\nEvery site has its address\n\t\n \n\n\nFulfillment\n\t\nReady\n\t\nShips from its facilities\n\t\n \n\n\nTax\n\t\nReady\n\t\nTaxed through LOCAL\n\t\n \n\n\nOrder notice\n\t\nReady\n\t\nCustomers get an order confirmation\n\t\n \n\n\nTheme\n\t\nReady\n\t\nEvery site shows a published theme\n\t\n \n\n\nScheduled publication\n\t\nReady\n\t\nEvery scheduled page, menu and redirect was published\n\t\n \n\n\nPayments\n\t\nReady\n\t\nCredit Card through Local Test: hosted page for Shop, approves a payment with a method (Hosted checkout, Saved methods, Off-session)\n\t\n \n\n\nDelivery\n\t\nReady\n\t\nDelivered by Own delivery\n\t\n \n\n\nLocal rates\n\t\nTo fix\n\t\nBound to the local gateway with no local rate: checkout would ship free; add rates\n\t\nbuild\n Fix\n\n\nTerms page\n\t\nReady\n\t\nEvery site has its published Terms page\n\t\n \n\n\nSupport queue\n\t\nReady\n\t\nCustomers' requests go to Support\n\t\n \n\n\nSupport pages\n\t\nReady\n\t\nEvery site's Support pages serve the store's organization\n\t\n \n\n\nHosted payment page\n\t\nReady\n\t\nShoppers pay on the provider's page (BOSS_COM_HOSTED)\n\t\n \n\n\nPayment reconciliation\n\t\nCheck\n\t\nPaused or missing: poll_PaymentGatewayDetails; pending payments are only reconciled when a payer returns\n\t\nbuild\n Fix\nGeneral\nexpand_less\nName\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nCurrency\nUnited States Dollar (USD)\ncancel\narrow_drop_down\nLanguage and region\nEnglish (United States)\ncancel\narrow_drop_down\nSales channel\narrow_drop_down\nApproval delay (minutes)\nTax gateway\nLocal gateway for sales tax calc\ncancel\narrow_drop_down\nEmail domain\nCustomers need the customer role\narrow_drop_down\nPromotions off by default\narrow_drop_down\nShipping calculation off by default\narrow_drop_down\nTax calculation off by default\narrow_drop_down\nReason for the change\nSave\nReservation\nopen_in_new\n Open in Warehouse\nexpand_less\n\nWarehouse sets how this store's orders reserve stock.\n\nInventory facility\nReservation order\nReserves\nRequire inventory",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "COM-04-new-group",
+      "actor": "commerce.manager",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Group creation choices",
+          "path": "/qapps/Commerce/Stores/StoreGroups",
+          "visibleText": "New store group\nclose\nName\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nKind\narrow_drop_down\nCreate group",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "COM-04-print-output",
+      "observation": {
+        "printStatus": 200,
+        "printType": "text/html;charset=UTF-8",
+        "visibleSummary": "Ziziwork Retail Store (POPC_DEFAULT)\n\nZiziwork Retail & Wholesale · as of 2026-12-04 18:10 · 1 thing to fix\n\nReadiness\nItem\tValue\tState\nOrganization\tSells for an internal organization\tReady\nCurrency\tPrices in USD\tReady\nSite\tSold on ZIZI_SHOP\tReady\nSite address\tEvery site has its address\tReady\nFulfillment\tShips from its facilities\tReady\nTax\tTaxed through LOCAL\tReady\nOrder notice\tCustomers get an order confirmation\tReady\nTheme\tEvery site shows a published theme\tReady\nScheduled publication\tEvery scheduled page, menu and redirect was published\tReady\nPayments\tCredit Card through Local Test: hosted page for Shop, approves a payment with a method (Hosted checkout, Saved methods, Off-session)\tReady\nDelivery\tDelivered by Own delivery\tReady\nLocal rates\tBound to the local gateway with no local rate: checkout would ship free; add rates\tTo fix\nTerms page\tEvery site has its published Terms page\tReady\nSupport queue\tCustomers' requests go to Support\tReady\nSupport pages\tEvery site's Support pages serve the store's organization\tReady\nHosted payment page\tShoppers pay on the provider's page (BOSS_COM_HOSTED)\tReady\nPayment reconciliation\tPaused or missing: poll_PaymentGatewayDetails; pending payments are only reconciled when a payer returns\tWarning\nGeneral\nItem\tValue\tState\nStore\tZiziwork Retail Store (POPC_DEFAULT)\t\nOrganization\tZiziwork Retail & Wholesale\t\nCurrency\tUnited States Dollar\t\nLocale\ten_US\t\nSales channel\t\t\nInventory facility\tZiziwork Retail Warehouse\t\nRequires inventory\tYes\t\nReservation order\tFIFO Receive\t\nReservation\t\t\nTax gateway\tLocal gateway for sales tax calc\t\nRequires the customer role\t\t\nPromotions off by default\t\t\nShipping calculation off by default\t\t\nTax calculation off by default\t\t\nApproval delay (minutes)\t\t\nStore domain\t\t\nCustomer party rows\t0\t\nChanged\t2026-12-04 17:55\t\nSites\nItem\tValue\tState\nZiziwork Retail Store (ZIZI_SHOP)\tshop.zizi.localhost/\tdisabled, Served\nFacilities\nItem\tValue\tState\nZiziwork Retail Warehouse\tZIRET_WH\tCurrent\nStaff\nItem\tValue\tState\nCommerce Store staff\tStore staff\tCurrent\nEmails\nItem\tValue\tState\nCart Recovery\tZiziwork Retail Store notice\tCurrent\nInvoice Finalized\tZiziwork Retail Store notice\tCurrent\nOrder Approved\tZiziwork Retail Store notice\tCurrent\nOrder Placed\tZiziwork Retail Store notice\tCurrent\nShipment Delivered\tZiziwork Retail Store notice\tCurrent\nShipment Shipped\tZiziwork Retail Store notice\tCurrent\nOrder checks\n\nNone.\n\nSearch and content\nItem\tValue\tState\nContent - Full Page\tPages of Ziziwork Retail Store\tCurrent\nTemplate - Information (home, product, etc)\tTemplates for Ziziwork Retail eCommerce\tCurrent\nTemplate - Interactive (checkout, profile, etc)\tTemplates for Ziziwork Retail eCommerce\tCurrent\nSettings\nItem\tValue\tState\nCart reminders topic list\t100000\tCurrent\nCheckout: support queue (one the organization offers)\tBOSS_CS_Q_SUPPORT\tCurrent\nShip Label From Company\tZiziwork Retail\tCurrent\nShip Label From Name\tZiziwork Retail Store\tCurrent\nCheckout\nItem\tValue\tState\nGuest or account checkout\tGuest or account\t\nDestinations\tAnywhere the rates deliver\t\nStock disclosure\tAvailability bands\t\nTerms acceptance\tRequired\t\nPurchase contact phone\tOptional\t\nSupport queue\tSupport\t\nShip option\tOwn delivery, Customer Pick Up\t\nShip option\tOwn delivery, Ground Parcel\t\nShip option\tOwn delivery, Next Day Standard\t\nShipping gateway\tOwn delivery · Local gateway for order shipping rate\t\nPayment gateway: Credit Card\tLocal Test: host",
+        "csvStatus": 200,
+        "csvType": "text/csv;charset=UTF-8",
+        "csvBytes": 4083,
+        "csvHead": [
+          "Store configuration summary,Ziziwork Retail Store (POPC_DEFAULT)\r",
+          "As of,2026-12-04 18:10\r",
+          "Readiness,1 thing to fix\r"
+        ],
+        "printAudit": {
+          "paper": "A4",
+          "pages": 3,
+          "nonemptyPages": 3,
+          "pageTextLengths": [
+            3611,
+            3422,
+            613
+          ],
+          "readinessInPaper": true,
+          "sourceNameInPaper": true,
+          "cloneNameInPaper": false
+        }
+      }
+    },
+    {
+      "walk": "COM-04-print",
+      "actor": "commerce.manager",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Retail source before an interrupted clone",
+          "path": "/qapps/Commerce/Stores/StoreDetail/General",
+          "visibleText": "Store\nStores\nStore groups\nPOPC_DEFAULT\nZiziwork Retail Store\n\nZiziwork Retail & Wholesale · USD · en_US\n\nchecklist\n1 thing to fix\nChanged 2026-12-04 17:55\nmap\nView map\nmore_horiz\nMore\narrow_drop_down\nGeneral\nSites\nFacilities\nStaff\nEmails\nOrder checks\nSearch and content\nSettings\nHistory\nReadiness\nexpand_less\nCheck\n\t\nState\n\t\nFinding\n\t\n\n\nOrganization\n\t\nReady\n\t\nSells for an internal organization\n\t\n \n\n\nCurrency\n\t\nReady\n\t\nPrices in USD\n\t\n \n\n\nSite\n\t\nReady\n\t\nSold on ZIZI_SHOP\n\t\n \n\n\nSite address\n\t\nReady\n\t\nEvery site has its address\n\t\n \n\n\nFulfillment\n\t\nReady\n\t\nShips from its facilities\n\t\n \n\n\nTax\n\t\nReady\n\t\nTaxed through LOCAL\n\t\n \n\n\nOrder notice\n\t\nReady\n\t\nCustomers get an order confirmation\n\t\n \n\n\nTheme\n\t\nReady\n\t\nEvery site shows a published theme\n\t\n \n\n\nScheduled publication\n\t\nReady\n\t\nEvery scheduled page, menu and redirect was published\n\t\n \n\n\nPayments\n\t\nReady\n\t\nCredit Card through Local Test: hosted page for Shop, approves a payment with a method (Hosted checkout, Saved methods, Off-session)\n\t\n \n\n\nDelivery\n\t\nReady\n\t\nDelivered by Own delivery\n\t\n \n\n\nLocal rates\n\t\nTo fix\n\t\nBound to the local gateway with no local rate: checkout would ship free; add rates\n\t\nbuild\n Fix\n\n\nTerms page\n\t\nReady\n\t\nEvery site has its published Terms page\n\t\n \n\n\nSupport queue\n\t\nReady\n\t\nCustomers' requests go to Support\n\t\n \n\n\nSupport pages\n\t\nReady\n\t\nEvery site's Support pages serve the store's organization\n\t\n \n\n\nHosted payment page\n\t\nReady\n\t\nShoppers pay on the provider's page (BOSS_COM_HOSTED)\n\t\n \n\n\nPayment reconciliation\n\t\nCheck\n\t\nPaused or missing: poll_PaymentGatewayDetails; pending payments are only reconciled when a payer returns\n\t\nbuild\n Fix\nGeneral\nexpand_less\nName\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nCurrency\nUnited States Dollar (USD)\ncancel\narrow_drop_down\nLanguage and region\nEnglish (United States)\ncancel\narrow_drop_down\nSales channel\narrow_drop_down\nApproval delay (minutes)\nTax gateway\nLocal gateway for sales tax calc\ncancel\narrow_drop_down\nEmail domain\nCustomers need the customer role\narrow_drop_down\nPromotions off by default\narrow_drop_down\nShipping calculation off by default\narrow_drop_down\nTax calculation off by default\narrow_drop_down\nReason for the change\nSave\nReservation\nopen_in_new\n Open in Warehouse\nexpand_less\n\nWarehouse sets how this store's orders reserve stock.\n\nInventory facility\nReservation order\nReserves\nRequire inventory",
+          "notifications": []
+        },
+        {
+          "step": "Source store actions",
+          "path": "/qapps/Commerce/Stores/StoreDetail/General",
+          "visibleText": "Store\nStores\nStore groups\nPOPC_DEFAULT\nZiziwork Retail Store\n\nZiziwork Retail & Wholesale · USD · en_US\n\nchecklist\n1 thing to fix\nChanged 2026-12-04 17:55\nmap\nView map\nmore_horiz\nMore\narrow_drop_down\nGeneral\nSites\nFacilities\nStaff\nEmails\nOrder checks\nSearch and content\nSettings\nHistory\nReadiness\nexpand_less\nCheck\n\t\nState\n\t\nFinding\n\t\n\n\nOrganization\n\t\nReady\n\t\nSells for an internal organization\n\t\n \n\n\nCurrency\n\t\nReady\n\t\nPrices in USD\n\t\n \n\n\nSite\n\t\nReady\n\t\nSold on ZIZI_SHOP\n\t\n \n\n\nSite address\n\t\nReady\n\t\nEvery site has its address\n\t\n \n\n\nFulfillment\n\t\nReady\n\t\nShips from its facilities\n\t\n \n\n\nTax\n\t\nReady\n\t\nTaxed through LOCAL\n\t\n \n\n\nOrder notice\n\t\nReady\n\t\nCustomers get an order confirmation\n\t\n \n\n\nTheme\n\t\nReady\n\t\nEvery site shows a published theme\n\t\n \n\n\nScheduled publication\n\t\nReady\n\t\nEvery scheduled page, menu and redirect was published\n\t\n \n\n\nPayments\n\t\nReady\n\t\nCredit Card through Local Test: hosted page for Shop, approves a payment with a method (Hosted checkout, Saved methods, Off-session)\n\t\n \n\n\nDelivery\n\t\nReady\n\t\nDelivered by Own delivery\n\t\n \n\n\nLocal rates\n\t\nTo fix\n\t\nBound to the local gateway with no local rate: checkout would ship free; add rates\n\t\nbuild\n Fix\n\n\nTerms page\n\t\nReady\n\t\nEvery site has its published Terms page\n\t\n \n\n\nSupport queue\n\t\nReady\n\t\nCustomers' requests go to Support\n\t\n \n\n\nSupport pages\n\t\nReady\n\t\nEvery site's Support pages serve the store's organization\n\t\n \n\n\nHosted payment page\n\t\nReady\n\t\nShoppers pay on the provider's page (BOSS_COM_HOSTED)\n\t\n \n\n\nPayment reconciliation\n\t\nCheck\n\t\nPaused or missing: poll_PaymentGatewayDetails; pending payments are only reconciled when a payer returns\n\t\nbuild\n Fix\nGeneral\nexpand_less\nName\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nCurrency\nUnited States Dollar (USD)\ncancel\narrow_drop_down\nLanguage and region\nEnglish (United States)\ncancel\narrow_drop_down\nSales channel\narrow_drop_down\nApproval delay (minutes)\nTax gateway\nLocal gateway for sales tax calc\ncancel\narrow_drop_down\nEmail domain\nCustomers need the customer role\narrow_drop_down\nPromotions off by default\narrow_drop_down\nShipping calculation off by default\narrow_drop_down\nTax calculation off by default\narrow_drop_down\nReason for the change\nSave\nReservation\nopen_in_new\n Open in Warehouse\nexpand_less\n\nWarehouse sets how this store's orders reserve stock.\n\nInventory facility\nReservation order\nReserves\nRequire inventory",
+          "notifications": []
+        }
+      ]
+    }
+  ]
+}

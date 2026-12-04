@@ -1,0 +1,15 @@
+{
+  "actor": "review.expiring.buyer",
+  "viewport": {
+    "width": 1680,
+    "height": 1000
+  },
+  "route": "/qapps/Purchasing/Home",
+  "body": "Purchasing\nUnsourced requests\n1\nadd_task\nRFQs due\n0\nrequest_quote\nQuotes to compare\n0\ncompare_arrows\nQuotes expiring\n0\ntimer\nShortfalls\n0\nproduction_quantity_limits\nDraft orders\n2\nedit_note\nApproved, not sent\n3\noutgoing_mail\nUnacknowledged orders\n1\nmark_email_unread\nLate receipts\n4\nschedule\nHeld bills\n0\nblock\n\nNo supply plan has been calculated yet: Replenishment's supply planning recalculates it.\n\nMy work\nexpand_less\nDocument\n\t\nSupplier\n\t\nOwner\n\t\nDue\n\t\nAmount\n\t\nNext\n\n\nPurchase order 100000 · Portal demo shelving restock\n\t\nZiddleman & Sons Suppliers Inc.\n\t\n\t\n2026-12-04 18:19\n\t\n$480.00\n\t\nSend to the supplier\n\n\nPurchase order BOSS_PUR_PO_RCV · Late restock\n\t\nZiddleman & Sons Suppliers Inc.\n\t\n\t\n\t\n$90.00\n\t\nSend to the supplier\n\n\nPurchase order BOSS_WH_PO\n\t\nZiddleman & Sons Suppliers Inc.\n\t\n\t\n\t\n$180.00\n\t\nSend to the supplier\n\n\nSource purchase request BOSS_PUR_REQ_A · Workshop fasteners\n\t\n\t\n\t\n2026-11-25 05:00\n\t\n\t\nSource the request\nSpend\nSpend report\nexpand_less\n\nCommitted and billed, last three months, as of 2026-12-04 18:19. They are separate measures.\n\nLeft out: Landed costs are not in these amounts until Accounting allocates them.\n\nMonth\n\t\nCurrency\n\t\nCommitted\n\t\nBilled\n\n\n2026-12\n\t\nUSD\n\t\n$480.00\n\t\n$0.00\n\n\n2026-11\n\t\nUSD\n\t\n$480.00\n\t\n$0.00\n\n\n2026-10\n\t\nUSD\n\t\n$482.00\n\t\n$0.00",
+  "dialogs": [],
+  "notices": [],
+  "errors": [],
+  "creates": [
+    "Draft orders\n2\nedit_note"
+  ]
+}

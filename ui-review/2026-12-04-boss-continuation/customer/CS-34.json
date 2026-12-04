@@ -1,0 +1,75 @@
+{
+  "activity": "CS-34",
+  "observations": [
+    {
+      "walk": "CS-34-ended-role",
+      "observation": {
+        "method": "isolated BOSS screen transition and persisted case history",
+        "actor": "previously authorized manager",
+        "clockPreviewVisible": true,
+        "pendingChangeAfterEndingRole": "PERMISSION_DENIED",
+        "matchingClockEvents": 0
+      }
+    },
+    {
+      "walk": "CS-34-ordinary-queue-membership",
+      "observation": {
+        "method": "isolated authorized BOSS screen transition and worklist under the regular agent",
+        "actorMakingMembershipChanges": "Service administrator",
+        "case": "BOSS_CS_CASE_PRIVACY",
+        "beforeMembership": false,
+        "afterAddingMembership": true,
+        "afterEndingMembership": false,
+        "ordinaryCaseStillListed": true
+      }
+    },
+    {
+      "walk": "CS-34-reader-visibility",
+      "observation": {
+        "actor": "customerservice.read",
+        "section": false,
+        "onlyMaskedSuffix": false,
+        "literalValueExposed": false,
+        "customer": true,
+        "supportInformation": true
+      }
+    },
+    {
+      "walk": "CS-34-reader",
+      "actor": "customerservice.read",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Same prepared customer, normal Service overview",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceOverview",
+          "visibleText": "Customer\nCustomers\nJoe Public\n\nPerson · CustJqp · Ziziwork Retail & Wholesale\n\nNew case\nadd\nmore_horiz\nMore\narrow_drop_down\nOpen cases\n0\nsupport_agent\nOpen orders\n4\nreceipt_long\nOpen invoices\n1\nrequest_quote\nHeld orders\n1\npause_circle\nOverview\nCases\nOrders and shipments\nBilling\nActivities\nService\nFiles\nContact information\nexpand_less\nKind\n\t\nValue\n\t\nPurpose\n\n\nEmail Address\n\t\n[fixture address]\n\t\nEmailPrimary\n\n\nPhone Number\n\t\n1 702 234-5678\n\t\nPhonePrimary\n\n\nPostal Address\n\t\nJoe Q. Public, 1350 E. Flamingo Rd., Las Vegas, 89119\n\t\nPostalPrimary\nContacts · 0\nexpand_less\nName\n\t\nRole\n\t\nEmail\n\nNo contact people.\n\nOrders on hold\nexpand_less\nOrder BOSS_CS_SO_HELD\n\nThe hold and its reason show on the order; a credit hold is released in Accounting.",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-34-receivables-visibility",
+      "observation": {
+        "actor": "customerservice.returnsar",
+        "section": true,
+        "onlyMaskedSuffix": true,
+        "literalValueExposed": false,
+        "customer": true,
+        "supportInformation": true
+      }
+    },
+    {
+      "walk": "CS-34-receivables",
+      "actor": "customerservice.returnsar",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Same prepared customer, normal Service overview",
+          "path": "/qapps/CustomerService/Customers/Customer360/ServiceOverview",
+          "visibleText": "Customer\nCustomers\nJoe Public\n\nPerson · CustJqp · Ziziwork Retail & Wholesale\n\nNew case\nadd\nmore_horiz\nMore\narrow_drop_down\nOpen cases\n0\nsupport_agent\nOpen orders\n4\nreceipt_long\nOpen invoices\n1\nrequest_quote\nHeld orders\n1\npause_circle\nOverview\nCases\nOrders and shipments\nBilling\nReturns\nActivities\nService\nFiles\nContact information\nexpand_less\nKind\n\t\nValue\n\t\nPurpose\n\n\nEmail Address\n\t\n[fixture address]\n\t\nEmailPrimary\n\n\nPhone Number\n\t\n1 702 234-5678\n\t\nPhonePrimary\n\n\nPostal Address\n\t\nJoe Q. Public, 1350 E. Flamingo Rd., Las Vegas, 89119\n\t\nPostalPrimary\nContacts · 0\nexpand_less\nName\n\t\nRole\n\t\nEmail\n\nNo contact people.\n\nOrders on hold\nexpand_less\nOrder BOSS_CS_SO_HELD\n\nThe hold and its reason show on the order; a credit hold is released in Accounting.\n\nIdentifications and tax registrations\nexpand_less\nType\n\t\nNumber\n\t\nExpires\n\n\nDun and Bradstreet DUNS\n\t\n•••• 6724\n\t\nTax authority\n\t\nTax id",
+          "notifications": []
+        }
+      ]
+    }
+  ]
+}

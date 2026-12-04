@@ -1,0 +1,2563 @@
+[
+  {
+    "reviewIds": "CS-15",
+    "component": "mr-mantle",
+    "scenario": "AccountingDelivery",
+    "featureFilter": "a paid invoice copy",
+    "suite": "targeted regression",
+    "exit": 1,
+    "note": "The attempted setup changed status before settlement. Applying an actual payment corrected the fixture; the genuine original refusal was separately captured in the browser on the delivered order.",
+    "checks": [
+      {
+        "sourceSpec": "mr-mantle.AccountingDelivery",
+        "feature": "a paid invoice copy uses the already issued PDF and preserves its settled status",
+        "result": "error",
+        "seconds": "0.557"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-15",
+    "component": "mr-mantle",
+    "scenario": "AccountingDelivery",
+    "featureFilter": "a paid invoice copy",
+    "suite": "targeted regression",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-mantle.AccountingDelivery",
+        "feature": "a paid invoice copy uses the already issued PDF and preserves its settled status",
+        "result": "pass",
+        "seconds": "0.695"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-15",
+    "component": "mr-mantle",
+    "scenario": "AccountingDelivery",
+    "featureFilter": "a paid invoice copy",
+    "suite": "targeted regression",
+    "exit": 1,
+    "note": "The attempted setup changed status before settlement. Applying an actual payment corrected the fixture; the genuine original refusal was separately captured in the browser on the delivered order.",
+    "checks": [
+      {
+        "sourceSpec": "mr-mantle.AccountingDelivery",
+        "feature": "a paid invoice copy uses the already issued PDF and preserves its settled status",
+        "result": "error",
+        "seconds": "0.529"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-15",
+    "component": "mr-mantle",
+    "scenario": "AccountingDelivery",
+    "featureFilter": "a paid invoice copy",
+    "suite": "targeted regression",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-mantle.AccountingDelivery",
+        "feature": "a paid invoice copy uses the already issued PDF and preserves its settled status",
+        "result": "pass",
+        "seconds": "0.611"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-15",
+    "component": "mr-mantle",
+    "scenario": "AccountingDelivery",
+    "featureFilter": "",
+    "suite": "targeted regression",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-mantle.AccountingDelivery",
+        "feature": "the print is Mantle's template over get#InvoicePrintInfo, with the lines and total",
+        "result": "pass",
+        "seconds": "0.346"
+      },
+      {
+        "sourceSpec": "mr-mantle.AccountingDelivery",
+        "feature": "send#Invoice finalizes, freezes its PDF and sends each valid address past a bad one",
+        "result": "pass",
+        "seconds": "0.345"
+      },
+      {
+        "sourceSpec": "mr-mantle.AccountingDelivery",
+        "feature": "a paid invoice copy uses the already issued PDF and preserves its settled status",
+        "result": "pass",
+        "seconds": "0.222"
+      },
+      {
+        "sourceSpec": "mr-mantle.AccountingDelivery",
+        "feature": "the same key and request answer the first result without sending, another request with it is refused",
+        "result": "pass",
+        "seconds": "0.086"
+      },
+      {
+        "sourceSpec": "mr-mantle.AccountingDelivery",
+        "feature": "a stale or unreviewed version is refused before anything is issued or sent",
+        "result": "pass",
+        "seconds": "0.104"
+      },
+      {
+        "sourceSpec": "mr-mantle.AccountingDelivery",
+        "feature": "an address the mail server does not take stays queued and a retry keeps the one message",
+        "result": "pass",
+        "seconds": "0.112"
+      },
+      {
+        "sourceSpec": "mr-mantle.AccountingDelivery",
+        "feature": "supporting file choices carry versions for a sender only",
+        "result": "pass",
+        "seconds": "0.104"
+      },
+      {
+        "sourceSpec": "mr-mantle.AccountingDelivery",
+        "feature": "the files sent are the bytes reviewed, frozen as immutable copies the source changes do not reach",
+        "result": "pass",
+        "seconds": "0.117"
+      },
+      {
+        "sourceSpec": "mr-mantle.AccountingDelivery",
+        "feature": "a foreign, stale, missing or remote file and the count and size limits refuse before issue",
+        "result": "pass",
+        "seconds": "0.380"
+      },
+      {
+        "sourceSpec": "mr-mantle.AccountingDelivery",
+        "feature": "an issued file cannot be removed, changed, replaced or aliased, while a supporting file stays editable",
+        "result": "pass",
+        "seconds": "0.040"
+      },
+      {
+        "sourceSpec": "mr-mantle.AccountingDelivery",
+        "feature": "a batch does each invoice on its own, names the stale one and keeps its result",
+        "result": "pass",
+        "seconds": "0.150"
+      },
+      {
+        "sourceSpec": "mr-mantle.AccountingDelivery",
+        "feature": "a store's finalized notice is sent once, and not for an invoice send#Invoice issued",
+        "result": "pass",
+        "seconds": "0.409"
+      },
+      {
+        "sourceSpec": "mr-mantle.AccountingDelivery",
+        "feature": "statements are by customer and currency, for a receivables editor",
+        "result": "pass",
+        "seconds": "0.354"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-22",
+    "component": "mr-boss",
+    "scenario": "AccountingPaymentRefunds",
+    "featureFilter": "a refund through the gateway dialog delivers",
+    "suite": "targeted regression",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.AccountingPaymentRefunds",
+        "feature": "a refund through the gateway dialog delivers a refund payment linked to the captured payment",
+        "result": "pass",
+        "seconds": "1.820"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-22",
+    "component": "mr-mantle",
+    "scenario": "AccountingReturns",
+    "featureFilter": "gateway refunds run after the settlement commits",
+    "suite": "targeted regression",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-mantle.AccountingReturns",
+        "feature": "gateway refunds run after the settlement commits: a decline, no answer and a pending answer each keep the credit",
+        "result": "pass",
+        "seconds": "0.518"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-08 COM-09 COM-13",
+    "component": "mr-boss",
+    "scenario": "CommerceAssortmentWalk",
+    "featureFilter": "moving a category two stores show",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CommerceAssortmentWalk",
+        "feature": "moving a category two stores show names both; a cycle is refused",
+        "result": "pass",
+        "seconds": "0.125"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-08 COM-13",
+    "component": "mr-boss",
+    "scenario": "CommerceAssortmentWalk",
+    "featureFilter": "publishing the virtual product",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CommerceAssortmentWalk",
+        "feature": "publishing the virtual product publishes its saleable variants, the preview lists them; another store is unchanged",
+        "result": "pass",
+        "seconds": "0.227"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-09",
+    "component": "mr-boss",
+    "scenario": "CommerceAssortmentWalk",
+    "featureFilter": "the terminal twin's Move down",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CommerceAssortmentWalk",
+        "feature": "the terminal twin's Move down and the tree view's moves give the same tree",
+        "result": "pass",
+        "seconds": "0.532"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-29 COM-30",
+    "component": "mr-boss",
+    "scenario": "CommerceChannelsScenario",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CommerceChannelsScenario",
+        "feature": "the channel operator binds the demo store; it is enabled only once the operator has set its credentials",
+        "result": "pass",
+        "seconds": "0.324"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceChannelsScenario",
+        "feature": "orders arrive over the API's intake and are made",
+        "result": "pass",
+        "seconds": "0.509"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceChannelsScenario",
+        "feature": "an import with a duplicate and a conflict makes one order for the duplicate, quarantines the conflict and finishes the rest",
+        "result": "pass",
+        "seconds": "0.139"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceChannelsScenario",
+        "feature": "retrying the failed order once its product is sold keeps its identity and makes its order once",
+        "result": "pass",
+        "seconds": "0.117"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceChannelsScenario",
+        "feature": "Integrations, IntegrationDetail and ChannelImport show it to the channel operator (qvt, artifact authorization on)",
+        "result": "pass",
+        "seconds": "0.546"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-05 COM-06 COM-07",
+    "component": "mr-boss",
+    "scenario": "CommerceCheckoutWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CommerceCheckoutWalk",
+        "feature": "readiness lists what blocks the demo store's checkout: the local gateway with no rate; the demo's Terms page holds",
+        "result": "pass",
+        "seconds": "0.377"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceCheckoutWalk",
+        "feature": "the manager adds local rates for two zones; the simulator quotes each and none for a third country",
+        "result": "pass",
+        "seconds": "0.741"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceCheckoutWalk",
+        "feature": "binding the organization's disabled gateway is refused and the store keeps its gateway; another organization is refused",
+        "result": "pass",
+        "seconds": "0.126"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceCheckoutWalk",
+        "feature": "CheckoutSettings opens for the manager in qvt and html with its readiness strip",
+        "result": "pass",
+        "seconds": "0.393"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-31",
+    "component": "mr-boss",
+    "scenario": "CommerceFeedsWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CommerceFeedsWalk",
+        "feature": "the channel operator starts, builds and publishes a feed of the demo store, and the Shop site serves it",
+        "result": "pass",
+        "seconds": "0.877"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceFeedsWalk",
+        "feature": "withdrawing a product takes the feed down until a build without it is published",
+        "result": "pass",
+        "seconds": "0.558"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceFeedsWalk",
+        "feature": "Channel health and Home's integration card show the store's feeds",
+        "result": "pass",
+        "seconds": "0.758"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-21",
+    "component": "mr-boss",
+    "scenario": "CommercePromotionsWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CommercePromotionsWalk",
+        "feature": "a promotion manager makes a 10% promotion that needs a code and a code limited to one use per customer",
+        "result": "pass",
+        "seconds": "0.702"
+      },
+      {
+        "sourceSpec": "mr-boss.CommercePromotionsWalk",
+        "feature": "the manager previews 50 codes with a prefix, then generates them, each its own code of the promotion",
+        "result": "pass",
+        "seconds": "0.166"
+      },
+      {
+        "sourceSpec": "mr-boss.CommercePromotionsWalk",
+        "feature": "the same customer's second placed order with the code is refused the discount; a later cart cannot take the code",
+        "result": "pass",
+        "seconds": "0.608"
+      },
+      {
+        "sourceSpec": "mr-boss.CommercePromotionsWalk",
+        "feature": "the expired code stays readable with its usage",
+        "result": "pass",
+        "seconds": "0.189"
+      },
+      {
+        "sourceSpec": "mr-boss.CommercePromotionsWalk",
+        "feature": "the reader reads the promotion and cannot start one; another organization's manager is refused it",
+        "result": "pass",
+        "seconds": "0.196"
+      },
+      {
+        "sourceSpec": "mr-boss.CommercePromotionsWalk",
+        "feature": "each Promotions screen opens for the manager",
+        "result": "pass",
+        "seconds": "0.569"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-25",
+    "component": "mr-boss",
+    "scenario": "CommerceRecoveryScenario",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CommerceRecoveryScenario",
+        "feature": "a signed-in shopper turns on cart reminders and leaves a cart; a guest leaves another; the manager turns recovery on",
+        "result": "pass",
+        "seconds": "1.437"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceRecoveryScenario",
+        "feature": "past the delay the job sends the shopper one notice and the guest none; a second run sends nothing more",
+        "result": "pass",
+        "seconds": "0.131"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceRecoveryScenario",
+        "feature": "in a fresh session the link asks the visitor to sign in, then restores the cart repriced for the shopper, once",
+        "result": "pass",
+        "seconds": "0.482"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-01 COM-32",
+    "component": "mr-boss",
+    "scenario": "CommerceReportsScenario",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CommerceReportsScenario",
+        "feature": "a placed order and its invoice of the demo store this month reach the sales index",
+        "result": "pass",
+        "seconds": "1.558"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceReportsScenario",
+        "feature": "Online sales for the demo store agrees with Mantle's order and invoice summaries for the same window",
+        "result": "pass",
+        "seconds": "0.352"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceReportsScenario",
+        "feature": "Home's strip shows the same totals as Online sales for the store and month",
+        "result": "pass",
+        "seconds": "0.571"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceReportsScenario",
+        "feature": "each reader sees only their stores",
+        "result": "pass",
+        "seconds": "0.295"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceReportsScenario",
+        "feature": "the CSV holds the same rows",
+        "result": "pass",
+        "seconds": "0.063"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceReportsScenario",
+        "feature": "the Reports screens render in qvt",
+        "result": "pass",
+        "seconds": "0.205"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-22",
+    "component": "mr-boss",
+    "scenario": "CommerceReviewsScenario",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CommerceReviewsScenario",
+        "feature": "a buyer reviews a delivered item with a photo; it waits for approval",
+        "result": "pass",
+        "seconds": "0.424"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceReviewsScenario",
+        "feature": "the merchandiser approves and replies; the product page shows the reply and the photo and no private identity",
+        "result": "pass",
+        "seconds": "0.323"
+      },
+      {
+        "sourceSpec": "mr-boss.CommerceReviewsScenario",
+        "feature": "deciding another review leaves this one alone; the buyer's edit returns it to pending and out of the average",
+        "result": "pass",
+        "seconds": "0.171"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-14",
+    "component": "mr-boss",
+    "scenario": "CommerceSitePagesWalk",
+    "featureFilter": "a designer drafts the returns policy",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CommerceSitePagesWalk",
+        "feature": "a designer drafts the returns policy, a publisher publishes it from a date, and the Forum's guidelines read as before",
+        "result": "pass",
+        "seconds": "0.386"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-07",
+    "component": "mr-boss",
+    "scenario": "CommerceStoresWalk",
+    "featureFilter": "a change of the store's tax gateway",
+    "exit": 1,
+    "suite": "named acceptance (screen/service process)",
+    "note": "This selection did not run all preceding record-creation or assignment features. Corrected replay with prerequisites is listed separately.",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CommerceStoresWalk",
+        "feature": "a change of the store's tax gateway is in its History with the user and reason",
+        "result": "error",
+        "seconds": "0.015"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-02 COM-03 COM-04",
+    "component": "mr-boss",
+    "scenario": "CommerceStoresWalk",
+    "featureFilter": "a manager creates a store",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CommerceStoresWalk",
+        "feature": "a manager creates a store with the organization's currency and no site, binds a facility from a date and a staff member",
+        "result": "pass",
+        "seconds": "0.558"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-02",
+    "component": "mr-boss",
+    "scenario": "CommerceStoresWalk",
+    "featureFilter": "a merchandiser reads StoreDetail",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CommerceStoresWalk",
+        "feature": "a merchandiser reads StoreDetail but cannot save; another organization's manager is refused POPC_DEFAULT",
+        "result": "pass",
+        "seconds": "1.130"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-04",
+    "component": "mr-boss",
+    "scenario": "CommerceStoresWalk",
+    "featureFilter": "cloning POPC_DEFAULT",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CommerceStoresWalk",
+        "feature": "cloning POPC_DEFAULT copies its categories, facilities and staff, not its customers' party rows, and starts unpublished",
+        "result": "pass",
+        "seconds": "0.256"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-07",
+    "component": "mr-boss",
+    "scenario": "CommerceStoresWalk",
+    "featureFilter": "a manager creates a store + a change of the store",
+    "suite": "scratch replay of two unchanged source features in declaration order",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "review-customer.LocalCommerceStoresWalkBranch",
+        "feature": "a manager creates a store with the organization's currency and no site, binds a facility from a date and a staff member",
+        "result": "pass",
+        "seconds": "0.660"
+      },
+      {
+        "sourceSpec": "review-customer.LocalCommerceStoresWalkBranch",
+        "feature": "a change of the store's tax gateway is in its History with the user and reason",
+        "result": "pass",
+        "seconds": "0.137"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-06 CS-07",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceAssignmentWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceAssignmentWalk",
+        "feature": "round robin between two agents skips the one outside their hours; two intakes at once take two slots",
+        "result": "pass",
+        "seconds": "0.647"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceAssignmentWalk",
+        "feature": "a rule with no eligible agent leaves the case unassigned and tells the manager; a reassignment keeps the clock",
+        "result": "pass",
+        "seconds": "0.414"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceAssignmentWalk",
+        "feature": "the team's reply with a tag and a status is previewed on CaseDetail and applied on confirmation; a personal reply is its owner's",
+        "result": "pass",
+        "seconds": "0.976"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceAssignmentWalk",
+        "feature": "a bulk reply mails each of three customers on its own thread; a failed delivery is retried by its message ID",
+        "result": "pass",
+        "seconds": "0.520"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-08",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceCases",
+    "featureFilter": "the mounted case correction",
+    "suite": "targeted regression",
+    "exit": 1,
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceCases",
+        "feature": "the mounted case correction persists the manager's due time and reason",
+        "result": "failure",
+        "seconds": "1.218"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-08",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceCases",
+    "featureFilter": "the mounted case correction",
+    "suite": "targeted regression",
+    "exit": 1,
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceCases",
+        "feature": "the mounted case correction persists the manager's due time and reason",
+        "result": "error",
+        "seconds": "0.922"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-08",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceCases",
+    "featureFilter": "the mounted case correction",
+    "suite": "targeted regression",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceCases",
+        "feature": "the mounted case correction persists the manager's due time and reason",
+        "result": "pass",
+        "seconds": "1.198"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-13",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceCases",
+    "featureFilter": "the service administrator can see queue creation",
+    "suite": "targeted regression",
+    "exit": 1,
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceCases",
+        "feature": "the service administrator can see queue creation and editing with populated offered types",
+        "result": "failure",
+        "seconds": "1.015"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-13",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceCases",
+    "featureFilter": "the service administrator can see queue creation",
+    "suite": "targeted regression",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceCases",
+        "feature": "the service administrator can see queue creation and editing with populated offered types",
+        "result": "pass",
+        "seconds": "1.023"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-08 CS-13",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceCases",
+    "featureFilter": "",
+    "suite": "targeted regression",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceCases",
+        "feature": "the demo requests are cases: their profiles, the Privacy request in the restricted Privacy queue",
+        "result": "pass",
+        "seconds": "0.002"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceCases",
+        "feature": "find#Cases by the user's queues: the agent's own and the team's, none for the reader, the Privacy case for its team only",
+        "result": "pass",
+        "seconds": "1.548"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceCases",
+        "feature": "apply#CaseBatch assigns the manager's selected cases and names another organization's Forbidden; a retry answers the first",
+        "result": "pass",
+        "seconds": "0.161"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceCases",
+        "feature": "Today: the agent's due case in Customer Service's source, not in Commons' request rows",
+        "result": "pass",
+        "seconds": "0.133"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceCases",
+        "feature": "the paths around a case: a requester's cancel, a resolve without SUPPORT_CASE_EDIT and a due date refused, a holder's routed",
+        "result": "pass",
+        "seconds": "0.193"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceCases",
+        "feature": "the settings reads: readiness, the queue tree and the teams, a team's change for its manager",
+        "result": "pass",
+        "seconds": "0.154"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceCases",
+        "feature": "NewCase asked for a type starts in an organization that service-enables it, else in the active one",
+        "result": "pass",
+        "seconds": "0.093"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceCases",
+        "feature": "CaseDetail's Customer Service section and NewCase's duplicate warning render for the agent (qvt)",
+        "result": "pass",
+        "seconds": "0.704"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceCases",
+        "feature": "the mounted case correction persists the manager's due time and reason",
+        "result": "pass",
+        "seconds": "0.124"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceCases",
+        "feature": "the service administrator can see queue creation and editing with populated offered types",
+        "result": "pass",
+        "seconds": "0.095"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-03",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceCasesWalk",
+    "featureFilter": "a customer contact's request",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceCasesWalk",
+        "feature": "a customer contact's request (as Chat files it) is a case in the Support queue; an employee's Commons request is not",
+        "result": "pass",
+        "seconds": "2.237"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-04",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceCasesWalk",
+    "featureFilter": "completing a case's work",
+    "exit": 1,
+    "suite": "named acceptance (screen/service process)",
+    "note": "This selection did not run all preceding record-creation or assignment features. Corrected replay with prerequisites is listed separately.",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceCasesWalk",
+        "feature": "completing a case's work tells its assignee and leaves the case open",
+        "result": "error",
+        "seconds": "2.022"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-04",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceCasesWalk",
+    "featureFilter": "the agent creates a case for Joe from NewCase + a bulk assignment of three cases + completing a case",
+    "suite": "scratch replay of three unchanged source features in declaration order",
+    "exit": 1,
+    "note": "This selection did not run all preceding record-creation or assignment features. Corrected replay with prerequisites is listed separately.",
+    "checks": [
+      {
+        "sourceSpec": "review-customer.LocalCustomerServiceCasesWalkBranch",
+        "feature": "the agent creates a case for Joe from NewCase after its duplicate warning, and opens it in CaseDetail",
+        "result": "pass",
+        "seconds": "1.718"
+      },
+      {
+        "sourceSpec": "review-customer.LocalCustomerServiceCasesWalkBranch",
+        "feature": "a bulk assignment of three cases, one of another organization, names it Forbidden and assigns the other two",
+        "result": "pass",
+        "seconds": "0.068"
+      },
+      {
+        "sourceSpec": "review-customer.LocalCustomerServiceCasesWalkBranch",
+        "feature": "completing a case's work tells its assignee and leaves the case open",
+        "result": "failure",
+        "seconds": "0.409"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-04",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceCasesWalk",
+    "featureFilter": "the agent creates a case for Joe from NewCase + the manager moves a case to Waiting + a bulk assignment of three cases + completing a case",
+    "suite": "scratch replay of four unchanged source features in declaration order",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "review-customer.LocalCustomerServiceCasesWalkBranch",
+        "feature": "the agent creates a case for Joe from NewCase after its duplicate warning, and opens it in CaseDetail",
+        "result": "pass",
+        "seconds": "1.976"
+      },
+      {
+        "sourceSpec": "review-customer.LocalCustomerServiceCasesWalkBranch",
+        "feature": "the manager moves a case to Waiting for customer on the board and back by the row action; the customer's label differs",
+        "result": "pass",
+        "seconds": "0.192"
+      },
+      {
+        "sourceSpec": "review-customer.LocalCustomerServiceCasesWalkBranch",
+        "feature": "a bulk assignment of three cases, one of another organization, names it Forbidden and assigns the other two",
+        "result": "pass",
+        "seconds": "0.082"
+      },
+      {
+        "sourceSpec": "review-customer.LocalCustomerServiceCasesWalkBranch",
+        "feature": "completing a case's work tells its assignee and leaves the case open",
+        "result": "pass",
+        "seconds": "0.480"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-04",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceCasesWalk",
+    "featureFilter": "the agent creates a case for Joe from NewCase + completing a case",
+    "suite": "scratch replay of two unchanged source features in declaration order",
+    "exit": 1,
+    "note": "This selection did not run all preceding record-creation or assignment features. Corrected replay with prerequisites is listed separately.",
+    "checks": [
+      {
+        "sourceSpec": "review-customer.LocalCustomerServiceCasesWalkBranch",
+        "feature": "the agent creates a case for Joe from NewCase after its duplicate warning, and opens it in CaseDetail",
+        "result": "pass",
+        "seconds": "1.869"
+      },
+      {
+        "sourceSpec": "review-customer.LocalCustomerServiceCasesWalkBranch",
+        "feature": "completing a case's work tells its assignee and leaves the case open",
+        "result": "error",
+        "seconds": "0.081"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-09",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceChannelsWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceChannelsWalk",
+        "feature": "mail to the support address is a case in Support timed by its received date, acknowledged once; a reply files on it",
+        "result": "pass",
+        "seconds": "0.319"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceChannelsWalk",
+        "feature": "an Auto-Submitted reply attaches and sends nothing; an unknown sender is held, then accepted as a case in ChannelRouting",
+        "result": "pass",
+        "seconds": "0.876"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceChannelsWalk",
+        "feature": "a queue's intake token is issued and revoked in ChannelRouting; a project's token still makes a project request",
+        "result": "pass",
+        "seconds": "0.310"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceChannelsWalk",
+        "feature": "a customer's chat message becomes a case on channel ScChat, and the agent logs a call on it from CaseDetail",
+        "result": "pass",
+        "seconds": "0.454"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceChannelsWalk",
+        "feature": "a forum topic escalated through PASS lands in Support, held for a member who is no customer until accepted; the agent's previewed public reply posts, no private note",
+        "result": "pass",
+        "seconds": "1.115"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-26 CS-27",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceFeedbackWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceFeedbackWalk",
+        "feature": "the administrator copies Retail's form, publishes it and sends it from Service defaults",
+        "result": "pass",
+        "seconds": "1.750"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceFeedbackWalk",
+        "feature": "resolving Joe's case makes one invitation, mailed only after the delay and once",
+        "result": "pass",
+        "seconds": "0.328"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceFeedbackWalk",
+        "feature": "Joe's page reads the form, never the case; he rates 2 with a comment, a repeat answers the first; bad links guide only",
+        "result": "pass",
+        "seconds": "0.033"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceFeedbackWalk",
+        "feature": "the low score's follow-up goes to the team's manager, who records it on ResponseDetail; the response cannot be changed",
+        "result": "pass",
+        "seconds": "0.142"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceFeedbackWalk",
+        "feature": "an answered question is ended, not deleted; a changed question is a successor from a date; results compare one period",
+        "result": "pass",
+        "seconds": "0.326"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-25",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceKnowledgeWalk",
+    "featureFilter": "CaseToArticle makes",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceKnowledgeWalk",
+        "feature": "CaseToArticle makes a redacted draft of Joe's case in the service space, unpublished and linked to the case",
+        "result": "pass",
+        "seconds": "0.839"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-24",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceKnowledgeWalk",
+    "featureFilter": "a Spanish reader",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceKnowledgeWalk",
+        "feature": "a Spanish reader's case suggests the Spanish article first; the agent links the English one and sends it; a draft is refused",
+        "result": "pass",
+        "seconds": "1.422"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-17 CS-18",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceOrderChangesWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceOrderChangesWalk",
+        "feature": "a short pick of the order awaiting pick is substituted with consent, approved by a manager and applied by the order desk",
+        "result": "pass",
+        "seconds": "4.007"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceOrderChangesWalk",
+        "feature": "a concurrent pick makes apply answer STOCK_CHANGED with the order unchanged; the open remainder's cancel then releases it",
+        "result": "pass",
+        "seconds": "0.739"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceOrderChangesWalk",
+        "feature": "between pack and ship the package is reopened, the line reduced and the invoice right after; a final pack invoice refuses",
+        "result": "pass",
+        "seconds": "1.193"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceOrderChangesWalk",
+        "feature": "a customer's cancel before approval with nothing reserved is applied at once only under customerImmediateCancel",
+        "result": "pass",
+        "seconds": "0.253"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceOrderChangesWalk",
+        "feature": "an approved price change is not applied here; a stale proposal names the current revision; a Credit hold stays",
+        "result": "pass",
+        "seconds": "0.903"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-15 CS-16",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceOrdersWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceOrdersWalk",
+        "feature": "the agent finds Joe by email, opens Customer360 with the open case and orders and no payment details, and a held order's reason read only",
+        "result": "pass",
+        "seconds": "1.136"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceOrdersWalk",
+        "feature": "an order id of another organization and a missing id give the same answer",
+        "result": "pass",
+        "seconds": "0.241"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceOrdersWalk",
+        "feature": "from OrderDetail the agent links the delivered order to a case and resends its confirmation twice: two records of one stored version",
+        "result": "pass",
+        "seconds": "0.617"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceOrdersWalk",
+        "feature": "InventoryAvailability of a product whose projection is not ready says unknown, never zero",
+        "result": "pass",
+        "seconds": "0.268"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceOrdersWalk",
+        "feature": "StockAtDate answers the quantity at a past cut-off for ZIRET_WH; another organization's facility is refused",
+        "result": "pass",
+        "seconds": "0.184"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceOrdersWalk",
+        "feature": "Product360 shows the warranty term and no cost or supplier price; a reader without price read sees no PriceExplain",
+        "result": "pass",
+        "seconds": "0.447"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-10 CS-11 CS-12",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceRelationsWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceRelationsWalk",
+        "feature": "merging two of Joe's cases keeps both histories, the kept case's clock and the source's breach; two customers' are refused",
+        "result": "pass",
+        "seconds": "2.602"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceRelationsWalk",
+        "feature": "a message split into a new case starts its clock at that message's receipt; the source stays open",
+        "result": "pass",
+        "seconds": "0.328"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceRelationsWalk",
+        "feature": "a reply 20 days after resolution makes a linked follow-up case; one within 14 days reopens",
+        "result": "pass",
+        "seconds": "0.398"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceRelationsWalk",
+        "feature": "auto-close sets the closed date and keeps the status; a rerun changes nothing",
+        "result": "pass",
+        "seconds": "0.272"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-28",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceReportsWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceReportsWalk",
+        "feature": "compliance and volumes: a cancelled case apart, an open one past due counted, a merged one counted once",
+        "result": "pass",
+        "seconds": "1.747"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceReportsWalk",
+        "feature": "response times give median and p90 in business and elapsed time with their counts",
+        "result": "pass",
+        "seconds": "0.596"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceReportsWalk",
+        "feature": "return analysis: amounts per currency, an open return counted as requested",
+        "result": "pass",
+        "seconds": "0.040"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceReportsWalk",
+        "feature": "a manager of the Support team sees only its queues, the administrator Privacy's too; the export has the same rows",
+        "result": "pass",
+        "seconds": "0.152"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-19 CS-20 CS-21 CS-22",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceReturnsWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceReturnsWalk",
+        "feature": "from the case the agent requests an RMA for the three filters under Retail's policy",
+        "result": "pass",
+        "seconds": "0.168"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceReturnsWalk",
+        "feature": "authorizing it makes the return shipment and no credit or replacement; the label, and a retry answers it",
+        "result": "pass",
+        "seconds": "0.644"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceReturnsWalk",
+        "feature": "the W agent receives one unit and a second rejected at the dock, then the last unit in a second box",
+        "result": "pass",
+        "seconds": "0.550"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceReturnsWalk",
+        "feature": "inspection releases one unit and scraps the other; the agent alone reads them with no action",
+        "result": "pass",
+        "seconds": "0.412"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceReturnsWalk",
+        "feature": "two drafts cannot together return more than was shipped; with no policy manual review; a receiptless credit needs RETURN_CREDIT_APPROVE",
+        "result": "pass",
+        "seconds": "0.298"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-08 CS-13",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceSlaWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceSlaWalk",
+        "feature": "a case received Friday 16:30 with a holiday Monday is due for first response Tuesday, as SlaSimulation said",
+        "result": "pass",
+        "seconds": "1.466"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceSlaWalk",
+        "feature": "an internal note and a failed send do not meet first response; a sent reply does",
+        "result": "pass",
+        "seconds": "0.040"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceSlaWalk",
+        "feature": "waiting for the customer pauses resolution from CaseDetail; an internal hold does not",
+        "result": "pass",
+        "seconds": "0.216"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceSlaWalk",
+        "feature": "a status change through Projects' triage is recorded on the case; Commons' due date edit is refused on it",
+        "result": "pass",
+        "seconds": "0.249"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceSlaWalk",
+        "feature": "a reopen starts a new resolution episode and keeps the first breach",
+        "result": "pass",
+        "seconds": "0.227"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceSlaWalk",
+        "feature": "a scan with one failing clock names it and warns the rest",
+        "result": "pass",
+        "seconds": "0.131"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceSlaWalk",
+        "feature": "a policy row started later leaves an open case on the row it began with",
+        "result": "pass",
+        "seconds": "0.125"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-29",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceSummaryWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceSummaryWalk",
+        "feature": "the customer copy holds no note or internal file; the internal summary holds both; each is labeled and linked from the case",
+        "result": "pass",
+        "seconds": "0.978"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceSummaryWalk",
+        "feature": "Send to the customer stores the customer copy on the case and mails Joe once; another address and a reader are refused",
+        "result": "pass",
+        "seconds": "0.462"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-31 CS-32 CS-33",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceSupportWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceSupportWalk",
+        "feature": "the JoeDist contact sees and replies on its own case; its administrator sees the customer's; Joe sees only his own",
+        "result": "pass",
+        "seconds": "1.542"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceSupportWalk",
+        "feature": "a signed-in customer reads Retail's help and rates an article once per view; a visitor reads no customer article",
+        "result": "pass",
+        "seconds": "0.300"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceSupportWalk",
+        "feature": "the Support queue's public form files a request that reads no case; the manager is offered Invite to support",
+        "result": "pass",
+        "seconds": "0.294"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-03 CS-14",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceTemplatesWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceTemplatesWalk",
+        "feature": "a Defective product case of equipment needs its serial: NewCase's submit without it is refused, then the case keeps its values",
+        "result": "pass",
+        "seconds": "2.060"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceTemplatesWalk",
+        "feature": "an internal field never reaches the customer-visible variant of the template or of the case's values",
+        "result": "pass",
+        "seconds": "0.114"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceTemplatesWalk",
+        "feature": "the administrator builds a template in CaseTemplates; a dependency cycle is refused",
+        "result": "pass",
+        "seconds": "0.445"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceTemplatesWalk",
+        "feature": "a template changed from a date leaves an earlier case's values readable as submitted, with the form as it was",
+        "result": "pass",
+        "seconds": "0.278"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceTemplatesWalk",
+        "feature": "TemplatePreview renders for the desktop and phone (qvt) and the terminal (tui)",
+        "result": "pass",
+        "seconds": "0.207"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-23",
+    "component": "mr-boss",
+    "scenario": "CustomerServiceWarrantyWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.CustomerServiceWarrantyWalk",
+        "feature": "a claim from Delivered items shows coverage from the ship date plus the 12-month term, with its source",
+        "result": "pass",
+        "seconds": "2.073"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceWarrantyWalk",
+        "feature": "a claim past its coverage is refused as covered, rejected by the agent, and approved as goodwill by the manager",
+        "result": "pass",
+        "seconds": "0.462"
+      },
+      {
+        "sourceSpec": "mr-boss.CustomerServiceWarrantyWalk",
+        "feature": "the covered claim's repair finishing tells the agent and leaves the case open; a replacement goes through a return",
+        "result": "pass",
+        "seconds": "0.619"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-06",
+    "component": "mr-mantle",
+    "scenario": "EventCheckIn",
+    "featureFilter": "an entry code checks a confirmed place",
+    "suite": "targeted regression",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-mantle.EventCheckIn",
+        "feature": "an entry code checks a confirmed place in once and a second scan answers the first; refused tickets name their reason",
+        "result": "pass",
+        "seconds": "0.688"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-34",
+    "component": "review-customer",
+    "scenario": "LocalCaseRoleExpiry",
+    "featureFilter": "a permitted manager previews",
+    "suite": "targeted local scenario replay",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "review-customer.LocalCaseRoleExpiry",
+        "feature": "a permitted manager previews the case clock, then the ended role no longer permits the pending correction",
+        "result": "pass",
+        "seconds": "1.561"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-22",
+    "component": "review-customer",
+    "scenario": "LocalClosedReturn",
+    "suite": "targeted local service replay",
+    "fixture": "Shipped and paid sale, received approved RMA, Treasury settlement preview and fiscal closure before the same request is posted.",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "review-customer.LocalClosedReturn",
+        "feature": "the receivables holder cannot post their reviewed return when its fiscal period closes",
+        "result": "pass",
+        "seconds": "0.386"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-05",
+    "component": "review-customer",
+    "scenario": "LocalFailedReplyBytes",
+    "suite": "targeted local scenario replay",
+    "fixture": "The original loopback refusal and built-in capture retry, plus a comparison of the captured subject and HTML body with the original failed message.",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "review-customer.LocalFailedReplyBytes",
+        "feature": "a failed delivery keeps its failed state and is retried by its message ID without a second reply",
+        "result": "pass",
+        "seconds": "0.163"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-01",
+    "component": "review-customer",
+    "scenario": "LocalHomeOutage",
+    "suite": "targeted local screen/provider replay",
+    "fixture": "Isolated local outage of queue-count service, with Home rendered as the usual service agent before, during and after recovery.",
+    "exit": 1,
+    "checks": [
+      {
+        "sourceSpec": "review-customer.LocalHomeOutage",
+        "feature": "an isolated outage of queue counts leaves the agent's other Home panels and case intact",
+        "result": "failure",
+        "seconds": "0.807"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-01",
+    "component": "review-customer",
+    "scenario": "LocalHomeOutageRecovery",
+    "suite": "targeted local screen/provider replay",
+    "fixture": "Isolated local outage of queue-count service, with Home rendered as the usual service agent before, during and after recovery.",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "review-customer.LocalHomeOutageRecovery",
+        "feature": "the agent can use the ordinary Cases worklist and case detail while the Home queue aggregate is unavailable",
+        "result": "pass",
+        "seconds": "0.946"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-09",
+    "component": "review-customer",
+    "scenario": "LocalMarketingSmsCapture",
+    "derivedFrom": "mr-boss MarketingSmsScenario",
+    "suite": "targeted local screen-transition replay",
+    "fixtureChange": "Original four features and role transitions with a loopback capture replacing the closed port; strengthened assertion requires Sent for both consenting recipients.",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "review-customer.LocalMarketingSmsCapture",
+        "feature": "the administrator binds an SMS profile to Retail's messaging number, and it is ready",
+        "result": "pass",
+        "seconds": "0.241"
+      },
+      {
+        "sourceSpec": "review-customer.LocalMarketingSmsCapture",
+        "feature": "a text send to the consenting members shows its segment estimate at approval and goes to each of them",
+        "result": "pass",
+        "seconds": "0.818"
+      },
+      {
+        "sourceSpec": "review-customer.LocalMarketingSmsCapture",
+        "feature": "a member's STOP withdraws their consent and the next send leaves them out",
+        "result": "pass",
+        "seconds": "0.182"
+      },
+      {
+        "sourceSpec": "review-customer.LocalMarketingSmsCapture",
+        "feature": "an organization with no messaging number sees SMS not ready while its email sends work",
+        "result": "pass",
+        "seconds": "0.114"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-19",
+    "component": "review-customer",
+    "scenario": "LocalReturnRevision",
+    "suite": "targeted local service replay",
+    "fixture": "An administrator changes the permissible reason after the preview. The agent submits the reviewed request and the stored exception is checked.",
+    "exit": 1,
+    "note": "Initial receipt query used an incorrect entity name. The submission had run, but its stored decision could not be verified in this invocation.",
+    "checks": [
+      {
+        "sourceSpec": "review-customer.LocalReturnRevision",
+        "feature": "a newly disallowed reason is reevaluated when the agent submits the previously eligible return",
+        "result": "error",
+        "seconds": "0.263"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-19",
+    "component": "review-customer",
+    "scenario": "LocalReturnRevision",
+    "suite": "targeted local service replay",
+    "fixture": "An administrator changes the permissible reason after the preview. The agent submits the reviewed request and the stored exception is checked.",
+    "exit": 1,
+    "note": "The initial comparison expected a dated policy update to reuse its earlier row ID. The outcome and one stored exception were observed, and the corrected check compares the earlier and successor revisions.",
+    "checks": [
+      {
+        "sourceSpec": "review-customer.LocalReturnRevision",
+        "feature": "a newly disallowed reason is reevaluated when the agent submits the previously eligible return",
+        "result": "failure",
+        "seconds": "0.262"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-19",
+    "component": "review-customer",
+    "scenario": "LocalReturnRevision",
+    "suite": "targeted local service replay",
+    "fixture": "An administrator changes the permissible reason after the preview. The agent submits the reviewed request and the stored exception is checked.",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "review-customer.LocalReturnRevision",
+        "feature": "a newly disallowed reason is reevaluated when the agent submits the previously eligible return",
+        "result": "pass",
+        "seconds": "0.243"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-19",
+    "component": "review-customer",
+    "scenario": "LocalReturnWindow",
+    "suite": "targeted local service replay",
+    "fixture": "A 30-day shipped-line window is checked on either side of the deadline for the same invoice and return quantity.",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "review-customer.LocalReturnWindow",
+        "feature": "a shipped sale is initially eligible, then outside the applicable window on the later evaluation",
+        "result": "pass",
+        "seconds": "0.189"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-32 CS-33",
+    "component": "review-customer",
+    "scenario": "LocalSupportExpiry",
+    "suite": "targeted local scenario replay",
+    "fixture": "Own issued CaseView and OrderView on the anonymous public service, before and after expiry. Original SupportPortal fixture helpers.",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "review-customer.LocalSupportExpiry",
+        "feature": "the visitor uses the issued case and shipped-order links before and after their recorded expiry",
+        "result": "pass",
+        "seconds": "0.299"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-34",
+    "component": "review-customer",
+    "scenario": "LocalTeamMembership",
+    "featureFilter": "a newly assigned queue member",
+    "suite": "targeted local scenario replay",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "review-customer.LocalTeamMembership",
+        "feature": "a newly assigned queue member sees the existing case and loses it again after the administrator ends membership",
+        "result": "pass",
+        "seconds": "1.390"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-04",
+    "component": "mr-boss",
+    "scenario": "MarketingAutomationScenario",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.MarketingAutomationScenario",
+        "feature": "the welcome sequence is approved apart and activated; a new subscriber gets the welcome once though the event is read twice",
+        "result": "pass",
+        "seconds": "1.092"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingAutomationScenario",
+        "feature": "a pause holds the due tips; the resume sends them once, within the cap",
+        "result": "pass",
+        "seconds": "0.214"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingAutomationScenario",
+        "feature": "a subscriber who unsubscribes is stopped before the tips",
+        "result": "pass",
+        "seconds": "0.208"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingAutomationScenario",
+        "feature": "a store whose recovery sender is the cart automation sends one recovery for an abandoned cart, not two",
+        "result": "pass",
+        "seconds": "0.780"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-02",
+    "component": "mr-boss",
+    "scenario": "MarketingCalendarWalk",
+    "featureFilter": "the calendar shows the campaign's window",
+    "mode": "Chromium client",
+    "exit": 0,
+    "suite": "named acceptance client",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.client.MarketingCalendarWalk",
+        "feature": "the calendar shows the campaign's window, its scheduled send and its event",
+        "result": "skipped",
+        "seconds": "0.000"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-02",
+    "component": "mr-boss",
+    "scenario": "MarketingCalendarWalk",
+    "featureFilter": "the calendar shows the campaign's window",
+    "mode": "Chromium client",
+    "exit": 0,
+    "suite": "named acceptance client",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.client.MarketingCalendarWalk",
+        "feature": "the calendar shows the campaign's window, its scheduled send and its event",
+        "result": "skipped",
+        "seconds": "0.000"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-02",
+    "component": "mr-boss",
+    "scenario": "MarketingCalendarWalk",
+    "featureFilter": "the calendar shows the campaign's window",
+    "exit": 1,
+    "suite": "named acceptance (screen/service process)",
+    "note": "Invalid runner for a client spec. No checks ran. Corrected Chromium client invocation is separate.",
+    "checks": []
+  },
+  {
+    "reviewIds": "MKT-02",
+    "component": "mr-boss",
+    "scenario": "MarketingCampaignsWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.MarketingCampaignsWalk",
+        "feature": "the author plans a campaign with a budget and a manager, and asks for its approval",
+        "result": "pass",
+        "seconds": "0.470"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingCampaignsWalk",
+        "feature": "the approver approves it from Approvals",
+        "result": "pass",
+        "seconds": "0.274"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingCampaignsWalk",
+        "feature": "the author's later budget change returns it to review",
+        "result": "pass",
+        "seconds": "0.291"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingCampaignsWalk",
+        "feature": "a cost linked to an Accounting line shows in the actual cost once",
+        "result": "pass",
+        "seconds": "0.083"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingCampaignsWalk",
+        "feature": "the Ziziwork Services author can open none of it",
+        "result": "pass",
+        "seconds": "0.107"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-05",
+    "component": "mr-boss",
+    "scenario": "MarketingContentWalk",
+    "featureFilter": "a storeless landing page is published",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.MarketingContentWalk",
+        "feature": "a storeless landing page is published on the shop's Marketing mount and a visitor subscribes from it",
+        "result": "pass",
+        "seconds": "0.697"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-01",
+    "component": "mr-boss",
+    "scenario": "MarketingDispatchScenario",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.MarketingDispatchScenario",
+        "feature": "author, approver and dispatcher each do only their part",
+        "result": "pass",
+        "seconds": "1.050"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingDispatchScenario",
+        "feature": "a stop after a hand-off leaves one delivery uncertain; the dispatcher reconciles it and nothing is resent",
+        "result": "pass",
+        "seconds": "0.680"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingDispatchScenario",
+        "feature": "a duplicate bounce report changes no count",
+        "result": "pass",
+        "seconds": "0.060"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-08",
+    "component": "mr-boss",
+    "scenario": "MarketingExperimentScenario",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.MarketingExperimentScenario",
+        "feature": "an author sets up a two-variant test, an approver approves it and the dispatcher's release sends the two samples",
+        "result": "pass",
+        "seconds": "1.081"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingExperimentScenario",
+        "feature": "after the observation the dispatcher chooses and releases the winner once; an unsubscribed subscriber is not sent",
+        "result": "pass",
+        "seconds": "0.463"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-03",
+    "component": "mr-boss",
+    "scenario": "MarketingImportWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.MarketingImportWalk",
+        "feature": "a CSV of six contacts imports four pending by their evidence and names the malformed and the unsubscribed rows",
+        "result": "pass",
+        "seconds": "0.825"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingImportWalk",
+        "feature": "the run shows in Admin's Imports for a data operator who also holds the audience view, as a summary",
+        "result": "pass",
+        "seconds": "0.213"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingImportWalk",
+        "feature": "two lists merge into a third with their histories kept",
+        "result": "pass",
+        "seconds": "0.195"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-04",
+    "component": "mr-boss",
+    "scenario": "MarketingLeadScenario",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.MarketingLeadScenario",
+        "feature": "an author builds a lead form, routes it to Retail East with a lead rule and opens it on the shop",
+        "result": "pass",
+        "seconds": "2.284"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingLeadScenario",
+        "feature": "a visitor's lead form posted twice is one lead in East's queue with the campaign as its source",
+        "result": "pass",
+        "seconds": "0.112"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingLeadScenario",
+        "feature": "with Sales' intake failing the answer is kept, and the author's Try again makes the one lead",
+        "result": "pass",
+        "seconds": "0.180"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-05",
+    "component": "mr-boss",
+    "scenario": "MarketingPromotionsWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.MarketingPromotionsWalk",
+        "feature": "an author with Commerce's promotion permission links a promotion to the campaign and generates its codes from Marketing",
+        "result": "pass",
+        "seconds": "0.598"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingPromotionsWalk",
+        "feature": "an author without it opens no promotion screen, sees the link on CampaignDetail read only and cannot end it",
+        "result": "pass",
+        "seconds": "0.435"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingPromotionsWalk",
+        "feature": "Customer360 shows a contact's sends and registrations, and no order or Accounting figure to a user without their read",
+        "result": "pass",
+        "seconds": "0.183"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-06",
+    "component": "mr-boss",
+    "scenario": "MarketingRegistrationScenario",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.MarketingRegistrationScenario",
+        "feature": "a visitor registers free for the demo webinar, confirms it from the receipt, and its ticket carries the video link",
+        "result": "pass",
+        "seconds": "0.384"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingRegistrationScenario",
+        "feature": "two visitors race for the last seat: one is held, the other waitlisted",
+        "result": "pass",
+        "seconds": "0.161"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingRegistrationScenario",
+        "feature": "the paid registration confirms on the gateway's verified result, taxed by the organization's gateway with no store",
+        "result": "pass",
+        "seconds": "0.618"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingRegistrationScenario",
+        "feature": "an events manager cancels it from RegistrationDetail: the refund shows pending from Accounting and the waitlisted place is offered",
+        "result": "pass",
+        "seconds": "0.406"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingRegistrationScenario",
+        "feature": "with the Sales approval setting on, a paid registration shows pending with its place held until the order is approved",
+        "result": "pass",
+        "seconds": "0.261"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-07",
+    "component": "mr-boss",
+    "scenario": "MarketingReportsScenario",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.MarketingReportsScenario",
+        "feature": "an order from the campaign's link and one from its lead are each attributed once at placement",
+        "result": "pass",
+        "seconds": "0.100"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingReportsScenario",
+        "feature": "a partial refund reduces the attributed net once; the four reports reconcile to the recipients, events and orders",
+        "result": "pass",
+        "seconds": "0.281"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingReportsScenario",
+        "feature": "an order placed through a remote PASS (no local visit) is attributed by the visitor key's digest its checkout kept",
+        "result": "pass",
+        "seconds": "0.016"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingReportsScenario",
+        "feature": "an Insights reader with the report permission opens Campaign performance from the catalog; one without it does not see it",
+        "result": "pass",
+        "seconds": "0.321"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-01",
+    "component": "mr-boss",
+    "scenario": "MarketingSendWalk",
+    "featureFilter": "an author makes a send from a template",
+    "mode": "Chromium client",
+    "suite": "targeted regression client",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.client.MarketingSendWalk",
+        "feature": "an author makes a send from a template, the approver approves it, the dispatcher releases it and it is delivered",
+        "result": "pass",
+        "seconds": "7.837"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-09",
+    "component": "mr-boss",
+    "scenario": "MarketingSmsScenario",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "fixture": "Services has a disposable email list",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.MarketingSmsScenario",
+        "feature": "the administrator binds an SMS profile to Retail's messaging number, and it is ready",
+        "result": "pass",
+        "seconds": "0.252"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingSmsScenario",
+        "feature": "a text send to the consenting members shows its segment estimate at approval and goes to each of them",
+        "result": "pass",
+        "seconds": "0.970"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingSmsScenario",
+        "feature": "a member's STOP withdraws their consent and the next send leaves them out",
+        "result": "pass",
+        "seconds": "0.215"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingSmsScenario",
+        "feature": "an organization with no messaging number sees SMS not ready while its email sends work",
+        "result": "pass",
+        "seconds": "0.171"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-09",
+    "component": "mr-boss",
+    "scenario": "MarketingSmsScenario",
+    "featureFilter": "",
+    "exit": 1,
+    "suite": "named acceptance (screen/service process)",
+    "fixture": "Unmodified demo supplied no Services email list",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.MarketingSmsScenario",
+        "feature": "the administrator binds an SMS profile to Retail's messaging number, and it is ready",
+        "result": "pass",
+        "seconds": "0.306"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingSmsScenario",
+        "feature": "a text send to the consenting members shows its segment estimate at approval and goes to each of them",
+        "result": "pass",
+        "seconds": "1.089"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingSmsScenario",
+        "feature": "a member's STOP withdraws their consent and the next send leaves them out",
+        "result": "pass",
+        "seconds": "0.216"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingSmsScenario",
+        "feature": "an organization with no messaging number sees SMS not ready while its email sends work",
+        "result": "failure",
+        "seconds": "0.095"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-03",
+    "component": "mr-pass",
+    "scenario": "MarketingSubscribeHttp",
+    "featureFilter": "a visitor subscribes to one list",
+    "mode": "public HTTP client",
+    "suite": "named acceptance HTTP client",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-pass.client.MarketingSubscribeHttp",
+        "feature": "a visitor subscribes to one list; the scanner changes nothing; Confirm grants it alone; the preferences withdraw it",
+        "result": "pass",
+        "seconds": "0.386"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-06",
+    "component": "mr-boss",
+    "scenario": "MarketingSurveyWalk",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.MarketingSurveyWalk",
+        "feature": "an author builds a survey, publishes its questions, and publishes it by invitation and on the shop",
+        "result": "pass",
+        "seconds": "0.438"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingSurveyWalk",
+        "feature": "the invitation send is approved and released apart; Mira answers from her own link once",
+        "result": "pass",
+        "seconds": "0.986"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingSurveyWalk",
+        "feature": "an anonymous visitor answers the public form; a later option change leaves both responses as submitted; no case feedback",
+        "result": "pass",
+        "seconds": "0.249"
+      }
+    ]
+  },
+  {
+    "reviewIds": "MKT-10",
+    "component": "mr-boss",
+    "scenario": "MarketingTrackingScenario",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.MarketingTrackingScenario",
+        "feature": "the author makes a campaign link to the landing page and reads its address and QR code",
+        "result": "pass",
+        "seconds": "0.556"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingTrackingScenario",
+        "feature": "a visitor scans it and lands on the page, counted once by visitor key whatever page visits follow",
+        "result": "pass",
+        "seconds": "0.296"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingTrackingScenario",
+        "feature": "a consenting recipient's click shows on the send; a refusing recipient's direct link names no one",
+        "result": "pass",
+        "seconds": "0.156"
+      },
+      {
+        "sourceSpec": "mr-boss.MarketingTrackingScenario",
+        "feature": "Commerce's Home shows the store's visits",
+        "result": "pass",
+        "seconds": "0.103"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-15",
+    "component": "mr-pass",
+    "scenario": "ShopCatalog",
+    "featureFilter": "an old storefront path resolves",
+    "suite": "targeted regression",
+    "exit": 1,
+    "checks": [
+      {
+        "sourceSpec": "mr-pass.ShopCatalog",
+        "feature": "an old storefront path resolves its published redirect before returning not found",
+        "result": "failure",
+        "seconds": "0.033"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-15",
+    "component": "mr-pass",
+    "scenario": "ShopCatalog",
+    "featureFilter": "an old storefront path resolves",
+    "suite": "targeted regression",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-pass.ShopCatalog",
+        "feature": "an old storefront path resolves its published redirect before returning not found",
+        "result": "pass",
+        "seconds": "0.049"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-15",
+    "component": "mr-pass",
+    "scenario": "ShopCatalog",
+    "featureFilter": "",
+    "suite": "targeted regression",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-pass.ShopCatalog",
+        "feature": "an old storefront path resolves its published redirect before returning not found",
+        "result": "pass",
+        "seconds": "0.046"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopCatalog",
+        "feature": "each catalog page kind renders once through the published theme, with only public products",
+        "result": "pass",
+        "seconds": "0.155"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopCatalog",
+        "feature": "the catalog routes are public for a minute only for an anonymous request; a remote read is kept by generation",
+        "result": "pass",
+        "seconds": "0.058"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopCatalog",
+        "feature": "a product's text with a replacement pattern goes into the head as it is (SEC-PSF-87)",
+        "result": "pass",
+        "seconds": "0.017"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-06 COM-07",
+    "component": "mr-pass",
+    "scenario": "ShopCheckoutHttp",
+    "featureFilter": "a guest checks out a physical item through the hosted page",
+    "mode": "390 × 844 Chromium, public guest",
+    "suite": "named acceptance browser client",
+    "exit": 1,
+    "note": "The guest reached the paid order confirmation. The page-problem assertion failed on a 500 for the synthetic item image because the scratch bootstrap omitted the mr-marble asset component. Corrected fixture rerun passed.",
+    "checks": [
+      {
+        "sourceSpec": "mr-pass.client.ShopCheckoutHttp",
+        "feature": "a guest checks out a physical item through the hosted page and returns to the confirmation, at phone width",
+        "result": "error",
+        "seconds": "5.129"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-06 COM-07",
+    "component": "mr-pass",
+    "scenario": "ShopCheckoutHttp",
+    "featureFilter": "a guest checks out a physical item through the hosted page",
+    "mode": "390 × 844 Chromium, public guest",
+    "suite": "named acceptance browser client",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-pass.client.ShopCheckoutHttp",
+        "feature": "a guest checks out a physical item through the hosted page and returns to the confirmation, at phone width",
+        "result": "pass",
+        "seconds": "4.949"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-23 COM-26",
+    "component": "mr-pass",
+    "scenario": "ShopOrdersInCommerce",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-pass.ShopOrderScenarios",
+        "feature": "a guest buys a physical and a digital item; the digital line is paid, receipted and downloaded by its link only",
+        "result": "pass",
+        "seconds": "2.176"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopOrderScenarios",
+        "feature": "the guest's order link files a return request and a question; another order's cancel request is a proposal",
+        "result": "pass",
+        "seconds": "0.640"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopOrderScenarios",
+        "feature": "the guest registers with the purchase email: verified, the hub shows the order, its invoice and its case; unverified nothing",
+        "result": "pass",
+        "seconds": "0.404"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopOrderScenarios",
+        "feature": "a signed-in buyer adds a card through the hosted setup and an address; ending the card names its recurring order; a refund ends the download",
+        "result": "pass",
+        "seconds": "0.233"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopOrdersInCommerce",
+        "feature": "the physical, digital and mixed Shop orders show in Orders with their payment and fulfillment, and in Warehouse and Accounting",
+        "result": "pass",
+        "seconds": "1.871"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopOrdersInCommerce",
+        "feature": "the customer's question, return request and cancel request show in Requests, Returns and the order's badge, worked in Customer Service",
+        "result": "pass",
+        "seconds": "0.561"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopOrdersInCommerce",
+        "feature": "a capture that fails after placement shows the Payment hold, which the Commerce operator cannot release",
+        "result": "pass",
+        "seconds": "0.616"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopOrdersInCommerce",
+        "feature": "Order again on a past order makes a new open order at today's prices, with no payment",
+        "result": "pass",
+        "seconds": "0.160"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopOrdersInCommerce",
+        "feature": "each Orders and Customers screen opens for the operator",
+        "result": "pass",
+        "seconds": "0.347"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopFixtures",
+        "feature": "provision the demo Shop sites, their published products, ZIZI_SHOP theme and returns page",
+        "result": "pass",
+        "seconds": "1.380"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopFixtures",
+        "feature": "provision the shopper accounts, each with its own cart of one Demo Product One-Two on ZIZI_SHOP",
+        "result": "pass",
+        "seconds": "0.705"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopFixtures",
+        "feature": "provision checkout on ZIZI_SHOP: the hosted test gateway, the exception gateways, the terms page and a guide",
+        "result": "pass",
+        "seconds": "0.011"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-24",
+    "component": "mr-pass",
+    "scenario": "ShopPaymentScenarios",
+    "featureFilter": "an unknown outcome stays processing",
+    "exit": 1,
+    "suite": "named acceptance (screen/service process)",
+    "note": "Filtered run excluded required ShopFixtures setup.",
+    "checks": [
+      {
+        "sourceSpec": "mr-pass.ShopPaymentScenarios",
+        "feature": "an unknown outcome stays processing for a refreshed frontend and is reconciled once the provider answers",
+        "result": "error",
+        "seconds": "0.077"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopPaymentScenarios",
+        "feature": "an unknown outcome stays processing for a refreshed frontend and is reconciled once the provider answers",
+        "result": "error",
+        "seconds": "0.051"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-24",
+    "component": "mr-pass",
+    "scenario": "ShopPaymentScenarios",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-pass.ShopPaymentScenarios",
+        "feature": "a price changed during checkout asks for review; a second submit answers the first order (local and remote)",
+        "result": "pass",
+        "seconds": "0.786"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopPaymentScenarios",
+        "feature": "a price changed during checkout asks for review; a second submit answers the first order (local and remote)",
+        "result": "pass",
+        "seconds": "0.561"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopPaymentScenarios",
+        "feature": "an unknown outcome stays processing for a refreshed frontend and is reconciled once the provider answers",
+        "result": "pass",
+        "seconds": "0.908"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopPaymentScenarios",
+        "feature": "an unknown outcome stays processing for a refreshed frontend and is reconciled once the provider answers",
+        "result": "pass",
+        "seconds": "0.612"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopPaymentScenarios",
+        "feature": "a capture that fails after placement holds the order; the payment operator releases it",
+        "result": "pass",
+        "seconds": "0.504"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopPaymentScenarios",
+        "feature": "a placement refused after the provider approved keeps its payment and confirms nothing until the resolver releases it",
+        "result": "pass",
+        "seconds": "0.681"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopFixtures",
+        "feature": "provision the demo Shop sites, their published products, ZIZI_SHOP theme and returns page",
+        "result": "pass",
+        "seconds": "1.358"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopFixtures",
+        "feature": "provision the shopper accounts, each with its own cart of one Demo Product One-Two on ZIZI_SHOP",
+        "result": "pass",
+        "seconds": "0.656"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopFixtures",
+        "feature": "provision checkout on ZIZI_SHOP: the hosted test gateway, the exception gateways, the terms page and a guide",
+        "result": "pass",
+        "seconds": "0.019"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-28 COM-12",
+    "component": "mr-pass",
+    "scenario": "ShopSubscriptionsInCommerce",
+    "featureFilter": "",
+    "exit": 0,
+    "suite": "named acceptance (screen/service process)",
+    "checks": [
+      {
+        "sourceSpec": "mr-pass.ShopSubscriptionsInCommerce",
+        "feature": "a verified buyer subscribes; the subscription operator finds the contract and its screens open",
+        "result": "pass",
+        "seconds": "1.797"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopSubscriptionsInCommerce",
+        "feature": "a declined renewal retried by the operator resumes the failed occurrence with one charge",
+        "result": "pass",
+        "seconds": "0.429"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopSubscriptionsInCommerce",
+        "feature": "the operator cancels the contract's renewal and the paid term stays",
+        "result": "pass",
+        "seconds": "0.051"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopSubscriptionsInCommerce",
+        "feature": "a refund of one paid-access item revokes that source grant only",
+        "result": "pass",
+        "seconds": "0.046"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopFixtures",
+        "feature": "provision the demo Shop sites, their published products, ZIZI_SHOP theme and returns page",
+        "result": "pass",
+        "seconds": "1.389"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopFixtures",
+        "feature": "provision the shopper accounts, each with its own cart of one Demo Product One-Two on ZIZI_SHOP",
+        "result": "pass",
+        "seconds": "0.653"
+      },
+      {
+        "sourceSpec": "mr-pass.ShopFixtures",
+        "feature": "provision checkout on ZIZI_SHOP: the hosted test gateway, the exception gateways, the terms page and a guide",
+        "result": "pass",
+        "seconds": "0.016"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-06",
+    "component": "mr-mantle",
+    "scenario": "SupportAssignment",
+    "featureFilter": "two intakes at once take two slots",
+    "suite": "targeted regression",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-mantle.SupportAssignment",
+        "feature": "two intakes at once take two slots: the rule's cursor is locked with the assignment",
+        "result": "pass",
+        "seconds": "0.153"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-05 CS-30 CS-32",
+    "component": "mr-mantle",
+    "scenario": "SupportPortal",
+    "featureFilter": "a case shows outward messages",
+    "suite": "targeted regression",
+    "exit": 1,
+    "note": "This selection did not run all preceding record-creation or assignment features. Corrected replay with prerequisites is listed separately.",
+    "checks": [
+      {
+        "sourceSpec": "mr-mantle.SupportPortal",
+        "feature": "a case shows outward messages and shared files only, takes a reply, and is cancelled at its revision",
+        "result": "error",
+        "seconds": "0.024"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-33",
+    "component": "mr-mantle",
+    "scenario": "SupportPortal",
+    "featureFilter": "a return of a shipped order",
+    "suite": "targeted regression",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-mantle.SupportPortal",
+        "feature": "a return of a shipped order's eligible lines is requested, read through its RMA link and withdrawn before receipt",
+        "result": "pass",
+        "seconds": "0.399"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-05 CS-30 CS-32",
+    "component": "mr-mantle",
+    "scenario": "SupportPortal",
+    "featureFilter": "a contact files and sees its own cases + a case shows outward messages",
+    "suite": "scratch replay of two unchanged source features in declaration order",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "review-customer.LocalSupportPortalBranch",
+        "feature": "a contact files and sees its own cases, an administrator the customer's, the customer's own account its own",
+        "result": "pass",
+        "seconds": "0.849"
+      },
+      {
+        "sourceSpec": "review-customer.LocalSupportPortalBranch",
+        "feature": "a case shows outward messages and shared files only, takes a reply, and is cancelled at its revision",
+        "result": "pass",
+        "seconds": "0.298"
+      }
+    ]
+  },
+  {
+    "reviewIds": "CS-05",
+    "component": "mr-mantle",
+    "scenario": "SupportReplies",
+    "featureFilter": "a failed delivery keeps its failed state",
+    "suite": "targeted regression",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-mantle.SupportReplies",
+        "feature": "a failed delivery keeps its failed state and is retried by its message ID without a second reply",
+        "result": "pass",
+        "seconds": "0.158"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-17",
+    "component": "mr-mantle",
+    "scenario": "ThemeAuthoring",
+    "featureFilter": "a stale draft revision is refused",
+    "suite": "targeted regression",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-mantle.ThemeAuthoring",
+        "feature": "a stale draft revision is refused and changes nothing; a section move and a setting save advance the revision",
+        "result": "pass",
+        "seconds": "0.522"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-17",
+    "component": "mr-boss",
+    "scenario": "ThemeEditorWalk",
+    "featureFilter": "a dragged section and the same section moved with the keyboard",
+    "mode": "Chromium client",
+    "exit": 0,
+    "suite": "named acceptance client",
+    "checks": [
+      {
+        "sourceSpec": "mr-boss.client.ThemeEditorWalk",
+        "feature": "a dragged section and the same section moved with the keyboard end in the same order, and the draft saves it",
+        "result": "pass",
+        "seconds": "2.729"
+      }
+    ]
+  },
+  {
+    "reviewIds": "COM-20",
+    "component": "mr-mantle",
+    "scenario": "ThemeReleases",
+    "featureFilter": "publish pins the files",
+    "suite": "targeted regression",
+    "exit": 0,
+    "checks": [
+      {
+        "sourceSpec": "mr-mantle.ThemeReleases",
+        "feature": "publish pins the files and advances the revision and generation; restore switches back with an audit record",
+        "result": "pass",
+        "seconds": "0.598"
+      }
+    ]
+  }
+]

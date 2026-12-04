@@ -1,0 +1,31 @@
+{
+  "activity": "COM-05",
+  "observations": [
+    {
+      "walk": "COM-05-policy",
+      "actor": "commerce.manager",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Original checkout policy",
+          "path": "/qapps/Commerce/Settings/CheckoutSettings",
+          "visibleText": "Change the checkout policy\nclose\nCheckout as\nGuest or account\narrow_drop_down\nDestinations\nStock disclosure\nAvailability bands\narrow_drop_down\nTerms page\nBuyers accept it\narrow_drop_down\nPurchase contact phone\nOptional\narrow_drop_down\nSupport queue\nSupport\ncancel\narrow_drop_down\nevent\nFrom\naccess_time\nReason for the change\nSave policy",
+          "notifications": []
+        },
+        {
+          "step": "Persisted policy selection",
+          "path": "/qapps/Commerce/Settings/CheckoutSettings",
+          "visibleText": "Change the checkout policy\nclose\nCheckout as\nGuest or account\narrow_drop_down\nDestinations\nStock disclosure\nAvailability, backorder disclosed\narrow_drop_down\nTerms page\nBuyers accept it\narrow_drop_down\nPurchase contact phone\nOptional\narrow_drop_down\nSupport queue\nSupport\ncancel\narrow_drop_down\nevent\nFrom\naccess_time\nReason for the change\nSave policy",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "COM-05-terminal",
+      "actor": "commerce.manager",
+      "viewport": "120×40",
+      "actualTui": true,
+      "visibleText": "path \ntitle \nfocus none\noverlay login\n ≡                                                                                                            Fri 11:13\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n  (14 empty rows)\n                                       ┌─ Log in ──────────────────────────────┐\n                                       │ > Username . : [                    ] │\n                                       │   Code . . . : [                    ] │\n                                       │                                       │\n                                       │ Enter=Log in  Tab=Next  Esc=Cancel    │\n                                       └───────────────────────────────────────┘\n  (14 empty rows)\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse\n--- ok\npath \ntitle \nfocus none\noverlay login\n ≡                                                              "
+    }
+  ]
+}

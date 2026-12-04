@@ -1,0 +1,53 @@
+{
+  "id": "PPL-07-role-and-return",
+  "actors": [
+    "people.hr",
+    "people.manager",
+    "people.admin"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "workforce report",
+      "route": "/qapps/People/Reports",
+      "text": "Reports\nPeople's reports, each over the employers you may read: distinct people and employments are labelled, headcount is as of a date and turnover shows its denominator.\nReport\nHeadcount and turnover\nEmployer\nZiziwork Retail & Wholesale\ncancel\nBy\nEmployer\nFrom\nThrough\nShow report\nHeadcount and turnover\nEmployer: Ziziwork Retail & Wholesale; By organization\ndownload\nExport CSV\nHeadcount is distinct people with an employment in effect, at the start of the period and as of its end; joins and exits are employments begun and ended in the period, so a person employed by two employers counts once in headcount and twice in employments.\nTurnover is exits over the average headcount, (start + end) ÷ 2: 0 ÷ 7 = 0.0%\nEmployer\nHeadcount at start\nHeadcount at end\nEmployments at end\nJoins\nExits\nAverage headcount\nTurnover\nZiziwork Retail & Wholesale\n7\n7\n7\n0\n0\n7\n0.0%\nTotal: 7 people as of the end (7 at the start), 7 employments, 0 joins, 0 exits, turnover 0.0%."
+    },
+    {
+      "step": "Filters",
+      "fact": [
+        "Report\nHeadcount and turnover\narrow_drop_down",
+        "Employer\nZiziwork Retail & Wholesale\ncancel\narrow_drop_down",
+        "By\nEmployer\narrow_drop_down",
+        "event\nFrom",
+        "event\nThrough"
+      ]
+    },
+    {
+      "step": "employee directory",
+      "route": "/qapps/People/Employees/List",
+      "text": "Employees\nperson_add\nHire employee\nThe people of the employers you read, by their work identity. Private contacts, identifications and pay are not part of the directory.\nName\nEmployer\nManager\nAs of\nEnded employments\nInclude\nFind\nview_column\nColumns\ndownload\nExport\n1-7 / 7\nName\nEmployer\nJob title\nDepartment\nManager\nLocation\nWork email\nWork phone\nStarted\nEnded\nState\nGreta Haugen\nZiziwork Retail & Wholesale\ngreta.haugen@ziziwork.example\n+1 801 555-0141\n2019-02-04 14:00\nCurrent\nHannah Okafor\nZiziwork Retail & Wholesale\nStore manager\nGreta Haugen\nhannah.okafor@ziziwork.example\n+1 801 555-0142\n2021-03-01 14:00\nCurrent\nInes Varga\nZiziwork Retail & Wholesale\nStore Operations\nHannah Okafor\nines.varga@ziziwork.example\n+1 801 555-0144\n2022-09-05 13:00\nCurrent\nLeon Ferreira\nZiziwork Retail & Wholesale\nMerchandiser\nMerchandising\nleon.ferreira@ziziwork.example\n+1 801 555-0146\n2024-01-15 14:00\nCurrent\nPriya Natarajan\nZiziwork Retail & Wholesale\nGreta Haugen\npriya.natarajan@ziziwork.example\n+1 801 555-0148\n2020-08-17 13:00\nCurrent\nRafael Mbeki\nZiziwork Retail & Wholesale\nSales associate\nStore Operations\nHannah Okafor\nrafael.mbeki@ziziwork.example\n+1 801 555-0145\n2026-10-26 13:00\nCurrent\nTomas Lindqvist\nZiziwork Retail & Wholesale\nSales associate\nStore Operations\nHannah Okafor\ntomas.lindqvist@ziziwork.example\n+1 801 555-0143\n2023-06-12 13:00\nCurrent\n1-7 / 7"
+    },
+    {
+      "step": "employee detail",
+      "route": "/qapps/People/Employees/Employee360",
+      "text": "Tomas Lindqvist\nSales associate, Ziziwork Retail & Wholesale · Reports to Hannah Okafor\nCurrent\narrow_back\nEmployees\nswap_horiz\nChange employment\nedit\nEdit personal information\nOverview\nWork contact\nWork email\ntomas.lindqvist@ziziwork.example\nWork phone\n+1 801 555-0143\nEmployer\nJob title\nDepartment\nStarted\nState\nZiziwork Retail & Wholesale\nSales associate\nStore Operations\n2023-06-12 13:00\nCurrent\nAssigned equipment\nNo equipment is held.\nSkills and reviews\nQualifications\nSkills matrix\nSkill\nLevel\nFrom\nWhen\nCustomer service\n3 Proficient\nManager's evaluation\n2026-03-02 15:00\nPoint of sale\n3 Proficient\nSelf-declared\n2026-04-10 13:00\nNo qualification is recorded.\nResume\nadd\nAdd resume line\nNo resume line yet.\nClocking badge\nbadge\nIssue badge\nNo badge yet. Issue one so they can clock in and out at a clocking kiosk.\nPersonal information\nNo personal contact is recorded.\nTax and bank details are kept in payroll setup.\nEmergency contacts\nperson_add\nAdd contact\nNo emergency contact is recorded.\nEmployment history\nEmployer\nJob title\nStarted\nEnded\nReason\nState\nZiziwork Retail & Wholesale\nSales associate\n2023-06-12 13:00\nCurrent\nFrom\nThrough\nEmployer\nDepartment\nPosition\nManager\nWork location\nState\nBy\n2023-06-12 13:00\nZiziwork Retail & Wholesale\nStore Operations\nSales associate 1\nHannah Okafor\nWorking\nFiles and activity\nFiles and notes of this employment, seen only by HR of its employer.\nopen_in_new\nFiles (0)\nupload\nUpload\nNo files yet. Drop files here or use Upload.\nopen_in_new\nChatter\nEmployment BOSS_PPL_TOMAS_EMP\nforum\nDiscuss\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\nedit_note\nLog\nOnly people who can see this record\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nNo messages yet"
+    },
+    {
+      "step": "directory after back",
+      "route": "/qapps/People/Employees/List",
+      "text": "Employees\nperson_add\nHire employee\nThe people of the employers you read, by their work identity. Private contacts, identifications and pay are not part of the directory.\nName\nEmployer\nManager\nAs of\nEnded employments\nInclude\nFind\nview_column\nColumns\ndownload\nExport\n1-7 / 7\nName\nEmployer\nJob title\nDepartment\nManager\nLocation\nWork email\nWork phone\nStarted\nEnded\nState\nGreta Haugen\nZiziwork Retail & Wholesale\ngreta.haugen@ziziwork.example\n+1 801 555-0141\n2019-02-04 14:00\nCurrent\nHannah Okafor\nZiziwork Retail & Wholesale\nStore manager\nGreta Haugen\nhannah.okafor@ziziwork.example\n+1 801 555-0142\n2021-03-01 14:00\nCurrent\nInes Varga\nZiziwork Retail & Wholesale\nStore Operations\nHannah Okafor\nines.varga@ziziwork.example\n+1 801 555-0144\n2022-09-05 13:00\nCurrent\nLeon Ferreira\nZiziwork Retail & Wholesale\nMerchandiser\nMerchandising\nleon.ferreira@ziziwork.example\n+1 801 555-0146\n2024-01-15 14:00\nCurrent\nPriya Natarajan\nZiziwork Retail & Wholesale\nGreta Haugen\npriya.natarajan@ziziwork.example\n+1 801 555-0148\n2020-08-17 13:00\nCurrent\nRafael Mbeki\nZiziwork Retail & Wholesale\nSales associate\nStore Operations\nHannah Okafor\nrafael.mbeki@ziziwork.example\n+1 801 555-0145\n2026-10-26 13:00\nCurrent\nTomas Lindqvist\nZiziwork Retail & Wholesale\nSales associate\nStore Operations\nHannah Okafor\ntomas.lindqvist@ziziwork.example\n+1 801 555-0143\n2023-06-12 13:00\nCurrent\n1-7 / 7"
+    },
+    {
+      "step": "manager report scope",
+      "route": "/qapps/People/Reports",
+      "text": ""
+    },
+    {
+      "step": "employer preferences",
+      "route": "/qapps/People/Settings/Preferences",
+      "text": "Settings\nApproval rules\nLookups\nForms\nPreferences\nPreferences\nEach employer's People preferences; every change is kept with its reason.\nEmployer\nOpen\nEmployer\nClocking\nConfidential cases go to\nAccounting Demo Company\nClocking is off unless set for an employee\nNobody: a confidential case filed here is refused\nAccounting Demo Startup\nClocking is off unless set for an employee\nNobody: a confidential case filed here is refused\nZiziwork Human Resources\nClocking is off unless set for an employee\nNobody: a confidential case filed here is refused\nZiziwork Industries\nClocking is off unless set for an employee\nNobody: a confidential case filed here is refused\nZiziwork Retail & Wholesale\nClocking is off unless set for an employee\nPeople Case handler\nZiziwork Returns Center\nClocking is off unless set for an employee\nNobody: a confidential case filed here is refused\nZiziwork Sales\nClocking is off unless set for an employee\nNobody: a confidential case filed here is refused\nZiziwork Services\nClocking is off unless set for an employee\nNobody: a confidential case filed here is refused\nSet up in their own places\nLeave policiesHolidaysWorking schedulesApproval rulesChecklists"
+    }
+  ],
+  "finished": true
+}

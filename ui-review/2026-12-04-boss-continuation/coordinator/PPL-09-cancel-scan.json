@@ -1,0 +1,43 @@
+{
+  "id": "PPL-09-cancel-scan",
+  "actors": [
+    "admin.access"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "Registered kiosk landed",
+      "fact": {
+        "path": "/apps/People/Time/ClockingKiosk",
+        "cookiePresent": true
+      }
+    },
+    {
+      "step": "Kiosk controls",
+      "fact": [
+        [
+          "INPUT",
+          "Badge"
+        ],
+        [
+          "INPUT",
+          "PIN"
+        ],
+        [
+          "BUTTON",
+          "timer\nClock in or out"
+        ]
+      ]
+    },
+    {
+      "step": "Interrupted keyboard-wedge entry",
+      "fact": {
+        "digitsAfterEscape": 3,
+        "blankAfterReopen": true,
+        "punchRequests": 0
+      }
+    }
+  ],
+  "finished": true
+}

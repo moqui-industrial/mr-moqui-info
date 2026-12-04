@@ -1,0 +1,11 @@
+{
+  "build": "Release",
+  "role": "Commerce designer",
+  "workflow": "Read version history, open the older version, save its original text as a new draft and re-read the visitor version.",
+  "result": "The latest draft held the old text. Visitors still received the 45-day policy under the previous published version ID.",
+  "features": [
+    "a designer drafts the returns policy, a publisher publishes it from a date, and the Forum's guidelines read as before",
+    "The designer reopens the historical source and saves it as a new draft without changing the live version"
+  ],
+  "scheduling": "SitePages > a scheduled publication waits; the job publishes it as its author, and one whose author lost the grant stays unpublished with a readiness finding  PASSED (0.38s)"
+}

@@ -1,0 +1,4 @@
+MaintenanceDatedReview > labor is approved hours at the class's costing rate, the root's and the step's once; hours with no rate and unapproved hours are apart  PASSED (0.61s)
+2026-12-04 18:23:35.403  WARN   [main] core::script::host::logger  MAINT_DATED {"work":"100015","before":"120","after":"160","approvedEntries":2,"previousRate":40,"newRate":60}
+MaintenanceDatedReview > two approved entries on the same repair use the rates effective on their own work dates  PASSED (0.14s)
+3 features: 3 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 14.49s

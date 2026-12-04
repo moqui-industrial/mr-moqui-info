@@ -1,0 +1,132 @@
+{
+  "activity": "CS-13",
+  "observations": [
+    {
+      "walk": "CS-13-edited-queue",
+      "actor": "customerservice.admin",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Reopened the new queue and its editable effective settings",
+          "path": "/qapps/CustomerService/Settings/Queues",
+          "visibleText": "Queue December customer queue\nclose\nName\nWho sees its cases\nThe organization's service users\narrow_drop_down\nTeam\narrow_drop_down\nTypes it takes\narrow_drop_down\nFallback assignee\narrow_drop_down\nReason for the change\nSave from now",
+          "notifications": []
+        },
+        {
+          "step": "Dated queue configuration saved and displayed",
+          "path": "/qapps/CustomerService/Settings/Queues",
+          "visibleText": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nchevron_right\nQueues\nadd\nNew queue\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nexpand_less\nQueue\n\t\nWho sees its cases\n\t\nTeam\n\t\nTypes\n\t\nSince\n\t\n\n\nDecember returns queue\n\t\nThe organization's service users\n\t\n\t\nEvery service-enabled type\n\t\n4 Dec 2026\n\t\nedit\nEdit\nblock\nEnd\n\n\nPrivacy\n\t\nIts team only\n\t\nRetail privacy team\n\t\nPrivacy\n\t\n1 Jan 1970\n\t\nedit\nEdit\nblock\nEnd\n\n\nSupport\n\t\nIts team and the service managers\n\t\nRetail support team\n\t\nEvery service-enabled type\n\t\n1 Jan 1970\n\t\nedit\nEdit\nblock\nEnd",
+          "notifications": [
+            "check_circle\nSaved the queue December returns queue\nX"
+          ]
+        }
+      ]
+    },
+    {
+      "walk": "CS-13-material-readback",
+      "actor": "customerservice.admin",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Returned from Standard to Material and read the saved Draft customer label",
+          "path": "/qapps/CustomerService/Settings/StatusCategories",
+          "visibleText": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nchevron_right\nStatus categories\n\nDefault case workflow\n\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nStatuses\nexpand_less\nStatus\n\t\nAgents see\n\t\nCustomers see\n\t\nCategory\n\t\nSince\n\t\nActions\n\n\nDraft\n\t\nDraft\n\t\nDecember request received\n\t\nOpen\n\t\n4 Dec 2026\n\t\nedit\nEdit\n\n\nSubmitted\n\t\nNew\n\t\nReceived\n\t\nOpen\n\t\n1 Jan 1970\n\t\nedit\nEdit\n\n\nReviewed\n\t\nAccepted\n\t\nReceived\n\t\nOpen\n\t\n1 Jan 1970\n\t\nedit\nEdit\n\n\nIn Progress\n\t\nIn progress\n\t\nIn progress\n\t\nOpen\n\t\n1 Jan 1970\n\t\nedit\nEdit\n\n\nWaiting for customer\n\t\nWaiting for customer\n\t\nWaiting for your reply\n\t\nPaused\n\t\n1 Jan 1970\n\t\nedit\nEdit\n\n\nOn hold\n\t\nOn hold\n\t\nIn progress\n\t\nOpen\n\t\n1 Jan 1970\n\t\nedit\nEdit\n\n\nCompleted\n\t\nResolved\n\t\nResolved\n\t\nResolved\n\t\n1 Jan 1970\n\t\nedit\nEdit\n\n\nCancelled\n\t\nCancelled\n\t\nClosed\n\t\nCancelled\n\t\n1 Jan 1970\n\t\nedit\nEdit\nMoves\nadd\nAdd move\nexpand_less\nFrom\n\t\nTo\n\t\nNeeds\n\t\nActions\n\n\nSubmitted\n\t\nReviewed\n\t\n—\n\t\nblock\nRemove\n\n\nSubmitted\n\t\nIn Progress\n\t\n—\n\t\nblock\nRemove\n\n\nSubmitted\n\t\nWaiting for customer\n\t\n—\n\t\nblock\nRemove\n\n\nSubmitted\n\t\nOn hold\n\t\nreason\n\t\nblock\nRemove\n\n\nSubmitted\n\t\nCompleted\n\t\nresolution\n\t\nblock\nRemove\n\n\nSubmitted\n\t\nCancelled\n\t\nresolution, reason\n\t\nblock\nRemove\n\n\nReviewed\n\t\nIn Progress\n\t\n—\n\t\nblock\nRemove\n\n\nReviewed\n\t\nWaiting for customer\n\t\n—\n\t\nblock\nRemove\n\n\nReviewed\n\t\nOn hold\n\t\nreason\n\t\nblock\nRemove\n\n\nReviewed\n\t\nCompleted\n\t\nresolution\n\t\nblock\nRemove\n\n\nReviewed\n\t\nCancelled\n\t\nresolution, reason\n\t\nblock\nRemove\n\n\nIn Progress\n\t\nWaiting for customer\n\t\n—\n\t\nblock\nRemove\n\n\nIn Progress\n\t\nOn hold\n\t\nreason\n\t\nblock\nRemove\n\n\nIn Progress\n\t\nCompleted\n\t\nresolution\n\t\nblock\nRemove\n\n\nIn Progress\n\t\nCancelled\n\t\nresolution, reason\n\t\nblock\nRemove\n\n\nWaiting for customer\n\t\nIn Progress\n\t\n—\n\t\nblock\nRemove\n\n\nWaiting for customer\n\t\nCompleted\n\t\nresolution\n\t\nblock\nRemove\n\n\nWaiting for customer\n\t\nCancelled\n\t\nresolution, reason\n\t\nblock\nRemove\n\n\nOn hold\n\t\nIn Progress\n\t\n—\n\t\nblock\nRemove\n\n\nOn hold\n\t\nCompleted\n\t\nresolution\n\t\nblock\nRemove\n\n\nOn hold\n\t\nCancelled\n\t\nresolution, reason\n\t\nblock\nRemove\n\n\nCompleted\n\t\nIn Progress\n\t\nreason\n\t\nblock\nRemove",
+          "notifications": []
+        },
+        {
+          "step": "Status editor after reopening the saved mapping",
+          "path": "/qapps/CustomerService/Settings/StatusCategories",
+          "visibleText": "The status Draft\nclose\nAgents see\nCustomers see\nCategory\nOpen\narrow_drop_down\nNeeds a reason\nYes\nNo\nOrder\nSave from now",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-13-mode-comparison",
+      "observation": {
+        "label": "December request received",
+        "disabledFieldset": true,
+        "editable": false,
+        "route": "/qapps/CustomerService/Settings/StatusCategories"
+      }
+    },
+    {
+      "walk": "CS-13-queue-fixed",
+      "actor": "customerservice.admin",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Queues after recovery, including existing team and offered types",
+          "path": "/qapps/CustomerService/Settings/Queues",
+          "visibleText": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nchevron_right\nQueues\nadd\nNew queue\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nexpand_less\nQueue\n\t\nWho sees its cases\n\t\nTeam\n\t\nTypes\n\t\nSince\n\t\n\n\nPrivacy\n\t\nIts team only\n\t\nRetail privacy team\n\t\nPrivacy\n\t\n1 Jan 1970\n\t\nedit\nEdit\nblock\nEnd\n\n\nSupport\n\t\nIts team and the service managers\n\t\nRetail support team\n\t\nEvery service-enabled type\n\t\n1 Jan 1970\n\t\nedit\nEdit\nblock\nEnd",
+          "notifications": []
+        },
+        {
+          "step": "Canceled the queue without creating it",
+          "path": "/qapps/CustomerService/Settings/Queues",
+          "visibleText": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nchevron_right\nQueues\nadd\nNew queue\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nexpand_less\nQueue\n\t\nWho sees its cases\n\t\nTeam\n\t\nTypes\n\t\nSince\n\t\n\n\nPrivacy\n\t\nIts team only\n\t\nRetail privacy team\n\t\nPrivacy\n\t\n1 Jan 1970\n\t\nedit\nEdit\nblock\nEnd\n\n\nSupport\n\t\nIts team and the service managers\n\t\nRetail support team\n\t\nEvery service-enabled type\n\t\n1 Jan 1970\n\t\nedit\nEdit\nblock\nEnd",
+          "notifications": []
+        },
+        {
+          "step": "Created December customer queue",
+          "path": "/qapps/CustomerService/Settings/Queues",
+          "visibleText": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nchevron_right\nQueues\nadd\nNew queue\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nexpand_less\nQueue\n\t\nWho sees its cases\n\t\nTeam\n\t\nTypes\n\t\nSince\n\t\n\n\nDecember customer queue\n\t\nThe organization's service users\n\t\n\t\nEvery service-enabled type\n\t\n4 Dec 2026\n\t\nedit\nEdit\nblock\nEnd\n\n\nPrivacy\n\t\nIts team only\n\t\nRetail privacy team\n\t\nPrivacy\n\t\n1 Jan 1970\n\t\nedit\nEdit\nblock\nEnd\n\n\nSupport\n\t\nIts team and the service managers\n\t\nRetail support team\n\t\nEvery service-enabled type\n\t\n1 Jan 1970\n\t\nedit\nEdit\nblock\nEnd",
+          "notifications": [
+            "check_circle\nSaved the queue December customer queue\nX"
+          ]
+        }
+      ]
+    },
+    {
+      "walk": "CS-13-queues-before",
+      "observation": {
+        "actor": "customerservice.admin",
+        "mode": "Material Chromium",
+        "route": "/qapps/CustomerService/Settings/Queues",
+        "observed": "QueueSettings failed to render with TypeError: not a function. The service administrator could not start creating or editing a queue."
+      }
+    },
+    {
+      "walk": "CS-13-standard-result",
+      "observation": {
+        "http": 200,
+        "route": "/apps/CustomerService/Settings/StatusCategories",
+        "hasUpdatedMapping": true
+      }
+    },
+    {
+      "walk": "CS-13-unsaved-default-values",
+      "observation": {
+        "initialRetailDays": "14",
+        "unsavedRetailDays": "44",
+        "servicesDays": "14",
+        "returnedRetailDays": "14"
+      }
+    },
+    {
+      "walk": "CS-13-unsaved-defaults",
+      "actor": "john.doe",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Retail defaults with an unsaved reopen-window change",
+          "path": "/qapps/CustomerService/Settings/ServiceDefaults",
+          "visibleText": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nchevron_right\nService defaults\n\nIn effect since 31 Dec 1969.\n\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nexpand_less\nDefault queue\nSupport\ncancel\narrow_drop_down\nCase workflow\nDefault case workflow\narrow_drop_down\nA message from an unknown sender makes\nA request to review, not a case\narrow_drop_down\nReopen within (days)\nClose resolved cases after (days)\nResolving needs a resolution\nYes\nNo\nCustomers cancel unshipped orders at once\nNo\nYes\nSave from now\nFeedback delivery\nblock\nStop asking\nexpand_less\n\nIn effect since 4 Dec 2026 12:18: Retail case feedback, Every type, Every queue.\n\nFeedback form\nRetail case feedback\narrow_drop_down\nAsk\nOnce per case\nEach time it is resolved\nCase types\narrow_drop_down\nQueues\narrow_drop_down\nSend after resolving (minutes)\nThe link works for (days)\nReminders\nDays between reminders\nFollow up a score of at most\nFollow-up team\nRetail support team\ncancel\narrow_drop_down\nFollow up within (days)\nevent\nFrom\naccess_time\nWhy\nSave from that date\nSupport app\nexpand_less\n\nCustomers reach the Support app at https://portal.zizi.localhost/support/SupportHome.\n\nIn effect since 2026-12-04 12:18.\n\nQueues customers file into\nSupport\ncancel\ncancel\narrow_drop_down\nCase types offered\narrow_drop_down\nHelp from\nContent for Ziziwork Retail\ncancel\ncancel\narrow_drop_down\nevent\nFrom\naccess_time\nWhy\nSave from that date",
+          "notifications": []
+        },
+        {
+          "step": "Services defaults after leaving the unsaved Retail edit",
+          "path": "/qapps/CustomerService/Settings/ServiceDefaults",
+          "visibleText": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nchevron_right\nService defaults\n\nIn effect since 31 Dec 1969.\n\nOrganization\nZiziwork Services\narrow_drop_down\nexpand_less\nDefault queue\nServices support\ncancel\narrow_drop_down\nCase workflow\nDefault case workflow\narrow_drop_down\nA message from an unknown sender makes\nA request to review, not a case\narrow_drop_down\nReopen within (days)\nClose resolved cases after (days)\nResolving needs a resolution\nYes\nNo\nCustomers cancel unshipped orders at once\nNo\nYes\nSave from now\nFeedback delivery\nexpand_less\n\nNot set: publish a feedback form first (Settings, Feedback forms).\n\nFeedback form\narrow_drop_down\nAsk\nOnce per case\nEach time it is resolved\nCase types\narrow_drop_down\nQueues\narrow_drop_down\nSend after resolving (minutes)\nThe link works for (days)\nReminders\nDays between reminders\nFollow up a score of at most\nFollow-up team\narrow_drop_down\nFollow up within (days)\nevent\nFrom\naccess_time\nWhy\nSupport app\nexpand_less\n\nNo published site has the Support app for this organization yet (PASS site mounts).\n\nNot set: customers file into the default queue, and the help reads every customer and public knowledge source.\n\nQueues customers file into\narrow_drop_down\nCase types offered\narrow_drop_down\nHelp from\narrow_drop_down\nevent\nFrom\naccess_time\nWhy\nSave from that date",
+          "notifications": []
+        },
+        {
+          "step": "Returned to the original saved Retail defaults",
+          "path": "/qapps/CustomerService/Settings/ServiceDefaults",
+          "visibleText": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nchevron_right\nService defaults\n\nIn effect since 31 Dec 1969.\n\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nexpand_less\nDefault queue\nSupport\ncancel\narrow_drop_down\nCase workflow\nDefault case workflow\narrow_drop_down\nA message from an unknown sender makes\nA request to review, not a case\narrow_drop_down\nReopen within (days)\nClose resolved cases after (days)\nResolving needs a resolution\nYes\nNo\nCustomers cancel unshipped orders at once\nNo\nYes\nSave from now\nFeedback delivery\nblock\nStop asking\nexpand_less\n\nIn effect since 4 Dec 2026 12:18: Retail case feedback, Every type, Every queue.\n\nFeedback form\nRetail case feedback\narrow_drop_down\nAsk\nOnce per case\nEach time it is resolved\nCase types\narrow_drop_down\nQueues\narrow_drop_down\nSend after resolving (minutes)\nThe link works for (days)\nReminders\nDays between reminders\nFollow up a score of at most\nFollow-up team\nRetail support team\ncancel\narrow_drop_down\nFollow up within (days)\nevent\nFrom\naccess_time\nWhy\nSave from that date\nSupport app\nexpand_less\n\nCustomers reach the Support app at https://portal.zizi.localhost/support/SupportHome.\n\nIn effect since 2026-12-04 12:18.\n\nQueues customers file into\nSupport\ncancel\ncancel\narrow_drop_down\nCase types offered\narrow_drop_down\nHelp from\nContent for Ziziwork Retail\ncancel\ncancel\narrow_drop_down\nevent\nFrom\naccess_time\nWhy\nSave from that date",
+          "notifications": []
+        }
+      ]
+    }
+  ]
+}

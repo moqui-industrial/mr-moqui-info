@@ -1,0 +1,299 @@
+{
+  "movements": {
+    "bytes": {
+      "CSV": 525,
+      "XLSX": 7659
+    },
+    "csvRowsWithHeaders": 4,
+    "workbookRowsWithHeaders": 4,
+    "equal": true,
+    "equalAfterTrimming": true,
+    "difference": [],
+    "sheets": [
+      {
+        "name": "MovementList",
+        "rows": 3,
+        "columns": [
+          "Date",
+          "Asset",
+          "Product",
+          "Location",
+          "Lot",
+          "Source",
+          "Document",
+          "On hand change",
+          "Reason",
+          "Correction",
+          "User"
+        ],
+        "firstData": [
+          "2026-08-10 04:00",
+          "BOSS_WH_LOT_AVAIL",
+          "Lot-tracked sealant",
+          "Ziziwork Retail Warehouse \u00b7 01020301",
+          "SEAL-2026-A",
+          "Issuance BOSS_WH_ISS_A",
+          "Shipment BOSS_WH_SHIP_OUT",
+          "-4",
+          "",
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  "operations": {
+    "bytes": {
+      "CSV": 593,
+      "XLSX": 8440
+    },
+    "csvRowsWithHeaders": 5,
+    "workbookRowsWithHeaders": 5,
+    "equal": false,
+    "equalAfterTrimming": true,
+    "difference": [
+      {
+        "row": 4,
+        "differences": [
+          [
+            1,
+            "BOSS_WH_SHIP_SHEET_OUT",
+            "BOSS_WH_SHIP_SHEET_OUT\n"
+          ],
+          [
+            18,
+            "Movements",
+            "Movements\n"
+          ]
+        ]
+      },
+      {
+        "row": 5,
+        "differences": [
+          [
+            1,
+            "BOSS_WH_SHIP_SHEET_IN",
+            "BOSS_WH_SHIP_SHEET_IN\n"
+          ],
+          [
+            18,
+            "Movements",
+            "Movements\n"
+          ]
+        ]
+      }
+    ],
+    "sheets": [
+      {
+        "name": "HistoryTotals",
+        "rows": 1,
+        "columns": [
+          "Unit",
+          "Lines",
+          "Expected",
+          "Accepted",
+          "Rejected",
+          "Picked",
+          "Shipped",
+          "Delivered"
+        ],
+        "firstData": [
+          "Kilogram",
+          "2",
+          "83",
+          "70",
+          "1",
+          "0",
+          "12",
+          "12"
+        ]
+      },
+      {
+        "name": "HistoryReport",
+        "rows": 2,
+        "columns": [
+          "Document",
+          "Operation",
+          "Status",
+          "Party",
+          "Facility",
+          "Carrier",
+          "Product",
+          "Expected on",
+          "Actual",
+          "Days late",
+          "Expected",
+          "Accepted",
+          "Rejected",
+          "Picked",
+          "Shipped",
+          "Delivered",
+          "Unit",
+          "Movements"
+        ],
+        "firstData": [
+          "BOSS_WH_SHIP_SHEET_OUT\n",
+          "Shipment",
+          "Delivered",
+          "Joe Q Public",
+          "Ziziwork Retail Warehouse",
+          "",
+          "Gasket sheet by weight",
+          "2026-09-14",
+          "2026-09-15 17:00",
+          "1",
+          "12",
+          "",
+          "",
+          "0",
+          "12",
+          "12",
+          "Kilogram",
+          "Movements\n"
+        ]
+      }
+    ]
+  },
+  "places": {
+    "bytes": {
+      "CSV": 306,
+      "XLSX": 8185
+    },
+    "csvRowsWithHeaders": 4,
+    "workbookRowsWithHeaders": 4,
+    "equal": false,
+    "equalAfterTrimming": true,
+    "difference": [
+      {
+        "row": 4,
+        "differences": [
+          [
+            1,
+            "Gasket sheet by weight",
+            "Gasket sheet by weight\n"
+          ]
+        ]
+      }
+    ],
+    "sheets": [
+      {
+        "name": "StockTotals",
+        "rows": 1,
+        "columns": [
+          "Unit",
+          "Opening",
+          "Receipts",
+          "Issues",
+          "Adjustments",
+          "Moves",
+          "Closing"
+        ],
+        "firstData": [
+          "Kilogram",
+          "50",
+          "20",
+          "12",
+          "-0.5",
+          "0",
+          "57.5"
+        ]
+      },
+      {
+        "name": "StockRows",
+        "rows": 1,
+        "columns": [
+          "Product",
+          "Facility",
+          "Location",
+          "Lot",
+          "Owner",
+          "Opening",
+          "Receipts",
+          "Issues",
+          "Adjustments",
+          "Moves",
+          "Closing",
+          "Unit"
+        ],
+        "firstData": [
+          "Gasket sheet by weight\n",
+          "Ziziwork Retail Warehouse",
+          "01010201",
+          "SHEET-2026-09",
+          "Ziziwork Retail & Wholesale",
+          "50",
+          "20",
+          "12",
+          "-0.5",
+          "0",
+          "57.5",
+          "Kilogram"
+        ]
+      }
+    ]
+  },
+  "history": {
+    "bytes": {
+      "CSV": 533,
+      "XLSX": 7696
+    },
+    "csvRowsWithHeaders": 4,
+    "workbookRowsWithHeaders": 4,
+    "equal": false,
+    "equalAfterTrimming": true,
+    "difference": [
+      {
+        "row": 2,
+        "differences": [
+          [
+            9,
+            "Shipment BOSS_WH_SHIP_SHEET_IN",
+            "Shipment BOSS_WH_SHIP_SHEET_IN\n"
+          ]
+        ]
+      },
+      {
+        "row": 3,
+        "differences": [
+          [
+            9,
+            "Shipment BOSS_WH_SHIP_SHEET_OUT",
+            "Shipment BOSS_WH_SHIP_SHEET_OUT\n"
+          ]
+        ]
+      }
+    ],
+    "sheets": [
+      {
+        "name": "StockHistory",
+        "rows": 3,
+        "columns": [
+          "Effective",
+          "Recorded",
+          "Movement",
+          "Product",
+          "Location",
+          "Lot",
+          "Quantity",
+          "Balance",
+          "Source",
+          "Asset",
+          "Reason"
+        ],
+        "firstData": [
+          "2026-09-12 17:00",
+          "2026-12-04 17:30",
+          "Receipt",
+          "Gasket sheet by weight",
+          "01010201",
+          "SHEET-2026-09",
+          "20",
+          "70",
+          "Shipment BOSS_WH_SHIP_SHEET_IN\n",
+          "BOSS_WH_SHEET_STOCK",
+          ""
+        ]
+      }
+    ]
+  }
+}

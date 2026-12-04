@@ -1,0 +1,26 @@
+{
+  "activity": "MKT-09",
+  "observations": [
+    {
+      "walk": "MKT-09-provider-capture",
+      "observation": {
+        "mode": "Independent local SMS provider double with empty initial inbox. The adapter response accepted each request.",
+        "requests": [
+          {
+            "endpoint": "/v2/messages",
+            "syntheticRecipient": "Ana",
+            "personalized": true,
+            "containsSpringSale": true
+          },
+          {
+            "endpoint": "/v2/messages",
+            "syntheticRecipient": "Ben",
+            "personalized": true,
+            "containsSpringSale": true
+          }
+        ],
+        "requestCount": 2
+      }
+    }
+  ]
+}

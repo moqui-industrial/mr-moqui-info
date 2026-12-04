@@ -1,0 +1,12 @@
+{
+  "actor": "purchasing.buymatch",
+  "viewport": {
+    "width": 1680,
+    "height": 1000
+  },
+  "route": "/qapps/Purchasing/Bills/MatchExceptions",
+  "body": "Supplier bills\nMatch exceptions\nMatch exceptions\n\nHeld bills\n\ncheck\nHeld bills\nMatch variances\nReceived, not billed\nBilled, not received\nSupplier\narrow_drop_down\nPurchase order\narrow_drop_down\nFind\nexpand_less\nmore_vert\n\t\nBill\n\t\nSupplier\n\t\nException\n\t\nHeld since\n\t\nAge\n\t\nNext\n\t\nTotal\n\t\n\n\n\t\n100051\nDecember 4 review, held receipt bill-1796404463154\n\t\nZiddleman & Sons Suppliers Inc.\n100053\n\t\nMatch exception\nLine 01: Price variance (Price $9.50 is $0.50 over order line 100053:01 at $9.00, outside the price tolerance of the default match policy (0% or $0.00)); Line 01: Quantity variance (1 of line 01 (8) is not matched, outside the quantity tolerance of the default match policy)\n\t\n2026-12-04 17:14 · Purchasing Buyer matcher\n\t\nToday\n\t\nFinance releases the hold\n\t\n$76.00\n\t\njoin_inner\nMatch\nlock_open\nAsk to release\nLink earlier bills\nexpand_less\n\nLink earlier bills to their orders and receipts from the billing links and receipts they already have. A line whose\nevidence points to more than one order line is named, not linked, and a quantity the\nevidence does not explain stays unmatched.\n\nBuying organization\nZiziwork Retail & Wholesale\narrow_drop_down\nSupplier\narrow_drop_down\nevent\nBills from\nevent\nBefore\nPreview links",
+  "dialogs": [],
+  "notices": [],
+  "errors": []
+}

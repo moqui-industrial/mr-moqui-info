@@ -1,0 +1,26 @@
+{
+  "actor": "review.services.offer",
+  "viewport": {
+    "width": 1680,
+    "height": 1000
+  },
+  "route": "/qapps/Commerce/Merchandising/PriceLists/PriceListDetail?priceListId=BOSS_PRICE_LIST&productIds=BOSS_PRD_OWN&quantityUomId=OTH_ea&asOfDate=2026-12-04&quantity=1&runEffectivePrices=Y",
+  "body": "Assortment\nStore categories\nDocuments\nPrice lists\nExplain price\nReviews\nServices catalog policy\n\nEffective policy at 2026-12-04 00:00:00\n\npublished\nmore_horiz\nMore\narrow_drop_down\nList policy\nexpand_less\nList ID\nName\nOrganization\nDirection\nCurrency\nPurpose\nState\nEffective from\nThrough\nStore\nAgreement\nAgreement item\nVendor\nCustomer\nParty classification\nGeography\nRules effective at the selected date\nexpand_less\nevent\nAs of\naccess_time\nInclude all dates\narrow_drop_down\nRead rules\nSequence\n\t\nRule ID\n\t\nSelection\n\t\nMin qty\n\t\nMax qty\n\t\nUnit\n\t\nBase\n\t\nPercent\n\t\nAdjustment\n\t\nRounding\n\t\nFloor\n\t\nCeiling\n\t\nFrom\n\t\nThrough\n\t\n\n\n10\n\t\nBOSS_PRICE_RULE\n\t\nBOSS_PRD_OWN\n\t\n1\n\t\n\t\nEach/Piece\n\t\nPptCurrent\n\t\n-10\n\t\n0\n\t\n0.05\n\t\n\t\n\t\n2026-01-01 05:00:00\n\t\n\t\nExplain a transaction price\nResolved product prices\nexpand_less\nevent\nAs of\naccess_time\nQuantity\nQuantity unit\nProduct IDs\nResolve prices\n\n1 product · 2026-12-04T00:00:00.000Z · quantity 1\n\nPrint resolved prices\nDownload resolved prices PDF\nProduct\n\t\nName\n\t\nQuantity\n\t\nUnit\n\t\nPrice\n\t\nCurrency\n\t\nResult\n\n\nBOSS_PRD_OWN\n\t\nServices catalog sample\n\t\n1\n\t\nEach/Piece\n\t\n13.5\n\t\nUSD\n\t\nAvailable",
+  "dialogs": [],
+  "notices": [],
+  "errors": [],
+  "results": [
+    {
+      "status": 200,
+      "mime": "text/csv;charset=UTF-8",
+      "bytes": 118,
+      "sample": "Product,Name,Quantity,Unit,Price,Currency,Result\nBOSS_PRD_OWN,Services catalog sample,1,Each/Piece,13.5,USD,Available\n"
+    },
+    {
+      "status": 200,
+      "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "bytes": 7357,
+      "sample": "504b0304"
+    }
+  ]
+}

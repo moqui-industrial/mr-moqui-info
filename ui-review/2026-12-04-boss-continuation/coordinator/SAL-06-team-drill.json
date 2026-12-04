@@ -1,0 +1,56 @@
+{
+  "id": "SAL-06-team-drill",
+  "actors": [
+    "sales.manager",
+    "sales.admin"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "Retail East Q4",
+      "route": "/qapps/Sales/Pipeline/Forecast",
+      "text": "Opportunities\nLeads\nForecast\nForecast\nA forecast is an entered judgement; the pipeline beside it is calculated from the deals you see.\nsend\nSubmit forecast\nOrganization\nZiziwork Retail & Wholesale\nWhose forecast\nRetail East · team\ncancel\nPeriod\nZiziwork Retail 2026 Q4\ncancel\nCurrency\nUSD · United States Dollar\ncancel\nAs of\naccess_time\nShow\nRetail East · Ziziwork Retail 2026 Q4 · USD\n2026-10-01 – 2026-12-31 · as of 2026-12-04 17:13 · rolls up to Ziziwork Retail & Wholesale\nMeasures\nQuota\n$50,000.00\nflag\nWeighted pipeline\n$24,000.00\nbalance\nSubmitted forecast\nNot submitted\nsend\nWon amount\n$5,000.00\nemoji_events\nAgainst the quota: won opportunity value 10 %\nMeasure\nAmount\nCount\nWhat it is\nQuota\n$50,000.00\nWon opportunity value\nOpen pipeline\n$48,000.00\n1\nQualified open deals expected to close in the period\nWeighted pipeline\n$24,000.00\nEach deal's amount times its probability\nOpen monthly recurring revenue\n$0.00\nWon monthly recurring revenue\n$0.00\nSubmitted forecast\nNot set\nAn entered judgement\nBest case\nNot set\nAn entered judgement\nWon amount\n$5,000.00\n1\nOpportunity value closed won in the period; not invoiced revenue\nPlaced orders\n$0.00\n0\nSales orders by their placed date\nFinalized invoices\n$0.00\n0\nSales invoices by their invoice date\nDeals behind the pipeline\ndownload\nExport\n1-2 / 2\nDeal\nMeasure\nStage\nOwner\nProbability\nAmount\nWeighted\nClose\nCounted\nWhy\nKim Park renewal\nWon\nNegotiation\nSales Representative\n75 %\n$5,000.00\n28 Oct 2026\nCounted\nWingtip stores refit\nOpen\nProposal\nSales Representative\n50 %\n$48,000.00\n$24,000.00\n15 Dec 2026\nCounted\n1-2 / 2\nForecasts below this one\nWhose\nQuota\nTheir forecast\nBest case\nSales Representative\n$30,000.00\n$24,000.00\n$40,000.00\nEach forecast is its own judgement; they are not added to this one.\nAllocation by product or category\nProduct or category\nKind\nAmount\nQuantity\nNot allocated yet: allocate the forecast to products or categories."
+    },
+    {
+      "step": "Drill and roll-up links",
+      "fact": [
+        {
+          "label": "Kim Park renewal",
+          "path": "/qapps/Sales/Pipeline/OpportunityDetail"
+        },
+        {
+          "label": "Wingtip stores refit",
+          "path": "/qapps/Sales/Pipeline/OpportunityDetail"
+        },
+        {
+          "label": "Sales Representative",
+          "path": "/qapps/Sales/Pipeline/Forecast"
+        }
+      ]
+    },
+    {
+      "step": "deal opened",
+      "route": "/qapps/Sales/Pipeline/OpportunityDetail",
+      "text": "Opportunity\nOpportunities\nLeads\nForecast\nBOSS_SAL_OPP_KIM_RENEW\nKim Park renewal\nOpportunity · Kim Park · Ziziwork Retail & Wholesale · Sales pipeline\n$5,000.00 · 75 % (from the stage) · closing 30 Oct 2026\nWon\nQualified\nDiscovery\nProposal\nNegotiation\nreplay\nReopen\nSchedule activity\nmore_horiz\nMore\nOverview\nAccount: Kim Park\nStage: Negotiation for 33 d\nOwner: Sales Representative · team Retail East\nQualified 20 Oct 2026\nClosed 28 Oct 2026\nPeople\nName\nAs\nFrom\nUntil\nSales Representative\nOwner\n15 Oct 2026\nRetail East\nTeam\n15 Oct 2026\nActivities\nActivity\nDue\nState\nNo activity yet · Schedule one.\nCompetitors\nCompetitor\nPosition\nStrengths\nWeaknesses\nNo competitor recorded.\nConversation\nopen_in_new\nChatter\nOpportunity BOSS_SAL_OPP_KIM_RENEW\nforum\nDiscuss\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\nedit_note\nLog\nOnly people who can see this record\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\n14 MIN AGO\nhistory\nperson\nSystem · Change\nStatus\nSet to Won\nFiles\nopen_in_new\nFiles (0)\nupload\nUpload\nNo files yet. Drop files here or use Upload."
+    },
+    {
+      "step": "Back restored quarter and deal",
+      "fact": {
+        "quarter": true,
+        "deal": true
+      }
+    },
+    {
+      "step": "team and members",
+      "route": "/qapps/Sales/Settings/Teams",
+      "text": "Teams\nTargets\nTeams\nA team's members see its opportunities. Joining and leaving take effect from their dates; past work keeps who did it.\nadd\nNew team\nOrganization\nZiziwork Retail & Wholesale\nInclude ended\nShow\nSales teams\nTeam\nManager\nMembers\nFrom\nState\nRetail East\nSales Manager\n2\n2026-01-01 06:00\nCurrent\nedit\nRename\nevent_busy\nEnd\nRetail West\nSales Manager of both\n2\n2026-01-01 06:00\nCurrent\nedit\nRename\nevent_busy\nEnd"
+    },
+    {
+      "step": "Retail sales stages",
+      "route": "/qapps/Sales/Settings/Stages",
+      "text": "Readiness\nStages\nTeams\nSources\nTargets\nTypes and reasons\nDefaults\nApproval rules\nPipelines and stages\nA deal moves through its pipeline's stages; Won and Lost are outcomes, not stages. A stage in use is retired with its open deals moved, never deleted.\nadd\nNew pipeline\nOrganization\nZiziwork Retail & Wholesale\nInclude ended and retired\nShow\nPipelines\nPipeline\nOrganization\nTeam\nDefault\nStages\nState\nWest key accounts\nZiziwork Retail & Wholesale\nRetail West\n4\nCurrent\nedit\nEdit\nevent_busy\nEnd\nSales pipeline\nShared by every organization\nEvery team\nDefault\n4\nCurrent\nedit\nEdit\nevent_busy\nEnd\nSales pipeline: stages\nadd\nAdd stage\nOrder\nStage\nDefault probability\nBoard\nOpen deals\nState\n10\nQualified\n10 %\n1\nCurrent\narrow_upward\nUp\narrow_downward\nDown\nedit\nEdit\nevent_busy\nRetire\n20\nDiscovery\n25 %\n1\nCurrent\narrow_upward\nUp\narrow_downward\nDown\nedit\nEdit\nevent_busy\nRetire\n30\nProposal\n50 %\n1\nCurrent\narrow_upward\nUp\narrow_downward\nDown\nedit\nEdit\nevent_busy\nRetire\n40\nNegotiation\n75 %\n0\nCurrent\narrow_upward\nUp\narrow_downward\nDown\nedit\nEdit\nevent_busy\nRetire"
+    }
+  ],
+  "finished": true
+}

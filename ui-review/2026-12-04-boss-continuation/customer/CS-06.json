@@ -1,0 +1,78 @@
+{
+  "activity": "CS-06",
+  "observations": [
+    {
+      "walk": "CS-06-expire",
+      "actor": "customerservice.admin",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Support preview before retiring its current assignment rule",
+          "path": "/qapps/CustomerService/Settings/AssignmentRules",
+          "visibleText": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nchevron_right\nAssignment rules\nadd\nNew rule\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nRules by queue\nexpand_less\nRule\n\t\nQueue\n\t\nOrder\n\t\nGives cases\n\t\nState\n\t\nLast result\n\n\nSupport: agents take cases\nEvery case\n\t\nSupport\n\t\n10\n\t\nManual: an agent takes it\nRetail support team · Every agent of the team · In their working hours · No limit\n\t\nIn effect\nSince 1 Jan 1970\n\t\nSupport: agents take cases: left for an agent to take · 4 Dec 2026 17:55\nSupport: agents take cases · Support · In effect\nblock\nEnd\nexpand_less\nName\nOrder\nGive cases\nManual: an agent takes it\narrow_drop_down\nTeam\narrow_drop_down\nOnly these agents\narrow_drop_down\nFallback\narrow_drop_down\nMost open cases\nOnly agents in their working hours\nOnly agents in their working hours\nevent\nFrom\naccess_time\nWhy\nSave rule\nConditions: a case must meet all of them\nadd\nAdd condition\nexpand_less\nField\n\t\nIs\n\t\nValue\n\t\n\t\n\nNo condition: every case of the queue meets this rule.\n\nPreview: who would a case go to now?\nexpand_less\nQueue\nPrivacy\narrow_drop_down\nCase type\narrow_drop_down\nPriority\n5 (normal)\narrow_drop_down\nChannel\narrow_drop_down\nCustomer\narrow_drop_down\nPreview\nLeft for an agent to take\n\nSupport: agents take cases: left for an agent to take\n\nRule\n\t\nMet\n\n\nSupport: agents take cases\n\t\nYes\nAgent\n\t\nOpen cases\n\t\nNow",
+          "notifications": []
+        },
+        {
+          "step": "Review the effective end of the active Support rule",
+          "path": "/qapps/CustomerService/Settings/AssignmentRules",
+          "visibleText": "Confirm action\nEnd the rule Support: agents take cases? Its queue's cases go to its other rules or stay unassigned.\nCancel\nConfirm",
+          "notifications": []
+        },
+        {
+          "step": "Dated rule ended",
+          "path": "/qapps/CustomerService/Settings/AssignmentRules",
+          "visibleText": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nchevron_right\nAssignment rules\nadd\nNew rule\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nRules by queue\nexpand_less\nRule\n\t\nQueue\n\t\nOrder\n\t\nGives cases\n\t\nState\n\t\nLast result\n\nNo assignment rule yet: every case stays unassigned until an agent takes it. Make one with New rule.\n\nPreview: who would a case go to now?\nexpand_less\nQueue\nPrivacy\narrow_drop_down\nCase type\narrow_drop_down\nPriority\n5 (normal)\narrow_drop_down\nChannel\narrow_drop_down\nCustomer\narrow_drop_down\nPreview\nLeft for an agent to take\n\nSupport: agents take cases: left for an agent to take\n\nRule\n\t\nMet\n\n\nSupport: agents take cases\n\t\nYes\nAgent\n\t\nOpen cases\n\t\nNow",
+          "notifications": [
+            "check_circle\nEnded the rule\nX"
+          ]
+        },
+        {
+          "step": "The ended rule disappeared and the form defaulted to Privacy before recomputing Support separately",
+          "path": "/qapps/CustomerService/Settings/AssignmentRules",
+          "visibleText": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nchevron_right\nAssignment rules\nadd\nNew rule\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nRules by queue\nexpand_less\nRule\n\t\nQueue\n\t\nOrder\n\t\nGives cases\n\t\nState\n\t\nLast result\n\nNo assignment rule yet: every case stays unassigned until an agent takes it. Make one with New rule.\n\nPreview: who would a case go to now?\nexpand_less\nQueue\nPrivacy\narrow_drop_down\nCase type\narrow_drop_down\nPriority\n5 (normal)\narrow_drop_down\nChannel\narrow_drop_down\nCustomer\narrow_drop_down\nPreview\nLeft for an agent to take\n\nSupport: agents take cases: left for an agent to take\n\nRule\n\t\nMet\n\n\nSupport: agents take cases\n\t\nYes\nAgent\n\t\nOpen cases\n\t\nNow",
+          "notifications": [
+            "check_circle\nEnded the rule\nX"
+          ]
+        }
+      ]
+    },
+    {
+      "walk": "CS-06-post-expiry-preview",
+      "actor": "customerservice.admin",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Rule list after the Support rule was ended",
+          "path": "/qapps/CustomerService/Settings/AssignmentRules",
+          "visibleText": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nchevron_right\nAssignment rules\nadd\nNew rule\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nRules by queue\nexpand_less\nRule\n\t\nQueue\n\t\nOrder\n\t\nGives cases\n\t\nState\n\t\nLast result\n\nNo assignment rule yet: every case stays unassigned until an agent takes it. Make one with New rule.\n\nPreview: who would a case go to now?\nexpand_less\nQueue\nPrivacy\narrow_drop_down\nCase type\narrow_drop_down\nPriority\n5 (normal)\narrow_drop_down\nChannel\narrow_drop_down\nCustomer\narrow_drop_down\nPreview",
+          "notifications": []
+        },
+        {
+          "step": "Recomputed Support selection after the formerly matched rule ended",
+          "path": "/qapps/CustomerService/Settings/AssignmentRules",
+          "visibleText": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nchevron_right\nAssignment rules\nadd\nNew rule\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nRules by queue\nexpand_less\nRule\n\t\nQueue\n\t\nOrder\n\t\nGives cases\n\t\nState\n\t\nLast result\n\nNo assignment rule yet: every case stays unassigned until an agent takes it. Make one with New rule.\n\nPreview: who would a case go to now?\nexpand_less\nQueue\nSupport\narrow_drop_down\nCase type\narrow_drop_down\nPriority\n5 (normal)\narrow_drop_down\nChannel\narrow_drop_down\nCustomer\narrow_drop_down\nPreview\nNo assignment rule\n\nThe queue has no assignment rule\n\nRule\n\t\nMet\nAgent\n\t\nOpen cases\n\t\nNow",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "CS-06-rule-editor",
+      "actor": "customerservice.admin",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Current queue assignment rules and time controls",
+          "path": "/qapps/CustomerService/Settings/AssignmentRules",
+          "visibleText": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nchevron_right\nAssignment rules\nadd\nNew rule\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nRules by queue\nexpand_less\nRule\n\t\nQueue\n\t\nOrder\n\t\nGives cases\n\t\nState\n\t\nLast result\n\n\nSupport: agents take cases\nEvery case\n\t\nSupport\n\t\n10\n\t\nManual: an agent takes it\nRetail support team · Every agent of the team · In their working hours · No limit\n\t\nIn effect\nSince 1 Jan 1970\n\t\nSupport: agents take cases: left for an agent to take · 4 Dec 2026 17:55\nPreview: who would a case go to now?\nexpand_less\nQueue\nPrivacy\narrow_drop_down\nCase type\narrow_drop_down\nPriority\n5 (normal)\narrow_drop_down\nChannel\narrow_drop_down\nCustomer\narrow_drop_down\nPreview",
+          "notifications": []
+        },
+        {
+          "step": "Assignment rule edit and preview controls",
+          "path": "/qapps/CustomerService/Settings/AssignmentRules",
+          "visibleText": "Settings\nQueues\nAgent teams\nCase types\nStatus categories\nService defaults\nKnowledge sources\nService levels\nAssignment rules\nCase templates\nChannel routing\nSaved replies\nReturn policies\nFeedback forms\nchevron_right\nAssignment rules\nadd\nNew rule\nOrganization\nZiziwork Retail & Wholesale\narrow_drop_down\nRules by queue\nexpand_less\nRule\n\t\nQueue\n\t\nOrder\n\t\nGives cases\n\t\nState\n\t\nLast result\n\n\nSupport: agents take cases\nEvery case\n\t\nSupport\n\t\n10\n\t\nManual: an agent takes it\nRetail support team · Every agent of the team · In their working hours · No limit\n\t\nIn effect\nSince 1 Jan 1970\n\t\nSupport: agents take cases: left for an agent to take · 4 Dec 2026 17:55\nSupport: agents take cases · Support · In effect\nblock\nEnd\nexpand_less\nName\nOrder\nGive cases\nManual: an agent takes it\narrow_drop_down\nTeam\narrow_drop_down\nOnly these agents\narrow_drop_down\nFallback\narrow_drop_down\nMost open cases\nOnly agents in their working hours\nOnly agents in their working hours\nevent\nFrom\naccess_time\nWhy\nSave rule\nConditions: a case must meet all of them\nadd\nAdd condition\nexpand_less\nField\n\t\nIs\n\t\nValue\n\t\n\t\n\nNo condition: every case of the queue meets this rule.\n\nPreview: who would a case go to now?\nexpand_less\nQueue\nSupport\narrow_drop_down\nCase type\narrow_drop_down\nPriority\n5 (normal)\narrow_drop_down\nChannel\narrow_drop_down\nCustomer\narrow_drop_down\nPreview",
+          "notifications": []
+        }
+      ]
+    }
+  ]
+}

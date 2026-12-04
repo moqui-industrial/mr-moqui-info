@@ -1,0 +1,176 @@
+Actor manufacturing.material
+/apps/Manufacturing/WorkOrders/WorkOrderDetail/Components?workEffortId=BOSS_WH_RUN
+/apps/Warehouse/Transfers/Move?facilityId=ZIRET_WH
+/apps/Warehouse/Inventory/MaterialIssueReceipt?sourceType=productionRun&sourceId=BOSS_WH_RUN
+path /apps/AppList
+title App List
+focus link AppListAppCommons "Commons"
+overlay none
+ ≡ App List                                                                           manufacturing.material  Fri 11:05
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ IronStone BOSS
+ Workspace
+ [[[ Commons ]]]  [ Comms ]
+ Supply & Operations
+ [ Warehouse ]  [ Manufacturing ]
+ You are using the terminal UI; the same apps are in the browser under /apps.
+  (29 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Manufacturing/WorkOrders/WorkOrderDetail/Components?workEffortId=BOSS_WH_RUN
+title Manufacturing ▸ Work orders ▸ Work order ▸ Components
+focus link widgets/container-box/box-toolbar/link[0] "Issue and return"
+overlay none
+ ≡ Manufacturing ▸ Work orders ▸ Work order ▸ Components                              manufacturing.material  Fri 11:05
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ BOSS_WH_RUN
+ Coated filters
+ Coated filter · planned 4, good 2, remaining 2 · Ziziwork Retail Warehouse
+ Released 2026-10-25 04:00 · revision 2
+ Approved
+ [ Lifecycle… ]  [ More ▾ ]
+ 1:Overview  [[2:Components]]  3:Materials  4:Operations  5:Quantities  6:Costs  7:By-products  8:Quality  9:Cost close
+ Notes and files  Changes
+ ┌─ Components · 1 ───────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ [[[ Issue and return ]]]  [ Stage stock ]                                                                              │
+ │ Manual issue · When the operation starts                                                                           │
+ │   Component                          Operation            Required Issued Returned Remaining Free Stock   Held     │
+ │ ────────────────────────────────────────────────────────────────────────────────────────────────────────────────   │
+ │   BOSS_WH_TRF · Transfer demo filter Coating at Ziddleman     4 ea      2        1         3    3 Covered          │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (19 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Warehouse/Transfers/Move?facilityId=ZIRET_WH
+title Warehouse ▸ Transfers ▸ Move
+focus drop-down ScanSelect.scanCode "Scan"
+overlay none
+ ≡ Warehouse ▸ Transfers ▸ Move                                                       manufacturing.material  Fri 11:05
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Transfers  [[2:Move]]  3:Repack  4:Stock requests
+ Move stock
+ ┌─ Choose the stock ─────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Scan  : [[[                               ▾]]]                                                                         │
+ │ Facility  : [Ziziwork Retail Warehouse ▾]                Location  : [                               ▾]            │
+ │ Product . : [                               ▾]                                                                     │
+ │ < Show stock >                                                                                                     │
+ │ Move to another facility                                                                                           │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Your recent moves ────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ You have not moved stock yet.                                                                                      │
+ │   When What Stock Product From To Quantity Result                                                                  │
+ │ ──────────────────────────────────────────────────                                                                 │
+ │   No rows match                                                                                                    │
+ │   Rows 0 of 0                                                                                                      │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (19 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Scan · An asset, location, container or product
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+path /apps/Warehouse/Inventory/MaterialIssueReceipt?sourceId=BOSS_WH_RUN&sourceType=productionRun
+title Warehouse ▸ Inventory ▸ Material issue and receipt
+focus link widgets/link[1] "Stage stock"
+overlay none
+ ≡ Warehouse ▸ Inventory ▸ Material issue and receipt                                 manufacturing.material  Fri 11:05
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Assets  2:Movements  3:Lots  4:Containers  5:Traceability  6:Adjustments
+ Production run BOSS_WH_RUN
+ Coated filters · Ziziwork Retail Warehouse · revision 2 · released 2026-10-25 04:00
+ No approved standard: output is received at the issued cost, provisional
+ Approved
+ [[[ Stage stock ]]]  [ Subcontract BOSS_WH_SHIP_SUB ]
+ ┌─ Components · 1 ───────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Component            Operation            Needed Issued Left                                                     │
+ │ ──────────────────────────────────────────────────────────────────────────                                         │
+ │   Transfer demo filter Coating at Ziddleman      4      2    3 [ Issue… ]                                          │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Output · 1 ───────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Product       Role   Planned Received Left                                                                       │
+ │ ──────────────────────────────────────────────────────────                                                         │
+ │   Coated filter Output       4        2    2 [ Receive… ]                                                          │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Tracking · 1 ─────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Asset  Serial Lot Quantity Status    Cost        Inspection                                                      │
+ │ ──────────────────────────────────────────────────────────────                                                     │
+ │   100104                   2 Available Provisional                                                                 │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Unused returns · 1 ───────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Component            Issued from          Operation            Returnable                                        │
+ │ ────────────────────────────────────────────────────────────────────────────────────────                           │
+ │   Transfer demo filter BOSS_WH_VENDOR_STOCK Coating at Ziddleman          1 [ Return… ]                            │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Posted issues and receipts · 3 ───────────────────────────────────────────────────────────────────────────────────┐
+ │   Movement                  Product              Asset                Lot Quantity Date                            │
+ │ ──────────────────────────────────────────────────────────────────────────────────────────────                     │
+ │   Issue                     Transfer demo filter BOSS_WH_VENDOR_STOCK            2 2026-12-04                      │
+ │   Output (provisional cost) Coated filter        100104                          2 2026-12-04                      │
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Warehouse/Inventory/MaterialIssueReceipt?sourceId=BOSS_WH_RUN&sourceType=productionRun
+title Warehouse ▸ Inventory ▸ Material issue and receipt
+focus link widgets/link[1] "Stage stock"
+overlay none
+ ≡ Warehouse ▸ Inventory ▸ Material issue and receipt                                 manufacturing.material  Fri 11:05
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Assets  2:Movements  3:Lots  4:Containers  5:Traceability  6:Adjustments
+ Production run BOSS_WH_RUN
+ Coated filters · Ziziwork Retail Warehouse · revision 2 · released 2026-10-25 04:00
+ No approved standard: output is received at the issued cost, provisional
+ Approved
+ [[[ Stage stock ]]]  [ Subcontract BOSS_WH_SHIP_SUB ]
+ ┌─ Components · 1 ───────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Component            Operation            Needed Issued Left                                                     │
+ │ ──────────────────────────────────────────────────────────────────────────                                         │
+ │   Transfer demo filter Coating at Ziddleman      4      2    3 [ Issue… ]                                          │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Output · 1 ───────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Product       Role   Planned Received Left                                                                       │
+ │ ──────────────────────────────────────────────────────────                                                         │
+ │   Coated filter Output       4        2    2 [ Receive… ]                                                          │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Tracking · 1 ─────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Asset  Serial Lot Quantity Status    Cost        Inspection                                                      │
+ │ ──────────────────────────────────────────────────────────────                                                     │
+ │   100104                   2 Available Provisional                                                                 │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Unused returns · 1 ───────────────────────────────────────────────────────────────────────────────────────────────┐
+ │   Component            Issued from          Operation            Returnable                                        │
+ │ ────────────────────────────────────────────────────────────────────────────────────────                           │
+ │   Transfer demo filter BOSS_WH_VENDOR_STOCK Coating at Ziddleman          1 [ Return… ]                            │
+ │   Rows 1–1 of 1 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Posted issues and receipts · 3 ───────────────────────────────────────────────────────────────────────────────────┐
+ │   Movement                  Product              Asset                Lot Quantity Date                            │
+ │ ──────────────────────────────────────────────────────────────────────────────────────────────                     │
+ │   Issue                     Transfer demo filter BOSS_WH_VENDOR_STOCK            2 2026-12-04                      │
+ │   Output (provisional cost) Coated filter        100104                          2 2026-12-04                      │
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+>#1 link      widgets/link[1]              Stage stock
+ #2 link      widgets/link[1]~2            Subcontract BOSS_WH_SHIP_SUB
+ #3 list      MaterialLines                MaterialLines (1 rows)
+ #4 list      OutputLines                  OutputLines (1 rows)
+ #5 list      OutputTracking               OutputTracking (1 rows)
+ #6 list      UnusedReturns                UnusedReturns (1 rows)
+ #7 list      MaterialHistory              MaterialHistory (3 rows)
+ #8 list      MaterialFiles~2/RecordFilesTui/RecordFilesTuiList RecordFilesTuiList (0 rows)
+--- ok
+closed
+--- ok

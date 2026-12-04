@@ -1,0 +1,13 @@
+{
+  "activity": "CS-33",
+  "build": "Release",
+  "observed": "On a Warehouse-received RMA, the public customer opened the issued return link after all three invoice credits. Tracking remained visible and withdrawal was unavailable. The expiry scenario checked the issued guest order link again after it lapsed.",
+  "passed": [
+    "from the case the agent requests an RMA for the three filters under Retail's policy",
+    "authorizing it makes the return shipment and no credit or replacement; the label, and a retry answers it",
+    "the W agent receives one unit and a second rejected at the dock, then the last unit in a second box",
+    "inspection releases one unit and scraps the other; the agent alone reads them with no action",
+    "Finance settles the last unit and both mounts reconcile on one return after two dock receipts",
+    "The public return still shows its issued label and received quantities once Finance has credited all three units"
+  ]
+}

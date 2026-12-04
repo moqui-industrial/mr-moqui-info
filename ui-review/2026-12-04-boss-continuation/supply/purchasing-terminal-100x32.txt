@@ -1,0 +1,195 @@
+Remote terminal, Purchasing Buyer, 100 columns by 32 rows, December 4, 2026.
+title Purchasing ▸ Replenishment ▸ Supply planning
+focus drop-down PlanFacilityScope.planFacilityId "Facility"
+overlay none
+ ≡ Purchasing ▸ Replenishment ▸ Supply planning                  Ntf 4  purchasing.buyer  Fri 11:32
+────────────────────────────────────────────────────────────────────────────────────────────────────
+ [[1:Supply planning]]  2:Reorder rules
+ Supply planning
+ Facility  : [[[Ziziwork Retail Warehouse · ORG_ZIZI_RE… ▾]]]
+ < Show plan >
+ Ziziwork Retail Warehouse
+ Ziziwork Retail & Wholesale · Calculated 6 minutes ago by Purchasing Planner · as of 2026-12-04
+ 17:26 · horizon to 2027-03-04 17:26 · revision 2
+ Current
+ No schedule
+ [ Recalculate ]  [ Schedule ]
+ ┌─ Suggestions ──────────────────────────────────────────────────────────────────────────────────┐
+ │       Product   Name                  Method Quantity Remaining For                           ▸│
+ │ ──────────────────────────────────────────────────────────────────────────────────────────     │
+ │   [ ] DEMO_RM_1 Demo Raw Material 1   Buy       3868       3868 Ziziwork Retail Warehouse      │
+ │   [ ] DEMO_SA_1 Demo Sub Assembly One Buy        940        940 Ziziwork Retail Warehouse      │
+ │   [ ] DEMO_SA_2 Demo Sub Assembly Two Buy       1930       1930 Ziziwork Retail Warehouse      │
+ │   Rows 1–3 of 3 · Page 1/1                                                                     │
+ │ [ Convert… ]                                                                                   │
+ └────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (8 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────
+ Facility · The facility and those under it are planned together
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+>#1 drop-down PlanFacilityScope.planFacilityId Facility = "ZIRET_WH"
+ #2 button    PlanFacilityScope.submit     Show plan
+ #3 link      RecalculatePlanDialog        Recalculate
+ #4 link      PlanScheduleDialog           Schedule
+ #5 drop-down SuggestionFilter.methodEnumId Method = "PsmBuy"
+ #6 drop-down SuggestionFilter.exceptionsOnly Show = ""
+ #7 button    SuggestionFilter.submit      Filter
+ #8 list      PlanSuggestions              PlanSuggestions (3 rows)
+ #9 dialog    PlanSuggestions.action0      Convert the selected suggestions
+--- ok
+path /apps/Purchasing/Sourcing/QuoteRequestDetail?requestId=100011
+title Purchasing ▸ RFQs ▸ RFQ
+focus link widgets/container[0]/link "RFQs"
+overlay none
+ ≡ Purchasing ▸ RFQs ▸ RFQ                                       Ntf 4  purchasing.buyer  Fri 11:32
+────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:RFQs  2:Quotes
+ [[RFQs]]
+ 100011
+ Review sourcing: two widget suppliers
+ Ziziwork Retail & Wholesale · respond by 2026-12-09 17:14 · deliver to Ziziwork Retail Warehouse ·
+ USD · revision of 2026-12-04 17:14 · 0 of 2 answered
+ Sent
+ [ Print ]  [ More ▾ ]
+ ┌─ Items · 1 ────────────────────────────────────────────────────────────────────────────────────┐
+ │ [ Add item… ]                                                                                  │
+ │   Item Product                                  Quantity Required by For request lines        ▸│
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────│
+ │   01   DEMO_1_1 · Demo Product One-One Demo Pr…      12                                [ Edit……│
+ │   Rows 1–1 of 1 · Page 1/1                                                                     │
+ └────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Suppliers · 2 ────────────────────────────────────────────────────────────────────────────────┐
+ │ [ Invite supplier… ]                                                                           │
+ │   Supplier                        Quote              Sent             Their reference         ▸│
+ │ ──────────────────────────────────────────────────────────────────────────────────────────     │
+ │   Brightline Components           Placed by Customer 2026-12-04 17:14 DEC4-BOSS_PUR_SUP_B      │
+ │   Quote 100051                                                                                 │
+ │   Ziddleman & Sons Suppliers Inc. Placed by Customer 2026-12-04 17:14 DEC4-ZiddlemanInc        │
+ │   Quote 100052                                                                                 │
+ │   Rows 1–2 of 2 · Page 1/1                                                                     │
+ └────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ As published ─────────────────────────────────────────────────────────────────────────────────┐
+ │   Published        PDF                                                                         │
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+>#1 link      widgets/container[0]/link    RFQs
+ #2 link      widgets/container[1]/container[1]/link[0] Print
+ #3 menu      widgets/container[1]/container[1]/button-menu More
+ #4 dialog    QuoteRequestAddItem          Add an item to RFQ 100011
+ #5 list      QuoteRequestItems            QuoteRequestItems (1 rows)
+ #6 dialog    QuoteRequestInvite           Invite a supplier to RFQ 100011
+ #7 list      QuoteRequestSuppliers        QuoteRequestSuppliers (2 rows)
+ #8 list      QuoteRequestPublishedList    QuoteRequestPublishedList (1 rows)
+ #9 list      QuoteRequestHistoryList      QuoteRequestHistoryList (6 rows)
+ #10 text      QuoteRequestChatter/ChatterTui/ChatterTuiNote.body Note = ""
+ #11 button    QuoteRequestChatter/ChatterTui/ChatterTuiNote.submitButton Log note
+ #12 list      QuoteRequestChatter/ChatterTui/ChatterTuiTimeline ChatterTuiTimeline (4 rows)
+ #13 list      QuoteRequestFiles/RecordFilesTui/RecordFilesTuiList RecordFilesTuiList (1 rows)
+--- ok
+path /apps/Purchasing/Agreements/AgreementDetail?agreementId=BOSS_PUR_AGR_A
+title Purchasing ▸ Agreements ▸ Agreement
+focus dialog ReleaseAgreementDialog "Release to a draft purchase order"
+overlay none
+ ≡ Purchasing ▸ Agreements ▸ Agreement                           Ntf 4  purchasing.buyer  Fri 11:32
+────────────────────────────────────────────────────────────────────────────────────────────────────
+ Agreement BOSS_PUR_AGR_A
+ Ziddleman & Sons Suppliers Inc.
+ Widget blanket 2026-27 · Ziziwork Retail & Wholesale · 2026-10-01 04:00 – 2027-10-01 04:00 · USD ·
+ Revision 1, approved 2026-10-01 04:00
+ Active
+ [[[ Release from agreement… ]]]  [ Print ]  [ More ▾ ]
+ ┌─ Balance ──────────────────────────────────────────────────────────────────────────────────────┐
+ │ Limit $1,000.00                                                                                │
+ │ Released $18.00                                                                                │
+ │ Remaining $982.00                                                                              │
+ └────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Items · 1 ────────────────────────────────────────────────────────────────────────────────────┐
+ │ [ Add item… ]                                                                                  │
+ │   Item                                 Quantity Price Value cap Tolerance   Released  Remainin▸│
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────│
+ │   01 · DEMO_1_1 · Demo Product One-One   100 ea $9.00 $1,000.00        5% 2 · $18.00 98 · $982…│
+ │   Rows 1–1 of 1 · Page 1/1                                                                     │
+ └────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Terms · 1 ────────────────────────────────────────────────────────────────────────────────────┐
+ │ [ Add term… ]                                                                                  │
+ │   Term               Applies to Payment term Value Text                   Valid                │
+ │ ───────────────────────────────────────────────────────────────────────────────────────────────│
+ │   Payment (net days) All items                  30 Net 30 on each release 2026-10-01 04:00 End │
+ │   Rows 1–1 of 1 · Page 1/1                                                                     │
+ └────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Releases · 1 ─────────────────────────────────────────────────────────────────────────────────┐
+ │   Order            Item Revision Released         Quantity Ordered Cancelled Received  Value   │
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to
+--- ok
+>#1 dialog    ReleaseAgreementDialog       Release to a draft purchase order
+ #2 link      widgets/container/container[1]/container/link[1] Print
+ #3 menu      widgets/container/container[1]/container/button-menu More
+ #4 dialog    AgreementAddItem             Add an item to agreement BOSS_PUR_AGR_A
+ #5 list      AgreementItems               AgreementItems (1 rows)
+ #6 dialog    AgreementAddTerm             Add a term to agreement BOSS_PUR_AGR_A
+ #7 list      AgreementTerms               AgreementTerms (1 rows)
+ #8 list      AgreementReleaseList         AgreementReleaseList (1 rows)
+ #9 list      AgreementApprovalSteps       AgreementApprovalSteps (1 rows)
+ #10 list      AgreementDecisions           AgreementDecisions (0 rows)
+ #11 dialog    AgreementAddSigner           Add a signer to agreement BOSS_PUR_AGR_A
+ #12 list      AgreementParties             AgreementParties (0 rows)
+ #13 dialog    AgreementUpload              Add a file to agreement BOSS_PUR_AGR_A
+ #14 list      AgreementFiles               AgreementFiles (0 rows)
+ #15 list      AgreementHistory             AgreementHistory (18 rows)
+--- ok
+path /apps/Purchasing/Performance/Spend?supplierPartyId=ZiddlemanInc
+title Purchasing ▸ Performance ▸ Spend
+focus drop-down SpendOptions.organizationPartyId "Organization"
+overlay none
+ ≡ Purchasing ▸ Performance ▸ Spend                              Ntf 4  purchasing.buyer  Fri 11:32
+────────────────────────────────────────────────────────────────────────────────────────────────────
+ 1:Scorecards  [[2:Spend]]  3:Commitments  4:Procurement tracker  5:Purchase history
+ 6:Supplier statement
+ Spend
+ Committed, received, billed and paid are separate measures, each in its own column and currency;
+ they are never added together.
+ Organization  : [[[                               ▾]]]
+ Supplier  . . : [Ziddleman & Sons Suppliers Inc. ▾]
+ Product . . . : [                               ▾]
+ By  . . . . . : [Supplier   ▾]
+ From  . . . . : [__________________]
+ Through . . . : [__________________]
+ < Show report >
+ As of 2026-12-04 17:32 · Organizations: Ziziwork Retail & Wholesale, Ziziwork Returns Center ·
+ Period: 2026-09-06 to 2026-12-04 · By supplier · Supplier: Ziddleman & Sons Suppliers Inc.
+ Left out: Payments are withheld: they need finance read. Landed costs are not in these amounts
+ until Accounting allocates them.
+ Export CSV  Print
+ ┌─ Totals by currency ───────────────────────────────────────────────────────────────────────────┐
+ │   Currency Committed Received Billed     Paid                                                  │
+ │ ──────────────────────────────────────────────                                                 │
+ │   USD        $895.75   $72.00 $76.00 Withheld                                                  │
+ │   Rows 1–1 of 1 · Page 1/1                                                                     │
+ └────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ By supplier ──────────────────────────────────────────────────────────────────────────────────┐
+ │   Supplier                        Currency Committed Received Billed     Paid                  │
+ │ ──────────────────────────────────────────────────────────────────────────────                 │
+ │   Ziddleman & Sons Suppliers Inc. USD        $895.75   $72.00 $76.00 Withheld                  │
+────────────────────────────────────────────────────────────────────────────────────────────────────
+ Organization · Every organization of yours when empty
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit
+--- ok
+>#1 drop-down SpendOptions.organizationPartyId Organization = ""
+ #2 drop-down SpendOptions.supplierPartyId Supplier = "ZiddlemanInc"
+ #3 drop-down SpendOptions.productId       Product = ""
+ #4 drop-down SpendOptions.groupBy         By = "supplier"
+ #5 text      SpendOptions.fromDate        From = ""
+ #6 text      SpendOptions.thruDate        Through = ""
+ #7 button    SpendOptions.submit          Show report
+ #8 link      widgets/link[0]              Export CSV
+ #9 link      widgets/link[1]              Print
+ #10 list      SpendTotals                  SpendTotals (1 rows)
+ #11 list      SpendRows                    SpendRows (1 rows)
+--- ok
+closed
+--- ok

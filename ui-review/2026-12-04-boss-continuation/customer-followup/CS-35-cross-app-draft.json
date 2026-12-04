@@ -1,0 +1,44 @@
+{
+  "id": "CS-35-cross-app-draft",
+  "actors": [
+    "customerservice.agentwh"
+  ],
+  "viewport": "1920 \u00d7 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "unsubmitted case",
+      "fact": {
+        "sourceOrder": "BOSS_CS_SO_PACKED",
+        "subject": "Confirm the filters at the dock"
+      }
+    },
+    {
+      "step": "Warehouse shipments",
+      "route": "/qapps/Warehouse/Shipping/Shipments",
+      "text": "Shipments\nPack\nShip\nPackage tracking\nadd\nNew shipment\nschedule\nOverdue\nOutgoing shipments\nview_list\nview_kanban\ncalendar_month\nFind Options\nview_column\nColumns\n1-2 / 2\nStatus: Packed\nclear\nShipment\nType\nTo\nOrders\nFacility\nScheduled\nPicked\nPacked\nExceptions\nPicklist\nStatus\nBOSS_WH_SHIP_SHIP\nSales Shipment\nJoe Q Public\nBOSS_WH_SO_SHIP\nZiziwork Retail Warehouse\n2026-10-30\n2 of 2\n2 of 2\nPacked\n100005\nSales Shipment\nJoe & Joe's Distributing\nBOSS_CS_SO_PACKED\nZiziwork Retail Warehouse\nNot set\n0 of 2\n2 of 2\nPacked\n1-2 / 2"
+    },
+    {
+      "step": "Source shipment",
+      "route": "/qapps/Warehouse/Shipping/ShipmentDetail",
+      "text": "Shipment\nShipments\nPack\nShip\nPackage tracking\nSales Shipment 100005\nto Joe & Joe's Distributing \u00b7 from Ziziwork Retail Warehouse \u00b7 scheduled Not set\nPacked\nprint\nPacking slip\nreceipt\nOrder BOSS_CS_SO_PACKED\nItems and sources\nProduct\nSource\nQuantity\nReserved\nPicked\nPacked\nShort\nPut back\nService demo air filter\nBOSS_CS_SO_PACKED:01\n2\n0\n0\n2\n0\n0\nPackages \u00b7 1\nPackage\nBox\nWeight\nContents\n01\n2 \u00d7 Service demo air filter\nRoutes and tracking\nCarrier\nMethod\nTracking\nNo carrier\nFiles\nopen_in_new\nFiles\nConversation\nopen_in_new\nChatter"
+    },
+    {
+      "step": "returned to case draft",
+      "fact": {
+        "sourceOrder": "BOSS_CS_SO_PACKED",
+        "shipmentId": "100005",
+        "draftSubject": "Confirm the filters at the dock",
+        "caseSubmitted": false
+      }
+    },
+    {
+      "step": "draft cleared",
+      "fact": {
+        "cleared": true
+      }
+    }
+  ],
+  "finished": true,
+  "fixture": "Disposable Retail customer-service receiving agent with its Warehouse launcher group enabled. Normal authenticated browser in both tabs."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "INS-01-discard-edit",
+  "actors": [
+    "insights.author"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "original",
+      "route": "/qapps/Insights/Dashboard",
+      "text": "Organization\nApply\nCurrencies are shown apart, each in its own.\nopen_in_new\nMeaning\nStore operations\nEdit / save a copy / versions\nChange markers are unavailable for this viewer\norders: dataset mantle-sales-orders is not admitted\nEarlier\nLast 30 days\nLater\nZoom out\nRefresh\nOff\n5s\n15s\n30s\n60s\n300s\nRefresh now\nCharts share a cursor. Drag a time range to zoom all panels; double click to reset chart zoom.\nCopy absolute-time link\nKiosk (Alt+K)\nDashboard filters (0)\nCheckouts by state and day\nCSV\nXLSX\nInspect\nMenu\nNo data in this time range.\nCheckout failures by store\nCSV\nXLSX\nInspect\nMenu\nNo data in this time range.\nOrders by store and day\nCSV\nXLSX\nInspect\nMenu\nNot available: dataset mantle-sales-orders is not admitted\nPayment attempts by phase\nCSV\nXLSX\nInspect\nMenu\nNo data in this time range."
+    },
+    {
+      "step": "editor",
+      "route": "/qapps/Insights/DashboardEditor",
+      "text": "Open dashboard\nThis definition is shipped by mr-boss. Save a copy to edit it.\nMake a copy\nNew ID\nCopy title\nSave as copy\nTitle\nID\nType\ndashboard\nFolder\nTags (comma separated)\nPanel options\nSelected panel\nCheckouts by state and day\nCheckout failures by store\nOrders by store and day\nPayment attempts by phase\nAdd panel\nDuplicate\nRemove\nLayout\nAutomatic grid\nCustom grid\nRows\nTabs\nLibrary panel\nChoose a panel\nDatabase pool\nOpen cases by organization\nOrder value by currency\nOrders by currency\nStore checkouts by state\nAdd library reference\nSearch panel options\nPanel title\nVisualization\nTime series\nLine chart\nArea chart\nBar chart\nStat\nGauge\nBar gauge\nTable\nPie chart\nDonut chart\nHeatmap\nState timeline\nLogs\nTrace waterfall\nText\nFunnel\nNode graph\nFlame graph\nGeomap\nSuggested from the query:\nTime series (Time and a number)\nArea chart (Time and a number)\nBar chart (Time and a number)\nStat (Latest value of each series)\nCheck with the data\nBars across (categories down the side)\nRepeat for each value of\nNo repeat\nData queries\nSelected query\nQuery 1 · boss-commerce-checkouts\nAdd query\nDuplicate query\nRemove query\nMove query up\nMove query down\nDataset\nBusiness events\nCalcGrid range\nEquipment and facility outages\nMaintenance work orders\nMarketing deliveries\nMarketing list memberships\nPreventive obligations\nSales pipeline\nSales pipeline by stage age\nSales quotes\nService clocks\nService level breaches\nStore checkouts\nStore feed builds\nStore payment attempts\nQuery string\nQuery mode\naggregations\ndocuments\nservice map (spans)\nflame graph (spans)\nAggregation 1\nAggregation 1 ID\nAggregation 1 type\nvalue_count\nsum\nmin\nmax\navg\nterms\ndate_histogram\ncardinality\npercentiles\nhistogram_merge\nAggregation 1 role\nmetric\nx-axis\nseries\nAggregation 1 field\nAggregation 1 interval\nRemove aggregation 1\nAggregation 2\nAggregation 2 ID\nAggregation 2 type\nvalue_count\nsum\nmin\nmax\navg\nterms\ndate_histogram\ncardinality\npercentiles\nhistogram_merge\nAggregation 2 role\nmetric\nx-axis\nseries\nAggregation 2 field\nAggregation 2 top values\nAggregation 2 Missing label\nAggregation 2 Other bucket\nAggregation 2 Other label\nAggregation 2 Minimum count\nRemove aggregation 2\nAggregation 3\nAggregation 3 ID\nAggregation 3 type\nvalue_count\nsum\nmin\nmax\navg\nterms\ndate_histogram\ncardinality\npercentiles\nhistogram_merge\nAggregation 3 role\nmetric\nx-axis\nseries\nAggregation 3 field\nRemove aggregation 3\nAdd aggregation\nQuery time from\nQuery time through\nDocument page size\nTransformations apply to\nCombined query frames\nSelected query\nAdd transformation\nDisplay and time overrides\nField unit\nDecimal places\nField minimum\nField maximum\nNo-value text\nCompare previous period\nPanel time from override\nPanel time through override\nField overrides, mappings and thresholds\nDashboard variables\nNested rows, tabs and panel placements\nThis definition is read only. Save a copy above to make changes.\nDefinition JSON\nVersion note\nSave\nExport with references\nVersion\nNote\nChanged Date\nUsed in\nTitle\nType\nCompare version\nWith version\nCompare versions\nVersion\nRestore version"
+    },
+    {
+      "step": "Draft title",
+      "fact": "Unsaved continuation draft"
+    },
+    {
+      "step": "after leaving editor",
+      "route": "/qapps/Insights/Dashboard",
+      "text": "Organization\nApply\nCurrencies are shown apart, each in its own.\nopen_in_new\nMeaning\nStore operations\nEdit / save a copy / versions\nChange markers are unavailable for this viewer\norders: dataset mantle-sales-orders is not admitted\nEarlier\nLast 30 days\nLater\nZoom out\nRefresh\nOff\n5s\n15s\n30s\n60s\n300s\nRefresh now\nCharts share a cursor. Drag a time range to zoom all panels; double click to reset chart zoom.\nCopy absolute-time link\nKiosk (Alt+K)\nDashboard filters (0)\nCheckouts by state and day\nCSV\nXLSX\nInspect\nMenu\nNo data in this time range.\nCheckout failures by store\nCSV\nXLSX\nInspect\nMenu\nNo data in this time range.\nOrders by store and day\nCSV\nXLSX\nInspect\nMenu\nNot available: dataset mantle-sales-orders is not admitted\nPayment attempts by phase\nCSV\nXLSX\nInspect\nMenu\nNo data in this time range."
+    },
+    {
+      "step": "Original survives",
+      "fact": {
+        "original": true,
+        "draft": false
+      }
+    }
+  ],
+  "finished": true
+}

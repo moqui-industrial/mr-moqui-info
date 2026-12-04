@@ -1,0 +1,21 @@
+{
+  "activity": "MKT-01",
+  "observations": [
+    {
+      "walk": "MKT-01-direct-capture",
+      "observation": {
+        "actor": "Disposable runtime with captured sends",
+        "emptyBaseline": 0,
+        "messagesInServer": 2,
+        "matchingMessages": 1,
+        "checks": [
+          {
+            "oneRecipient": true,
+            "includesUnsubscribe": true,
+            "personalized": true
+          }
+        ]
+      }
+    }
+  ]
+}

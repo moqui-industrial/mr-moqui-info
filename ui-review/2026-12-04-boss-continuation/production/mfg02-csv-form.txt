@@ -1,0 +1,86 @@
+manufacturing.method
+http://production.localhost:8194/qapps/Manufacturing/BillsOfMaterials/Find
+menu
+Manufacturing
+arrow_drop_down
+BOMs
+search
+Search
+Ctrl K
+add
+today
+chat
+notifications
+mail
+forum
+phone_missed
+ME
+BOMs
+add
+New BOM
+more_horiz
+More
+arrow_drop_down
+BOMs
+expand_less
+search
+Find Options
+view_column
+Columns
+download
+Export
+arrow_drop_down
+Organization: Ziziwork Retail & Wholesale
+clear
+BOM
+	
+Product
+	
+Method
+	
+Base quantity
+	
+Routing
+	
+Last release
+	
+State
+	
+
+
+Line A pilot assembly
+	
+DEMO_1_1 · Demo Product One-One
+	
+PILOT
+	
+1 Each/Piece
+	
+Line A assembly
+	
+2026-11-01
+	
+Released
+	
+content_copy
+Clone
+Built on MR Moqui 0.1.0
+Site Map
+upload
+Import legacy components
+table_view
+Import from CSV
+Import BOMs from CSV
+close
+
+Columns: productId, componentProductId, quantity; optional methodCode, bomName, baseQuantity, baseUomId,
+quantityUomId, scrapFactor, sequenceNum and role (Consume or Byproduct). Each product and method code
+imports whole or not at all, as draft lines; kits are left out. Preview checks without saving.
+
+CSV file
+attach_file
+Or paste the rows
+Preview
+Check only; save nothing
+Reason
+Import BOMs

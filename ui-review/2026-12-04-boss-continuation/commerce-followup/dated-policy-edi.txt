@@ -1,0 +1,5 @@
+2026-12-04 18:34:51.118  WARN   [main] core::script::host::logger  Checkout phone requirement before date optional after date required
+ReviewFutureCheckout > the checkout policy is dated and validated per field, needs its reason, and takes only a queue the organization offers  PASSED (0.43s)
+2026-12-04 18:34:51.547  WARN   [main] core::script::host::logger  EDI order 100051: overdue now 0 then 855,810,856
+ReviewLateEdiAcknowledgement > an 850 is one placed order, its 997 goes out, the 855, 856 and 810 follow its decision, shipment and invoice and the partner's 997s accept them  PASSED (0.28s)
+2 features: 2 passed, 0 failed, 0 ignored, 0 skipped; 2 specs in 18.48s

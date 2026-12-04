@@ -1,0 +1,48 @@
+{
+  "variantId": "DEMO_VAR_BL_LG",
+  "remoteMode": "PASS-only frontend, no Mantle entity catalog, REST authority on separate loopback process",
+  "authority": {
+    "host": "shop.zizi.localhost",
+    "requests": [
+      {
+        "path": "/products/DEMO_VAR_BL_LG/product",
+        "status": 301
+      },
+      {
+        "path": "/products/DEMO_VAR_BL_LG/demo-with-variants-black-large",
+        "status": 200
+      }
+    ],
+    "containsExactVariant": true,
+    "title": "Demo with Variants Black Large | Ziziwork Retail Store",
+    "bodyText": "Demo with Variants Black Large | Ziziwork Retail Store Skip to content Ziziwork Retail Store Demo Product One-One Returns Categories Search Cart Demo with Variants Black Large $24.99 $29.99 Out of stock Quantity Show price 1 \u00d7 $24.99 = $24.99 View cart Reviews No reviews yet. Ziziwork Retail Store"
+  },
+  "remoteRetail": {
+    "host": "shop.zizi.localhost",
+    "requests": [
+      {
+        "path": "/products/DEMO_VAR_BL_LG/product",
+        "status": 301
+      },
+      {
+        "path": "/products/DEMO_VAR_BL_LG/demo-with-variants-black-large",
+        "status": 200
+      }
+    ],
+    "containsExactVariant": true,
+    "title": "Demo with Variants Black Large | Ziziwork Retail Store",
+    "bodyText": "Demo with Variants Black Large | Ziziwork Retail Store Skip to content Ziziwork Retail Store Demo Product One-One Returns Categories Search Cart Demo with Variants Black Large $24.99 $29.99 Out of stock Quantity Show price 1 \u00d7 $24.99 = $24.99 View cart Reviews No reviews yet. Ziziwork Retail Store"
+  },
+  "remoteDigital": {
+    "host": "digital.zizi.localhost",
+    "requests": [
+      {
+        "path": "/shop/products/DEMO_VAR_BL_LG/product",
+        "status": 404
+      }
+    ],
+    "containsExactVariant": false,
+    "title": "",
+    "bodyText": "{\n  \"errorCode\" : 404,\n  \"errors\" : \"Error: Page not found\"\n}"
+  }
+}

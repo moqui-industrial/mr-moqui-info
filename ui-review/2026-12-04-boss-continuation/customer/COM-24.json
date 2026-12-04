@@ -1,0 +1,45 @@
+{
+  "activity": "COM-24",
+  "observations": [
+    {
+      "walk": "COM-24-resolution",
+      "actor": "commerce.admin",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Paid cart, retained payment and current placement state",
+          "path": "/qapps/Commerce/Orders/CartDetail",
+          "visibleText": "Cart\nOrders\nCarts\nReturns\nCart DEC_PAID_CART\nJoe Q Public\n\nZiziwork Retail Store · Shop · started 2026-12-04 17:10\n\nPlacement waiting\nPlacement waiting for staff\nexpand_less\n\nThe shopper paid (Authorized, due ) but the order was not placed: placement failed 5 times.\n\nbuild\nResolve placement\nValue\n$26.53\nshopping_cart\nLines\n1\nlist\nLast activity\n2026-12-04 14:10\nschedule\nCheckout\nPlacement pending\npoint_of_sale\nCart summary · 2\nexpand_less\n#\n\t\nItem\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\n01\n\t\nRecovery spec item\nProduct\n\t\n1\n\t\n$25.00\n\t\n$25.00\n\n\n02\n\t\nUtah Utah\nSales Tax\n\t\n\t\n$1.53\n\t\n$1.53\nTotal $26.53\nCheckout\nexpand_less\n\nPlacement pending, totals frozen 2026-12-04 17:10, payment Authorized.\n\nShop cart since 2026-12-04 17:10.\n\nRecovery history · 0\nexpand_less\n\nRecovery is off for this store · Cart reminders on\n\nRecovery Off: nothing is sent; after 1 hour idle, at most 1 a cart, within 7 days; Built-in recovery.\n\nNo recovery sent.\n\nQueued\n\t\nTo\n\t\nOutcome\n\t\nSent\n\t\nBy",
+          "notifications": []
+        },
+        {
+          "step": "Two bounded recovery choices",
+          "path": "/qapps/Commerce/Orders/CartDetail",
+          "visibleText": "Resolve the placement of cart DEC_PAID_CART\nclose\n\nPlace again: the placement is tried once more as it was paid (an order changed after the payment is refused again). Refund: the payment is released, or refunded when it was captured, and the cart is cancelled; nothing changes unless the provider confirms.\n\nResolution\nPlace the order again\nRefund the payment and cancel the cart\nReason\nResolve",
+          "notifications": []
+        },
+        {
+          "step": "Placement result and preserved state",
+          "path": "/qapps/Commerce/Orders/CartDetail",
+          "visibleText": "Cart\nOrders\nCarts\nReturns\nCart DEC_PAID_CART\nJoe Q Public\n\nZiziwork Retail Store · Shop · started 2026-12-04 17:10\n\nPlacement waiting\nPlacement waiting for staff\nexpand_less\n\nThe shopper paid (Authorized, due ) but the order was not placed: ORDER_CHANGED: The order changed after its checkout was submitted.\n\nbuild\nResolve placement\nValue\n$26.53\nshopping_cart\nLines\n1\nlist\nLast activity\n2026-12-04 14:10\nschedule\nCheckout\nPlacement pending\npoint_of_sale\nCart summary · 2\nexpand_less\n#\n\t\nItem\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\n01\n\t\nRecovery spec item\nProduct\n\t\n1\n\t\n$25.00\n\t\n$25.00\n\n\n02\n\t\nUtah Utah\nSales Tax\n\t\n\t\n$1.53\n\t\n$1.53\nTotal $26.53\nCheckout\nexpand_less\n\nPlacement pending, totals frozen 2026-12-04 17:10, payment Authorized.\n\nShop cart since 2026-12-04 17:10.\n\nRecovery history · 0\nexpand_less\n\nRecovery is off for this store · Cart reminders on\n\nRecovery Off: nothing is sent; after 1 hour idle, at most 1 a cart, within 7 days; Built-in recovery.\n\nNo recovery sent.\n\nQueued\n\t\nTo\n\t\nOutcome\n\t\nSent\n\t\nBy",
+          "notifications": [
+            "priority_high\nStill not placed: ORDER_CHANGED: The order changed after its checkout was submitted\nX"
+          ]
+        },
+        {
+          "step": "Reopened cart evidence",
+          "path": "/qapps/Commerce/Orders/CartDetail",
+          "visibleText": "Cart\nOrders\nCarts\nReturns\nCart DEC_PAID_CART\nJoe Q Public\n\nZiziwork Retail Store · Shop · started 2026-12-04 17:10\n\nPlacement waiting\nPlacement waiting for staff\nexpand_less\n\nThe shopper paid (Authorized, due ) but the order was not placed: ORDER_CHANGED: The order changed after its checkout was submitted.\n\nbuild\nResolve placement\nValue\n$26.53\nshopping_cart\nLines\n1\nlist\nLast activity\n2026-12-04 14:10\nschedule\nCheckout\nPlacement pending\npoint_of_sale\nCart summary · 2\nexpand_less\n#\n\t\nItem\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\n01\n\t\nRecovery spec item\nProduct\n\t\n1\n\t\n$25.00\n\t\n$25.00\n\n\n02\n\t\nUtah Utah\nSales Tax\n\t\n\t\n$1.53\n\t\n$1.53\nTotal $26.53\nCheckout\nexpand_less\n\nPlacement pending, totals frozen 2026-12-04 17:10, payment Authorized.\n\nShop cart since 2026-12-04 17:10.\n\nRecovery history · 0\nexpand_less\n\nRecovery is off for this store · Cart reminders on\n\nRecovery Off: nothing is sent; after 1 hour idle, at most 1 a cart, within 7 days; Built-in recovery.\n\nNo recovery sent.\n\nQueued\n\t\nTo\n\t\nOutcome\n\t\nSent\n\t\nBy",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "COM-24-terminal",
+      "actor": "commerce.admin",
+      "viewport": "120×40",
+      "actualTui": true,
+      "visibleText": "path \ntitle \nfocus none\noverlay login\n ≡                                                                                                            Fri 11:13\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n  (14 empty rows)\n                                       ┌─ Log in ──────────────────────────────┐\n                                       │ > Username . : [                    ] │\n                                       │   Code . . . : [                    ] │\n                                       │                                       │\n                                       │ Enter=Log in  Tab=Next  Esc=Cancel    │\n                                       └───────────────────────────────────────┘\n  (14 empty rows)\n────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────\n\n F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse\n--- ok\npath \ntitle \nfocus none\noverlay login\n ≡                                                              "
+    }
+  ]
+}

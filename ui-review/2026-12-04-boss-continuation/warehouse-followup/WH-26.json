@@ -1,0 +1,28 @@
+{
+  "activity": "WH-26",
+  "build": "Release",
+  "database": "Disposable database with seed and demo data",
+  "observed": "Warehouse received a case-origin RMA in two boxes with one unit rejected at the dock. Finance credited two units after box one and the final unit after box two. The same return had three billed units linked to valid invoice items. Warehouse reopened its read-only settlement after both inspections and dispositions.",
+  "features": [
+    {
+      "check": "from the case the agent requests an RMA for the three filters under Retail's policy",
+      "result": "passed"
+    },
+    {
+      "check": "authorizing it makes the return shipment and no credit or replacement; the label, and a retry answers it",
+      "result": "passed"
+    },
+    {
+      "check": "the W agent receives one unit and a second rejected at the dock, then the last unit in a second box",
+      "result": "passed"
+    },
+    {
+      "check": "inspection releases one unit and scraps the other; the agent alone reads them with no action",
+      "result": "passed"
+    },
+    {
+      "check": "Finance settles the last unit and both mounts reconcile on one return after two dock receipts",
+      "result": "passed"
+    }
+  ]
+}

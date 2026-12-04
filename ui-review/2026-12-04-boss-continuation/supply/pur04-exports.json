@@ -1,0 +1,26 @@
+{
+  "actor": "purchasing.buyer",
+  "viewport": {
+    "width": 1680,
+    "height": 1000
+  },
+  "route": "/qapps/Purchasing/Suppliers/SupplierPrices?organizationPartyId=ORG_ZIZI_RETAIL&vendorPartyId=ZiddlemanInc&productId=DEMO_1_1",
+  "body": "Suppliers\nSupplier prices\nExplain price\nSupplier offers\nexpand_less\n\nSupplier is the vendor; the internal buying organization is the customer. A case or pallet offer prices the pack product.\n\nBuying organization\nZiziwork Retail & Wholesale (ORG_ZIZI_RETAIL)\ncancel\narrow_drop_down\nSupplier\nZiddleman & Sons Suppliers Inc. (ZiddlemanInc)\ncancel\narrow_drop_down\nProduct or base product\nDemo Product One-One (DEMO_1_1)\ncancel\narrow_drop_down\nSupplier item code\nCurrency\narrow_drop_down\nPreference\narrow_drop_down\nevent\nOffer date\naccess_time\nShow ended and scheduled offers\narrow_drop_down\nGroup order\nSupplier\narrow_drop_down\nFind offers\nNew supplier offer\nComparable supplier prices\nexpand_less\nview_column\nColumns\ndownload\nExport\narrow_drop_down\nPriced product\nProduct\n\t\nSupplier\nSupplier item code\nSupplier item name\n\t\nBuyer\n\t\nUnit price\nCurrency\n\t\nMinimum\nIncrement\nQuantity unit\n\t\nContained quantity\nContained quantity unit\nContained product\n\t\nLead days\nPreference\nRecorded rating\n\t\nDropship\nAgreement\nAgreement item\n\t\nFrom\nThrough\n\t\nState\n\t\n\n\nDEMO_1_1\nDemo Product One-One\n\t\nZiddleman & Sons Suppliers Inc.\n\t\nZiziwork Retail & Wholesale\n\t\n$9.00\nUSD\n\t\n0\nEach/Piece\n\t\n \n\t\n \n \n\t\nBOSS_PUR_AGR_A\n01\n\t\n2026-10-01 04:00:00\n\t\nEffective\n\t",
+  "dialogs": [],
+  "notices": [],
+  "errors": [],
+  "outputs": [
+    {
+      "format": "CSV",
+      "bytes": 451,
+      "type": "text/csv;charset=UTF-8",
+      "status": 200
+    },
+    {
+      "format": "Excel",
+      "bytes": 7816,
+      "type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "status": 200
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "record": "finished",
+  "user": "ppq_operator",
+  "entry": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/Quantities?workEffortId=100012",
+  "control": {
+    "tag": "A",
+    "href": "/apps/Manufacturing/WorkOrders/WorkOrderDetail/OutputLabels?workEffortId=100012&renderMode=html-print&lastStandalone=true",
+    "target": "_blank"
+  },
+  "markup": "<a href=\"/apps/Manufacturing/WorkOrders/WorkOrderDetail/OutputLabels?workEffortId=100012&amp;renderMode=html-print&amp;lastStandalone=true\" target=\"_blank\"><button class=\"q-btn q-btn-item non-selectable no-outline q-btn--unelevated q-btn--rectangle q-btn--actionable q-focusable q-hoverable q-btn--no-uppercase q-btn--dense m-btn-tonal text-primary m-link\" tabindex=\"0\" type=\"button\"><span class=\"q-focus-helper\"></span><span class=\"q-btn__content text-center col items-center q-anchor--skip justify-center row\"><i aria-hidden=\"true\" class=\"q-icon notranslate material-symbols-outlined on-left\" style=\"font-size: 24px;\"><span aria-hidden=\"true\">label</span></i> Labels</span></button></a>",
+  "path": "/apps/Manufacturing/WorkOrders/WorkOrderDetail/OutputLabels?workEffortId=100012&renderMode=html-print&lastStandalone=true",
+  "text": "Labels of work order 100012 · Make 10 PPQ_FIN\nFinished product: PPQ_FIN\n1 OTH_ea\nWO 100012 · op 100013 · PPQ_PLANT\nAccepted stock\n100004\nSecondary product: PPQ_BY\n1 OTH_ea\nWO 100012 · PPQ_PLANT\nAccepted stock\n100005\nWork in process: PPQ_FIN\n10 OTH_ea\nWO 100012 · op Assemble · PPQ_PLANT\nWork in process: not stock\n100013",
+  "documents": [
+    {
+      "path": "/apps/Manufacturing/WorkOrders/WorkOrderDetail/OutputLabels",
+      "status": 200
+    }
+  ],
+  "status": 200,
+  "mime": "text/html;charset=UTF-8",
+  "responseBytes": 7163,
+  "htmlPreview": " Labels of work order 100012 · Make 10 PPQ_FIN Finished product: PPQ_FIN 1 OTH_ea WO 100012 · op 100013 · PPQ_PLANT Accepted stock 100004 Secondary product: PPQ_BY 1 OTH_ea WO 100012 · PPQ_PLANT Accepted stock 100005 Work in process: PPQ_FIN 10 OTH_ea WO 100012 · op Assemble · PPQ_PLANT Work in process: not stock 100013 ",
+  "htmlStructure": "<!DOCTYPE html>\n<html><head><meta charset=\"utf-8\"><title></title>\n<style>\n@page letter-portrait { size: 8.5in 11in; margin: 0.25in; }\n@page letter-landscape { size: 11in 8.5in; margin: 0.25in; }\n@page legal-portrait { size: 8.5in 14in; margin: 0.25in; }\n@page legal-landscape { size: 14in 8.5in; margin: 0.25in; }\n@page tabloid-portrait { size: 11in 17in; margin: 0.25in; }\n@page tabloid-landscape { size: 17in 11in; margin: 0.25in; }\n@page a4-portrait { size: 210mm 297mm; margin: 15mm; }\n@page a4-landscape { size: 297mm 210mm; margin: 15mm; }\n@page a3-portrait { size: 297mm 420mm; margin: 15mm; }\n@page a3-landscape { size: 420mm 297mm; margin: 15mm; }\n@page { size: 8.5in 11in; margin: 0.25in; @bottom-center { content: \"- \" counter(page) \" -\"; ",
+  "rendering": "Chromium print-to-PDF from the view opened by the operator"
+}

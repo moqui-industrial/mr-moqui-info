@@ -1,0 +1,12 @@
+{
+  "actor": "ziddleman.billing",
+  "viewport": {
+    "width": 390,
+    "height": 1000
+  },
+  "route": "/supplier/OrderAcknowledgement?orderId=100052",
+  "body": "Purchase order 100052\n\nDelivery reported. The buyer confirms it.\n\nZiziwork Retail & Wholesale orders from Ziddleman & Sons Suppliers Inc.: Drop-ship for order 100051\n\nRevision\nRevision 3\nPlaced\n2026-12-04\nShip to the customer\nJoe Q. Public\n1350 E. Flamingo Rd., Las Vegas NV 89119, US\nOrder total\n$9.00\nStatus\nOpen\nLines\nLine\tItem\tQty\tPrice\tAmount\tNeeded by\tPromised\n01\tDEMO_3_1 · Demo Product Three-One\nDemo Product Three-One\t2\n0 delivered\t$4.50\t$9.00\t\t\n\nSend a bill for this order\n\nAcknowledge Revision 3\nYour response\n Accept as ordered\n Accept with changes (give the reason)\n Reject (give the reason)\nYour order reference \nLine 01: DEMO_3_1 · Demo Product Three-One · 2\nPromised date \nPromised quantity \nReason or note\nConfirmation file (PDF, PNG or JPEG, at most 10 MB; optional) \n\nSend acknowledgement\n\nReport a delivery to the customer\nLine 01 shipped (of 2) \nTracking code \nShipped on \nNote\n\nReport a delivery\n\nThe buyer confirms the delivery; this report ships nothing.\n\nDeliveries reported\n\n2026-12-04 17:59 · shipped 2026-12-04 · tracking DEC4-PART-ONE · Reported for the buyer to confirm",
+  "dialogs": [],
+  "notices": [],
+  "errors": []
+}

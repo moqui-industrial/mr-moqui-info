@@ -1,0 +1,7 @@
+Step,Action,Source,Eligible,Reason,Quantity,Unit,Currency,Before,Operation,Operand,After
+1,base-candidate,DEMO_1_1_CLT,Yes,Eligible,1,,USD,,,,18.99
+2,base-candidate,DEMO_1_1_CTL,Yes,Eligible,1,,USD,,,,16.99
+3,base-candidate,BOSS_SAL_PRICE_WINGTIP,No,Different customerPartyId,1,,USD,,,,17.5
+4,base-candidate,BOSS_SAL_AGR_CONTOSO_01,No,Different customerPartyId,1,,USD,,,,17.5
+5,base-candidate,DEMO_1_1_L,Yes,Eligible,1,,USD,,,,19.99
+6,base-selected,DEMO_1_1_CTL,Yes,Selected dated base price,1,,USD,,,,16.99

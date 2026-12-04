@@ -1,0 +1,12 @@
+{
+  "activity": "WH-23",
+  "build": "Release",
+  "database": "Disposable database with seed and demo data",
+  "observed": "The facility administrator changed the small carton length from 12 to 13 in and bound a second dock printer. Both packages on BOSS_WH_SHIP_SHIP used the revised carton. The shipper bought both test labels, dispatched to the second printer, then reopened Ship and found tracking and Reprint after the local printer failure. Physical printing and live carrier delivery were outside this run.",
+  "features": [
+    {
+      "check": "The shipping facility edits the carton used by both packages and changes the dock label printer",
+      "result": "passed"
+    }
+  ]
+}

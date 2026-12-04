@@ -1,0 +1,3 @@
+2026-12-04 18:48:03.291  WARN   [main] core::script::host::logger  EDI order 100051: overdue now 0 then 855,810,856
+2026-12-04 18:48:03.319  WARN   [main] core::script::host::logger  EDI message 100000 Commerce message handoff: 100000 850 PO PO-1001 linked order 100051
+ReviewCommerceEdiHandoff > an 850 is one placed order, its 997 goes out, the 855, 856 and 810 follow its decision, shipment and invoice and the partner's 997s accept them  PASSED (0.26s)

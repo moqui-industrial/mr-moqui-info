@@ -1,0 +1,113 @@
+boss_pcc_approve
+http://production.localhost:8194/qapps/Accounting/Inventory/ProductionCostClose?accountingDate=2026-12-04&workEffortId=100012
+menu
+Accounting
+arrow_drop_down
+Inventory
+/
+Production cost close
+search
+Search
+Ctrl K
+notifications
+BA
+Valuation
+Production cost close
+100012
+Adjustment after the close
+
+Closed · review Cost closed · cost closed 2026-12-04 17:33 · accounting date 2026-12-04
+
+Cost closed
+event
+Accounting date
+Preview at this date
+Not ready to post
+expand_less
+
+Work order 100012 has no cost event after its close.
+
+Default policy: overhead Rate per work-center hour, co-products by Quantity in a common unit. Work in process before $0.00, absorbed $0.00, overhead $0.00, scrap $0.00; to variance $0.00.
+
+Cost evidence absorbed
+expand_less
+
+Nothing waits to be absorbed: material and output posted with their stock movements.
+
+Output allocation
+expand_less
+Output
+	
+Quantity
+	
+Share %
+	
+Allocated
+	
+Received at
+	
+Variance
+
+
+Cost close assembly · Output
+	
+10
+	
+100
+	
+$0.00
+	
+$0.00
+	
+$0.00
+Proposed journal entry
+expand_less
+
+No adjustment to post: the cost close is posted below, and nothing has changed since.
+
+Posted allocations
+expand_less
+To
+	
+Component
+	
+Date
+	
+Amount
+	
+Journal entry
+
+
+Work in process
+	
+Labor
+	
+2026-12-04
+	
+$24.00
+	
+100102
+
+
+Output
+	
+Output · Cost close assembly
+	
+2026-12-04
+	
+$44.00
+	
+100102
+
+
+Production variance
+	
+Output · Cost close assembly
+	
+2026-12-04
+	
+$6.00
+	
+100102
+Built on MR Moqui 0.1.0
+Site Map

@@ -1,0 +1,36 @@
+{
+  "id": "PPL-04-print",
+  "actors": [
+    "people.employee"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "finance outcome",
+      "route": "/qapps/People/Expenses/ExpenseClaimDetail",
+      "text": "Claim 100052: Trade fair\nTomas Lindqvist · Ziziwork Retail & Wholesale · $100.00\nFinance approved\narrow_back\nExpense claims\nSubmitted 2026-12-04 17:22\nmore_horiz\nMore\nExpenses\nDay\nExpense\nTax\nAmount\nReceipt\n2026-12-04\nTravel Lodging: Hotel near the fair · Fair Hotel\n$80.00\nNone\n2026-12-04\nTravel Local/Parking/Tolls: Taxi to the fair · City Taxi\n$20.00\nNone\n2 of 2 expenses have no receipt.\nFinance and settlement\nApproved for payment\nSettled through Accounts payable.\nTotal\n$100.00\nreceipt_long\nApplied\n$40.00\npayments\nUnpaid\n$60.00\npending\nApplied\nDay\nAmount\nAdvance 100000\n2026-12-04\n$40.00\nApproval\nStep\nWho decides\nState\nOne step\nManager of Tomas Lindqvist: Hannah Okafor\nApproved\nDecision\nBy\nWhen\nWhy\nApproved\nHannah Okafor\n2026-12-04 17:22"
+    },
+    {
+      "step": "Printed claim",
+      "fact": {
+        "http": 200,
+        "claim": true,
+        "hotel": true,
+        "taxi": true,
+        "total100": true,
+        "applied40": true,
+        "remaining60": true
+      }
+    },
+    {
+      "step": "PDF document",
+      "fact": {
+        "http": 200,
+        "header": "%PDF-",
+        "bytes": 46714
+      }
+    }
+  ],
+  "finished": true
+}

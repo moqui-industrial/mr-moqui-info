@@ -1,0 +1,12 @@
+{
+  "actor": "commerce.channel",
+  "viewport": {
+    "width": 1680,
+    "height": 1000
+  },
+  "route": "/qapps/Commerce/Integrations/IntegrationDetail?systemMessageRemoteId=EDI_PARTNER_T&systemMessageId=100000",
+  "body": "Integration\nIntegrations\nChannel import\nFeeds\nEDI spec partner, test environment\nEDI trading partner (X12) · EDI store\nWorking\nIntake on · Credentials: The EDI administrator's · Last success: 2026-12-04 18:57 · 0 failed, 0 conflicts\nBinding\nexpand_less\n\nAn EDI trading partner's connection, profile and transport are the EDI administrator's; here its exceptions are worked and retried.\n\nMapping\nexpand_less\n\nEDI profile: X12_4010_SAMPLE\n\nRejected and quarantined EDI transactions\nexpand_less\nDocument\n\t\nSet\n\t\nReference\n\t\nState\n\t\nReason\n\t\nWhen\n\nNo rejected EDI documents.\n\nMessages\nexpand_less\nState\narrow_drop_down\nExternal or message ID\nFind\n1-5 / 5\nMessage\n\t\nKind\n\t\nExternal ID\n\t\nState\n\t\nAttempts\n\t\nReceived\n\t\nError\n\n\n100051\n\t\nEDI interchange sent\nSent\n\t\n000000004\n\t\nWaiting to send\n\t\n1\n\t\n2026-12-04 18:58\n\t\n\n\n100003\n\t\nEDI interchange sent\nSent\n\t\n000000003\n\t\nSent\n\t\n0\n\t\n2026-12-04 18:57\n\t\n\n\n100002\n\t\nEDI interchange sent\nSent\n\t\n000000002\n\t\nSent\n\t\n0\n\t\n2026-12-04 18:57\n\t\n\n\n100001\n\t\nEDI interchange sent\nSent\n\t\n000000001\n\t\nSent\n\t\n0\n\t\n2026-12-04 18:57\n\t\n\n\n100000\n\t\nEDI interchange\nReceived\n\t\nx12-e110d03b1f889def759159a5d0d0dc51a0e8f97d\n\t\nApplied\n\t\n0\n\t\n2026-12-04 18:57\n\t\n1-5 / 5\nMessage 100000: EDI interchange x12-e110d03b1f889def759159a5d0d0dc51a0e8f97d\nexpand_less\n\nApplied · received 2026-12-04 18:57 · processed 2026-12-04 18:57 · 0 failed attempts\n\nEDI document\n\t\nSet\n\t\nState\n\t\nReason\n\n\n100000\n\t\n850\n\t\nApplied\n\t",
+  "dialogs": [],
+  "notices": [],
+  "errors": []
+}

@@ -1,0 +1,140 @@
+Actor sak_super
+/apps/Manufacturing/WorkOrders/Disassembly?assetId=100053&quantity=1
+path 
+title 
+focus none
+overlay login
+ ≡                                                                                                            Fri 11:05
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  (14 empty rows)
+                                       ┌─ Log in ──────────────────────────────┐
+                                       │ > Username . : [                    ] │
+                                       │   Code . . . : [                    ] │
+                                       │                                       │
+                                       │ Enter=Log in  Tab=Next  Esc=Cancel    │
+                                       └───────────────────────────────────────┘
+  (14 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path 
+title 
+focus none
+overlay login
+ ≡                                                                                                            Fri 11:05
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  (14 empty rows)
+                                       ┌─ Log in ──────────────────────────────┐
+                                       │ > Username . : [sak_super           ] │
+                                       │   Code . . . : [                    ] │
+                                       │                                       │
+                                       │ Enter=Log in  Tab=Next  Esc=Cancel    │
+                                       └───────────────────────────────────────┘
+  (14 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path 
+title 
+focus none
+overlay login
+ ≡                                                                                                            Fri 11:05
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  (14 empty rows)
+                                       ┌─ Log in ──────────────────────────────┐
+                                       │   Username . : [sak_super           ] │
+                                       │   Code . . . : [                    ] │
+                                       │                                       │
+                                       │ Enter=Log in  Tab=Next  Esc=Cancel    │
+                                       └───────────────────────────────────────┘
+  (14 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/AppList
+title App List
+focus link AppListAppCommons "Commons"
+overlay none
+ ≡ App List                                                                               Notif 1  sak_super  Fri 11:05
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ IronStone BOSS
+ Workspace
+ [[[ Commons ]]]  [ Comms ]
+ Supply & Operations
+ [ Manufacturing ]
+ You are using the terminal UI; the same apps are in the browser under /apps.
+  (29 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+ F1=Help  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create  Alt+P=Mouse
+--- ok
+path /apps/Manufacturing/WorkOrders/Disassembly?assetId=100053&quantity=1
+title Manufacturing ▸ Work orders ▸ Disassembly
+focus drop-down Assembly.assetId "Kit"
+overlay none
+ ≡ Manufacturing ▸ Work orders ▸ Disassembly                                              Notif 1  sak_super  Fri 11:05
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Disassembly
+ Reverses a pick assembly kit that is still on hand into its components, at the cost it was assembled at. General
+ unbuild of produced output is not done here.
+ ┌─ Assembly ─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Kit . . . : [[[100053 · Demo Bundle One · on hand 2 ▾]]]     Quantity  : [       1]                                    │
+ │ Reason  . : [______________________________]                                                                       │
+ │ < Preview >                                                                                                        │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Preview: 1 of Demo Bundle One from Kit assembly ──────────────────────────────────────────────────────────────────┐
+ │ [ Reverse the kit… ]                                                                                               │
+ │ On hand 2 of 2 received                                                                                            │
+ │ Kit value 4, components 4                                                                                          │
+ │   Component            Issue  Stock  Lot Status    Issued Returned Value                                           │
+ │ ─────────────────────────────────────────────────────────────────────────                                          │
+ │   Demo Product One-One 100051 100051     Available      2        1     2                                           │
+ │   Demo Product Two-One 100052 100052     Available      4        2     2                                           │
+ │   Rows 1–2 of 2 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (17 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Kit · A pick assembly kit on hand
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+path /apps/Manufacturing/WorkOrders/Disassembly?assetId=100053&quantity=1
+title Manufacturing ▸ Work orders ▸ Disassembly
+focus drop-down Assembly.assetId "Kit"
+overlay none
+ ≡ Manufacturing ▸ Work orders ▸ Disassembly                                              Notif 1  sak_super  Fri 11:05
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Disassembly
+ Reverses a pick assembly kit that is still on hand into its components, at the cost it was assembled at. General
+ unbuild of produced output is not done here.
+ ┌─ Assembly ─────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+ │ Kit . . . : [[[100053 · Demo Bundle One · on hand 2 ▾]]]     Quantity  : [       1]                                    │
+ │ Reason  . : [______________________________]                                                                       │
+ │ < Preview >                                                                                                        │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+ ┌─ Preview: 1 of Demo Bundle One from Kit assembly ──────────────────────────────────────────────────────────────────┐
+ │ [ Reverse the kit… ]                                                                                               │
+ │ On hand 2 of 2 received                                                                                            │
+ │ Kit value 4, components 4                                                                                          │
+ │   Component            Issue  Stock  Lot Status    Issued Returned Value                                           │
+ │ ─────────────────────────────────────────────────────────────────────────                                          │
+ │   Demo Product One-One 100051 100051     Available      2        1     2                                           │
+ │   Demo Product Two-One 100052 100052     Available      4        2     2                                           │
+ │   Rows 1–2 of 2 · Page 1/1                                                                                         │
+ └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  (17 empty rows)
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Kit · A pick assembly kit on hand
+ F1=Help  F4=Prompt  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit  Ctrl+K=Go to  F6=Create
+--- ok
+>#1 drop-down Assembly.assetId             Kit = "100053"
+ #2 text      Assembly.quantity            Quantity = "1"
+ #3 text      Assembly.reason              Reason = ""
+ #4 button    Assembly.submit              Preview
+ #5 dialog    ConfirmReversal              Reverse 1 of kit 100053
+ #6 list      ReversalComponents           ReversalComponents (2 rows)
+--- ok
+closed
+--- ok

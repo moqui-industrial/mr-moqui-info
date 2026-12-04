@@ -1,0 +1,40 @@
+{
+  "id": "SAL-01-lead-cancellation",
+  "actors": [
+    "sales.rep",
+    "sales.rep2"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "leads before",
+      "route": "/qapps/Sales/Pipeline/Leads",
+      "text": "Opportunities\nLeads\nForecast\nLeads\nperson_add\nNew lead\nperson\nMine\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\ndownload\nExport\n1-3 / 3\nmore_vert\nLead\nAccount\nSource\nCampaign\nCame by\nReceived\nVerification\nOwner\nTeam\nAge\nNext activity\nOutcome\nShelving for three stores\nWebsite enquiry\nMail\n4 Dec 2026\nUnverified\nRetail East\n0 d\nOpen\nverified\nQualify\nTrade fair visitor: store shelving\nRetail trade fair\nRetail East\n50 d\nOpen\nverified\nQualify\nWebsite enquiry: checkout counters\nWebsite enquiry\nSales Representative\nRetail East\n50 d\nOpen\nverified\nQualify\n1-3 / 3"
+    },
+    {
+      "step": "Qualification draft",
+      "fact": "Qualify Shelving for three stores\nclose\n\nThe lead becomes an opportunity, the same record with its activities and files. Choose an existing account and contact, or name new ones.\n\nExisting account\narrow_drop_down\nOr a new prospect\nExisting contact\narrow_drop_down\nEmail\nOr a new contact: first name\nLast name\nPipeline\narrow_drop_down\nStage\narrow_drop_down\nOwner\narrow_drop_down\nevent\nExpected close\nAmount\nCurrency\narrow_drop_down\nQualify"
+    },
+    {
+      "step": "Dismissed",
+      "fact": true
+    },
+    {
+      "step": "retained lead list",
+      "route": "/qapps/Sales/Pipeline/Leads",
+      "text": "Opportunities\nLeads\nForecast\nLeads\nperson_add\nNew lead\nperson\nMine\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\ndownload\nExport\n1-3 / 3\nmore_vert\nLead\nAccount\nSource\nCampaign\nCame by\nReceived\nVerification\nOwner\nTeam\nAge\nNext activity\nOutcome\nShelving for three stores\nWebsite enquiry\nMail\n4 Dec 2026\nUnverified\nRetail East\n0 d\nOpen\nverified\nQualify\nTrade fair visitor: store shelving\nRetail trade fair\nRetail East\n50 d\nOpen\nverified\nQualify\nWebsite enquiry: checkout counters\nWebsite enquiry\nSales Representative\nRetail East\n50 d\nOpen\nverified\nQualify\n1-3 / 3"
+    },
+    {
+      "step": "owner home",
+      "route": "/qapps/Sales/Home",
+      "text": "Sales\nadd\nNew opportunity\nperson_add\nNew lead\nSchedule activity\nImport\nupload\nOrganization\nShow\nYour organizations\nSales work\nLeads to work\n3\nperson_search\nMy open opportunities\n2\ntrending_up\nPast their expected close\n0\nevent_busy\nRFQs awaiting response\n2\nrequest_quote\nQuotes to send\n0\nsend\nQuotes expiring\n0\nhourglass_bottom\nOrders blocked\n0\nblock\nAssigned to me\nDeal\nKind\nAccount\nStage\nAmount\nExpected close\nNext activity\nWingtip stores refit\nOpportunity\nWingtip Traders\nProposal\n$48,000.00\n15 Dec 2026\nSend Wingtip the revised layout · 20 Nov 2026\nWingtip maintenance plan\nOpportunity\nWingtip Traders\nQualified\n$12,000.00\n31 Jan 2027\nWebsite enquiry: checkout counters\nLead\nUnestimated\nMy pipeline\nOpen the board\nTotal $60,000.00 (2)\nOpportunity\nAccount\nAmount\nStage\nNext activity\nWingtip stores refit\nWingtip Traders\n$48,000.00\nProposal\nSend Wingtip the revised layout · 20 Nov 2026\nWingtip maintenance plan\nWingtip Traders\n$12,000.00\nQualified\nPipeline by stage\nOpen opportunities of your pipeline by stage, as you may read them.\nSales pipeline\nnow-3y to now\nOpen in Dashboards\nOpen opportunities by stage\nCSV\nXLSX\nInspect\nMenu\n10 Qualified\n1\n30 Proposal\n1 · 100.0% of first · 100.0% of previous"
+    },
+    {
+      "step": "second representative leads",
+      "route": "/qapps/Sales/Pipeline/Leads",
+      "text": "Opportunities\nLeads\nForecast\nLeads\nperson_add\nNew lead\nperson\nMine\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\ndownload\nExport\n1-2 / 2\nmore_vert\nLead\nAccount\nSource\nCampaign\nCame by\nReceived\nVerification\nOwner\nTeam\nAge\nNext activity\nOutcome\nPartner referral: cafe fit-out\nPartner referral\nRetail West\n29 d\nOpen\nverified\nQualify\nContoso second site\nContoso Labs\nPartner referral\nSales Second representative\nRetail West\n50 d\nOpen\nverified\nQualify\n1-2 / 2"
+    }
+  ],
+  "finished": true
+}

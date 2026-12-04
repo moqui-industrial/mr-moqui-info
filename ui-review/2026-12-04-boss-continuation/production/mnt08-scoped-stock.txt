@@ -1,0 +1,4 @@
+ScopedRepairStock > the planner creates the compressor's work order, charges it to Services and adds the suggested parts  PASSED (1.29s)
+ScopedRepairStock > the technician with the stock grant issues two filters and returns one; the work order shows one used  PASSED (1.16s)
+2026-12-04 18:43:09.960  WARN   [main] core::script::host::logger  PARTS_SCOPED {"actor":"maint.cost","org":"ORG_ZIZI_SERVICES","work":"100013","issue":"100051","receipt":"100051","status":200,"errors":[],"issueVisible":true,"receiptVisible":true}
+ScopedRepairStock > the Services cost reader follows the repair's issued stock and receipt with Warehouse read scope  PASSED (0.34s)

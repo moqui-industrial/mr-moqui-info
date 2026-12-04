@@ -1,0 +1,164 @@
+{
+  "activity": "COM-20",
+  "observations": [
+    {
+      "walk": "COM-20-public-draft",
+      "observation": {
+        "httpStatus": 200,
+        "themeMarker": false,
+        "hasStoreName": true,
+        "bytes": 2752
+      }
+    },
+    {
+      "walk": "COM-20-public-original",
+      "observation": {
+        "httpStatus": 200,
+        "themeMarker": false,
+        "hasStoreName": true,
+        "bytes": 2752
+      }
+    },
+    {
+      "walk": "COM-20-public-released",
+      "observation": {
+        "httpStatus": 200,
+        "themeMarker": true,
+        "hasStoreName": true,
+        "bytes": 2793
+      }
+    },
+    {
+      "walk": "COM-20-public-restored",
+      "observation": {
+        "httpStatus": 200,
+        "themeMarker": false,
+        "hasStoreName": true,
+        "bytes": 2752
+      }
+    },
+    {
+      "walk": "COM-20-public-theme-list",
+      "actor": "commerce.developer",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Theme library on the published Shop fixture",
+          "path": "/qapps/Commerce/Website/Themes",
+          "visibleText": "Pages\nNavigation\nThemes\nThemes\nupload\nImport theme\nadd\nNew theme\nStore\narrow_drop_down\nName\nShown\narrow_drop_down\nFind\nexpand_less\nTheme\n\t\nStore\n\t\nEngine\n\t\nDraft\n\t\nLive\n\t\nLatest release\n\t\nReleased\n\n\nIronStone Starter\n\t\nZiziwork Retail Store\n\t\njs-fancy\n\t\nValid\n\t\nLive on Ziziwork Retail Store\n\t\n1\n\t\n2026-12-04 17:59\n\n\nZiziwork Retail theme\n\t\nZiziwork Retail Store\n\t\njs-fancy\n\t\nNot validated\n\t\n\t\n\t",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "COM-20-published-visible",
+      "actor": "commerce.publisher",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Release 2 published on the canonical Retail storefront",
+          "path": "/qapps/Commerce/Website/ThemeDetail",
+          "visibleText": "Theme\nPages\nNavigation\nThemes\nZiziwork Retail Store\nIronStone Starter\n\njs-fancy · view API 1 · draft revision 2 · from mr-pass/starter\n\nrule\nValid\nLive on Ziziwork Retail Store\nrule\nValidate\npublic\nPublish\nTheme\nexpand_less\nName\nDescription\nWhere it is used\nexpand_less\nSite\n\t\nShop at\n\t\nShows\n\t\n\n\nZiziwork Retail Store\n\t\n/\n\t\nThis theme, release 2\n\t\nReleases\nexpand_less\nRelease\n\t\nPublished\n\t\nBy\n\t\nEngine\n\t\nManifest\n\t\nActive on\n\t\n\n\n2\n\t\n2026-12-04 18:00\n\t\nCommerce Publisher\n\t\njs-fancy (view API 1)\n\t\ncee1943fddf4\n\t\nZIZI_SHOP\n\t\ndownload\n Export\n\n\n1\n\t\n2026-12-04 17:59\n\t\nJohn Doe\n\t\njs-fancy (view API 1)\n\t\nc3634ab37a61\n\t\n\t\ndownload\n Export\nhistory\nRestore\nActivity\nexpand_less\nWhen\n\t\nSite\n\t\nShows\n\t\nBy\n\n\n2026-12-04 18:00\n\t\nZIZI_SHOP\n\t\nIronStone Starter release 2\n\t\nCommerce Publisher\n\n\n2026-12-04 17:59\n\t\nZIZI_SHOP\n\t\nIronStone Starter release 1\n\t\nJohn Doe",
+          "notifications": [
+            "check_circle\nPublished: the site shows release 2 of its theme now.\nX"
+          ]
+        }
+      ]
+    },
+    {
+      "walk": "COM-20-release-export",
+      "observation": {
+        "status": 200,
+        "mime": "application/json;charset=UTF-8",
+        "bytes": 43945,
+        "manifestDigest": "d95c1eefae71a455f703a93ef53ae3230e2b8d80613f7d13245b79488860dd8b",
+        "activeFiles": 48,
+        "manifestKeys": [
+          "schemaVersion",
+          "releaseId",
+          "themeId",
+          "releaseSeq",
+          "name",
+          "engine",
+          "rendererVersion",
+          "viewApiVersion",
+          "validationDigest",
+          "files",
+          "schemas",
+          "settings",
+          "defaultTemplates",
+          "composition"
+        ],
+        "privateValuesArchived": false
+      }
+    },
+    {
+      "walk": "COM-20-release-manifest",
+      "actor": "commerce.publisher",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Publish the validated imported theme to Retail",
+          "path": "/qapps/Commerce/Website/ThemeDetail",
+          "visibleText": "Publish December imported storefront\nclose\n\nZiziwork Retail Store switches to this draft now, as a new release of the theme, for every page of its shop. No published theme.\n\nThe pages and products shown stay what is published for Ziziwork Retail Store; publishing the theme publishes no product or page.\n\nPublish to Ziziwork Retail Store",
+          "notifications": []
+        },
+        {
+          "step": "Current release and serving site after publishing",
+          "path": "/qapps/Commerce/Website/ThemeDetail",
+          "visibleText": "Theme\nPages\nNavigation\nThemes\nZiziwork Retail Store\nDecember imported storefront\n\njs-fancy · view API 1 · draft revision 5\n\nrule\nValid\nLive on Ziziwork Retail Store\nrule\nValidate\npublic\nPublish\nTheme\nexpand_less\nName\nDescription\nWhere it is used\nexpand_less\nSite\n\t\nShop at\n\t\nShows\n\t\n\n\nZiziwork Retail Store\n\t\n/\n\t\nThis theme, release 1\n\t\nReleases\nexpand_less\nRelease\n\t\nPublished\n\t\nBy\n\t\nEngine\n\t\nManifest\n\t\nActive on\n\t\n\n\n1\n\t\n2026-12-04 17:58\n\t\nCommerce Publisher\n\t\njs-fancy (view API 1)\n\t\nd95c1eefae71\n\t\nZIZI_SHOP\n\t\ndownload\n Export\nActivity\nexpand_less\nWhen\n\t\nSite\n\t\nShows\n\t\nBy\n\n\n2026-12-04 17:58\n\t\nZIZI_SHOP\n\t\nDecember imported storefront release 1\n\t\nCommerce Publisher",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "COM-20-release",
+      "actor": "commerce.publisher",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Validation result and current release",
+          "path": "/qapps/Commerce/Website/ThemeDetail",
+          "visibleText": "Theme\nPages\nNavigation\nThemes\nZiziwork Retail Store\nZiziwork Retail theme\n\njs-fancy · view API 1 · draft revision 1 · from mr-pass/starter\n\nrule\nValid\nNot live on a site\nrule\nValidate\npublic\nPublish\nTheme\nexpand_less\nName\nDescription\nThe draft validates: ready to publish\nexpand_less\nKind\n\t\nFile and line\n\t\nPage\n\t\nFinding\n\nNo findings.\n\nWhere it is used\nexpand_less\nSite\n\t\nShop at\n\t\nShows\n\t\n\n\nZiziwork Retail Store\n\t\n/\n\t\nNo published theme\n\t\nReleases\nexpand_less\nRelease\n\t\nPublished\n\t\nBy\n\t\nEngine\n\t\nManifest\n\t\nActive on\n\t\n\nNot published yet.",
+          "notifications": []
+        }
+      ]
+    },
+    {
+      "walk": "COM-20-restored-visible",
+      "actor": "commerce.publisher",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Restore release confirmation with former release identity",
+          "path": "/qapps/Commerce/Website/ThemeDetail",
+          "visibleText": "Restore release 1\nclose\n\nZiziwork Retail Store shows release 1 again, its look as published 2026-12-04 17:59. Products and pages withdrawn since stay withdrawn.\n\nRestore",
+          "notifications": []
+        },
+        {
+          "step": "After restoration and publication history",
+          "path": "/qapps/Commerce/Website/ThemeDetail",
+          "visibleText": "Theme\nPages\nNavigation\nThemes\nZiziwork Retail Store\nIronStone Starter\n\njs-fancy · view API 1 · draft revision 2 · from mr-pass/starter\n\nrule\nValid\nLive on Ziziwork Retail Store\nrule\nValidate\npublic\nPublish\nTheme\nexpand_less\nName\nDescription\nWhere it is used\nexpand_less\nSite\n\t\nShop at\n\t\nShows\n\t\n\n\nZiziwork Retail Store\n\t\n/\n\t\nThis theme, release 1\n\t\nReleases\nexpand_less\nRelease\n\t\nPublished\n\t\nBy\n\t\nEngine\n\t\nManifest\n\t\nActive on\n\t\n\n\n2\n\t\n2026-12-04 18:00\n\t\nCommerce Publisher\n\t\njs-fancy (view API 1)\n\t\ncee1943fddf4\n\t\n\t\ndownload\n Export\nhistory\nRestore\n\n\n1\n\t\n2026-12-04 17:59\n\t\nJohn Doe\n\t\njs-fancy (view API 1)\n\t\nc3634ab37a61\n\t\nZIZI_SHOP\n\t\ndownload\n Export\nActivity\nexpand_less\nWhen\n\t\nSite\n\t\nShows\n\t\nBy\n\n\n2026-12-04 18:01\n\t\nZIZI_SHOP\n\t\nIronStone Starter release 1\n\t\nCommerce Publisher\n\n\n2026-12-04 18:00\n\t\nZIZI_SHOP\n\t\nIronStone Starter release 2\n\t\nCommerce Publisher\n\n\n2026-12-04 17:59\n\t\nZIZI_SHOP\n\t\nIronStone Starter release 1\n\t\nJohn Doe",
+          "notifications": [
+            "check_circle\nRestored: the site shows the earlier release again; products withdrawn since stay withdrawn.\nX"
+          ]
+        }
+      ]
+    },
+    {
+      "walk": "COM-20-visible-source",
+      "actor": "commerce.developer",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Saved a visible review paragraph on the draft hero",
+          "path": "/qapps/Commerce/Website/TemplateEditor",
+          "visibleText": "Template editor\nPages\nNavigation\nThemes\nIronStone Starter source\nDraft revision 2 · the live site keeps its release until a publisher publishes\nrule\nValidate\nnote_add\nAdd file\nTheme record\nAs forms\nFiles\nexpand_less\nTheme\ntheme.json\nassets\nlogo.svg\nstore.css\nblocks\ntext.html.fancy-locked\ntext.schema.json\nconfig\nsettings.json\nsettings.schema.json\nlayouts\nstore.html.fancy-locked\nlocales\nen.json\nes.json\nzh.json\nsections\naccount-main.html.fancy-locked\naccount-main.schema.json\ncart-main.html.fancy-locked\ncart-main.schema.json\ncategory-main.html.fancy-locked\ncategory-main.schema.json\ncheckout-main.html.fancy-locked\ncheckout-main.schema.json\nhero.html.fancy-locked\nhero.schema.json\nnot-found.html.fancy-locked\nnot-found.schema.json\npage-content.html.fancy-locked\npage-content.schema.json\nproduct-grid.html.fancy-locked\nproduct-grid.schema.json\nproduct-main.html.fancy-locked\nproduct-main.schema.json\nrich-text.html.fancy-locked\nrich-text.schema.json\nsearch-results.html.fancy-locked\nsearch-results.schema.json\nsnippets\nprice.html.fancy-locked\nproduct-card.html.fancy-locked\ntemplates\naccount.json\ncart.json\ncategory.json\ncheckout.json\ndownloads.json\nhome.json\nnot-found.json\norder.json\norders.json\npage.json\nproduct.json\nsearch.json\nsubscriptions.json\nsections/hero.html.fancy-locked\nexpand_less\nSource\nChanges since the release\nSource\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n⌄\n<section class=\"store-hero\" data-section-id=\"${section.id}\">\n  <h1>${section.settings.heading || shop.name}</h1>\n  <#if section.settings.text><p>${section.settings.text}</p></#if>\n  <#if section.settings.image>\n  <img src=\"${section.settings.image.url}\" alt=\"${section.settings.image.alt || ''}\" loading=\"lazy\">\n  </#if>\n  <#if section.settings.destination>\n  <p><a href=\"${section.settings.destination.url}\">${section.settings.destination.label}</a></p>\n  </#if>\n  <#list blocks as block>\n  ${block.html}\n  </#list>\n</section>\n<p>December storefront release review</p>\nNote (optional)\nsave\nSave\nOpen its schema\nRename\nRemove",
+          "notifications": [
+            "info\nSaved sections/hero.html.fancy-locked (draft revision 2).\nX"
+          ]
+        }
+      ]
+    }
+  ]
+}

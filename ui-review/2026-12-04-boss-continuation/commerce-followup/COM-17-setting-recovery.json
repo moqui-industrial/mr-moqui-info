@@ -1,0 +1,23 @@
+{
+  "id": "COM-17-setting-recovery",
+  "actors": [
+    "commerce.designer"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "rejected value",
+      "route": "/qapps/Commerce/Website/ThemeEditor",
+      "text": "Theme editor\nPages\nNavigation\nThemes\nZiziwork Retail theme\nDraft revision 4 · unsaved changes\nPage template\nhome\nsmartphone\nPhone\ndesktop_windows\nDesktop\nundo\nredo\nvisibility\nPreview\nsave\nSave\nTheme record\nAs forms\nError: THEME_SOURCE_INVALID: config/settings.json:2 setting `accent`: a color is #rgb, #rgba, #rrggbb or #rrggbbaa\nSections\nDrag a section to move it, or use Move up and Move down. Required sections place the purchase, cart, checkout or search and stay on their page.\ndrag_indicator\nHero\nhero\narrow_upward\narrow_downward\nmore_vert\ndrag_indicator\nProduct grid\nproducts\narrow_upward\narrow_downward\nmore_vert\nAdd a section\nadd\nAdd\nPreview on Ziziwork Retail Store\nSave, then Preview to see the draft as the shop shows it. The preview is never live and sends nothing.\nSection\nTheme\nAssets\nTexts\nPages\nAccent\nA color such as #1f5c7a\nSurface\nA color such as #1f5c7a\nWhite text on it has a contrast of 1.0:1, under 4.5:1"
+    },
+    {
+      "step": "valid color persisted after recovery",
+      "fact": {
+        "field": "Accent",
+        "value": "#126483"
+      }
+    }
+  ],
+  "finished": true
+}

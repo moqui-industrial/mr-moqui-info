@@ -1,0 +1,94 @@
+{
+  "movements": {
+    "url": "/qapps/Warehouse/Inventory/Movements?facilityId=ZIRET_WH&lotId=BOSS_WH_LOT_A",
+    "roles": "warehouse.read",
+    "records": "Assets\nMovements\nLots\nContainers\nTraceability\nAdjustments\nStock movements\nexpand_less\nsearch\nFind Options\nfind_in_page\nSaved Finds\ndownload\nExport\narrow_drop_down\n1-3 / 3\nFacility: Ziziwork Retail Warehouse\nLot: SEAL-2026-A\nclear\nDate\n\t\nAsset\n\t\nProduct\n\t\nLocation\n\t\nLot\n\t\nSource\n\t\nDocument\n\t\nOn hand change\n\t\nReason\n\t\nCorrection\n\t\nUser\n\n\n2026-08-10 04:00\n\t\nBOSS_WH_LOT_AVAIL\n\t\nLot-tracked sealant\n\t\nZiziwork Retail Warehouse · 01020301\n\t\nSEAL-2026-A\n\t\nIssuance BOSS_WH_ISS_A\n\t\nShipment BOSS_WH_SHIP_OUT\n\t\n-4\n\t\n\t\n\t\n\n\n2026-07-15 04:00\n\t\nBOSS_WH_LOT_HOLD\n\t\nLot-tracked sealant\n\t\nZiziwork Retail Warehouse · 0801\n\t\nSEAL-2026-A\n\t\nLedger entry\n\t\n\t\n10\n\t\n\t\n\t\n\n\n2026-07-01 04:00\n\t\nBOSS_WH_LOT_AVAIL\n\t\nLot-tracked sealant\n\t\nZiziwork Retail Warehouse · 01020301\n\t\nSEAL-2026-A\n\t\nReceipt BOSS_WH_RCPT_A\n\t\nShipment BOSS_WH_SHIP_IN\n\t\n40\n\t\n\t\n\t\n1-3 / 3",
+    "tableRows": [],
+    "controls": [
+      {
+        "text": "download\nExport\narrow_drop_down",
+        "aria": "Expand \"Export\"",
+        "title": "",
+        "href": null
+      }
+    ],
+    "exportMenu": "CSV\nXLS",
+    "csv": {
+      "filename": "MovementList.csv",
+      "bytes": 525
+    },
+    "xlsx": {
+      "filename": "MovementList.xlsx",
+      "bytes": 7659
+    }
+  },
+  "operations": {
+    "url": "/qapps/Warehouse/Reports/OperationsHistory?facilityId=ZIRET_WH&fromDate=2026-09-01&thruDate=2026-09-30",
+    "roles": "warehouse.read",
+    "records": "All reports\nStock at date\nCount variance\nOperations history\nInventory valuation\nOperations history\n\nReceipts, shipments, returns and transfers with their quantities and dates. A row's quantities are its\nwhole document's, whichever dates chose it; delivered shows once the shipment is. Totals are per unit.\n\nOperation\narrow_drop_down\nDates\nReceived or shipped\narrow_drop_down\nevent\nFrom\nevent\nThrough\nFacility\nZiziwork Retail Warehouse\ncancel\narrow_drop_down\nParty\narrow_drop_down\nProduct\narrow_drop_down\nCarrier\narrow_drop_down\nShow history\n\nReceived or shipped from 2026-09-01\nthrough 2026-09-30.\n\nUnit\n\t\nLines\n\t\nExpected\n\t\nAccepted\n\t\nRejected\n\t\nPicked\n\t\nShipped\n\t\nDelivered\n\n\nKilogram\n\t\n2\n\t\n83\n\t\n70\n\t\n1\n\t\n0\n\t\n12\n\t\n12\nDocuments\nexpand_less\nview_column\nColumns\ndownload\nExport\narrow_drop_down\n1-2 / 2\nDocument\n\t\nOperation\n\t\nStatus\n\t\nParty\n\t\nFacility\n\t\nCarrier\n\t\nProduct\n\t\nExpected on\n\t\nActual\n\t\nDays late\n\t\nExpected\n\t\nAccepted\n\t\nRejected\n\t\nPicked\n\t\nShipped\n\t\nDelivered\n\t\nUnit\n\t\n\n\nBOSS_WH_SHIP_SHEET_OUT\n\t\nShipment\n\t\nDelivered\n\t\nJoe Q Public\n\t\nZiziwork Retail Warehouse\n\t\n\t\nGasket sheet by weight\n\t\n2026-09-14\n\t\n2026-09-15 17:00\n\t\n1\n\t\n12\n\t\n\t\n\t\n0\n\t\n12\n\t\n12\n\t\nKilogram\n\t\nMovements \n\n\nBOSS_WH_SHIP_SHEET_IN\n\t\nReceipt\n\t\nDelivered\n\t\nZiddleman & Sons Suppliers Inc.\n\t\nZiziwork Retail Warehouse\n\t\n\t\nGasket sheet by weight\n\t\n2026-09-01\n\t\n2026-09-12 17:00\n\t\n11\n\t\n71\n\t\n70\n\t\n1\n\t\n\t\n\t\n\t\nKilogram\n\t\nMovements \n1-2 / 2",
+    "tableRows": [],
+    "controls": [
+      {
+        "text": "download\nExport\narrow_drop_down",
+        "aria": "Expand \"Export\"",
+        "title": "",
+        "href": null
+      }
+    ],
+    "exportMenu": "CSV\nXLS",
+    "csv": {
+      "filename": "HistoryReport.csv",
+      "bytes": 593
+    },
+    "xlsx": {
+      "filename": "HistoryReport.xlsx",
+      "bytes": 8440
+    }
+  },
+  "places": {
+    "url": "/qapps/Warehouse/Reports/StockAtDate/Places?facilityId=ZIRET_WH&fromDate=2026-09-10&lotId=BOSS_WH_LOT_SHEET&asOfDate=2026-09-30",
+    "roles": "warehouse.read",
+    "records": "All reports\nStock at date\nCount variance\nOperations history\nInventory valuation\nStock at date\n\nWhat was on hand at the end of a day: each place's opening, receipts, issues, adjustments and\nclosing. Days are in your time zone (UTC).\n\nProduct\narrow_drop_down\nFacility\nZiziwork Retail Warehouse\ncancel\narrow_drop_down\nLocation\narrow_drop_down\nLot\nSHEET-2026-09\ncancel\narrow_drop_down\nOwner\narrow_drop_down\nevent\nFrom\nevent\nAs of\nShow stock\nPlaces\nHistory\n\nStock from 2026-09-10 through the end of 2026-09-30.\n\nUnit\n\t\nOpening\n\t\nReceipts\n\t\nIssues\n\t\nAdjustments\n\t\nMoves\n\t\nClosing\n\n\nKilogram\n\t\n50\n\t\n20\n\t\n12\n\t\n-0.5\n\t\n0\n\t\n57.5\nStock by place\nexpand_less\nview_column\nColumns\ndownload\nExport\narrow_drop_down\nProduct\n\t\nFacility\n\t\nLocation\n\t\nLot\n\t\nOwner\n\t\nOpening\n\t\nReceipts\n\t\nIssues\n\t\nAdjustments\n\t\nMoves\n\t\nClosing\n\t\nUnit\n\n\nGasket sheet by weight\n\t\nZiziwork Retail Warehouse\n\t\n01010201\n\t\nSHEET-2026-09\n\t\nZiziwork Retail & Wholesale\n\t\n50\n\t\n20\n\t\n12\n\t\n-0.5\n\t\n0\n\t\n57.5\n\t\nKilogram",
+    "tableRows": [],
+    "controls": [
+      {
+        "text": "download\nExport\narrow_drop_down",
+        "aria": "Expand \"Export\"",
+        "title": "",
+        "href": null
+      }
+    ],
+    "exportMenu": "CSV\nXLS",
+    "csv": {
+      "filename": "StockRows.csv",
+      "bytes": 306
+    },
+    "xlsx": {
+      "filename": "StockRows.xlsx",
+      "bytes": 8185
+    }
+  },
+  "history": {
+    "url": "/qapps/Warehouse/Reports/StockAtDate/History?facilityId=ZIRET_WH&lotId=BOSS_WH_LOT_SHEET&fromDate=2026-09-10&asOfDate=2026-09-30",
+    "roles": "warehouse.read",
+    "records": "All reports\nStock at date\nCount variance\nOperations history\nInventory valuation\nStock at date\n\nWhat was on hand at the end of a day: each place's opening, receipts, issues, adjustments and\nclosing. Days are in your time zone (UTC).\n\nProduct\narrow_drop_down\nFacility\nZiziwork Retail Warehouse\ncancel\narrow_drop_down\nLocation\narrow_drop_down\nLot\nSHEET-2026-09\ncancel\narrow_drop_down\nOwner\narrow_drop_down\nevent\nFrom\nevent\nAs of\nShow stock\nPlaces\nHistory\n\nStock from 2026-09-10 through the end of 2026-09-30.\n\nStock history\nexpand_less\nview_column\nColumns\ndownload\nExport\narrow_drop_down\n1-3 / 3\nEffective\n\t\nRecorded\n\t\nMovement\n\t\nProduct\n\t\nLocation\n\t\nLot\n\t\nQuantity\n\t\nBalance\n\t\nSource\n\t\nAsset\n\t\nReason\n\n\n2026-09-12 17:00\n\t\n2026-12-04 17:30\n\t\nReceipt\n\t\nGasket sheet by weight\n\t\n01010201\n\t\nSHEET-2026-09\n\t\n20\n\t\n70\n\t\nShipment BOSS_WH_SHIP_SHEET_IN\n\t\nBOSS_WH_SHEET_STOCK\n\t\n\n\n2026-09-15 17:00\n\t\n2026-12-04 17:30\n\t\nIssue\n\t\nGasket sheet by weight\n\t\n01010201\n\t\nSHEET-2026-09\n\t\n-12\n\t\n58\n\t\nShipment BOSS_WH_SHIP_SHEET_OUT\n\t\nBOSS_WH_SHEET_STOCK\n\t\n\n\n2026-09-20 17:00\n\t\n2026-12-04 17:30\n\t\nAdjustment\n\t\nGasket sheet by weight\n\t\n01010201\n\t\nSHEET-2026-09\n\t\n-0.5\n\t\n57.5\n\t\nCount BOSS_WH_SHEET_SCRAP\n\t\nBOSS_WH_SHEET_STOCK\n\t\nDamaged\n1-3 / 3",
+    "tableRows": [],
+    "controls": [
+      {
+        "text": "download\nExport\narrow_drop_down",
+        "aria": "Expand \"Export\"",
+        "title": "",
+        "href": null
+      }
+    ],
+    "exportMenu": "CSV\nXLS",
+    "csv": {
+      "filename": "StockHistory.csv",
+      "bytes": 533
+    },
+    "xlsx": {
+      "filename": "StockHistory.xlsx",
+      "bytes": 7696
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "activity": "COM-27",
+  "observations": [
+    {
+      "walk": "COM-27-services",
+      "actor": "commerce.services",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Normal customer list under this store scope",
+          "path": "/qapps/Commerce/Customers/Customers",
+          "visibleText": " ",
+          "notifications": [
+            "warning\nView not permitted for path [\"apps\", \"Commerce\", \"Customers\", \"Customers\"]\nX"
+          ]
+        }
+      ]
+    },
+    {
+      "walk": "COM-27-staff",
+      "actor": "commerce.storestaff",
+      "viewport": "1500×950",
+      "steps": [
+        {
+          "step": "Normal customer list under this store scope",
+          "path": "/qapps/Commerce/Customers/Customers",
+          "visibleText": " ",
+          "notifications": [
+            "warning\nView not permitted for path [\"apps\", \"Commerce\", \"Customers\", \"Customers\"]\nX"
+          ]
+        }
+      ]
+    }
+  ]
+}

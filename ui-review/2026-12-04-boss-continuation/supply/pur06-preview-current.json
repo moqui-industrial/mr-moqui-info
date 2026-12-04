@@ -1,0 +1,32 @@
+{
+  "actor": "purchasing.buyer",
+  "viewport": {
+    "width": 1680,
+    "height": 1000
+  },
+  "route": "/qapps/Purchasing/Requests/RequestSourcing?requestId=BOSS_PUR_REQ_A",
+  "body": "Source requests\nPurchase requests\narrow_back\n Purchase requests\nSource purchase requests\n\nEach supplier group becomes a draft purchase order; place and approve each on its own.\n\nreceipt_long\nCreate purchase orders\nRequest lines\nexpand_less\nRequest line\n\t\nProduct\n\t\nRequired\n\t\nLeft to source\n\t\nDue\n\t\nSupplier\n\t\nState\n\t\n\n\nBOSS_PUR_REQ_A:01\nWorkshop fasteners\n\t\nDemo Product One-One\n\t\n12\n\t\n12 ea\n\t\n2026-11-25 05:00\n\t\nZiddleman & Sons Suppliers Inc.\n\t\nReady\n\t\nstorefront\nChoose supplier\nSupplier groups\nexpand_less\nSupplier\n\t\nRequest lines\n\t\nQuantity\n\t\nAmount\n\t\nDue\n\t\nResult\n\n\nZiddleman & Sons Suppliers Inc.\nPurchase order\n\t\nBOSS_PUR_REQ_A:01\n\t\n12\n\t\n$108.00\n\t\n2026-11-25 05:00\n\t\nReady\n \nAsk suppliers for quotes\nrequest_quote\nRequest quotes\nexpand_less\n\nLines BOSS_PUR_REQ_A:01 can be asked\nof several suppliers before buying.",
+  "dialogs": [],
+  "notices": [],
+  "errors": [],
+  "actions": [
+    "menu",
+    "",
+    "Purchasing\narrow_drop_down",
+    "search\nSearch\nCtrl K",
+    "add",
+    "today",
+    "chat",
+    "notifications\n4",
+    "mail",
+    "forum",
+    "phone_missed",
+    "PB",
+    "receipt_long\nCreate purchase orders",
+    "expand_less",
+    "storefront\nChoose supplier",
+    "expand_less",
+    "request_quote\nRequest quotes",
+    "expand_less"
+  ]
+}

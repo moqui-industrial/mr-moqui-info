@@ -1,0 +1,36 @@
+{
+  "id": "SAL-02-merge-cancel",
+  "actors": [
+    "sales.manager"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "duplicate queue",
+      "route": "/qapps/Sales/Accounts/MergeAccounts",
+      "text": "Duplicates\nAccounts\nContacts\nDuplicate accounts\nstorefront\nAccounts\nCandidate pairs among your organizations' accounts and their contacts, from the last duplicate scan. Compare a pair to merge it, or mark it not a duplicate; nothing is merged on a similar name alone.\nReason\nFind\nSame email · 1\nAccount or contact\nPossible duplicate\nWhy\nMatching\nAdatum Corporation\nAdatum Corp\nSame email, Same name\norders@adatum.example, names 100% alike\ncompare\nCompare\ndo_not_disturb_on\nNot a duplicate"
+    },
+    {
+      "step": "Preview",
+      "fact": "Compare and merge\nclose\nSide by side\nexpand_less\n\t\nAdatum Corporation\n\t\nAdatum Corp\n\n\nName\n\t\nAdatum Corporation\n\t\nAdatum Corp\n\n\nId\n\t\nADATUM\n\t\nADATUM2\n\n\nName\n\t\nAdatum Corporation\n\t\nAdatum Corp\n\n\nEmail\n\t\norders@adatum.example\n\t\norders@adatum.example\n\n\nRoles\n\t\nSales Account, Customer\n\t\nSales Account, Prospect\n\n\nOpportunities\n\t\n1\n\t\n0\n\n\nOrders\n\t\n0\n\t\n0\n\n\nAgreements\n\t\n0\n\t\n0\nMerge\nexpand_less\n\nThe one kept gets the other's contact details, contacts, relationships, opportunities, orders, agreements, files and history; the other is disabled. The one kept keeps its own name.\n\nKeep\nKeep Adatum Corporation (ADATUM)\nKeep Adatum Corp (ADATUM2)\nMerge\ndo_not_disturb_on\nNot a duplicate"
+    },
+    {
+      "step": "Closed",
+      "fact": true
+    },
+    {
+      "step": "queue after dismissal",
+      "route": "/qapps/Sales/Accounts/MergeAccounts",
+      "text": "Duplicates\nAccounts\nContacts\nDuplicate accounts\nstorefront\nAccounts\nCandidate pairs among your organizations' accounts and their contacts, from the last duplicate scan. Compare a pair to merge it, or mark it not a duplicate; nothing is merged on a similar name alone.\nReason\nFind\nSame email · 1\nAccount or contact\nPossible duplicate\nWhy\nMatching\nAdatum Corporation\nAdatum Corp\nSame email, Same name\norders@adatum.example, names 100% alike\ncompare\nCompare\ndo_not_disturb_on\nNot a duplicate"
+    },
+    {
+      "step": "Both names remain",
+      "fact": [
+        true,
+        true
+      ]
+    }
+  ],
+  "finished": true
+}

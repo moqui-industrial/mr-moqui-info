@@ -1,0 +1,77 @@
+{
+  "run": "sales-commercial",
+  "mode": "individual named acceptance scenarios, fresh local database",
+  "selected": [
+    "SalesAccountsUsable",
+    "SalesApprovalUsable",
+    "SalesAgreementUsable",
+    "SalesRfqUsable",
+    "SalesChangeScenarios",
+    "SalesLeadToInvoiceWalk",
+    "SalesPipelineScenarios",
+    "SalesOrderScenarios",
+    "SalesQuoteScenarios",
+    "SalesHomeUsable"
+  ],
+  "exit": 0,
+  "suites": {
+    "SalesAccountsUsable": {
+      "sales.rep creates an account and a contact and finds a shared account of the organization": "passed",
+      "a contact of two accounts shows under each, and one account's page shows nothing of the other's": "passed",
+      "sales.manager merges the duplicate pair from MergeAccounts' Compare and the survivor keeps both histories": "passed",
+      "an account's Invoices tab shows only for a finance reader": "passed"
+    },
+    "SalesAgreementUsable": {
+      "an agreement keeper activates an agreement with two negotiated prices": "passed",
+      "a rep's quote for the customer takes the agreement's prices and PriceExplain says why": "passed",
+      "after the agreement is ended a new quote takes the general price while the earlier quote keeps its own": "passed"
+    },
+    "SalesApprovalUsable": {
+      "sales.admin publishes a discount rule for Retail's quotes through ApprovalPolicies": "passed",
+      "a rep's entered price over the rule waits for sales.approver; the rep cannot approve it; a direct call cannot propose it": "passed",
+      "sales.approver approves it from Approvals, and the quote can then be proposed": "passed"
+    },
+    "SalesChangeScenarios": {
+      "a price change filed in Customer Service is approved in Sales and applied by the change operator": "passed",
+      "a change against a picked line waits with its conflict": "passed",
+      "a partly shipped and invoiced order's remaining quantities reconcile with its shipments and invoices, opened under Sales": "passed"
+    },
+    "SalesHomeUsable": {
+      "Home's counters open the lists they count": "passed",
+      "a CSV of five deals, one with an unknown stage, imports four through the wizard under Sales and names the one": "passed",
+      "disabling an offboarded rep in Admin lists their deals and moves them to a new owner": "passed",
+      "Assist qualifies a lead only after the user approves the step; the user's Qualify makes the opportunity": "passed"
+    },
+    "SalesLeadToInvoiceWalk": {
+      "the seller holds only the walk's grants: a representative's capabilities less accounts, orders and forecasts": "passed",
+      "the seller creates a lead and qualifies it on Wingtip Traders with Dana Morales: one deal, the seller its owner": "passed",
+      "the seller records Wingtip's request for quote with two lines and makes the quote from them": "passed",
+      "a discounted price over Retail's rule waits for sales.approver, who approves it; the seller cannot decide it": "passed",
+      "the seller proposes and sends the quote to Dana, records Wingtip's acceptance and closes the deal won": "passed",
+      "the seller is refused approving the placed order; sales.approver approves it from OrderDetail": "passed",
+      "Warehouse's users pack and ship the order, which bills it; the seller sees the shipment, the billing reader the invoice": "passed",
+      "the deal and the order render for the seller in the tui render mode, the terminal alternative": "passed"
+    },
+    "SalesOrderScenarios": {
+      "an accepted net-terms quote waits in Awaiting approval and the approver approves it past the credit and Sales checks": "passed",
+      "a storeless order's placement sends one confirmation and its invoice carries the gateway's tax": "passed",
+      "a rep enters a direct order with no quote and places it": "passed"
+    },
+    "SalesPipelineScenarios": {
+      "scenario 1: a lead with no account is qualified on an existing contact's account as the same record, its activity and file kept": "passed",
+      "scenario 2: the same stage move through the board, the row action and the service gives the same result": "passed",
+      "scenario 3: ending a rep's team membership removes the team's deals from their list from that date, their own kept": "passed"
+    },
+    "SalesQuoteScenarios": {
+      "a rep proposes a quote and sends it to two contacts; the one with no email fails and a second send reaches it alone": "passed",
+      "the rep records the customer's acceptance with their PO and sees one placed order at the one OrderDetail route": "passed",
+      "revising a sent quote ends the old issue's authority and keeps its PDF": "passed"
+    },
+    "SalesRfqUsable": {
+      "mail to the RFQ address becomes a request with its attachment, in East's queue, for Wingtip": "passed",
+      "a rep makes a quote from two of its three lines and a second quote later from the third": "passed",
+      "a declined request tells its requester at the address the preview showed": "passed",
+      "a warranty claim's chargeable line becomes a quote without its fault, which Customer Service reads on the claim": "passed"
+    }
+  }
+}

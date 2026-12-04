@@ -1,0 +1,76 @@
+{
+  "id": "SAL-05-subscriptions",
+  "actors": [
+    "sales.reader",
+    "sales.rep"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "reader list",
+      "route": "/qapps/Sales/Agreements/Subscriptions",
+      "text": "Agreements\nRecurring orders\nSubscriptions"
+    },
+    {
+      "step": "Reader controls",
+      "fact": {
+        "followUp": 0,
+        "hasStore": false,
+        "hasStoreless": false
+      }
+    },
+    {
+      "step": "Filter dialog actions",
+      "fact": [
+        "close",
+        "Clear Parameters"
+      ]
+    },
+    {
+      "step": "list with find options",
+      "route": "/qapps/Sales/Agreements/Subscriptions",
+      "text": "Agreements\nRecurring orders\nSubscriptions\nSubscriptions\nAccess customers pay for: store contracts beside subscriptions of orders with no store. Commerce and Accounting change them; follow up renewals here.\nFind Options\n1-2 / 2\nSubscription\nCustomer\nPeriod\nBilling\nAccess\nOrder\nRecurring order\nAgreement\nDemo Product One-One\nStore contract · Ziziwork Retail Store · BR_DEC_CONTRACT\nWingtip Traders\nRenews automatically\nNo access now\nDemo Product One-One\nOrder · BR_DEC_SUB\nWingtip Traders\n2026-12-01 06:00 – 2027-01-01 06:00\nNo billing link\nAccess\n100051\n1-2 / 2"
+    },
+    {
+      "step": "Filter has submit",
+      "fact": false
+    },
+    {
+      "step": "source selected by URL",
+      "route": "/qapps/Sales/Agreements/Subscriptions",
+      "text": "Agreements\nRecurring orders\nSubscriptions\nSubscriptions\nAccess customers pay for: store contracts beside subscriptions of orders with no store. Commerce and Accounting change them; follow up renewals here.\nFind Options\nSource: Orders with no store\nclear\nSubscription\nCustomer\nPeriod\nBilling\nAccess\nOrder\nRecurring order\nAgreement\nDemo Product One-One\nOrder · BR_DEC_SUB\nWingtip Traders\n2026-12-01 06:00 – 2027-01-01 06:00\nNo billing link\nAccess\n100051"
+    },
+    {
+      "step": "source order",
+      "route": "/qapps/Sales/Orders/OrderDetail",
+      "text": "Order\nOrders\nOrder 100051\nMonthly restock\nWingtip Traders\nZiziwork Retail & Wholesale · no store\nApproved\nmore_horiz\nMore\nTotal\n$106.10\nreceipt_long\nTax\n$6.10\npercent\nLines\n1\ninventory_2\nHolds\n0\npause_circle\nOverview\nCustomer\nWingtip Traders\nSeller\nZiziwork Retail & Wholesale\nStore\nNone: taxed through the seller\nKind\nOther\nEntered\n2026-12-04 16:59\nCurrency\nUSD\nRevision\n4\nFulfillment · 0\nShipment\nState\nDate\nNothing shipped yet.\nChanges · 0\nChange\nKind\nLines\nState\nNo change proposed.\nItems · 1\nItem\nQuantity\nPrice\nAmount\nShipped\nBilled\nDemo Product One-One\nDEMO_1_1\n4\n$25.00\n$100.00\nHistory · 6\nWhen\nChange\nFrom and to\nBy\n2026-12-04 16:59\nStatus\nOrderOpen → OrderApproved\nJohn Doe\n2026-12-04 16:59\nPrice · line 02\n— → 6.100\nJohn Doe\n2026-12-04 16:59\nQuantity · line 02\n— → 1\nJohn Doe\n2026-12-04 16:59\nQuantity · line 01\n— → 4\nJohn Doe\n2026-12-04 16:59\nPrice · line 01\n— → 25\nJohn Doe\n2026-12-04 16:59\nStatus\n— → OrderOpen\nJohn Doe\nConversation\nopen_in_new\nChatter\nFiles\nopen_in_new\nFiles"
+    },
+    {
+      "step": "back to list",
+      "route": "/qapps/Sales/Agreements/Subscriptions",
+      "text": "Agreements\nRecurring orders\nSubscriptions\nSubscriptions\nAccess customers pay for: store contracts beside subscriptions of orders with no store. Commerce and Accounting change them; follow up renewals here.\nFind Options\nSource: Orders with no store\nclear\nSubscription\nCustomer\nPeriod\nBilling\nAccess\nOrder\nRecurring order\nAgreement\nDemo Product One-One\nOrder · BR_DEC_SUB\nWingtip Traders\n2026-12-01 06:00 – 2027-01-01 06:00\nNo billing link\nAccess\n100051"
+    },
+    {
+      "step": "empty customer filter",
+      "route": "/qapps/Sales/Agreements/Subscriptions",
+      "text": "Agreements\nRecurring orders\nSubscriptions\nSubscriptions\nAccess customers pay for: store contracts beside subscriptions of orders with no store. Commerce and Accounting change them; follow up renewals here.\nFind Options\nNo results found\nCustomer: Adatum Corp · Ziziwork Retail & Wholesale\nclear\nSubscription\nCustomer\nPeriod\nBilling\nAccess\nOrder\nRecurring order\nAgreement\nNo subscription matches."
+    },
+    {
+      "step": "Follow-up form",
+      "fact": "Follow up Wingtip Traders's Demo Product One-One\nclose\nActivity\nevent\nDue\nNotes\nSchedule follow-up"
+    },
+    {
+      "step": "follow-up destination",
+      "route": "/qapps/Sales/Agreements/Subscriptions",
+      "text": "Agreements\nSubscriptions\nSubscriptions\nAccess customers pay for: store contracts beside subscriptions of orders with no store. Commerce and Accounting change them; follow up renewals here.\nFind Options\n1-2 / 2\nSubscription\nCustomer\nPeriod\nBilling\nAccess\nOrder\nRecurring order\nAgreement\nDemo Product One-One\nStore contract · Ziziwork Retail Store · BR_DEC_CONTRACT\nWingtip Traders\nRenews automatically\nNo access now\nFollow up\nDemo Product One-One\nOrder · BR_DEC_SUB\nWingtip Traders\n2026-12-01 06:00 – 2027-01-01 06:00\nNo billing link\nAccess\n100051\nFollow up\n1-2 / 2"
+    },
+    {
+      "step": "Notification",
+      "fact": [
+        "check_circle\nFollow-up scheduled · it is in Today\nX"
+      ]
+    }
+  ],
+  "finished": true
+}

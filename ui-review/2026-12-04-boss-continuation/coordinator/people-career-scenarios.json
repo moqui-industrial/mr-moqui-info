@@ -1,0 +1,65 @@
+{
+  "run": "people-career",
+  "mode": "individual named acceptance scenarios, fresh local database",
+  "selected": [
+    "PeopleLifecycleUsable",
+    "PeopleRecruitingUsable",
+    "PeopleOffersUsable",
+    "PeopleRosterUsable",
+    "PeopleLeaveUsable",
+    "PeopleReviewsUsable",
+    "PeopleCasesUsable",
+    "PeopleReportsUsable",
+    "PeopleSkillsUsable"
+  ],
+  "exit": 0,
+  "suites": {
+    "PeopleCasesUsable": {
+      "Tomas raises a concern from Grievances and reads his case there": "passed",
+      "only the intake handler sees it: the list, the detail, its notes and files; everyone else sees nothing of it": "passed",
+      "the handler asks IT for work on the case: IT reads the task and nothing of the case": "passed"
+    },
+    "PeopleLeaveUsable": {
+      "Tomas requests the morning and the afternoon of one day from his phone: a preview each, then two requests": "passed",
+      "Hannah approves both from Approvals; the team calendar shows Tomas out without the reason, and capacity takes the day": "passed",
+      "Tomas cancels the afternoon; once Hannah approves, his balance gets the half day back, once": "passed"
+    },
+    "PeopleLifecycleUsable": {
+      "people.hr hires a new person with an account asked: the New starter checklist starts and one provisioning operation waits for an identity operator, who sends the invitation; the IT task shows Admin's outcome": "passed",
+      "the new employee accepts the invitation; their phone lists their onboarding task, which they complete from it, and after their separation lists no offboarding task": "passed",
+      "Ines Varga's separation raises the return of her laptop; ending the holding from EquipmentDetail to the HR officer completes the return task": "passed",
+      "a CSV of five employees, one a repeat, hires four and names the one; Admin's Imports lists the run for a data operator who also holds PEOPLE_HR_VIEW": "passed"
+    },
+    "PeopleOffersUsable": {
+      "the recruiter drafts the offer from ApplicantDetail; payroll sets its pay; submitted, it waits for HR, never the recruiter": "passed",
+      "HR approves; the recruiter issues it (the letter with pay is payroll's) and records the candidate's acceptance": "passed",
+      "HR hires from the accepted offer through the hire wizard, once; the hire makes no account, and the offer's approved pay is the first salary": "passed"
+    },
+    "PeopleRecruitingUsable": {
+      "people.admin builds a scorecard under People's Forms; Customer Service's feedback forms work as before": "passed",
+      "the recruiter opens a seat; an application arrives by mail with its resume": "passed",
+      "a video interview with two panel members, who each score it without seeing the other's or another opening's candidate": "passed"
+    },
+    "PeopleReportsUsable": {
+      "people.hr runs headcount and turnover for Retail this year and exports it, the export's totals the report's": "passed",
+      "the analyst opens the People workforce dashboard and schedules the monthly headcount report": "passed",
+      "a qualifications expiring alert copied from the template tells its owner once": "passed"
+    },
+    "PeopleReviewsUsable": {
+      "the review administrator adds a template asking for approval and starts a cycle for Store Operations": "passed",
+      "Tomas submits his self assessment from his reviews; Hannah keeps a private note, assesses him and finalizes": "passed",
+      "the HR officer approves it; Hannah releases it; Tomas reads and prints it, acknowledges it and agrees a goal from it": "passed",
+      "Hannah's private note is in no export, Chatter, notice or search, nor in an agent's render": "passed"
+    },
+    "PeopleRosterUsable": {
+      "Hannah rosters Tomas's week in the timeline: each drop previewed and saved; his Wednesday on leave is refused": "passed",
+      "Hannah publishes; Tomas finds his shifts on his SelfService and the team calendar, and is told once": "passed",
+      "the HR officer changes Tomas's Friday from the terminal: Shift, its preview, Save shift; Tomas is told": "passed"
+    },
+    "PeopleSkillsUsable": {
+      "Tomas submits his first aid certificate from Qualifications; it waits and his gap stays": "passed",
+      "the learning administrator verifies it from Qualifications, and the matrix shows the gap closed": "passed",
+      "a staffing reader sees valid or expiring and nothing else": "passed"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "WH-36-Sales",
+  "actors": [
+    "warehouse.ship"
+  ],
+  "viewport": "1920 × 1080",
+  "date": "2026-12-04",
+  "observations": [
+    {
+      "step": "counterpart",
+      "route": "/qapps/Sales/Orders/OrderDetail",
+      "text": "Order\nOrders\nOrder BOSS_WH_SO_SHIP\nJoe Q Public\nZiziwork Retail & Wholesale · no store\nCompleted\nmap\nView map\nmore_horiz\nMore\nTotal\n$20.00\nreceipt_long\nTax\n$0.00\npercent\nLines\n1\ninventory_2\nHolds\n0\npause_circle\nOverview\nCustomer\nJoe Q Public\nSeller\nZiziwork Retail & Wholesale\nStore\nNone: taxed through the seller\nKind\nOther\nEntered\n2026-10-26 05:00\nPlaced\n2026-10-26 05:00\nShips from\nZiziwork Retail Warehouse\nCurrency\nUSD\nRevision\n3\nFulfillment · 1\nShipment\nState\nDate\nBOSS_WH_SHIP_SHIP\nPacked\n2026-10-30 05:00\nChanges · 0\nChange\nKind\nLines\nState\nNo change proposed.\nItems · 1\nItem\nQuantity\nPrice\nAmount\nShipped\nBilled\nShip demo bracket\nBOSS_WH_SHIPPED\n2\n$10.00\n$20.00\n2\n2\nHistory · 3\nWhen\nChange\nFrom and to\nBy\n2026-12-04 18:37\nQuantity · line 01\n— → 2\n2026-12-04 18:37\nPrice · line 01\n— → 10\n2026-12-04 18:37\nStatus\n— → OrderCompleted\nConversation\nopen_in_new\nChatter\nOrder BOSS_WH_SO_SHIP\nforum\nDiscuss\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\nedit_note\nLog\nOnly people who can see this record\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nJUST NOW\nhistory\nperson\nSystem · Change\nOrder revision\n2 → 3\nJUST NOW\nhistory\nperson\nSystem · Change\nStatus\nSet to Completed\nFiles\nopen_in_new\nFiles (0)\nupload\nUpload\nadd_link\nfolder_open\nNo files yet. Drop files here or use Upload."
+    },
+    {
+      "step": "warehouse",
+      "route": "/qapps/Warehouse/Shipping/Ship",
+      "text": "Shipments\nPack\nShip\nPackage tracking\nShip\nShipment BOSS_WH_SHIP_SHIP to Joe Q Public\nPacked · 2 packages\n· Test Carrier Ground Parcel\nmore_horiz\nMore\nNot ready to ship: Package 01, 02 has no label or tracking code\nAddresses\nfact_check\nCheck address\nFrom Ziziwork Retail Warehouse: Ziziwork Retail & Wholesale, 51 W. Center St., Orem, USA_UT, 84057, USA\nTo: Joe Q. Public, 1350 E. Flamingo Rd., Las Vegas, USA_NV, 89119, USA · Not checked\nGateway: Test carrier (deterministic rates and labels) (test)\nRates · 6\nCarrier\nMethod\nRate\nDays\nRated by\nTest Carrier\nGround Parcel\n14 USD\n3 days\nTest carrier (deterministic rates and labels) (test)\nlabel\nBuy labels\nTest Carrier\nSecond Day\n28.4 USD\n2 days\nTest carrier (deterministic rates and labels) (test)\nlabel\nBuy labels\nTest Carrier\nNext Day Standard\n52 USD\n1 day\nTest carrier (deterministic rates and labels) (test)\nlabel\nBuy labels\nNo carrier\nCustomer Pick Up\n0 USD\nLocal rules\nNo carrier\nGround Parcel\n0 USD\nLocal rules\nNo carrier\nNext Day Standard\n0 USD\nLocal rules\nLabels · 0 of 2\nlabel\nBuy labels\nassignment_return\nReturn labels\nPackage\nBox\nWeight\nContents\nLabel\nTracking\nLast request\nLast print\n01\nSmall carton\n1.5 lb\n1 × Ship demo bracket\nNo label\n02\nSmall carton\n2 lb\n1 × Ship demo bracket\nNo label"
+    },
+    {
+      "step": "Back",
+      "route": "/qapps/Sales/Orders/OrderDetail",
+      "text": "Order\nOrders\nOrder BOSS_WH_SO_SHIP\nJoe Q Public\nZiziwork Retail & Wholesale · no store\nCompleted\nmap\nView map\nmore_horiz\nMore\nTotal\n$20.00\nreceipt_long\nTax\n$0.00\npercent\nLines\n1\ninventory_2\nHolds\n0\npause_circle\nOverview\nCustomer\nJoe Q Public\nSeller\nZiziwork Retail & Wholesale\nStore\nNone: taxed through the seller\nKind\nOther\nEntered\n2026-10-26 05:00\nPlaced\n2026-10-26 05:00\nShips from\nZiziwork Retail Warehouse\nCurrency\nUSD\nRevision\n3\nFulfillment · 1\nShipment\nState\nDate\nBOSS_WH_SHIP_SHIP\nPacked\n2026-10-30 05:00\nChanges · 0\nChange\nKind\nLines\nState\nNo change proposed.\nItems · 1\nItem\nQuantity\nPrice\nAmount\nShipped\nBilled\nShip demo bracket\nBOSS_WH_SHIPPED\n2\n$10.00\n$20.00\n2\n2\nHistory · 3\nWhen\nChange\nFrom and to\nBy\n2026-12-04 18:37\nQuantity · line 01\n— → 2\n2026-12-04 18:37\nPrice · line 01\n— → 10\n2026-12-04 18:37\nStatus\n— → OrderCompleted\nConversation\nopen_in_new\nChatter\nOrder BOSS_WH_SO_SHIP\nforum\nDiscuss\nsend\nSend message\nedit_note\nLog note\nevent_available\nSchedule activity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\nedit_note\nLog\nOnly people who can see this record\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nJUST NOW\nhistory\nperson\nSystem · Change\nOrder revision\n2 → 3\nJUST NOW\nhistory\nperson\nSystem · Change\nStatus\nSet to Completed\nFiles\nopen_in_new\nFiles (0)\nupload\nUpload\nadd_link\nfolder_open\nNo files yet. Drop files here or use Upload."
+    },
+    {
+      "step": "Forward",
+      "route": "/qapps/Warehouse/Shipping/Ship",
+      "text": "Shipments\nPack\nShip\nPackage tracking\nShip\nShipment BOSS_WH_SHIP_SHIP to Joe Q Public\nPacked · 2 packages\n· Test Carrier Ground Parcel\nmore_horiz\nMore\nNot ready to ship: Package 01, 02 has no label or tracking code\nAddresses\nfact_check\nCheck address\nFrom Ziziwork Retail Warehouse: Ziziwork Retail & Wholesale, 51 W. Center St., Orem, USA_UT, 84057, USA\nTo: Joe Q. Public, 1350 E. Flamingo Rd., Las Vegas, USA_NV, 89119, USA · Not checked\nGateway: Test carrier (deterministic rates and labels) (test)\nRates · 6\nCarrier\nMethod\nRate\nDays\nRated by\nTest Carrier\nGround Parcel\n14 USD\n3 days\nTest carrier (deterministic rates and labels) (test)\nlabel\nBuy labels\nTest Carrier\nSecond Day\n28.4 USD\n2 days\nTest carrier (deterministic rates and labels) (test)\nlabel\nBuy labels\nTest Carrier\nNext Day Standard\n52 USD\n1 day\nTest carrier (deterministic rates and labels) (test)\nlabel\nBuy labels\nNo carrier\nCustomer Pick Up\n0 USD\nLocal rules\nNo carrier\nGround Parcel\n0 USD\nLocal rules\nNo carrier\nNext Day Standard\n0 USD\nLocal rules\nLabels · 0 of 2\nlabel\nBuy labels\nassignment_return\nReturn labels\nPackage\nBox\nWeight\nContents\nLabel\nTracking\nLast request\nLast print\n01\nSmall carton\n1.5 lb\n1 × Ship demo bracket\nNo label\n02\nSmall carton\n2 lb\n1 × Ship demo bracket\nNo label"
+    },
+    {
+      "step": "reopen",
+      "route": "/qapps/Warehouse/Shipping/Ship",
+      "text": "Shipments\nPack\nShip\nPackage tracking\nShip\nShipment BOSS_WH_SHIP_SHIP to Joe Q Public\nPacked · 2 packages\n· Test Carrier Ground Parcel\nmore_horiz\nMore\nNot ready to ship: Package 01, 02 has no label or tracking code\nAddresses\nfact_check\nCheck address\nFrom Ziziwork Retail Warehouse: Ziziwork Retail & Wholesale, 51 W. Center St., Orem, USA_UT, 84057, USA\nTo: Joe Q. Public, 1350 E. Flamingo Rd., Las Vegas, USA_NV, 89119, USA · Not checked\nGateway: Test carrier (deterministic rates and labels) (test)\nRates · 6\nCarrier\nMethod\nRate\nDays\nRated by\nTest Carrier\nGround Parcel\n14 USD\n3 days\nTest carrier (deterministic rates and labels) (test)\nlabel\nBuy labels\nTest Carrier\nSecond Day\n28.4 USD\n2 days\nTest carrier (deterministic rates and labels) (test)\nlabel\nBuy labels\nTest Carrier\nNext Day Standard\n52 USD\n1 day\nTest carrier (deterministic rates and labels) (test)\nlabel\nBuy labels\nNo carrier\nCustomer Pick Up\n0 USD\nLocal rules\nNo carrier\nGround Parcel\n0 USD\nLocal rules\nNo carrier\nNext Day Standard\n0 USD\nLocal rules\nLabels · 0 of 2\nlabel\nBuy labels\nassignment_return\nReturn labels\nPackage\nBox\nWeight\nContents\nLabel\nTracking\nLast request\nLast print\n01\nSmall carton\n1.5 lb\n1 × Ship demo bracket\nNo label\n02\nSmall carton\n2 lb\n1 × Ship demo bracket\nNo label"
+    },
+    {
+      "step": "verified",
+      "fact": {
+        "counterpart": "Sales/Orders/OrderDetail?orderId=BOSS_WH_SO_SHIP",
+        "warehouse": "Warehouse/Shipping/Ship?shipmentId=BOSS_WH_SHIP_SHIP",
+        "back": true,
+        "forward": true,
+        "reopened": true
+      }
+    }
+  ],
+  "finished": true
+}

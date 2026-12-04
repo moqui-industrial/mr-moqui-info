@@ -1,0 +1,30 @@
+{
+  "actor": "purchasing.approve",
+  "viewport": {
+    "width": 1680,
+    "height": 1000
+  },
+  "route": "/qapps/Purchasing/Orders/OrderDetail?orderId=100102",
+  "body": "Order\nPurchase orders\nAcknowledgements\nPurchase order 100102\nZiddleman & Sons Suppliers Inc.\nDecember 4 duplicate review · Ziziwork Retail & Wholesale · Revision 2 · total $36.00\ncheck\nOpen (Tentative)\nchevron_right\ncheck\nPlaced by Customer\nchevron_right\nApproved\nchevron_right\nSent\nchevron_right\nCompleted\nprint\nPrint\nmap\nView map\nmore_horiz\nMore\narrow_drop_down\nDetails\nexpand_less\nBuyer: Ziziwork Retail & Wholesale\nSupplier: Ziddleman & Sons Suppliers Inc.\nReceive at: Ziziwork Retail Warehouse\nCurrency: USD\nEntered 2026-12-04 17:51\nPlaced 2026-12-04 17:51\nApproved 2026-12-04 17:51\nApprovals · 1\nexpand_less\n\nApproved at revision 2\n\nStep\n\t\nApprover\n\t\nState\n\n\nstep 1 of 1\n\t\nA purchase approver\n\t\nDone: Purchasing Approver\nAccount\n\t\nBudget\n\t\nThis order\n\t\nAvailable\n\n\n149300000\n\t\nNot controlled\n\t\n36\n\t\nDecision\n\t\nRevision\n\t\nBy\n\t\nWhen\n\n\nApproved · Step 1\nSimultaneous approval of same revision\n\t\nRevision 2\n\t\nPurchasing Approver\n\t\n2026-12-04 17:51\nLines · 1\nexpand_less\n#\n\t\nProduct\n\t\nOrdered\n\t\nCancelled\n\t\nReceived\n\t\nBilled\n\t\nPrice\n\t\nAmount\n\t\nRequired by\n\t\n\n\n01\n\t\nDEMO_1_1 · Demo Product One-One\n\t\n4\n\t\n\t\n0\n\t\n0\n\t\n$9.00\n\t\n$36.00\n\t\n\t\n \nTotal $36.00\nRevisions · 2\nexpand_less\nRevision\n\t\nWhen\n\t\nChanges\n\t\nSent\n\n\nRevision 2 (current)\n\t\n2026-12-04 17:51\n\t\n\t\n \n\n\nRevision 1\n\t\n2026-12-04 17:51\n\t\nAs entered\n\t\n \nSupplier acknowledgement\nexpand_less\nNot acknowledged yet\n#\n\t\nProduct\n\t\nOrdered\n\t\nRequired by\n\t\nPromised\n\t\n\n\n01\n\t\nDEMO_1_1 · Demo Product One-One\n\t\n4\n\t\n\t\n\t\nReceipts and inspection\nlocal_shipping\nExpected receipt (ASN)\nexpand_less\nLine\n\t\nProduct\n\t\nReceipt\n\t\nExpected\n\t\nReceived\n\t\nAccepted\n\t\nRejected\n\t\nHeld\n\t\nTo come\n\t\nUnit\n\t\nState\n\n\n100102:01\n\t\nDemo Product One-One\n\t\n \n\t\n4\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n4\n\t\n\t\nExpected\nBills and match · 0\nexpand_less\nBill\n\t\nStatus\n\t\nMatch\n\t\nBill date\n\t\nTotal\n\t\nUnpaid\n\nNo bill is matched to this order yet.\n\nDocuments and emails\nexpand_less\nDocument\n\t\nKind\n\t\nStored\nSent revision\n\t\nTo\n\t\nStatus\n\t\nWhen\n\nNot sent yet; its PDF is kept here once it is.\n\nHistory\nexpand_less\nWhen\n\t\nChanged\n\t\nFrom\n\t\nTo\n\t\nBy\n\n\n2026-12-04 17:51\n\t\nStatus\n\t\nPlaced by Customer\n\t\nApproved\n\t\nPurchasing Approver\n\n\n2026-12-04 17:51\n\t\nStatus\n\t\nOpen (Tentative)\n\t\nPlaced by Customer\n\t\nPurchasing Buyer\n\n\n2026-12-04 17:51\n\t\nRevision\n\t\n1\n\t\n2\n\t\nPurchasing Buyer\n\n\n2026-12-04 17:51\n\t\nLine 01 Quantity\n\t\n\t\n4\n\t\nPurchasing Buyer\n\n\n2026-12-04 17:51\n\t\nLine 01 Price\n\t\n\t\n9\n\t\nPurchasing Buyer\n\n\n2026-12-04 17:51\n\t\nLine 01 Description\n\t\n\t\nDemo Product One-One\n\t\nPurchasing Buyer\n\n\n2026-12-04 17:51\n\t\nRevision\n\t\n\t\n1\n\t\nPurchasing Buyer\n\n\n2026-12-04 17:51\n\t\nStatus\n\t\n\t\nOpen (Tentative)\n\t\nPurchasing Buyer",
+  "dialogs": [],
+  "notices": [
+    "check_circle\nApproved\nX"
+  ],
+  "errors": [],
+  "tabs": [
+    {
+      "notices": [
+        "check_circle\nApproved\nX"
+      ],
+      "form": []
+    },
+    {
+      "notices": [
+        "warning\nError: ORDER_NOT_PLACED: Purchase order 100102 is not waiting for approval\nX"
+      ],
+      "form": [
+        "Approve purchase order 100102\nclose\nNote\nApprove revision 2"
+      ]
+    }
+  ]
+}

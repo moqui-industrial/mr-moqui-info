@@ -1,0 +1,29 @@
+{
+  "record": "secondary",
+  "user": "ppq_operator",
+  "entry": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/ByProducts?workEffortId=100012",
+  "control": {
+    "tag": "A",
+    "href": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/OutputLabels?workEffortId=100012&kind=secondary&renderMode=html-print&lastStandalone=true",
+    "target": "_blank"
+  },
+  "markup": "<a href=\"/qapps/Manufacturing/WorkOrders/WorkOrderDetail/OutputLabels?workEffortId=100012&amp;kind=secondary&amp;renderMode=html-print&amp;lastStandalone=true\" class=\"q-link\" target=\"_blank\"><button class=\"q-btn q-btn-item non-selectable no-outline q-btn--unelevated q-btn--rectangle q-btn--actionable q-focusable q-hoverable q-btn--no-uppercase q-btn--dense m-btn-tonal text-primary m-link\" tabindex=\"0\" type=\"button\"><span class=\"q-focus-helper\"></span><span class=\"q-btn__content text-center col items-center q-anchor--skip justify-center row\"><i aria-hidden=\"true\" class=\"q-icon notranslate material-symbols-outlined on-left\" style=\"font-size: 24px;\"><span aria-hidden=\"true\">label</span></i> Secondary labels</span></button></a>",
+  "standardRouteCheck": {
+    "status": 200,
+    "text": " Labels of work order 100012 · Make 10 PPQ_FIN Secondary product: PPQ_BY 1 OTH_ea WO 100012 · PPQ_PLANT Accepted stock 100005 "
+  },
+  "path": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/OutputLabels?workEffortId=100012&kind=secondary&renderMode=html-print&lastStandalone=true",
+  "text": "menu\nManufacturing\narrow_drop_down\nWork orders\narrow_drop_down\n/\nWork order\n/\nLabels\nsearch\nSearch\nCtrl K\nadd\ntoday\nchat\nnotifications\nmail\nforum\nphone_missed\nPO\n100012\nMake 10 PPQ_FIN\nPPQ_FIN · planned 10, good 1, remaining 9 · PPQ_PLANT\nReleased 2026-12-04 17:58 · revision 4\nIn Progress\nBuilt on MR Moqui 0.1.0\nSite Map",
+  "documents": [
+    {
+      "path": "/menuData/apps/Manufacturing/WorkOrders/WorkOrderDetail/OutputLabels",
+      "status": 200
+    }
+  ],
+  "status": 200,
+  "mime": "application/json",
+  "responseBytes": 8301,
+  "htmlPreview": "[ { \"name\" : \"apps\", \"title\" : \"Applications\", \"subscreens\" : [ { \"name\" : \"Commons\", \"title\" : \"Commons\", \"path\" : \"/apps/Commons\", \"pathWithParams\" : \"/apps/Commons/Home\", \"image\" : \"sym_o_hub\", \"imageType\" : \"icon\", \"menuInclude\" : true }, { \"name\" : \"Comms\", \"title\" : \"Comms\", \"path\" : \"/apps/Comms\", \"pathWithParams\" : \"/apps/Comms/Inbox/Mail\", \"image\" : \"sym_o_forum\", \"imageType\" : \"icon\", \"menuInclude\" : true }, { \"name\" : \"Manufacturing\", \"title\" : \"Manufacturing\", \"path\" : \"/apps/Manufacturing\", \"pathWithParams\" : \"/apps/Manufacturing/Home\", \"image\" : \"sym_o_precision_manufacturing\", \"imageType\" : \"icon\", \"menuInclude\" : true, \"active\" : true } ], \"path\" : \"/apps\", \"pathWithParams\" :",
+  "htmlStructure": "[ {\n  \"name\" : \"apps\",\n  \"title\" : \"Applications\",\n  \"subscreens\" : [ {\n    \"name\" : \"Commons\",\n    \"title\" : \"Commons\",\n    \"path\" : \"/apps/Commons\",\n    \"pathWithParams\" : \"/apps/Commons/Home\",\n    \"image\" : \"sym_o_hub\",\n    \"imageType\" : \"icon\",\n    \"menuInclude\" : true\n  }, {\n    \"name\" : \"Comms\",\n    \"title\" : \"Comms\",\n    \"path\" : \"/apps/Comms\",\n    \"pathWithParams\" : \"/apps/Comms/Inbox/Mail\",\n    \"image\" : \"sym_o_forum\",\n    \"imageType\" : \"icon\",\n    \"menuInclude\" : true\n  }, {\n    \"name\" : \"Manufacturing\",\n    \"title\" : \"Manufacturing\",\n    \"path\" : \"/apps/Manufacturing\",\n    \"pathWithParams\" : \"/apps/Manufacturing/Home\",\n    \"image\" : \"sym_o_precision_manufacturing\",\n    \"imageType\" : \"icon\",\n    \"menuInclude\" : true,\n    \"active\" ",
+  "rendering": "Chromium print-to-PDF from the view opened by the operator"
+}
