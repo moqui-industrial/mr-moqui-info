@@ -1,0 +1,89 @@
+  ok   signed in on the node's page
+  ok   a single-secret vault with a sign-in for http://127.0.0.1:8621
+  ok   the walk's vault opened in the host's session
+  ok   the picker lists the sign-in for http://127.0.0.1:8621
+  ok   an http origin is marked not secure
+  ok   filled
+  ok   the form holds the sign-in
+  ok   the frame of another site got nothing
+  ok   a tab on http://localhost:8622
+  ok   no match on another site
+  ok   a fill of an item not for the site is refused
+  ok   the site added to the item, then filled
+  ok   the item now names http://localhost:8622
+  ok   a tab that moves
+  ok   the page moved: nothing filled
+  ok   the page it moved to holds nothing
+  ok   a tab with a code field
+  ok   the code filled
+  ok   the field holds a six-digit code
+  ok   a tab with a details form
+  ok   the picker offers the identity
+  ok   the details filled
+  ok   the form holds the identity's details, its country chosen
+  ok   a tab with a card form over http
+  ok   the card offered, marked not for an http page
+  ok   a card is not filled into an http page
+  ok   the card field holds nothing
+  ok   a tab with a details form again
+  ok   the contacts start with the user's own details
+  ok   the user's own details filled
+  ok   the form holds the user's name and email
+  ok   the search finds Mary Doe, a label and a line, not her address
+  ok   a details form for the contact
+  ok   the contact filled
+  ok   the form holds the contact's details, her country chosen by its code
+  ok   another user's personal contact is refused
+  ok   a tab with a sign-up form
+  ok   two new-password fields found
+  ok   a password generated into both
+  ok   the same 20 characters in both
+  ok   saved as a new sign-in
+  ok   the old sign-in's password updated from the form
+  ok   the sign-in page again
+  ok   both sign-ins are for the site
+  ok   the updated sign-in fills the new password
+  ok   a tab on an article
+  ok   the article kept in today's note
+  ok   its text is the article's markdown, not the page's HTML
+  ok   a page named by the date
+  ok   the page handed to quick create
+  ok   quick create opened with the page
+  ok   a tab to find in
+  ok   a find started
+  ok   the find counts the word three times
+  ok   the find ended
+  ok   a tab that asks for the location
+  ok   the chrome asks, naming the site
+  ok   blocked on the site
+  ok   a blocked site is not asked again
+  ok   the answer is kept for the site
+  ok   forgotten, the answer is no longer kept
+  ok   a tab on an article with a picture
+  ok   its image is kept as the page's file
+  ok   a screenshot in Files
+  ok   a PDF in Files
+  ok   the pages changed last offered as places
+  ok   a checkout with a card frame of another site
+  ok   the card frame is found and both sites named
+  ok   no card over http, no sign-in in the frame
+  ok   the card is refused over http
+  ok   a tab to share
+  ok   shared to a chat room
+  ok   Chat opened with the page as its share
+  ok   a tab for Assist
+  ok   the page handed to Assist
+  ok   Assist holds the page as a chip for the next message
+  ok   a relying party's page
+  ok   the chrome asks where to make the passkey
+  ok   made in the walk's vault
+  ok   the page has an ES256 credential
+  ok   its client data names the origin Chromium reports
+  ok   the chrome offers the passkey for the site
+  ok   signed in with it
+  ok   the assertion verifies with the credential's public key
+  ok   its authenticator data names localhost, the user present and verified
+  ok   a get's client data
+  ok   a lookalike asks for localhost's passkey
+  ok   refused: 127.0.0.1 is not localhost
+the tools walk passed

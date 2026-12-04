@@ -1,0 +1,30 @@
+const PORT = 9333, A = "http://127.0.0.1:8621";
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const targets = async () => (await fetch(`http://127.0.0.1:${PORT}/json/list`)).json();
+async function attach(match) {
+    const t = (await targets()).find((t) => t.type === "page" && match(t.url));
+    const ws = new WebSocket(t.webSocketDebuggerUrl); await new Promise((r) => (ws.onopen = r));
+    let id = 0; const waits = new Map();
+    ws.onmessage = (m) => { const d = JSON.parse(m.data); if (d.id && waits.has(d.id)) { waits.get(d.id)(d); waits.delete(d.id); } };
+    const ev = (expression) => new Promise((r) => { const n = ++id; waits.set(n, (d) => r(d.result && d.result.result ? d.result.result.value : { error: d.error || d.result }));
+        ws.send(JSON.stringify({ id: n, method: "Runtime.evaluate", params: { expression, returnByValue: true, awaitPromise: true } })); });
+    const invoke = (cmd, args) => ev(`window.__TAURI_INTERNALS__.invoke(${JSON.stringify(cmd)}, ${JSON.stringify(args || {})}).then(r => ({ ok: r }), e => ({ err: String(e) }))`);
+    return { ev, invoke };
+}
+const out = {};
+const chrome = await attach((u) => u.endsWith("/chrome.html"));
+const tab = await attach((u) => u.startsWith(A + "/login.html"));
+out.blocked = await chrome.invoke("browser_permission", { id: 1, answer: "block" });
+await sleep(3000);
+out.pageAfterBlock = await tab.ev(`window.__geo`);
+out.permState = await tab.ev(`navigator.permissions.query({ name: "geolocation" }).then(s => s.state)`);
+out.kept = (await chrome.invoke("browser_permissions")).ok;
+out.forget = await chrome.invoke("browser_permission_forget", { origin: A, kind: "location" });
+await sleep(500);
+out.permStateAfterForget = await tab.ev(`navigator.permissions.query({ name: "geolocation" }).then(s => s.state)`);
+tab.ev(`window.__geo2 = "pending"; navigator.geolocation.getCurrentPosition(() => window.__geo2 = "allowed", (e) => window.__geo2 = "error " + e.code); true`);
+await sleep(2000);
+out.page2 = await tab.ev(`window.__geo2`);
+out.asksAfterForget = ((await chrome.invoke("browser_state")).ok.asks || {}).permissions;
+console.log(JSON.stringify(out, null, 2));
+process.exit(0);

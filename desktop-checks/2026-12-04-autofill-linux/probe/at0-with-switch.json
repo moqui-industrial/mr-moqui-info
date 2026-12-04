@@ -1,0 +1,64 @@
+{
+  "nodePage": {
+    "ipc": "object",
+    "tauri": "object",
+    "desktop": "object"
+  },
+  "chrome": {
+    "ipc": "object",
+    "tauri": "object",
+    "desktop": "undefined"
+  },
+  "tabMain": {
+    "ipc": "undefined",
+    "tauri": "undefined",
+    "desktop": "undefined"
+  },
+  "tabIsolated": {
+    "ipc": "undefined",
+    "tauri": "undefined",
+    "desktop": "undefined"
+  },
+  "crossSiteFrame": {
+    "ipc": "undefined",
+    "tauri": "undefined",
+    "desktop": "undefined"
+  },
+  "tabFetchApp": [
+    "http://moqui-node.localhost/ failed",
+    "http://tauri.localhost/ failed",
+    "moqui-shell://localhost/ failed"
+  ],
+  "appCoveredByTab": {
+    "width": 1024,
+    "height": 628,
+    "visibility": "visible",
+    "ticks": 200
+  },
+  "panelOn": {
+    "ok": null
+  },
+  "appAsPanel": {
+    "width": 320,
+    "height": 628,
+    "visibility": "visible",
+    "ticks": 100
+  },
+  "chromeStripHeight": 62,
+  "expandOn": {
+    "ok": null
+  },
+  "chromeExpandedHeight": 688,
+  "tabWhileExpanded": {
+    "width": 704,
+    "height": 628
+  },
+  "chromeBackHeight": 62,
+  "panelOff": {
+    "ok": null
+  },
+  "appAfterPanel": {
+    "width": 1024,
+    "visibility": "visible"
+  }
+}
