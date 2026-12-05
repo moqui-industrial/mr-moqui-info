@@ -1,0 +1,10 @@
+{
+  "user": "warehouse.receive",
+  "source": "Warehouse/Receiving/ReceiptDetail?shipmentId=BOSS_WH_SHIP_SHEET_IN",
+  "clicked": "print Print rejected goods",
+  "href": "/apps/Warehouse/Receiving/ReceiptDocument?shipmentId=BOSS_WH_SHIP_SHEET_IN&rejectedOnly=Y&renderMode=html-print",
+  "opened": "/apps/Warehouse/Receiving/ReceiptDocument?shipmentId=BOSS_WH_SHIP_SHEET_IN&rejectedOnly=Y&renderMode=html-print",
+  "title": "",
+  "body": "Rejected goods receipt BOSS_WH_SHIP_SHEET_IN\nZiziwork Retail & Wholesale, Ziziwork Retail Warehouse · from Ziddleman & Sons Suppliers Inc. · printed 2026-12-05 13:58\nReceived\n\t\nProduct\n\t\nLot or serial\n\t\nAccepted\n\t\nRejected\n\t\nReason\n\t\nEntered as\n\t\nBy\n\n\n2026-09-12 17:00\n\t\nGasket sheet by weight\n\t\nLot SHEET-2026-09\n\t\n\t\n1\n\t\nRejected",
+  "pdf": "wh-reject.pdf"
+}

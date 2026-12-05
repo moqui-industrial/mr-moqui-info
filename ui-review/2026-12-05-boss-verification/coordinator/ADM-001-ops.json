@@ -1,0 +1,111 @@
+{
+  "key": "ADM-001-ops",
+  "actor": "admin.operations",
+  "viewport": "1440 × 1000",
+  "steps": [
+    {
+      "name": "System messages",
+      "path": "/qapps/Admin/Integrations/SystemMessages",
+      "text": "System messages\n\nWhat became of the messages this instance sends to and receives from other systems: what failed, what is tried again, and what may or may not have gone through. Sent or consumed is only what a send or a consume succeeded in: what a person reported of an unknown outcome is listed as settled. A message's content is not shown here.\n\nState\nNeeds attention\narrow_drop_down\nType\narrow_drop_down\nDirection\narrow_drop_down\nReference\nevent\nFrom\nevent\nBefore\nFind\n\nNo message matches.\n\nMessage\n\t\nType and remote\n\t\nState\n\t\nSince\n\t\nAttempts\n\t\nReferences\n\t\nLast failure, or who settled it\n\t\nOwner\n\t\nNext step",
+      "links": []
+    },
+    {
+      "name": "Mail queue",
+      "path": "/qapps/Admin/Protocols/MailQueue",
+      "text": "Protocols\nMail queue\nServer configuration\nMail queue\n\nWhat became of the mail this instance sent: what was not sent, what a server refused, and what may or may not have gone. Sent is only what a send succeeded in; what a person reported of an uncertain one is shown as Settled. A message's subject, text and addresses are not shown here.\n\nState\nNeeds attention\narrow_drop_down\nSent by\narrow_drop_down\nevent\nFrom\nevent\nBefore\nFind\n\nNo message matches.\n\nMessage\n\t\nTime\n\t\nServer and template\n\t\nRecipients\n\t\nOutcome\n\t\nWhat the server said\n\t\nSettled by\n\t\nOwner\n\t\nNext step",
+      "links": []
+    },
+    {
+      "name": "Protocols",
+      "path": "/qapps/Admin/Protocols/Home",
+      "text": "Protocols\nMail queue\nServer configuration\nMail and protocols\n\nWhat this server speaks besides the web: mail, calendars and files for other apps, SSH and Git, chat, calls and phones. Each is turned on in the deployment's configuration; this page says what each is doing. Checked 2026-12-05 13:43.\n\nfact_check\nConfiguration and checks\nalternate_email\nMail accounts in Comms\nnotes\nText blocks in Comms\nReady\n5\ncheck_circle\nFailing or not trusted\n0\nerror\nOff\n8\ntoggle_off\nNot in this build\n2\nblock\nProtocols\noutbox\nMail queue\nexpand_less\nProtocol\n\t\nWhat it is\n\t\nState\n\t\nWhy, and where\n\t\nKnown from\n\t\nOpens\n\n\nOutgoing mail\n\t\nThe mail the instance sends through its relays (SMTP)\n\t\nReady\n\t\n\t\nConfiguration\n\t\n Mail relays\n\n\nMail reception\n\t\nThe SMTP listener that takes mail for hosted and shared accounts from the edge gateway\n\t\nOff\n\t\nsmtp-server@enabled is false\n\t\nStartup\n\t\n Configuration and checks\n\n\nMail accounts\n\t\nPersonal and shared mailboxes read over IMAP and POP3, with a provider's OAuth sign-in\n\t\nReady\n\t\n\t\nConfiguration\n\t\n Mail accounts\n\n\nCalendars, contacts and files\n\t\nCalDAV, CardDAV and WebDAV for desktop and phone apps, on the web address\n\t\nReady\n\t\nListening on tcp 127.0.0.1:8260\n\t\nStartup\n\t\n Configuration and checks\n\n\nSSH and SFTP\n\t\nThe built-in SSH server: SFTP, the terminal client and git over SSH\n\t\nOff\n\t\nssh-server@enabled is false\n\t\nStartup\n\t\n Configuration and checks\n\n\nGit hosting\n\t\nRepositories over HTTPS on the web address (and over SSH, above)\n\t\nReady\n\t\nListening on tcp 127.0.0.1:8260\n\t\nStartup\n\t\n Configuration and checks\n\n\nChat apps\n\t\nXMPP for the users' own chat apps\n\t\nOff\n\t\nxmpp-server@enabled is false\n\t\nStartup\n\t\n Configuration and checks\n\n\nCall media\n\t\nThe media of audio and video calls (WebRTC)\n\t\nReady\n\t\nListening on udp 127.0.0.1:58810, advertised as 127.0.0.1:58810\n\t\nStartup\n\t\n Configuration and checks\n\n\nCall relay\n\t\nTURN, for browsers that cannot reach the call media directly\n\t\nOff\n\t\nmedia-server/turn-server@enabled is false\n\t\nStartup\n\t\n Configuration and checks\n\n\nPhone calls\n\t\nSIP trunks and desk phones; the phone system itself is set up in Voice\n\t\nOff\n\t\nsip-server@enabled is false\n\t\nStartup\n\t\n Configuration and checks\n\n\nCall recording\n\t\nA call's host may record it; every leg is told\n\t\nOff\n\t\ncalls/recording@enabled is not true\n\t\nStartup\n\t\n Configuration and checks\n\n\nLive captions\n\t\nSpeech to text during a call, by the speech provider\n\t\nOff\n\t\ncalls/captions@enabled is not true\n\t\nStartup\n\t\n Configuration and checks\n\n\nAssist presenter\n\t\nA server browser on a call's stage, worked by an agent\n\t\nOff\n\t\ncalls/presenter@enabled is not true\n\t\nConfiguration\n\t\n Configuration and checks\n\n\nLocal speech to text\n\t\nCaptions without a speech provider\n\t\nNot in this build\n\t\nThis build leaves it out (the speech-local feature)\n\t\nBuild\n\t\n  \n\n\nOffice documents\n\t\nEditing documents in an office suite over WOPI\n\t\nNot in this build\n\t\nNo build has it yet\n\t\nBuild",
+      "links": [
+        {
+          "label": "fact_check Configuration and checks",
+          "href": "/qapps/Admin/Protocols/ServerConfiguration",
+          "target": ""
+        },
+        {
+          "label": "alternate_email Mail accounts in Comms",
+          "href": "/qapps/Comms/Settings/MailAccounts/List",
+          "target": ""
+        },
+        {
+          "label": "notes Text blocks in Comms",
+          "href": "/qapps/Comms/Settings/TextBlocks",
+          "target": ""
+        },
+        {
+          "label": "Failing or not trusted 0 error",
+          "href": "/qapps/Admin/Protocols/ServerConfiguration",
+          "target": ""
+        },
+        {
+          "label": "outbox Mail queue",
+          "href": "/qapps/Admin/Protocols/MailQueue",
+          "target": ""
+        },
+        {
+          "label": "Configuration and checks",
+          "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=smtpIn",
+          "target": ""
+        },
+        {
+          "label": "Mail accounts",
+          "href": "/qapps/Comms/Settings/MailAccounts/List",
+          "target": ""
+        },
+        {
+          "label": "Configuration and checks",
+          "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=dav",
+          "target": ""
+        },
+        {
+          "label": "Configuration and checks",
+          "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=ssh",
+          "target": ""
+        },
+        {
+          "label": "Configuration and checks",
+          "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=git",
+          "target": ""
+        },
+        {
+          "label": "Configuration and checks",
+          "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=xmpp",
+          "target": ""
+        },
+        {
+          "label": "Configuration and checks",
+          "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=rtc",
+          "target": ""
+        },
+        {
+          "label": "Configuration and checks",
+          "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=turn",
+          "target": ""
+        },
+        {
+          "label": "Configuration and checks",
+          "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=sip",
+          "target": ""
+        },
+        {
+          "label": "Configuration and checks",
+          "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=recording",
+          "target": ""
+        },
+        {
+          "label": "Configuration and checks",
+          "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=captions",
+          "target": ""
+        },
+        {
+          "label": "Configuration and checks",
+          "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=presenter",
+          "target": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "user": "warehouse.receive",
+  "source": "Warehouse/Returns/ReturnReceipt?shipmentId=BOSS_WH_RMA_SHIP",
+  "clicked": "print Print RMA receiving slip",
+  "href": "/apps/Warehouse/Returns/ReturnSlip?shipmentId=BOSS_WH_RMA_SHIP&renderMode=html-print",
+  "opened": "/apps/Warehouse/Returns/ReturnSlip?shipmentId=BOSS_WH_RMA_SHIP&renderMode=html-print",
+  "title": "",
+  "body": "RMA receiving slip BOSS_WH_RMA_SHIP\nfrom Joe Q Public · Ziziwork Retail Warehouse · return BOSS_WH_RMA · printed 2026-12-05 14:00\nProduct\n\t\nReturn item\n\t\nAuthorized\n\t\nAccepted\n\t\nRejected\n\t\nLeft\n\n\nLot-tracked sealant\n\t\nReturn BOSS_WH_RMA item 01\n\t\n3\n\t\n0\n\t\n0\n\t\n3",
+  "pdf": "wh-return.pdf"
+}

@@ -1,0 +1,70 @@
+{
+  "actor": "manufacturing.admin",
+  "source": "Manufacturing/Settings/ProductionSettings?organizationPartyId=ORG_ZIZI_RETAIL&plantId=ZIRET_WH",
+  "screen": "Production settings\nReason codes\nPlant\nZiziwork Retail Warehouse\ncancel\narrow_drop_down\nOrganization\nZiziwork Retail & Wholesale\ncancel\narrow_drop_down\nShow policy\nPlant override at Ziziwork Retail Warehouse: an empty value inherits the default of Ziziwork Retail & Wholesale.\nConsumption\nedit\nChange consumption\nexpand_less\nMaterial and output\nSetting\nIn effect\nSource\nSince\nConsumption\nManual issue\nBuilt-in default\nIssue point\nWhen the operation starts\nBuilt-in default\nOver-consumption tolerance\n0%\nBuilt-in default\nOverproduction tolerance\n0%\nBuilt-in default\nSubstitutes need approval\nYes\nBuilt-in default\nInspect output\nNo\nBuilt-in default\nFirst-piece inspection\nNo\nBuilt-in default\nComplete on final receipt\nNo\nBuilt-in default\nStrict release\nNo\nBuilt-in default\nTime and cost\nedit\nChange time and cost\nexpand_less\nTime evidence and estimates\nOverhead and co-product allocation are Accounting's costing policies, not set here.\nCosting policy: Overhead Rate per work-center hour; co-products by Quantity in a common unit (the default).\nopen_in_new\nCosting policies\nSetting\nIn effect\nSource\nSince\nTime logging\nOptional\nBuilt-in default\nMachine runtime\nNot recorded\nBuilt-in default\nWork type\nNone\nBuilt-in default\nRecord pieces on time\nNo\nBuilt-in default\nLabor cost from approved time\nNo\nBuilt-in default\nPropose estimate refresh\nNo\nBuilt-in default\nCost close needs review\nNo\nBuilt-in default\nPlanning\nedit\nChange planning\nexpand_less\nScheduling and supply planning\nSetting\nIn effect\nSource\nSince\nPlanning horizon\n90 days\nBuilt-in default\nTime fence\n0 days\nBuilt-in default\nShortage release\nAll components usable; a supervisor may approve a staged release\nBuilt-in default\nWork calendar\nNone\nBuilt-in default\nLead time basis\nEntered on the BOM\nBuilt-in default\nPlan freshness limit\n24 hours\nBuilt-in default\nPolicies set here\nexpand_less\nEach change starts a dated policy and ends the one before it; a released work order keeps the policy of its release.\nNothing is set here; every value is inherited.\nFrom\nThrough\nSet here\nReason",
+  "links": [
+    {
+      "text": "open_in_new\n Costing policies",
+      "href": "/qapps/Accounting/Settings/CostingPolicies?organizationPartyId=ORG_ZIZI_RETAIL",
+      "target": "_blank"
+    }
+  ],
+  "controls": [
+    "menu",
+    "All applications",
+    "Manufacturing\narrow_drop_down",
+    "search\nSearch\nCtrl K",
+    "add",
+    "today",
+    "chat",
+    "notifications\n1",
+    "mail",
+    "forum",
+    "phone_missed",
+    "MA",
+    "Collapse the menu",
+    "Show policy",
+    "edit\nChange consumption",
+    "expand_less",
+    "edit\nChange time and cost",
+    "expand_less",
+    "edit\nChange planning",
+    "expand_less",
+    "expand_less"
+  ],
+  "destination": {
+    "route": "/qapps/Accounting/Settings/CostingPolicies?organizationPartyId=ORG_ZIZI_RETAIL",
+    "text": "Overview\nPreferences\nPosting defaults\nPayment terms\nCurrencies\nPayment methods\nDocument settings\nCosting policies\nMatch policies\nCollection policies\nSetup\nCosting policies\nedit\nChange policy\nOrganization\nZiziwork Retail & Wholesale\ncancel\narrow_drop_down\nChoose organization\nIn effect\nexpand_less\nOverhead Rate per work-center hour; co-products by Quantity in a common unit; scrap to the scrap account.\nNo row yet: the default applies, overhead at each work center overhead rate times the actual hours and co-products by quantity.\nWork-center overhead rates are the centers' overhead cost component, kept with the work centers' rates in Manufacturing.\nLabor costing rates\nadd\nNew rate\nexpand_less\nOrganization\nPosition class\nWork type\nRate type\nCost an hour\nFrom\nThru\nState\nEvery organization\nAny position\nProduction run\nStandard\n$25.00 / h\nJan 1, 2026\nCurrent\nedit\nChange\nevent_busy\nEnd",
+    "buttons": [
+      "menu",
+      "All applications",
+      "Accounting\narrow_drop_down",
+      "search\nSearch\nCtrl K",
+      "add",
+      "today",
+      "chat",
+      "notifications\n1",
+      "mail",
+      "forum",
+      "phone_missed",
+      "MA",
+      "Collapse the menu",
+      "edit\nChange policy",
+      "Choose organization",
+      "expand_less",
+      "add\nNew rate",
+      "expand_less",
+      "edit\nChange",
+      "event_busy\nEnd"
+    ],
+    "links": [],
+    "inputs": [
+      {
+        "name": "",
+        "label": "Organization",
+        "value": "",
+        "disabled": false
+      }
+    ]
+  }
+}

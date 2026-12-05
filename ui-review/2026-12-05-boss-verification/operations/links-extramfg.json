@@ -1,0 +1,30 @@
+[
+  {
+    "user": "john.doe",
+    "route": "Manufacturing/WorkOrders/WorkOrderDetail/Components?workEffortId=100011",
+    "targets": [
+      {
+        "caption": "move_down\nStage stock",
+        "link": "/qapps/Warehouse/Transfers/Move?workEffortId=100011&facilityId=BOSS_MFG_LINE_A",
+        "opened": "/qapps/Warehouse/Transfers/Move?workEffortId=100011&facilityId=BOSS_MFG_LINE_A",
+        "body": "Transfers\nMove\nRepack\nStock requests\nMove stock\nStaging for production run Retest December 5 1796478197384\nChoose the stock\nexpand_less\nbarcode_scanner\nScan\nFacility\nAssembly line A\narrow_drop_down\nLocation\narrow_drop_down\nProduct\narrow_drop_down\nShow stock\nswap_horiz\nMove to another facility\nStock\nexpand_less\nNothing is on hand here.\nAsset\nProduct\nSerial or lot\nLocation\nStatus\nOn hand\nReserved\nAvailable\nOwner\nExpiry\nYour recent moves\nexpand_less\nYou have not moved stock yet.\nWhen\nWhat\nStock\nProduct\nFrom\nTo\nQuantity\nResult",
+        "related": []
+      }
+    ],
+    "source": "100011\nRetest December 5 1796478197384\nDemo Product One-One · planned 6, good 0, remaining 6 · Assembly line A\nDue 2026-12-05 08:43\nReleased 2026-12-05 07:43 · revision 4\nIn Progress\nconversion_path\nLifecycle\nmore_horiz\nMore\narrow_drop_down\nOverview\nComponents\nMaterials\nOperations\nQuantities\nCosts\nBy-products\nQuality\nCost close\nNotes and files\nChanges\nComponents · 3\ninput\nIssue and return\nmove_down\nStage stock\nexpand_less\nManual issue · When the operation starts\nComponent\nOperation\nRequired\nIssu",
+    "available": [
+      {
+        "text": "move_down\nStage stock",
+        "href": "/qapps/Warehouse/Transfers/Move?workEffortId=100011&facilityId=BOSS_MFG_LINE_A",
+        "target": ""
+      }
+    ]
+  },
+  {
+    "user": "john.doe",
+    "route": "Manufacturing/Settings/ProductionSettings",
+    "targets": [],
+    "source": "Production settings\nReason codes\nPlant\narrow_drop_down\nOrganization\nZiziwork Services\ncancel\narrow_drop_down\nShow policy\nOrganization default of Ziziwork Services: a plant override takes its place where it sets a value.\nConsumption\nedit\nChange consumption\nexpand_less\nMaterial and output\nSetting\nIn effect\nSource\nSince\nConsumption\nManual issue\nBuilt-in default\nIssue point\nWhen the operation starts\nBuilt-in default\nOver-consumption tolerance\n0%\nBuilt-in default\nOverproduction tolerance\n0%\nBuilt-in ",
+    "available": []
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "id": "payrun",
+  "user": "people.payroll",
+  "ok": true,
+  "steps": [
+    {
+      "step": "Opened run",
+      "route": "/qapps/People/Payroll/PayRunDetail?payrollRunId=100000&state=PrnApproved",
+      "title": "Pay run Walk monthly staff\n\n2026-12-01 to 2026-12-31 · pay date 2026-12-31 · Regular · Ziziwork Retail & Wholesale · USD\n\nApproved"
+    },
+    {
+      "step": "Returned to run list",
+      "route": "/qapps/People/Payroll/PayRuns"
+    }
+  ]
+}

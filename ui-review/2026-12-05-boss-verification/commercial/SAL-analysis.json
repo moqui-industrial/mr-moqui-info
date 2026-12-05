@@ -1,0 +1,14 @@
+{
+  "actor": "sales.manager",
+  "route": "Sales/Reports/SalesAnalysis",
+  "links": [
+    {
+      "label": "print\nPrint",
+      "href": "/apps/Sales/Reports/SalesAnalysis?groupBy=product&organizationPartyId=ORG_ZIZI_RETAIL&renderMode=html-print",
+      "target": "_blank",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "text": "Sales analysis Print Ordered by placed date, invoiced by book day, returns by entry; values in each document&#39;s currency, never added across currencies. Organization ORG_ZIZI_RETAIL By Product Curr"
+    }
+  ]
+}

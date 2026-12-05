@@ -1,0 +1,32 @@
+{
+  "id": "commons-search-files",
+  "user": "john.doe",
+  "ok": true,
+  "steps": [
+    {
+      "step": "Search for Meeting",
+      "links": [
+        [
+          "Meeting notes.md",
+          "/qapps/Commons/Files?file=Documents%2FMeeting+notes.md&drive=100000&path=Documents"
+        ],
+        [
+          "All matching files",
+          "/qapps/Commons/Files?q=Meeting"
+        ]
+      ]
+    },
+    {
+      "step": "Commons/Search?q=Meeting",
+      "href": "/qapps/Commons/Files?file=Documents%2FMeeting+notes.md&drive=100000&path=Documents",
+      "destination": "/qapps/Commons/Files?file=Documents%2FMeeting+notes.md&drive=100000&path=Documents",
+      "heading": "Search files"
+    },
+    {
+      "step": "Commons/Search?q=Meeting",
+      "href": "/qapps/Commons/Files?q=Meeting",
+      "destination": "/qapps/Commons/Files?q=Meeting",
+      "heading": "Search files"
+    }
+  ]
+}

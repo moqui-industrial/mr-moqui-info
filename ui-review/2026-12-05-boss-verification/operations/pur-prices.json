@@ -1,0 +1,96 @@
+{
+  "user": "purchasing.buyer",
+  "route": "/qapps/Purchasing/Suppliers/SupplierPrices",
+  "text": "Suppliers\nSupplier prices\nExplain price\nSupplier offers\nexpand_less\nSupplier is the vendor; the internal buying organization is the customer. A case or pallet offer prices the pack product.\nBuying organization\nZiziwork Retail & Wholesale (ORG_ZIZI_RETAIL)\ncancel\narrow_drop_down\nSupplier\narrow_drop_down\nProduct or base product\narrow_drop_down\nSupplier item code\nCurrency\narrow_drop_down\nPreference\narrow_drop_down\nevent\nOffer date\naccess_time\nShow ended and scheduled offers\narrow_drop_down\nGroup order\nSupplier\narrow_drop_down\nFind offers\nNew supplier offer\nComparable supplier prices\nexpand_less\nview_column\nColumns\ndownload\nExport\narrow_drop_down\nPriced product\nProduct\nSupplier\nSupplier item code\nSupplier item name\nBuyer\nUnit price\nCurrency\nMinimum\nIncrement\nQuantity unit\nContained quantity\nContained quantity unit\nContained product\nLead days\nPreference\nRecorded rating\nDropship\nAgreement\nAgreement item\nFrom\nThrough\nState\nDEMO_1_1\nDemo Product One-One\nZiddleman & Sons Suppliers Inc.\nZiziwork Retail & Wholesale\n$9.00\nUSD\n0\nEach/Piece\nBOSS_PUR_AGR_A\n01\n2026-10-01 04:00:00\nEffective",
+  "buttons": [
+    "menu",
+    "All applications",
+    "Purchasing\narrow_drop_down",
+    "search\nSearch\nCtrl K",
+    "add",
+    "today",
+    "chat",
+    "notifications",
+    "mail",
+    "forum",
+    "phone_missed",
+    "PB",
+    "Collapse the menu",
+    "expand_less",
+    "event",
+    "access_time",
+    "Find offers",
+    "New supplier offer",
+    "expand_less",
+    "view_column\nColumns",
+    "download\nExport\narrow_drop_down"
+  ],
+  "links": [
+    {
+      "text": "DEMO_1_1",
+      "href": "/qapps/Purchasing/Products/Product360/Summary?appRoot=Purchasing&organizationPartyId=ORG_ZIZI_RETAIL&productId=DEMO_1_1",
+      "target": ""
+    },
+    {
+      "text": "Ziddleman & Sons Suppliers Inc.",
+      "href": "/qapps/Purchasing/Suppliers/Supplier360/Overview?appRoot=Purchasing&organizationPartyId=ORG_ZIZI_RETAIL&vendorPartyId=ZiddlemanInc",
+      "target": ""
+    }
+  ],
+  "inputs": [
+    {
+      "name": "",
+      "label": "Buying organization",
+      "value": "",
+      "disabled": false
+    },
+    {
+      "name": "",
+      "label": "Supplier",
+      "value": "",
+      "disabled": false
+    },
+    {
+      "name": "",
+      "label": "Product or base product",
+      "value": "",
+      "disabled": false
+    },
+    {
+      "name": "supplierItemCode",
+      "label": "Supplier item code",
+      "value": "",
+      "disabled": false
+    },
+    {
+      "name": "",
+      "label": "Currency",
+      "value": "",
+      "disabled": false
+    },
+    {
+      "name": "",
+      "label": "Preference",
+      "value": "",
+      "disabled": false
+    },
+    {
+      "name": "asOfDate",
+      "label": "Offer date",
+      "value": "____-__-__ __:__",
+      "disabled": false
+    },
+    {
+      "name": "",
+      "label": "Show ended and scheduled offers",
+      "value": "",
+      "disabled": false
+    },
+    {
+      "name": "",
+      "label": "Group order",
+      "value": "",
+      "disabled": false
+    }
+  ]
+}

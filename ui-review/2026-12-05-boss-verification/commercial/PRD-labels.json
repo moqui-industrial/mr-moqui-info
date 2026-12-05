@@ -1,0 +1,20 @@
+{
+  "actor": "catalog.reader",
+  "layout": [
+    {
+      "label": "Open print layout",
+      "href": "/apps/Products/Units/Labels/printable?appRoot=Products&operationKey=BOSS_LABEL_SAMPLE",
+      "content": "Case of twelve units\nBOSS_PACK_12\n12 OTH_ea \u00b7 BOSS_PRD_OWN\nCase of twelve units\nBOSS_PACK_12\n12 OTH_ea \u00b7 BOSS_PRD_OWN\nServices catalog sample\nBOSS_SAMPLE\nServices catalog sample\nBOSS_SAMPLE"
+    }
+  ],
+  "pdf": [
+    {
+      "label": "Download rendered PDF",
+      "href": "/apps/Products/Units/Labels/download?appRoot=Products&operationKey=BOSS_LABEL_SAMPLE",
+      "status": 200,
+      "type": "application/pdf",
+      "magic": "%PDF-"
+    }
+  ],
+  "after": "ender PDF\nDownload rendered PDF\nConfigured printer\nDock label printer\narrow_drop_down\nRetry a failed send\nNo\narrow_drop_down\nSend to printer\n\nPrint job: Not sent\n\nProduct\n\t\nOutcome"
+}

@@ -1,0 +1,122 @@
+{
+  "before": {
+    "text": "Correct lot SEAL-2026-A\nclose\n\nOnly the fields you fill change. Extending the expiry needs the quality manager's permission and releases no quarantine.\n\nCorrecting the lot number, manufacturer or manufactured date, bringing the expiry forward or setting one on a lot that has none needs stock adjustment access, which an administrator can grant.\n\nLot number\nManufacturer\nManufactured\nevent\nExpires\nNo expiry\nRemove the expiry date\nReason\nSave correction",
+    "inputs": [
+      {
+        "n": "expirationDate",
+        "placeholder": "",
+        "type": "text",
+        "label": "Expires",
+        "value": "____-__-__"
+      },
+      {
+        "n": "changeReason",
+        "placeholder": "",
+        "type": "text",
+        "label": "Reason",
+        "value": ""
+      }
+    ]
+  },
+  "after": {
+    "route": "/qapps/Warehouse/Inventory/Lots?lotId=BOSS_WH_LOT_A",
+    "text": "Assets\nMovements\nLots\nContainers\nTraceability\nAdjustments\nadd\nNew lot\nLots\nexpand_less\nsearch\nFind Options\ndownload\nExport\narrow_drop_down\n1-5 / 5\nLot\nManufacturer\nExpiry\nOn hand\nSEAL-2025-B\nZiddleman & Sons Suppliers Inc.\nExpired 2026-01-31\n7\nGASK-2025-R\nZiddleman & Sons Suppliers Inc.\nExpired 2026-03-31\n3\nSEAL-2026-C\nZiddleman & Sons Suppliers Inc.\nExpires 2027-12-31\n5\nSEAL-2026-A\nZiddleman & Sons Suppliers Inc.\nExpires 2028-01-05\n71\nSHEET-2026-09\nZiddleman & Sons Suppliers Inc.\nNo expiry\n57.5\n1-5 / 5\nLot SEAL-2026-A\naccount_tree\nTrace\nswap_horiz\nMovements\nedit\nCorrect\nbarcode\nLot label\nexpand_less\nZiddleman & Sons Suppliers Inc. · Manufactured 2026-06-01 04:00 · Expires 2028-01-05\ninventory_2\nStock of Lot-tracked sealant\ninfo\nLot-tracked sealant\nAsset\nLocation\nStatus\nOn hand\nBOSS_WH_LOT_EAST\nZiziwork Retail East Warehouse · E0101\nAvailable\n25\nBOSS_WH_LOT_AVAIL\nZiziwork Retail Warehouse · 01020301\nAvailable\n36\nBOSS_WH_LOT_HOLD\nZiziwork Retail Warehouse · 0801\nOn Hold\n10\nCorrections\nWhen\nField\nWas\nNow\nReason\nBy\n2026-12-05 13:53\nExpires\n2027-12-31\n2028-01-05\nVerify the authorized expiry extension\nWarehouse Quality manager",
+    "buttons": [
+      "menu",
+      "All applications",
+      "Warehouse\narrow_drop_down",
+      "search\nSearch\nCtrl K",
+      "add",
+      "today",
+      "chat",
+      "notifications",
+      "mail",
+      "forum",
+      "phone_missed",
+      "WM",
+      "Collapse the menu",
+      "add\nNew lot",
+      "expand_less",
+      "search\nFind Options",
+      "download\nExport\narrow_drop_down",
+      "account_tree\nTrace",
+      "swap_horiz\nMovements",
+      "edit\nCorrect",
+      "barcode\nLot label",
+      "expand_less",
+      "inventory_2\nStock of Lot-tracked sealant",
+      "info\nLot-tracked sealant",
+      "X"
+    ],
+    "links": [
+      {
+        "text": "SEAL-2025-B",
+        "href": "/qapps/Warehouse/Inventory/Lots?lotId=BOSS_WH_LOT_B",
+        "target": ""
+      },
+      {
+        "text": "GASK-2025-R",
+        "href": "/qapps/Warehouse/Inventory/Lots?lotId=BOSS_WH_LOT_R",
+        "target": ""
+      },
+      {
+        "text": "SEAL-2026-C",
+        "href": "/qapps/Warehouse/Inventory/Lots?lotId=BOSS_WH_LOT_C",
+        "target": ""
+      },
+      {
+        "text": "SEAL-2026-A",
+        "href": "/qapps/Warehouse/Inventory/Lots?lotId=BOSS_WH_LOT_A",
+        "target": ""
+      },
+      {
+        "text": "SHEET-2026-09",
+        "href": "/qapps/Warehouse/Inventory/Lots?lotId=BOSS_WH_LOT_SHEET",
+        "target": ""
+      },
+      {
+        "text": "account_tree\nTrace",
+        "href": "/qapps/Warehouse/Inventory/Traceability?rootType=lot&rootId=BOSS_WH_LOT_A",
+        "target": ""
+      },
+      {
+        "text": "swap_horiz\nMovements",
+        "href": "/qapps/Warehouse/Inventory/Movements?lotId=BOSS_WH_LOT_A",
+        "target": ""
+      },
+      {
+        "text": "barcode\nLot label",
+        "href": "/apps/Warehouse/Shipping/LabelSheet?kind=lot&ids=BOSS_WH_LOT_A&renderMode=html-print",
+        "target": "_blank"
+      },
+      {
+        "text": "inventory_2\nStock of Lot-tracked sealant",
+        "href": "/qapps/Warehouse/Inventory/Availability/Summary?appRoot=Warehouse&productId=BOSS_WH_LOTTED",
+        "target": ""
+      },
+      {
+        "text": "info\nLot-tracked sealant",
+        "href": "/qapps/Warehouse/Inventory/Product360/Summary?appRoot=Warehouse&productId=BOSS_WH_LOTTED",
+        "target": ""
+      },
+      {
+        "text": "BOSS_WH_LOT_EAST",
+        "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_WH_LOT_EAST",
+        "target": ""
+      },
+      {
+        "text": "BOSS_WH_LOT_AVAIL",
+        "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_WH_LOT_AVAIL",
+        "target": ""
+      },
+      {
+        "text": "BOSS_WH_LOT_HOLD",
+        "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_WH_LOT_HOLD",
+        "target": ""
+      }
+    ],
+    "inputs": []
+  },
+  "feedback": "bel\nexpand_less\n\nZiddleman & Sons Suppliers Inc. · Manufactured 2026-06-01 04:00 · Expires 2028-01-05\n\ninventory_2\nStock of Lot-tracked sealant\ninfo\nLot-tracked sealant\nAsset\n\t\nLocation\n\t\nStatus\n\t\nOn hand\n\n\nBOSS_WH_LOT_EAST\n\t\nZiziwork Retail East Warehouse · E0101\n\t\nAvailable\n\t\n25\n\n\nBOSS_WH_LOT_AVAIL\n\t\nZiziwork Retail Warehouse · 01020301\n\t\nAvailable\n\t\n36\n\n\nBOSS_WH_LOT_HOLD\n\t\nZiziwork Retail Warehouse · 0801\n\t\nOn Hold\n\t\n10\nCorrections\nWhen\n\t\nField\n\t\nWas\n\t\nNow\n\t\nReason\n\t\nBy\n\n\n2026-12-05 13:53\n\t\nExpires\n\t\n2027-12-31\n\t\n2028-01-05\n\t\nVerify the authorized expiry extension\n\t\nWarehouse Quality manager\nBuilt on MR Moqui 0.1.0\nSite Map\ncheck_circle\nCorrected: expirationDate 2027-12-31 to 2028-01-05\nX",
+  "visibleDialog": null
+}

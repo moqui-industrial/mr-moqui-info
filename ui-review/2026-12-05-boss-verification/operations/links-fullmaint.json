@@ -1,0 +1,158 @@
+[
+  {
+    "user": "john.doe",
+    "route": "Maintenance/Settings/Readiness?organizationPartyId=ORG_ZIZI_SERVICES",
+    "targets": [
+      {
+        "caption": "Accounting: Costing policies",
+        "link": "/qapps/Accounting/Settings/CostingPolicies?organizationPartyId=ORG_ZIZI_SERVICES",
+        "opened": "/qapps/Accounting/Settings/CostingPolicies?organizationPartyId=ORG_ZIZI_SERVICES",
+        "body": "Overview\nPreferences\nPosting defaults\nPayment terms\nCurrencies\nPayment methods\nDocument settings\nCosting policies\nMatch policies\nCollection policies\nSetup\nCosting policies\nedit\nChange policy\nOrganization\nZiziwork Services\ncancel\narrow_drop_down\nChoose organization\nIn effect\nexpand_less\nOverhead Rate per work-center hour; co-products by Quantity in a common unit; scrap to the scrap account.\nNo row yet: the default applies, overhead at each work center overhead rate times the actual hours and co-products by quantity.\nWork-center overhead rates are the centers' overhead cost component, kept with the work centers' rates in Manufacturing.\nLabor costing rates\nexpand_less\nOrganization\nPosition class\nWork type\nRate typ",
+        "related": []
+      },
+      {
+        "caption": "Admin: the job",
+        "link": "/qapps/Admin/Operations/JobDetail?jobName=generate_MaintenanceWorkOrders",
+        "opened": "/qapps/Admin/Operations/JobDetail?jobName=generate_MaintenanceWorkOrders",
+        "body": "Job\nHealth\nJobs\nJob runs\nMonitoring\nNotification topics\nMake preventive maintenance work\ngenerate_MaintenanceWorkOrders\nPaused\nhistory\nRuns\narrow_back\nJobs\nRun\nexpand_less\nMaintenance: An obligation of a plan is generated once (its key is unique) and a plan has at most one open execution, so a run again makes only what is due and not yet made.\nRun now: It is paused: resume it first\nConfiguration\nexpand_less\nOwner\nMaintenance\nWhat it does\nMakes the work orders of the active preventive plans whose next obligation is due, each plan on its own\nService\nmantle.work.MaintenancePlanServices.run#MaintenanceGeneration (its owner’s: not changed here)\nSchedule\nAt 05:30. (0 30 5 * * ?, in America/Chicago)\nWait after an erro",
+        "related": []
+      }
+    ],
+    "source": "Settings\nWork policy\nTeams\nLookups\nReadiness\nSetup readiness\nOrganization\nZiziwork Services\ncancel\narrow_drop_down\nCheck\n2 to look at\nexpand_less\nCheck\nOrganization\nState\nFinding\nFix in\nProcedures\nZiziwork Services\nready\n2 procedures are approved\nResource approvers\nZiziwork Services\nready\nEach of 1 resource approved by people has an approver\nParts issue\nZiziwork Services\nready\n1 of 3 technicians may issue parts\nMaintenance expense\nZiziwork Services\nready\n1 expense mapping is in effect\nLabor cost",
+    "available": [
+      {
+        "text": "Accounting: Costing policies",
+        "href": "/qapps/Accounting/Settings/CostingPolicies?organizationPartyId=ORG_ZIZI_SERVICES",
+        "target": ""
+      },
+      {
+        "text": "Admin: the job",
+        "href": "/qapps/Admin/Operations/JobDetail?jobName=generate_MaintenanceWorkOrders",
+        "target": ""
+      }
+    ]
+  },
+  {
+    "user": "john.doe",
+    "route": "Maintenance/Settings/Lookups",
+    "targets": [
+      {
+        "caption": "Meters",
+        "link": "/qapps/Products/Products/List",
+        "opened": "/qapps/Products/Products/List",
+        "body": "menu\nProducts\narrow_drop_down\nProducts\nsearch\nSearch\nCtrl K\nadd\ntoday\n3\nchat\n4\nnotifications\n15\nmail\n5\nforum\n3\nphone_missed\nJD\nauto_awesome\n \nBuilt on MR Moqui 0.1.0\nSite Map",
+        "related": []
+      },
+      {
+        "caption": "Asset classes",
+        "link": "/qapps/Accounting/FixedAssets/AssetClasses",
+        "opened": "/qapps/Accounting/FixedAssets/AssetClasses",
+        "body": "Assets\nAsset classes\nDepreciation\nAsset classes\nadd\nAdd class\nOrganization\narrow_drop_down\nClass\narrow_drop_down\nShow\narrow_drop_down\nFind\nview_column\nColumns\nNo results found\nClass\nAsset type\nLife (years)\nResidual\nBook method\nTax method\nAccounts\nStarts\nEnds\nState\nChoose an organization to see its asset classes.",
+        "related": []
+      },
+      {
+        "caption": "Units",
+        "link": "/qapps/Products/Units/Index",
+        "opened": "/qapps/Products/Units/Index",
+        "body": "Units\nPackaging\nLabels\nUnits and conversions\nGlobal changes require a system administrator. Currency units and exchange rates are maintained in Accounting.\nUnit ID or name\nUnit type\narrow_drop_down\nFind units\ndownload\nExport\narrow_drop_down\nUnit\nDescription\nType\nAbbreviation\nFraction digits\nEdit\nDATA_b\nBit\nData Size\nb\nEdit unit\nDATA_Kb\nKilobit\nData Size\nKb\nEdit unit\nDATA_Mb\nMegabit\nData Size\nMb\nEdit unit\nDATA_Gb\nGigabit\nData Size\nGb\nEdit unit\nDATA_Tb\nTerabit\nData Size\nTb\nEdit unit\nDATA_B\nByte\nData Size\nB\nEdit unit\nDATA_KB\nKilobyte\nData Size\nKB\nEdit unit\nDATA_MB\nMegabyte\nData Size\nMB\nEdit unit\nDATA_GB\nGigabyte\nData Size\nGB\nEdit unit\nDATA_TB\nTerabyte\nData Size\nTB\nEdit unit\nDATA_PB\nPetabyte\nData Size\nPB\nEdit unit\n",
+        "related": []
+      },
+      {
+        "caption": "Status flows",
+        "link": "/qapps/tools/StatusFlows",
+        "opened": "/qapps/tools/StatusFlows",
+        "body": "View a status flow transition diagram by selecting a Type, Flow, or both\nType\narrow_drop_down\nFlow\nDefault: Default status flow across entire system.\ncancel\narrow_drop_down\nView\nSeq\nStatus\nID\nCode\nTrans Seq\nFrom Seq\nFrom\nWhen\nTo",
+        "related": []
+      }
+    ],
+    "source": "Settings\nWork policy\nTeams\nLookups\nReadiness\nLookups\nThe values maintenance work chooses from. A value in use is ended, never deleted: the records that hold it keep it.\nadd\nAdd value\nLookup\nWork types\narrow_drop_down\nInclude ended values\nShow\nValues added and ended\nWork types\nexpand_less\nName\nCode\nOrder\nRecords using it\nState\nAir Filter Replace\n0\nIn use\nedit\nEdit\nevent_busy\nEnd\nBattery Check\n0\nIn use\nedit\nEdit\nevent_busy\nEnd\nBattery Replace\n0\nIn use\nedit\nEdit\nevent_busy\nEnd\nBelt Replacement\n2\nIn",
+    "available": [
+      {
+        "text": "Meters",
+        "href": "/qapps/Products/Products/List",
+        "target": ""
+      },
+      {
+        "text": "Asset classes",
+        "href": "/qapps/Accounting/FixedAssets/AssetClasses",
+        "target": ""
+      },
+      {
+        "text": "Units",
+        "href": "/qapps/Products/Units/Index",
+        "target": ""
+      },
+      {
+        "text": "Status flows",
+        "href": "/qapps/tools/StatusFlows",
+        "target": ""
+      }
+    ]
+  },
+  {
+    "user": "john.doe",
+    "route": "Maintenance/Settings/Teams?organizationPartyId=ORG_ZIZI_SERVICES",
+    "targets": [
+      {
+        "caption": "account_tree\nOrganization structure",
+        "link": "/qapps/People/Employees/OrgStructure?organizationPartyId=ORG_ZIZI_SERVICES",
+        "opened": "/qapps/People/Employees/OrgStructure?organizationPartyId=ORG_ZIZI_SERVICES",
+        "body": "Organization\nadd\nNew unit\nDepartments and teams under each employer you read, as of a date. Open a unit for its parents and members.\nEmployer\nZiziwork Services\ncancel\narrow_drop_down\nUnit name\nevent\nAs of\nShow\nexpand_less\naccount_tree\nview_list\nunfold_more\nExpand\narrow_drop_down\nUnit\tKind\tLead\tPeople\tSince\tEmployer\nchevron_right\nZiziwork Services\nLegal organization\n8\n2010-02-03 02:00\nZiziwork Services",
+        "related": []
+      }
+    ],
+    "source": "Settings\nWork policy\nTeams\nLookups\nReadiness\nTeams\nOrganization\nZiziwork Services\ncancel\narrow_drop_down\nShow\nA team is People's: it is made, and its members join and leave, in People's organization structure. Being a member grants nothing in Maintenance.\nTeams\naccount_tree\nOrganization structure\nexpand_less\nTeam\nOrganization\nLead\nMembers\nDefaults\nCompressor and field service\nZiziwork Services\nKenji Arakawa\n3\nAssignee Kenji Arakawa, Scope Room 102 Mechanical, Intake +compressors\nFacilities maint",
+    "available": [
+      {
+        "text": "account_tree\nOrganization structure",
+        "href": "/qapps/People/Employees/OrgStructure?organizationPartyId=ORG_ZIZI_SERVICES",
+        "target": ""
+      }
+    ]
+  },
+  {
+    "user": "john.doe",
+    "route": "Maintenance/Reports/Overview?organizationPartyId=ORG_ZIZI_SERVICES",
+    "targets": [
+      {
+        "caption": "Work status · backlog now\n6\nhandyman",
+        "link": "/qapps/Maintenance/Reports/WorkStatusReport?organizationPartyId=ORG_ZIZI_SERVICES",
+        "opened": "/qapps/Maintenance/Reports/WorkStatusReport?organizationPartyId=ORG_ZIZI_SERVICES",
+        "body": "Overview\nWork status\nPM compliance\nCost report\nWork status\nThe work orders opened, completed and cancelled in the period, and the backlog at its end: what was open, overdue and unassigned then.\nprint\nPrint\nevent\nFrom\nevent\nAs of\nGroup by\nTeam\narrow_drop_down\nOrganization\nZiziwork Services\ncancel\narrow_drop_down\nFacility\narrow_drop_down\nEquipment\narrow_drop_down\nTeam\narrow_drop_down\nSource\narrow_drop_down\nKind\narrow_drop_down\nShow report\nFrom 2026-11-05 07:58 to 2026-12-05 07:58 · grouped by team. Work orders only: procedures and their steps are not counted. A completion counts once, in the period of its last completion, and only while the order is still complete.\nTotals\nexpand_less\nMeasure\nWork orders\nOpened\n10",
+        "related": []
+      },
+      {
+        "caption": "PM compliance · on time\n0%\nevent_available",
+        "link": "/qapps/Maintenance/Reports/PreventiveComplianceReport?organizationPartyId=ORG_ZIZI_SERVICES",
+        "opened": "/qapps/Maintenance/Reports/PreventiveComplianceReport?organizationPartyId=ORG_ZIZI_SERVICES",
+        "body": "Overview\nWork status\nPM compliance\nCost report\nPreventive maintenance compliance\nevent\nDue from\nevent\nDue through\nOrganization\nZiziwork Services\ncancel\narrow_drop_down\nEquipment\narrow_drop_down\nFacility\narrow_drop_down\nShow\nObligations due 2026-09-06 08:58 to 2026-12-05 07:58: 0% on time\nexpand_less\nOn time is satisfied by its due date, over every obligation due; a skipped or coalesced one is not compliant. Not in the denominator: 0 unknown and 0 not yet due.\nObligations\nCount\nDue\n3\nOn time\n0\nLate\n1\nOutstanding\n1\nSkipped\n1\nUnknown\n0\nObligations\nexpand_less\nview_column\nColumns\ndownload\nExport\narrow_drop_down\n1-3 / 3\nPlan\nFor\nDue\nOutcome\nSatisfied\nWork order\nNote\nAir handler AHU-2 filter change\nAir handler AHU-2\n",
+        "related": []
+      },
+      {
+        "caption": "Maintenance costs",
+        "link": "/qapps/Maintenance/Reports/MaintenanceCostReport?organizationPartyId=ORG_ZIZI_SERVICES",
+        "opened": "/qapps/Maintenance/Reports/MaintenanceCostReport?organizationPartyId=ORG_ZIZI_SERVICES",
+        "body": "Overview\nWork status\nPM compliance\nCost report\nMaintenance costs\nParts, labor and outside service of the work orders you read, each source once, by currency.\ndownload\nExport CSV\nprint\nPrint\nOrganization\nZiziwork Services\ncancel\narrow_drop_down\nFacility\narrow_drop_down\nEquipment\narrow_drop_down\nTeam\narrow_drop_down\nProject\narrow_drop_down\nKind\narrow_drop_down\nComponent\narrow_drop_down\nCurrency\narrow_drop_down\nevent\nFrom\nevent\nBefore\nShow report\n10 work orders as of 2026-12-05 07:58\nCost by currency\nexpand_less\nCurrency\nParts\nLabor\nOutside service\nTotal\nOrdered, not accepted\nUSD\n$9.75\n$96.00\n$0.00\n$105.75\n$480.00\nApart: 2 h not approved yet\nSources · 6\nexpand_less\nWork order\nSource\nDate\nWhat\nQuantity or hours\nCos",
+        "related": []
+      }
+    ],
+    "source": "Overview\nWork status\nPM compliance\nCost report\nMaintenance reports\nOrganization\nZiziwork Services\ncancel\narrow_drop_down\nFacility\narrow_drop_down\nevent\nFrom\nevent\nAs of\nShow\nWork status · backlog now\n6\nhandyman\nPM compliance · on time\n0%\nevent_available\nDowntime · resources down\n1\nbuild_circle\nReports\nexpand_less\nReport\nWhat it answers\nExports\nWork status\nWork orders opened, completed and cancelled in a period, and the backlog, overdue and unassigned at its end.\nCSV\nPM compliance\nPreventive obli",
+    "available": [
+      {
+        "text": "Work status · backlog now\n6\nhandyman",
+        "href": "/qapps/Maintenance/Reports/WorkStatusReport?organizationPartyId=ORG_ZIZI_SERVICES",
+        "target": ""
+      },
+      {
+        "text": "PM compliance · on time\n0%\nevent_available",
+        "href": "/qapps/Maintenance/Reports/PreventiveComplianceReport?organizationPartyId=ORG_ZIZI_SERVICES",
+        "target": ""
+      },
+      {
+        "text": "Maintenance costs",
+        "href": "/qapps/Maintenance/Reports/MaintenanceCostReport?organizationPartyId=ORG_ZIZI_SERVICES",
+        "target": ""
+      }
+    ]
+  }
+]

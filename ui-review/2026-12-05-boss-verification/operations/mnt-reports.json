@@ -1,0 +1,82 @@
+{
+  "user": "maint.cost",
+  "route": "/qapps/Maintenance/Reports",
+  "text": "Overview\nWork status\nPM compliance\nCost report\nMaintenance reports\nOrganization\narrow_drop_down\nFacility\narrow_drop_down\nevent\nFrom\nevent\nAs of\nShow\nWork status · backlog now\n6\nhandyman\nPM compliance · on time\n0%\nevent_available\nDowntime · resources down\n1\nbuild_circle\nReports\nexpand_less\nReport\nWhat it answers\nExports\nWork status\nWork orders opened, completed and cancelled in a period, and the backlog, overdue and unassigned at its end.\nCSV\nPM compliance\nPreventive obligations due in a period, each on time, late, outstanding, skipped or unknown.\nCSV\nMaintenance costs\nParts, labor and outside service of the work orders, each source once, by currency; unpriced hours apart.\nCSV",
+  "buttons": [
+    "menu",
+    "All applications",
+    "Maintenance\narrow_drop_down",
+    "search\nSearch\nCtrl K",
+    "add",
+    "today",
+    "chat",
+    "notifications",
+    "mail",
+    "forum",
+    "phone_missed",
+    "MR",
+    "Collapse the menu",
+    "event",
+    "event",
+    "Show",
+    "expand_less"
+  ],
+  "links": [
+    {
+      "text": "Work status · backlog now\n6\nhandyman",
+      "href": "/qapps/Maintenance/Reports/WorkStatusReport",
+      "target": ""
+    },
+    {
+      "text": "PM compliance · on time\n0%\nevent_available",
+      "href": "/qapps/Maintenance/Reports/PreventiveComplianceReport",
+      "target": ""
+    },
+    {
+      "text": "Downtime · resources down\n1\nbuild_circle",
+      "href": "/qapps/Maintenance/Equipment/Downtime?open=true",
+      "target": ""
+    },
+    {
+      "text": "Work status",
+      "href": "/qapps/Maintenance/Reports/WorkStatusReport",
+      "target": ""
+    },
+    {
+      "text": "PM compliance",
+      "href": "/qapps/Maintenance/Reports/PreventiveComplianceReport",
+      "target": ""
+    },
+    {
+      "text": "Maintenance costs",
+      "href": "/qapps/Maintenance/Reports/MaintenanceCostReport",
+      "target": ""
+    }
+  ],
+  "inputs": [
+    {
+      "name": "",
+      "label": "Organization",
+      "value": "",
+      "disabled": false
+    },
+    {
+      "name": "",
+      "label": "Facility",
+      "value": "",
+      "disabled": false
+    },
+    {
+      "name": "fromDate",
+      "label": "From",
+      "value": "____-__-__",
+      "disabled": false
+    },
+    {
+      "name": "thruDate",
+      "label": "As of",
+      "value": "____-__-__",
+      "disabled": false
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "route": "/qapps/Purchasing/Orders/PurchaseOrders",
+  "text": "Purchase orders\nAcknowledgements\nPurchase orders\nAll\nadd\nNew purchase order\ncall_split\nRelease from agreement\ncheck\nAll\nDraft\nAwaiting approval\nApproved, not sent\nOpen\nLate\nOn hold\nReceived, not billed\nDrop-ship\nClosed\nexpand_less\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\n1-11 / 11\nmore_vert\nOrder\narrow_drop_up\narrow_drop_down\nSupplier\nBuying organization\nStatus\nEntered\nDue\nOrdered\nReceived\nTotal\nBilled\nBalance\n100055\nSpec returns\nZiddleman & Sons Suppliers Inc.\nZiziwork Retail & Wholesale\nApproved\n2026-12-05 13:43\n10\n5\n$90.00\n$0.00\n$90.00\n100054\nSpec placed then cancelled\nZiddleman & Sons Suppliers Inc.\nZiziwork Retail & Wholesale\nCancelled by Customer\n2026-12-05 13:43\n0\n0\n$0.00\n$0.00\n$0.00\n100053\nSpec cancelled draft\nZiddleman & Sons Suppliers Inc.\nZiziwork Retail & Wholesale\nCancelled by Customer\n2026-12-05 13:43\n0\n0\n$0.00\n$0.00\n100052\nSpec second order\nZiddleman & Sons Suppliers Inc.\nZiziwork Retail & Wholesale\nApproved\n2026-12-05 13:43\n2\n0\n$18.00\n$0.00\n$18.00\n100051\nSpec placed order\nZiddleman & Sons Suppliers Inc.\nZiziwork Retail & Wholesale\nPlaced by Customer\n2026-12-05 13:43\n2\n0\n$18.00\n$0.00\n$18.00\n100000\nPortal demo shelving restock\nZiddleman & Sons Suppliers Inc.\nZiziwork Retail & Wholesale\nApproved\n2026-12-05 13:43\n4\n0\n$480.00\n$0.00\n$480.00\nBOSS_PUR_PO_A\nBrightline restock\nBrightline Components\nZiziwork Retail & Wholesale\nOpen (Tentative)\n2026-11-02 05:00\n25\n0\n$250.00\n$0.00\n$250.00\nBOSS_PUR_PO_ACK\nFastener restock\nBrightline Components\nZiziwork Retail & Wholesale\nSent\n2026-10-28 04:00\n2026-11-20 05:00\n20\n0\n$200.00\n$0.00\n$200.00\nBOSS_WH_SUB_PO\nZiddleman & Sons Suppliers Inc.\nZiziwork Retail & Wholesale\nPlaced by Customer\n2026-10-25 04:00\n4\n0\n$12.00\n$0.00\n$12.00\nBOSS_WH_PO\nZiddleman & Sons Suppliers Inc.\nZiziwork Retail & Wholesale\nApproved\n2026-10-20 04:00\n23\n0\n$180.00\n$0.00\n$180.00\nBOSS_PUR_PO_RCV\nLate restock\nZiddleman & Sons Suppliers Inc.\nZiziwork Retail & Wholesale\nApproved\n2026-10-15 04:00\n2026-10-25 04:00\n10\n0\n$90.00\n$0.00\n$90.00\n1-11 / 11",
+  "buttons": [
+    "menu",
+    "All applications",
+    "Purchasing\narrow_drop_down",
+    "search\nSearch\nCtrl K",
+    "add",
+    "today",
+    "chat",
+    "notifications\n3",
+    "mail",
+    "forum",
+    "phone_missed",
+    "PB",
+    "Collapse the menu",
+    "add\nNew purchase order",
+    "call_split\nRelease from agreement",
+    "check\nAll",
+    "Draft",
+    "Awaiting approval",
+    "Approved, not sent",
+    "Open",
+    "Late",
+    "On hold",
+    "Received, not billed",
+    "Drop-ship",
+    "Closed",
+    "expand_less",
+    "search\nFind Options",
+    "view_column\nColumns",
+    "find_in_page\nSaved Finds",
+    "more_vert"
+  ],
+  "links": [
+    {
+      "text": "check\nAll",
+      "href": "/qapps/Purchasing/Orders/PurchaseOrders?pageSize=25",
+      "target": ""
+    },
+    {
+      "text": "Draft",
+      "href": "/qapps/Purchasing/Orders/PurchaseOrders?pageSize=25&view=draft",
+      "target": ""
+    },
+    {
+      "text": "Awaiting approval",
+      "href": "/qapps/Purchasing/Orders/PurchaseOrders?pageSize=25&view=approval",
+      "target": ""
+    },
+    {
+      "text": "Approved, not sent",
+      "href": "/qapps/Purchasing/Orders/PurchaseOrders?pageSize=25&view=unsent",
+      "target": ""
+    },
+    {
+      "text": "Open",
+      "href": "/qapps/Purchasing/Orders/PurchaseOrders?pageSize=25&view=open",
+      "target": ""
+    },
+    {
+      "text": "Late",
+      "href": "/qapps/Purchasing/Orders/PurchaseOrders?pageSize=25&view=late",
+      "target": ""
+    },
+    {
+      "text": "On hold",
+      "href": "/qapps/Purchasing/Orders/PurchaseOrders?pageSize=25&view=held",
+      "target": ""
+    },
+    {
+      "text": "Received, not billed",
+      "href": "/qapps/Purchasing/Orders/PurchaseOrders?pageSize=25&view=unbilled",
+      "target": ""
+    },
+    {
+      "text": "Drop-ship",
+      "href": "/qapps/Purchasing/Orders/PurchaseOrders?pageSize=25&view=dropship",
+      "target": ""
+    },
+    {
+      "text": "Closed",
+      "href": "/qapps/Purchasing/Orders/PurchaseOrders?pageSize=25&view=closed",
+      "target": ""
+    },
+    {
+      "text": "arrow_drop_up",
+      "href": "/qapps/Purchasing/Orders/PurchaseOrders?pageSize=25&orderByField=orderId",
+      "target": ""
+    },
+    {
+      "text": "arrow_drop_down",
+      "href": "/qapps/Purchasing/Orders/PurchaseOrders?pageSize=25&orderByField=-orderId",
+      "target": ""
+    },
+    {
+      "text": "100055",
+      "href": "/qapps/Purchasing/Orders/OrderDetail?orderId=100055",
+      "target": ""
+    },
+    {
+      "text": "100054",
+      "href": "/qapps/Purchasing/Orders/OrderDetail?orderId=100054",
+      "target": ""
+    },
+    {
+      "text": "100053",
+      "href": "/qapps/Purchasing/Orders/OrderDetail?orderId=100053",
+      "target": ""
+    },
+    {
+      "text": "100052",
+      "href": "/qapps/Purchasing/Orders/OrderDetail?orderId=100052",
+      "target": ""
+    },
+    {
+      "text": "100051",
+      "href": "/qapps/Purchasing/Orders/OrderDetail?orderId=100051",
+      "target": ""
+    },
+    {
+      "text": "100000",
+      "href": "/qapps/Purchasing/Orders/OrderDetail?orderId=100000",
+      "target": ""
+    },
+    {
+      "text": "BOSS_PUR_PO_A",
+      "href": "/qapps/Purchasing/Orders/OrderDetail?orderId=BOSS_PUR_PO_A",
+      "target": ""
+    },
+    {
+      "text": "BOSS_PUR_PO_ACK",
+      "href": "/qapps/Purchasing/Orders/OrderDetail?orderId=BOSS_PUR_PO_ACK",
+      "target": ""
+    },
+    {
+      "text": "BOSS_WH_SUB_PO",
+      "href": "/qapps/Purchasing/Orders/OrderDetail?orderId=BOSS_WH_SUB_PO",
+      "target": ""
+    },
+    {
+      "text": "BOSS_WH_PO",
+      "href": "/qapps/Purchasing/Orders/OrderDetail?orderId=BOSS_WH_PO",
+      "target": ""
+    },
+    {
+      "text": "BOSS_PUR_PO_RCV",
+      "href": "/qapps/Purchasing/Orders/OrderDetail?orderId=BOSS_PUR_PO_RCV",
+      "target": ""
+    }
+  ],
+  "inputs": []
+}

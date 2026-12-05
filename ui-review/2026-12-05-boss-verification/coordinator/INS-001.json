@@ -1,0 +1,67 @@
+{
+  "key": "INS-001",
+  "actor": "insights.leaver8172985",
+  "viewport": "1440 × 1000",
+  "steps": [
+    {
+      "name": "Schedule",
+      "path": "/qapps/Insights/ScheduledReports/ScheduledReportDetail?screenScheduledId=100000",
+      "text": "Weekly management digest\n\nWeekly management digest · At 06:00, on Monday. · CSV · Group, to 2 people\n\nActive\n\n2026-12-05 13:42\n\nsend\nSend now\npause\nPause\nAll schedules\nTiming and output\nexpand_less\nWhen\nWeekly on Monday at 6 AM\narrow_drop_down\nFormat\nCSV\narrow_drop_down\nevent\nFrom\naccess_time\nevent\nThrough\naccess_time\nSkip when empty\nYes\nNo\nSubject\nSave\nRecipients\nopen_in_new\nChange recipients\nexpand_less\n\nSent to each of these separately, one message each.\n\n2 of 2 may receive it; at most 50 recipients.\n\nRecipient\n\t\nKind\n\n\nInsights Author\n\t\nPerson\n\n\nInsights Reader\n\t\nPerson\nPerson\n\t\nHow\n\t\nResult\n\n\nInsights Author\n\t\nNamed\n\t\nMay receive it\n\n\nInsights Reader\n\t\nNamed\n\t\nMay receive it\nYour preview\nDownload as CSV\nexpand_less\n\nThis is the report as you read it now. Every recipient is checked to read the same before each delivery.\n\nSuite overview\nLast 7 days\nOpen in Dashboards\nStore checkouts by state\nCSV\nXLSX\nInspect\nMenu\n\nNo data in this time range.\n\nSuite overview\nLast 7 days\nOpen in Dashboards\nOrder value by currency\nCSV\nXLSX\nInspect\nMenu\ncurrency\tvalue\nUSD\t$249.00\nSuite overview\nLast 7 days\nOpen in Dashboards\nOrders by currency\nCSV\nXLSX\nInspect\nMenu\ncurrency\torders\nUSD\t4\nSuite overview\nLast 7 days\nOpen in Dashboards\nOpen cases by organization\nCSV\nXLSX\nInspect\nMenu\ncases\torganization\n5\tORG_ZIZI_RETAIL\nRuns\nexpand_less\nRun\n\t\nHow\n\t\nState\n\t\nRecipients\n\n\n2026-12-05 13:42\n\t\nSent now\n\t\nIncomplete\n\t\n0 sent, 2 failed",
+      "links": [
+        {
+          "label": "All schedules",
+          "href": "/qapps/Insights/ScheduledReports/Schedules",
+          "target": ""
+        },
+        {
+          "label": "Download as CSV",
+          "href": "/apps/Insights/ScheduledReports/ScheduledReportDetail/previewFile?screenScheduledId=100000&definitionId=insights-weekly-digest&renderMode=csv",
+          "target": "_blank"
+        },
+        {
+          "label": "Open in Dashboards",
+          "href": "/qapps/dashboards/Dashboard?definitionId=insights-suite&panelId=checkouts&from=2026-11-28T13%3A44%3A04.772Z&thru=2026-12-05T13%3A44%3A04.772Z",
+          "target": ""
+        },
+        {
+          "label": "Open in Dashboards",
+          "href": "/qapps/dashboards/Dashboard?definitionId=insights-suite&panelId=orderValue&from=2026-11-28T13%3A44%3A04.776Z&thru=2026-12-05T13%3A44%3A04.776Z",
+          "target": ""
+        },
+        {
+          "label": "Open in Dashboards",
+          "href": "/qapps/dashboards/Dashboard?definitionId=insights-suite&panelId=orders&from=2026-11-28T13%3A44%3A04.786Z&thru=2026-12-05T13%3A44%3A04.786Z",
+          "target": ""
+        },
+        {
+          "label": "Open in Dashboards",
+          "href": "/qapps/dashboards/Dashboard?definitionId=insights-suite&panelId=serviceBacklog&from=2026-11-28T13%3A44%3A04.789Z&thru=2026-12-05T13%3A44%3A04.789Z",
+          "target": ""
+        },
+        {
+          "label": "2026-12-05 13:42",
+          "href": "/qapps/Insights/ScheduledReports/ReportDelivery?occurrenceId=100000",
+          "target": ""
+        }
+      ]
+    },
+    {
+      "name": "Recipients",
+      "path": "/qapps/Insights/ScheduledReports/ReportDelivery?occurrenceId=100000",
+      "text": "Weekly management digest\n\nRun 2026-12-05 13:42 · CSV · Sent now\n\nIncomplete\n\n0 sent, 2 failed\n\nGroup · Schedule revision 1, report version 0 · 1 render\n\ndownload\n Export status\nThe schedule\nRecipients\nexpand_less\n\nEach recipient has a message and a result of their own. A reason says why one was not sent, never what the report held.\n\nmore_vert\n\t\nRecipient\n\t\nResult\n\t\nWhy\n\t\nAttempted\n\t\n\n\n\t\nInsights Author\n\t\nFailed\n\t\nThe message was not sent: it was refused before reaching the mail server (such as a missing From address)\n\t\n2026-12-05 13:42\n\t\n\n\n\t\nInsights Reader\n\t\nFailed\n\t\nThe message was not sent: it was refused before reaching the mail server (such as a missing From address)\n\t\n2026-12-05 13:42",
+      "links": [
+        {
+          "label": "download Export status",
+          "href": "/apps/Insights/ScheduledReports/ReportDelivery/exportAudit?occurrenceId=100000",
+          "target": ""
+        },
+        {
+          "label": "The schedule",
+          "href": "/qapps/Insights/ScheduledReports/ScheduledReportDetail?screenScheduledId=100000",
+          "target": ""
+        }
+      ]
+    }
+  ],
+  "requestErrors": []
+}

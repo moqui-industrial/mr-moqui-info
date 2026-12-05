@@ -1,0 +1,39 @@
+{
+  "actor": "maint.tech",
+  "source": "Maintenance/WorkOrders/WorkOrderDetail/Parts?workEffortId=BOSS_MNT_WO_AHU",
+  "screen": "Work order\nWork orders\nBOSS_MNT_WO_AHU\nAir handler coil leak\nAir handler AHU-2 · Ziziwork Services · Corrective, Corrective Maintenance · priority 2 · Facilities maintenance\nPlanned from 2026-11-11 14:00, due 2026-11-14 23:00 (overdue)\nIn Progress\nplay_arrow\nComplete\nconversion_path\nLifecycle\nvideo_call\nAdd video call\nmore_horiz\nMore\narrow_drop_down\nOverview\nProcedure\nTime\nParts\nPurchasing\nDowntime\nFiles\nConversation\nHistory\nPlanned parts · 1\ninput\nIssue and return\nexpand_less\nPart\nFor\nPlanned\nNeeded by\nIssue from\nIssued\nUsed\nLeft\nAHU-2 coil gasket\nWork order\n3\n2026-11-11 18:00\nServices stock warehouse\n2\n1\n2\ninventory\nStock\nParts used · 1\nexpand_less\nPart\nUsed, net of returns\nAHU-2 coil gasket\n1\nMovement\nPart\nFor\nQuantity\nDate\nIssued\nAHU-2 coil gasket\nWork order\n2\n2026-11-11 16:00\nReturned\nAHU-2 coil gasket\nWork order\n1\n2026-11-11 21:00",
+  "links": [
+    {
+      "text": "input\nIssue and return",
+      "href": "/qapps/Maintenance/WorkOrders/MaterialIssueReceipt?workEffortId=BOSS_MNT_WO_AHU",
+      "target": ""
+    },
+    {
+      "text": "inventory\n Stock",
+      "href": "/qapps/Maintenance/WorkOrders/InventoryAvailability/Summary?appRoot=Maintenance&organizationPartyId=ORG_ZIZI_SERVICES&productId=BOSS_MNT_PART_GASKET&facilityId=BOSS_PRD_WH",
+      "target": ""
+    }
+  ],
+  "controls": [
+    "menu",
+    "All applications",
+    "Maintenance\narrow_drop_down",
+    "search\nSearch\nCtrl K",
+    "add",
+    "today\n1",
+    "chat",
+    "notifications",
+    "mail",
+    "forum",
+    "phone_missed",
+    "MT",
+    "Collapse the menu",
+    "play_arrow\nComplete",
+    "conversion_path\nLifecycle",
+    "video_call\nAdd video call",
+    "more_horiz\nMore\narrow_drop_down",
+    "input\nIssue and return",
+    "expand_less",
+    "expand_less"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "commons-record-trash",
+  "user": "john.doe",
+  "ok": true,
+  "steps": [
+    {
+      "step": "Records drive Trash",
+      "role": "john.doe",
+      "offeredTrashDrives": [
+        "My files",
+        "Team",
+        "Website"
+      ],
+      "route": "/qapps/Commons/Files?view=trash&drive=BOSS_RECORDS",
+      "message": "Drive not found",
+      "restoreOffered": false
+    },
+    {
+      "step": "Records drive Trash",
+      "role": "joe.developer",
+      "offeredTrashDrives": [
+        "My files",
+        "Team",
+        "Website"
+      ],
+      "route": "/qapps/Commons/Files?view=trash&drive=BOSS_RECORDS",
+      "message": "Drive not found",
+      "restoreOffered": false
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+[
+  {
+    "route": "/qapps/Manufacturing/WorkOrders/Disassembly?assetId=100057&quantity=0%2C5",
+    "text": "Disassembly\nReverses a pick assembly kit that is still on hand into its components, at the cost it was assembled at. General unbuild of produced output is not done here.\nAssembly\nexpand_less\nKit\n100057 · VERIFY_KIT · on hand 1\narrow_drop_down\nQuantity\nReason\nPreview\nPreview: 0,5 of VERIFY_KIT from Spec kit assembly\nundo\nReverse the kit\nexpand_less\nOn hand 1 of 1 received\nKit value 3,00 $, components 3,00 $\nComponent\nIssue\nStock\nLot\nStatus\nIssued\nReturned\nValue\nVERIFY_KIT_A\n100054\n100055\nAvailable\n1\n0,5\n1,00 $\nVERIFY_KIT_B\n100055\n100056\nAvailable\n2\n1\n2,00 $",
+    "buttons": [
+      "menu",
+      "All applications",
+      "Manufacturing\narrow_drop_down",
+      "Work orders\narrow_drop_down",
+      "search\nSearch\nCtrl K",
+      "add",
+      "today",
+      "chat",
+      "notifications\n1",
+      "mail",
+      "forum",
+      "phone_missed",
+      "MS",
+      "Collapse the menu",
+      "expand_less",
+      "Preview",
+      "undo\nReverse the kit",
+      "expand_less"
+    ],
+    "links": [],
+    "inputs": [
+      {
+        "name": "",
+        "label": "Kit",
+        "value": "",
+        "disabled": false
+      },
+      {
+        "name": "quantity",
+        "label": "Quantity",
+        "value": "",
+        "disabled": false
+      },
+      {
+        "name": "reason",
+        "label": "Reason",
+        "value": "",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "after": {
+      "route": "/qapps/Manufacturing/WorkOrders/Disassembly",
+      "text": "Disassembly\nReverses a pick assembly kit that is still on hand into its components, at the cost it was assembled at. General unbuild of produced output is not done here.\nAssembly\nexpand_less\nKit\narrow_drop_down\nQuantity\nReason\nPreview",
+      "buttons": [
+        "menu",
+        "All applications",
+        "Manufacturing\narrow_drop_down",
+        "Work orders\narrow_drop_down",
+        "search\nSearch\nCtrl K",
+        "add",
+        "today",
+        "chat",
+        "notifications\n1",
+        "mail",
+        "forum",
+        "phone_missed",
+        "MS",
+        "Collapse the menu",
+        "expand_less",
+        "Preview",
+        "X"
+      ],
+      "links": [],
+      "inputs": [
+        {
+          "name": "",
+          "label": "Kit",
+          "value": "",
+          "disabled": false
+        },
+        {
+          "name": "quantity",
+          "label": "Quantity",
+          "value": "",
+          "disabled": false
+        },
+        {
+          "name": "reason",
+          "label": "Reason",
+          "value": "",
+          "disabled": false
+        }
+      ]
+    },
+    "feedback": "menu\nManufacturing\narrow_drop_down\nWork orders\narrow_drop_down\n/\nDisassembly\nsearch\nSearch\nCtrl K\nadd\ntoday\nchat\nnotifications\n1\nmail\nforum\nphone_missed\nMS\nDisassembly\nReverses a pick assembly kit that is still on hand into its components, at the cost it was assembled at. General unbuild of produced output is not done here.\nAssembly\nexpand_less\nKit\narrow_drop_down\nQuantity\nReason\nPreview\nBuilt on MR Moqui 0.1.0\nSite Map\ncheck_circle\nKit 100057: 0,5 reversed; its components are back in stock and the reversing entries are dated now\nX"
+  },
+  {
+    "route": "/qapps/Manufacturing/WorkOrders/Disassembly?assetId=100057&quantity=0%2C5",
+    "text": "Disassembly\nReverses a pick assembly kit that is still on hand into its components, at the cost it was assembled at. General unbuild of produced output is not done here.\nAssembly\nexpand_less\nKit\n100057 · VERIFY_KIT · on hand 0.5\narrow_drop_down\nQuantity\nReason\nPreview\nPreview: 0,5 of VERIFY_KIT from Spec kit assembly\nundo\nReverse the kit\nexpand_less\nOn hand 0,5 of 0,5 received\nKit value 3,00 $, components 3,00 $\nComponent\nIssue\nStock\nLot\nStatus\nIssued\nReturned\nValue\nVERIFY_KIT_A\n100054\n100055\nAvailable\n0,5\n0,5\n1,00 $\nVERIFY_KIT_B\n100055\n100056\nAvailable\n1\n1\n2,00 $",
+    "buttons": [
+      "menu",
+      "All applications",
+      "Manufacturing\narrow_drop_down",
+      "Work orders\narrow_drop_down",
+      "search\nSearch\nCtrl K",
+      "add",
+      "today",
+      "chat",
+      "notifications\n1",
+      "mail",
+      "forum",
+      "phone_missed",
+      "MS",
+      "Collapse the menu",
+      "expand_less",
+      "Preview",
+      "undo\nReverse the kit",
+      "expand_less"
+    ],
+    "links": [],
+    "inputs": [
+      {
+        "name": "",
+        "label": "Kit",
+        "value": "",
+        "disabled": false
+      },
+      {
+        "name": "quantity",
+        "label": "Quantity",
+        "value": "",
+        "disabled": false
+      },
+      {
+        "name": "reason",
+        "label": "Reason",
+        "value": "",
+        "disabled": false
+      }
+    ]
+  },
+  {
+    "after": {
+      "route": "/qapps/Manufacturing/WorkOrders/Disassembly",
+      "text": "Disassembly\nReverses a pick assembly kit that is still on hand into its components, at the cost it was assembled at. General unbuild of produced output is not done here.\nAssembly\nexpand_less\nKit\narrow_drop_down\nQuantity\nReason\nPreview",
+      "buttons": [
+        "menu",
+        "All applications",
+        "Manufacturing\narrow_drop_down",
+        "Work orders\narrow_drop_down",
+        "search\nSearch\nCtrl K",
+        "add",
+        "today",
+        "chat",
+        "notifications\n1",
+        "mail",
+        "forum",
+        "phone_missed",
+        "MS",
+        "Collapse the menu",
+        "expand_less",
+        "Preview",
+        "X"
+      ],
+      "links": [],
+      "inputs": [
+        {
+          "name": "",
+          "label": "Kit",
+          "value": "",
+          "disabled": false
+        },
+        {
+          "name": "quantity",
+          "label": "Quantity",
+          "value": "",
+          "disabled": false
+        },
+        {
+          "name": "reason",
+          "label": "Reason",
+          "value": "",
+          "disabled": false
+        }
+      ]
+    },
+    "feedback": "menu\nManufacturing\narrow_drop_down\nWork orders\narrow_drop_down\n/\nDisassembly\nsearch\nSearch\nCtrl K\nadd\ntoday\nchat\nnotifications\n1\nmail\nforum\nphone_missed\nMS\nDisassembly\nReverses a pick assembly kit that is still on hand into its components, at the cost it was assembled at. General unbuild of produced output is not done here.\nAssembly\nexpand_less\nKit\narrow_drop_down\nQuantity\nReason\nPreview\nBuilt on MR Moqui 0.1.0\nSite Map\ncheck_circle\nKit 100057: 0,5 reversed; its components are back in stock and the reversing entries are dated now\nX"
+  },
+  {
+    "deliberateReopen": {
+      "route": "/qapps/Manufacturing/WorkOrders/Disassembly?assetId=100057&quantity=0%2C5",
+      "text": "Disassembly\nReverses a pick assembly kit that is still on hand into its components, at the cost it was assembled at. General unbuild of produced output is not done here.\nAssembly\nexpand_less\nKit\n100057 · VERIFY_KIT · on hand 0\narrow_drop_down\nQuantity\nReason\nPreview\nThis kit cannot be reversed\nexpand_less\nError: KIT_SOLD: Only 0 of kit 100057 is on hand; a kit already sold or shipped is not reversed",
+      "buttons": [
+        "menu",
+        "All applications",
+        "Manufacturing\narrow_drop_down",
+        "Work orders\narrow_drop_down",
+        "search\nSearch\nCtrl K",
+        "add",
+        "today",
+        "chat",
+        "notifications\n1",
+        "mail",
+        "forum",
+        "phone_missed",
+        "MS",
+        "Collapse the menu",
+        "expand_less",
+        "Preview",
+        "expand_less"
+      ],
+      "links": [],
+      "inputs": [
+        {
+          "name": "",
+          "label": "Kit",
+          "value": "",
+          "disabled": false
+        },
+        {
+          "name": "quantity",
+          "label": "Quantity",
+          "value": "",
+          "disabled": false
+        },
+        {
+          "name": "reason",
+          "label": "Reason",
+          "value": "",
+          "disabled": false
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,5 @@
+Unit,Lines,Expected,Accepted,Rejected,Picked,Shipped,Delivered
+Kilogram,2,83,70,1,0,12,12
+Document,Operation,Status,Party,Facility,Carrier,Product,Expected on,Actual,Days late,Expected,Accepted,Rejected,Picked,Shipped,Delivered,Unit,Movements
+BOSS_WH_SHIP_SHEET_OUT,Shipment,Delivered,Joe Q Public,Ziziwork Retail Warehouse,,Gasket sheet by weight,2026-09-14,2026-09-15 17:00,1,12,,,0,12,12,Kilogram,Movements
+BOSS_WH_SHIP_SHEET_IN,Receipt,Delivered,Ziddleman & Sons Suppliers Inc.,Ziziwork Retail Warehouse,,Gasket sheet by weight,2026-09-01,2026-09-12 17:00,11,71,70,1,,,,Kilogram,Movements

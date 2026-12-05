@@ -1,0 +1,65 @@
+{
+  "key": "MKT-001",
+  "actor": "marketing.admin",
+  "viewport": "1440 × 1000",
+  "steps": [
+    {
+      "name": "Send",
+      "path": "/qapps/Marketing/Reports/DeliveryAnalysis?campaignSendId=BOSS_MKT_SEND_NOV",
+      "text": "All reports\nCampaign performance\nDelivery analysis\nAudience growth\nAttribution\nDelivery analysis\nprint\nPrint\nOrganization\narrow_drop_down\nCampaign\narrow_drop_down\nSend\nBOSS_MKT_SEND_NOV\ncancel\narrow_drop_down\nevent\nFrom\nevent\nThrough\nRun report\n\n2026-11-05 13:44 – 2026-12-05 13:44, as of 2026-12-05 13:44. Sends released in the period (an automation's: its recipients handed off in the period), each recipient once. Accepted: the transport accepted the message; delivered: a receipt says so (not available without receipts); delivery rate over accepted, with the receipt coverage; open and click rates over the accepted recipients who allowed tracking; automated fetches apart, never engagement; conversions: the orders attributed to a recipient's own tracked click or visit.\n\nDelivery by send\nexpand_less\ndownload\nExport\narrow_drop_down\nSend\n\t\nChannel\n\t\nReleased\n\t\nPrepared\n\t\nHanded off\n\t\nWithdrawn or skipped\n\t\nAccepted\n\t\nDelivered\n\t\nDelivery rate\n\t\nFailed\n\t\nUncertain\n\t\nHard bounces\n\t\nComplaints\n\n\nGarden newsletter, November\n\t\nEmail\n\t\n\t\n1\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\nNot available\n\t\n0\n\t\n0\n\t\n0\n\t\n0\nEngagement\nexpand_less\ndownload\nExport\narrow_drop_down\nSend\n\t\nTracked accepted\n\t\nUnique opens\n\t\nOpen rate\n\t\nUnique clicks\n\t\nClick rate\n\t\nConversions\n\t\nAutomated fetches\n\n\nGarden newsletter, November\n\t\n0\n\t\n0\n\t\nNot available\n\t\n0\n\t\nNot available\n\t\n0\n\t\n0",
+      "links": [
+        {
+          "label": "print Print",
+          "href": "/apps/Marketing/Reports/DeliveryAnalysis?campaignSendId=BOSS_MKT_SEND_NOV&renderMode=html-print",
+          "target": "_blank"
+        },
+        {
+          "label": "Garden newsletter, November",
+          "href": "/qapps/Marketing/Sends/SendDetail?campaignSendId=BOSS_MKT_SEND_NOV",
+          "target": ""
+        }
+      ]
+    },
+    {
+      "name": "Campaign",
+      "path": "/qapps/Marketing/Reports/CampaignPerformance?organizationPartyId=ORG_ZIZI_RETAIL",
+      "text": "All reports\nCampaign performance\nDelivery analysis\nAudience growth\nAttribution\nCampaign performance\nprint\nPrint\nOrganization\nZiziwork Retail & Wholesale\ncancel\narrow_drop_down\nCampaign\narrow_drop_down\nChildren\nInclude child campaigns\nevent\nFrom\nevent\nThrough\nRun report\n\n2026-11-05 13:44 – 2026-12-05 13:44, as of 2026-12-05 13:44. Accepted: promotional deliveries the transport accepted in the period (no test, no transactional notice); reach: the people of those deliveries, each once; visits: link clicks and page visits, a visitor key once; leads by created date, qualified by qualified date; orders by placed date, their primary campaign; value, invoiced, returns and net by currency, never added across currencies.\n\ndownload\nExport\narrow_drop_down\nCampaign\n\t\nStatus\n\t\nBudget\n\t\nActual cost\n\t\nAccepted sends\n\t\nReach\n\t\nVisits\n\t\nLeads\n\t\nQualified\n\t\nRegistrations\n\t\nOrders\n\t\nOrder value\n\t\nInvoiced net\n\t\nROI\n\t\nSent (summary)\n\n\nSpring garden launch\n\t\nIn Progress\n\t\n$12,000.00\n\t\n$0.00\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\nNone\n\t\nNone\n\t\nNo actual cost\n\t\nNot computed yet",
+      "links": [
+        {
+          "label": "print Print",
+          "href": "/apps/Marketing/Reports/CampaignPerformance?organizationPartyId=ORG_ZIZI_RETAIL&renderMode=html-print",
+          "target": "_blank"
+        },
+        {
+          "label": "Spring garden launch",
+          "href": "/qapps/Marketing/Campaigns/CampaignDetail?marketingCampaignId=BOSS_MKT_CMP_SPRING",
+          "target": ""
+        }
+      ]
+    },
+    {
+      "name": "Growth",
+      "path": "/qapps/Marketing/Reports/AudienceGrowth",
+      "text": "All reports\nCampaign performance\nDelivery analysis\nAudience growth\nAttribution\nAudience growth\nprint\nPrint\nOrganization\narrow_drop_down\nList\narrow_drop_down\nevent\nFrom\nevent\nThrough\nRun report\n\n2026-11-05 13:44 – 2026-12-05 13:44, as of 2026-12-05 13:44. Each list's evidenced consent records: opening and closing are the people whose latest record before the boundary is a grant; grants and withdrawals in the period, a list merge's carried grants apart (a movement); pending requests are not subscribers; members now are the accepted memberships today. Reach counts a person once across the lists; suppressions are a measure apart.\n\nReach at the end 3 people across these lists · Suppressions in force 2\nChanges by list\nexpand_less\ndownload\nExport\narrow_drop_down\nList\n\t\nOpening\n\t\nGrants\n\t\nFrom merges\n\t\nWithdrawals\n\t\nExpired requests\n\t\nClosing\n\t\nPending\n\t\nMembers now\n\n\nCart reminders: Ziziwork Retail Store\n\t\n0\n\t\n1\n\t\n0\n\t\n0\n\t\n0\n\t\n1\n\t\n0\n\t\n0\n\n\nEvents and workshops\n\t\n1\n\t\n0\n\t\n0\n\t\n1\n\t\n0\n\t\n1\n\t\n0\n\t\n2\n\n\nGarden newsletter\n\t\n1\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n1\n\t\n1\n\t\n2\n\n\nProduct updates\n\t\n1\n\t\n0\n\t\n0\n\t\n1\n\t\n0\n\t\n1\n\t\n0\n\t\n1\n\n\nSpring VIP preview\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\n\nStore announcements\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n0\n\t\n2\n\t\n1\n\n\nZiziwork News\n\t\n1\n\t\n0\n\t\n0\n\t\n1\n\t\n0\n\t\n1\n\t\n0\n\t\n3\nWhy people leave\nexpand_less\ndownload\nExport\narrow_drop_down\nReason\n\t\nList\n\t\nWithdrawals\n\t\nShare %\n\n\nI get too many emails\n\t\nZiziwork News\n\t\n1\n\t\n33.3\n\n\nNo reason given\n\t\nEvents and workshops\n\t\n1\n\t\n33.3\n\n\nNo reason given\n\t\nProduct updates\n\t\n1\n\t\n33.3",
+      "links": [
+        {
+          "label": "print Print",
+          "href": "/apps/Marketing/Reports/AudienceGrowth?renderMode=html-print",
+          "target": "_blank"
+        }
+      ]
+    },
+    {
+      "name": "Attribution",
+      "path": "/qapps/Marketing/Reports/Attribution",
+      "text": "All reports\nCampaign performance\nDelivery analysis\nAudience growth\nAttribution\nAttribution\nprint\nPrint\nOrganization\narrow_drop_down\nCampaign\narrow_drop_down\nChildren\nInclude child campaigns\nevent\nFrom\nevent\nThrough\nRun report\n\n2026-11-05 13:44 – 2026-12-05 13:44, as of 2026-12-05 13:44. Placed sales orders of the period, each once by its primary campaign (the most recent eligible consented tracking event within the link's lifetime, else the source opportunity's campaign, or a staff correction); value, invoiced, returns and net by currency, never summed across currencies; leads by their primary campaign at capture. An order is listed only for a reader who may see it.\n\nOrders 6 · Unattributed 6\nBy campaign\nexpand_less\ndownload\nExport\narrow_drop_down\nCampaign\n\t\nLeads\n\t\nQualified\n\t\nOrders\n\t\nOrder value\n\t\nInvoiced\n\t\nReturns\n\t\nNet\n\n\nUnattributed\n\t\n0\n\t\n0\n\t\n6\n\t\n$574.00\n\t\n$253.00\n\t\n$0.00\n\t\n$253.00\nOrders\nexpand_less\n\n6 orders you may not open in Sales or Commerce are counted above and not listed.",
+      "links": [
+        {
+          "label": "print Print",
+          "href": "/apps/Marketing/Reports/Attribution?renderMode=html-print",
+          "target": "_blank"
+        }
+      ]
+    }
+  ]
+}

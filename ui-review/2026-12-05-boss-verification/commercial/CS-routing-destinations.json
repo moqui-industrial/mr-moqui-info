@@ -1,0 +1,11 @@
+{
+  "actor": "customerservice.admin",
+  "route": "CustomerService/Settings/ChannelRouting",
+  "dest": [
+    {
+      "label": "Mail rules in Comms",
+      "href": "/qapps/Comms/Settings/Rules",
+      "content": "Rules\nadd\nNew rule\n\nRules sort your mail on the server as it arrives, before you see it: the mail from your accountant into a folder, newsletters out of the Inbox, an alert flagged. They run in this order; a rule that stops ends the rules for that message.\n\nYour rules\nexpand_less\nNo rules "
+    }
+  ]
+}

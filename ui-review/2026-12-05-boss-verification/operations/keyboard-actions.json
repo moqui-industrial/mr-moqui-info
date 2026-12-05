@@ -1,0 +1,358 @@
+[
+  {
+    "route": "Accounting/PeriodClose/PeriodCloseDetail?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=BOSS_ACCT_CLOSE_PERIOD",
+    "old": {
+      "route": "/qapps/Accounting/PeriodClose/PeriodCloseDetail?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=BOSS_ACCT_CLOSE_PERIOD",
+      "text": "Close period\nFiscal periods\nPosting locks\nPeriod runs\narrow_back\nFiscal periods\nBOSS_ACCT_CLOSE_PERIOD\nLast month\nClosed\n2026-11-01 – 2026-11-30\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nexpand_less\nThis period is closed: postings dated in it are refused.\nReports of the period\nexpand_less\nTrial balance\nInvoice reconciliation\nPeriod runs\nClose history\nexpand_less\nClosed\nBy\nReason\nState\nReopened because\n2026-12-05 13:46\nFinance Approve\nClose walk month end\nClosed",
+      "buttons": [
+        "menu",
+        "All applications",
+        "Accounting\narrow_drop_down",
+        "search\nSearch\nCtrl K",
+        "add",
+        "today",
+        "chat",
+        "notifications\n1",
+        "mail",
+        "forum",
+        "phone_missed",
+        "FA",
+        "Collapse the menu",
+        "print\nPrint",
+        "more_horiz\nMore\narrow_drop_down",
+        "expand_less",
+        "expand_less",
+        "Trial balance",
+        "Invoice reconciliation",
+        "Period runs",
+        "expand_less"
+      ],
+      "links": [
+        {
+          "text": "arrow_back\n Fiscal periods",
+          "href": "/qapps/Accounting/PeriodClose/Periods?organizationPartyId=BOSS_ACCT_ORG",
+          "target": ""
+        },
+        {
+          "text": "print\nPrint",
+          "href": "/apps/Accounting/PeriodClose/PeriodCloseDetail?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=BOSS_ACCT_CLOSE_PERIOD&renderMode=html-print",
+          "target": "_blank"
+        },
+        {
+          "text": "Trial balance",
+          "href": "/qapps/Accounting/Reports/TrialBalance?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=BOSS_ACCT_CLOSE_PERIOD",
+          "target": ""
+        },
+        {
+          "text": "Invoice reconciliation",
+          "href": "/qapps/Accounting/Reports/InvoiceReconciliation?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=BOSS_ACCT_CLOSE_PERIOD",
+          "target": ""
+        },
+        {
+          "text": "Period runs",
+          "href": "/qapps/Accounting/PeriodClose/PeriodRuns?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=BOSS_ACCT_CLOSE_PERIOD",
+          "target": ""
+        }
+      ],
+      "inputs": []
+    },
+    "aria": "More",
+    "menu": "- list:\n  - listitem:\n    - button \"Reopen period\"",
+    "eligible": 1,
+    "focus": "open_in_new\nReopen period",
+    "dialog": "Reopen Last month\nclose\n\nReopening lets entries post into the period again. Its close stays in the\nhistory, marked reopened.\n\nReason\nReopen period",
+    "result": {
+      "route": "/qapps/Accounting/PeriodClose/PeriodCloseDetail?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=BOSS_ACCT_CLOSE_PERIOD",
+      "text": "Close period\nFiscal periods\nPosting locks\nPeriod runs\narrow_back\nFiscal periods\nBOSS_ACCT_CLOSE_PERIOD\nLast month\nClosed\n2026-11-01 – 2026-11-30\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nexpand_less\nThis period is closed: postings dated in it are refused.\nReports of the period\nexpand_less\nTrial balance\nInvoice reconciliation\nPeriod runs\nClose history\nexpand_less\nClosed\nBy\nReason\nState\nReopened because\n2026-12-05 13:46\nFinance Approve\nClose walk month end\nClosed",
+      "buttons": [
+        "menu",
+        "All applications",
+        "Accounting\narrow_drop_down",
+        "search\nSearch\nCtrl K",
+        "add",
+        "today",
+        "chat",
+        "notifications\n1",
+        "mail",
+        "forum",
+        "phone_missed",
+        "FA",
+        "Collapse the menu",
+        "print\nPrint",
+        "more_horiz\nMore\narrow_drop_down",
+        "expand_less",
+        "expand_less",
+        "Trial balance",
+        "Invoice reconciliation",
+        "Period runs",
+        "expand_less",
+        "open_in_new\nReopen period",
+        "close",
+        "Reopen period"
+      ],
+      "links": [
+        {
+          "text": "arrow_back\n Fiscal periods",
+          "href": "/qapps/Accounting/PeriodClose/Periods?organizationPartyId=BOSS_ACCT_ORG",
+          "target": ""
+        },
+        {
+          "text": "print\nPrint",
+          "href": "/apps/Accounting/PeriodClose/PeriodCloseDetail?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=BOSS_ACCT_CLOSE_PERIOD&renderMode=html-print",
+          "target": "_blank"
+        },
+        {
+          "text": "Trial balance",
+          "href": "/qapps/Accounting/Reports/TrialBalance?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=BOSS_ACCT_CLOSE_PERIOD",
+          "target": ""
+        },
+        {
+          "text": "Invoice reconciliation",
+          "href": "/qapps/Accounting/Reports/InvoiceReconciliation?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=BOSS_ACCT_CLOSE_PERIOD",
+          "target": ""
+        },
+        {
+          "text": "Period runs",
+          "href": "/qapps/Accounting/PeriodClose/PeriodRuns?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=BOSS_ACCT_CLOSE_PERIOD",
+          "target": ""
+        }
+      ],
+      "inputs": [
+        {
+          "name": "changeReason",
+          "label": "Reason",
+          "value": "",
+          "disabled": false
+        }
+      ]
+    },
+    "closedPeriod": true
+  },
+  {
+    "route": "Accounting/Payments/PaymentDetail/Overview?organizationPartyId=BOSS_ACCT_ORG&paymentId=BOSS_ACCT_GW_RECOVER",
+    "old": {
+      "route": "/qapps/Accounting/Payments/PaymentDetail/Overview?organizationPartyId=BOSS_ACCT_ORG&paymentId=BOSS_ACCT_GW_RECOVER",
+      "text": "Payment\nPayments\nGateway transactions\narrow_back\nPayments\nBOSS_ACCT_GW_RECOVER\nPayment customer\nProposed\nReceipt from Payment customer · $60.00 · 2026-12-05\nReference BOSS_ACCT_GW_RECOVER\nopen_in_new\nValidate payment\nmore_horiz\nMore\narrow_drop_down\nAmount\n$60.00\nApplied\n$0.00\nUnapplied\n$60.00\nOverview\nApplications\nGateway\nRefunds\nGeneral ledger\nFiles\nHistory\nPayment overview\nexpand_less\nCounterparty\nDirection\nSide\nAmount\nPayment date\nSettlement date\nInstrument\nReference\nApplied\nUnapplied\nComments\nPayment methods\nexpand_less\nMethod\nType\nNumber\nDemonstration gateway bank\nBank Account\n•••• 6781\nDemonstration gateway customer bank\nBank Account\n•••• 6782",
+      "buttons": [
+        "menu",
+        "All applications",
+        "Accounting\narrow_drop_down",
+        "search\nSearch\nCtrl K",
+        "add",
+        "today",
+        "chat",
+        "notifications\n1",
+        "mail",
+        "forum",
+        "phone_missed",
+        "FA",
+        "Collapse the menu",
+        "open_in_new\nValidate payment",
+        "more_horiz\nMore\narrow_drop_down",
+        "expand_less",
+        "expand_less"
+      ],
+      "links": [
+        {
+          "text": "arrow_back\n Payments",
+          "href": "/qapps/Accounting/Payments/Payments?organizationPartyId=BOSS_ACCT_ORG",
+          "target": ""
+        }
+      ],
+      "inputs": [
+        {
+          "name": "partyName",
+          "label": "Counterparty",
+          "value": "Payment customer",
+          "disabled": false
+        },
+        {
+          "name": "directionText",
+          "label": "Direction",
+          "value": "Incoming",
+          "disabled": false
+        },
+        {
+          "name": "sideText",
+          "label": "Side",
+          "value": "Receivable",
+          "disabled": false
+        },
+        {
+          "name": "amount",
+          "label": "Amount",
+          "value": "$60.00",
+          "disabled": false
+        },
+        {
+          "name": "accountingDateText",
+          "label": "Payment date",
+          "value": "2026-12-05",
+          "disabled": false
+        },
+        {
+          "name": "settlementDateText",
+          "label": "Settlement date",
+          "value": "",
+          "disabled": false
+        },
+        {
+          "name": "paymentInstrumentDescription",
+          "label": "Instrument",
+          "value": "ACH Direct",
+          "disabled": false
+        },
+        {
+          "name": "referenceNumber",
+          "label": "Reference",
+          "value": "BOSS_ACCT_GW_RECOVER",
+          "disabled": false
+        },
+        {
+          "name": "appliedTotal",
+          "label": "Applied",
+          "value": "$0.00",
+          "disabled": false
+        },
+        {
+          "name": "unappliedTotal",
+          "label": "Unapplied",
+          "value": "$60.00",
+          "disabled": false
+        },
+        {
+          "name": "comments",
+          "label": "Comments",
+          "value": "Demonstration provider instruction",
+          "disabled": false
+        }
+      ]
+    },
+    "aria": "More",
+    "menu": "- list:\n  - listitem:\n    - button \"Edit draft\"\n  - listitem:\n    - button \"Cancel payment\"\n  - listitem\n  - listitem",
+    "eligible": 1,
+    "focus": "open_in_new\nCancel payment",
+    "dialog": "Cancel payment: Payment customer\nclose\nReference\nReason\nSupporting files\narrow_drop_down\nReview change",
+    "result": {
+      "route": "/qapps/Accounting/Payments/PaymentDetail/Overview?organizationPartyId=BOSS_ACCT_ORG&paymentId=BOSS_ACCT_GW_RECOVER",
+      "text": "Payment\nPayments\nGateway transactions\narrow_back\nPayments\nBOSS_ACCT_GW_RECOVER\nPayment customer\nProposed\nReceipt from Payment customer · $60.00 · 2026-12-05\nReference BOSS_ACCT_GW_RECOVER\nopen_in_new\nValidate payment\nmore_horiz\nMore\narrow_drop_down\nAmount\n$60.00\nApplied\n$0.00\nUnapplied\n$60.00\nOverview\nApplications\nGateway\nRefunds\nGeneral ledger\nFiles\nHistory\nPayment overview\nexpand_less\nCounterparty\nDirection\nSide\nAmount\nPayment date\nSettlement date\nInstrument\nReference\nApplied\nUnapplied\nComments\nPayment methods\nexpand_less\nMethod\nType\nNumber\nDemonstration gateway bank\nBank Account\n•••• 6781\nDemonstration gateway customer bank\nBank Account\n•••• 6782",
+      "buttons": [
+        "menu",
+        "All applications",
+        "Accounting\narrow_drop_down",
+        "search\nSearch\nCtrl K",
+        "add",
+        "today",
+        "chat",
+        "notifications\n1",
+        "mail",
+        "forum",
+        "phone_missed",
+        "FA",
+        "Collapse the menu",
+        "open_in_new\nValidate payment",
+        "more_horiz\nMore\narrow_drop_down",
+        "expand_less",
+        "expand_less",
+        "open_in_new\nEdit draft",
+        "open_in_new\nCancel payment",
+        "close",
+        "Review change"
+      ],
+      "links": [
+        {
+          "text": "arrow_back\n Payments",
+          "href": "/qapps/Accounting/Payments/Payments?organizationPartyId=BOSS_ACCT_ORG",
+          "target": ""
+        }
+      ],
+      "inputs": [
+        {
+          "name": "partyName",
+          "label": "Counterparty",
+          "value": "Payment customer",
+          "disabled": false
+        },
+        {
+          "name": "directionText",
+          "label": "Direction",
+          "value": "Incoming",
+          "disabled": false
+        },
+        {
+          "name": "sideText",
+          "label": "Side",
+          "value": "Receivable",
+          "disabled": false
+        },
+        {
+          "name": "amount",
+          "label": "Amount",
+          "value": "$60.00",
+          "disabled": false
+        },
+        {
+          "name": "accountingDateText",
+          "label": "Payment date",
+          "value": "2026-12-05",
+          "disabled": false
+        },
+        {
+          "name": "settlementDateText",
+          "label": "Settlement date",
+          "value": "",
+          "disabled": false
+        },
+        {
+          "name": "paymentInstrumentDescription",
+          "label": "Instrument",
+          "value": "ACH Direct",
+          "disabled": false
+        },
+        {
+          "name": "referenceNumber",
+          "label": "Reference",
+          "value": "BOSS_ACCT_GW_RECOVER",
+          "disabled": false
+        },
+        {
+          "name": "appliedTotal",
+          "label": "Applied",
+          "value": "$0.00",
+          "disabled": false
+        },
+        {
+          "name": "unappliedTotal",
+          "label": "Unapplied",
+          "value": "$60.00",
+          "disabled": false
+        },
+        {
+          "name": "comments",
+          "label": "Comments",
+          "value": "Demonstration provider instruction",
+          "disabled": false
+        },
+        {
+          "name": "referenceNumber",
+          "label": "Reference",
+          "value": "",
+          "disabled": false
+        },
+        {
+          "name": "reason",
+          "label": "Reason",
+          "value": "",
+          "disabled": false
+        },
+        {
+          "name": "",
+          "label": "Supporting files",
+          "value": "",
+          "disabled": false
+        }
+      ]
+    },
+    "closedPeriod": false
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "user": "manufacturing.schedule",
+  "route": "/qapps/Manufacturing/Planning/ProductionSchedule?plantId=ZIRET_WH",
+  "text": "Supply planning\nProduction schedule\nCapacity\nProduction schedule\nPlant\nZiziwork Retail Warehouse\ncancel\narrow_drop_down\nevent\nFrom\nWeek\n2 weeks\n4 weeks\nToday\nDays\nWeeks\nMonths\nwarning\nShow conflicts (3)\nprint\nSnapshot\nWork center\nDecember 2026\n5 Sat\n6 Sun\n7 Mon\n8 Tue\n9 Wed\n10 Thu\n11 Fri\n12 Sat\n13 Sun\n14 Mon\n15 Tue\n16 Wed\n17 Thu\n18 Fri\nAssembly line A\n2 slots · 1 operations\nwarning\nAssemble · Retest December 5 1796478197384\nAssembly line B\n1 slot · no work calendar · 1 operations\nwarning\nTest and pack · Retest December 5 1796478197384\nNot working\nHoliday\nOffline\nwarning\nConflict\nlock\nStarted: actual work pins it\nDrag a bar to preview a move; the Move dialog applies it.",
+  "buttons": [
+    "menu",
+    "All applications",
+    "Manufacturing\narrow_drop_down",
+    "search\nSearch\nCtrl K",
+    "add",
+    "today",
+    "chat",
+    "notifications",
+    "mail",
+    "forum",
+    "phone_missed",
+    "MS",
+    "Collapse the menu",
+    "event",
+    "Week",
+    "2 weeks",
+    "4 weeks",
+    "Today",
+    "Days",
+    "Weeks",
+    "Months",
+    "warning\nShow conflicts (3)"
+  ],
+  "links": [
+    {
+      "text": "print\nSnapshot",
+      "href": "/qapps/Manufacturing/Planning/ScheduleSnapshot?renderMode=html-print&lastStandalone=true&plantId=ZIRET_WH&fromDay=&days=14",
+      "target": "_blank"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "",
+      "label": "Plant",
+      "value": "",
+      "disabled": false
+    },
+    {
+      "name": "scheduleFrom",
+      "label": "From",
+      "value": "2026-12-05",
+      "disabled": false
+    }
+  ]
+}

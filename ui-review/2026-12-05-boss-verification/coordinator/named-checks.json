@@ -1,0 +1,183 @@
+{
+  "suites": [
+    {
+      "group": "admin-panels",
+      "suite": "mr-boss.client.AdminAreaPanels",
+      "features": 1,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "reg-boss",
+      "suite": "mr-boss.AdminExports",
+      "features": 3,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "reg-boss",
+      "suite": "mr-boss.AdminImports",
+      "features": 3,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "reg-boss",
+      "suite": "mr-boss.AdminMailQueue",
+      "features": 2,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "reg-boss",
+      "suite": "mr-boss.AdminRegistries",
+      "features": 7,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "reg-boss",
+      "suite": "mr-boss.AdminSettings",
+      "features": 3,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "reg-boss",
+      "suite": "mr-boss.InsightsAlerts",
+      "features": 3,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "reg-boss",
+      "suite": "mr-boss.InsightsDatasets",
+      "features": 8,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "reg-boss",
+      "suite": "mr-boss.InsightsFlowMaps",
+      "features": 6,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "reg-boss",
+      "suite": "mr-boss.InsightsRecords",
+      "features": 5,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "reg-boss",
+      "suite": "mr-boss.MarketingReports",
+      "features": 5,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "reg-engine",
+      "suite": "framework.ReportAudience",
+      "features": 13,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "reg-engine",
+      "suite": "framework.ReportDrill",
+      "features": 4,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "reg-mantle",
+      "suite": "mr-mantle.Campaigns",
+      "features": 9,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "reg-mantle",
+      "suite": "mr-mantle.MarketingCalendar",
+      "features": 5,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "junit",
+      "suite": "mr-boss.InsightsDatasetsUsable",
+      "features": 5,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "junit",
+      "suite": "verifier.AlertSource",
+      "features": 4,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "junit",
+      "suite": "verifier.GroupOutcome",
+      "features": 2,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "smtp",
+      "suite": "mr-boss.AdminProtocolsUsable",
+      "features": 2,
+      "failed": 1,
+      "skipped": 0,
+      "failedFeatures": [
+        "ProtocolsHome tells SMTP reception that is off, the web protocols and a protocol not in the build apart"
+      ]
+    },
+    {
+      "group": "protocol-mount",
+      "suite": "verifier.AdminProtocolMount",
+      "features": 2,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "attribution-tests",
+      "suite": "mr-boss.MarketingReportsScenario",
+      "features": 4,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    },
+    {
+      "group": "projection",
+      "suite": "verifier.ProjectionDate",
+      "features": 1,
+      "failed": 0,
+      "skipped": 0,
+      "failedFeatures": []
+    }
+  ],
+  "failure": "AdminProtocolsUsable at line 122 checks for Comms/Settings/MailAccounts on a Protocols/Home render rooted in Admin.xml. The real app and the isolated comparison with only this render changed to LinksLib.webPage(\"Admin\", \"Protocols/Home\") show the link. Both comparison features passed."
+}

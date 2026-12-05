@@ -1,0 +1,25 @@
+{
+  "id": "people-destinations",
+  "user": "people.hr",
+  "ok": true,
+  "steps": [
+    {
+      "step": "People/Employees/Employee360?partyId=BOSS_PPL_TOMAS&partyRelationshipId=BOSS_PPL_TOMAS_EMP",
+      "href": "/qapps/People/Development/Qualifications?show=all&term=Tomas+Lindqvist",
+      "destination": "/qapps/People/Development/Qualifications?show=all&term=Tomas+Lindqvist",
+      "heading": "Qualifications"
+    },
+    {
+      "step": "People/Employees/Employee360?partyId=BOSS_PPL_TOMAS&partyRelationshipId=BOSS_PPL_TOMAS_EMP",
+      "href": "/qapps/People/Development/SkillsMatrix?term=Tomas+Lindqvist",
+      "destination": "/qapps/People/Development/SkillsMatrix?term=Tomas+Lindqvist",
+      "heading": "Skills matrix"
+    },
+    {
+      "step": "People/Time/Attendance",
+      "href": "/qapps/People/Time/TimeImport",
+      "destination": "/qapps/People/Time/TimeImport",
+      "heading": "Time import"
+    }
+  ]
+}

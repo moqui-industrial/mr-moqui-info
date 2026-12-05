@@ -1,0 +1,68 @@
+[
+  {
+    "role": "Marketing send",
+    "path": "/qapps/Marketing/Sends/CampaignDelivery?campaignSendId=BOSS_MKT_SEND_NOV",
+    "text": "Delivery\nSends\nTemplates\nDelivery of Garden newsletter, November\nApproved · Not released yet: the recipients below are the prepared selection.\nforward_to_inbox\nOpen the send\nexpand_less\nsearch\nFind Options\nview_column\nColumns\ndownload\nExport\narrow_drop_down\nRecipient\nAddress\n\t\nName\n\t\nRecipient\nDelivery\n\t\nAttempts\nLatest report\n\t\nReason\nVariant\n\t\nHanded off\nSent\n\n\nBOSS_MKT_RCPT_NOV_MAYA\nmaya.lindqvist@zizi-customers.example\n\t\nMaya Lindqvist\n\t\nWaiting to be handed off\n\t\n0",
+    "links": [
+      {
+        "label": "forward_to_inbox Open the send",
+        "href": "/qapps/Marketing/Sends/SendDetail?campaignSendId=BOSS_MKT_SEND_NOV",
+        "target": ""
+      },
+      {
+        "label": "BOSS_MKT_RCPT_NOV_MAYA",
+        "href": "/qapps/Marketing/Sends/RecipientDetail?campaignRecipientId=BOSS_MKT_RCPT_NOV_MAYA",
+        "target": ""
+      }
+    ]
+  },
+  {
+    "role": "Marketing sender",
+    "path": "/qapps/Marketing/Settings/SendingProfiles?organizationPartyId=ORG_ZIZI_RETAIL&sendingProfileId=BOSS_MKT_PROFILE_RETAIL",
+    "text": "Settings\nAdoption\nCampaign defaults\nVocabularies\nSending profiles\nSending profiles\n\nWhich approved relay and sender each organization's mail goes out from, its limits and bounce address. Relays, domains and credentials are Admin's.\n\nadd\nNew profile\nexpand_less\n1-2 / 2\nProfile\n\t\nOrganization\n\t\nSender\n\t\nChannel\n\t\nPurpose\n\t\nLimits\n\t\nReadiness\n\n\nRetail news\n\t\nZiziwork Retail & Wholesale\n\t\nnews@retail.example\n\t\nEmail\n\t\nPromotional\n\t\n2000 an hour, quiet 21:00–07:00\n\t\nReady\n\n\nRetail notices\n\t\nZiziwork Retail & Wholesale\n\t\nhello@retail.example\n\t\nEmail\n\t\nTransactional\n\t\nNone\n\t\nReady\n1-2 / 2\nReadiness of Retail news\nrefresh\nCheck again\nexpand_less\n\nReady: mail may go out from this profile.\n\nCheck\n\t\nState\n\t\nFinding\n\t\nFix in\n\n\nIn effect\n\t\nready\n\t\nIn effect\n\t\n\n\nTransport\n\t\nwarning\n\t\nThe relay BOSS_COM_DEMO_MAIL is available, not tested in Admin\n\t\nAdmin: mail relays\n\n\nSender\n\t\nready\n\t\nIts domain retail.example is signed by this server\n\t\n\n\nBounce address\n\t\nready\n\t\nBounces come back to bounces@bounce.retail.example and are read\n\t\n\n\nUnsubscribe page\n\t\nready\n\t\nThe server's own unsubscribe page\n\t\nProfile Retail news\nexpand_less\nName\nOrganization\nRelay\nBOSS_COM_DEMO_MAIL\narrow_drop_down\nPurpose\nPromotional\ncancel\narrow_drop_down\nSender address\nSender name\nReply-to\nBounce domain\nAt most an hour\nTracking\nLinks and opens of recipients who allow tracking\narrow_drop_down\nQuiet from\nQuiet until\nTime zone\nSite\nSave profile",
+    "links": [
+      {
+        "label": "add New profile",
+        "href": "/qapps/Marketing/Settings/SendingProfiles?organizationPartyId=ORG_ZIZI_RETAIL&sendingProfileId=BOSS_MKT_PROFILE_RETAIL",
+        "target": ""
+      },
+      {
+        "label": "Retail news",
+        "href": "/qapps/Marketing/Settings/SendingProfiles?organizationPartyId=ORG_ZIZI_RETAIL&sendingProfileId=BOSS_MKT_PROFILE_RETAIL",
+        "target": ""
+      },
+      {
+        "label": "Retail notices",
+        "href": "/qapps/Marketing/Settings/SendingProfiles?organizationPartyId=ORG_ZIZI_RETAIL&sendingProfileId=BOSS_MKT_PROFILE_RETAIL_NOTICES",
+        "target": ""
+      },
+      {
+        "label": "refresh Check again",
+        "href": "/qapps/Marketing/Settings/SendingProfiles/checkProfile?organizationPartyId=ORG_ZIZI_RETAIL&sendingProfileId=BOSS_MKT_PROFILE_RETAIL",
+        "target": ""
+      }
+    ]
+  },
+  {
+    "role": "Marketing contact",
+    "path": "/qapps/Marketing/Contacts/ContactDetail?partyId=BOSS_MKT_CON_MAYA",
+    "text": "arrow_back\n Maya Lindqvist: engagement\nplaylist_add\nAdd to list\nML\nMaya Lindqvist\nstar_border\nPerson · BOSS_MKT_CON_MAYA\nmail\nEmail\nevent\nNew event\ntask_alt\nNew task\nmore_horiz\nMore\narrow_drop_down\nOverview\nCalendar\nTasks\nRequests\nFiles\nConsent\nName\nexpand_less\nFull name\nContact info\nexpand_less\nmaya.lindqvist@zizi-customers.example\nEmail · Primary Address\n\t\nAddresses\nexpand_less\n\nNo address yet\n\nOrganization and title\nexpand_less\n\nNo organization\n\nRelationships\nexpand_less\n\nNo relationships\n\nBooks and groups\nexpand_less\n\nIn none of your books\n\nNotes\nexpand_less\n\nNo notes\n\nopen_in_new\nChatter\nPerson BOSS_MKT_CON_MAYA\nforum\nexpand_less\nMessage\nNote\nActivity\nTo (people here)\narrow_drop_down\nSubject\nMessage\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nsend\nSend\nmail\nEmail…\ngroup\nNo followers\nnotifications\nFollow\ngroup_add\nattach_file\nFiles 0\nadd\nAdd\nAll\nMessages\nNotes\nActivities\nChanges\nFiles\nSearch the timeline\nsearch\nNo messages yet",
+    "links": [
+      {
+        "label": "arrow_back Maya Lindqvist: engagement",
+        "href": "/qapps/Marketing/Customers/Customer360/Contact?appRoot=Marketing&customerPartyId=BOSS_MKT_CON_MAYA",
+        "target": ""
+      },
+      {
+        "label": "mail Email",
+        "href": "/qapps/Comms/Inbox/Compose?to=maya.lindqvist%40zizi-customers.example&recordEntity=mantle.party.Party&recordId=BOSS_MKT_CON_MAYA",
+        "target": ""
+      },
+      {
+        "label": "maya.lindqvist@zizi-customers.example",
+        "href": "mailto:maya.lindqvist@zizi-customers.example",
+        "target": ""
+      }
+    ]
+  }
+]

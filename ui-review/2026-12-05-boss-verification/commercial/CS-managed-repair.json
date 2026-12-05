@@ -1,0 +1,17 @@
+{
+  "actor": "mnt.spec.xapp.agent",
+  "grants": "Scoped service agent + Maintenance read",
+  "related": [
+    {
+      "label": "handyman\nOpen work order",
+      "href": "/qapps/Maintenance/WorkOrders/WorkOrderDetail/Overview?workEffortId=100011",
+      "body": "Work order\nWork orders\n100011\nWarranty repair of serial MNT_SPEC_XAPP-SN \u00b7 claim MNT_SPEC_XAPP_CLAIM\nRepair spec unit XAPP \u00b7 Repair spec XAPP \u00b7 Corrective, Warranty repair \u00b7 priority 5\nCustomer repair for Repai"
+    }
+  ],
+  "serviceOnly": {
+    "actor": "mnt.spec.link.agent",
+    "claim": "MNT_SPEC_LINK_CLAIM",
+    "linkedRepairVisible": true,
+    "openWorkOrderOffered": false
+  }
+}

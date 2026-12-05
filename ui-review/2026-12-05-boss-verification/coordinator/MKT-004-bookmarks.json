@@ -1,0 +1,143 @@
+[
+  {
+    "bookmark": "Newsletters",
+    "elapsedAfterNetworkIdleMs": 5300,
+    "path": "/qapps/Marketing/Newsletters",
+    "text": "",
+    "links": [],
+    "breadcrumb": "phone_missed MA Built on MR Moqui 0.1.0 Site Map",
+    "network": [
+      {
+        "path": "/qapps/Marketing/Newsletters",
+        "http": 200
+      },
+      {
+        "path": "/menuData/apps/Marketing/Newsletters",
+        "http": 200
+      },
+      {
+        "path": "/apps/Marketing/Newsletters.qvt",
+        "http": 200
+      },
+      {
+        "path": "/apps/Marketing/Newsletters.qvt",
+        "http": 200
+      },
+      {
+        "path": "/apps/Marketing/Newsletters/actions",
+        "http": 302,
+        "location": "/apps/Marketing/Sends/Sends"
+      }
+    ]
+  },
+  {
+    "standard": "Newsletters",
+    "http": 302,
+    "location": "/apps/Marketing/Sends/Sends"
+  },
+  {
+    "canonical": "Sends/Sends",
+    "path": "/qapps/Marketing/Sends/Sends",
+    "text": "Sends\nTemplates\nSends\nadd\nNew send\nperson\nMine\napproval\nAwaiting approval\nview_list\nEvery state\nexpand_less\nview_list\nview_kanban\ncalendar_month\nsearch\nFind Options\nview_column\nColumns\ndownload\nExport\narrow_drop_down\n1-4 / 4\nSend\nCampaign\n\t\nState\n\t\nSubject\nTopic\n\t\nChannel\n\t\nSchedule\n\t\nEligible\n\t\nOrganization\n\n\nSpring sale subject test\nSpring garden launch\n\t\nDraft\n\t\nThe spring sale is on, ${firstName}\nGarden newsletter\n\t\nEmail\n\t\nAt release\n\t\nNot prepared\n\t\nZiziwork Retail & Wholesale\n\n\nSpring preview invitation\nSpring garden launch\n\t\nDraft\n\t\nYou are invited, ${firstName}\nSpring VIP preview\n\t\nEmail\n\t\nAt release\n\t\nNot prepared\n\t\nZiziwork Retail & Wholesale\n\n\nGarden newsletter, December\nSpring garden launch\n\t\nApproved\n\t\nGarden news for ${firstName}\nGarden newsletter\n\t\nEmail\n\t\n2026-12-21 14:00\n\t\n1\n\t\nZiziwork Retail & Wholesale\n\n\nGarden newsletter, November\nSpring garden launch\n\t\nApproved\n\t\nGarden news for ${firstName}\nGarden newsletter\n\t\nEmail\n\t\nAt release\n\t\n1\n\t\nZiziwork Retail & Wholesale\n1-4 / 4",
+    "links": [
+      {
+        "label": "person Mine",
+        "href": "/qapps/Marketing/Sends/Sends?mine=Y",
+        "target": ""
+      },
+      {
+        "label": "approval Awaiting approval",
+        "href": "/qapps/Marketing/Sends/Sends?statusId=CsAwaitingApproval",
+        "target": ""
+      },
+      {
+        "label": "view_list Every state",
+        "href": "/qapps/Marketing/Sends/Sends?statusId=all",
+        "target": ""
+      },
+      {
+        "label": "Spring sale subject test",
+        "href": "/qapps/Marketing/Sends/SendDetail?campaignSendId=BOSS_MKT_SEND_ABTEST",
+        "target": ""
+      },
+      {
+        "label": "Spring preview invitation",
+        "href": "/qapps/Marketing/Sends/SendDetail?campaignSendId=BOSS_MKT_SEND_PREVIEW",
+        "target": ""
+      },
+      {
+        "label": "Garden newsletter, December",
+        "href": "/qapps/Marketing/Sends/SendDetail?campaignSendId=BOSS_MKT_SEND_DEC",
+        "target": ""
+      },
+      {
+        "label": "Garden newsletter, November",
+        "href": "/qapps/Marketing/Sends/SendDetail?campaignSendId=BOSS_MKT_SEND_NOV",
+        "target": ""
+      }
+    ]
+  },
+  {
+    "bookmark": "Segments",
+    "elapsedAfterNetworkIdleMs": 5300,
+    "path": "/qapps/Marketing/Segments",
+    "text": "",
+    "links": [],
+    "breadcrumb": "phone_missed MA Built on MR Moqui 0.1.0 Site Map",
+    "network": [
+      {
+        "path": "/qapps/Marketing/Segments",
+        "http": 200
+      },
+      {
+        "path": "/menuData/apps/Marketing/Segments",
+        "http": 200
+      },
+      {
+        "path": "/apps/Marketing/Segments.qvt",
+        "http": 200
+      },
+      {
+        "path": "/apps/Marketing/Segments.qvt",
+        "http": 200
+      },
+      {
+        "path": "/apps/Marketing/Segments/actions",
+        "http": 302,
+        "location": "/apps/Marketing/Audiences/Segments"
+      }
+    ]
+  },
+  {
+    "standard": "Segments",
+    "http": 302,
+    "location": "/apps/Marketing/Audiences/Segments"
+  },
+  {
+    "canonical": "Audiences/Segments",
+    "path": "/qapps/Marketing/Audiences/Segments",
+    "text": "Lists\nSegments\nConsent\nSuppressions\nAudience preview\nSegments\nadd\nNew segment\ngroups\nPreview an audience\ninventory_2\nArchived\nexpand_less\nsearch\nFind Options\nview_column\nColumns\ndownload\nExport\narrow_drop_down\n1-2 / 2\nSegment\nDefined by\n\t\nOrganization\nInside\n\t\nRules\n\t\nIncluded\n\t\nExcluded\n\t\nState\n\n\nGarden newsletter readers\nRules\n\t\nZiziwork Retail & Wholesale\n\t\na filter\n\t\n1\n\t\n0\n\t\nActive\n\n\nSpring preview guests\nExplicit members\n\t\nZiziwork Retail & Wholesale\n\t\n\t\n1\n\t\n1\n\t\nActive\n1-2 / 2",
+    "links": [
+      {
+        "label": "groups Preview an audience",
+        "href": "/qapps/Marketing/Audiences/AudiencePreview",
+        "target": ""
+      },
+      {
+        "label": "inventory_2 Archived",
+        "href": "/qapps/Marketing/Audiences/Segments?archived=Y",
+        "target": ""
+      },
+      {
+        "label": "Garden newsletter readers",
+        "href": "/qapps/Marketing/Audiences/SegmentDetail?marketSegmentId=BOSS_MKT_SEG_GARDEN",
+        "target": ""
+      },
+      {
+        "label": "Spring preview guests",
+        "href": "/qapps/Marketing/Audiences/SegmentDetail?marketSegmentId=BOSS_MKT_SEG_VIP",
+        "target": ""
+      }
+    ]
+  }
+]

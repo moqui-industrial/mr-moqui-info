@@ -1,0 +1,99 @@
+{
+  "user": "warehouse.quality",
+  "route": "/qapps/Warehouse/Inventory/Lots?lotId=BOSS_WH_LOT_A",
+  "text": "Assets\nMovements\nLots\nContainers\nTraceability\nAdjustments\nadd\nNew lot\nLots\nexpand_less\nsearch\nFind Options\ndownload\nExport\narrow_drop_down\n1-5 / 5\nLot\nManufacturer\nExpiry\nOn hand\nSEAL-2025-B\nZiddleman & Sons Suppliers Inc.\nExpired 2026-01-31\n7\nGASK-2025-R\nZiddleman & Sons Suppliers Inc.\nExpired 2026-03-31\n3\nSEAL-2026-A\nZiddleman & Sons Suppliers Inc.\nExpires 2027-12-31\n71\nSEAL-2026-C\nZiddleman & Sons Suppliers Inc.\nExpires 2027-12-31\n5\nSHEET-2026-09\nZiddleman & Sons Suppliers Inc.\nNo expiry\n57.5\n1-5 / 5\nLot SEAL-2026-A\naccount_tree\nTrace\nswap_horiz\nMovements\nedit\nCorrect\nbarcode\nLot label\nexpand_less\nZiddleman & Sons Suppliers Inc. · Manufactured 2026-06-01 04:00 · Expires 2027-12-31\ninventory_2\nStock of Lot-tracked sealant\ninfo\nLot-tracked sealant\nAsset\nLocation\nStatus\nOn hand\nBOSS_WH_LOT_EAST\nZiziwork Retail East Warehouse · E0101\nAvailable\n25\nBOSS_WH_LOT_AVAIL\nZiziwork Retail Warehouse · 01020301\nAvailable\n36\nBOSS_WH_LOT_HOLD\nZiziwork Retail Warehouse · 0801\nOn Hold\n10\nWhen\nField\nWas\nNow\nReason\nBy",
+  "buttons": [
+    "menu",
+    "All applications",
+    "Warehouse\narrow_drop_down",
+    "search\nSearch\nCtrl K",
+    "add",
+    "today",
+    "chat",
+    "notifications",
+    "mail",
+    "forum",
+    "phone_missed",
+    "WM",
+    "Collapse the menu",
+    "add\nNew lot",
+    "expand_less",
+    "search\nFind Options",
+    "download\nExport\narrow_drop_down",
+    "account_tree\nTrace",
+    "swap_horiz\nMovements",
+    "edit\nCorrect",
+    "barcode\nLot label",
+    "expand_less",
+    "inventory_2\nStock of Lot-tracked sealant",
+    "info\nLot-tracked sealant"
+  ],
+  "links": [
+    {
+      "text": "SEAL-2025-B",
+      "href": "/qapps/Warehouse/Inventory/Lots?lotId=BOSS_WH_LOT_B",
+      "target": ""
+    },
+    {
+      "text": "GASK-2025-R",
+      "href": "/qapps/Warehouse/Inventory/Lots?lotId=BOSS_WH_LOT_R",
+      "target": ""
+    },
+    {
+      "text": "SEAL-2026-A",
+      "href": "/qapps/Warehouse/Inventory/Lots?lotId=BOSS_WH_LOT_A",
+      "target": ""
+    },
+    {
+      "text": "SEAL-2026-C",
+      "href": "/qapps/Warehouse/Inventory/Lots?lotId=BOSS_WH_LOT_C",
+      "target": ""
+    },
+    {
+      "text": "SHEET-2026-09",
+      "href": "/qapps/Warehouse/Inventory/Lots?lotId=BOSS_WH_LOT_SHEET",
+      "target": ""
+    },
+    {
+      "text": "account_tree\nTrace",
+      "href": "/qapps/Warehouse/Inventory/Traceability?rootType=lot&rootId=BOSS_WH_LOT_A",
+      "target": ""
+    },
+    {
+      "text": "swap_horiz\nMovements",
+      "href": "/qapps/Warehouse/Inventory/Movements?lotId=BOSS_WH_LOT_A",
+      "target": ""
+    },
+    {
+      "text": "barcode\nLot label",
+      "href": "/apps/Warehouse/Shipping/LabelSheet?kind=lot&ids=BOSS_WH_LOT_A&renderMode=html-print",
+      "target": "_blank"
+    },
+    {
+      "text": "inventory_2\nStock of Lot-tracked sealant",
+      "href": "/qapps/Warehouse/Inventory/Availability/Summary?appRoot=Warehouse&productId=BOSS_WH_LOTTED",
+      "target": ""
+    },
+    {
+      "text": "info\nLot-tracked sealant",
+      "href": "/qapps/Warehouse/Inventory/Product360/Summary?appRoot=Warehouse&productId=BOSS_WH_LOTTED",
+      "target": ""
+    },
+    {
+      "text": "BOSS_WH_LOT_EAST",
+      "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_WH_LOT_EAST",
+      "target": ""
+    },
+    {
+      "text": "BOSS_WH_LOT_AVAIL",
+      "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_WH_LOT_AVAIL",
+      "target": ""
+    },
+    {
+      "text": "BOSS_WH_LOT_HOLD",
+      "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_WH_LOT_HOLD",
+      "target": ""
+    }
+  ],
+  "inputs": []
+}

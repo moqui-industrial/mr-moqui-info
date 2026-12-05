@@ -1,0 +1,38 @@
+{
+  "user": "manufacturing.operate",
+  "route": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail/Quantities?workEffortId=100011",
+  "text": "100011\nRetest December 5 1796478197384\nDemo Product One-One · planned 6, good 0, remaining 6 · Assembly line A\nDue 2026-12-05 14:43\nReleased 2026-12-05 13:43 · revision 4\nIn Progress\nconversion_path\nLifecycle\nmore_horiz\nMore\narrow_drop_down\nOverview\nComponents\nMaterials\nOperations\nQuantities\nCosts\nBy-products\nQuality\nCost close\nNotes and files\nChanges\n6 of Demo Product One-One are still to produce (target 6, good 0, loss 0); receive them, record their loss, or finish the remainder with an approved loss\nadd_task\nRecord quantities\ndelete_sweep\nRecord loss\nlabel\nLabels\nOutput plan\nexpand_less\nProduct\nPlanned\nGood\nHeld\nProcess loss\nScrap\nRework\nRemaining\nOver\nUnit\nDemo Product One-One · Output\n6\n0\n0\n0\n0\n0\n6\n0\nOTH_ea\nMaterials\nexpand_less\nRequired material against what was issued less unused returns; scrap in work in process does not lower what is required.\nComponent\nRequired\nIssued\nReturned\nScrapped\nTo issue\nUnit\nDemo Sub Assembly One\n6\n6\n0\n0\n0\nOTH_ea\nDemo Sub Assembly Two\n12\n12\n0\n0\n0\nOTH_ea\nDemo Raw Material 1\n25.2\n25.2\n0\n0\n0\nOTH_ea\nLosses\nexpand_less\nNo loss recorded.\nQuantity events\nexpand_less\nNo quantity recorded yet.",
+  "buttons": [
+    "menu",
+    "All applications",
+    "Manufacturing\narrow_drop_down",
+    "Work orders\narrow_drop_down",
+    "search\nSearch\nCtrl K",
+    "add",
+    "today",
+    "chat",
+    "notifications",
+    "mail",
+    "forum",
+    "phone_missed",
+    "MO",
+    "Collapse the menu",
+    "conversion_path\nLifecycle",
+    "more_horiz\nMore\narrow_drop_down",
+    "add_task\nRecord quantities",
+    "delete_sweep\nRecord loss",
+    "label\nLabels",
+    "expand_less",
+    "expand_less",
+    "expand_less",
+    "expand_less"
+  ],
+  "links": [
+    {
+      "text": "label\nLabels",
+      "href": "/apps/Manufacturing/WorkOrders/WorkOrderDetail/OutputLabels?workEffortId=100011&renderMode=html-print&lastStandalone=true",
+      "target": "_blank"
+    }
+  ],
+  "inputs": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "commons-contacts-prints",
+  "user": "john.doe",
+  "ok": true,
+  "steps": [
+    {
+      "step": "Commons/Contacts",
+      "href": "/apps/Commons/Contacts/List?renderMode=html-print&find=Y&scope=all",
+      "openedInNewWindow": true,
+      "title": "",
+      "firstLines": [
+        "Contacts · All contacts",
+        "Name\tOrganization\tEmail\tPhone",
+        "Accounting Demo Company\tOrganization"
+      ]
+    },
+    {
+      "step": "Commons/Contacts/ContactDetail?partyId=ORG_ZIZI_JD",
+      "href": "/apps/Commons/Contacts/ContactDetail?partyId=ORG_ZIZI_JD&tab=overview&renderMode=html-print",
+      "openedInNewWindow": true,
+      "title": "",
+      "firstLines": [
+        "Joe Developer",
+        "Person · ORG_ZIZI_JD",
+        "Organization\tZiziwork Services"
+      ]
+    },
+    {
+      "step": "CustomerService/Customers/ContactDetail?partyId=CustJqp",
+      "href": "/apps/Commons/Contacts/ContactDetail?partyId=CustJqp&tab=overview&renderMode=html-print",
+      "openedInNewWindow": true,
+      "title": "",
+      "firstLines": [
+        "Joe Public",
+        "Person · CustJqp",
+        "Contact info\tjoe@public.com (Email · Primary Address)"
+      ]
+    }
+  ]
+}

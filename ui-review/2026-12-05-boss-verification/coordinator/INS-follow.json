@@ -1,0 +1,171 @@
+{
+  "actor": "insights.distributor",
+  "steps": [
+    {
+      "action": "Firing rule opens own dataset",
+      "href": "/qapps/Insights/Settings/DataReadiness?source=boss-service-breaches",
+      "path": "/qapps/Insights/Settings/DataReadiness?source=boss-service-breaches",
+      "heading": "Settings\nData readiness\nData readiness\n\nA source is stale 1 day after its last rebuild. Checked 2026-12-05 13:47\n\nOrganization\narrow_drop_down\nOwner\narrow_drop_down\nSource\nState\narrow_drop_down\nFind\nSource\n\t\nOwner\n\t\nState\n\t\nExplanation\n\t\nLast rebuilt"
+    },
+    {
+      "action": "Map source",
+      "path": "/qapps/Insights/Flows/FlowMap",
+      "text": "Flow map\nMaps\nCustomer flow\nprint\nPrint\nOpen here by default\nMap\nCustomer flow (Suite template)\narrow_drop_down\nCounts for\narrow_drop_down\nCounts\nShown\narrow_drop_down\nApply\n\nSuite template · Every organization · version 1. Counts as of 2026-12-05 13:47. A count is its own list's and counts are not added together; an arrow is the usual next step, not a promise that every case takes it.\n\nFrom a customer finding us to a paid order and the service after it: who does each step, where its work waits and where to read more. Copy it for your organization to rename steps and link your own procedures.\n\nCustomer\nexpand_less\n\nWhat the customer does.\n\nFinds us\nInformation\nThen: Quote and negotiate, Shops in a store\nSales and stores\nexpand_less\n\nQuoting, the stores and their orders.\n\nQuote and negotiate\nInformation\nThen: Places an order\nShops in a store\nInformation\nThen: Places an order\nPlaces an order\nInformation\nThen: Payment checked\nPayment checked\nInformation\nThen: Order approved\nOrder approved\nInformation\nThen: Pick and pack\nWarehouse\nexpand_less\n\nPicking, packing, shipping and returned goods.\n\nPick and pack\nInformation\nThen: Ship\nShip\nInformation\nThen: Invoice\nReturned goods received\nInformation\nThen: Refund or credit\nAccounting\nexpand_less\n\nInvoices, payments and refunds.\n\nInvoice\nInformation\nThen: Payment received\nPayment received\nInformation\nThen: Refund or credit\nRefund or credit\nInformation\nCustomer service\nexpand_less\n\nCases, returns and warranty.\n\nHelp and questions\nInformation\nThen: Return or exchange\nReturn or exchange\nInformation\nThen: Returned goods received\nStep\nexpand_less\n\nChoose a step to read what it means, where its work waits and its procedure.\n\nSteps in order\nexpand_less\n#\n\t\nStep\n\t\nLane\n\t\nWaiting\n\t\n\n\n1\n\t\nFinds us\n\t\nCustomer\n\t\nInformation\n\t\n \n\n\n2\n\t\nQuote and negotiate\n\t\nSales and stores\n\t\nInformation\n\t\n \n\n\n3\n\t\nShops in a store\n\t\nSales and stores\n\t\nInformation\n\t\n \n\n\n4\n\t\nPlaces an order\n\t\nSales and stores\n\t\nInformation\n\t\n \n\n\n5\n\t\nPayment checked\n\t\nSales and stores\n\t\nInformation\n\t\n \n\n\n6\n\t\nOrder approved\n\t\nSales and stores\n\t\nInformation\n\t\n \n\n\n7\n\t\nPick and pack\n\t\nWarehouse\n\t\nInformation\n\t\n \n\n\n8\n\t\nShip\n\t\nWarehouse\n\t\nInformation\n\t\n \n\n\n9\n\t\nReturned goods received\n\t\nWarehouse\n\t\nInformation\n\t\n \n\n\n10\n\t\nInvoice\n\t\nAccounting\n\t\nInformation\n\t\n \n\n\n11\n\t\nPayment received\n\t\nAccounting\n\t\nInformation\n\t\n \n\n\n12\n\t\nRefund or credit\n\t\nAccounting\n\t\nInformation\n\t\n \n\n\n13\n\t\nHelp and questions\n\t\nCustomer service\n\t\nInformation\n\t\n \n\n\n14\n\t\nReturn or exchange\n\t\nCustomer service\n\t\nInformation",
+      "links": [
+        {
+          "label": "print Print",
+          "href": "/apps/Insights/Flows/FlowMap?definitionId=insights-flowmap-customer&renderMode=html-print",
+          "target": "_blank"
+        },
+        {
+          "label": "Finds us",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=find-us&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Quote and negotiate",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=quote&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Shops in a store",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=shop&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Places an order",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=order&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Payment checked",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=payment&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Order approved",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=approve&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Pick and pack",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=pick&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Ship",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=ship&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Returned goods received",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=returned-goods&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Invoice",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=invoice&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Payment received",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=paid&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Refund or credit",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=refund&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Help and questions",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=case&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Return or exchange",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=return&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Finds us",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=find-us&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Quote and negotiate",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=quote&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Shops in a store",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=shop&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Places an order",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=order&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Payment checked",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=payment&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Order approved",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=approve&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Pick and pack",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=pick&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Ship",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=ship&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Returned goods received",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=returned-goods&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Invoice",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=invoice&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Payment received",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=paid&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Refund or credit",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=refund&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Help and questions",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=case&definitionId=insights-flowmap-customer",
+          "target": ""
+        },
+        {
+          "label": "Return or exchange",
+          "href": "/qapps/Insights/Flows/FlowMap?stepId=return&definitionId=insights-flowmap-customer",
+          "target": ""
+        }
+      ]
+    },
+    {
+      "action": "Map print",
+      "href": "/apps/Insights/Flows/FlowMap?definitionId=insights-flowmap-customer&renderMode=html-print",
+      "path": "/apps/Insights/Flows/FlowMap?definitionId=insights-flowmap-customer&renderMode=html-print",
+      "sourcePath": "/qapps/Insights/Flows/FlowMap",
+      "printText": "Customer flow\nPrint\nOpen here by default\nMap\tCustomer flow (Suite template)\n\t\nCounts for\t\n\t\nCounts\tShown\n\t\nSuite template · Every organization · version 1. Counts as of 2026-12-05 13:47. A count is its own list's and counts are not added together; an arrow is the usual ",
+      "characters": 2240
+    }
+  ]
+}

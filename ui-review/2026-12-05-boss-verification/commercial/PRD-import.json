@@ -1,0 +1,23 @@
+{
+  "actor": "catalog.edit",
+  "rows": [
+    {
+      "href": "/apps/Products/ProductImport/Index/results?appRoot=Products&operationKey=BOSS_IMPORT_SAMPLE_RUN&pageIndex=0&targetId=catalog&errorsOnly=false",
+      "label": "download\nAll results CSV",
+      "status": 200,
+      "mime": "text/csv;charset=UTF-8",
+      "headers": "﻿\"productId\",\"productName\",\"amountUomId\",\"Import result\",\"Import error\",\"Target ID\"",
+      "rows": 2,
+      "filename": "attachment; filename=\"catalog-import-results.csv\"; filename*=utf-8''catalog-import-results.csv"
+    },
+    {
+      "href": "/apps/Products/ProductImport/Index/results?appRoot=Products&operationKey=BOSS_IMPORT_SAMPLE_RUN&pageIndex=0&targetId=catalog&errorsOnly=true",
+      "label": "download\nError CSV",
+      "status": 200,
+      "mime": "text/csv;charset=UTF-8",
+      "headers": "﻿\"productId\",\"productName\",\"amountUomId\",\"Import result\",\"Import error\",\"Target ID\"",
+      "rows": 1,
+      "filename": "attachment; filename=\"catalog-import-errors.csv\"; filename*=utf-8''catalog-import-errors.csv"
+    }
+  ]
+}

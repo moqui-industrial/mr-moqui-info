@@ -1,0 +1,81 @@
+[
+  {
+    "user": "manufacturing.plan",
+    "route": "Manufacturing/Home?plantId=ZIRET_WH",
+    "targets": [
+      {
+        "caption": "Open\n4\nassignment",
+        "link": "/qapps/Manufacturing/WorkOrders/Find",
+        "opened": "/qapps/Manufacturing/WorkOrders/Find",
+        "body": "Work orders\nadd\nNew work order\nplay_circle\nReady\nschedule\nLate\nblock\nBlocked\nperson\nMine\nDisassembly\nundo\nexpand_less\nview_list\nview_kanban\ncalendar_month\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\ndownload\nExport\narrow_drop_down\n1-4 / 4\nmore_vert\nWork order\nName\nProduct\nPlanned\nGood\nRemaining\nDue\nPlant or line\nReadiness\nStatus\nBOSS_MFG_RUN_Q\nWelded frames\nDemo Product One-One\n2\n0\n2\n2026-11-06 22:00\nAssembly line A\nIn Progress\nBOSS_MFG_RUN_A\nDemo assemblies\n0\n0\n2026-11-12 22:00\nAssembly line A\nDraft\nIn Planning\n100011\nRetest December 5 1796478197384\nDemo Product One-One\n6\n0\n6\n2026-12-05 14:43\nAssembly line A\nIn Progress\nBOSS_WH_RUN\nCoated filters\nCoated filter\n4\n0\n4\nZiziwork Retail Warehou",
+        "related": []
+      },
+      {
+        "caption": "In progress\n2\npending_actions",
+        "link": "/qapps/Manufacturing/WorkOrders/Find?statusId=WeInProgress",
+        "opened": "/qapps/Manufacturing/WorkOrders/Find?statusId=WeInProgress",
+        "body": "Work orders\nadd\nNew work order\nplay_circle\nReady\nschedule\nLate\nblock\nBlocked\nperson\nMine\nDisassembly\nundo\nexpand_less\nview_list\nview_kanban\ncalendar_month\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\ndownload\nExport\narrow_drop_down\n1-2 / 2\nStatus: Running\nclear\nmore_vert\nWork order\nName\nProduct\nPlanned\nGood\nRemaining\nDue\nPlant or line\nReadiness\nStatus\nBOSS_MFG_RUN_Q\nWelded frames\nDemo Product One-One\n2\n0\n2\n2026-11-06 22:00\nAssembly line A\nIn Progress\n100011\nRetest December 5 1796478197384\nDemo Product One-One\n6\n0\n6\n2026-12-05 14:43\nAssembly line A\nIn Progress\n1-2 / 2",
+        "related": []
+      },
+      {
+        "caption": "Late\n2\nschedule",
+        "link": "/qapps/Manufacturing/WorkOrders/Find?late=Y",
+        "opened": "/qapps/Manufacturing/WorkOrders/Find?late=Y",
+        "body": "Work orders\nadd\nNew work order\nplay_circle\nReady\nschedule\nLate\nblock\nBlocked\nperson\nMine\nDisassembly\nundo\nexpand_less\nview_list\nview_kanban\ncalendar_month\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\ndownload\nExport\narrow_drop_down\n1-2 / 2\nmore_vert\nWork order\nName\nProduct\nPlanned\nGood\nRemaining\nDue\nPlant or line\nReadiness\nStatus\nBOSS_MFG_RUN_Q\nWelded frames\nDemo Product One-One\n2\n0\n2\n2026-11-06 22:00\nAssembly line A\nIn Progress\nBOSS_MFG_RUN_A\nDemo assemblies\n0\n0\n2026-11-12 22:00\nAssembly line A\nDraft\nIn Planning\n1-2 / 2",
+        "related": []
+      }
+    ],
+    "source": "Manufacturing\nPlant\nZiziwork Retail Warehouse\ncancel\narrow_drop_down\nChoose plant\nOpen\n4\nassignment\nIn progress\n2\npending_actions\nLate\n2\nschedule\nShort\n0\nproduction_quantity_limits\nCompleted this month\n0\ntask_alt\nThis month at Ziziwork Retail Warehouse\nassessment\nReports\nexpand_less\nCompleted\n0\ntask_alt\nOn-time completion\nNot calculable\nevent_available\nOEE\nNot calculable\nspeed\nUtilization\n0.3%\ndonut_large\nScrap rate\nNo output\ndelete_sweep\nOn-time completion: No completed work order with a due da",
+    "available": [
+      {
+        "text": "Open\n4\nassignment",
+        "href": "/qapps/Manufacturing/WorkOrders/Find",
+        "target": ""
+      },
+      {
+        "text": "In progress\n2\npending_actions",
+        "href": "/qapps/Manufacturing/WorkOrders/Find?statusId=WeInProgress",
+        "target": ""
+      },
+      {
+        "text": "Late\n2\nschedule",
+        "href": "/qapps/Manufacturing/WorkOrders/Find?late=Y",
+        "target": ""
+      },
+      {
+        "text": "BOSS_MFG_RUN_Q · Welded frames",
+        "href": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail?workEffortId=BOSS_MFG_RUN_Q",
+        "target": ""
+      },
+      {
+        "text": "BOSS_MFG_RUN_A · Demo assemblies",
+        "href": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail?workEffortId=BOSS_MFG_RUN_A",
+        "target": ""
+      },
+      {
+        "text": "100011 · Retest December 5 1796478197384",
+        "href": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail?workEffortId=100011",
+        "target": ""
+      },
+      {
+        "text": "BOSS_WH_RUN · Coated filters",
+        "href": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail?workEffortId=BOSS_WH_RUN",
+        "target": ""
+      }
+    ]
+  },
+  {
+    "user": "manufacturing.plan",
+    "route": "Manufacturing/WorkOrders/WorkOrderDetail/Components?workEffortId=100011",
+    "targets": [],
+    "source": "100011\nRetest December 5 1796478197384\nDemo Product One-One · planned 6, good 0, remaining 6 · Assembly line A\nDue 2026-12-05 14:43\nReleased 2026-12-05 13:43 · revision 4\nIn Progress\nconversion_path\nLifecycle\nmore_horiz\nMore\narrow_drop_down\nOverview\nComponents\nMaterials\nOperations\nQuantities\nCosts\nBy-products\nQuality\nCost close\nNotes and files\nChanges\nComponents · 3\nexpand_less\nManual issue · When the operation starts\nComponent\nOperation\nRequired\nIssued\nReturned\nRemaining\nFree\nStock\nHeld\nDEMO_SA",
+    "available": []
+  },
+  {
+    "user": "manufacturing.plan",
+    "route": "Manufacturing/Settings/ProductionSettings",
+    "targets": [],
+    "source": "",
+    "available": []
+  }
+]

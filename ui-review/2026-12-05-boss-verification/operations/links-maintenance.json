@@ -1,0 +1,93 @@
+[
+  {
+    "user": "maint.admin",
+    "route": "Maintenance/Reports/Overview",
+    "targets": [
+      {
+        "caption": "Work status · backlog now\n6\nhandyman",
+        "link": "/qapps/Maintenance/Reports/WorkStatusReport",
+        "opened": "/qapps/Maintenance/Reports/WorkStatusReport",
+        "body": "Overview\nWork status\nPM compliance\nCost report\nWork status\nThe work orders opened, completed and cancelled in the period, and the backlog at its end: what was open, overdue and unassigned then.\nprint\nPrint\nevent\nFrom\nevent\nAs of\nGroup by\nTeam\narrow_drop_down\nOrganization\narrow_drop_down\nFacility\narrow_drop_down\nEquipment\narrow_drop_down\nTeam\narrow_drop_down\nSource\narrow_drop_down\nKind\narrow_drop_down\nShow report\nFrom 2026-11-05 13:55 to 2026-12-05 13:55 · grouped by team. Work orders only: procedures and their steps are not counted. A completion counts once, in the period of its last completion, and only while the order is still complete.\nTotals\nexpand_less\nMeasure\nWork orders\nOpened\n10\nCompleted\n4\nCancelled\n0\n",
+        "related": []
+      }
+    ],
+    "source": "Overview\nWork status\nPM compliance\nCost report\nMaintenance reports\nOrganization\narrow_drop_down\nFacility\narrow_drop_down\nevent\nFrom\nevent\nAs of\nShow\nWork status · backlog now\n6\nhandyman\nPM compliance · on time\n0%\nevent_available\nDowntime · resources down\n1\nbuild_circle\nReports\nexpand_less\nReport\nWhat it answers\nExports\nWork status\nWork orders opened, completed and cancelled in a period, and the backlog, overdue and unassigned at its end.\nCSV\nPM compliance\nPreventive obligations due in a period, ",
+    "available": [
+      {
+        "text": "Work status · backlog now\n6\nhandyman",
+        "href": "/qapps/Maintenance/Reports/WorkStatusReport",
+        "target": ""
+      }
+    ]
+  },
+  {
+    "user": "maint.admin",
+    "route": "Maintenance/Reports/WorkStatusReport",
+    "targets": [
+      {
+        "caption": "print\nPrint",
+        "link": "/apps/Maintenance/Reports/WorkStatusReport?pageNoLimit=true&renderMode=html-print",
+        "opened": "/apps/Maintenance/Reports/WorkStatusReport?pageNoLimit=true&renderMode=html-print",
+        "body": "Work status\nThe work orders opened, completed and cancelled in the period, and the backlog at its end: what was open, overdue and unassigned then.\nPrint\nFrom\nAs of\nGroup by\tTeam\nOrganization\nFacility\nEquipment\nTeam\nSource\nKind\nFrom 2026-11-05 13:55 to 2026-12-05 13:55 · grouped by team. Work orders only: procedures and their steps are not counted. A completion counts once, in the period of its last completion, and only while the order is still complete.\nMeasure\nWork orders\nOpened\n10\nCompleted\n4\nCancelled\n0\nBacklog\n6\nOverdue\n4\nUnassigned\n2\nGroup\nOpened\nCompleted\nCancelled\nBacklog\nOverdue\nUnassigned\nFacilities maintenance\n2\n0\n0\n2\n2\n0\nNo team\n8\n4\n0\n4\n2\n2\n1 - 10 / 10\nWork order\nName\nState at the end\nCounted as\nFor\n",
+        "related": []
+      }
+    ],
+    "source": "Overview\nWork status\nPM compliance\nCost report\nWork status\nThe work orders opened, completed and cancelled in the period, and the backlog at its end: what was open, overdue and unassigned then.\nprint\nPrint\nevent\nFrom\nevent\nAs of\nGroup by\nTeam\narrow_drop_down\nOrganization\narrow_drop_down\nFacility\narrow_drop_down\nEquipment\narrow_drop_down\nTeam\narrow_drop_down\nSource\narrow_drop_down\nKind\narrow_drop_down\nShow report\nFrom 2026-11-05 13:55 to 2026-12-05 13:55 · grouped by team. Work orders only: proce",
+    "available": [
+      {
+        "text": "print\nPrint",
+        "href": "/apps/Maintenance/Reports/WorkStatusReport?pageNoLimit=true&renderMode=html-print",
+        "target": "_blank"
+      }
+    ]
+  },
+  {
+    "user": "maint.admin",
+    "route": "Maintenance/Settings/Readiness",
+    "targets": [],
+    "source": "Settings\nWork policy\nTeams\nLookups\nReadiness\nSetup readiness\nOrganization\narrow_drop_down\nCheck\n2 to look at\nexpand_less\nCheck\nOrganization\nState\nFinding\nFix in\nProcedures\nZiziwork Services\nready\n2 procedures are approved\nResource approvers\nZiziwork Services\nready\nEach of 1 resource approved by people has an approver\nParts issue\nZiziwork Services\nready\n1 of 3 technicians may issue parts\nMaintenance expense\nZiziwork Services\nready\n1 expense mapping is in effect\nLabor costing rates\nZiziwork Servic",
+    "available": []
+  },
+  {
+    "user": "maint.admin",
+    "route": "Maintenance/Settings/Lookups",
+    "targets": [],
+    "source": "Settings\nWork policy\nTeams\nLookups\nReadiness\nLookups\nThe values maintenance work chooses from. A value in use is ended, never deleted: the records that hold it keep it.\nadd\nAdd value\nLookup\nWork types\narrow_drop_down\nInclude ended values\nShow\nValues added and ended\nWork types\nexpand_less\nName\nCode\nOrder\nRecords using it\nState\nAir Filter Replace\n0\nIn use\nedit\nEdit\nevent_busy\nEnd\nBattery Check\n0\nIn use\nedit\nEdit\nevent_busy\nEnd\nBattery Replace\n0\nIn use\nedit\nEdit\nevent_busy\nEnd\nBelt Replacement\n2\nIn",
+    "available": []
+  },
+  {
+    "user": "maint.admin",
+    "route": "Maintenance/Settings/Teams",
+    "targets": [],
+    "source": "Settings\nWork policy\nTeams\nLookups\nReadiness\nTeams\nOrganization\narrow_drop_down\nShow\nA team is People's: it is made, and its members join and leave, in People's organization structure. Being a member grants nothing in Maintenance.\nTeams\nexpand_less\nTeam\nOrganization\nLead\nMembers\nDefaults\nCompressor and field service\nZiziwork Services\nKenji Arakawa\n3\nAssignee Kenji Arakawa, Scope Room 102 Mechanical, Intake +compressors\nFacilities maintenance\nZiziwork Services\n2\nIntake +facilities\nRetail privacy ",
+    "available": []
+  },
+  {
+    "user": "maint.admin",
+    "route": "Maintenance/Requests/Find",
+    "targets": [
+      {
+        "caption": "report_problem\nReport a problem",
+        "link": "/qapps/Commons/ReportProblem",
+        "opened": "/qapps/Commons/ReportProblem",
+        "body": "Equipment or facility\narrow_drop_down\nbarcode_scanner\nOr scan its tag\nWhat is wrong\nDetails\nevent\nSeen at\naccess_time\nUrgency\nNormal\narrow_drop_down\nPhoto\nattach_file\nReport problem",
+        "related": []
+      }
+    ],
+    "source": "Requests\nreport_problem\nReport a problem\ninbox\nUntriaged\nexpand_less\nsearch\nFind Options\nview_column\nColumns\ndownload\nExport\narrow_drop_down\n1-3 / 3\nRequest\nProblem\nEquipment or facility\nReported by\nPriority\nReported\nWork order\nStatus\nBOSS_MNT_REQ_COMP\nCompressor leaking oil\nCompressor C-1\nMaintenance Requester\n2\n2026-11-11 12:50\nSubmitted\nBOSS_MNT_REQ_AHU\nAir handler dripping water\nAir handler AHU-2\nMaintenance Requester\n2\n2026-11-10 13:30\nAir handler coil leak · In Progress\nReviewed\nBOSS_MNT_R",
+    "available": [
+      {
+        "text": "report_problem\nReport a problem",
+        "href": "/qapps/Commons/ReportProblem",
+        "target": ""
+      }
+    ]
+  },
+  {
+    "user": "maint.admin",
+    "route": "Maintenance/WorkOrders/WorkOrderDetail/Overview?workEffortId=BOSS_MNT_WO_AHU",
+    "targets": [],
+    "source": "Work order\nWork orders\nBOSS_MNT_WO_AHU\nAir handler coil leak\nAir handler AHU-2 · Ziziwork Services · Corrective, Corrective Maintenance · priority 2 · Facilities maintenance\nPlanned from 2026-11-11 14:00, due 2026-11-14 23:00 (overdue)\nIn Progress\nplay_arrow\nComplete\nconversion_path\nLifecycle\nvideo_call\nAdd video call\nmore_horiz\nMore\narrow_drop_down\nOverview\nProcedure\nTime\nParts\nPurchasing\nDowntime\nFiles\nConversation\nHistory\nCosts\nWork\nedit\nEdit\nexpand_less\nWater under AHU-2 after the morning st",
+    "available": []
+  }
+]

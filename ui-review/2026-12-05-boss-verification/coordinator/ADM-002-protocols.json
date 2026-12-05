@@ -1,0 +1,103 @@
+[
+  {
+    "path": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=smtpIn",
+    "text": "Protocols\nMail relays\nMail queue\nServer configuration\nServer configuration\n\nThe configuration the protocols run with, and the checks that can be run on them. A value is changed in the deployment's configuration, by whoever operates the server.\n\nProtocol\nMail reception\ncancel\narrow_drop_down\nShow\n\nMail reception: Off · smtp-server@enabled is false\n\nChecks\nexpand_less\nProtocol\n\t\nCheck\n\t\nExpected\n\t\nLast result\n\t\nFinding and time\n\t\n\n\n  Mail reception (Off)\n\t\nConfiguration\n\t\nThe protocol is built, turned on and started, and what it trusts holds\n\t\nNot run\n\t\n\t\nplay_arrow\nRun\n\n\n  Mail reception (Off)\n\t\nListener\n\t\nThe address the server binds accepts a connection from this server\n\t\nNot run\n\t\n\t\nplay_arrow\nRun\nEffective settings\nexpand_less\nSetting\n\t\nProtocol\n\t\nValue\n\t\nFrom\n\t\nA change applies\n\t\nWhat it does\n\t\nHow it is changed\n\n\nSMTP listener\n\t\nMail reception\n\t\nfalse\n\t\nDefault\n\t\nWhile it runs\n\t\nWhether the listener for hosted and shared mail accounts runs; off by default\n\t\nSet moqui_conf__smtp_server__enabled=true (or false) in the environment or runtime/.env, or the attribute in the runtime conf, and reload the conf; it starts or stops at once, and turned off it tells its sessions 421 after 5 seconds\n\n\nSMTP listener port\n\t\nMail reception\n\t\n2525\n\t\nDefault\n\t\nWhile it runs\n\t\nThe port the listener for hosted and shared mail accounts binds while it is on, 2525 by default\n\t\nSet moqui_conf__smtp_server__listen_port in the environment or runtime/.env, or the attribute in the runtime conf, and reload the conf; it binds the new port at once\n\n\nSMTP listener address\n\t\nMail reception\n\t\n127.0.0.1\n\t\nDefault\n\t\nWhile it runs\n\t\nThe address the listener binds; this machine only by default\n\t\nSet moqui_conf__smtp_server__listen_host in the environment or runtime/.env, or the attribute in the runtime conf, and reload the conf; it binds the new address at once\n\n\nGateway addresses allowed\n\t\nMail reception\n\t\nNot set\n\t\nDefault\n\t\nWhile it runs\n\t\nThe addresses and ranges of the edge gateway, the only ones that may deliver; empty never starts the listener\n\t\nSet moqui_conf__smtp_server__allowed_addresses in the environment or runtime/.env, or the attribute in the runtime conf, and reload the conf; each new connection is checked against it\n\n\nGateway authentication name\n\t\nMail reception\n\t\nNot set\n\t\nDefault\n\t\nWhile it runs\n\t\nThe authserv-id of the gateway's Authentication-Results, the only ones kept; empty keeps them all as they came\n\t\nSet moqui_conf__smtp_server__authserv_id in the environment or runtime/.env, or the attribute in the runtime conf, and reload the conf; each new connection reads it\n\n\nSMTP greeting name\n\t\nMail reception\n\t\nNot set\n\t\nDefault\n\t\nWhile it runs\n\t\nThe name in the greeting and the Received field; the public host name when empty\n\t\nSet moqui_conf__smtp_server__hostname in the environment or runtime/.env, or the attribute in the runtime conf, and reload the conf; each new connection reads it (with STARTTLS from runtime/cert it binds again, for the certificate)\n\n\nMail taken from the internet\n\t\nMail reception\n\t\nfalse\n\t\nDefault\n\t\nWhile it runs\n\t\nWhether the listener takes mail from any sender and checks it itself, with no gateway in front\n\t\nSet moqui_conf__smtp_server__internet in the environment or runtime/.env, or the attribute in the runtime conf, and reload the conf; each new connection reads it (it binds again when it turns STARTTLS on or off)\n\n\nSMTP certificate file\n\t\nMail reception\n\t\nNot set\n\t\nDefault\n\t\nWhile it runs\n\t\nThe certificate the listener offers for STARTTLS\n\t\nSet moqui_conf__smtp_server__tls_cert_file in the environment or runtime/.env, or the attribute in the runtime conf, and reload the conf; it binds again with the certificate",
+    "links": []
+  },
+  {
+    "path": "/qapps/Admin/Protocols/Home",
+    "text": "Protocols\nMail relays\nMail queue\nServer configuration\nMail and protocols\n\nWhat this server speaks besides the web: mail, calendars and files for other apps, SSH and Git, chat, calls and phones. Each is turned on in the deployment's configuration; this page says what each is doing. Checked 2026-12-05 13:52.\n\nfact_check\nConfiguration and checks\nalternate_email\nMail accounts in Comms\nnotes\nText blocks in Comms\nReady\n5\ncheck_circle\nFailing or not trusted\n0\nerror\nOff\n8\ntoggle_off\nNot in this build\n2\nblock\nProtocols\noutbox\nMail queue\nexpand_less\nProtocol\n\t\nWhat it is\n\t\nState\n\t\nWhy, and where\n\t\nKnown from\n\t\nOpens\n\n\nOutgoing mail\n\t\nThe mail the instance sends through its relays (SMTP)\n\t\nReady\n\t\n\t\nConfiguration\n\t\n Mail relays\n\n\nMail reception\n\t\nThe SMTP listener that takes mail for hosted and shared accounts from the edge gateway\n\t\nOff\n\t\nsmtp-server@enabled is false\n\t\nStartup\n\t\n Configuration and checks\n\n\nMail accounts\n\t\nPersonal and shared mailboxes read over IMAP and POP3, with a provider's OAuth sign-in\n\t\nReady\n\t\n\t\nConfiguration\n\t\n Mail accounts\n\n\nCalendars, contacts and files\n\t\nCalDAV, CardDAV and WebDAV for desktop and phone apps, on the web address\n\t\nReady\n\t\nListening on tcp 127.0.0.1:8260\n\t\nStartup\n\t\n Configuration and checks\n\n\nSSH and SFTP\n\t\nThe built-in SSH server: SFTP, the terminal client and git over SSH\n\t\nOff\n\t\nssh-server@enabled is false\n\t\nStartup\n\t\n Configuration and checks\n\n\nGit hosting\n\t\nRepositories over HTTPS on the web address (and over SSH, above)\n\t\nReady\n\t\nListening on tcp 127.0.0.1:8260\n\t\nStartup\n\t\n Configuration and checks\n\n\nChat apps\n\t\nXMPP for the users' own chat apps\n\t\nOff\n\t\nxmpp-server@enabled is false\n\t\nStartup\n\t\n Configuration and checks\n\n\nCall media\n\t\nThe media of audio and video calls (WebRTC)\n\t\nReady\n\t\nListening on udp 127.0.0.1:58810, advertised as 127.0.0.1:58810\n\t\nStartup\n\t\n Configuration and checks\n\n\nCall relay\n\t\nTURN, for browsers that cannot reach the call media directly\n\t\nOff\n\t\nmedia-server/turn-server@enabled is false\n\t\nStartup\n\t\n Configuration and checks\n\n\nPhone calls\n\t\nSIP trunks and desk phones; the phone system itself is set up in Voice\n\t\nOff\n\t\nsip-server@enabled is false\n\t\nStartup\n\t\n Configuration and checks\n\n\nCall recording\n\t\nA call's host may record it; every leg is told\n\t\nOff\n\t\ncalls/recording@enabled is not true\n\t\nStartup\n\t\n Configuration and checks\n\n\nLive captions\n\t\nSpeech to text during a call, by the speech provider\n\t\nOff\n\t\ncalls/captions@enabled is not true\n\t\nStartup\n\t\n Configuration and checks\n\n\nAssist presenter\n\t\nA server browser on a call's stage, worked by an agent\n\t\nOff\n\t\ncalls/presenter@enabled is not true\n\t\nConfiguration\n\t\n Configuration and checks\n\n\nLocal speech to text\n\t\nCaptions without a speech provider\n\t\nNot in this build\n\t\nThis build leaves it out (the speech-local feature)\n\t\nBuild\n\t\n  \n\n\nOffice documents\n\t\nEditing documents in an office suite over WOPI\n\t\nNot in this build\n\t\nNo build has it yet\n\t\nBuild\n\t\n  \nTransport health\nexpand_less\nCheck\n\t\nFinding\n\t\nState\n\n\nProtocols\n\t\n5 protocols are running\n\t\nready\n\n\nMesh radios\n\t\nNo mesh radio is attached\n\t\nready\n\n\nServer clock\n\t\nNo mesh radio is attached\n\t\nready\n\n\nMap providers\n\t\nNo map provider is enabled: maps make no outside request\n\t\nready",
+    "links": [
+      {
+        "label": "fact_check Configuration and checks",
+        "href": "/qapps/Admin/Protocols/ServerConfiguration",
+        "target": ""
+      },
+      {
+        "label": "alternate_email Mail accounts in Comms",
+        "href": "/qapps/Comms/Settings/MailAccounts/List",
+        "target": ""
+      },
+      {
+        "label": "notes Text blocks in Comms",
+        "href": "/qapps/Comms/Settings/TextBlocks",
+        "target": ""
+      },
+      {
+        "label": "Failing or not trusted 0 error",
+        "href": "/qapps/Admin/Protocols/ServerConfiguration",
+        "target": ""
+      },
+      {
+        "label": "outbox Mail queue",
+        "href": "/qapps/Admin/Protocols/MailQueue",
+        "target": ""
+      },
+      {
+        "label": "Mail relays",
+        "href": "/qapps/Admin/Protocols/MailRelays",
+        "target": ""
+      },
+      {
+        "label": "Configuration and checks",
+        "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=smtpIn",
+        "target": ""
+      },
+      {
+        "label": "Mail accounts",
+        "href": "/qapps/Comms/Settings/MailAccounts/List",
+        "target": ""
+      },
+      {
+        "label": "Configuration and checks",
+        "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=dav",
+        "target": ""
+      },
+      {
+        "label": "Configuration and checks",
+        "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=ssh",
+        "target": ""
+      },
+      {
+        "label": "Configuration and checks",
+        "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=git",
+        "target": ""
+      },
+      {
+        "label": "Configuration and checks",
+        "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=xmpp",
+        "target": ""
+      },
+      {
+        "label": "Configuration and checks",
+        "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=rtc",
+        "target": ""
+      },
+      {
+        "label": "Configuration and checks",
+        "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=turn",
+        "target": ""
+      },
+      {
+        "label": "Configuration and checks",
+        "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=sip",
+        "target": ""
+      },
+      {
+        "label": "Configuration and checks",
+        "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=recording",
+        "target": ""
+      },
+      {
+        "label": "Configuration and checks",
+        "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=captions",
+        "target": ""
+      },
+      {
+        "label": "Configuration and checks",
+        "href": "/qapps/Admin/Protocols/ServerConfiguration?protocolKey=presenter",
+        "target": ""
+      }
+    ]
+  }
+]

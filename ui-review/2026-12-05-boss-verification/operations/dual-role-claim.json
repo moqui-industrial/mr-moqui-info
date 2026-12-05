@@ -1,0 +1,88 @@
+{
+  "actor": "mnt.spec.walk.agent",
+  "roles": "Assigned case agent with Maintenance administrator groups for the repair organization",
+  "record": {
+    "route": "/qapps/Maintenance/WorkOrders/WorkOrderDetail/Overview?workEffortId=100011",
+    "text": "Work order\nWork orders\n100011\nWarranty repair of serial MNT_SPEC_WALK-SN · claim MNT_SPEC_WALK_CLAIM\nRepair spec unit WALK · Repair spec WALK · Corrective, Warranty repair · priority 5\nCustomer repair for Repair spec customer WALK · claim MNT_SPEC_WALK_CLAIM\nClaim MNT_SPEC_WALK_CLAIM is closed: the repair waits for Customer Service\nComplete\nplay_arrow\nClose\nconversion_path\nLifecycle\nvideo_call\nAdd video call\nmore_horiz\nMore\narrow_drop_down\nOverview\nProcedure\nTime\nParts\nPurchasing\nDowntime\nFiles\nConversation\nHistory\nCosts\nWork\nexpand_less\nReplace the fan mount gasket\nFact\nValue\nEquipment\nRepair spec unit WALK\nOrganization\nRepair spec WALK\nKind\nCorrective\nType\nWarranty repair\nSource\nCustomer repair\nPriority\n5\nEstimated hours\nNot estimated\nStarted\n2026-12-05 14:12\nFinished\n2026-12-05 14:12\nOutcome\nRepaired\nEquipment after the work\nAvailable for use\nMaintenance record\nCompleted\nCustomer repair\nsupport_agent\nOpen the claim\ndescription\nIntervention report\nexpand_less\nClaim MNT_SPEC_WALK_CLAIM is closed: Start and parts wait until Customer Service records it.\nFact\nValue\nCustomer\nRepair spec customer WALK\nClaim\nMNT_SPEC_WALK_CLAIM · Repair spec WALK: the unit trips on start (Completed)\nDecision\nRejected\nCharge\nThe customer agreed\nEquipment\nBOSS_MNT_COMP_MODEL · Air compressor AC-200 · serial MNT_SPEC_WALK-SN\nOwner\nRepair spec customer WALK (the customer keeps it)\nIntervention report\nStored 2026-12-05 14:12\nTeam and technicians\nexpand_less\nAssigned\nAs\nSince\nRepair spec mnt.spec.walk.tech\nTechnician\n2026-12-05 14:12",
+    "buttons": [
+      "menu",
+      "All applications",
+      "Maintenance\narrow_drop_down",
+      "search\nSearch\nCtrl K",
+      "add",
+      "today",
+      "chat",
+      "notifications\n1",
+      "mail",
+      "forum",
+      "phone_missed",
+      "MA",
+      "Collapse the menu",
+      "play_arrow\nClose",
+      "conversion_path\nLifecycle",
+      "video_call\nAdd video call",
+      "more_horiz\nMore\narrow_drop_down",
+      "expand_less",
+      "expand_less",
+      "expand_less"
+    ],
+    "links": [
+      {
+        "text": "support_agent\n Open the claim",
+        "href": "/qapps/CustomerService/Returns/WarrantyAssessment?requestId=MNT_SPEC_WALK_CLAIM",
+        "target": ""
+      },
+      {
+        "text": "description\n Intervention report",
+        "href": "/qapps/Maintenance/WorkOrders/InterventionReport?workEffortId=100011",
+        "target": ""
+      }
+    ],
+    "inputs": []
+  },
+  "link": {
+    "text": "support_agent\n Open the claim",
+    "href": "/qapps/CustomerService/Returns/WarrantyAssessment?requestId=MNT_SPEC_WALK_CLAIM",
+    "target": ""
+  },
+  "destination": {
+    "route": "/qapps/CustomerService/Returns/WarrantyAssessment?requestId=MNT_SPEC_WALK_CLAIM",
+    "text": "Warranty claim\nReturns\nNew return\nWarranty\nWarranty claim MNT_SPEC_WALK_CLAIM\nCase\nRepair spec WALK: the unit trips on start\nRepair spec customer WALK · serial MNT_SPEC_WALK-SN · claimed 2026-12-05 14:12 · with Repair spec mnt.spec.walk.agent\nClosed\nmore_horiz\nMore\narrow_drop_down\nEvidence\nexpand_less\nNo product recorded.\nSerial: serial MNT_SPEC_WALK-SN · owned by Repair spec customer WALK · Delivered\nNo fault described.\nCoverage · not covered · No coverage found\nexpand_less\nShipped 2026-11-05 on order MNT_SPEC_WALK_SO\nAs of the claim's date, 2026-12-05.\nHow it was read\nNo service agreement with a warranty term covers it\nShipped 2026-11-05 on order MNT_SPEC_WALK_SO to Repair spec customer WALK\nThe product had no warranty when it was sold\nNot covered: only goodwill can cover it\nDecisions · 2\nexpand_less\nDecision\nBy\nWhen\nCoverage until\nReason\nCharge\nRevision\nRejected\nRepair spec mnt.spec.walk.agent\n2026-12-05 14:12\n· No agreement or product warranty was found\nOut of warranty: repaired at the customer's cost\n$120.00 · agreed: Email of the front desk\n0 · Current\nRejected\nRepair spec mnt.spec.walk.agent\n2026-12-05 14:12\nOut of warranty: repaired at the customer's cost\n$120.00 · agreed: Phone call\n0 · Superseded\nRepairs and returns\nexpand_less\nRepair 100000 · Completed\nexpand_less\nReplace the fan mount gasket\nWork order 100011 · Complete · finished 2026-12-05 14:12 · Repaired · Repair spec mnt.spec.walk.tech · report stored\nhandyman\nOpen work order\nsend\nSend intervention report",
+    "buttons": [
+      "menu",
+      "All applications",
+      "Customer Service\narrow_drop_down",
+      "search\nSearch\nCtrl K",
+      "add",
+      "today",
+      "chat",
+      "notifications\n1",
+      "mail",
+      "forum",
+      "phone_missed",
+      "MA",
+      "Collapse the menu",
+      "more_horiz\nMore\narrow_drop_down",
+      "expand_less",
+      "expand_less",
+      "expand_less",
+      "expand_less",
+      "expand_less",
+      "handyman\nOpen work order",
+      "send\nSend intervention report"
+    ],
+    "links": [
+      {
+        "text": "Case",
+        "href": "/qapps/CustomerService/Cases/CaseDetail?requestId=MNT_SPEC_WALK_CLAIM",
+        "target": ""
+      },
+      {
+        "text": "handyman\nOpen work order",
+        "href": "/qapps/Maintenance/WorkOrders/WorkOrderDetail/Overview?workEffortId=100011",
+        "target": ""
+      }
+    ],
+    "inputs": []
+  }
+}

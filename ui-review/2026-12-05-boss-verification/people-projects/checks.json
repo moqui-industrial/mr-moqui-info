@@ -1,0 +1,484 @@
+{
+  "framework": "875ee7da8",
+  "boss": "7aff22a0",
+  "mantle": "4667409e",
+  "client": "Supplied release, local fresh database, Chromium and native terminal",
+  "checks": {
+    "targeted_acceptance": {
+      "tests": 29,
+      "failures": 0,
+      "suites": [
+        {
+          "name": "mr-boss.CommonsClientFixtures",
+          "tests": "6",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleExpensesUsable",
+          "tests": "3",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleOffersUsable",
+          "tests": "3",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeoplePayRunsUsable",
+          "tests": "2",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleReviewsUsable",
+          "tests": "4",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleRosterUsable",
+          "tests": "3",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleTrainingUsable",
+          "tests": "4",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.ResourceWalk",
+          "tests": "4",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        }
+      ]
+    },
+    "regression_first": {
+      "tests": 248,
+      "failures": 1,
+      "suites": [
+        {
+          "name": "mr-boss.Billing",
+          "tests": "7",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.Code",
+          "tests": "12",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.Contacts",
+          "tests": "47",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.EventDetail",
+          "tests": "17",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.Files",
+          "tests": "18",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.Knowledge",
+          "tests": "26",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.Notes",
+          "tests": "8",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleAccess",
+          "tests": "16",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleEmployees",
+          "tests": "4",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleExpenses",
+          "tests": "4",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleLeave",
+          "tests": "2",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleOffers",
+          "tests": "2",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeoplePayRuns",
+          "tests": "2",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleReviews",
+          "tests": "3",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleRoster",
+          "tests": "2",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.ProjectDetail",
+          "tests": "8",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.ProjectRequests",
+          "tests": "13",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.ProjectsHome",
+          "tests": "3",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.RecordFiles",
+          "tests": "14",
+          "failures": "1",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.Reports",
+          "tests": "7",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.Resources",
+          "tests": "4",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.Schedules",
+          "tests": "7",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.TimeEntries",
+          "tests": "9",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.WorkItemDetail",
+          "tests": "13",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        }
+      ]
+    },
+    "regression_repeat_with_marble": {
+      "tests": 248,
+      "failures": 0,
+      "suites": [
+        {
+          "name": "mr-boss.Billing",
+          "tests": "7",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.Code",
+          "tests": "12",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.Contacts",
+          "tests": "47",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.EventDetail",
+          "tests": "17",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.Files",
+          "tests": "18",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.Knowledge",
+          "tests": "26",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.Notes",
+          "tests": "8",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleAccess",
+          "tests": "16",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleEmployees",
+          "tests": "4",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleExpenses",
+          "tests": "4",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleLeave",
+          "tests": "2",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleOffers",
+          "tests": "2",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeoplePayRuns",
+          "tests": "2",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleReviews",
+          "tests": "3",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleRoster",
+          "tests": "2",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.ProjectDetail",
+          "tests": "8",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.ProjectRequests",
+          "tests": "13",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.ProjectsHome",
+          "tests": "3",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.RecordFiles",
+          "tests": "14",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.Reports",
+          "tests": "7",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.Resources",
+          "tests": "4",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.Schedules",
+          "tests": "7",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.TimeEntries",
+          "tests": "9",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.WorkItemDetail",
+          "tests": "13",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        }
+      ]
+    },
+    "record_file_regressions": {
+      "tests": 17,
+      "failures": 0,
+      "suites": [
+        {
+          "name": "mr-boss.AccountingIssuedFiles",
+          "tests": "3",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.RecordFiles",
+          "tests": "14",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        }
+      ]
+    },
+    "dedicated_drive_manager_storage_recovery": {
+      "tests": 1,
+      "failures": 0,
+      "suites": [
+        {
+          "name": "pp-verify.TrashRecoveryCheck",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        }
+      ]
+    },
+    "output_links_followup": {
+      "tests": 11,
+      "failures": 0,
+      "suites": [
+        {
+          "name": "mr-boss.CodeReviewWalk",
+          "tests": "6",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "mr-boss.PeopleLifecycleUsable",
+          "tests": "4",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        },
+        {
+          "name": "pp-verify.PreparedOutputs",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0"
+        }
+      ]
+    }
+  },
+  "notes": [
+    "The first regression pass omitted the mr-marble demo image dependency. Linking it and repeating all 24 named regressions passed.",
+    "RecordFiles and AccountingIssuedFiles also passed separately. AccountingIssuedFiles asserted original archived bytes and retained version history.",
+    "A separate test attempted the underlying list service directly as john.doe and received its expected service authorization refusal. In a trusted test context the underlying restore refused the unchanged john.doe Records drive grant with \u201cYou may not change this drive\u201d. On a fresh database a fixture-specific RdpManage grant let the same storage service restore the original bytes. The RequestContent relation remained absent and the restored file did not reappear as an attached document. No group or drive membership was changed on the browser review database.",
+    "The output-link follow-up used CodeReviewWalk and PeopleLifecycleUsable plus one fixture feature to leave a draft offer and an estimate attached to an active approval. The four UI records were checked with the signed-in client approver, project manager, recruiter and HR officer."
+  ]
+}

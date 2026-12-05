@@ -1,0 +1,10 @@
+{
+  "user": "manufacturing.schedule",
+  "source": "Manufacturing/Planning/ProductionSchedule?plantId=ZIRET_WH",
+  "clicked": "printSnapshot",
+  "href": "/qapps/Manufacturing/Planning/ScheduleSnapshot?renderMode=html-print&lastStandalone=true&plantId=ZIRET_WH&fromDay=&days=14",
+  "opened": "/apps/Manufacturing/Planning/ScheduleSnapshot?renderMode=html-print&lastStandalone=true&plantId=ZIRET_WH&fromDay=&days=14",
+  "title": "",
+  "body": "Production schedule snapshot\nZiziwork Retail Warehouse · 2026-12-05 00:00 to 2026-12-19 00:00 · as of 2026-12-05 13:46 (UTC)\n2 operations, 3 conflicts\nWork center\n\t\nSlots\n\t\nWork calendar\n\t\nOffline\n\n\nAssembly line A\n\t\n2\n\t\nYes\n\t\n\n\nAssembly line B\n\t\n1\n\t\nNo work calendar\n\t\nWork center\n\t\nOperation\n\t\nWork order\n\t\nWork order name\n\t\nProduct\n\t\nQuantity\n\t\nStart\n\t\nEnd\n\t\nHours\n\t\nStatus\n\t\nPinned\n\t\nConflicts\n\n\nAssembly line A\n\t\nAssemble\n\t\n100011\n\t\nRetest December 5 1796478197384\n\t\nDemo Product One-One\n\t\n6\n\t\n2026-12-05 12:43\n\t\n2026-12-05 14:43\n\t\n0.3\n\t\nApproved\n\t\n\t\n2 hours of it fall outside Assembly line A's work hours; It ends after Test and pack starts (2026-12-05 12:43)\n\n\nAssembly line B\n\t\nTest and pack\n\t\n100011\n\t\nRetest December 5 1796478197384\n\t\nDemo Product One-One\n\t\n6\n\t\n2026-12-05 12:43\n\t\n2026-12-05 14:43\n\t\n0.4\n\t\nApproved\n\t\n\t\nIt starts before Assemble ends (2026-12-05 14:43)",
+  "pdf": "schedule.pdf"
+}

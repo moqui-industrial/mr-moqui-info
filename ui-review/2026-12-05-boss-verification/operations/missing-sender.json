@@ -1,0 +1,85 @@
+{
+  "actor": "purchasing.buyer",
+  "before": {
+    "route": "/qapps/Purchasing/Sourcing/Award?requestId=100012&step=close",
+    "text": "Award\nRFQs\nQuotes\narrow_back\nRFQ 100012\n100012\nAward \u00b7 Walk award 1796479837880 RFQ\nZiziwork Retail & Wholesale \u00b7 USD \u00b7 1 of 3 answered \u00b7 Step 3 of 3 \u00b7 close the RFQ\nSent\n3 \u00b7 Close RFQ 100012\nexpand_less\nCommon Fasteners Co (quoted) will be cancelled as not awarded. Awarded: Brightline Components on 100051, Ziddleman & Sons Suppliers Inc. on 100052.\nLeft uncovered for the next run: item 01 2\nSupplier\nRegret notice to\nCommon Fasteners Co\nsales@commonfasteners.example.com\nNo address to send from: not sent\nSend the regret notice\nRegret notice\nClose RFQ",
+    "buttons": [
+      "menu",
+      "All applications",
+      "Purchasing\narrow_drop_down",
+      "search\nSearch\nCtrl K",
+      "add",
+      "today",
+      "chat",
+      "notifications",
+      "mail",
+      "forum",
+      "phone_missed",
+      "PB",
+      "Collapse the menu",
+      "expand_less",
+      "Close RFQ"
+    ],
+    "links": [
+      {
+        "text": "arrow_back\n RFQ 100012",
+        "href": "/qapps/Purchasing/Sourcing/QuoteRequestDetail?requestId=100012",
+        "target": ""
+      }
+    ],
+    "inputs": [
+      {
+        "name": "regretMessage",
+        "label": "Regret notice",
+        "value": "Thank you for your quote for our request 100012 (Walk award 1796479837880 RFQ). We have closed this request, and your quote was not selected this time. We appreciate your time and hope to work with you on a future request.\n\nZiziwork Retail & Wholesale",
+        "disabled": false
+      }
+    ]
+  },
+  "fixture": {
+    "id": "100012",
+    "blocked": {
+      "status": 302,
+      "errors": "Error: SENDER_REQUIRED: Ziziwork Retail & Wholesale has no order or primary email address to send the regret notices from; add one or close without them"
+    },
+    "status": "ReqSubmitted",
+    "count": 0
+  },
+  "feedback": " 0.1.0\nSite Map\nwarning\nError: SENDER_REQUIRED: Ziziwork Retail & Wholesale has no order or primary email address to send the regret notices from; add one or close without them\nX\nReview the text each supplier receives",
+  "after": {
+    "route": "/qapps/Purchasing/Sourcing/Award?requestId=100012&step=close",
+    "text": "Award\nRFQs\nQuotes\narrow_back\nRFQ 100012\n100012\nAward \u00b7 Walk award 1796479837880 RFQ\nZiziwork Retail & Wholesale \u00b7 USD \u00b7 1 of 3 answered \u00b7 Step 3 of 3 \u00b7 close the RFQ\nSent\n3 \u00b7 Close RFQ 100012\nexpand_less\nCommon Fasteners Co (quoted) will be cancelled as not awarded. Awarded: Brightline Components on 100051, Ziddleman & Sons Suppliers Inc. on 100052.\nLeft uncovered for the next run: item 01 2\nSupplier\nRegret notice to\nCommon Fasteners Co\nsales@commonfasteners.example.com\nNo address to send from: not sent\nSend the regret notice\nRegret notice\nClose RFQ",
+    "buttons": [
+      "menu",
+      "All applications",
+      "Purchasing\narrow_drop_down",
+      "search\nSearch\nCtrl K",
+      "add",
+      "today",
+      "chat",
+      "notifications",
+      "mail",
+      "forum",
+      "phone_missed",
+      "PB",
+      "Collapse the menu",
+      "expand_less",
+      "Close RFQ"
+    ],
+    "links": [
+      {
+        "text": "arrow_back\n RFQ 100012",
+        "href": "/qapps/Purchasing/Sourcing/QuoteRequestDetail?requestId=100012",
+        "target": ""
+      }
+    ],
+    "inputs": [
+      {
+        "name": "regretMessage",
+        "label": "Regret notice",
+        "value": "Thank you for your quote for our request 100012 (Walk award 1796479837880 RFQ). We have closed this request, and your quote was not selected this time. We appreciate your time and hope to work with you on a future request.\n\nZiziwork Retail & Wholesale",
+        "disabled": false
+      }
+    ]
+  }
+}

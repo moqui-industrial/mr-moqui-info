@@ -1,0 +1,44 @@
+{
+  "user": "maint.cost",
+  "route": "/qapps/Maintenance/WorkOrders/WorkOrderDetail/Costs?workEffortId=BOSS_MNT_WO_AHU",
+  "text": "Work order\nWork orders\nBOSS_MNT_WO_AHU\nAir handler coil leak\nAir handler AHU-2 · Ziziwork Services · Corrective, Corrective Maintenance · priority 2 · Facilities maintenance\nPlanned from 2026-11-11 14:00, due 2026-11-14 23:00 (overdue)\nIn Progress\nconversion_path\nLifecycle\nmore_horiz\nMore\narrow_drop_down\nOverview\nProcedure\nTime\nParts\nPurchasing\nDowntime\nFiles\nConversation\nHistory\nCosts\nCost by currency\nrequest_quote\nCost report\nexpand_less\nCurrency\nParts\nLabor\nOutside service\nTotal\nOrdered, not accepted\nUSD\n$9.75\n$0.00\n$0.00\n$9.75\nApart: 1.5 h not approved yet\nEstimate\nexpand_less\nNot priced: AHU-2 coil gasket has no approved standard cost; Estimated hours with no costing rate\nThe planned parts at their approved standard cost and the estimated hours at the costing rate of the assigned technician. It is worked out when asked and not kept; planned work above the organization's cost threshold, or that cannot be priced, waits for a supervisor.\nSources · 3\nexpand_less\nSource\nStep\nDate\nWhat\nQuantity or hours\nCosting rate\nAmount\nNot counted\nState\nPart issued BOSS_MNT_ISS_AHU\n2026-11-11 16:00\nAHU-2 coil gasket\n2\n$19.50\nNot posted\nPart returned BOSS_MNT_RCT_AHU\n2026-11-11 21:00\nAHU-2 coil gasket\n-1\n-$9.75\nNot posted\nTime BOSS_MNT_TE_AHU1\n2026-11-11 15:00\nMaintenance Technician\n1.5\nNot approved\nNot approved",
+  "buttons": [
+    "menu",
+    "All applications",
+    "Maintenance\narrow_drop_down",
+    "search\nSearch\nCtrl K",
+    "add",
+    "today",
+    "chat",
+    "notifications",
+    "mail",
+    "forum",
+    "phone_missed",
+    "MR",
+    "Collapse the menu",
+    "conversion_path\nLifecycle",
+    "more_horiz\nMore\narrow_drop_down",
+    "request_quote\nCost report",
+    "expand_less",
+    "expand_less",
+    "expand_less"
+  ],
+  "links": [
+    {
+      "text": "request_quote\nCost report",
+      "href": "/qapps/Maintenance/Reports/MaintenanceCostReport",
+      "target": ""
+    },
+    {
+      "text": "Part issued BOSS_MNT_ISS_AHU",
+      "href": "/qapps/Warehouse/Inventory/AssetDetail?assetId=BOSS_MNT_STOCK_GASKET",
+      "target": ""
+    },
+    {
+      "text": "Part returned BOSS_MNT_RCT_AHU",
+      "href": "/qapps/Warehouse/Inventory/AssetDetail?assetId=BOSS_MNT_STOCK_GASKET",
+      "target": ""
+    }
+  ],
+  "inputs": []
+}

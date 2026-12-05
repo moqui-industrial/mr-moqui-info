@@ -1,0 +1,30 @@
+{
+  "id": "people-self-leave",
+  "user": "people.employee",
+  "ok": true,
+  "steps": [
+    {
+      "step": "People/SelfService",
+      "href": "/qapps/People/Time/LeaveRequestDetail?leaveRequestId=100000",
+      "destination": "/qapps/People/Time/LeaveRequestDetail?leaveRequestId=100000",
+      "heading": "Tomas Lindqvist: 2026-12-09"
+    },
+    {
+      "step": "People/Expenses/ExpenseClaims",
+      "href": "/qapps/People/Expenses/ExpenseClaimDetail?invoiceId=100052",
+      "destination": "/qapps/People/Expenses/ExpenseClaimDetail?invoiceId=100052",
+      "heading": "Claim 100052: Trade fair"
+    },
+    {
+      "step": "People/Expenses/ExpenseClaimDetail?invoiceId=100052",
+      "href": "/apps/People/Expenses/ExpenseClaimPrint?invoiceId=100052&renderMode=html-print",
+      "openedInNewWindow": true,
+      "title": "",
+      "firstLines": [
+        "Expense claim 100052 · Tomas Lindqvist",
+        "Ziziwork Retail & Wholesale · December 5, 2026",
+        "Purpose\tTrade fair"
+      ]
+    }
+  ]
+}

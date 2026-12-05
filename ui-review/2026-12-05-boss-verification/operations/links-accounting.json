@@ -1,0 +1,655 @@
+[
+  {
+    "user": "finance.admin",
+    "route": "Accounting/Reports/GeneralLedger?organizationPartyId=BOSS_ACCT_ORG",
+    "targets": [
+      {
+        "caption": "print\nPrint",
+        "link": "/apps/Accounting/Reports/GeneralLedger?organizationPartyId=BOSS_ACCT_ORG&renderMode=html-print",
+        "opened": "/apps/Accounting/Reports/GeneralLedger?organizationPartyId=BOSS_ACCT_ORG&renderMode=html-print",
+        "body": "General ledger\nAccounting Demo Company\nAccount\nDate\nEntry\nCurrency\nDebits\nCredits\nBalance\n110000000\n2026-12-05 06:00\n100008\nUSD\n$55.00\n$0.00\n$55.00\n110000000\n2026-12-05 06:00\n100009\nUSD\n$65.00\n$0.00\n$120.00\n110000000\n2026-12-05 06:00\n100010\nUSD\n$0.00\n$75.00\n$45.00\n110000000\n2026-12-05 06:00\n100011\nUSD\n$100.00\n$0.00\n$145.00\n110000000\n2026-12-05 06:00\n100012\nUSD\n$0.00\n$90.00\n$55.00\n110000000\n2026-12-05 13:43\nBOSS_ACCT_POSTED\nUSD\n$0.00\n$125.00\n-$70.00\n110000000\n2026-12-05 13:43\n100006\nUSD\n$60.00\n$0.00\n-$10.00\n110000000\n2026-12-05 13:43\n100007\nUSD\n$70.00\n$0.00\n$60.00\n110000000\n2026-12-05 13:43\n100021\nUSD\n$0.00\n$25.00\n$35.00\n110000000\n2026-12-05 13:43\n100025\nUSD\n$120.00\n$0.00\n$155.00\n110000000\n2026-12-05 13:43\n10002",
+        "related": []
+      }
+    ],
+    "source": "All reports\nTrial balance\nGeneral ledger\nPartner ledger\nBalance sheet\nIncome statement\nCash flow\nRetained earnings\nFinancial ratios\nAccount balances\nPosted amounts\nAging\nInvoice reconciliation\nBudget variance\nSales analysis\nStock transactions\nchevron_right\nGeneral ledger\nprint\nPrint\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nAccount\narrow_drop_down\nFiscal period\narrow_drop_down\nevent\nFrom\naccess_time\nevent\nThrough\naccess_time\nCurrency\narrow_drop_down\nFacility\narrow_drop_down\nCos",
+    "available": [
+      {
+        "text": "print\nPrint",
+        "href": "/apps/Accounting/Reports/GeneralLedger?organizationPartyId=BOSS_ACCT_ORG&renderMode=html-print",
+        "target": "_blank"
+      }
+    ]
+  },
+  {
+    "user": "finance.admin",
+    "route": "Accounting/Reports/BudgetVariance?organizationPartyId=BOSS_ACCT_ORG",
+    "targets": [],
+    "source": "All reports\nTrial balance\nGeneral ledger\nPartner ledger\nBalance sheet\nIncome statement\nCash flow\nRetained earnings\nFinancial ratios\nAccount balances\nPosted amounts\nAging\nInvoice reconciliation\nBudget variance\nSales analysis\nStock transactions\nchevron_left\nchevron_right\nBudget variance\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nBudget\narrow_drop_down\nPeriod\narrow_drop_down\nAs of\narrow_drop_down\nRun\nChoose a budget and run the report.",
+    "available": []
+  },
+  {
+    "user": "finance.admin",
+    "route": "Accounting/Reports/TrialBalance?organizationPartyId=BOSS_ACCT_ORG",
+    "targets": [
+      {
+        "caption": "print\nPrint",
+        "link": "/apps/Accounting/Reports/TrialBalance?organizationPartyId=BOSS_ACCT_ORG&renderMode=html-print",
+        "opened": "/apps/Accounting/Reports/TrialBalance?organizationPartyId=BOSS_ACCT_ORG&renderMode=html-print",
+        "body": "Trial balance\nAccounting Demo Company\nAccount\nCurrency\nBeginning\nDebits\nCredits\nEnding\nFinished Good Inventory\nUSD\n$0.00\n$128.00\n$48.00\n$80.00\nProduct Sales\nUSD\n$0.00\n$0.00\n$375.00\n-$375.00\nSales Tax Collected\nUSD\n$0.00\n$0.00\n$18.30\n-$18.30\nCash and Equivalent Asset\nUSD\n$0.00\n$800.00\n$315.00\n$485.00\nAccounts Receivable\nUSD\n$0.00\n$1,413.30\n$100.00\n$1,313.30\nGeneral Checking Account\nUSD\n$0.00\n$75.00\n$1,400.00\n-$1,325.00\nService Sales\nUSD\n$0.00\n$25.00\n$1,020.00\n-$995.00\nAccounts Payable - Operating\nUSD\n$0.00\n$1,400.00\n$2,393.00\n-$993.00\nEquipment Unreceived\nUSD\n$0.00\n$0.00\n$24,000.00\n-$24,000.00\nOffice Equipment - Furniture - Fixtures\nUSD\n$0.00\n$24,000.00\n$0.00\n$24,000.00\nFinished Good Unreceived/Unbilled\nUSD\n$0.0",
+        "related": []
+      }
+    ],
+    "source": "All reports\nTrial balance\nGeneral ledger\nPartner ledger\nBalance sheet\nIncome statement\nCash flow\nRetained earnings\nFinancial ratios\nAccount balances\nPosted amounts\nAging\nInvoice reconciliation\nBudget variance\nSales analysis\nStock transactions\nchevron_right\nTrial balance\nprint\nPrint\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nAccount\narrow_drop_down\nFiscal period\narrow_drop_down\nevent\nFrom\naccess_time\nevent\nThrough\naccess_time\nCurrency\narrow_drop_down\nFacility\narrow_drop_down\nCost",
+    "available": [
+      {
+        "text": "print\nPrint",
+        "href": "/apps/Accounting/Reports/TrialBalance?organizationPartyId=BOSS_ACCT_ORG&renderMode=html-print",
+        "target": "_blank"
+      }
+    ]
+  },
+  {
+    "user": "finance.admin",
+    "route": "Accounting/Reports/BalanceSheet?organizationPartyId=BOSS_ACCT_ORG",
+    "targets": [
+      {
+        "caption": "print\nPrint",
+        "link": "/apps/Accounting/Reports/BalanceSheet?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "opened": "/apps/Accounting/Reports/BalanceSheet?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "body": "Balance sheet\nAccounting Demo Company · ACCTDEMO FY2026m12\nAs of 2026-12-05 13:55:12\nACCTDEMO FY2026m12\nLine\nACCTDEMO FY2026m12\nAssets\n$615.30\nCurrent Assets\n$615.30\nAccounts Receivable\n$1,313.30\n121000000 Accounts Receivable\n$1,313.30\nCash and Equivalent\n-$840.00\n110000000 Cash and Equivalent Asset\n$485.00\n111100000 General Checking Account\n-$1,325.00\nInventory Assets\n-$48.00\n141300000 Finished Good Inventory\n$80.00\n149300000 Finished Good Unreceived/Unbilled\n-$128.00\nPrepaid Expense\n$190.00\n216000000 Accounts Payable - Unapplied Payments\n$190.00\nLiabilities\n$1,786.30\nCurrent Liabilities\n$1,786.30\nAccounts Payable\n$993.00\n212000000 Accounts Payable - Operating\n$993.00\nAccrued Expenses\n$18.30\n224000000 Sales Ta",
+        "related": []
+      }
+    ],
+    "source": "All reports\nTrial balance\nGeneral ledger\nPartner ledger\nBalance sheet\nIncome statement\nCash flow\nRetained earnings\nFinancial ratios\nAccount balances\nPosted amounts\nAging\nInvoice reconciliation\nBudget variance\nSales analysis\nStock transactions\nchevron_right\nBalance sheet\nprint\nPrint\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nFiscal period\nACCTDEMO FY2026m12\ncancel\narrow_drop_down\nCompare with\narrow_drop_down\nRun report\nAs of 2026-12-05 13:55:11\nACCTDEMO FY2026m12\ndownload\nExport\n",
+    "available": [
+      {
+        "text": "print\nPrint",
+        "href": "/apps/Accounting/Reports/BalanceSheet?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "target": "_blank"
+      }
+    ]
+  },
+  {
+    "user": "finance.admin",
+    "route": "Accounting/Reports/IncomeStatement?organizationPartyId=BOSS_ACCT_ORG",
+    "targets": [
+      {
+        "caption": "print\nPrint",
+        "link": "/apps/Accounting/Reports/IncomeStatement?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "opened": "/apps/Accounting/Reports/IncomeStatement?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "body": "Income statement\nAccounting Demo Company · ACCTDEMO FY2026m12\nAs of 2026-12-05 13:55:14\nACCTDEMO FY2026m12\nLine\nACCTDEMO FY2026m12\nRevenue\n$1,245.00\nGoods Revenue\n$375.00\n411000000 Product Sales\n$375.00\nServices Revenue\n$870.00\n412000000 Service Sales\n$870.00\nCost of Sales\n-$76.00\nCost of Goods Sold\n-$76.00\n512000000 General Cost of Goods Sold\n-$36.00\nGood Freight Cost\n-$28.00\n519100000 COGS Freight In\n-$28.00\nInventory Shrinkage\n-$12.00\n527000000 Inventory Shrinkage\n-$12.00\nGross profit\n$1,169.00\nOperating Expense\n-$2,465.00\nGeneral and Administrative Expense\n-$2,465.00\nProfessional Services\n-$1,400.00\n649000000 Other Consulting Fees\n-$1,400.00\nFacility Expense\n-$125.00\n611110000 Basic Rent\n-$125.00\nMiscellane",
+        "related": []
+      }
+    ],
+    "source": "All reports\nTrial balance\nGeneral ledger\nPartner ledger\nBalance sheet\nIncome statement\nCash flow\nRetained earnings\nFinancial ratios\nAccount balances\nPosted amounts\nAging\nInvoice reconciliation\nBudget variance\nSales analysis\nStock transactions\nchevron_right\nIncome statement\nprint\nPrint\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nFiscal period\nACCTDEMO FY2026m12\ncancel\narrow_drop_down\nCompare with\narrow_drop_down\nRun report\nAs of 2026-12-05 13:55:13\nACCTDEMO FY2026m12\ndownload\nExpo",
+    "available": [
+      {
+        "text": "print\nPrint",
+        "href": "/apps/Accounting/Reports/IncomeStatement?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "target": "_blank"
+      }
+    ]
+  },
+  {
+    "user": "finance.admin",
+    "route": "Accounting/Reports/CashFlow?organizationPartyId=BOSS_ACCT_ORG",
+    "targets": [
+      {
+        "caption": "print\nPrint",
+        "link": "/apps/Accounting/Reports/CashFlow?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "opened": "/apps/Accounting/Reports/CashFlow?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "body": "Cash flow\nAccounting Demo Company · ACCTDEMO FY2026m12\nAs of 2026-12-05 13:55:15\nACCTDEMO FY2026m12\nLine\nACCTDEMO FY2026m12\nNet income\n-$1,296.00\nCurrent Assets\n-$1,330.30\nAccounts Receivable\n-$1,188.30\n121000000 Accounts Receivable\n-$1,188.30\nInventory Assets\n$48.00\n141300000 Finished Good Inventory\n-$80.00\n149300000 Finished Good Unreceived/Unbilled\n$128.00\nPrepaid Expense\n-$190.00\n216000000 Accounts Payable - Unapplied Payments\n-$190.00\nCurrent Liabilities\n$1,786.30\nAccounts Payable\n$993.00\n212000000 Accounts Payable - Operating\n$993.00\nAccrued Expenses\n$18.30\n224000000 Sales Tax Collected\n$18.30\nUnearned Revenue\n$775.00\n126000000 Accounts Receivable - Unapplied Payments\n$775.00\nNet cash from operating activ",
+        "related": []
+      }
+    ],
+    "source": "All reports\nTrial balance\nGeneral ledger\nPartner ledger\nBalance sheet\nIncome statement\nCash flow\nRetained earnings\nFinancial ratios\nAccount balances\nPosted amounts\nAging\nInvoice reconciliation\nBudget variance\nSales analysis\nStock transactions\nchevron_right\nCash flow\nprint\nPrint\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nFiscal period\nACCTDEMO FY2026m12\ncancel\narrow_drop_down\nCompare with\narrow_drop_down\nRun report\nAs of 2026-12-05 13:55:14\nACCTDEMO FY2026m12\ndownload\nExport\narro",
+    "available": [
+      {
+        "text": "print\nPrint",
+        "href": "/apps/Accounting/Reports/CashFlow?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "target": "_blank"
+      }
+    ]
+  },
+  {
+    "user": "finance.admin",
+    "route": "Accounting/Reports/PartnerLedger?organizationPartyId=BOSS_ACCT_ORG",
+    "targets": [
+      {
+        "caption": "print\nPrint",
+        "link": "/apps/Accounting/Reports/PartnerLedger?invoiceType=receivable&organizationPartyId=BOSS_ACCT_ORG&renderMode=html-print",
+        "opened": "/apps/Accounting/Reports/PartnerLedger?invoiceType=receivable&organizationPartyId=BOSS_ACCT_ORG&renderMode=html-print",
+        "body": "Partner ledger\nOrganization\tBOSS_ACCT_ORG\nSide\tCustomers\nCustomer or supplier\nFiscal period\nFrom\nThrough\nAs of 2026-12-05 13:55:17\nCustomer\nDate\nSource\nAccount\nDebit\nCredit\nBalance\nAnother Company Making Everything\nOpening balance\n$0.00\nAnother Company Making Everything\n2026-11-15\nBOSS_ACCT_CLOSE_INVOICE\nAccounts Receivable\n$125.00\n$125.00\nAnother Company Making Everything\n2026-12-05\nBOSS_ACCT_AR_FINALIZED\nAccounts Receivable\n$125.00\n$250.00\nAnother Company Making Everything\n2026-12-05\n100001\nAccounts Receivable\n$75.00\n$175.00\nAnother Company Making Everything\n2026-12-05\n100001\nAccounts Receivable\n$75.00\n$250.00\nAnother Company Making Everything\nClosing balance\n$325.00\n$75.00\n$250.00\nGranite Peak Supply\nOpening",
+        "related": []
+      }
+    ],
+    "source": "All reports\nTrial balance\nGeneral ledger\nPartner ledger\nBalance sheet\nIncome statement\nCash flow\nRetained earnings\nFinancial ratios\nAccount balances\nPosted amounts\nAging\nInvoice reconciliation\nBudget variance\nSales analysis\nStock transactions\nchevron_right\nPartner ledger\nprint\nPrint\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nSide\nCustomers\nSuppliers\nCustomer or supplier\narrow_drop_down\nFiscal period\narrow_drop_down\nevent\nFrom\nevent\nThrough\nRun report\nAs of 2026-12-05 13:55:16\nvi",
+    "available": [
+      {
+        "text": "print\nPrint",
+        "href": "/apps/Accounting/Reports/PartnerLedger?invoiceType=receivable&organizationPartyId=BOSS_ACCT_ORG&renderMode=html-print",
+        "target": "_blank"
+      }
+    ]
+  },
+  {
+    "user": "finance.admin",
+    "route": "Accounting/Reports/RetainedEarnings?organizationPartyId=BOSS_ACCT_ORG",
+    "targets": [
+      {
+        "caption": "print\nPrint",
+        "link": "/apps/Accounting/Reports/RetainedEarnings?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "opened": "/apps/Accounting/Reports/RetainedEarnings?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "body": "Retained earnings\nAccounting Demo Company · ACCTDEMO FY2026m12\nAs of 2026-12-05 13:55:18\nACCTDEMO FY2026m12\nLine\nACCTDEMO FY2026m12\nRetained earnings at the start\n$0.00\nNet income\n-$1,296.00\nDistributions\n$0.00\nRetained earnings at the end\n-$1,296.00",
+        "related": []
+      }
+    ],
+    "source": "All reports\nTrial balance\nGeneral ledger\nPartner ledger\nBalance sheet\nIncome statement\nCash flow\nRetained earnings\nFinancial ratios\nAccount balances\nPosted amounts\nAging\nInvoice reconciliation\nBudget variance\nSales analysis\nStock transactions\nchevron_right\nRetained earnings\nprint\nPrint\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nFiscal period\nACCTDEMO FY2026m12\ncancel\narrow_drop_down\nCompare with\narrow_drop_down\nRun report\nAs of 2026-12-05 13:55:17\nACCTDEMO FY2026m12\ndownload\nExp",
+    "available": [
+      {
+        "text": "print\nPrint",
+        "href": "/apps/Accounting/Reports/RetainedEarnings?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "target": "_blank"
+      }
+    ]
+  },
+  {
+    "user": "finance.admin",
+    "route": "Accounting/Reports/FinancialRatios?organizationPartyId=BOSS_ACCT_ORG",
+    "targets": [
+      {
+        "caption": "print\nPrint",
+        "link": "/apps/Accounting/Reports/FinancialRatios?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "opened": "/apps/Accounting/Reports/FinancialRatios?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "body": "Financial ratios\nAccounting Demo Company · ACCTDEMO FY2026m12\nAs of 2026-12-05 13:55:19\nACCTDEMO FY2026m12\nRatio\nFormula\nNumerator\nDenominator\nACCTDEMO FY2026m12\nCurrent ratio\nCurrent assets / current liabilities\n$615.30\n$1,786.30\n0.34\nDebt ratio\nTotal liabilities / total assets\n$1,786.30\n$615.30\n2.90\nDebt to equity\nLong-term debt / equity\n$0.00\n$0.00\nUnavailable\nEquity multiplier\nTotal assets / equity\n$615.30\n$0.00\nUnavailable\nInventory turnover\nCost of goods sold / inventory\n$76.00\n-$48.00\n-1.58\nTotal asset turnover\nSales / total assets\n$1,245.00\n$615.30\n2.02\nFixed asset turnover\nSales / net fixed assets\n$1,245.00\n$0.00\nUnavailable\nGross profit margin\nGross profit / sales\n$1,169.00\n$1,245.00\n0.94\nNet profit m",
+        "related": []
+      }
+    ],
+    "source": "All reports\nTrial balance\nGeneral ledger\nPartner ledger\nBalance sheet\nIncome statement\nCash flow\nRetained earnings\nFinancial ratios\nAccount balances\nPosted amounts\nAging\nInvoice reconciliation\nBudget variance\nSales analysis\nStock transactions\nchevron_right\nFinancial ratios\nprint\nPrint\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nFiscal period\nACCTDEMO FY2026m12\ncancel\narrow_drop_down\nCompare with\narrow_drop_down\nRun report\nAs of 2026-12-05 13:55:18\nACCTDEMO FY2026m12\ndownload\nExpo",
+    "available": [
+      {
+        "text": "print\nPrint",
+        "href": "/apps/Accounting/Reports/FinancialRatios?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "target": "_blank"
+      }
+    ]
+  },
+  {
+    "user": "finance.admin",
+    "route": "Accounting/Reports/Aging?organizationPartyId=BOSS_ACCT_ORG",
+    "targets": [],
+    "source": "All reports\nTrial balance\nGeneral ledger\nPartner ledger\nBalance sheet\nIncome statement\nCash flow\nRetained earnings\nFinancial ratios\nAccount balances\nPosted amounts\nAging\nInvoice reconciliation\nBudget variance\nSales analysis\nStock transactions\nchevron_left\nchevron_right\nAging\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nevent\nAs of\nSide\nReceivables\nPayables\nDays a period\nRun report\nOpen on 2026-12-05, by days past due on that day; each currency is totaled on its\nown.\nCurrent · USD\n",
+    "available": []
+  },
+  {
+    "user": "finance.admin",
+    "route": "Accounting/Reports/AccountBalance?organizationPartyId=BOSS_ACCT_ORG",
+    "targets": [
+      {
+        "caption": "print\nPrint",
+        "link": "/apps/Accounting/Reports/AccountBalance?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "opened": "/apps/Accounting/Reports/AccountBalance?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "body": "Account balances\nAccounting Demo Company · ACCTDEMO FY2026m12\nAs of 2026-12-05 13:55:22\nACCTDEMO FY2026\nMonth\nAssets\nLiabilities\nEquity\nRevenue\nExpenses\nNet income\nLast month\n$125.00\n$0.00\n$0.00\n$125.00\n$0.00\n$125.00\nACCTDEMO FY2026m12\n$615.30\n$1,786.30\n$0.00\n$1,245.00\n$2,541.00\n-$1,296.00",
+        "related": []
+      }
+    ],
+    "source": "All reports\nTrial balance\nGeneral ledger\nPartner ledger\nBalance sheet\nIncome statement\nCash flow\nRetained earnings\nFinancial ratios\nAccount balances\nPosted amounts\nAging\nInvoice reconciliation\nBudget variance\nSales analysis\nStock transactions\nchevron_right\nAccount balances\nprint\nPrint\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nFiscal period\nACCTDEMO FY2026m12\ncancel\narrow_drop_down\nRun report\nAs of 2026-12-05 13:55:21\nACCTDEMO FY2026\ndownload\nExport\narrow_drop_down\nMonth\nAssets\n",
+    "available": [
+      {
+        "text": "print\nPrint",
+        "href": "/apps/Accounting/Reports/AccountBalance?organizationPartyId=BOSS_ACCT_ORG&timePeriodId=100008&renderMode=html-print",
+        "target": "_blank"
+      }
+    ]
+  },
+  {
+    "user": "finance.admin",
+    "route": "Accounting/Reports/InvoiceReconciliation?organizationPartyId=BOSS_ACCT_ORG",
+    "targets": [],
+    "source": "All reports\nTrial balance\nGeneral ledger\nPartner ledger\nBalance sheet\nIncome statement\nCash flow\nRetained earnings\nFinancial ratios\nAccount balances\nPosted amounts\nAging\nInvoice reconciliation\nBudget variance\nSales analysis\nStock transactions\nchevron_left\nchevron_right\nInvoice reconciliation\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nFiscal period\narrow_drop_down\nSide\nReceivables\nPayables\nRun report\nChoose an organization and a fiscal period, and run the report.",
+    "available": []
+  },
+  {
+    "user": "finance.admin",
+    "route": "Accounting/Reports/PostedSummary?organizationPartyId=BOSS_ACCT_ORG",
+    "targets": [
+      {
+        "caption": "print\nPrint",
+        "link": "/apps/Accounting/Reports/PostedSummary?organizationPartyId=BOSS_ACCT_ORG&renderMode=html-print",
+        "opened": "/apps/Accounting/Reports/PostedSummary?organizationPartyId=BOSS_ACCT_ORG&renderMode=html-print",
+        "body": "Posted amounts\nOrganization\tBOSS_ACCT_ORG\nFiscal period\nCurrency\nFrom\nThrough\nAs of 2026-12-05 13:55:24\nAccount\nClass\nBefore\nDebits\nCredits\nNet\nAfter\n110000000 Cash and Equivalent Asset\nCash and Equivalent\n$0.00\n$800.00\n$315.00\n$485.00\n$485.00\n111100000 General Checking Account\nCash and Equivalent\n$0.00\n$75.00\n$1,400.00\n-$1,325.00\n-$1,325.00\n121000000 Accounts Receivable\nAccounts Receivable\n$0.00\n$1,413.30\n$100.00\n$1,313.30\n$1,313.30\n126000000 Accounts Receivable - Unapplied Payments\nUnearned Revenue\n$0.00\n$100.00\n$875.00\n-$775.00\n-$775.00\n131100000 Office Equipment - Furniture - Fixtures\nEquipment\n$0.00\n$24,000.00\n$0.00\n$24,000.00\n$24,000.00\n139100000 Equipment Unreceived\nEquipment\n$0.00\n$0.00\n$24,000.00\n-$24,",
+        "related": []
+      }
+    ],
+    "source": "All reports\nTrial balance\nGeneral ledger\nPartner ledger\nBalance sheet\nIncome statement\nCash flow\nRetained earnings\nFinancial ratios\nAccount balances\nPosted amounts\nAging\nInvoice reconciliation\nBudget variance\nSales analysis\nStock transactions\nchevron_right\nPosted amounts\nprint\nPrint\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nFiscal period\narrow_drop_down\nCurrency\narrow_drop_down\nevent\nFrom\nevent\nThrough\nRun report\nAs of 2026-12-05 13:55:23\nview_column\nColumns\nfind_in_page\nSaved ",
+    "available": [
+      {
+        "text": "print\nPrint",
+        "href": "/apps/Accounting/Reports/PostedSummary?organizationPartyId=BOSS_ACCT_ORG&renderMode=html-print",
+        "target": "_blank"
+      }
+    ]
+  },
+  {
+    "user": "finance.admin",
+    "route": "Accounting/Reports/StockTransactions?organizationPartyId=BOSS_ACCT_ORG",
+    "targets": [],
+    "source": "All reports\nTrial balance\nGeneral ledger\nPartner ledger\nBalance sheet\nIncome statement\nCash flow\nRetained earnings\nFinancial ratios\nAccount balances\nPosted amounts\nAging\nInvoice reconciliation\nBudget variance\nSales analysis\nStock transactions\nchevron_left\nStock transactions\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nFiscal period\narrow_drop_down\nFacility\narrow_drop_down\nProduct\narrow_drop_down\nMovements\nAll\nReceipts\nIssues\nCount variances\nPosted only\nRun report\nChoose an organiz",
+    "available": []
+  },
+  {
+    "user": "finance.admin",
+    "route": "Accounting/Receivables/InvoiceDetail?organizationPartyId=BOSS_ACCT_ORG&invoiceId=BOSS_ACCT_CLOSE_INVOICE",
+    "targets": [
+      {
+        "caption": "print\nPrint",
+        "link": "/apps/Accounting/Receivables/InvoicePrint?invoiceId=BOSS_ACCT_CLOSE_INVOICE&organizationPartyId=BOSS_ACCT_ORG&renderMode=html-print",
+        "opened": "/apps/Accounting/Receivables/InvoicePrint?invoiceId=BOSS_ACCT_CLOSE_INVOICE&organizationPartyId=BOSS_ACCT_ORG&renderMode=html-print",
+        "body": "Invoice BOSS_ACCT_CLOSE_INVOICE\nAccounting Demo Company\nBill to\nAnother Company Making Everything\n1350 E. Flamingo Rd.\nLas Vegas 89119\nDate\t2026-11-15\nDue\t2026-12-15 18:00\nTerms\tNet Due in 30 Days\nDescription\tLast month's services, not yet finalized\nLine\tDescription\tQuantity\tPrice\tAmount\n01\tAccounting demo services\t1\t$125.00\t$125.00\n1\t$0.00\t$0.00\nTotal\t$125.00",
+        "related": []
+      }
+    ],
+    "source": "Invoice\nInvoices\nBilling queue\nReceivables workbench\nStatements\nCollections\nDunning\nRecurring invoices\narrow_back\nInvoices\nBOSS_ACCT_CLOSE_INVOICE\nLast month's services, not yet finalized\nSent\nAnother Company Making Everything\n2026-11-15 18:00 · Due 2026-12-15 18:00\nopen_in_new\nSend invoice\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nInvoice total\n$125.00\nApplied\n$0.00\nUnpaid\n$125.00\nOverview\nItems and taxes\nPayments and credits\nOrders\nShipments\nBudget details\nGeneral ledger\nFiles\nConversation\nH",
+    "available": [
+      {
+        "text": "print\nPrint",
+        "href": "/apps/Accounting/Receivables/InvoicePrint?invoiceId=BOSS_ACCT_CLOSE_INVOICE&organizationPartyId=BOSS_ACCT_ORG&renderMode=html-print",
+        "target": "_blank"
+      }
+    ]
+  },
+  {
+    "user": "finance.admin",
+    "route": "Accounting/Payables/Bills?organizationPartyId=BOSS_ACCT_ORG",
+    "targets": [
+      {
+        "caption": "Supplies SUPP-1201",
+        "link": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_OVER&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_OVER",
+        "opened": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_OVER&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_OVER",
+        "body": "Bill\nBills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\narrow_back\nBills\nBOSS_ACCT_BILL_OVER\nSupplies SUPP-1201\nIncoming\nAccounting Demo Supplier\nSupplier reference SUPP-1201 · 2026-12-05 13:43 · Due 2027-01-04 13:43 · Net 30 days\nsend\nSend for approval\npan_tool\nPlace hold\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nBill total\n$3,500.00\nPaid\n$0.00\nUnpaid\n$3,500.00\nOverview\nItems and taxes\nHolds\nMatch\nPayments and credits\nOrders\nReceipts\nBudget details\nGeneral ledger\nFiles\nHistory\nOverview\nexpand_less\nSupplier\nBilled to\nSupplier reference\nBill date\nDue\nPayment terms\nApproval\nDescription",
+        "related": [
+          {
+            "text": "print\nPrint",
+            "href": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_OVER&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_OVER&renderMode=html-print",
+            "target": "_blank"
+          }
+        ],
+        "documents": [
+          {
+            "caption": "print\nPrint",
+            "link": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_OVER&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_OVER&renderMode=html-print",
+            "opened": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_OVER&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_OVER&renderMode=html-print",
+            "body": "Invoice BOSS_ACCT_BILL_OVER\nAccounting Demo Supplier\nBill to\nAccounting Demo Company\nDate\t2026-12-05\nDue\t2027-01-04 13:43\nTerms\tNet 30 days\nReference\tSUPP-1201\nDescription\tSupplies SUPP-1201\nLine\tDescription\tQuantity\tPrice\tAmount\n01\tOffice supplies\t1\t$3,500.00\t$3,500.00\n1\t$0.00\t$0.00\nTotal\t$3,500.00",
+            "related": []
+          }
+        ]
+      },
+      {
+        "caption": "Contract services",
+        "link": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_1099_NOTIN_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_1099_NOTIN_BILL",
+        "opened": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_1099_NOTIN_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_1099_NOTIN_BILL",
+        "body": "Bill\nBills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\narrow_back\nBills\nBOSS_ACCT_1099_NOTIN_BILL\nContract services\nPayment Sent\nDemo Consultant\n2026-12-05 13:43 · Due not set\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nBill total\n$650.00\nPaid\n$650.00\nUnpaid\n$0.00\nOverview\nItems and taxes\nHolds\nMatch\nPayments and credits\nOrders\nReceipts\nBudget details\nGeneral ledger\nFiles\nHistory\nOverview\nexpand_less\nSupplier\nBilled to\nSupplier reference\nBill date\nDue\nPayment terms\nApproval\nDescription",
+        "related": [
+          {
+            "text": "print\nPrint",
+            "href": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_1099_NOTIN_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_1099_NOTIN_BILL&renderMode=html-print",
+            "target": "_blank"
+          }
+        ],
+        "documents": [
+          {
+            "caption": "print\nPrint",
+            "link": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_1099_NOTIN_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_1099_NOTIN_BILL&renderMode=html-print",
+            "opened": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_1099_NOTIN_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_1099_NOTIN_BILL&renderMode=html-print",
+            "body": "Invoice BOSS_ACCT_1099_NOTIN_BILL\nDemo Consultant\nBill to\nAccounting Demo Company\nDate\t2026-12-05 13:43\nDescription\tContract services\nLine\tDescription\tQuantity\tPrice\tAmount\n01\tContract services\t1\t$650.00\t$650.00\n1\t$0.00\t$0.00\nTotal\t$650.00\nBalance due\t$0.00",
+            "related": []
+          }
+        ]
+      },
+      {
+        "caption": "Contract services",
+        "link": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_1099_VENDOR_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_1099_VENDOR_BILL",
+        "opened": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_1099_VENDOR_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_1099_VENDOR_BILL",
+        "body": "Bill\nBills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\narrow_back\nBills\nBOSS_ACCT_1099_VENDOR_BILL\nContract services\nPayment Sent\nDemo Contractor\n2026-12-05 13:43 · Due not set\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nBill total\n$750.00\nPaid\n$750.00\nUnpaid\n$0.00\nOverview\nItems and taxes\nHolds\nMatch\nPayments and credits\nOrders\nReceipts\nBudget details\nGeneral ledger\nFiles\nHistory\nOverview\nexpand_less\nSupplier\nBilled to\nSupplier reference\nBill date\nDue\nPayment terms\nApproval\nDescription",
+        "related": [
+          {
+            "text": "print\nPrint",
+            "href": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_1099_VENDOR_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_1099_VENDOR_BILL&renderMode=html-print",
+            "target": "_blank"
+          }
+        ],
+        "documents": [
+          {
+            "caption": "print\nPrint",
+            "link": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_1099_VENDOR_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_1099_VENDOR_BILL&renderMode=html-print",
+            "opened": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_1099_VENDOR_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_1099_VENDOR_BILL&renderMode=html-print",
+            "body": "Invoice BOSS_ACCT_1099_VENDOR_BILL\nDemo Contractor\n9 Vendor Rd\nOrem 84057\nBill to\nAccounting Demo Company\nDate\t2026-12-05 13:43\nDescription\tContract services\nLine\tDescription\tQuantity\tPrice\tAmount\n01\tContract services\t1\t$750.00\t$750.00\n1\t$0.00\t$0.00\nTotal\t$750.00\nBalance due\t$0.00",
+            "related": []
+          }
+        ]
+      },
+      {
+        "caption": "Freight in on supplies",
+        "link": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_FREIGHT&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_FREIGHT",
+        "opened": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_FREIGHT&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_FREIGHT",
+        "body": "Bill\nBills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\narrow_back\nBills\nBOSS_ACCT_BILL_FREIGHT\nFreight in on supplies\nApproved\nAccounting Demo Freight\nSupplier reference FRT-2001 · 2026-12-05 13:43 · Due not set\npan_tool\nPlace hold\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nBill total\n$28.00\nPaid\n$0.00\nUnpaid\n$28.00\nOverview\nItems and taxes\nHolds\nMatch\nPayments and credits\nOrders\nReceipts\nBudget details\nGeneral ledger\nFiles\nHistory\nOverview\nexpand_less\nSupplier\nBilled to\nSupplier reference\nBill date\nDue\nPayment terms\nApproval\nDescription",
+        "related": [
+          {
+            "text": "print\nPrint",
+            "href": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_FREIGHT&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_FREIGHT&renderMode=html-print",
+            "target": "_blank"
+          }
+        ],
+        "documents": [
+          {
+            "caption": "print\nPrint",
+            "link": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_FREIGHT&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_FREIGHT&renderMode=html-print",
+            "opened": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_FREIGHT&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_FREIGHT&renderMode=html-print",
+            "body": "Invoice BOSS_ACCT_BILL_FREIGHT\nAccounting Demo Freight\nBill to\nAccounting Demo Company\nDate\t2026-12-05\nReference\tFRT-2001\nDescription\tFreight in on supplies\nLine\tDescription\tQuantity\tPrice\tAmount\n01\tFreight in\t1\t$28.00\t$28.00\n1\t$0.00\t$0.00\nTotal\t$28.00",
+            "related": []
+          }
+        ]
+      },
+      {
+        "caption": "Supplies SUPP-1102",
+        "link": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_PRICE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_PRICE",
+        "opened": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_PRICE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_PRICE",
+        "body": "Bill\nBills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\narrow_back\nBills\nBOSS_ACCT_BILL_PRICE\nSupplies SUPP-1102\nIncoming\nAccounting Demo Supplier\nSupplier reference SUPP-1102 · 2026-12-05 13:43 · Due 2027-01-04 13:43 · Net 30 days\nsend\nSend for approval\npan_tool\nPlace hold\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nBill total\n$36.00\nPaid\n$0.00\nUnpaid\n$36.00\nOverview\nItems and taxes\nHolds\nMatch\nPayments and credits\nOrders\nReceipts\nBudget details\nGeneral ledger\nFiles\nHistory\nOverview\nexpand_less\nSupplier\nBilled to\nSupplier reference\nBill date\nDue\nPayment terms\nApproval\nDescription",
+        "related": [
+          {
+            "text": "print\nPrint",
+            "href": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_PRICE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_PRICE&renderMode=html-print",
+            "target": "_blank"
+          }
+        ],
+        "documents": [
+          {
+            "caption": "print\nPrint",
+            "link": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_PRICE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_PRICE&renderMode=html-print",
+            "opened": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_PRICE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_PRICE&renderMode=html-print",
+            "body": "Invoice BOSS_ACCT_BILL_PRICE\nAccounting Demo Supplier\nBill to\nAccounting Demo Company\nDate\t2026-12-05\nDue\t2027-01-04 13:43\nTerms\tNet 30 days\nReference\tSUPP-1102\nDescription\tSupplies SUPP-1102\nLine\tDescription\tQuantity\tPrice\tAmount\n01\tSupplies\t4\t$9.00\t$36.00\n1\t$0.00\t$0.00\nTotal\t$36.00",
+            "related": []
+          }
+        ]
+      },
+      {
+        "caption": "Supplies SUPP-1101",
+        "link": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_MATCH&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_MATCH",
+        "opened": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_MATCH&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_MATCH",
+        "body": "Bill\nBills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\narrow_back\nBills\nBOSS_ACCT_BILL_MATCH\nSupplies SUPP-1101\nIncoming\nAccounting Demo Supplier\nSupplier reference SUPP-1101 · 2026-12-05 13:43 · Due 2027-01-04 13:43 · Net 30 days\nsend\nSend for approval\npan_tool\nPlace hold\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nBill total\n$48.00\nPaid\n$0.00\nUnpaid\n$48.00\nOverview\nItems and taxes\nHolds\nMatch\nPayments and credits\nOrders\nReceipts\nBudget details\nGeneral ledger\nFiles\nHistory\nOverview\nexpand_less\nSupplier\nBilled to\nSupplier reference\nBill date\nDue\nPayment terms\nApproval\nDescription",
+        "related": [
+          {
+            "text": "print\nPrint",
+            "href": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_MATCH&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_MATCH&renderMode=html-print",
+            "target": "_blank"
+          }
+        ],
+        "documents": [
+          {
+            "caption": "print\nPrint",
+            "link": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_MATCH&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_MATCH&renderMode=html-print",
+            "opened": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_MATCH&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_MATCH&renderMode=html-print",
+            "body": "Invoice BOSS_ACCT_BILL_MATCH\nAccounting Demo Supplier\nBill to\nAccounting Demo Company\nDate\t2026-12-05\nDue\t2027-01-04 13:43\nTerms\tNet 30 days\nReference\tSUPP-1101\nDescription\tSupplies SUPP-1101\nLine\tDescription\tQuantity\tPrice\tAmount\n01\tSupplies\t6\t$8.00\t$48.00\n1\t$0.00\t$0.00\nTotal\t$48.00",
+            "related": []
+          }
+        ]
+      },
+      {
+        "caption": "Supplies SUPP-1007",
+        "link": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_WORKBENCH&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_WORKBENCH",
+        "opened": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_WORKBENCH&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_WORKBENCH",
+        "body": "Bill\nBills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\narrow_back\nBills\nBOSS_ACCT_BILL_WORKBENCH\nSupplies SUPP-1007\nApproved\nAccounting Demo Supplier\nSupplier reference SUPP-1007 · 2026-12-05 13:43 · Due 2027-01-04 13:43 · Net 30 days\npan_tool\nPlace hold\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nBill total\n$80.00\nPaid\n$0.00\nUnpaid\n$80.00\nOverview\nItems and taxes\nHolds\nMatch\nPayments and credits\nOrders\nReceipts\nBudget details\nGeneral ledger\nFiles\nHistory\nOverview\nexpand_less\nSupplier\nBilled to\nSupplier reference\nBill date\nDue\nPayment terms\nApproval\nDescription",
+        "related": [
+          {
+            "text": "print\nPrint",
+            "href": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_WORKBENCH&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_WORKBENCH&renderMode=html-print",
+            "target": "_blank"
+          }
+        ],
+        "documents": [
+          {
+            "caption": "print\nPrint",
+            "link": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_WORKBENCH&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_WORKBENCH&renderMode=html-print",
+            "opened": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_WORKBENCH&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_WORKBENCH&renderMode=html-print",
+            "body": "Invoice BOSS_ACCT_BILL_WORKBENCH\nAccounting Demo Supplier\nBill to\nAccounting Demo Company\nDate\t2026-12-05\nDue\t2027-01-04 13:43\nTerms\tNet 30 days\nReference\tSUPP-1007\nDescription\tSupplies SUPP-1007\nLine\tDescription\tQuantity\tPrice\tAmount\n01\tOffice supplies\t1\t$80.00\t$80.00\n1\t$0.00\t$0.00\nTotal\t$80.00",
+            "related": []
+          }
+        ]
+      },
+      {
+        "caption": "Supplies SUPP-1006",
+        "link": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_RUN&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_RUN",
+        "opened": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_RUN&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_RUN",
+        "body": "Bill\nBills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\narrow_back\nBills\nBOSS_ACCT_BILL_RUN\nSupplies SUPP-1006\nApproved\nAccounting Demo Supplier\nSupplier reference SUPP-1006 · 2026-12-05 13:43 · Due 2026-12-05 13:43 · Immediate (Due on Delivery)\npan_tool\nPlace hold\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nBill total\n$120.00\nPaid\n$0.00\nUnpaid\n$120.00\nOverview\nItems and taxes\nHolds\nMatch\nPayments and credits\nOrders\nReceipts\nBudget details\nGeneral ledger\nFiles\nHistory\nOverview\nexpand_less\nSupplier\nBilled to\nSupplier reference\nBill date\nDue\nPayment terms\nApproval\nDescription",
+        "related": [
+          {
+            "text": "print\nPrint",
+            "href": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_RUN&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_RUN&renderMode=html-print",
+            "target": "_blank"
+          }
+        ],
+        "documents": [
+          {
+            "caption": "print\nPrint",
+            "link": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_RUN&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_RUN&renderMode=html-print",
+            "opened": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_RUN&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_RUN&renderMode=html-print",
+            "body": "Invoice BOSS_ACCT_BILL_RUN\nAccounting Demo Supplier\nBill to\nAccounting Demo Company\nDate\t2026-12-05\nDue\t2026-12-05 13:43\nTerms\tImmediate (Due on Delivery)\nReference\tSUPP-1006\nDescription\tSupplies SUPP-1006\nLine\tDescription\tQuantity\tPrice\tAmount\n01\tOffice supplies\t1\t$120.00\t$120.00\n1\t$0.00\t$0.00\nTotal\t$120.00",
+            "related": []
+          }
+        ]
+      },
+      {
+        "caption": "Supplies SUPP-1005",
+        "link": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_DISPUTE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DISPUTE",
+        "opened": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_DISPUTE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DISPUTE",
+        "body": "Bill\nBills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\narrow_back\nBills\nBOSS_ACCT_BILL_DISPUTE\nSupplies SUPP-1005\nApproved\nOn hold\nAccounting Demo Supplier\nSupplier reference SUPP-1005 · 2026-12-05 13:43 · Due 2026-12-05 13:43 · Immediate (Due on Delivery)\npan_tool\nPlace hold\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nOn hold\nexpand_less\nSupplier dispute (John Doe, 2026-12-05 13:43). The bill is not approved or paid until each hold is released.\nSee the holds\nBill total\n$60.00\nPaid\n$0.00\nUnpaid\n$60.00\nOverview\nItems and taxes\nHolds\nMatch\nPayments and credits\nOrders\nReceipts\nBudget details\nGeneral ledger\nFiles\nHistory\nOverview\nexpand_less\nSupplier\nBilled to\nSupplier reference\nBill",
+        "related": [
+          {
+            "text": "print\nPrint",
+            "href": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_DISPUTE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DISPUTE&renderMode=html-print",
+            "target": "_blank"
+          }
+        ],
+        "documents": [
+          {
+            "caption": "print\nPrint",
+            "link": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_DISPUTE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DISPUTE&renderMode=html-print",
+            "opened": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_DISPUTE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DISPUTE&renderMode=html-print",
+            "body": "Invoice BOSS_ACCT_BILL_DISPUTE\nAccounting Demo Supplier\nBill to\nAccounting Demo Company\nDate\t2026-12-05\nDue\t2026-12-05 13:43\nTerms\tImmediate (Due on Delivery)\nReference\tSUPP-1005\nDescription\tSupplies SUPP-1005\nLine\tDescription\tQuantity\tPrice\tAmount\n01\tOffice supplies\t1\t$60.00\t$60.00\n1\t$0.00\t$0.00\nTotal\t$60.00",
+            "related": []
+          }
+        ]
+      },
+      {
+        "caption": "Supplies SUPP-1004",
+        "link": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_DISCOUNT&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DISCOUNT",
+        "opened": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_DISCOUNT&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DISCOUNT",
+        "body": "Bill\nBills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\narrow_back\nBills\nBOSS_ACCT_BILL_DISCOUNT\nSupplies SUPP-1004\nApproved\nAccounting Demo Supplier\nSupplier reference SUPP-1004 · 2026-12-05 13:43 · Due 2027-01-04 13:43 · Net Due in 30 Days, 2% Discount within 10 Days\npan_tool\nPlace hold\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nBill total\n$500.00\nPaid\n$0.00\nUnpaid\n$500.00\nOverview\nItems and taxes\nHolds\nMatch\nPayments and credits\nOrders\nReceipts\nBudget details\nGeneral ledger\nFiles\nHistory\nOverview\nexpand_less\nSupplier\nBilled to\nSupplier reference\nBill date\nDue\nPayment terms\nApproval\nDescription",
+        "related": [
+          {
+            "text": "print\nPrint",
+            "href": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_DISCOUNT&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DISCOUNT&renderMode=html-print",
+            "target": "_blank"
+          }
+        ],
+        "documents": [
+          {
+            "caption": "print\nPrint",
+            "link": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_DISCOUNT&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DISCOUNT&renderMode=html-print",
+            "opened": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_DISCOUNT&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DISCOUNT&renderMode=html-print",
+            "body": "Invoice BOSS_ACCT_BILL_DISCOUNT\nAccounting Demo Supplier\nBill to\nAccounting Demo Company\nDate\t2026-12-05\nDue\t2027-01-04 13:43\nTerms\tNet Due in 30 Days, 2% Discount within 10 Days\nReference\tSUPP-1004\nDescription\tSupplies SUPP-1004\nLine\tDescription\tQuantity\tPrice\tAmount\n01\tOffice supplies\t1\t$500.00\t$500.00\n1\t$0.00\t$0.00\nTotal\t$500.00",
+            "related": []
+          }
+        ]
+      },
+      {
+        "caption": "Supplies SUPP-1003",
+        "link": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_DUE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DUE",
+        "opened": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_DUE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DUE",
+        "body": "Bill\nBills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\narrow_back\nBills\nBOSS_ACCT_BILL_DUE\nSupplies SUPP-1003\nApproved\nAccounting Demo Supplier\nSupplier reference SUPP-1003 · 2026-12-05 13:43 · Due 2026-12-05 13:43 · Immediate (Due on Delivery)\npan_tool\nPlace hold\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nBill total\n$180.00\nPaid\n$0.00\nUnpaid\n$180.00\nOverview\nItems and taxes\nHolds\nMatch\nPayments and credits\nOrders\nReceipts\nBudget details\nGeneral ledger\nFiles\nHistory\nOverview\nexpand_less\nSupplier\nBilled to\nSupplier reference\nBill date\nDue\nPayment terms\nApproval\nDescription",
+        "related": [
+          {
+            "text": "print\nPrint",
+            "href": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_DUE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DUE&renderMode=html-print",
+            "target": "_blank"
+          }
+        ],
+        "documents": [
+          {
+            "caption": "print\nPrint",
+            "link": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_DUE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DUE&renderMode=html-print",
+            "opened": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_DUE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DUE&renderMode=html-print",
+            "body": "Invoice BOSS_ACCT_BILL_DUE\nAccounting Demo Supplier\nBill to\nAccounting Demo Company\nDate\t2026-12-05\nDue\t2026-12-05 13:43\nTerms\tImmediate (Due on Delivery)\nReference\tSUPP-1003\nDescription\tSupplies SUPP-1003\nLine\tDescription\tQuantity\tPrice\tAmount\n01\tOffice supplies\t1\t$180.00\t$180.00\n1\t$0.00\t$0.00\nTotal\t$180.00",
+            "related": []
+          }
+        ]
+      },
+      {
+        "caption": "Supplies SUPP-1002",
+        "link": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_HELD&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_HELD",
+        "opened": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_HELD&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_HELD",
+        "body": "Bill\nBills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\narrow_back\nBills\nBOSS_ACCT_BILL_HELD\nSupplies SUPP-1002\nIncoming\nOn hold\nAccounting Demo Supplier\nSupplier reference SUPP-1002 · 2026-12-05 13:43 · Due 2027-01-04 13:43 · Net 30 days\nsend\nSend for approval\npan_tool\nPlace hold\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nOn hold\nexpand_less\nSupplier dispute (John Doe, 2026-12-05 13:43). The bill is not approved or paid until each hold is released.\nSee the holds\nBill total\n$90.00\nPaid\n$0.00\nUnpaid\n$90.00\nOverview\nItems and taxes\nHolds\nMatch\nPayments and credits\nOrders\nReceipts\nBudget details\nGeneral ledger\nFiles\nHistory\nOverview\nexpand_less\nSupplier\nBilled to\nSupplier reference\n",
+        "related": [
+          {
+            "text": "print\nPrint",
+            "href": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_HELD&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_HELD&renderMode=html-print",
+            "target": "_blank"
+          }
+        ],
+        "documents": [
+          {
+            "caption": "print\nPrint",
+            "link": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_HELD&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_HELD&renderMode=html-print",
+            "opened": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_HELD&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_HELD&renderMode=html-print",
+            "body": "Invoice BOSS_ACCT_BILL_HELD\nAccounting Demo Supplier\nBill to\nAccounting Demo Company\nDate\t2026-12-05\nDue\t2027-01-04 13:43\nTerms\tNet 30 days\nReference\tSUPP-1002\nDescription\tSupplies SUPP-1002\nLine\tDescription\tQuantity\tPrice\tAmount\n01\tOffice supplies\t1\t$90.00\t$90.00\n1\t$0.00\t$0.00\nTotal\t$90.00",
+            "related": []
+          }
+        ]
+      },
+      {
+        "caption": "Supplies SUPP-1001",
+        "link": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_REVIEW&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_REVIEW",
+        "opened": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_REVIEW&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_REVIEW",
+        "body": "Bill\nBills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\narrow_back\nBills\nBOSS_ACCT_BILL_REVIEW\nSupplies SUPP-1001\nReceived\nAccounting Demo Supplier\nSupplier reference SUPP-1001 · 2026-12-05 13:43 · Due 2027-01-04 13:43 · Net 30 days\ntask_alt\nApprove bill\npan_tool\nPlace hold\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nBill total\n$240.00\nPaid\n$0.00\nUnpaid\n$240.00\nOverview\nItems and taxes\nHolds\nMatch\nPayments and credits\nOrders\nReceipts\nBudget details\nGeneral ledger\nFiles\nHistory\nOverview\nexpand_less\nSupplier\nBilled to\nSupplier reference\nBill date\nDue\nPayment terms\nApproval\nDescription",
+        "related": [
+          {
+            "text": "print\nPrint",
+            "href": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_REVIEW&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_REVIEW&renderMode=html-print",
+            "target": "_blank"
+          }
+        ],
+        "documents": [
+          {
+            "caption": "print\nPrint",
+            "link": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_REVIEW&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_REVIEW&renderMode=html-print",
+            "opened": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL_REVIEW&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_REVIEW&renderMode=html-print",
+            "body": "Invoice BOSS_ACCT_BILL_REVIEW\nAccounting Demo Supplier\nBill to\nAccounting Demo Company\nDate\t2026-12-05\nDue\t2027-01-04 13:43\nTerms\tNet 30 days\nReference\tSUPP-1001\nDescription\tSupplies SUPP-1001\nLine\tDescription\tQuantity\tPrice\tAmount\n01\tOffice supplies\t1\t$240.00\t$240.00\n1\t$0.00\t$0.00\nTotal\t$240.00",
+            "related": []
+          }
+        ]
+      },
+      {
+        "caption": "Accounting demo supplier bill",
+        "link": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL",
+        "opened": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL",
+        "body": "Bill\nBills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\narrow_back\nBills\nBOSS_ACCT_BILL\nAccounting demo supplier bill\nIn-Process\nAnother Company Making Everything\n2026-12-05 13:43 · Due not set\ntask_alt\nApprove bill\npan_tool\nPlace hold\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nBill total\n$125.00\nPaid\n$0.00\nUnpaid\n$125.00\nOverview\nItems and taxes\nHolds\nMatch\nPayments and credits\nOrders\nReceipts\nBudget details\nGeneral ledger\nFiles\nHistory\nOverview\nexpand_less\nSupplier\nBilled to\nSupplier reference\nBill date\nDue\nPayment terms\nApproval\nDescription",
+        "related": [
+          {
+            "text": "print\nPrint",
+            "href": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL&renderMode=html-print",
+            "target": "_blank"
+          }
+        ],
+        "documents": [
+          {
+            "caption": "print\nPrint",
+            "link": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL&renderMode=html-print",
+            "opened": "/apps/Accounting/Payables/BillPrint?invoiceId=BOSS_ACCT_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL&renderMode=html-print",
+            "body": "Invoice BOSS_ACCT_BILL\nAnother Company Making Everything\nBill to\nAccounting Demo Company\nDate\t2026-12-05\nDescription\tAccounting demo supplier bill\nLine\tDescription\tQuantity\tPrice\tAmount\n01\tAccounting demo services\t1\t$125.00\t$125.00\n1\t$0.00\t$0.00\nTotal\t$125.00",
+            "related": []
+          }
+        ]
+      }
+    ],
+    "source": "Bills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nChoose organization\nBills\nadd\nNew bill\nupload_file\nUpload bill\nIncoming\nAwaiting approval\nHeld\nApproved\nDue\nOverdue\nCredits\nAll\nAll\nexpand_less\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\ndownload\nExport\narrow_drop_down\n1-14 / 14\nmore_vert\nBill\nSupplier\nSupplier reference\nDue\nTotal\nUnpaid\nStatus\nHold\nSupplies SUPP-1201\nAccounting Demo ",
+    "available": [
+      {
+        "text": "Supplies SUPP-1201",
+        "href": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_OVER&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_OVER",
+        "target": ""
+      },
+      {
+        "text": "Contract services",
+        "href": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_1099_NOTIN_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_1099_NOTIN_BILL",
+        "target": ""
+      },
+      {
+        "text": "Contract services",
+        "href": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_1099_VENDOR_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_1099_VENDOR_BILL",
+        "target": ""
+      },
+      {
+        "text": "Freight in on supplies",
+        "href": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_FREIGHT&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_FREIGHT",
+        "target": ""
+      },
+      {
+        "text": "Supplies SUPP-1102",
+        "href": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_PRICE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_PRICE",
+        "target": ""
+      },
+      {
+        "text": "Supplies SUPP-1101",
+        "href": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_MATCH&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_MATCH",
+        "target": ""
+      },
+      {
+        "text": "Supplies SUPP-1007",
+        "href": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_WORKBENCH&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_WORKBENCH",
+        "target": ""
+      },
+      {
+        "text": "Supplies SUPP-1006",
+        "href": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_RUN&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_RUN",
+        "target": ""
+      },
+      {
+        "text": "Supplies SUPP-1005",
+        "href": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_DISPUTE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DISPUTE",
+        "target": ""
+      },
+      {
+        "text": "Supplies SUPP-1004",
+        "href": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_DISCOUNT&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DISCOUNT",
+        "target": ""
+      },
+      {
+        "text": "Supplies SUPP-1003",
+        "href": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_DUE&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_DUE",
+        "target": ""
+      },
+      {
+        "text": "Supplies SUPP-1002",
+        "href": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_HELD&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_HELD",
+        "target": ""
+      },
+      {
+        "text": "Supplies SUPP-1001",
+        "href": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL_REVIEW&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL_REVIEW",
+        "target": ""
+      },
+      {
+        "text": "Accounting demo supplier bill",
+        "href": "/qapps/Accounting/Payables/BillDetail/Overview?invoiceId=BOSS_ACCT_BILL&organizationPartyId=BOSS_ACCT_ORG&recordId=BOSS_ACCT_BILL",
+        "target": ""
+      }
+    ]
+  },
+  {
+    "user": "finance.admin",
+    "route": "Accounting/Receivables/RecurringInvoices?organizationPartyId=BOSS_ACCT_ORG",
+    "targets": [],
+    "source": "Invoices\nBilling queue\nReceivables workbench\nStatements\nCollections\nDunning\nRecurring invoices\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nChoose organization\nRecurring invoices\nadd\nNew schedule\nInvoice schedules\nexpand_less\nsearch\nFind Options\nSchedule\nParty\nRepeats\nAmount\nNext\nLast made\nLast failure\nState\nOffice sublease\nAnother Company Making Everything · Customer invoice\nEvery month\n$950.00\n2027-01-05\n100002 · 2026-12-05\nActive\nMake draft now\nmore_horiz\nMore\narrow_drop_down\nR",
+    "available": []
+  }
+]

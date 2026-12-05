@@ -1,0 +1,16 @@
+{
+  "actor": "john.doe",
+  "route": "Commerce/Orders/ReturnDetail?returnId=BOSS_WH_RETURN",
+  "links": [
+    {
+      "label": "Joe Q Public",
+      "href": "/qapps/Commerce/Customers/Customer360/Contact?appRoot=Commerce&customerPartyId=CustJqp",
+      "body": "Customer\nCustomers\nSubscriptions\nRequests\nJoe Q Public\n\nCustJqp · Ziziwork Retail Store · Verified account\n\nopen_in_new\nOpen in Customer Service\nmore_horiz\nMore\narrow_drop_down\nOrders\n2\nreceipt_long\nOpen carts\n"
+    },
+    {
+      "label": "open_in_new\nOpen in Customer Service",
+      "href": "/qapps/CustomerService/Returns/ReturnDetail?returnId=BOSS_WH_RETURN",
+      "body": "Return\nReturns\nNew return\nWarranty\nReturn BOSS_WH_RETURN\n\nJoe Q Public · order BOSS_CS_SO_DELIVERED · to Ziziwork Retail Warehouse · entered 30 Sep 2026 23:00 · unassigned\n\nEligible under Retail returns\n\nReques"
+    }
+  ]
+}

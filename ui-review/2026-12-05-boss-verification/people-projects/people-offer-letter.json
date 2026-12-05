@@ -1,0 +1,15 @@
+{
+  "id": "people-offer-letter",
+  "user": "people.payroll",
+  "ok": true,
+  "steps": [
+    {
+      "step": "Hired offer issued letter",
+      "destination": "/apps/People/Staffing/OfferDetail/letter?employmentOfferId=100000",
+      "display": "Open the issued letter",
+      "contentType": "application/pdf",
+      "bytes": 20127,
+      "draftPreview": false
+    }
+  ]
+}

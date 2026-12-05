@@ -1,0 +1,84 @@
+{
+  "id": "projects-reports-print",
+  "user": "john.doe",
+  "ok": true,
+  "steps": [
+    {
+      "step": "Projects/Reports/Time",
+      "href": "/apps/Projects/Reports/Time?criterion1=project&fromDate=2026-11-08&period=week&thruDate=2026-12-05&renderMode=html-print",
+      "openedInNewWindow": true,
+      "title": "",
+      "firstLines": [
+        "Time report",
+        "Print",
+        "From\t2026-11-08"
+      ]
+    },
+    {
+      "step": "Projects/Reports/WorkItems",
+      "href": "/apps/Projects/Reports/WorkItems?fromDate=2026-09-13&groupBy=status&thruDate=2026-12-05&renderMode=html-print",
+      "openedInNewWindow": true,
+      "title": "",
+      "firstLines": [
+        "Work item report",
+        "Print",
+        "Project"
+      ]
+    },
+    {
+      "step": "Projects/Reports/Sprints",
+      "href": "/apps/Projects/Reports/Sprints?rootWorkEffortId=IRON&sprintCount=6&workEffortId=IRON-SP-2&renderMode=html-print",
+      "openedInNewWindow": true,
+      "title": "",
+      "firstLines": [
+        "Sprint report",
+        "Print",
+        "Project\tIronStone Projects (IRON)"
+      ]
+    },
+    {
+      "step": "Projects/Reports/Portfolio",
+      "href": "/apps/Projects/Reports/Portfolio?renderMode=html-print",
+      "openedInNewWindow": true,
+      "title": "",
+      "firstLines": [
+        "Portfolio report",
+        "Print",
+        "Status\tOpen (not closed or cancelled)"
+      ]
+    },
+    {
+      "step": "Projects/Reports/Progress?rootWorkEffortId=IRON",
+      "href": "/apps/Projects/Reports/Progress?depth=1&rootWorkEffortId=IRON&timePerDay=8&renderMode=html-print",
+      "openedInNewWindow": true,
+      "title": "",
+      "firstLines": [
+        "Progress of IronStone Projects",
+        "Print",
+        "Project\tIronStone Projects (IRON)"
+      ]
+    },
+    {
+      "step": "Projects/Reports/Profitability",
+      "href": "/apps/Projects/Reports/Profitability?basis=billable&renderMode=html-print",
+      "openedInNewWindow": true,
+      "title": "",
+      "firstLines": [
+        "Profitability report",
+        "Print",
+        "From (empty: all time)"
+      ]
+    },
+    {
+      "step": "Projects/Reports/Utilization",
+      "href": "/apps/Projects/Reports/Utilization?fromDate=2026-10-12&weeks=8&renderMode=html-print",
+      "openedInNewWindow": true,
+      "title": "",
+      "firstLines": [
+        "Utilization report",
+        "Print",
+        "From the week of\t2026-10-12"
+      ]
+    }
+  ]
+}

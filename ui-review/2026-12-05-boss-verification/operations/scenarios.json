@@ -1,0 +1,154 @@
+[
+  {
+    "suite": "mr-boss.PurchasingReturns",
+    "features": 3,
+    "failures": 0,
+    "cases": [
+      "a new supplier return takes a receipt's quantity with the RMA; past its eligibility, or without buy, it is refused",
+      "SupplierReturns lists the return by view, order and supplier; its html render offers New supplier return",
+      "ReturnDetail shows the eligible receipts and the item by receipt; the buyer authorizes it with the RMA"
+    ]
+  },
+  {
+    "suite": "mr-boss.AccountingClientFixtures",
+    "features": 1,
+    "failures": 0,
+    "cases": [
+      "Accounting browser fixtures use local theme resources without an external font dependency"
+    ]
+  },
+  {
+    "suite": "ops-verify.OperationsFixture",
+    "features": 1,
+    "failures": 0,
+    "cases": [
+      "Provision released production order, supported assembly and authorized roles for browser retest"
+    ]
+  },
+  {
+    "suite": "mr-boss.PurchasingOrders",
+    "features": 5,
+    "failures": 0,
+    "cases": [
+      "the list shows a view's orders with ordered, received, billed and balance apart; a reader sees amounts withheld",
+      "OrderDetail shows a buyer's draft with its lines and draft actions; a reader gets no action and amounts withheld, in the history too",
+      "an order cancelled straight from draft shows only Draft reached and Cancelled at the end (PUR-UI-003)",
+      "the bulk approval approves each order it may and names the one it refuses",
+      "Home counts the drafts and the approved orders not sent, and a buyer's work lists the orders to send"
+    ]
+  },
+  {
+    "suite": "mr-boss.client.AccountingCloseWalk",
+    "features": 1,
+    "failures": 0,
+    "cases": [
+      "close is blocked by the draft invoice and the unfinished statement; once both are dealt with the period closes"
+    ]
+  },
+  {
+    "suite": "mr-boss.client.MaintenanceCorrectiveWalk",
+    "features": 6,
+    "failures": 0,
+    "cases": [
+      "a planner creates corrective work on the compressor and on a room with no equipment, and assigns the technician",
+      "Manufacturing's equipment page shows the compressor available while its work order is only planned",
+      "the technician starts the compressor's work on a phone, records time, and Today lists it with no Mark done",
+      "the technician prints the work order from More, and the Instructions document opens outside the shell",
+      "the technician completes the work with an explicit finish and the supervisor closes it",
+      "offboarding the technician in Admin lists their open work orders under Maintenance for reassignment"
+    ]
+  },
+  {
+    "suite": "mr-boss.PurchasingAwardWalk",
+    "features": 4,
+    "failures": 0,
+    "cases": [
+      "three suppliers quote an RFQ of 12; Common Fasteners' quote in a currency without a rate shows Not comparable",
+      "10 split across two quotes: blocked Brightline's group fails by name, Ziddleman's is placed; the retry places Brightline's",
+      "a double commit of the award answers the first result and places nothing more",
+      "the close cancels Common Fasteners' quote as Not awarded with a regret notice; the 2 uncovered stay for the next run"
+    ]
+  },
+  {
+    "suite": "mr-boss.MaintenancePurchaseWalk",
+    "features": 3,
+    "failures": 0,
+    "cases": [
+      "the planner requests a motor rewind from the work order's Purchasing tab",
+      "Purchasing approves and sources it; the work order, OrderDetail under Maintenance and Purchasing's RequestDetail show it",
+      "at completion the supervisor accepts the service with the technician's photo, once; no order line completes"
+    ]
+  },
+  {
+    "suite": "mr-boss.CustomerServiceWarrantyWalk",
+    "features": 3,
+    "failures": 0,
+    "cases": [
+      "a claim from Delivered items shows coverage from the ship date plus the 12-month term, with its source",
+      "a claim past its coverage is refused as covered, rejected by the agent, and approved as goodwill by the manager",
+      "the covered claim's repair finishing tells the agent and leaves the case open; a replacement goes through a return"
+    ]
+  },
+  {
+    "suite": "ops-verify.RichLabels",
+    "features": 9,
+    "failures": 0,
+    "cases": [
+      "a run for 10 receives 6 good, records 1 process loss and the scrap of an issued component (a cost event, no stock movement) and shows 3 remaining",
+      "scrapping a received and a held output asset of the open run issues each back to the run, not to shrinkage",
+      "a target cut below the good quantity is refused, and a cut to 9 writes a delta that rewrites the lines",
+      "output beyond the overproduction tolerance waits for a supervisor, then is received",
+      "a loss above its reason's threshold waits for a supervisor, who approves it; another is refused",
+      "complete is refused until the quantities reconcile, then succeeds, and a retry posts nothing twice",
+      "Finish remainder records the rest as an approved loss; unissued material needs its variance accepted",
+      "under the completeOnFinalReceipt flag the final output receipt completes the run in the same transaction",
+      "a draft's by-product is planned, estimated by quantity and received at that share (impl-manufacturing P15)"
+    ]
+  },
+  {
+    "suite": "mr-boss.MaintenanceCustomerRepairWalk",
+    "features": 3,
+    "failures": 0,
+    "cases": [
+      "the agent records the customer's consent and adds the repair: it is a work order the technician sees as a customer repair",
+      "the technician starts it, issues a gasket and completes it; the agent is told and the case stays open",
+      "the technician stores the intervention report; the agent sends it to the customer and closes the case herself"
+    ]
+  },
+  {
+    "suite": "mr-boss.WarehouseCounts",
+    "features": 7,
+    "failures": 0,
+    "cases": [
+      "a counter plans and starts a blind count of a bin and enters it without an expected quantity",
+      "a reviewer reviews the count and sees its variance; an adjuster posts it; CountVariance is the reviewer's",
+      "the Due find lists the demo schedule's pick bins, and Home counts the queue and the assignee's work",
+      "Request a count on Assets plans a count of the selected stock; a manager adds a count schedule row",
+      "a post dated in ORG_ZIZI_RETAIL's closed June 2024 is refused whole, and posts when dated now",
+      "the count scan names no quantity, and an immediate posting is not a count",
+      "the count quick create plans a count for the count group, and the reader and count reviewer cannot open it (P18)"
+    ]
+  },
+  {
+    "suite": "ops-verify.CrossRepair",
+    "features": 4,
+    "failures": 0,
+    "cases": [
+      "the agent records the customer's consent and adds the repair: it is a work order the technician sees as a customer repair",
+      "the technician starts it, issues a gasket and completes it; the agent is told and the case stays open",
+      "the technician stores the intervention report; the agent sends it to the customer and closes the case herself",
+      "give the repair technician the same customer service case scope for a browser check"
+    ]
+  },
+  {
+    "suite": "ops-verify.NoSupplierSender",
+    "features": 4,
+    "failures": 0,
+    "cases": [
+      "three suppliers quote an RFQ of 12; Common Fasteners' quote in a currency without a rate shows Not comparable",
+      "10 split across two quotes: blocked Brightline's group fails by name, Ziddleman's is placed; the retry places Brightline's",
+      "a double commit of the award answers the first result and places nothing more",
+      "with no sending address the regret is visibly held and closing with notices retains the open RFQ"
+    ]
+  }
+]

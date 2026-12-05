@@ -1,0 +1,14 @@
+{
+  "key": "ADM-001-backup",
+  "actor": "admin.backup",
+  "viewport": "1440 × 1000",
+  "steps": [
+    {
+      "name": "Backups",
+      "path": "/qapps/Admin/Data/Backups",
+      "text": "Backups\n\nWhat of this instance's data is backed up and how the last backup went, as its run recorded it. Times are in UTC.\n\nA database archive is not the whole instance. The .env file and the field-encryption key are not in it: keep a copy of both with the archives, apart from this server, or an archive cannot be restored to a working instance. Files kept outside the database are not in it either.\n\nCoverage\nbackup\nBack up now\nexpand_less\nDatabase\nNo backup has run yet\nSchedule\nLast run\nLast success\nArchives kept\nOff-site mirror\nRetention\nRestore verified\nNot included in an archive\nNot included\n\t\nWhat that means\n\n\nThe .env file\n\t\nThe instance's settings and secrets (.env) are not in an archive.\n\n\nThe field-encryption key\n\t\nEncrypted fields in an archive cannot be read without the key they were encrypted under, and the key is not in the archive.\n\n\nResource files\n\t\nFiles kept outside the database (the runtime directory's resources and components, an object store) are not in an archive.\n\n\nExternal databases and search servers\n\t\nA database or a search server this process does not run itself is backed up by its own provider, not here.\nArchives\nexpand_less\n\nThe archives on this server, newest first. An archive is the whole instance's data: it is not downloaded here, and restoring one is done on the server, with the instance stopped.\n\nNo archive yet.\n\nArchive\n\t\nDatabase\n\t\nKind\n\t\nKept as\n\t\nMade\n\t\nSize",
+      "links": []
+    }
+  ],
+  "requestErrors": []
+}

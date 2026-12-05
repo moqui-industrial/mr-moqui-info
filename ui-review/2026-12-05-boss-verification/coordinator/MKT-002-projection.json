@@ -1,0 +1,19 @@
+{
+  "component": "mr-mantle",
+  "service": "mantle.work.CalendarDavServices.get#DavObjects",
+  "collection": "projected-MarketingCampaigns",
+  "actor": "Marketing calendar fixture author",
+  "events": [
+    [
+      "DTSTART;VALUE=DATE:20261205",
+      "DTEND;VALUE=DATE:20261222",
+      "SUMMARY:Campaign: Projection recheck Long \u00b7 Planned"
+    ],
+    [
+      "DTSTART;VALUE=DATE:20261221",
+      "DTEND;VALUE=DATE:20261222",
+      "SUMMARY:Campaign: Projection recheck One \u00b7 Planned"
+    ]
+  ],
+  "passed": 1
+}

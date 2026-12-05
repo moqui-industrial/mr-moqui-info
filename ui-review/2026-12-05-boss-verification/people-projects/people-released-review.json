@@ -1,0 +1,24 @@
+{
+  "id": "people-released-review",
+  "user": "people.employee",
+  "ok": true,
+  "steps": [
+    {
+      "step": "People/Performance/ReviewDetail?performanceReviewId=100002",
+      "href": "/apps/People/Performance/ReviewRelease?performanceReviewId=100002&renderMode=html-print&lastStandalone=true",
+      "openedInNewWindow": true,
+      "title": "",
+      "firstLines": [
+        "Ziziwork Retail & Wholesale",
+        "Review of Tomas Lindqvist",
+        "Cycle\tStore Operations 2026"
+      ]
+    },
+    {
+      "step": "People/Performance/Goals?performanceReviewId=100002",
+      "href": "/qapps/People/Performance/ReviewDetail?performanceReviewId=100002",
+      "destination": "/qapps/People/Performance/ReviewDetail?performanceReviewId=100002",
+      "heading": "Review of Tomas Lindqvist"
+    }
+  ]
+}

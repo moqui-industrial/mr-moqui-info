@@ -1,0 +1,30 @@
+{
+  "actor": "customerservice.agent",
+  "method": "Against two isolated databases with the same demo records. On the second instance only the named queue-count provider throws. Reopened the working instance afterward.",
+  "states": {
+    "before": {
+      "assignedThermostat": true,
+      "panels": true,
+      "queueUnavailableText": [],
+      "bodyChars": 884
+    },
+    "outage": {
+      "assignedThermostat": true,
+      "panels": true,
+      "queueUnavailableText": [
+        "Unavailable",
+        "Unavailable",
+        "Unavailable",
+        "Unavailable",
+        "Unavailable"
+      ],
+      "bodyChars": 981
+    },
+    "recovery": {
+      "assignedThermostat": true,
+      "panels": true,
+      "queueUnavailableText": [],
+      "bodyChars": 884
+    }
+  }
+}

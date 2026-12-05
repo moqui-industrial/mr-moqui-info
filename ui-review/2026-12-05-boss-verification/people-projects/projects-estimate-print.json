@@ -1,0 +1,29 @@
+{
+  "id": "projects-estimate-print",
+  "user": "john.doe",
+  "ok": true,
+  "steps": [
+    {
+      "step": "Projects/Projects/ProjectDetail/Money?workEffortId=ACME",
+      "href": "/apps/Projects/Projects/EstimatePrint?workEffortId=ACME&renderMode=html-print",
+      "openedInNewWindow": true,
+      "title": "",
+      "firstLines": [
+        "Ziziwork Services",
+        "Estimate",
+        "Project\tAcme customer portal (ACME)"
+      ]
+    },
+    {
+      "step": "Projects/Billing/OrderDetail?orderId=BOSS_DEMO_ACME_SO",
+      "href": "/apps/Projects/Projects/EstimatePrint?workEffortId=ACME&renderMode=html-print",
+      "openedInNewWindow": true,
+      "title": "",
+      "firstLines": [
+        "Ziziwork Services",
+        "Estimate",
+        "Project\tAcme customer portal (ACME)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "user": "warehouse.manager",
+    "route": "Warehouse/Picking/Picklists?facilityId=ZIRET_WH",
+    "targets": [],
+    "source": "",
+    "available": []
+  },
+  {
+    "user": "warehouse.manager",
+    "route": "Warehouse/Receiving/Receipts?facilityId=ZIRET_WH",
+    "targets": [
+      {
+        "caption": "BOSS_PUR_RCV_SHIP",
+        "link": "/qapps/Warehouse/Receiving/ReceiptDetail?shipmentId=BOSS_PUR_RCV_SHIP",
+        "opened": "/qapps/Warehouse/Receiving/ReceiptDetail?shipmentId=BOSS_PUR_RCV_SHIP",
+        "body": "Shipment\nReceipts\nPutaway\nPurchase receipt BOSS_PUR_RCV_SHIP\nFrom Ziddleman & Sons Suppliers Inc. · to Ziziwork Retail Warehouse · expected 2026-10-25 · Received to each product's location\nScheduled\nOverdue\nmore_horiz\nMore\narrow_drop_down\nItems and sources\nexpand_less\nProduct\nSource line\nExpected\nAccepted\nRejected\nDue\nUnit\nDemo Product One-One\nBOSS_PUR_PO_RCV:01\n10\n0\n0\n10\nReceipts\nexpand_less\nReceived\nProduct\nStock\nLot or serial\nLocation\nStatus\nAccepted\nRejected\nReason\nEntered as\nBy\nNothing is received on this receipt yet.\nFiles\nexpand_less\nopen_in_new\nFiles (0)\nupload\nUpload\nadd_link\nfolder_open\nexpand_less\nNo files yet. Drop files here or use Upload.\nConversation\nexpand_less\nopen_in_new\nChatter\nShipment BOSS_",
+        "related": []
+      }
+    ],
+    "source": "Receipts\nPutaway\nadd\nNew receipt\nschedule\nOverdue\nReceipts\nexpand_less\nview_list\nview_kanban\ncalendar_month\nsearch\nFind Options\nview_column\nColumns\n1-4 / 4\nFacility: Ziziwork Retail Warehouse\nclear\nReceipt\nSource\nFrom\nOrders\nFacility\nExpected\nStatus\nExpected qty\nReceived\nRejected\nDue\nBOSS_PUR_RCV_SHIP\nPurchase receipt\nZiddleman & Sons Suppliers Inc.\nBOSS_PUR_PO_RCV\nZiziwork Retail Warehouse\n2026-10-25\nScheduled\n10\n0\n0\n10\n100051\nPurchase receipt\nZiddleman & Sons Suppliers Inc.\n100055\nZiziwork Ret",
+    "available": [
+      {
+        "text": "BOSS_PUR_RCV_SHIP",
+        "href": "/qapps/Warehouse/Receiving/ReceiptDetail?shipmentId=BOSS_PUR_RCV_SHIP",
+        "target": ""
+      },
+      {
+        "text": "100051",
+        "href": "/qapps/Warehouse/Receiving/ReceiptDetail?shipmentId=100051",
+        "target": ""
+      },
+      {
+        "text": "BOSS_WH_RMA_SHIP",
+        "href": "/qapps/Warehouse/Receiving/ReceiptDetail?shipmentId=BOSS_WH_RMA_SHIP",
+        "target": ""
+      },
+      {
+        "text": "BOSS_WH_SHIP_IN",
+        "href": "/qapps/Warehouse/Receiving/ReceiptDetail?shipmentId=BOSS_WH_SHIP_IN",
+        "target": ""
+      }
+    ]
+  },
+  {
+    "user": "warehouse.manager",
+    "route": "Warehouse/Receiving/Putaway?facilityId=ZIRET_WH",
+    "targets": [
+      {
+        "caption": "print\nPrint putaway sheet",
+        "link": "/apps/Warehouse/Receiving/PutawaySheet?facilityId=ZIRET_WH&renderMode=html-print",
+        "opened": "/apps/Warehouse/Receiving/PutawaySheet?facilityId=ZIRET_WH&renderMode=html-print",
+        "body": "Putaway sheet · Ziziwork Retail Warehouse\n2 waiting · printed 2026-12-05 13:55\nStock\nProduct\nSerial or lot\nFrom\nQuantity\nTo\nDone\nBOSS_WH_LOT_HOLD\nLot-tracked sealant\nLot SEAL-2026-A\n0801\n10\n01020302 · Rule BOSS_WH_PR_SEAL\n[ ]\nBOSS_WH_SER_2\nSerialized scanner\nSerial SCN-1002\n0801\n1\nNo default location or putaway rule applies to Serialized scanner here\n[ ]",
+        "related": []
+      }
+    ],
+    "source": "Receipts\nPutaway\nPut away stock\nYou can see the putaway queue, but putting stock away needs the move permission.\nWaiting to be put away in Ziziwork Retail Warehouse\nprint\nPrint putaway sheet\nexpand_less\nFacility\nZiziwork Retail Warehouse\narrow_drop_down\nFrom\narrow_drop_down\nProduct\narrow_drop_down\nFind\n1-2 / 2\nStock\nProduct\nSerial or lot\nFrom\nQuantity\nStatus\nWaiting\nSuggested\nBOSS_WH_LOT_HOLD\nLot-tracked sealant\nLot SEAL-2026-A\n0801\n10\nOn Hold\n143 days\n01020302 · Rule BOSS_WH_PR_SEAL\nBOSS_WH_SER",
+    "available": [
+      {
+        "text": "print\nPrint putaway sheet",
+        "href": "/apps/Warehouse/Receiving/PutawaySheet?facilityId=ZIRET_WH&renderMode=html-print",
+        "target": "_blank"
+      }
+    ]
+  },
+  {
+    "user": "warehouse.manager",
+    "route": "Warehouse/Counts/Counts?facilityId=ZIRET_WH",
+    "targets": [],
+    "source": "",
+    "available": []
+  },
+  {
+    "user": "warehouse.manager",
+    "route": "Warehouse/Transfers/Transfers?facilityId=ZIRET_WH",
+    "targets": [],
+    "source": "Transfers\nMove\nRepack\nStock requests\nadd\nNew transfer\nhandshake\nCustody at supplier\nschedule\nOverdue\nTransfers\nexpand_less\nview_list\nview_kanban\ncalendar_month\nsearch\nFind Options\nview_column\nColumns\n1-2 / 2\nFacility (either end): Ziziwork Retail Warehouse\nclear\nTransfer\nKind\nFrom\nTo\nShipped\nReceived\nIn transit\nDue\nStatus\nWork and service\nBOSS_WH_SHIP_TRANSFER\nTransfer\nZiziwork Retail Warehouse\nZiziwork Retail East Warehouse\nSent 0 of 6\nReceived 0 of 0\n0\n2026-11-04\nInput\nBOSS_WH_SHIP_SUB\nSubcont",
+    "available": []
+  },
+  {
+    "user": "warehouse.manager",
+    "route": "Warehouse/Returns/Returns?facilityId=ZIRET_WH",
+    "targets": [
+      {
+        "caption": "100000",
+        "link": "/qapps/Warehouse/Returns/ReturnDetail?returnId=100000",
+        "opened": "/qapps/Warehouse/Returns/ReturnDetail?returnId=100000",
+        "body": "Return\nReturns\nSupplier return 100000\nto Ziddleman & Sons Suppliers Inc. · at Ziziwork Retail Warehouse · entered 2026-12-05 13:43 · sent 0 of 2\nApproved\noutbox\nSend back\nItems\nexpand_less\nProduct\nSource\nReason\nStatus\nAuthorized\nSent\nAccepted\nRejected\nSettled\nDemo Product One-One\nReceipt 100051 · stock 100051\n02 Defective · Replace\nApproved\n2\n0\n0\nShipments and receipts\nexpand_less\nShipment\nKind\nStatus\nProgress\n100052\nSupplier return shipment\nInput\nSent 0 of 2\nSettlement\nexpand_less\nNot settled: Accounting settles after inspection. Credits, refunds and replacements are Accounting's; this\nview reads them only.\nFiles\nexpand_less\nopen_in_new\nFiles (0)\nupload\nUpload\nexpand_less\nNo files yet. Drop files here or use U",
+        "related": []
+      }
+    ],
+    "source": "add\nNew return\nmove_to_inbox\nFrom customers\noutbox\nTo suppliers\nReturns\nexpand_less\nsearch\nFind Options\nview_column\nColumns\n1-4 / 4\nFacility: Ziziwork Retail Warehouse\nclear\nReturn\nDirection\nCustomer or supplier\nOrders\nFacility\nAuthorization\nPhysical\nSettled\nDisposition\nEntered\n100000\nTo supplier\nZiddleman & Sons Suppliers Inc.\n100055\nZiziwork Retail Warehouse\nApproved\nSent 0 of 2\n0\n2026-12-05 13:43\nBOSS_WH_SRET\nTo supplier\nZiddleman & Sons Suppliers Inc.\nZiziwork Retail Warehouse\nApproved\nSent ",
+    "available": [
+      {
+        "text": "100000",
+        "href": "/qapps/Warehouse/Returns/ReturnDetail?returnId=100000",
+        "target": ""
+      },
+      {
+        "text": "BOSS_WH_SRET",
+        "href": "/qapps/Warehouse/Returns/ReturnDetail?returnId=BOSS_WH_SRET",
+        "target": ""
+      },
+      {
+        "text": "BOSS_WH_RMA",
+        "href": "/qapps/Warehouse/Returns/ReturnDetail?returnId=BOSS_WH_RMA",
+        "target": ""
+      },
+      {
+        "text": "BOSS_WH_RETURN",
+        "href": "/qapps/Warehouse/Returns/ReturnDetail?returnId=BOSS_WH_RETURN",
+        "target": ""
+      }
+    ]
+  }
+]

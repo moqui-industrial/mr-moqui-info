@@ -1,0 +1,31 @@
+{
+  "id": "projects-mounted-requests",
+  "user": "john.doe",
+  "ok": true,
+  "steps": [
+    {
+      "step": "Purchasing/Requests/RequestDetail?requestId=BOSS_PUR_REQ_A",
+      "title": "Workshop fasteners",
+      "visibleInlineSections": [
+        "Chatter",
+        "Files (0)"
+      ],
+      "commonRequestTabCount": 0,
+      "mount": "/qapps/Purchasing/Requests/RequestDetail?requestId=BOSS_PUR_REQ_A"
+    },
+    {
+      "step": "Sales/Quotes/QuoteRequestDetail?requestId=BOSS_SAL_RFQ_WINGTIP",
+      "title": "Wingtip stockroom shelving",
+      "visibleInlineSections": [
+        "Chatter",
+        "Files (0)"
+      ],
+      "commonRequestTabCount": 0,
+      "mount": "/qapps/Sales/Quotes/QuoteRequestDetail?requestId=BOSS_SAL_RFQ_WINGTIP"
+    },
+    {
+      "step": "Work item Files",
+      "route": "/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-3&tab=files"
+    }
+  ]
+}

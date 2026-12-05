@@ -1,0 +1,24 @@
+{
+  "key": "INS-002",
+  "actor": "insights.distributor",
+  "viewport": "1440 × 1000",
+  "steps": [
+    {
+      "name": "Rule",
+      "path": "/qapps/Insights/Alerts/AlertDetail?definitionId=alert-retail-queue-breaches-172214-bossinsdistributor-mxagpxay",
+      "text": "Retail queue breaches 172214\n\nboss-service-breaches · fires when cases above 0 · tells 2 people\n\nFiring\n\nFires when cases breached their service level in the last hour, by queue, among the organizations its owner reads. A template: copy it in Insights › Business alerts, set the threshold and the audience, then activate it.\n\nLast evaluated 2026-12-05 13:52\n\nscience\nTest\npause\nPause\ndelete\nDelete\nAll alerts\nReading and condition\nexpand_less\nName\nMeasure\ncases\ncancel\narrow_drop_down\nOf each series\nLatest value\narrow_drop_down\nEvaluated\nEvery 5 minutes\narrow_drop_down\nRange read\nThe last hour\narrow_drop_down\nFires when it is\nAbove\narrow_drop_down\nThreshold\nRange from\nRange to\nRecovers at\nPending seconds\nKeep firing seconds\nSave\nAudience\nopen_in_new\nChange audience\nexpand_less\n\nTells 2 people, each in a notification of their own, in the app.\n\n2 of 2 may be told; at most 50 recipients.\n\nPerson\n\t\nHow\n\t\nResult\n\n\nInsights Distributor\n\t\nNamed\n\t\nMay be told\n\n\nInsights Reader\n\t\nNamed\n\t\nMay be told\nState\nexpand_less\n\nThe state of each series as its owner reads it. No data and Error mean the health is not known, never Normal.\n\nSeries\n\t\nState\n\t\nValue\n\t\nSince\n\t\nEvaluated\n\n\nqueue BOSS_CS_Q_PRIVACY\n\t\nFiring\n\t\n1\n\t\n2026-12-05 13:52\n\t\n2026-12-05 13:52\nDeliveries\nexpand_less\n\nEach recipient was told separately; this is the last outcome of each. A failed notification is tried again at the next evaluation.\n\nRecipient\n\t\nTold\n\t\nOutcome\n\t\nWhy\n\t\nWhen\n\n\nInsights Distributor\n\t\nFiring · In the app\n\t\nSent\n\t\n\t\n2026-12-05 13:52\n\n\nInsights Reader\n\t\nFiring · In the app\n\t\nSent\n\t\n\t\n2026-12-05 13:52\nIts source, boss-service-breaches: how fresh and complete it is\nfact_check\n Data readiness",
+      "links": [
+        {
+          "label": "All alerts",
+          "href": "/qapps/Insights/Alerts/Rules",
+          "target": ""
+        },
+        {
+          "label": "fact_check Data readiness",
+          "href": "/qapps/Insights/Settings/DataReadiness?source=boss-service-breaches",
+          "target": ""
+        }
+      ]
+    }
+  ]
+}

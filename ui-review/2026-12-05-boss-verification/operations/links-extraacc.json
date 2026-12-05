@@ -1,0 +1,23 @@
+[
+  {
+    "user": "john.doe",
+    "route": "Accounting/Receivables/RecurringInvoices?organizationPartyId=BOSS_ACCT_ORG",
+    "targets": [
+      {
+        "caption": "event_repeat\nManage in Sales",
+        "link": "/qapps/Sales/Agreements/RecurringOrders?organizationPartyId=BOSS_ACCT_ORG",
+        "opened": "/qapps/Sales/Agreements/RecurringOrders?organizationPartyId=BOSS_ACCT_ORG",
+        "body": "Agreements\nRecurring orders\nSubscriptions\nRecurring orders\nEach one places a copy of its order on its schedule; the copy waits to be approved like any sales order.\nevent_repeat\nNew recurring order\nActive\nPaused\nLast run failed\nEnded\nAll\nsearch\nFind Options\nview_column\nColumns\nNo results found\nOrganization: Accounting Demo Company\nclear\nRecurring order\nCustomer\nSchedule\nNext order\nLast order\nAmount\nState\nOrganization\nNo recurring orders match",
+        "related": []
+      }
+    ],
+    "source": "Invoices\nBilling queue\nReceivables workbench\nStatements\nCollections\nDunning\nRecurring invoices\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nChoose organization\nRecurring invoices\nadd\nNew schedule\nInvoice schedules\nexpand_less\nsearch\nFind Options\nSchedule\nParty\nRepeats\nAmount\nNext\nLast made\nLast failure\nState\nOffice sublease\nAnother Company Making Everything · Customer invoice\nEvery month\n$950.00\n2027-01-05\n100002 · 2026-12-05\nActive\nMake draft now\nmore_horiz\nMore\narrow_drop_down\nR",
+    "available": [
+      {
+        "text": "event_repeat\nManage in Sales",
+        "href": "/qapps/Sales/Agreements/RecurringOrders?organizationPartyId=BOSS_ACCT_ORG",
+        "target": ""
+      }
+    ]
+  }
+]

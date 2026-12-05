@@ -1,0 +1,181 @@
+{
+  "movements": {
+    "csvRows": 4,
+    "xlsxRows": 4,
+    "sheets": [
+      {
+        "name": "MovementList",
+        "rowsIncludingHeaders": 4,
+        "columns": [
+          "Date",
+          "Asset",
+          "Product",
+          "Location",
+          "Lot",
+          "Source",
+          "Document",
+          "On hand change",
+          "Reason",
+          "Correction",
+          "User"
+        ]
+      }
+    ],
+    "equalWithoutTrimming": true,
+    "differences": []
+  },
+  "operations": {
+    "csvRows": 5,
+    "xlsxRows": 5,
+    "sheets": [
+      {
+        "name": "HistoryTotals",
+        "rowsIncludingHeaders": 2,
+        "columns": [
+          "Unit",
+          "Lines",
+          "Expected",
+          "Accepted",
+          "Rejected",
+          "Picked",
+          "Shipped",
+          "Delivered"
+        ]
+      },
+      {
+        "name": "HistoryReport",
+        "rowsIncludingHeaders": 3,
+        "columns": [
+          "Document",
+          "Operation",
+          "Status",
+          "Party",
+          "Facility",
+          "Carrier",
+          "Product",
+          "Expected on",
+          "Actual",
+          "Days late",
+          "Expected",
+          "Accepted",
+          "Rejected",
+          "Picked",
+          "Shipped",
+          "Delivered",
+          "Unit",
+          "Movements"
+        ]
+      }
+    ],
+    "equalWithoutTrimming": true,
+    "differences": []
+  },
+  "places": {
+    "csvRows": 4,
+    "xlsxRows": 4,
+    "sheets": [
+      {
+        "name": "StockTotals",
+        "rowsIncludingHeaders": 2,
+        "columns": [
+          "Unit",
+          "Opening",
+          "Receipts",
+          "Issues",
+          "Adjustments",
+          "Moves",
+          "Closing"
+        ]
+      },
+      {
+        "name": "StockRows",
+        "rowsIncludingHeaders": 2,
+        "columns": [
+          "Product",
+          "Facility",
+          "Location",
+          "Lot",
+          "Owner",
+          "Opening",
+          "Receipts",
+          "Issues",
+          "Adjustments",
+          "Moves",
+          "Closing",
+          "Unit"
+        ]
+      }
+    ],
+    "equalWithoutTrimming": true,
+    "differences": []
+  },
+  "history": {
+    "csvRows": 4,
+    "xlsxRows": 4,
+    "sheets": [
+      {
+        "name": "StockHistory",
+        "rowsIncludingHeaders": 4,
+        "columns": [
+          "Effective",
+          "Recorded",
+          "Movement",
+          "Product",
+          "Location",
+          "Lot",
+          "Quantity",
+          "Balance",
+          "Source",
+          "Asset",
+          "Reason"
+        ]
+      }
+    ],
+    "equalWithoutTrimming": true,
+    "differences": []
+  },
+  "supplier": {
+    "csvRows": 2,
+    "xlsxRows": 2,
+    "sheets": [
+      {
+        "name": "SupplierOffers",
+        "rowsIncludingHeaders": 2,
+        "columns": [
+          "Priced product",
+          "Product",
+          "Supplier",
+          "Supplier item code",
+          "Supplier item name",
+          "Buyer",
+          "Unit price",
+          "Currency",
+          "Minimum",
+          "Increment",
+          "Quantity unit",
+          "Contained quantity",
+          "Contained quantity unit",
+          "Contained product",
+          "Lead days",
+          "Preference",
+          "Recorded rating",
+          "Dropship",
+          "Agreement",
+          "Agreement item",
+          "From",
+          "Through",
+          "State"
+        ]
+      }
+    ],
+    "equalWithoutTrimming": false,
+    "differences": [
+      {
+        "row": 2,
+        "column": 7,
+        "csv": "$9.00",
+        "xlsx": "9"
+      }
+    ]
+  }
+}

@@ -1,0 +1,483 @@
+{
+  "before": {
+    "route": "/qapps/Warehouse/Inventory/ContainerDetail?containerId=ZWH_P199",
+    "text": "Container\nAssets\nMovements\nLots\nContainers\nTraceability\nAdjustments\narrow_back\nContainers\nZWH_P199\nTest pallet P199\nPallet US 40x48in · Serial P199 · Ziziwork Retail Warehouse · 01010502\n2 assets\nmove_down\nMove container\nadd\nPut stock in\nContents\nexpand_less\nAsset\nProduct\nSerial or lot\nOwner\nStatus\nOn hand\nDEMO_SA_1A\nDemo Sub Assembly One\nZiziwork Retail & Wholesale\nAvailable\n100\nTrace\nTake out\nDEMO_SA_2A\nDemo Sub Assembly Two\nZiziwork Retail & Wholesale\nAvailable\n150\nTrace\nTake out",
+    "buttons": [
+      "menu",
+      "All applications",
+      "Warehouse\narrow_drop_down",
+      "search\nSearch\nCtrl K",
+      "add",
+      "today",
+      "chat",
+      "notifications",
+      "mail",
+      "forum",
+      "phone_missed",
+      "WM",
+      "Collapse the menu",
+      "move_down\nMove container",
+      "add\nPut stock in",
+      "expand_less",
+      "Take out",
+      "Take out"
+    ],
+    "links": [
+      {
+        "text": "arrow_back\n Containers",
+        "href": "/qapps/Warehouse/Inventory/Containers",
+        "target": ""
+      },
+      {
+        "text": "DEMO_SA_1A",
+        "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=DEMO_SA_1A",
+        "target": ""
+      },
+      {
+        "text": "Demo Sub Assembly One",
+        "href": "/qapps/Warehouse/Inventory/Availability/Summary?appRoot=Warehouse&facilityId=ZIRET_WH&productId=DEMO_SA_1",
+        "target": ""
+      },
+      {
+        "text": "Trace",
+        "href": "/qapps/Warehouse/Inventory/Traceability?rootType=asset&rootId=DEMO_SA_1A",
+        "target": ""
+      },
+      {
+        "text": "DEMO_SA_2A",
+        "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=DEMO_SA_2A",
+        "target": ""
+      },
+      {
+        "text": "Demo Sub Assembly Two",
+        "href": "/qapps/Warehouse/Inventory/Availability/Summary?appRoot=Warehouse&facilityId=ZIRET_WH&productId=DEMO_SA_2",
+        "target": ""
+      },
+      {
+        "text": "Trace",
+        "href": "/qapps/Warehouse/Inventory/Traceability?rootType=asset&rootId=DEMO_SA_2A",
+        "target": ""
+      }
+    ],
+    "inputs": []
+  },
+  "after": {
+    "route": "/qapps/Warehouse/Inventory/ContainerDetail?containerId=ZWH_P199",
+    "text": "Container\nAssets\nMovements\nLots\nContainers\nTraceability\nAdjustments\narrow_back\nContainers\nZWH_P199\nTest pallet P199\nPallet US 40x48in · Serial P199 · Ziziwork Retail Warehouse · 01010501\n2 assets\nmove_down\nMove container\nadd\nPut stock in\nContents\nexpand_less\nAsset\nProduct\nSerial or lot\nOwner\nStatus\nOn hand\nDEMO_SA_1A\nDemo Sub Assembly One\nZiziwork Retail & Wholesale\nAvailable\n100\nTrace\nTake out\nDEMO_SA_2A\nDemo Sub Assembly Two\nZiziwork Retail & Wholesale\nAvailable\n150\nTrace\nTake out",
+    "buttons": [
+      "menu",
+      "All applications",
+      "Warehouse\narrow_drop_down",
+      "search\nSearch\nCtrl K",
+      "add",
+      "today",
+      "chat",
+      "notifications",
+      "mail",
+      "forum",
+      "phone_missed",
+      "WM",
+      "Collapse the menu",
+      "move_down\nMove container",
+      "add\nPut stock in",
+      "expand_less",
+      "Take out",
+      "Take out",
+      "X",
+      "X",
+      "X"
+    ],
+    "links": [
+      {
+        "text": "arrow_back\n Containers",
+        "href": "/qapps/Warehouse/Inventory/Containers",
+        "target": ""
+      },
+      {
+        "text": "DEMO_SA_1A",
+        "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=DEMO_SA_1A",
+        "target": ""
+      },
+      {
+        "text": "Demo Sub Assembly One",
+        "href": "/qapps/Warehouse/Inventory/Availability/Summary?appRoot=Warehouse&facilityId=ZIRET_WH&productId=DEMO_SA_1",
+        "target": ""
+      },
+      {
+        "text": "Trace",
+        "href": "/qapps/Warehouse/Inventory/Traceability?rootType=asset&rootId=DEMO_SA_1A",
+        "target": ""
+      },
+      {
+        "text": "DEMO_SA_2A",
+        "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=DEMO_SA_2A",
+        "target": ""
+      },
+      {
+        "text": "Demo Sub Assembly Two",
+        "href": "/qapps/Warehouse/Inventory/Availability/Summary?appRoot=Warehouse&facilityId=ZIRET_WH&productId=DEMO_SA_2",
+        "target": ""
+      },
+      {
+        "text": "Trace",
+        "href": "/qapps/Warehouse/Inventory/Traceability?rootType=asset&rootId=DEMO_SA_2A",
+        "target": ""
+      }
+    ],
+    "inputs": []
+  },
+  "movements": [
+    {
+      "route": "/qapps/Warehouse/Inventory/Movements?facilityId=ZIRET_WH&assetId=DEMO_SA_1A",
+      "text": "Assets\nMovements\nLots\nContainers\nTraceability\nAdjustments\nStock movements\nexpand_less\nsearch\nFind Options\nfind_in_page\nSaved Finds\ndownload\nExport\narrow_drop_down\n1-20 / 49\nfirst_page\nkeyboard_arrow_left\n1\n2\n3\nkeyboard_arrow_right\nlast_page\nFacility: Ziziwork Retail Warehouse\nclear\nDate\nAsset\nProduct\nLocation\nLot\nSource\nDocument\nOn hand change\nReason\nCorrection\nUser\n2026-12-05 13:43\n100054\nDemo Raw Material 1\nZiziwork Retail Warehouse\nIssuance 100053\nWork effort 100011\n-25.2\nmanufacturing.material\n2026-12-05 13:43\n100053\nDemo Sub Assembly Two\nZiziwork Retail Warehouse\nIssuance 100052\nWork effort 100011\n-12\nmanufacturing.material\n2026-12-05 13:43\n100052\nDemo Sub Assembly One\nZiziwork Retail Warehouse\nIssuance 100051\nWork effort 100011\n-6\nmanufacturing.material\n2026-12-05 13:43\n100054\nDemo Raw Material 1\nZiziwork Retail Warehouse\nReceipt 100054\n40\njohn.doe\n2026-12-05 13:43\n100053\nDemo Sub Assembly Two\nZiziwork Retail Warehouse\nReceipt 100053\n40\njohn.doe\n2026-12-05 13:43\n100052\nDemo Sub Assembly One\nZiziwork Retail Warehouse\nReceipt 100052\n40\njohn.doe\n2026-12-05 13:43\n100051\nDemo Product One-One\nZiziwork Retail Warehouse\nReceipt 100051\nShipment 100051\n5\njohn.doe\n2026-12-05 13:43\nBOSS_CS_FILTER_A\nService demo air filter\nZiziwork Retail Warehouse\nLedger entry\nOrder BOSS_CS_SO_HELD\n2026-12-05 13:43\nBOSS_CS_FILTER_A\nService demo air filter\nZiziwork Retail Warehouse\nIssuance 100003\nShipment 100005\n-2\njohn.doe\n2026-12-05 13:43\nBOSS_CS_FILTER_A\nService demo air filter\nZiziwork Retail Warehouse\nLedger entry\nOrder BOSS_CS_SO_PACKED\n2026-12-05 13:43\nBOSS_CS_FILTER_A\nService demo air filter\nZiziwork Retail Warehouse\nLedger entry\nOrder BOSS_CS_SO_PICK\n2026-12-05 13:43\nBOSS_CS_THERMO_1\nService demo smart thermostat\nZiziwork Retail Warehouse\nIssuance 100002\nShipment 100004\n-1\njohn.doe\n2026-12-05 13:43\nBOSS_CS_FILTER_A\nService demo air filter\nZiziwork Retail Warehouse\nIssuance 100001\nShipment 100004\n-2\njohn.doe\n2026-12-05 13:43\nBOSS_CS_THERMO_1\nService demo smart thermostat\nZiziwork Retail Warehouse\nLedger entry\nOrder BOSS_CS_SO_DELIVERED\n2026-12-05 13:43\nBOSS_CS_FILTER_A\nService demo air filter\nZiziwork Retail Warehouse\nLedger entry\nOrder BOSS_CS_SO_DELIVERED\n2026-10-29 05:00\nBOSS_WH_SHIP_STOCK\nShip demo bracket\nZiziwork Retail Warehouse · 01020201\nIssuance BOSS_WH_ISS_SHIP\nShipment BOSS_WH_SHIP_SHIP\n-2\n2026-10-25 04:00\nBOSS_WH_PACK_STOCK\nPack demo hinge\nZiziwork Retail Warehouse · 01020201\nLedger entry\nOrder BOSS_WH_SO_PACK\n2026-10-18 04:00\nBOSS_WH_PICK_STOCK\nPick demo bracket\nZiziwork Retail Warehouse · 01020201\nLedger entry\nOrder BOSS_WH_SO\n2026-09-20 17:00\nBOSS_WH_SHEET_STOCK\nGasket sheet by weight\nZiziwork Retail Warehouse · 01010201\nSHEET-2026-09\nAdjustment BOSS_WH_SHEET_SCRAP\nCount BOSS_WH_SHEET_SCRAP\n-0.5\nDamaged\n2026-09-15 17:00\nBOSS_WH_SHEET_STOCK\nGasket sheet by weight\nZiziwork Retail Warehouse · 01010201\nSHEET-2026-09\nIssuance BOSS_WH_SHEET_ISS\nShipment BOSS_WH_SHIP_SHEET_OUT\n-12\n1-20 / 49\nfirst_page\nkeyboard_arrow_left\n1\n2\n3\nkeyboard_arrow_right\nlast_page",
+      "buttons": [
+        "menu",
+        "All applications",
+        "Warehouse\narrow_drop_down",
+        "search\nSearch\nCtrl K",
+        "add",
+        "today",
+        "chat",
+        "notifications",
+        "mail",
+        "forum",
+        "phone_missed",
+        "WM",
+        "Collapse the menu",
+        "expand_less",
+        "search\nFind Options",
+        "find_in_page\nSaved Finds",
+        "download\nExport\narrow_drop_down",
+        "first_page",
+        "keyboard_arrow_left",
+        "1",
+        "2",
+        "3",
+        "keyboard_arrow_right",
+        "last_page",
+        "clear",
+        "first_page",
+        "keyboard_arrow_left",
+        "1",
+        "2",
+        "3",
+        "keyboard_arrow_right",
+        "last_page"
+      ],
+      "links": [
+        {
+          "text": "100054",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=100054",
+          "target": ""
+        },
+        {
+          "text": "100053",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=100053",
+          "target": ""
+        },
+        {
+          "text": "100052",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=100052",
+          "target": ""
+        },
+        {
+          "text": "100054",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=100054",
+          "target": ""
+        },
+        {
+          "text": "100053",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=100053",
+          "target": ""
+        },
+        {
+          "text": "100052",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=100052",
+          "target": ""
+        },
+        {
+          "text": "100051",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=100051",
+          "target": ""
+        },
+        {
+          "text": "Shipment 100051",
+          "href": "/qapps/Warehouse/Receiving/ReceiptDetail?shipmentId=100051",
+          "target": ""
+        },
+        {
+          "text": "BOSS_CS_FILTER_A",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_CS_FILTER_A",
+          "target": ""
+        },
+        {
+          "text": "BOSS_CS_FILTER_A",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_CS_FILTER_A",
+          "target": ""
+        },
+        {
+          "text": "Shipment 100005",
+          "href": "/qapps/Warehouse/Shipping/ShipmentDetail?shipmentId=100005",
+          "target": ""
+        },
+        {
+          "text": "BOSS_CS_FILTER_A",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_CS_FILTER_A",
+          "target": ""
+        },
+        {
+          "text": "BOSS_CS_FILTER_A",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_CS_FILTER_A",
+          "target": ""
+        },
+        {
+          "text": "BOSS_CS_THERMO_1",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_CS_THERMO_1",
+          "target": ""
+        },
+        {
+          "text": "Shipment 100004",
+          "href": "/qapps/Warehouse/Shipping/ShipmentDetail?shipmentId=100004",
+          "target": ""
+        },
+        {
+          "text": "BOSS_CS_FILTER_A",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_CS_FILTER_A",
+          "target": ""
+        },
+        {
+          "text": "Shipment 100004",
+          "href": "/qapps/Warehouse/Shipping/ShipmentDetail?shipmentId=100004",
+          "target": ""
+        },
+        {
+          "text": "BOSS_CS_THERMO_1",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_CS_THERMO_1",
+          "target": ""
+        },
+        {
+          "text": "BOSS_CS_FILTER_A",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_CS_FILTER_A",
+          "target": ""
+        },
+        {
+          "text": "BOSS_WH_SHIP_STOCK",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_WH_SHIP_STOCK",
+          "target": ""
+        },
+        {
+          "text": "Shipment BOSS_WH_SHIP_SHIP",
+          "href": "/qapps/Warehouse/Shipping/ShipmentDetail?shipmentId=BOSS_WH_SHIP_SHIP",
+          "target": ""
+        },
+        {
+          "text": "BOSS_WH_PACK_STOCK",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_WH_PACK_STOCK",
+          "target": ""
+        },
+        {
+          "text": "BOSS_WH_PICK_STOCK",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_WH_PICK_STOCK",
+          "target": ""
+        },
+        {
+          "text": "BOSS_WH_SHEET_STOCK",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_WH_SHEET_STOCK",
+          "target": ""
+        },
+        {
+          "text": "Count BOSS_WH_SHEET_SCRAP",
+          "href": "/qapps/Warehouse/Home?lookupType=count&lookupId=BOSS_WH_SHEET_SCRAP",
+          "target": ""
+        },
+        {
+          "text": "BOSS_WH_SHEET_STOCK",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_WH_SHEET_STOCK",
+          "target": ""
+        },
+        {
+          "text": "Shipment BOSS_WH_SHIP_SHEET_OUT",
+          "href": "/qapps/Warehouse/Shipping/ShipmentDetail?shipmentId=BOSS_WH_SHIP_SHEET_OUT",
+          "target": ""
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "route": "/qapps/Warehouse/Inventory/Movements?facilityId=ZIRET_WH&assetId=DEMO_SA_2A",
+      "text": "Assets\nMovements\nLots\nContainers\nTraceability\nAdjustments\nStock movements\nexpand_less\nsearch\nFind Options\nfind_in_page\nSaved Finds\ndownload\nExport\narrow_drop_down\n1-20 / 49\nfirst_page\nkeyboard_arrow_left\n1\n2\n3\nkeyboard_arrow_right\nlast_page\nFacility: Ziziwork Retail Warehouse\nclear\nDate\nAsset\nProduct\nLocation\nLot\nSource\nDocument\nOn hand change\nReason\nCorrection\nUser\n2026-12-05 13:43\n100054\nDemo Raw Material 1\nZiziwork Retail Warehouse\nIssuance 100053\nWork effort 100011\n-25.2\nmanufacturing.material\n2026-12-05 13:43\n100053\nDemo Sub Assembly Two\nZiziwork Retail Warehouse\nIssuance 100052\nWork effort 100011\n-12\nmanufacturing.material\n2026-12-05 13:43\n100052\nDemo Sub Assembly One\nZiziwork Retail Warehouse\nIssuance 100051\nWork effort 100011\n-6\nmanufacturing.material\n2026-12-05 13:43\n100054\nDemo Raw Material 1\nZiziwork Retail Warehouse\nReceipt 100054\n40\njohn.doe\n2026-12-05 13:43\n100053\nDemo Sub Assembly Two\nZiziwork Retail Warehouse\nReceipt 100053\n40\njohn.doe\n2026-12-05 13:43\n100052\nDemo Sub Assembly One\nZiziwork Retail Warehouse\nReceipt 100052\n40\njohn.doe\n2026-12-05 13:43\n100051\nDemo Product One-One\nZiziwork Retail Warehouse\nReceipt 100051\nShipment 100051\n5\njohn.doe\n2026-12-05 13:43\nBOSS_CS_FILTER_A\nService demo air filter\nZiziwork Retail Warehouse\nLedger entry\nOrder BOSS_CS_SO_HELD\n2026-12-05 13:43\nBOSS_CS_FILTER_A\nService demo air filter\nZiziwork Retail Warehouse\nIssuance 100003\nShipment 100005\n-2\njohn.doe\n2026-12-05 13:43\nBOSS_CS_FILTER_A\nService demo air filter\nZiziwork Retail Warehouse\nLedger entry\nOrder BOSS_CS_SO_PACKED\n2026-12-05 13:43\nBOSS_CS_FILTER_A\nService demo air filter\nZiziwork Retail Warehouse\nLedger entry\nOrder BOSS_CS_SO_PICK\n2026-12-05 13:43\nBOSS_CS_THERMO_1\nService demo smart thermostat\nZiziwork Retail Warehouse\nIssuance 100002\nShipment 100004\n-1\njohn.doe\n2026-12-05 13:43\nBOSS_CS_FILTER_A\nService demo air filter\nZiziwork Retail Warehouse\nIssuance 100001\nShipment 100004\n-2\njohn.doe\n2026-12-05 13:43\nBOSS_CS_THERMO_1\nService demo smart thermostat\nZiziwork Retail Warehouse\nLedger entry\nOrder BOSS_CS_SO_DELIVERED\n2026-12-05 13:43\nBOSS_CS_FILTER_A\nService demo air filter\nZiziwork Retail Warehouse\nLedger entry\nOrder BOSS_CS_SO_DELIVERED\n2026-10-29 05:00\nBOSS_WH_SHIP_STOCK\nShip demo bracket\nZiziwork Retail Warehouse · 01020201\nIssuance BOSS_WH_ISS_SHIP\nShipment BOSS_WH_SHIP_SHIP\n-2\n2026-10-25 04:00\nBOSS_WH_PACK_STOCK\nPack demo hinge\nZiziwork Retail Warehouse · 01020201\nLedger entry\nOrder BOSS_WH_SO_PACK\n2026-10-18 04:00\nBOSS_WH_PICK_STOCK\nPick demo bracket\nZiziwork Retail Warehouse · 01020201\nLedger entry\nOrder BOSS_WH_SO\n2026-09-20 17:00\nBOSS_WH_SHEET_STOCK\nGasket sheet by weight\nZiziwork Retail Warehouse · 01010201\nSHEET-2026-09\nAdjustment BOSS_WH_SHEET_SCRAP\nCount BOSS_WH_SHEET_SCRAP\n-0.5\nDamaged\n2026-09-15 17:00\nBOSS_WH_SHEET_STOCK\nGasket sheet by weight\nZiziwork Retail Warehouse · 01010201\nSHEET-2026-09\nIssuance BOSS_WH_SHEET_ISS\nShipment BOSS_WH_SHIP_SHEET_OUT\n-12\n1-20 / 49\nfirst_page\nkeyboard_arrow_left\n1\n2\n3\nkeyboard_arrow_right\nlast_page",
+      "buttons": [
+        "menu",
+        "All applications",
+        "Warehouse\narrow_drop_down",
+        "search\nSearch\nCtrl K",
+        "add",
+        "today",
+        "chat",
+        "notifications",
+        "mail",
+        "forum",
+        "phone_missed",
+        "WM",
+        "Collapse the menu",
+        "expand_less",
+        "search\nFind Options",
+        "find_in_page\nSaved Finds",
+        "download\nExport\narrow_drop_down",
+        "first_page",
+        "keyboard_arrow_left",
+        "1",
+        "2",
+        "3",
+        "keyboard_arrow_right",
+        "last_page",
+        "clear",
+        "first_page",
+        "keyboard_arrow_left",
+        "1",
+        "2",
+        "3",
+        "keyboard_arrow_right",
+        "last_page"
+      ],
+      "links": [
+        {
+          "text": "100054",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=100054",
+          "target": ""
+        },
+        {
+          "text": "100053",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=100053",
+          "target": ""
+        },
+        {
+          "text": "100052",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=100052",
+          "target": ""
+        },
+        {
+          "text": "100054",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=100054",
+          "target": ""
+        },
+        {
+          "text": "100053",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=100053",
+          "target": ""
+        },
+        {
+          "text": "100052",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=100052",
+          "target": ""
+        },
+        {
+          "text": "100051",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=100051",
+          "target": ""
+        },
+        {
+          "text": "Shipment 100051",
+          "href": "/qapps/Warehouse/Receiving/ReceiptDetail?shipmentId=100051",
+          "target": ""
+        },
+        {
+          "text": "BOSS_CS_FILTER_A",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_CS_FILTER_A",
+          "target": ""
+        },
+        {
+          "text": "BOSS_CS_FILTER_A",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_CS_FILTER_A",
+          "target": ""
+        },
+        {
+          "text": "Shipment 100005",
+          "href": "/qapps/Warehouse/Shipping/ShipmentDetail?shipmentId=100005",
+          "target": ""
+        },
+        {
+          "text": "BOSS_CS_FILTER_A",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_CS_FILTER_A",
+          "target": ""
+        },
+        {
+          "text": "BOSS_CS_FILTER_A",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_CS_FILTER_A",
+          "target": ""
+        },
+        {
+          "text": "BOSS_CS_THERMO_1",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_CS_THERMO_1",
+          "target": ""
+        },
+        {
+          "text": "Shipment 100004",
+          "href": "/qapps/Warehouse/Shipping/ShipmentDetail?shipmentId=100004",
+          "target": ""
+        },
+        {
+          "text": "BOSS_CS_FILTER_A",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_CS_FILTER_A",
+          "target": ""
+        },
+        {
+          "text": "Shipment 100004",
+          "href": "/qapps/Warehouse/Shipping/ShipmentDetail?shipmentId=100004",
+          "target": ""
+        },
+        {
+          "text": "BOSS_CS_THERMO_1",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_CS_THERMO_1",
+          "target": ""
+        },
+        {
+          "text": "BOSS_CS_FILTER_A",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_CS_FILTER_A",
+          "target": ""
+        },
+        {
+          "text": "BOSS_WH_SHIP_STOCK",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_WH_SHIP_STOCK",
+          "target": ""
+        },
+        {
+          "text": "Shipment BOSS_WH_SHIP_SHIP",
+          "href": "/qapps/Warehouse/Shipping/ShipmentDetail?shipmentId=BOSS_WH_SHIP_SHIP",
+          "target": ""
+        },
+        {
+          "text": "BOSS_WH_PACK_STOCK",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_WH_PACK_STOCK",
+          "target": ""
+        },
+        {
+          "text": "BOSS_WH_PICK_STOCK",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_WH_PICK_STOCK",
+          "target": ""
+        },
+        {
+          "text": "BOSS_WH_SHEET_STOCK",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_WH_SHEET_STOCK",
+          "target": ""
+        },
+        {
+          "text": "Count BOSS_WH_SHEET_SCRAP",
+          "href": "/qapps/Warehouse/Home?lookupType=count&lookupId=BOSS_WH_SHEET_SCRAP",
+          "target": ""
+        },
+        {
+          "text": "BOSS_WH_SHEET_STOCK",
+          "href": "/qapps/Warehouse/Inventory/AssetDetail/Ledger?assetId=BOSS_WH_SHEET_STOCK",
+          "target": ""
+        },
+        {
+          "text": "Shipment BOSS_WH_SHIP_SHEET_OUT",
+          "href": "/qapps/Warehouse/Shipping/ShipmentDetail?shipmentId=BOSS_WH_SHIP_SHEET_OUT",
+          "target": ""
+        }
+      ],
+      "inputs": []
+    }
+  ]
+}

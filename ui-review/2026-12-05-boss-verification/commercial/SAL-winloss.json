@@ -1,0 +1,14 @@
+{
+  "actor": "sales.manager",
+  "route": "Sales/Reports/WinLoss?organizationPartyId=ORG_ZIZI_RETAIL&fromDate=2026-01-01&thruDate=2027-01-01&currencyUomId=USD",
+  "links": [
+    {
+      "label": "print\nPrint",
+      "href": "/apps/Sales/Reports/WinLoss?currencyUomId=USD&fromDate=2026-01-01&mode=final&organizationPartyId=ORG_ZIZI_RETAIL&thruDate=2027-01-01&renderMode=html-print",
+      "target": "_blank",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "text": "Win/loss Print Organization ORG_ZIZI_RETAIL Team Owner Account Source Lost reason Closed from 2026-01-01 Closed through 2027-01-01 Currency USD Count Final outcome, each deal once As of Final outcome "
+    }
+  ]
+}

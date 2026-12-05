@@ -1,0 +1,31 @@
+{
+  "actor": "catalog.admin",
+  "route": "Products/Home",
+  "dest": [
+    {
+      "label": "Active SKUs\n15\ninventory_2",
+      "href": "/qapps/Products/Products/List?list=activeSkus",
+      "content": "add\nCreate product\nAll\nActive\nVirtual\nVariants\nServices\nStocked\nDiscontinuing soon\nDiscontinued\nMissing price\nProducts\nexpand_less\nview_list\nview_kanban\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\ndownload\nExport\narrow_drop_down\n1-15 / 15\nmore_vert\n\t\nProduct ID\n\t\nName\n"
+    },
+    {
+      "label": "Variants\n0\nstyle",
+      "href": "/qapps/Products/Products/List?list=variants",
+      "content": "add\nCreate product\nAll\nActive\nVirtual\nVariants\nServices\nStocked\nDiscontinuing soon\nDiscontinued\nMissing price\nProducts\nexpand_less\nview_list\nview_kanban\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\ndownload\nExport\narrow_drop_down\nNo results found\nmore_vert\n\t\nProduct ID\n"
+    },
+    {
+      "label": "Missing price\n15\nsell",
+      "href": "/qapps/Products/Products/List?list=missingPrice",
+      "content": "add\nCreate product\nAll\nActive\nVirtual\nVariants\nServices\nStocked\nDiscontinuing soon\nDiscontinued\nMissing price\n\nPrice coverage becomes available with Pricing; no coverage count is available yet\n\nProducts\nexpand_less\nview_list\nview_kanban\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\n"
+    },
+    {
+      "label": "Ending soon\n0\nevent_busy",
+      "href": "/qapps/Products/Products/List?list=discontinuingSoon",
+      "content": "add\nCreate product\nAll\nActive\nVirtual\nVariants\nServices\nStocked\nDiscontinuing soon\nDiscontinued\nMissing price\nProducts\nexpand_less\nview_list\nview_kanban\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\ndownload\nExport\narrow_drop_down\nNo results found\nmore_vert\n\t\nProduct ID\n"
+    },
+    {
+      "label": "Incomplete\n12\nrule",
+      "href": "/qapps/Products/CatalogChecks/Index?checkIds=requiredFields&runChecks=true&severity=error",
+      "content": "Catalog checks\nexpand_less\n\nReadiness issues include evidence and a suggested correction. Each record is checked independently.\n\nProduct IDs\nOrganization\narrow_drop_down\nChecks\nRequired fields\ncancel\ncancel\narrow_drop_down\nCategory\narrow_drop_down\nInclude descendant categories\nNo\narrow_dro"
+    }
+  ]
+}

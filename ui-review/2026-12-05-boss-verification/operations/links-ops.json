@@ -1,0 +1,59 @@
+[
+  {
+    "user": "warehouse.read",
+    "route": "Warehouse/Home?facilityId=ZIRET_WH",
+    "targets": [
+      {
+        "caption": "Receiving\nUnavailable\ninbox",
+        "link": "/qapps/Warehouse/Receiving/Receipts?facilityId=ZIRET_WH",
+        "opened": "/qapps/Warehouse/Receiving/Receipts?facilityId=ZIRET_WH",
+        "body": "Receipts\nPutaway\nadd\nNew receipt\nschedule\nOverdue\nReceipts\nexpand_less\nview_list\nview_kanban\ncalendar_month\nsearch\nFind Options\nview_column\nColumns\n1-4 / 4\nFacility: Ziziwork Retail Warehouse\nclear\nReceipt\nSource\nFrom\nOrders\nFacility\nExpected\nStatus\nExpected qty\nReceived\nRejected\nDue\nBOSS_PUR_RCV_SHIP\nPurchase receipt\nZiddleman & Sons Suppliers Inc.\nBOSS_PUR_PO_RCV\nZiziwork Retail Warehouse\n2026-10-25\nScheduled\n10\n0\n0\n10\n100051\nPurchase receipt\nZiddleman & Sons Suppliers Inc.\n100055\nZiziwork Retail Warehouse\nNot set\nInput\n10\n5\n0\n5\nBOSS_WH_RMA_SHIP\nCustomer return\nJoe Q Public\nBOSS_WH_RMA\nZiziwork Retail Warehouse\nNot set\nInput\n3\n0\n0\n3\nBOSS_WH_SHIP_IN\nPurchase receipt\nZiddleman & Sons Suppliers Inc.\nZiziwork Ret",
+        "related": []
+      },
+      {
+        "caption": "Shipping\nUnavailable\nlocal_shipping",
+        "link": "/qapps/Warehouse/Shipping/Ship",
+        "opened": "/qapps/Warehouse/Shipping/Ship",
+        "body": "Shipments\nPack\nShip\nPackage tracking\nShip\nShipping needs the ship permission.",
+        "related": []
+      },
+      {
+        "caption": "Returns\nUnavailable\nassignment_return",
+        "link": "/qapps/Warehouse/Returns/Returns?facilityId=ZIRET_WH",
+        "opened": "/qapps/Warehouse/Returns/Returns?facilityId=ZIRET_WH",
+        "body": "add\nNew return\nmove_to_inbox\nFrom customers\noutbox\nTo suppliers\nReturns\nexpand_less\nsearch\nFind Options\nview_column\nColumns\n1-4 / 4\nFacility: Ziziwork Retail Warehouse\nclear\nReturn\nDirection\nCustomer or supplier\nOrders\nFacility\nAuthorization\nPhysical\nSettled\nDisposition\nEntered\n100000\nTo supplier\nZiddleman & Sons Suppliers Inc.\n100055\nZiziwork Retail Warehouse\nApproved\nSent 0 of 2\n0\n2026-12-05 13:43\nBOSS_WH_SRET\nTo supplier\nZiddleman & Sons Suppliers Inc.\nZiziwork Retail Warehouse\nApproved\nSent 0 of 3\n0\n2026-10-26 05:00\nBOSS_WH_RMA\nFrom customer\nJoe Q Public\nZiziwork Retail Warehouse\nApproved\nReceived 0 of 3\n0\n2026-10-25 05:00\nBOSS_WH_RETURN\nFrom customer\nJoe Q Public\nZiziwork Retail Warehouse\nRequested\nReceive",
+        "related": []
+      },
+      {
+        "caption": "Transfers\nUnavailable\nswap_horiz",
+        "link": "/qapps/Warehouse/Transfers/Transfers?facilityId=ZIRET_WH",
+        "opened": "/qapps/Warehouse/Transfers/Transfers?facilityId=ZIRET_WH",
+        "body": "Transfers\nMove\nRepack\nStock requests\nadd\nNew transfer\nhandshake\nCustody at supplier\nschedule\nOverdue\nTransfers\nexpand_less\nview_list\nview_kanban\ncalendar_month\nsearch\nFind Options\nview_column\nColumns\n1-2 / 2\nFacility (either end): Ziziwork Retail Warehouse\nclear\nTransfer\nKind\nFrom\nTo\nShipped\nReceived\nIn transit\nDue\nStatus\nWork and service\nBOSS_WH_SHIP_TRANSFER\nTransfer\nZiziwork Retail Warehouse\nZiziwork Retail East Warehouse\nSent 0 of 6\nReceived 0 of 0\n0\n2026-11-04\nInput\nBOSS_WH_SHIP_SUB\nSubcontract dispatch\nZiziwork Retail Warehouse\nZiddleman coating (custody)\nSent 0 of 2\nReceived 0 of 0\n0\nNot set\nInput\nBOSS_WH_RUN_OP · BOSS_WH_SUB_PO:01\n1-2 / 2",
+        "related": []
+      }
+    ],
+    "source": "Warehouse\nFacility\narrow_drop_down\nChoose facility\nReceiving\nUnavailable\ninbox\nShipping\nUnavailable\nlocal_shipping\nReturns\nUnavailable\nassignment_return\nTransfers\nUnavailable\nswap_horiz\nOperation queues\nexpand_less\nOperation\nReady\nWaiting\nLate\nBackorder\nReceiving\nUnavailable\nUnavailable\nUnavailable\nUnavailable\nShipping\nUnavailable\nUnavailable\nUnavailable\nUnavailable\nReturns\nUnavailable\nUnavailable\nUnavailable\nUnavailable\nTransfers\nUnavailable\nUnavailable\nUnavailable\nUnavailable\nYour work\nexpand_",
+    "available": [
+      {
+        "text": "Receiving\nUnavailable\ninbox",
+        "href": "/qapps/Warehouse/Receiving/Receipts?facilityId=ZIRET_WH",
+        "target": ""
+      },
+      {
+        "text": "Shipping\nUnavailable\nlocal_shipping",
+        "href": "/qapps/Warehouse/Shipping/Ship",
+        "target": ""
+      },
+      {
+        "text": "Returns\nUnavailable\nassignment_return",
+        "href": "/qapps/Warehouse/Returns/Returns?facilityId=ZIRET_WH",
+        "target": ""
+      },
+      {
+        "text": "Transfers\nUnavailable\nswap_horiz",
+        "href": "/qapps/Warehouse/Transfers/Transfers?facilityId=ZIRET_WH",
+        "target": ""
+      }
+    ]
+  }
+]

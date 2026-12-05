@@ -1,0 +1,19 @@
+{
+  "actor": "john.doe",
+  "route": "Sales/Agreements/PriceLists/PriceListDetail?priceListId=BOSS_PRICE_LIST&productIds=BOSS_PRD_OWN&runEffectivePrices=true",
+  "originalListRetained": true,
+  "output": [
+    {
+      "label": "Print resolved prices",
+      "href": "/apps/Sales/Agreements/PriceLists/PriceListDetail/effectiveOutput?appRoot=Sales&priceListId=BOSS_PRICE_LIST&productIds=BOSS_PRD_OWN&runEffectivePrices=true&asOfDate=1796479674910&quantity=1",
+      "content": "Effective price list — Services catalog policy\nList\nBOSS_PRICE_LIST\nName\nServices catalog policy\nOrganization\nORG_ZIZI_SERVICES\nDirection\nsales\nCurrency\nUSD\nAs of\n2026-12-05T14:07:54.910Z\nQuantity\n1\nVendor\nORG_ZIZI_SERVICES\nProducts\n1\nProduct\tName\tQuantity\tUnit\tPrice\tCurrency\tResult\nBOSS_P"
+    },
+    {
+      "label": "Download resolved prices PDF",
+      "href": "/apps/Sales/Agreements/PriceLists/PriceListDetail/effectiveOutput?appRoot=Sales&priceListId=BOSS_PRICE_LIST&productIds=BOSS_PRD_OWN&runEffectivePrices=true&outputFormat=pdf&asOfDate=1796479674910&quantity=1",
+      "status": 200,
+      "type": "application/pdf",
+      "magic": "%PDF-"
+    }
+  ]
+}

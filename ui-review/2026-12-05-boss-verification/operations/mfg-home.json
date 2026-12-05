@@ -1,0 +1,113 @@
+{
+  "user": "manufacturing.plan",
+  "route": "/qapps/Manufacturing/Home",
+  "text": "Manufacturing\nPlant\nZiziwork Retail Warehouse\ncancel\narrow_drop_down\nChoose plant\nOpen\n4\nassignment\nIn progress\n2\npending_actions\nLate\n2\nschedule\nShort\n0\nproduction_quantity_limits\nCompleted this month\n0\ntask_alt\nThis month at Ziziwork Retail Warehouse\nassessment\nReports\nexpand_less\nCompleted\n0\ntask_alt\nOn-time completion\nNot calculable\nevent_available\nOEE\nNot calculable\nspeed\nUtilization\n0.2%\ndonut_large\nScrap rate\nNo output\ndelete_sweep\nOn-time completion: No completed work order with a due date · OEE: Availability Not calculable · Performance Not calculable · Quality Not calculable · Utilization: Booked over available hours\nAs of 2026-12-05 13:44 · 2026-12-01 to 2026-12-05 13:44\nLeft out without financial read: WIP value.\nDue work and shortages at Ziziwork Retail Warehouse\nview_timeline\nSupply planning\nexpand_less\nWork order\nProduct\nDue\nWork center\nStatus\nShortage\nBOSS_MFG_RUN_Q · Welded frames\nDemo Product One-One\n2026-11-06 22:00\nAssembly line A\nIn Progress · late\nBOSS_MFG_RUN_A · Demo assemblies\n2026-11-12 22:00\nAssembly line A\nIn Planning · late\n100011 · Retest December 5 1796478197384\nDemo Product One-One\n2026-12-05 14:43\nAssembly line A\nIn Progress\nBOSS_WH_RUN · Coated filters\nCoated filter\nZiziwork Retail Warehouse\nApproved",
+  "buttons": [
+    "menu",
+    "All applications",
+    "Manufacturing\narrow_drop_down",
+    "search\nSearch\nCtrl K",
+    "add",
+    "today",
+    "chat",
+    "notifications",
+    "mail",
+    "forum",
+    "phone_missed",
+    "MP",
+    "Collapse the menu",
+    "Choose plant",
+    "expand_less",
+    "expand_less"
+  ],
+  "links": [
+    {
+      "text": "Open\n4\nassignment",
+      "href": "/qapps/Manufacturing/WorkOrders/Find",
+      "target": ""
+    },
+    {
+      "text": "In progress\n2\npending_actions",
+      "href": "/qapps/Manufacturing/WorkOrders/Find?statusId=WeInProgress",
+      "target": ""
+    },
+    {
+      "text": "Late\n2\nschedule",
+      "href": "/qapps/Manufacturing/WorkOrders/Find?late=Y",
+      "target": ""
+    },
+    {
+      "text": "Short\n0\nproduction_quantity_limits",
+      "href": "/qapps/Manufacturing/WorkOrders/Find",
+      "target": ""
+    },
+    {
+      "text": "Completed this month\n0\ntask_alt",
+      "href": "/qapps/Manufacturing/Reports/WorkOrderStatusReport?completedFrom=2026-12-01&completedThru=2026-12-05&facilityId=ZIRET_WH&statusId=WeComplete%2CWeClosed",
+      "target": ""
+    },
+    {
+      "text": "assessment\n Reports",
+      "href": "/qapps/Manufacturing/Reports/ReportIndex",
+      "target": ""
+    },
+    {
+      "text": "Completed\n0\ntask_alt",
+      "href": "/qapps/Manufacturing/Reports/WorkOrderStatusReport?completedFrom=2026-12-01&completedThru=2026-12-05&facilityId=ZIRET_WH&statusId=WeComplete%2CWeClosed",
+      "target": ""
+    },
+    {
+      "text": "On-time completion\nNot calculable\nevent_available",
+      "href": "/qapps/Manufacturing/Reports/WorkOrderStatusReport?completedFrom=2026-12-01&completedThru=2026-12-05&facilityId=ZIRET_WH&statusId=WeComplete%2CWeClosed",
+      "target": ""
+    },
+    {
+      "text": "OEE\nNot calculable\nspeed",
+      "href": "/qapps/Manufacturing/Reports/OperationPerformanceReport?facilityId=ZIRET_WH&fromDate=2026-12-01&thruDate=2026-12-05",
+      "target": ""
+    },
+    {
+      "text": "Utilization\n0.2%\ndonut_large",
+      "href": "/qapps/Manufacturing/Reports/OperationPerformanceReport?facilityId=ZIRET_WH&fromDate=2026-12-01&thruDate=2026-12-05",
+      "target": ""
+    },
+    {
+      "text": "Scrap rate\nNo output\ndelete_sweep",
+      "href": "/qapps/Manufacturing/Reports/LossReport?facilityId=ZIRET_WH&fromDate=2026-12-01&thruDate=2026-12-05",
+      "target": ""
+    },
+    {
+      "text": "view_timeline\n Supply planning",
+      "href": "/qapps/Manufacturing/Planning/SupplyPlanning?plantId=ZIRET_WH",
+      "target": ""
+    },
+    {
+      "text": "BOSS_MFG_RUN_Q · Welded frames",
+      "href": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail?workEffortId=BOSS_MFG_RUN_Q",
+      "target": ""
+    },
+    {
+      "text": "BOSS_MFG_RUN_A · Demo assemblies",
+      "href": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail?workEffortId=BOSS_MFG_RUN_A",
+      "target": ""
+    },
+    {
+      "text": "100011 · Retest December 5 1796478197384",
+      "href": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail?workEffortId=100011",
+      "target": ""
+    },
+    {
+      "text": "BOSS_WH_RUN · Coated filters",
+      "href": "/qapps/Manufacturing/WorkOrders/WorkOrderDetail?workEffortId=BOSS_WH_RUN",
+      "target": ""
+    }
+  ],
+  "inputs": [
+    {
+      "name": "",
+      "label": "Plant",
+      "value": "",
+      "disabled": false
+    }
+  ]
+}

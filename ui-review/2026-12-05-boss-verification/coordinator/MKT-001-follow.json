@@ -1,0 +1,124 @@
+{
+  "actor": "marketing.admin",
+  "steps": [
+    {
+      "action": "Open send from report",
+      "href": "/qapps/Marketing/Sends/SendDetail?campaignSendId=BOSS_MKT_SEND_NOV",
+      "path": "/qapps/Marketing/Sends/SendDetail?campaignSendId=BOSS_MKT_SEND_NOV",
+      "heading": "Send\nSends\nTemplates\nBOSS_MKT_SEND_NOV\nGarden newsletter, November\nSpring garden launch · topic Garden newsletter · Ziziwork Retail & Wholesale · revision 1\nsubject Garden news for ${firstName} · from Retail news · schedule: At release\nPrepared 2026-"
+    },
+    {
+      "action": "Back to send report",
+      "url": "/qapps/Marketing/Reports/DeliveryAnalysis",
+      "restored": true
+    },
+    {
+      "action": "Open campaign from report",
+      "href": "/qapps/Marketing/Campaigns/CampaignDetail?marketingCampaignId=BOSS_MKT_CMP_SPRING",
+      "path": "/qapps/Marketing/Campaigns/CampaignDetail?marketingCampaignId=BOSS_MKT_CMP_SPRING",
+      "heading": "Campaign\nCampaigns\nBOSS_MKT_CMP_SPRING\nSpring garden launch\nZiziwork Retail & Wholesale · 2026-11-21 06:00 to 2027-02-20 06:00 · revision 1\nbudget $12,000.00 · actual $0.00 · managed by Marketing Author\nIn progress\nflag\nComplete\nmore_horiz\nMore\narrow"
+    },
+    {
+      "action": "Back to campaign report",
+      "url": "/qapps/Marketing/Reports/CampaignPerformance",
+      "restored": true
+    },
+    {
+      "action": "Print DeliveryAnalysis",
+      "href": "/apps/Marketing/Reports/DeliveryAnalysis?renderMode=html-print",
+      "path": "/apps/Marketing/Reports/DeliveryAnalysis?renderMode=html-print",
+      "sourcePath": "/qapps/Marketing/Reports/DeliveryAnalysis",
+      "printText": "Delivery analysis\nPrint\nOrganization\t\n\t\nCampaign\t\n\t\nSend\t\nFrom\t\n\t\nThrough\t\n2026-11-05 13:46 – 2026-12-05 13:46, as of 2026-12-05 13:46. Sends released in the period (an automation's: its recipients handed off in the period), each recipient once. Accepted: the transport ",
+      "characters": 642
+    },
+    {
+      "action": "Print CampaignPerformance",
+      "href": "/apps/Marketing/Reports/CampaignPerformance?renderMode=html-print",
+      "path": "/apps/Marketing/Reports/CampaignPerformance?renderMode=html-print",
+      "sourcePath": "/qapps/Marketing/Reports/CampaignPerformance",
+      "printText": "Campaign performance\nPrint\nOrganization\t\n\t\nCampaign\t\n\t\nChildren\t\nFrom\t\n\t\nThrough\t\n2026-11-05 13:47 – 2026-12-05 13:47, as of 2026-12-05 13:47. Accepted: promotional deliveries the transport accepted in the period (no test, no transactional notice); reach: the people of ",
+      "characters": 1007
+    },
+    {
+      "action": "Print AudienceGrowth",
+      "href": "/apps/Marketing/Reports/AudienceGrowth?renderMode=html-print",
+      "path": "/apps/Marketing/Reports/AudienceGrowth?renderMode=html-print",
+      "sourcePath": "/qapps/Marketing/Reports/AudienceGrowth",
+      "printText": "Audience growth\nPrint\nOrganization\t\n\t\nList\t\nFrom\t\n\t\nThrough\t\n2026-11-05 13:47 – 2026-12-05 13:47, as of 2026-12-05 13:47. Each list's evidenced consent records: opening and closing are the people whose latest record before the boundary is a grant; grants and withdrawals",
+      "characters": 1248
+    },
+    {
+      "action": "Print Attribution",
+      "href": "/apps/Marketing/Reports/Attribution?renderMode=html-print",
+      "path": "/apps/Marketing/Reports/Attribution?renderMode=html-print",
+      "sourcePath": "/qapps/Marketing/Reports/Attribution",
+      "printText": "Attribution\nPrint\nOrganization\t\n\t\nCampaign\t\n\t\nChildren\t\nFrom\t\n\t\nThrough\t\n2026-11-05 13:47 – 2026-12-05 13:47, as of 2026-12-05 13:47. Placed sales orders of the period, each once by its primary campaign (the most recent eligible consented tracking event within the link'",
+      "characters": 771
+    },
+    {
+      "action": "Sending profile fixes",
+      "path": "/qapps/Marketing/Settings/SendingProfiles",
+      "text": "Settings\nAdoption\nCampaign defaults\nVocabularies\nSending profiles\nSending profiles\n\nWhich approved relay and sender each organization's mail goes out from, its limits and bounce address. Relays, domains and credentials are Admin's.\n\nexpand_less\n1-3 / 3\nProfile\n\t\nOrganization\n\t\nSender\n\t\nChannel\n\t\nPurpose\n\t\nLimits\n\t\nReadiness\n\n\nRetail news\n\t\nZiziwork Retail & Wholesale\n\t\nnews@retail.example\n\t\nEmail\n\t\nPromotional\n\t\n2000 an hour, quiet 21:00–07:00\n\t\nReady\n\n\nRetail notices\n\t\nZiziwork Retail & Wholesale\n\t\nhello@retail.example\n\t\nEmail\n\t\nTransactional\n\t\nNone\n\t\nReady\n\n\nServices notices\n\t\nZiziwork Services\n\t\nhello@services.example\n\t\nEmail\n\t\nPromotional and transactional\n\t\nNone\n\t\nNot ready\n1-3 / 3\nNew profile\nexpand_less\nName\nOrganization\nAccounting Demo Company\narrow_drop_down\nRelay\nBOSS_ACCOUNTING_DEMO\narrow_drop_down\nPurpose\narrow_drop_down\nSender address\nSender name\nReply-to\nBounce domain\nAt most an hour\nTracking\nNo tracking\narrow_drop_down\nQuiet from\nQuiet until\nTime zone\nSite\nSave profile\nNew text message profile\nexpand_less\n\nNo organization of yours has a messaging number yet: add the number to the organization's contact information, and give it a messaging bridge in System, Voice, Numbers.",
+      "links": [
+        {
+          "label": "Retail news",
+          "href": "/qapps/Marketing/Settings/SendingProfiles?organizationPartyId=ORG_ZIZI_RETAIL&sendingProfileId=BOSS_MKT_PROFILE_RETAIL",
+          "target": ""
+        },
+        {
+          "label": "Retail notices",
+          "href": "/qapps/Marketing/Settings/SendingProfiles?organizationPartyId=ORG_ZIZI_RETAIL&sendingProfileId=BOSS_MKT_PROFILE_RETAIL_NOTICES",
+          "target": ""
+        },
+        {
+          "label": "Services notices",
+          "href": "/qapps/Marketing/Settings/SendingProfiles?organizationPartyId=ORG_ZIZI_SERVICES&sendingProfileId=BOSS_MKT_PROFILE_SERVICES",
+          "target": ""
+        }
+      ]
+    },
+    {
+      "action": "Delivery mail queue",
+      "path": "/qapps/Marketing/Sends/CampaignDelivery?campaignSendId=BOSS_MKT_SEND_NOV",
+      "text": "Delivery\nSends\nTemplates\nDelivery of Garden newsletter, November\nApproved · Not released yet: the recipients below are the prepared selection.\nforward_to_inbox\nOpen the send\nexpand_less\nsearch\nFind Options\nview_column\nColumns\ndownload\nExport\narrow_drop_down\nRecipient\nAddress\n\t\nName\n\t\nRecipient\nDelivery\n\t\nAttempts\nLatest report\n\t\nReason\nVariant\n\t\nHanded off\nSent\n\n\nBOSS_MKT_RCPT_NOV_MAYA\nmaya.lindqvist@zizi-customers.example\n\t\nMaya Lindqvist\n\t\nWaiting to be handed off\n\t\n0",
+      "links": [
+        {
+          "label": "forward_to_inbox Open the send",
+          "href": "/qapps/Marketing/Sends/SendDetail?campaignSendId=BOSS_MKT_SEND_NOV",
+          "target": ""
+        },
+        {
+          "label": "BOSS_MKT_RCPT_NOV_MAYA",
+          "href": "/qapps/Marketing/Sends/RecipientDetail?campaignRecipientId=BOSS_MKT_RCPT_NOV_MAYA",
+          "target": ""
+        }
+      ]
+    },
+    {
+      "action": "Material bookmark Newsletters",
+      "path": "/qapps/Marketing/Newsletters",
+      "text": "",
+      "links": [],
+      "body": "menu\nMarketing\narrow_drop_down\nNewsletters\nsearch\nSearch\nCtrl K\nadd\ntoday\nchat\nnotifications\nmail\nforum\nphone_missed\nMA\nBuilt on MR Moqui 0.1.0\nSite Map"
+    },
+    {
+      "action": "Standard bookmark Newsletters",
+      "final": "/apps/Marketing/Sends/Sends",
+      "status": 200,
+      "text": "wsletter, November Spring garden launch Approved Garden news for ${firstName} Garden newsletter Email At release 1 Ziziwork Retail &amp; Wholesale Built on MR Moqui 0.1.0 Site Map "
+    },
+    {
+      "action": "Material bookmark Segments",
+      "path": "/qapps/Marketing/Segments",
+      "text": "",
+      "links": [],
+      "body": "menu\nMarketing\narrow_drop_down\nSegments\nsearch\nSearch\nCtrl K\nadd\ntoday\nchat\nnotifications\nmail\nforum\nphone_missed\nMA\nBuilt on MR Moqui 0.1.0\nSite Map"
+    },
+    {
+      "action": "Standard bookmark Segments",
+      "final": "/apps/Marketing/Audiences/Segments",
+      "status": 200,
+      "text": "eaders Rules Ziziwork Retail &amp; Wholesale a filter 1 0 Active Spring preview guests Explicit members Ziziwork Retail &amp; Wholesale 1 1 Active Built on MR Moqui 0.1.0 Site Map "
+    }
+  ]
+}

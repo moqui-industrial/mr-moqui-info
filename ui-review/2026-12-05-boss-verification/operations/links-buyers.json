@@ -1,0 +1,137 @@
+[
+  {
+    "user": "purchasing.buyer",
+    "route": "Purchasing/Home",
+    "targets": [
+      {
+        "caption": "Unsourced requests\n1\nadd_task",
+        "link": "/qapps/Purchasing/Requests/PurchaseRequests",
+        "opened": "/qapps/Purchasing/Requests/PurchaseRequests",
+        "body": "Purchase requests\nAll\nadd\nNew purchase request\ncheck\nAll\nMy requests\nAwaiting sourcing\nDue\nexpand_less\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\nmore_vert\nRequest\narrow_drop_up\narrow_drop_down\nRequester\nBuying organization\nFacility\nDue\nStatus\nApproval\nLines\nSourced\nTo source\nBOSS_PUR_REQ_A\nWorkshop fasteners\nPurchasing Requester\nZiziwork Retail & Wholesale\nZiziwork Retail Warehouse\n2026-11-25 05:00\nIn Progress\nApproved\n1\n0 of 12\n12",
+        "related": []
+      },
+      {
+        "caption": "RFQs due\n0\nrequest_quote",
+        "link": "/qapps/Purchasing/Sourcing/QuoteRequests?pageSize=25&view=due",
+        "opened": "/qapps/Purchasing/Sourcing/QuoteRequests?pageSize=25&view=due",
+        "body": "RFQs\nQuotes\nRequests for quotation\nResponses due\nadd\nNew RFQ\nOpen\nDrafts\ncheck\nResponses due\nChanged since sent\nClosed\nAll\nexpand_less\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\nNo results found\nRFQ\narrow_drop_up\narrow_drop_down\nBuying organization\nRespond by\nStatus\nItems\nAnswered\nRevision of\nNo RFQ matches these filters.",
+        "related": []
+      },
+      {
+        "caption": "Draft orders\n1\nedit_note",
+        "link": "/qapps/Purchasing/Orders/PurchaseOrders?pageSize=25&view=draft",
+        "opened": "/qapps/Purchasing/Orders/PurchaseOrders?pageSize=25&view=draft",
+        "body": "Purchase orders\nAcknowledgements\nPurchase orders\nDraft\nadd\nNew purchase order\ncall_split\nRelease from agreement\nAll\ncheck\nDraft\nAwaiting approval\nApproved, not sent\nOpen\nLate\nOn hold\nReceived, not billed\nDrop-ship\nClosed\nexpand_less\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\nmore_vert\nOrder\narrow_drop_up\narrow_drop_down\nSupplier\nBuying organization\nStatus\nEntered\nDue\nOrdered\nReceived\nTotal\nBilled\nBalance\nBOSS_PUR_PO_A\nBrightline restock\nBrightline Components\nZiziwork Retail & Wholesale\nOpen (Tentative)\n2026-11-02 05:00\n25\n0\n$250.00\n$0.00\n$250.00",
+        "related": []
+      },
+      {
+        "caption": "Unacknowledged orders\n1\nmark_email_unread",
+        "link": "/qapps/Purchasing/Orders/Acknowledgements?pageSize=25&view=unacknowledged",
+        "opened": "/qapps/Purchasing/Orders/Acknowledgements?pageSize=25&view=unacknowledged",
+        "body": "Purchase orders\nAcknowledgements\nAcknowledgements\nUnacknowledged\ncheck\nUnacknowledged\nChanged promise\nOverdue\nAll sent\nexpand_less\nsearch\nFind Options\nfind_in_page\nSaved Finds\nmore_vert\nOrder\nRevision\nSupplier\nSent\nResponse\nRequired by\nPromised\nReminded\nBOSS_PUR_PO_ACK\nFastener restock\nRevision 3\nBrightline Components\nNone yet\n2026-11-20 05:00\nmark_email_read\nRecord",
+        "related": []
+      },
+      {
+        "caption": "Late receipts\n4\nschedule",
+        "link": "/qapps/Purchasing/Receiving/Receipts?pageSize=25&view=late",
+        "opened": "/qapps/Purchasing/Receiving/Receipts?pageSize=25&view=late",
+        "body": "Receipts\nInspections\nReceipts\nLate\nlocal_shipping\nExpected receipt (ASN)\nExpected\nPartly received\ncheck\nLate\nHeld\nCompleted\nAll\nexpand_less\nsearch\nFind Options\nview_column\nColumns\nfind_in_page\nSaved Finds\n1-4 / 4\nPurchase order\nProduct\nSupplier\nReceive at\nDue\nReceipt\nExpected\nReceived\nAccepted\nRejected\nHeld\nTo come\nUnit\nState\nBOSS_PUR_PO_RCV:01\nDemo Product One-One\nZiddleman & Sons Suppliers Inc.\nZiziwork Retail Warehouse\n2026-10-25 04:00\nBOSS_PUR_RCV_SHIP\narrives 2026-10-25 04:00\n10\n0\n0\n0\n0\n10\nLate\nBOSS_WH_PO:01\nLot-tracked sealant\nZiddleman & Sons Suppliers Inc.\nZiziwork Retail Warehouse\n2026-11-05 05:00\n20\n0\n0\n0\n0\n20\nea\nLate\nBOSS_WH_PO:02\nSerialized scanner\nZiddleman & Sons Suppliers Inc.\nZiziwork Retail War",
+        "related": []
+      },
+      {
+        "caption": "Purchase order 100000 · Portal demo shelving restock",
+        "link": "/qapps/Purchasing/Orders/OrderDetail?orderId=100000",
+        "opened": "/qapps/Purchasing/Orders/OrderDetail?orderId=100000",
+        "body": "Order\nPurchase orders\nAcknowledgements\nPurchase order 100000\nZiddleman & Sons Suppliers Inc.\nPortal demo shelving restock · Ziziwork Retail & Wholesale · Revision 2 · total $480.00\ncheck\nOpen (Tentative)\nchevron_right\ncheck\nPlaced by Customer\nchevron_right\nApproved\nchevron_right\nSent\nchevron_right\nCompleted\noutgoing_mail\nSend\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nDetails\nexpand_less\nBuyer: Ziziwork Retail & Wholesale\nSupplier: Ziddleman & Sons Suppliers Inc.\nCurrency: USD\nEntered 2026-12-05 13:43\nPlaced 2026-12-05 13:43\nApproved 2026-12-05 13:43\nApprovals · 0\nexpand_less\nBudget withheld\nStep\nApprover\nState\nstep 1 of 1\nA purchase approver\nWaiting\nDecision\nRevision\nBy\nWhen\nNo approval decision yet.\nLines · ",
+        "related": []
+      },
+      {
+        "caption": "Source purchase request BOSS_PUR_REQ_A · Workshop fasteners",
+        "link": "/qapps/Purchasing/Requests/RequestDetail?requestId=BOSS_PUR_REQ_A",
+        "opened": "/qapps/Purchasing/Requests/RequestDetail?requestId=BOSS_PUR_REQ_A",
+        "body": "Request\nPurchase requests\narrow_back\nPurchase requests\nBOSS_PUR_REQ_A\nWorkshop fasteners\nZiziwork Retail & Wholesale · requested by Purchasing Requester · for Ziziwork Retail Warehouse · wanted by 2026-11-25 05:00 · up to $0.00 · revision of 2026-12-05 13:43\nIn Progress\nreceipt_long\nCreate purchase order\nmore_horiz\nMore\narrow_drop_down\nLines · 1\nexpand_less\nLine\nProduct\nQuantity\nRequired by\nSupplier\nCost centre\nMost to pay\nApproved\nSourced\nReceived\nTo source\nPurchase orders\n01\nDemo Product One-One\nDemo product one-one\n12 ea\n2026-11-25 05:00\nZiddleman & Sons Suppliers Inc.\nZiziwork Retail & Wholesale\n12\n0\n0\n12\nstorefront\nChoose supplier\nApproval\nexpand_less\nApproved\nLine 01 with no amount: the approval counts on",
+        "related": []
+      },
+      {
+        "caption": "Spend report",
+        "link": "/qapps/Purchasing/Performance/Spend?groupBy=month",
+        "opened": "/qapps/Purchasing/Performance/Spend?groupBy=month",
+        "body": "Scorecards\nSpend\nCommitments\nProcurement tracker\nPurchase history\nSupplier statement\nSpend\nCommitted, received, billed and paid are separate measures, each in its own column and currency; they are never added together.\nOrganization\narrow_drop_down\nSupplier\narrow_drop_down\nProduct\narrow_drop_down\nBy\nMonth\narrow_drop_down\nevent\nFrom\nevent\nThrough\nShow report\nAs of 2026-12-05 13:55 · Organizations: Ziziwork Retail & Wholesale, Ziziwork Returns Center · Period: 2026-09-07 to 2026-12-05 · By month\nLeft out: Payments are withheld: they need finance read. Landed costs are not in these amounts until Accounting allocates them.\ndownload\nExport CSV\nprint\nPrint\nTotals by currency\nexpand_less\nCurrency\nCommitted\nReceived\nBil",
+        "related": []
+      }
+    ],
+    "source": "Purchasing\nUnsourced requests\n1\nadd_task\nRFQs due\n0\nrequest_quote\nQuotes to compare\n0\ncompare_arrows\nQuotes expiring\n0\ntimer\nShortfalls\n0\nproduction_quantity_limits\nDraft orders\n1\nedit_note\nApproved, not sent\n5\noutgoing_mail\nUnacknowledged orders\n1\nmark_email_unread\nLate receipts\n4\nschedule\nHeld bills\n0\nblock\nNo supply plan has been calculated yet: Replenishment's supply planning recalculates it.\nMy work\nexpand_less\nDocument\nSupplier\nOwner\nDue\nAmount\nNext\nPurchase order 100000 · Portal demo shel",
+    "available": [
+      {
+        "text": "Unsourced requests\n1\nadd_task",
+        "href": "/qapps/Purchasing/Requests/PurchaseRequests",
+        "target": ""
+      },
+      {
+        "text": "RFQs due\n0\nrequest_quote",
+        "href": "/qapps/Purchasing/Sourcing/QuoteRequests?pageSize=25&view=due",
+        "target": ""
+      },
+      {
+        "text": "Quotes to compare\n0\ncompare_arrows",
+        "href": "/qapps/Purchasing/Sourcing/QuoteRequests?pageSize=25",
+        "target": ""
+      },
+      {
+        "text": "Draft orders\n1\nedit_note",
+        "href": "/qapps/Purchasing/Orders/PurchaseOrders?pageSize=25&view=draft",
+        "target": ""
+      },
+      {
+        "text": "Approved, not sent\n5\noutgoing_mail",
+        "href": "/qapps/Purchasing/Orders/PurchaseOrders?pageSize=25&view=unsent",
+        "target": ""
+      },
+      {
+        "text": "Unacknowledged orders\n1\nmark_email_unread",
+        "href": "/qapps/Purchasing/Orders/Acknowledgements?pageSize=25&view=unacknowledged",
+        "target": ""
+      },
+      {
+        "text": "Late receipts\n4\nschedule",
+        "href": "/qapps/Purchasing/Receiving/Receipts?pageSize=25&view=late",
+        "target": ""
+      },
+      {
+        "text": "Purchase order 100000 · Portal demo shelving restock",
+        "href": "/qapps/Purchasing/Orders/OrderDetail?orderId=100000",
+        "target": ""
+      },
+      {
+        "text": "Purchase order 100052 · Spec second order",
+        "href": "/qapps/Purchasing/Orders/OrderDetail?orderId=100052",
+        "target": ""
+      },
+      {
+        "text": "Purchase order 100055 · Spec returns",
+        "href": "/qapps/Purchasing/Orders/OrderDetail?orderId=100055",
+        "target": ""
+      },
+      {
+        "text": "Purchase order BOSS_PUR_PO_RCV · Late restock",
+        "href": "/qapps/Purchasing/Orders/OrderDetail?orderId=BOSS_PUR_PO_RCV",
+        "target": ""
+      },
+      {
+        "text": "Purchase order BOSS_WH_PO",
+        "href": "/qapps/Purchasing/Orders/OrderDetail?orderId=BOSS_WH_PO",
+        "target": ""
+      },
+      {
+        "text": "Source purchase request BOSS_PUR_REQ_A · Workshop fasteners",
+        "href": "/qapps/Purchasing/Requests/RequestDetail?requestId=BOSS_PUR_REQ_A",
+        "target": ""
+      },
+      {
+        "text": "Spend report",
+        "href": "/qapps/Purchasing/Performance/Spend?groupBy=month",
+        "target": ""
+      }
+    ]
+  }
+]
