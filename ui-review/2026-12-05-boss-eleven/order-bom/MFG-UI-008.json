@@ -1,0 +1,155 @@
+{
+  "surface": "Chromium, shared disk-backed demo",
+  "role": "manufacturing.method",
+  "operations": [
+    {
+      "name": "mixed preview",
+      "notices": [
+        "warningDEMO_3_1 VERIFY0971593 not imported: Line 3: Choose a quantity or duration unitX",
+        "infoDEMO_1_1 VERIFY0971593 is ready: 1 linesX"
+      ]
+    },
+    {
+      "name": "mixed apply",
+      "notices": [
+        "warningDEMO_3_1 VERIFY0971593 not imported: Line 3: Choose a quantity or duration unitX",
+        "infoDEMO_1_1 VERIFY0971593 imported as draft lines: 1 linesX"
+      ]
+    },
+    {
+      "name": "corrected preview",
+      "notices": [
+        "infoDEMO_3_1 VERIFY0971593 is ready: 1 linesX",
+        "infoDEMO_1_1 VERIFY0971593 left out: All CSV lines already importedX"
+      ]
+    },
+    {
+      "name": "corrected whole file",
+      "notices": [
+        "infoDEMO_3_1 VERIFY0971593 imported as draft lines: 1 linesX",
+        "infoDEMO_1_1 VERIFY0971593 left out: All CSV lines already importedX"
+      ]
+    },
+    {
+      "name": "whole file replay",
+      "notices": [
+        "infoDEMO_3_1 VERIFY0971593 left out: All CSV lines already importedX",
+        "infoDEMO_1_1 VERIFY0971593 left out: All CSV lines already importedX"
+      ]
+    },
+    {
+      "name": "reopened Eleven method A 0971593",
+      "route": "/qapps/Manufacturing/BillsOfMaterials/BillOfMaterialsDetail/Overview?appRoot=Manufacturing&organizationPartyId=ORG_ZIZI_RETAIL&productBomId=100053&productId=DEMO_1_1",
+      "components": [
+        [
+          "Demo Raw Material 1",
+          "Consume",
+          "2",
+          "Each/Piece",
+          "0"
+        ]
+      ]
+    },
+    {
+      "name": "reopened Eleven method B 0971593",
+      "route": "/qapps/Manufacturing/BillsOfMaterials/BillOfMaterialsDetail/Overview?appRoot=Manufacturing&organizationPartyId=ORG_ZIZI_RETAIL&productBomId=100054&productId=DEMO_3_1",
+      "components": [
+        [
+          "Demo Raw Material 1",
+          "Consume",
+          "1",
+          "Each/Piece",
+          "0"
+        ]
+      ]
+    },
+    {
+      "name": "released and reopened Eleven method A 0971593",
+      "actions": [
+        {
+          "role": "method engineer",
+          "action": "Request release",
+          "notices": [
+            "infoRelease requested from the method approversX"
+          ]
+        },
+        {
+          "role": "method approver",
+          "action": "Approve method",
+          "notices": [
+            "check_circleSubmit successfulX"
+          ]
+        }
+      ],
+      "route": "/qapps/Manufacturing/BillsOfMaterials/BillOfMaterialsDetail/Overview?appRoot=Manufacturing&organizationPartyId=ORG_ZIZI_RETAIL&productBomId=100053&productId=DEMO_1_1",
+      "releasedComponent": [
+        "Demo Raw Material 1",
+        "Consume",
+        "2",
+        "Each/Piece",
+        "0",
+        "2026-12-05 17:18:48",
+        "Stage change"
+      ],
+      "approvalHistory": [
+        "Approval history",
+        "expand_less",
+        "download",
+        "Export",
+        "arrow_drop_down",
+        "Effective from",
+        "Approver",
+        "Reason",
+        "Decision",
+        "2026-12-05 17:18:48",
+        "Manufacturing Method approver",
+        "Verify approved material quantities after whole-file retry",
+        "[fixture decision ID]"
+      ]
+    },
+    {
+      "name": "released and reopened Eleven method B 0971593",
+      "actions": [
+        {
+          "role": "method engineer",
+          "action": "Request release",
+          "notices": [
+            "infoRelease requested from the method approversX"
+          ]
+        },
+        {
+          "role": "method approver",
+          "action": "Approve method",
+          "notices": [
+            "check_circleSubmit successfulX"
+          ]
+        }
+      ],
+      "route": "/qapps/Manufacturing/BillsOfMaterials/BillOfMaterialsDetail/Overview?appRoot=Manufacturing&organizationPartyId=ORG_ZIZI_RETAIL&productBomId=100054&productId=DEMO_3_1",
+      "releasedComponent": [
+        "Demo Raw Material 1",
+        "Consume",
+        "1",
+        "Each/Piece",
+        "0",
+        "2026-12-05 17:18:53",
+        "Stage change"
+      ],
+      "approvalHistory": [
+        "Approval history",
+        "expand_less",
+        "download",
+        "Export",
+        "arrow_drop_down",
+        "Effective from",
+        "Approver",
+        "Reason",
+        "Decision",
+        "2026-12-05 17:18:53",
+        "Manufacturing Method approver",
+        "Verify approved material quantities after whole-file retry",
+        "[fixture decision ID]"
+      ]
+    }
+  ]
+}

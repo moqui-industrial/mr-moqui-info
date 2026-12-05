@@ -1,0 +1,37 @@
+{
+  "screen": "Commons/Notes \u2192 Assist",
+  "actors": [
+    "john.doe",
+    "bob.developer"
+  ],
+  "failureBeforeModelBinding": {
+    "state": "TASK_STATE_FAILED",
+    "text": "feature assist has no usable model: model default has no provider model name\nRetry",
+    "retry": true
+  },
+  "inProcessProvider": {
+    "completed": {
+      "state": "TASK_STATE_COMPLETED",
+      "recap": "2 steps \u00b7 7,502 tokens\nschool\nSave as skill",
+      "retry": false,
+      "call": {
+        "id": "100000",
+        "phase": "connected",
+        "hasLocalAudio": true,
+        "rtc": "connected"
+      }
+    },
+    "canceled": {
+      "state": "TASK_STATE_CANCELED",
+      "recap": "Canceled \u00b7 1 step \u00b7 3,892 tokens",
+      "retry": false,
+      "call": {
+        "id": "100000",
+        "phase": "connected",
+        "hasLocalAudio": true,
+        "rtc": "connected"
+      }
+    }
+  },
+  "regression": "WebrootAssist 75 passed, zero skipped"
+}

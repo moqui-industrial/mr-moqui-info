@@ -1,0 +1,54 @@
+{
+  "screen": "Projects/Resources/TeamPlanner",
+  "actor": "bob.developer, temporary SUPP project manager",
+  "expectedInputs": "SUPP, A role to staff, Project Manager, 3 h/week, no person or skill",
+  "beforeFix": {
+    "lookupWarning": "Name a person, or the role or skill of a placeholder to staff",
+    "beforeRequest": "Rollback warning was already visible when the role was selected. The project model held SUPP but its HTML search input reported Please fill out this field. Chromium did not send saveAllocation."
+  },
+  "afterFix": {
+    "candidateLookup": {
+      "status": 200,
+      "count": 23,
+      "capacityLabels": 4
+    },
+    "emptyPlaceholderMessage": "Choose a role or skill",
+    "nativeInvalidFields": [],
+    "actualPost": {
+      "path": "/apps/Projects/Resources/TeamPlanner/saveAllocation",
+      "params": {
+        "workEffortAllocationId": "",
+        "allocWorkEffortId": "SUPP",
+        "placeholder": "Y",
+        "partyId": "",
+        "partyName": "",
+        "allocRoleTypeId": "ProjectManager",
+        "allocSkillTypeEnumId": "",
+        "allocFromDate": "2026-11-30",
+        "allocThruDate": "2026-12-27",
+        "amount": "3",
+        "unit": "h",
+        "comments": "UI review placeholder",
+        "request": "N"
+      },
+      "status": 200,
+      "reply": {
+        "id": "100102",
+        "messages": [
+          {
+            "type": "success",
+            "message": "Allocation requested"
+          }
+        ]
+      }
+    },
+    "reopened": "Project Manager, IronStone support desk, Nov 30 \u2013 Dec 27, 2026, 3 h a week \u00b7 requested",
+    "detail": "Project Manager\nclose\nRequested\nIronStone support desk\nNov 30 \u2013 Dec 27, 2026 \u00b7 3 h a week \u00b7 requested\nProject Manager\nUI review placeholder\nCancel allocation\nperson_search\nStaff\nedit\nEdit",
+    "temporaryManagerRoleEnded": true
+  },
+  "regressions": {
+    "ProjectsResourcesAsync": "1/1 passed",
+    "Resources": "4/4 passed",
+    "WorkResources": "6/6 passed"
+  }
+}

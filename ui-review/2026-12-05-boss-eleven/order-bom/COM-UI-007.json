@@ -1,0 +1,29 @@
+{
+  "surface": "Chromium, shared disk-backed demo",
+  "role": "commerce.operator",
+  "operations": [
+    {
+      "mode": "all withdrawn",
+      "orderId": "VERIFY_OUT_0965277",
+      "withdrawnProduct": "VERIFY_CLOSED_0965277",
+      "description": "Order again from order VERIFY_OUT_0965277\nclose\nMake the new order\n\nA new open order for Contoso Labs in Ziziwork Retail Store with the items still available in this store at today's prices. No payment is copied and nothing is placed or charged.",
+      "notices": [
+        "warningError: ITEM_UNAVAILABLE: No items from this order are available to order again in this store: VERIFY_CLOSED_0965277X"
+      ],
+      "page": "Order\nOrders\nCarts\nReturns\nOrder VERIFY_OUT_0965277\nContoso Labs\n\nReview VERIFY_OUT_0965277 · Ziziwork Retail Store · placed 2026-12-01 18:00\n\nApproved\nreplay\nOrder again\nmore_horiz\nMore\narrow_drop_down\nTotal\n$10.00\nshopping_cart\nPayment\nUnpaid\npayments\nFulfillment\nNot shipped\nlocal_shipping\nCases\n0\nsupport_agent\nItems · 1\nexpand_less\n#\n\t\nItem\n\t\nOrdered\n\t\nCancelled\n\t\nShipped or delivered\n\t\nPrice\n\t\nAmount\n\n\n01\n\t\nRetired review item\nProduct\n\t\n1\n\t\n\t\n0\n\t\n$10.00\n\t\n$10.00\nPayments · 0\nexpand_less\nPayment\n\t\nStatus\n\t\nAmount\n\nNo payment recorded.\n\nShipments · 0\nexpand_less\nShipment\n\t\nStatus\n\t\nTracking\n\nNothing shipped.\n\nInvoices · 0\nexpand_less\nInvoice\n\t\nStatus\n\t\nTotal\n\nNot invoiced yet.\n\nCases · 0\nexpand_less\nCase\n\t\nStatus\n\nNo case about this order.\n\nReturns · 0\nexpand_less\nReturn\n\t\nStatus\n\t\nRequested\n\nNo return of this order.\n\nNotices · 0\nexpand_less\nNotice\n\t\nTo\n\t\nState\n\nNo notice on the delivery ledger.",
+      "route": "/qapps/Commerce/Orders/OrderDetail?orderId=VERIFY_OUT_0965277"
+    },
+    {
+      "mode": "one available",
+      "orderId": "VERIFY_MIX_0965277",
+      "withdrawnProduct": "VERIFY_CLOSED_0965277",
+      "description": "Order again from order VERIFY_MIX_0965277\nclose\nMake the new order\n\nA new open order for Contoso Labs in Ziziwork Retail Store with the items still available in this store at today's prices. No payment is copied and nothing is placed or charged.",
+      "notices": [
+        "check_circleOrder 100051 is a new open order of order VERIFY_MIX_0965277's available lines at today's prices. Left out unavailable items: VERIFY_CLOSED_0965277X",
+        "check_circleCreated Order 100051 as a clone of Order VERIFY_MIX_0965277X"
+      ],
+      "page": "Cart\nOrders\nCarts\nReturns\nCart 100051\nContoso Labs\n\nZiziwork Retail Store · Staff · started 2026-12-05 17:16\n\nActive\nValue\n$18.03\nshopping_cart\nLines\n1\nlist\nLast activity\n—\nschedule\nCheckout\nNot started\npoint_of_sale\nCart summary · 2\nexpand_less\n#\n\t\nItem\n\t\nQuantity\n\t\nPrice\n\t\nAmount\n\n\n01\n\t\nDemo Product One-One\nProduct\n\t\n1\n\t\n$16.99\n\t\n$16.99\n\n\n02\n\t\nUtah Utah\nSales Tax\n\t\n\t\n$1.04\n\t\n$1.04\nTotal $18.03\nCheckout\nexpand_less\n\nNo checkout started.\n\nMade by staff (Order again): no shopper activity is recorded.\n\nRecovery history · 0\nexpand_less\n\nRecovery is off for this store · A guest: never asked\n\nRecovery Off: nothing is sent; after 1 hour idle, at most 1 a cart, within 7 days; Built-in recovery.\n\nNo recovery sent.\n\nQueued\n\t\nTo\n\t\nOutcome\n\t\nSent\n\t\nBy",
+      "route": "/qapps/Commerce/Orders/CartDetail?orderId=100051"
+    }
+  ]
+}

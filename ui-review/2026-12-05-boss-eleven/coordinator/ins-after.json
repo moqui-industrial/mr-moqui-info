@@ -1,0 +1,55 @@
+{
+  "wikiPageId": "100021",
+  "before": {
+    "Chatter/chatterData": {
+      "status": 200,
+      "returnsPolicy": true,
+      "guard": null
+    },
+    "RecordFiles/filesData": {
+      "status": 200,
+      "returnsPolicy": true,
+      "guard": null
+    },
+    "Flows/ProcessStory/Knowledge/page": {
+      "status": 200,
+      "returnsPolicy": true,
+      "guard": null
+    }
+  },
+  "map": true,
+  "denied": {
+    "Chatter/chatterData": {
+      "status": 403,
+      "returnsPolicy": false,
+      "guard": "RECORD_PANEL_UNAVAILABLE"
+    },
+    "RecordFiles/filesData": {
+      "status": 403,
+      "returnsPolicy": false,
+      "guard": "RECORD_PANEL_UNAVAILABLE"
+    },
+    "Flows/ProcessStory/Knowledge/page": {
+      "status": 403,
+      "returnsPolicy": false,
+      "guard": "PROCESS_STORY_UNAVAILABLE"
+    }
+  },
+  "restored": {
+    "Chatter/chatterData": {
+      "status": 200,
+      "returnsPolicy": true,
+      "guard": null
+    },
+    "RecordFiles/filesData": {
+      "status": 200,
+      "returnsPolicy": true,
+      "guard": null
+    },
+    "Flows/ProcessStory/Knowledge/page": {
+      "status": 200,
+      "returnsPolicy": true,
+      "guard": null
+    }
+  }
+}

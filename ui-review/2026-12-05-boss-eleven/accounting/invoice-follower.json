@@ -1,0 +1,19 @@
+{
+  "author": "finance.ar",
+  "follower": "finance.read",
+  "record": "BOSS_ACCT_AR_FINALIZED",
+  "updates": [
+    {
+      "kind": "note",
+      "notificationNamedInvoice": true,
+      "destination": "/qapps/Accounting/Receivables/InvoiceDetail/Conversation?invoiceId=BOSS_ACCT_AR_FINALIZED&organizationPartyId=BOSS_ACCT_ORG",
+      "discussionEntryVisible": true
+    },
+    {
+      "kind": "reply",
+      "notificationNamedInvoice": true,
+      "destination": "/qapps/Accounting/Receivables/InvoiceDetail/Conversation?invoiceId=BOSS_ACCT_AR_FINALIZED&organizationPartyId=BOSS_ACCT_ORG",
+      "discussionEntryVisible": true
+    }
+  ]
+}

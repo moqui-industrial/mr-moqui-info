@@ -1,0 +1,154 @@
+{
+  "server regression specs": {
+    "mr-boss.AccountingFixedAssets": {
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-boss.AccountingReceivables": {
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-boss.CommerceOrders": {
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-boss.ManufacturingMethods": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-boss.Resources": {
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-mantle.AccountingDelivery": {
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-mantle.AccountingFixedAssets": {
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-mantle.AccountingReceivables": {
+      "tests": 23,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-mantle.MethodTemplates": {
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-mantle.RecordNotes": {
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-mantle.RecordVisibility": {
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-mantle.StoreOperations": {
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-boss.AdminUsers": {
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-boss.Chatter": {
+      "tests": 32,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-boss.InsightsDatasets": {
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-boss.InsightsFlowMaps": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-boss.InsightsRecords": {
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-mantle.WorkResources": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "server regression passes": 169,
+  "server acceptance specs with prerequisites": {
+    "mr-boss.AdminUsersUsable": {
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-pass.ShopFixtures": {
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-pass.ShopOrderScenarios": {
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "mr-pass.ShopOrdersInCommerce": {
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "server acceptance passes": 14,
+  "browser specs": {
+    "webroot.WebrootAssist": 75,
+    "mr-boss.ProjectsResourcesAsync": 1,
+    "basic-comms.ChatLabels (acceptance)": 2
+  },
+  "browser passes": 78,
+  "screen lint": {
+    "files": 2462,
+    "expression sites": 71624,
+    "parse failures": 0,
+    "flagged sites": 174,
+    "exit": 0
+  },
+  "early runs": "The in-process renderer returns a null HTTP status when a screen throws. The corrected record regression checks that no content was returned, and the HTTP response codes for the three protected routes were tested in a live browser. A BOM test initially coerced a decimal using Number. It passed when rerun using decimal equality."
+}

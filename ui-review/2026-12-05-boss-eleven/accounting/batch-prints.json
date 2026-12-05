@@ -1,0 +1,20 @@
+{
+  "actor": "finance.ar",
+  "invoice": "BOSS_ACCT_AR_FINALIZED",
+  "prints": [
+    {
+      "sha256": "14be302a07e33c1626e7bfad1f3c04867997a846e2afc27805f2ed529237fc3c",
+      "bytes": 33037,
+      "download": "/apps/Accounting/Receivables/InvoiceBatch/downloadPrintedInvoice"
+    },
+    {
+      "sha256": "9eb525bd81066653e765a45a3cd4fb258f4bbc09210509f3b021bd3a371dd9a8",
+      "bytes": 33037,
+      "download": "/apps/Accounting/Receivables/InvoiceBatch/downloadPrintedInvoice"
+    }
+  ],
+  "firstDownloadAfterReprint": {
+    "sha256": "14be302a07e33c1626e7bfad1f3c04867997a846e2afc27805f2ed529237fc3c",
+    "bytes": 33037
+  }
+}
