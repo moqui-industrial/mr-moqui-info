@@ -1,0 +1,124 @@
+{
+  "fetched_sources": {
+    ".": "875ee7da8a57d35863632b6714a670b6adeaf8ca",
+    "runtime/components/addon/mr-boss": "43d812e659f6c0386d450b5e4be7ceeacdf693e2",
+    "runtime/components/addon/mr-home": "c93013c6fa321ceb28281b278ea6db8f1ddac83b",
+    "runtime/components/addon/mr-l10n": "42e12095c3abb6afb728114b25be55b3b72d5904",
+    "runtime/components/addon/mr-mantle": "4667409e9abebf2cc0f15ea10b4c490da295874e",
+    "runtime/components/addon/mr-marble": "5e939600651237387dd4b61ce5a77a6cb3fd7bf4",
+    "runtime/components/addon/mr-pass": "e47913baaeeb9a9b5ff243bb0f1606a6aded08e3",
+    "runtime/components/addon/mr-three": "527fa58da09e45997baae2996c6cbe6ce73d7010"
+  },
+  "committed_baseline": {
+    "isolation": "git archive HEAD for framework conf, base, dev and each add-on, separate freshly loaded database per run",
+    "command": "target/release/moqui test mr-boss --spec <name> --db fresh --junit <run-directory> --log-level warn",
+    "features_passed_by_run": {
+      "Code": [
+        12,
+        12
+      ],
+      "MergeRequests": [
+        6,
+        6
+      ],
+      "ProjectsAccess": [
+        10,
+        10
+      ]
+    }
+  },
+  "original_suite": {
+    "seed_snapshot": "runtime/save/test-f23de2c46258b35e/moqui.dump",
+    "checked_with": "pg_restore --data-only -t git_commit_status -t work_effort_git_commit -f - <snapshot>",
+    "seeded_ci_statuses": {
+      "repository": "iron",
+      "context": "ci/build",
+      "success": 2,
+      "failure": 1
+    },
+    "worker_4": {
+      "Code": "missing Passed and ci/build",
+      "MergeRequests": "missing Passed and ci/build",
+      "ProjectsAccess": "ACME-1 work-item link absent"
+    },
+    "RecordFiles": "worker 1, separate restored database"
+  },
+  "current_source_replays": [
+    {
+      "selection": "the three Projects specs together",
+      "command": "./moq test --release --nobuild -- mr-boss --spec Code,MergeRequests,ProjectsAccess --db snapshot",
+      "result": {
+        "features": 28,
+        "pass": 28,
+        "fail": 0,
+        "ignore": 0,
+        "skip": 0,
+        "specs": 3
+      },
+      "feature_failures": []
+    },
+    {
+      "selection": "the 15 initial BOSS specs on worker 4, then the three Projects specs",
+      "command": "./moq test --release --nobuild -- mr-boss --spec AccountingFixedAssets,AccountingPeriodClose,AccountingProductionCostClose,AccountingReceivables,AccountingReporting,AccountingSettlement,AdminCapabilities,AdminConstitution,AdminGroups,AdminInvitations,AdminLifecycle,AdminMailQueue,AdminSecurity,CallTarget,ChatPanel,Code,MergeRequests,ProjectsAccess --db snapshot",
+      "result": {
+        "features": 111,
+        "pass": 111,
+        "fail": 0,
+        "ignore": 0,
+        "skip": 0,
+        "specs": 18
+      },
+      "feature_failures": []
+    },
+    {
+      "selection": "the five Smithy specs initially on worker 4, then the three Projects specs",
+      "command": "./moq test --release --nobuild -- mr-mantle mr-boss --spec SmithyAgreement,SmithyConfidential,SmithyDeployments,SmithyQuota,SmithyRoles,Code,MergeRequests,ProjectsAccess --db snapshot",
+      "result": {
+        "features": 61,
+        "pass": 61,
+        "fail": 0,
+        "ignore": 0,
+        "skip": 0,
+        "specs": 8
+      },
+      "feature_failures": []
+    },
+    {
+      "selection": "worker 4 Mantle prefix positions 1\u201353, then the three Projects specs",
+      "command": "./moq test --release --nobuild -- mr-mantle mr-boss --spec mr-mantle/AccountingApplicationRules,mr-mantle/AccountingCredit,mr-mantle/AccountingDelivery,mr-mantle/AccountingFixedAssets,mr-mantle/AccountingPaymentCorrections,mr-mantle/AccountingPaymentNotifications,mr-mantle/AccountingPaymentRefunds,mr-mantle/AccountingPortals,mr-mantle/AccountingProjectCost,mr-mantle/AccountingReturns,mr-mantle/AccountingSettlement,mr-mantle/AccountingSettlementConcurrency,mr-mantle/Attribution,mr-mantle/Audiences,mr-mantle/BusinessEvents,mr-mantle/CalcGridAccounting,mr-mantle/CalcGridMarketing,mr-mantle/CalendarChanges,mr-mantle/ChatRecords,mr-mantle/Consent,mr-mantle/Contacts,mr-mantle/ContentRecords,mr-mantle/DeliveryReports,mr-mantle/Dispatch,mr-mantle/EventRegistrations,mr-mantle/FormPublications,mr-mantle/GatewayContracts,mr-mantle/LabelUrl,mr-mantle/LaborCostingRate,mr-mantle/LeadCapture,mr-mantle/LeaveLedger,mr-mantle/LedgerMaintenance,mr-mantle/MailingLists,mr-mantle/MaintenanceIntake,mr-mantle/MaintenanceProcesses,mr-mantle/MaintenanceReports,mr-mantle/MaintenanceResources,mr-mantle/MaintenanceStack,mr-mantle/MarketingRetention,mr-mantle/Offers,mr-mantle/OperationOwners,mr-mantle/OrderConfirmations,mr-mantle/OrganizationRowFilter,mr-mantle/PayAssignments,mr-mantle/PaymentAttemptPurpose,mr-mantle/PeopleApprovals,mr-mantle/PeopleOrganization,mr-mantle/PeoplePositions,mr-mantle/ProcessChecks,mr-mantle/ProductCatalogImport,mr-mantle/ProductCatalogSettings,mr-mantle/ProductContents,mr-mantle/ProductEffectivePrices,mr-boss/Code,mr-boss/MergeRequests,mr-boss/ProjectsAccess --db snapshot",
+      "result": {
+        "features": 411,
+        "pass": 411,
+        "fail": 0,
+        "ignore": 0,
+        "skip": 0,
+        "specs": 56
+      },
+      "feature_failures": []
+    },
+    {
+      "selection": "worker 4 Mantle prefix positions 54\u2013106, then the three Projects specs",
+      "command": "./moq test --release --nobuild -- mr-mantle mr-boss --spec mr-mantle/ProductPricePolicy,mr-mantle/ProductStandardCosts,mr-mantle/ProductVariants,mr-mantle/ProductionPolicy,mr-mantle/ProjectedAddressBook,mr-mantle/PurchaseHoldPermission,mr-mantle/PurchaseRequests,mr-mantle/PurchaseRevisions,mr-mantle/Qualifications,mr-mantle/ReportLookups,mr-mantle/ResourceBookingPolicy,mr-mantle/Reviews,mr-mantle/SalesOpportunities,mr-mantle/SalesOpportunityImport,mr-mantle/SalesQuoteIssue,mr-mantle/SalesQuoteRequests,mr-mantle/SalesQuoteTemplates,mr-mantle/SalesRecurrence,mr-mantle/SalesReportStoreScope,mr-mantle/SalesReports,mr-mantle/SendingProfiles,mr-mantle/ShipmentLoads,mr-mantle/ShippoGateway,mr-mantle/ShopCatalog,mr-mantle/ShopCheckout,mr-mantle/ShopCustomer,mr-mantle/ShopOperations,mr-mantle/SmithyAgreement,mr-mantle/SmithyConfidential,mr-mantle/SmithyDeployments,mr-mantle/SmithyQuota,mr-mantle/SmithyRoles,mr-mantle/SmsSends,mr-mantle/Sourcing,mr-mantle/StaffInvitationImport,mr-mantle/StoreEmailOnce,mr-mantle/StoreOperations,mr-mantle/StoreReviews,mr-mantle/Subscriptions,mr-mantle/SupplierScorecards,mr-mantle/SupportCases,mr-mantle/SupportKnowledge,mr-mantle/TaxStatementServices,mr-mantle/ThemeAuthoring,mr-mantle/ThemeReleases,mr-mantle/Training,mr-mantle/WarehouseAdjustments,mr-mantle/WarehouseReceiving,mr-mantle/WarehouseStockChecks,mr-mantle/WorkManualTimeRates,mr-mantle/WorkMyTasks,mr-mantle/WorkProjectPlan,mr-mantle/WorkProjectReleases,mr-boss/Code,mr-boss/MergeRequests,mr-boss/ProjectsAccess --db snapshot",
+      "result": {
+        "features": 361,
+        "pass": 361,
+        "fail": 0,
+        "ignore": 0,
+        "skip": 0,
+        "specs": 56
+      },
+      "feature_failures": []
+    }
+  ],
+  "full_rerun": {
+    "command": "./moq test-apps --release --nobuild (server phase)",
+    "result": {
+      "features": 5105,
+      "pass": 5105,
+      "fail": 0,
+      "ignore": 0,
+      "skip": 0,
+      "specs": 769
+    }
+  }
+}

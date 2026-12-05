@@ -1,0 +1,46 @@
+{
+  "actor": "marketing.author",
+  "results": [
+    {
+      "input": "Marketing/Segments",
+      "path": "/qapps/Marketing/Audiences/Segments",
+      "text": "menu\nMarketing\narrow_drop_down\nSegments\nsearch\nSearch\nCtrl K\nadd\ntoday\nchat\nnotifications\nmail\nforum\nphone_missed\nedit_location\nMA\n \nBuilt on MR Moqui 0.1.0\nSite Map\nwarning\nView not permitted for path [\"apps\", \"Marketing\", \"Audiences\", \"Segments\"]\nX",
+      "responses": [
+        {
+          "status": 404,
+          "path": "/apps/Commons/Settings/Account/userPhoto"
+        },
+        {
+          "status": 403,
+          "path": "/menuData/apps/Marketing/Audiences/Segments"
+        }
+      ]
+    },
+    {
+      "input": "Marketing/Audiences/Segments",
+      "path": "/qapps/Marketing/Audiences/Segments",
+      "text": "menu\nMarketing\nsearch\nSearch\nCtrl K\nadd\ntoday\nchat\nnotifications\nmail\nforum\nphone_missed\nedit_location\nMA\n \nBuilt on MR Moqui 0.1.0\nSite Map\nwarning\nView not permitted for path [\"apps\", \"Marketing\", \"Audiences\", \"Segments\"]\nX",
+      "responses": [
+        {
+          "status": 403,
+          "path": "/menuData/apps/Marketing/Audiences/Segments"
+        },
+        {
+          "status": 404,
+          "path": "/apps/Commons/Settings/Account/userPhoto"
+        }
+      ]
+    },
+    {
+      "input": "Marketing/Newsletters",
+      "path": "/qapps/Marketing/Sends/Sends",
+      "text": "state\nexpand_less\nview_list\nview_kanban\ncalendar_month\nsearch\nFind Options\nview_column\nColumns\ndownload\nExport\narrow_drop_down\n1-4 / 4\nSend\nCampaign\n\t\nState\n\t\nSubject\nTopic\n\t\nChannel\n\t\nSchedule\n\t\nEligible\n\t\nOrganization\n\n\nSpring sale subject test\nSpring garden launch\n\t\nDraft\n\t\nThe spring sale is on, ${firstName}\nGarden newsletter\n\t\nEmail\n\t\nAt release\n\t\nNot prepared\n\t\nZiziwork Retail & Wholesale\n\n\nSpring preview invitation\nSpring garden launch\n\t\nDraft\n\t\nYou are invited, ${firstName}\nSpring VIP preview\n\t\nEmail\n\t\nAt release\n\t\nNot prepared\n\t\nZiziwork Retail & Wholesale\n\n\nGarden newsletter, December\nSpring garden launch\n\t\nApproved\n\t\nGarden news for ${firstName}\nGarden newsletter\n\t\nEmail\n\t\n2026-12-21 14:00\n\t\n1\n\t\nZiziwork Retail & Wholesale\n\n\nGarden newsletter, November\nSpring garden launch\n\t\nApproved\n\t\nGarden news for ${firstName}\nGarden newsletter\n\t\nEmail\n\t\nAt release\n\t\n1\n\t\nZiziwork Retail & Wholesale\n1-4 / 4\nBuilt on MR Moqui 0.1.0\nSite Map",
+      "responses": [
+        {
+          "status": 404,
+          "path": "/apps/Commons/Settings/Account/userPhoto"
+        }
+      ]
+    }
+  ]
+}

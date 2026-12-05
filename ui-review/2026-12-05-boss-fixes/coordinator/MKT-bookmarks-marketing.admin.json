@@ -1,0 +1,56 @@
+[
+  {
+    "bookmark": "Newsletters",
+    "route": "/qapps/Marketing/Sends/Sends",
+    "body": "Sends\nTemplates\nSends\nadd\nNew send\nperson\nMine\napproval\nAwaiting approval\nview_list\nEvery state\nexpand_less\nview_list\nview_kanban\ncalendar_month\nsearch\nFind Options\nview_column\nColumns\ndownload\nExport\narrow_drop_down\n1-4 / 4\nSend\nCampaign\n\t\nState\n\t\nSubject\nTopic\n\t\nChannel\n\t\nSchedule\n\t\nEligible\n\t\nOrganization\n\n\nSpring sale subject test\nSpring garden launch\n\t\nDraft\n\t\nThe spring sale is on, ${firstName}\nGarden newsletter\n\t\nEmail\n\t\nAt release\n\t\nNot prepared\n\t\nZiziwork Retail & Wholesale\n\n\nSpring preview invitation\nSpring garden launch\n\t\nDraft\n\t\nYou are invited, ${firstName}\nSpring VIP preview\n\t\nEmail\n\t\nAt release\n\t\nNot prepared\n\t\nZiziwork Retail & Wholesale\n\n\nGarden newsletter, December\nSpring garden launch\n\t\nApproved\n\t\nGarden news for ${firstName}\nGarden newsletter\n\t\nEmail\n\t\n2026-12-21 14:00\n\t\n1\n\t\nZiziwork Retail & Wholesale\n\n\nGarden newsletter, November\nSpring garden launch\n\t\nApproved\n\t\nGarden news for ${firstName}\nGarden newsletter\n\t\nEmail\n\t\nAt release\n\t\n1\n\t\nZiziwork Retail & Wholesale\n1-4 / 4",
+    "trace": [
+      {
+        "path": "/qapps/Marketing/Newsletters",
+        "http": 200
+      },
+      {
+        "path": "/menuData/apps/Marketing/Newsletters",
+        "http": 200
+      },
+      {
+        "path": "/apps/Marketing/Newsletters.qvt",
+        "http": 205,
+        "location": "/apps/Marketing/Sends/Sends"
+      }
+    ],
+    "standard": {
+      "http": 302,
+      "location": "/apps/Marketing/Sends/Sends",
+      "final": "/apps/Marketing/Sends/Sends",
+      "finalStatus": 200,
+      "hasDestinationContent": true
+    }
+  },
+  {
+    "bookmark": "Segments",
+    "route": "/qapps/Marketing/Audiences/Segments",
+    "body": "Lists\nSegments\nConsent\nSuppressions\nAudience preview\nSegments\nadd\nNew segment\ngroups\nPreview an audience\ninventory_2\nArchived\nexpand_less\nsearch\nFind Options\nview_column\nColumns\ndownload\nExport\narrow_drop_down\n1-2 / 2\nSegment\nDefined by\n\t\nOrganization\nInside\n\t\nRules\n\t\nIncluded\n\t\nExcluded\n\t\nState\n\n\nGarden newsletter readers\nRules\n\t\nZiziwork Retail & Wholesale\n\t\na filter\n\t\n1\n\t\n0\n\t\nActive\n\n\nSpring preview guests\nExplicit members\n\t\nZiziwork Retail & Wholesale\n\t\n\t\n1\n\t\n1\n\t\nActive\n1-2 / 2",
+    "trace": [
+      {
+        "path": "/qapps/Marketing/Segments",
+        "http": 200
+      },
+      {
+        "path": "/menuData/apps/Marketing/Segments",
+        "http": 200
+      },
+      {
+        "path": "/apps/Marketing/Segments.qvt",
+        "http": 205,
+        "location": "/apps/Marketing/Audiences/Segments"
+      }
+    ],
+    "standard": {
+      "http": 302,
+      "location": "/apps/Marketing/Audiences/Segments",
+      "final": "/apps/Marketing/Audiences/Segments",
+      "finalStatus": 200,
+      "hasDestinationContent": true
+    }
+  }
+]

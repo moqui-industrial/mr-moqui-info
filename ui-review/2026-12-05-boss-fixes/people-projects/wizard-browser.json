@@ -1,0 +1,24 @@
+{
+  "id": "wizard-browser",
+  "user": "john.doe",
+  "ok": true,
+  "steps": [
+    {
+      "step": "Active bookmark",
+      "project": "IRON",
+      "opened": "/qapps/Projects/Projects/ProjectDetail/Overview?workEffortId=IRON",
+      "createForm": false
+    },
+    {
+      "step": "Planning bookmark",
+      "project": "ACMEAPP",
+      "planningMessage": true,
+      "resume": true
+    },
+    {
+      "step": "New project",
+      "form": true,
+      "createNow": true
+    }
+  ]
+}

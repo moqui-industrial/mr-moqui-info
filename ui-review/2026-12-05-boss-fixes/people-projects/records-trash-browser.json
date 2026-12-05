@@ -1,0 +1,49 @@
+{
+  "id": "records-trash-browser",
+  "user": "john.doe",
+  "ok": true,
+  "steps": [
+    {
+      "step": "Scoped request before removal",
+      "request": "BOSS_PUR_REQ_A",
+      "readerChecks": [
+        {
+          "candidate": "purchasing.read",
+          "visible": true,
+          "removable": false
+        }
+      ]
+    },
+    {
+      "step": "Trash by role",
+      "uploader": "john.doe",
+      "reader": "purchasing.read",
+      "offeredRecordsChip": true,
+      "readerSawAttachment": false
+    },
+    {
+      "step": "Concurrent restore from two open trash views",
+      "attempts": [
+        {
+          "status": 200,
+          "restored": true,
+          "stale": false
+        },
+        {
+          "status": 400,
+          "restored": false,
+          "stale": true
+        }
+      ]
+    },
+    {
+      "step": "Recovered attachment",
+      "route": "/qapps/Purchasing/Requests/RequestDetail?requestId=BOSS_PUR_REQ_A",
+      "current": "second revision",
+      "versions": [
+        "second revision",
+        "first revision"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "before": {
+    "sha256": "0777d55530edeed0ce8fb7a2762302e513b3b2471a516be43fab4bc1b2836d0d",
+    "sheet": "SupplierOffers",
+    "column": "Unit price",
+    "cell": "G2",
+    "storedType": "s",
+    "numberFormatId": "0",
+    "customNumberFormat": null,
+    "calcCellType": "TEXT",
+    "priceText": "9",
+    "currency": "USD",
+    "formula": "=SUM(G2:G2)",
+    "calculatedSum": 0.0,
+    "formulaError": 0
+  },
+  "after": {
+    "sha256": "78e89b91cc22fcbf4b8ba254646d5cf5d7da3e8410fabab3aa499e7e89d1695b",
+    "sheet": "SupplierOffers",
+    "column": "Unit price",
+    "cell": "G2",
+    "storedType": "n",
+    "numberFormatId": "40",
+    "customNumberFormat": null,
+    "calcCellType": "VALUE",
+    "priceText": "9.00 ",
+    "currency": "USD",
+    "formula": "=SUM(G2:G2)",
+    "calculatedSum": 9.0,
+    "formulaError": 0
+  },
+  "csvUnchanged": true,
+  "version": "LibreOffice 26.2.7.3 620(Build:3)"
+}

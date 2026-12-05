@@ -1,0 +1,22 @@
+[
+  {
+    "suite": "mr-boss.AdminProtocolsUsable",
+    "features": 2,
+    "failures": 0,
+    "skipped": 0,
+    "cases": [
+      "ProtocolsHome tells SMTP reception that is off, the web protocols and a protocol not in the build apart",
+      "a failed send shows in MailQueue with its owner link and no body, and is sent again as itself; an uncertain one is settled"
+    ],
+    "command": "./moq accept mr-boss --spec AdminProtocolsUsable --release --nobuild"
+  },
+  {
+    "suite": "mr-boss.client.MarketingBookmarks",
+    "features": 1,
+    "failures": 0,
+    "skipped": 0,
+    "cases": [
+      "the former newsletter and segment bookmarks open their current screens"
+    ]
+  }
+]

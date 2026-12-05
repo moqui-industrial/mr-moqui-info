@@ -1,0 +1,19 @@
+{
+  "original": {
+    "suite": "mr-boss.PurchasingSuppliers",
+    "tests": 4,
+    "failures": 1,
+    "errors": 0,
+    "test": "the supplier offer workbook keeps unit price numeric and currency separate (PUR-UI-008)",
+    "status": "failed",
+    "failure": "Condition not satisfied:\ntypeof price === \"number\"\n    |            |\n    \"string\"     false"
+  },
+  "corrected": {
+    "suite": "mr-boss.PurchasingSuppliers",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "test": "the supplier offer workbook keeps unit price numeric and currency separate (PUR-UI-008)",
+    "status": "passed"
+  }
+}

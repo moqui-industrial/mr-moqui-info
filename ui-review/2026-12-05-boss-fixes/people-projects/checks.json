@@ -1,0 +1,58 @@
+{
+  "application": {
+    "mr-boss.AccountingIssuedFiles": {
+      "tests": 3,
+      "failures": 0,
+      "errors": 0
+    },
+    "mr-boss.Files": {
+      "tests": 18,
+      "failures": 0,
+      "errors": 0
+    },
+    "mr-boss.NewProject": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0
+    },
+    "mr-boss.RecordFiles": {
+      "tests": 18,
+      "failures": 0,
+      "errors": 0,
+      "recovery_features": [
+        "Records trash restores the request content, its original key and its versions, only for a file editor",
+        "a pre-snapshot deletion allows file-only recovery for a drive manager or a matching path edit share",
+        "a storage move that fails keeps the original request attachment and bytes",
+        "unrecoverable managed storage refuses removal; unlinking a shared external location leaves its bytes",
+        "purging an expired deleted attachment discards the saved association and bytes together"
+      ]
+    },
+    "mr-boss.MaintenanceChecklists": {
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "attachment_feature": "RecordFiles keeps a check's evidence and removes a file no check names"
+    }
+  },
+  "framework": {
+    "framework.ResourceTrash": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0
+    }
+  },
+  "release_sha256": "1f07be690e716734cffe63d3e9380a75cb95d63b8adc83bd9f4dcadac51febbf",
+  "database": "Fresh release fixture on localhost, with the application screens and the rebuilt embedded framework.",
+  "acceptance": {
+    "mr-boss.ProjectsTui": {
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "wizard_guard": {
+        "feature": "an active project bookmark has no creation form in the terminal Start step",
+        "pre_fix_comparison": "The same feature failed as expected with the pre-fix Start.xml. Both the active and blank terminal models contained form:ProjectStart.",
+        "fixed_comparison": "The active standalone terminal model omitted the ProjectStart form and its title. The blank model retained both."
+      }
+    }
+  }
+}

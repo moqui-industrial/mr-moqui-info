@@ -1,0 +1,196 @@
+{
+  "releaseBuild": {
+    "command": "CARGO_BUILD_JOBS=4 ./moq build --release --no-gpl-helper",
+    "exit": 0
+  },
+  "screens": {
+    "files": 2450,
+    "expressionSites": 71584,
+    "parseFailures": 0
+  },
+  "applicationRegression": {
+    "command": "./moq test-apps --release --nobuild",
+    "phases": {
+      "moqui test (apps)": {
+        "features": 5105,
+        "passed": 5105,
+        "failed": 0,
+        "ignored": 0,
+        "skipped": 0,
+        "specs": 769
+      },
+      "moqui test-client --serve (apps)": {
+        "features": 51,
+        "passed": 51,
+        "failed": 0,
+        "ignored": 0,
+        "skipped": 0,
+        "specs": 25
+      },
+      "moqui test-client --serve --proofs (apps)": {
+        "features": 34,
+        "passed": 31,
+        "failed": 0,
+        "ignored": 0,
+        "skipped": 3,
+        "specs": 14
+      }
+    },
+    "phaseExits": [
+      "passed  moqui test (apps)",
+      "passed  moqui test-client --serve (apps)",
+      "passed  moqui test-client --serve --proofs (apps)"
+    ],
+    "earlierRun": "The first run exposed a stale file reference in MaintenanceChecklists. The removal path was corrected and all five checklist cases passed. Five Projects CI assertions also failed on that run. All three affected specs passed twice in isolation, together on the original snapshot, and in the final full application run."
+  },
+  "frameworkRegression": {
+    "command": "./moq test-framework --release --nobuild",
+    "phases": {
+      "moqui test (framework)": {
+        "features": 1240,
+        "passed": 1240,
+        "failed": 0,
+        "ignored": 0,
+        "skipped": 0,
+        "specs": 222
+      },
+      "moqui test demo": {
+        "features": 12,
+        "passed": 12,
+        "failed": 0,
+        "ignored": 0,
+        "skipped": 0,
+        "specs": 1
+      },
+      "moqui test-client webroot --offline": {
+        "features": 675,
+        "passed": 675,
+        "failed": 0,
+        "ignored": 0,
+        "skipped": 0,
+        "specs": 34
+      },
+      "moqui test-client runtime/components/dev/dev-aide --offline": {
+        "features": 86,
+        "passed": 86,
+        "failed": 0,
+        "ignored": 0,
+        "skipped": 0,
+        "specs": 5
+      },
+      "moqui test-client --serve (framework)": {
+        "features": 171,
+        "passed": 171,
+        "failed": 0,
+        "ignored": 0,
+        "skipped": 0,
+        "specs": 20
+      },
+      "moqui test-client --serve --proofs (framework)": {
+        "features": 74,
+        "passed": 63,
+        "failed": 0,
+        "ignored": 0,
+        "skipped": 11,
+        "specs": 14
+      }
+    },
+    "phaseExits": [
+      "FAILED  cargo test --workspace (exit 101)",
+      "passed  scripts/moq-test.sh",
+      "passed  moqui test (framework)",
+      "passed  moqui test demo",
+      "passed  moqui test-client webroot --offline",
+      "passed  moqui test-client runtime/components/dev/dev-aide --offline",
+      "FAILED  moqui test-client --serve (framework) (exit 1)",
+      "passed  moqui test-client --serve --proofs (framework)"
+    ],
+    "isolatedWorkspaceFailure": {
+      "test": "xmpp::xmpp_clients_sign_in_chat_with_the_web_page_the_archive_upload_publish_and_resume",
+      "headAndFetchedUpstream": "875ee7da8",
+      "workspaceFailure": "The five-second receive loop at xmpp.rs:210 timed out on the second MAM archive page. A final result for mam2 was received without the expected earlier message.",
+      "workspaceSecondPageCompletion": "<fin xmlns='urn:xmpp:mam:2' complete='true' queryid='q2'><set xmlns='http://jabber.org/protocol/rsm'><first>2</first><last>2</last><count>2</count></set></fin>",
+      "isolated": [
+        {
+          "run": 1,
+          "exitCode": 0,
+          "innerSeconds": 3.73,
+          "outerSeconds": 3.75
+        },
+        {
+          "run": 2,
+          "exitCode": 0,
+          "innerSeconds": 3.79,
+          "outerSeconds": 3.81
+        }
+      ],
+      "history": "a746322e9 records the same named test timing out after a MAM query on December 3 under test-framework, followed by two isolated passes. The test and crates/moqui-xmpp did not change between 68c56ec03 and fetched upstream.",
+      "assessment": "Previously observed intermittent full-run failure. Isolated retries passed. The underlying timing or ordering cause is undetermined."
+    },
+    "workspaceRerun": {
+      "command": "CARGO_BUILD_JOBS=4 RUST_TEST_THREADS=4 cargo test --workspace --no-fail-fast",
+      "exit": 0,
+      "failedTargets": []
+    },
+    "servedClientRerun": {
+      "command": "MOQUI_SHARED_RUNTIME=off ./moq test-client --release --nobuild -- --serve basic-comms framework tools example",
+      "exit": 0,
+      "results": [
+        "171 features: 171 passed, 0 failed, 0 ignored, 0 skipped; 20 specs in 65.30s"
+      ],
+      "componentTimes": [
+        "  basic-comms: 16.6s, over its budget of 12s (test/budget): cut duplicates or move scenarios to test/acceptance/",
+        "  framework: 5.4s, over its budget of 5s (test/budget): cut duplicates or move scenarios to test/acceptance/",
+        "  tools: 7.8s (no test/budget)",
+        "  example: 4.6s of 7s"
+      ]
+    }
+  },
+  "commits": [
+    {
+      "repository": "mr-moqui",
+      "commit": "2ca789f2db706d720665120d489d1769877dda4c",
+      "subject": "Preserve the parent row scope in static Material dialogs"
+    },
+    {
+      "repository": "mr-moqui",
+      "commit": "9380f65e66e3da17a44eb29b4f60aac01f49931c",
+      "subject": "Serialize trash restores and preserve recoverable file associations"
+    },
+    {
+      "repository": "mr-mantle",
+      "commit": "37981a5b6d980729511bfcced1f26a1ec54a987e",
+      "subject": "Resolve the default win/loss quarter for the report and print views"
+    },
+    {
+      "repository": "mr-boss",
+      "commit": "14e7e5132a11114aa80c020812f9f30926d3119e",
+      "subject": "Restore managed record attachments with their metadata and versions"
+    },
+    {
+      "repository": "mr-boss",
+      "commit": "6f23626671c85e133b1dce7b3a917fdcc6bb47bb",
+      "subject": "Show the existing project when reopening the terminal creation wizard"
+    },
+    {
+      "repository": "mr-boss",
+      "commit": "1f3bcae08f57f9036601dafce8c2eb4ab7c82ff8",
+      "subject": "Open the current Marketing screens from legacy bookmarks"
+    },
+    {
+      "repository": "mr-boss",
+      "commit": "56c030fe3691bca97f287c396c3179c85e3245fb",
+      "subject": "Verify the Admin protocol links using their rendered webroot routes"
+    },
+    {
+      "repository": "mr-boss",
+      "commit": "65091c0db05499f70044c386debdd8545e907459",
+      "subject": "Export supplier workbook prices as numeric cells"
+    },
+    {
+      "repository": "mr-boss",
+      "commit": "d865ed776de35c1dd0c0a32b08f97c27d6011f2a",
+      "subject": "Record the Customer Service and Sales screen rechecks"
+    }
+  ]
+}
