@@ -1,0 +1,33 @@
+{
+  "actor": "customerservice.manager",
+  "pastAsOf": {
+    "id": "100011",
+    "cutoff": "2026-12-05T16:18:05.345Z",
+    "before": 5,
+    "after": 4,
+    "canceled": "",
+    "badInterval": "Error: PERIOD_INVALID: Choose a period that ends after it starts",
+    "historicalIntake": 0,
+    "historicalBacklog": 0,
+    "omittedText": ""
+  },
+  "invalidAsOf": {
+    "screen": "Choose a valid as-of time",
+    "exportStatus": 200,
+    "attachment": false,
+    "responseBytes": 0
+  },
+  "reversedInterval": {
+    "screen": "Choose a period that ends after it starts",
+    "exportStatus": 200,
+    "attachment": false,
+    "responseBytes": 0
+  },
+  "corrected": {
+    "status": 200,
+    "attachment": true,
+    "contentType": "text/csv;charset=UTF-8",
+    "bytes": 319,
+    "firstLine": "Case volumes"
+  }
+}

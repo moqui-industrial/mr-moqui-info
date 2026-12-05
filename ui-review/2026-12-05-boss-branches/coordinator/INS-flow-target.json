@@ -1,0 +1,19 @@
+{
+  "actor": "john.doe",
+  "source": "Insights/Flows/FlowMap?definitionId=insights-flowmap-customer&stepId=approve",
+  "offered": "/qapps/Commerce/Orders/Orders?statusId=OrderPlaced",
+  "destination": "/qapps/Commerce/Orders/Orders?statusId=OrderPlaced",
+  "content": [
+    "Orders",
+    "Orders",
+    "Orders",
+    "Store",
+    "Order, name or reference",
+    "Placed",
+    "Order",
+    "Store",
+    "Placed",
+    "No order matches."
+  ],
+  "back": "/qapps/Insights/Flows/FlowMap?definitionId=insights-flowmap-customer&stepId=approve"
+}

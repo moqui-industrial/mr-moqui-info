@@ -1,0 +1,17 @@
+{
+  "reader": "No personal assignment. Separate WarehouseFoundationWalk switched to Retail East, read BOSS_WH_SER_3 and refused foreign stock.",
+  "direct_from_my_work": [
+    {
+      "user": "warehouse.count",
+      "label": "Count BOSS_WH_COUNT at Ziziwork Retail Warehouse",
+      "destination": "http://operations.localhost:18286/qapps/Warehouse/Counts/CountDetail?physicalInventoryId=BOSS_WH_COUNT",
+      "heading": "Count\nCounts\narrow_back\n Counts\nBOSS_WH_COUNT\nCycle count: location 01020301\n\nZiziwork Retail Warehouse \u00b7 Blind \u00b7 Assigned to Warehouse Counts \u00b7 Planned 2026-10-15 04:00 \u00b7 Planned\n\n0 of 0 lines counted\n\nIn Planning\nplay_arrow\nStart count\nmore_horiz\nMore\narrow_drop_down\nLines\nexpand_less\n\nThis count has no lines yet: they are made when it starts, from its scope.\n\nLocation\n\t\nProduct\n\t\nStock\n\t\nCounted\n\t\nState\n\t\nCounted at\n\t\nResult"
+    },
+    {
+      "user": "warehouse.inspect",
+      "label": "Inspect Lot-tracked sealant (inspection BOSS_WH_INSP)",
+      "destination": "http://operations.localhost:18286/qapps/Warehouse/QualityInspection?qualityInspectionId=BOSS_WH_INSP",
+      "heading": "BOSS_WH_INSP\nLot-tracked sealant \u00b7 lot SEAL-2025-B\n\nStock, asset BOSS_WH_LOT_QUARANTINE \u00b7 Ziziwork Retail Warehouse \u00b7 5 inspected \u00b7 5 held\n\nDraft\n\nInspector Warehouse Inspection \u00b7 template Sealant check\n\ntask_alt\nSubmit result\nmore_horiz\nMore\narrow_drop_down\nHeader\nexpand_less\n\nCustomer return \u00b7 Stock, asset BOSS_WH_LOT_QUARANTINE\n\nSample of 2 from 5, template Sealant check as of 2026-10-01 04:00\n\nStock BOSS_WH_LOT_QUARANTINE at 0901, 5 on hand\n\npackage_2\n Open the stock\n\nCre"
+    }
+  ]
+}

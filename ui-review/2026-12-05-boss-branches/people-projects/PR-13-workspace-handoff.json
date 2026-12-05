@@ -1,0 +1,53 @@
+{
+  "actor": "john.doe",
+  "origin": "Disposable Dev AIDE instance and Projects Git server on the same loopback listener",
+  "repository": "iron",
+  "setup": "A task-owned clone of the demo repository was registered as a Dev AIDE root. A demo Git access token connected the group server through Settings.",
+  "steps": [
+    {
+      "step": "Selected scratch repository from Repositories",
+      "namedRootVisible": 1,
+      "rootId": "boss-review-local-dev-project-18473"
+    },
+    {
+      "step": "Live hosting lookup",
+      "http": 200,
+      "returnedRepository": "iron",
+      "availablePages": [
+        "branch",
+        "commit",
+        "file"
+      ],
+      "messages": []
+    },
+    {
+      "step": "Find on the server",
+      "matchedLabel": [],
+      "messages": [
+        "check_circle\nHosted at iron\nX"
+      ]
+    },
+    {
+      "step": "Workspace file action",
+      "text": "Open on the server",
+      "path": "/qapps/Projects/Code/RepositoryDetail/Files",
+      "revision": "main",
+      "file": "README.md",
+      "line": "2"
+    },
+    {
+      "step": "Repository page and return via original editor tab",
+      "path": "/qapps/Projects/Code/RepositoryDetail/Files",
+      "readme": true,
+      "expectedProject": true,
+      "containsProjectReadme": true,
+      "originalTabStillHasFile": true
+    },
+    {
+      "step": "Returned to Dev AIDE workspace",
+      "path": "/qapps/dev/Workspace",
+      "file": "README.md",
+      "fileActionsAvailable": true
+    }
+  ]
+}

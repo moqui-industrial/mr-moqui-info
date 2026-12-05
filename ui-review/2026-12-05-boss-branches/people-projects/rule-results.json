@@ -1,0 +1,1025 @@
+{
+  "mr-boss.Calendar": {
+    "tests": 24,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the rail has john.doe's calendars: his own, the subscription with its failed fetch, the Team, Joe's and Bob's; the defaults and his time zone",
+      "the week has the team sync, the invitation to answer, the closure, the workshop, Joe's dentist and Bob's interview as Busy; not the declined demo",
+      "Joe's planning put in john.doe's own calendar shows there and stays Joe's to change: no drag, no edit, a move refused",
+      "a day, a month and the agenda: the moved instance next week in place of its own, the cancelled one gone, the yearly birthday",
+      "a calendar turned off leaves the grid, and stays off; an invitation in it still shows",
+      "with showTasks (the Tasks list's Calendar link) john.doe's tasks come at their due time",
+      "the quick event: in the default calendar with an attendee invited, a weekly repeat, a reminder and the Maple room; More options opens it",
+      "the quick event end rule permits a cleared date mask and checks timed and inclusive all-day ranges",
+      "agenda summaries accept proxied selections and ignore superseded or closed selections' responses",
+      "the shared project calendar sends mutation scope in the body and keeps read scope in the URL",
+      "quick event range: \"earlier end is refused\"",
+      "quick event range: \"equal end is refused\"",
+      "quick event range: \"earlier last day is refused\"",
+      "quick event range: \"blank end defaults to one hour\"",
+      "quick event range: \"same-day all-day event is valid\"",
+      "a single event moves and resizes; with notify the attendee gets the update",
+      "a move onto another booking of its room is refused and offered to keep anyway; kept, the booking stays and the clash is named",
+      "a weekly series changes as this event, this and following, and all events",
+      "an instance, the following ones and a whole series cancel; the attendees are told",
+      "the answer to an invitation: accepted, then declined and off the grid; the organizer hears of it",
+      "the popover: the sync's time, repeat, room, join link and the answers; a moved instance; a free/busy event seen by ADMIN through the record rule",
+      "the search finds john.doe's events by name and place",
+      "Find a time suggests slots when john.doe and Joe are both free, in working hours",
+      "Joe Developer may not see john.doe's family birthday, nor change his events"
+    ]
+  },
+  "mr-boss.CalendarSettings": {
+    "tests": 8,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "Settings/Calendars lists john.doe's calendars, the shared ones and the subscription whose fetch failed",
+      "a calendar is created, renamed and colored, made the default and back, and deleted; the default is not deleted",
+      "Family shared with Joe Developer: he sees it and its birthday; unshared, he does not",
+      "a feed: subscribed, fetched now from an address that does not answer (failed, with the reason), then read from its text",
+      "an .ics file imported into Family, a calendar exported as .ics",
+      "the calendar defaults are saved as preferences the calendar reads; a bad value is refused",
+      "the working hours are john.doe's for free/busy: Find a time keeps to them",
+      "Joe Developer may not change or export john.doe's Family calendar"
+    ]
+  },
+  "mr-boss.Chatter": {
+    "tests": 31,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the demo request's timeline has its notes, the email with its quoted text, the message, the call done, the change and the files",
+      "the timeline pages by its cursor (beforeDate and seenKeys): the next page has the older entries, none again and none left out",
+      "a wiki page's Chatter has the page's title, its first heading",
+      "the panel data has the request, the planned call, the followers, the files and the parties with an email address",
+      "the user search answers users for the mentions and the drop-downs",
+      "Log note with a mention: a Comment on the request, first in the timeline, and the user mentioned, who may not open it, told only who mentioned them",
+      "Log note with a mention of a user who may open the request: told of it, its text and the host page",
+      "an empty note is refused",
+      "Send message: an internal message to Joe Developer, filed on the request",
+      "Reply to a note in the timeline: a Comment in its thread, filed on the request",
+      "Schedule activity: a call due now is planned on the request and in john.doe's Today",
+      "Mark done with feedback: the activity is done, the feedback a Comment on the request, and the next activity scheduled",
+      "Edit and Cancel a planned activity",
+      "an activity that is not on the record cannot be changed from its Chatter",
+      "Unfollow, Follow and Add followers",
+      "the record card of the demo request, from lookup#ById and its Commons screen",
+      "Unlink takes a message off the request; the message stays",
+      "the author edits a note: the new text, the timeline marks it edited, and only the user newly mentioned is notified",
+      "the author deletes a note: it leaves the timeline and the request",
+      "joe.developer, who sees the request, may neither edit nor delete john.doe's note; john.doe, an admin, deletes joe's note but may not edit it",
+      "joe.developer, who sees the request, takes off no one else's message, follower or file",
+      "joe.developer as the request's assignee takes john.doe's message off it",
+      "a purchasing buyer takes no other user's message off a sales order of their organization",
+      "a note with a reply is not deleted until the reply is",
+      "a record the user may not see, another user's personal contact: the panel shows nothing and a write is refused",
+      "the record screens render with their chatter and record-files elements, opening on the per-app default tab",
+      "the record screens render with their chatter and record-files elements, opening on the per-app default tab",
+      "the record screens render with their chatter and record-files elements, opening on the per-app default tab",
+      "the record screens render with their chatter and record-files elements, opening on the per-app default tab",
+      "a contact the user may not see shows the not available box, without Chatter",
+      "every BOSS app root mounts its Chatter and RecordFiles panels, which answer their components in qvue"
+    ]
+  },
+  "mr-boss.Code": {
+    "tests": 12,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "Repositories: the demo's repositories by chip, each user seeing those of their projects",
+      "RepositoryDetail: the header and each tab on the demo, and a repository the user may not view is not available",
+      "a branch and a tag made, the tag linked to the release, then both deleted; a member who is not a lead may not delete",
+      "Compare: the demo's merge request branch, and a new branch's merge request opened with its work items linked",
+      "CommitDetail: the commit with its work item, checks and diff; a work item linked and unlinked by hand",
+      "Git access: an SSH key added and removed, an access token made and revoked",
+      "Code settings: the repository defaults and conventions saved by a manager and refused to the team; SSH access granted and revoked",
+      "with several organizations a Projects manager who is not ADMIN changes no group's SSH access (SEC-BOS-132)",
+      "a new repository's import is an http(s) URL: another repository or a server path is refused and nothing is made",
+      "ProjectCode: IRON's repositories, open merge request, recent commits and tags; the palette's Code group; the raw file",
+      "a mirror's new URL clears its stored token unless given again, and a URL with a password in it is refused (SEC-BOS-90)",
+      "the hosting offer: Mantle's, and the pages of Projects › Code for a repository the framework hosts, for Open on the server"
+    ]
+  },
+  "mr-boss.Consent": {
+    "tests": 12,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the registry: one row per contact with consent data, the chips of its lists and purposes, the last change; the demo's states",
+      "ConsentFind narrows the registry (\"unsubscribed from the news\")",
+      "ConsentFind narrows the registry (\"waiting for the opt-in\")",
+      "ConsentFind narrows the registry (\"an unsubscribe waiting for its confirmation\")",
+      "ConsentFind narrows the registry (\"SMS granted\")",
+      "ConsentFind narrows the registry (\"the text of an email\")",
+      "one contact's consent: the addresses with their contact flag, the lists, the contact as a whole, the history and the export of a data request",
+      "Record consent with evidence: a withdrawal of marketing email turns the address's contact flag off, a grant turns it on again",
+      "a contact admin unsubscribes and subscribes a contact with the note of the request; the bulk action unsubscribes the selected",
+      "Export CSV: every contact that matches the find",
+      "anyone but a contact admin: the screens say so, and the transitions and services refuse without reading",
+      "the contact record's Consent tab: the state and the changes for a contact admin, the state alone for anyone else who may see the contact"
+    ]
+  },
+  "mr-boss.ContactImport": {
+    "tests": 12,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the wizard shows its five steps, Source first",
+      "Google CSV, step 1: the file is kept in john.doe's import folder and parsed as the Google preset",
+      "Google CSV, step 2: the mapping shows each column with its first values and the preset's target; Next saves it",
+      "Google CSV, step 3: the options (john.doe's book, a new group, skip duplicates) are kept",
+      "Google CSV, step 4: the preview creates Grace and Alan and skips Mary as a duplicate by email, writing nothing",
+      "Google CSV, step 5: Import creates two personal contacts in the book with the file's and the new groups, Mary skipped",
+      "vCard: step by step with the update policy, Ada Lovelace is created and Robin Fischer gets the card's phone",
+      "a row that fails is listed with its reason, the others are imported, and the failures download as CSV",
+      "the generic preset maps by header words, and the ISO-8859-1 choice keeps plain text as it is",
+      "a large import runs as a job: the draft runs, progress every 25 rows and at the end, then the result",
+      "while an import runs the step shows its progress; one that stopped says why and offers to run it again",
+      "another user's wizard never opens john.doe's import"
+    ]
+  },
+  "mr-boss.Contacts": {
+    "tests": 47,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the split renders the side list and the first row's record, with the scopes, letters and bulk actions",
+      "each scope lists its contacts: \"all\"",
+      "each scope lists its contacts: \"all\"",
+      "each scope lists its contacts: \"directory\"",
+      "each scope lists its contacts: \"directory\"",
+      "each scope lists its contacts: \"mine\"",
+      "each scope lists its contacts: \"BOSS_DEMO_BOOK_JD\"",
+      "each scope lists its contacts: \"BOSS_DEMO_BOOK_TEAM\"",
+      "each scope lists its contacts: \"recent\"",
+      "each scope lists its contacts: \"ungrouped\"",
+      "a book's group chips narrow the list: Family is Mary only",
+      "the search finds by \"name\", and never Joe Developer's personal contact with the same email and phone",
+      "the search finds by \"first and last name\", and never Joe Developer's personal contact with the same email and phone",
+      "the search finds by \"last and first name\", and never Joe Developer's personal contact with the same email and phone",
+      "the search finds by \"email\", and never Joe Developer's personal contact with the same email and phone",
+      "the search finds by \"phone\", and never Joe Developer's personal contact with the same email and phone",
+      "the search finds by \"phone as typed\", and never Joe Developer's personal contact with the same email and phone",
+      "the search finds by \"organization\", and never Joe Developer's personal contact with the same email and phone",
+      "the search finds by \"the other user's contact's name\", and never Joe Developer's personal contact with the same email and phone",
+      "the count of a search is the parties found, one find of the directory and the people of an organization of that name",
+      "the alphabet jump narrows to the first letter, and the palette's People link (combinedName) searches",
+      "the contact record of a directory party, with its books and groups, and each tab (\"overview\")",
+      "the contact record of a directory party, with its books and groups, and each tab (\"activity\")",
+      "the contact record of a directory party, with its books and groups, and each tab (\"calendar\")",
+      "the contact record of a directory party, with its books and groups, and each tab (\"tasks\")",
+      "the contact record of a directory party, with its books and groups, and each tab (\"requests\")",
+      "the contact record of a directory party, with its books and groups, and each tab (\"files\")",
+      "the contact record of a directory party, with its books and groups, and each tab (\"consent\")",
+      "contact tasks include generic links once and omit tasks the reader cannot see",
+      "contact requests omit a request the reader may not see by the request rule (SEC-BOS-112)",
+      "a contact's calendar tab shows nothing for another organization's staff (SEC-BOS-108)",
+      "a personal contact shows the Private banner with its book; an employee shows the read-only directory card",
+      "another user's personal contact is never available to john.doe: the record, its transitions and the palette",
+      "as Joe Developer: his own personal contact shows, john.doe's never do, and a directory party is read only",
+      "john.doe edits his personal contact Mary: an email with a purpose, a changed phone, names, a note, an organization and a relationship",
+      "the contact info shows each kind's primary first, as Mantle's get#PartyContactInfo has it, with a phone of the primary address; never to another user",
+      "in the terminal the contact info shows each address beside its kind",
+      "john.doe as a contact admin edits a directory party; the star of his default book",
+      "bulk actions: add to a group and a book (a personal contact stays out of a shared book), remove from the book",
+      "export vCard and CSV of the selected contacts, and a contact's vCard",
+      "merge two from the list goes to the compare; it takes exactly two",
+      "New contact from Contacts (quick create with openAfter) makes a personal contact and opens it; Link to a directory party shares it",
+      "a photo for a contact: an image is its face image, shown as the avatar, a new one takes its place and Remove takes it away; another file and another user are refused",
+      "delete: john.doe's personal contact goes; his own party and another user's contact stay",
+      "Print: Mary Doe's contact card and the contact sheet of the find; another user's personal contact is not printed",
+      "a contact admin neither makes nor ends a staff relationship of an internal organization, nor changes the organization; Admin's settings manager does (SEC-BOS-89)",
+      "a settings manager of the organization, not ADMIN, changes an internal organization's record in Commons; of another organization not (SEC-BOS-89)"
+    ]
+  },
+  "mr-boss.ContactsDuplicates": {
+    "tests": 5,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the duplicate pairs' limit is of each reason, so more email pairs than the limit leave the name group",
+      "Duplicates groups the pairs by reason and leaves out personal contacts, another user's too; a reason narrows it; it is for contact admins",
+      "Compare shows both side by side with the field choice, never another user's contact; Merge keeps Pat Quinn with Patricia's first name and her address",
+      "Not a duplicate keeps a pair out of the list (Mantle's PartyNotDuplicate), as Merge does the merged pair; Run the scan runs on demand",
+      "an old BOSS not-a-duplicate setting moves to PartyNotDuplicate on a load, and the setting goes"
+    ]
+  },
+  "mr-boss.EventDetail": {
+    "tests": 17,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "EventDetail shows the sync's instance with its calendar, repeat, room and tabs, and the planning with john.doe's RSVP",
+      "When and Overview save: the series renamed for all, one instance moved for itself, a new place and link",
+      "recurrence save redirects follow the changed occurrence and consecutive saves keep the requested time",
+      "the repeat editor: weekly on Monday and Wednesday until a day, then five times monthly on the same weekday, then none",
+      "attendees: Joe invited at once by notification, an outside address made a personal contact and emailed, optional, removed",
+      "reminders: john.doe's own, added by email and by notification and removed",
+      "rooms and equipment: Maple booked at once, the Board room requested (Bob approves it), a booking cancelled",
+      "an event does not book another organization's equipment or manufacturing equipment, nor list them",
+      "a new time that clashes with another booking of its room is refused; with allowConflicts it is kept and the booking stays",
+      "a kept event's organizer books and cancels its room on EventDetail, while its place and details stay read-only",
+      "a link to a changed instance, by its series and the instance's start, opens the instance",
+      "Quick create refuses an attendee the user may not reach, and an export names no address of one (SEC-BOS-88)",
+      "Duplicate makes a planned copy with the attendees to invite again; Export .ics answers the file",
+      "Cancel event tells the attendees; an attendee answers with a note",
+      "one instance of the sync cancelled shows as cancelled (its EXDATE) and Restore this event brings it back",
+      "linked records: the sync linked to a request found by its id and to Mary, shown as record cards with who linked them; Joe sees neither and changes nothing",
+      "Joe Developer: john.doe's family birthday is not available, and john.doe's workshop is not his to change"
+    ]
+  },
+  "mr-boss.FileShares": {
+    "tests": 6,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "a successful people share resets the picker to its valid empty state; a failure keeps the recipient for retry",
+      "a share with a person tells them on FileShare with a link into Files",
+      "joe.developer sees the share waiting, accepts it, opens and changes the folder; he may not share what he only views",
+      "a share with a group reaches its members",
+      "an Edit share holder shares with people only: no link, no every-user group and no group he is not in (SEC-BOS-106)",
+      "a link: its address once, listed without it, opened through its token, then revoked"
+    ]
+  },
+  "mr-boss.InboxMailboxes": {
+    "tests": 5,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the owner's header has the members, the pending request and what the owner may do",
+      "a pending requester sees a private mailbox's header only, until an owner accepts; then its posts",
+      "a member leaves and stops getting posts, joins a public mailbox again at once, and Mailbox only keeps posts out of the Inbox",
+      "an owner closes a thread: no more replies in the mailbox, Reply to sender still works, and it opens again",
+      "a request to join is declined, a new mailbox is made, changed, archived and leaves the rail, and browsing shows what may be seen"
+    ]
+  },
+  "mr-boss.KnowledgeReview": {
+    "tests": 5,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the demo's review waits on john.doe in To do and on the page, and opens on its compare from the published version",
+      "joe.developer asks bob.developer to review a version; Bob approves it from the tray, which publishes it; Joe is told with a link to the page's review",
+      "joe.developer asks john.doe; John refuses from the tray with what to change; Joe is told, and John's tray is back to the demo's one approval",
+      "on the page: the review is the reviewer's to decide, and a note is not reviewed",
+      "the one who asked cancels; a review for anyone who may edit goes to the space's administrators; the Review list by filter and status"
+    ]
+  },
+  "mr-boss.MaintenanceReports": {
+    "tests": 4,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the catalogue is a maintenance reader's, in Insights' catalog too; the registrations hold; the datasets carry no amount",
+      "Work status's and the Reports landing's one render each, as the supervisor",
+      "each report's CSV is its rows alone, every column named and filled",
+      "the work orders dataset is each reader's own organization's, through Insights"
+    ]
+  },
+  "mr-boss.MaintenanceShareLocation": {
+    "tests": 2,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the repair's assigned technician shares their location with its customer; another organization's technician is refused",
+      "the link is mailed by sendLink once the technician confirmed, and a share stopped instead (Not now) sends nothing"
+    ]
+  },
+  "mr-boss.MergeRequests": {
+    "tests": 6,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "MergeRequests: the waiting chip first for john.doe, the chips' counts, the find, and RepositoryDetail's tab with the repository fixed",
+      "MergeRequestDetail: the header, Overview with the merge box, Commits and Changes; a merge request the user may not view is not available",
+      "review threads: john comments on a line of src/tree.js, joe replies, john resolves and reopens the thread; the comment is in Chatter",
+      "reviewers and the review: john asks bob, removes him; joe may not approve his own; john requests changes, then approves",
+      "work items linked and unlinked by hand; Edit; Mark as draft and ready; Close and Reopen",
+      "a work item's development: IRON-3's branch, merge request and commits; a branch made for IRON-10 by its pattern"
+    ]
+  },
+  "mr-boss.NewProject": {
+    "tests": 6,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the wizard's steps render: Start with the templates; the later steps ask for Start first without a project",
+      "Start makes the project in planning, the user its project manager, General, the key from the name; a template brings its tree and settings",
+      "Team adds a member",
+      "Modules saves the modules, the flow, a repository in the database and a documentation space",
+      "Money saves the billing basis and the budgets and adds a rate; Review lists everything and Create opens the project",
+      "a project past planning is not changed by the wizard: its steps send the manager to its page and refuse a change"
+    ]
+  },
+  "mr-boss.Notes": {
+    "tests": 8,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "john.doe's notes: pinned first, then the latest changed, with snippets, when, and the tags with their counts",
+      "search narrows the notes by their text, and a tag by its notes",
+      "a new note starts empty and saves itself as typed; a named version keeps its note; a save from an older version meets the newer one",
+      "pin, tags and a linked request on a note; the list follows",
+      "Move to a space: a note becomes a page of the space with its history, on database files",
+      "Move into a git space replays the note's history",
+      "delete takes a note away; QuickCreate's note kind without a record lands in the notes; the recent pages",
+      "Joe Developer and Bob Developer may not read, change or find another user's notes"
+    ]
+  },
+  "mr-boss.Notifications": {
+    "tests": 13,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the Notifications tab lists the approval waiting, the unread and the earlier, without the Updates",
+      "in the terminal a notification's and an approval's title reads it and opens its record, in the panel and the center",
+      "in Standard a notification's title opens its record and reads it",
+      "the Updates toggle lists the automatic inbox, with no approvals",
+      "a reason chip narrows the tab to its reason",
+      "the center lists both inboxes in its rail, the approvals first, and renders the Updates inbox",
+      "an app's empty Approvals says an approval waits in other apps and links to the Notifications center",
+      "opening a notification marks it read and answers its record's screen",
+      "another user's notification is not listed, opened or approved",
+      "Mark all read of the Notifications inbox leaves the approval waiting and the Updates unread",
+      "Refuse without a reason is refused, as the demo topic requires one",
+      "Approve in the tab calls the demo topic's approve service, which notes it on the request",
+      "Refuse with a reason in the center notes the decision and its reason"
+    ]
+  },
+  "mr-boss.ProjectRequests": {
+    "tests": 13,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the demo's requests: by email through IRON's rule, from IRON's form, and in the app",
+      "the triage lists: john.doe's New, Assigned, All with their counts; the find by project, no project, channel and text",
+      "Requests renders in qvt with the chips, New request, the bulk changes and the board",
+      "the project's Requests tab (ProjectDetail tab 6): IRON's requests only, and for its manager the Intake box",
+      "RequestDetail in Projects: the facts, the triage moves, the Work tab with its item, Chatter on Send message for an outside customer",
+      "New request in a project, then the triage moves: accept, assign, set the priority and due, start, back, complete",
+      "make a work item from the request: a Bug Fix in IRON, linked, on the Work tab; link and unlink another",
+      "the bulk changes on selected requests, each on its own: set the priority of two, one of them not seen",
+      "who sees a project's request: the project's team triages it; one not on a members-only project does not see it",
+      "the request follows its work: the item started puts it In Progress, completed it Completed and Fixed",
+      "Resolve cancels with a reason and a note on the conversation; Set project moves one with no project",
+      "IntakeSettings: the types, the addresses and the public form; a plus tag another project has is refused",
+      "the public form: the route's token check, a request sent with no session user, the checks, a rotated link refused"
+    ]
+  },
+  "mr-boss.ProjectsSettings": {
+    "tests": 5,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the settings index and each page render for a manager; the team is denied them",
+      "the work item types: stop offering one, move one up, set an icon and add a type of our own, which QuickCreate offers",
+      "a move of the Development flow added and removed, and a status's color set and cleared",
+      "labels: one made, renamed with another color, merged into another and deleted",
+      "templates: listed with their counts, one made as a copy of a project and a blank one"
+    ]
+  },
+  "mr-boss.QuickCreate": {
+    "tests": 29,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the \"task\" form renders in qvt (\"Due\")",
+      "the \"task\" form renders in qvt (\"Set up the shared team calendar\")",
+      "the \"activity\" form renders in qvt (\"An activity is always on a record\")",
+      "the \"activity\" form renders in qvt (\"Meeting\")",
+      "the \"event\" form renders in qvt (\"Attendees\")",
+      "the \"note\" form renders in qvt (\"Saved in your notes\")",
+      "the \"note\" form renders in qvt (\"A note on\")",
+      "the \"note\" form renders in qvt (\"rich-light\")",
+      "the \"contact\" form renders in qvt (\"Directory (everyone)\")",
+      "the \"request\" form renders in qvt (\"Customer\")",
+      "a task on the record in context, assigned to john.doe and due on the day given",
+      "an activity on the demo request: a call is a task, a meeting an event, both on the request",
+      "an event with an attendee, in john.doe's default calendar",
+      "an all-day event has its days and no time",
+      "event range: \"earlier end is refused\"",
+      "event range: \"equal end is refused\"",
+      "event range: \"earlier last day is refused\"",
+      "event range: \"blank end defaults to one hour\"",
+      "event range: \"same-day all-day event is valid\"",
+      "a note on the demo request is a rich text comment on its timeline, its mention notified",
+      "a note without a record goes in john.doe's notes space, made on first use",
+      "a contact is personal by default, in john.doe's default book; or a directory contact",
+      "a request with the party in context as its customer",
+      "an activity on another user's personal contact is refused and makes nothing",
+      "a request whose customer is another user's personal contact is refused and makes nothing (SEC-BOS-113)",
+      "another organization's staff is no assignee or customer for joe's quick create (SEC-BOS-113)",
+      "quick create on a registered record type of an app's screen, by its rule; another organization's store and an unregistered type refused (SEC-BOS-87)",
+      "a Retail user who is no Commerce staff is refused a store's card and quick create; a survey form is its readers' (SEC-BOS-87)",
+      "a site's card and notes are its organizations' users': Retail's shop site for Retail's agent, not Services' (SEC-BOS-87)"
+    ]
+  },
+  "mr-boss.RecordMap": {
+    "tests": 3,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "a facility's map under Maintenance: the resource administrator's Save location goes through Mantle's adapter, and the reader sees the place with neither Choose location nor Open in Maps",
+      "a contact admin and a Sales account editor may choose their account's address location; a Sales reader of the same organization may not",
+      "an equipment map's links go to the BOSS screens the user may open: the van's facility to Maintenance's FacilityDetail, not the van itself"
+    ]
+  },
+  "mr-boss.Resources": {
+    "tests": 4,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "john.doe's team planner: Joe over-allocated this week on IRON, ACME and SUPP, Ana on her own hours, the placeholder to staff, and the plan to change",
+      "joe.developer sees the plan read only: no changes, no requests to decide, and a move refused",
+      "Allocations' Requested list and the staffing dialog for john.doe; Ana's PersonDetail tabs; Bob sees a person on a shared project but not an unrelated colleague",
+      "NewProject's Team step allocates a member"
+    ]
+  },
+  "mr-boss.SyncSettings": {
+    "tests": 3,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "Sync lists no devices yet, the addresses a device uses and the steps per platform",
+      "New app password makes one for the phone, a device by its name, for DAV only (SEC-COM-21)",
+      "an app password made by the service is taken by the DAV server until Revoke"
+    ]
+  },
+  "mr-boss.Tasks": {
+    "tests": 17,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "each smart list has john.doe's tasks of the demo, with the counts of every list",
+      "the find narrows a list: text, status, purpose, project, due period and a linked record",
+      "the list renders in qvt with the chips and counts, the views, the find, the quick-add row, the done checks and the in-place edits",
+      "the quick-add row makes a task for john.doe, due on the date given, or today on the Today list",
+      "the due date and the priority change in place, as JSON for m-editable; a task john.doe may not change is refused",
+      "the bulk actions take each selected task on its own: complete, reassign, set due, set priority, move to project",
+      "a task goes into or out of a project only for a member of it: a General project joe is not on is refused (SEC-BOS-110)",
+      "the row actions: the done check completes a task and opens it again; Add to Today makes it due today",
+      "the board moves a task's status along the flow and refuses a move the flow has not; the calendar moves its due day and adds a task on an empty day",
+      "the calendar asks for the tasks due on the dates it shows (range-find), so a task past the list's page shows in its range",
+      "the task list return context accepts only find fields and never a return destination",
+      "TaskDetail renders the task with its stage chips, the next status as the primary action, the facts, the tabs and Chatter",
+      "TaskDetail's status action completes a task along the flow; reassign, set due and add a sub-task",
+      "TaskDetail: clone copies the task for john.doe; convert to request drafts a request linked to the task",
+      "TaskDetail time: clock in and out count the hours, add time logs more, and john.doe removes an entry of his",
+      "TaskDetail: Add to Today, and Delete own only for a task john.doe made with no time",
+      "a task Joe Developer is not on is not available to him, and its changes are refused; his own shows"
+    ]
+  },
+  "mr-boss.TimeEntries": {
+    "tests": 9,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "joe logs time in TimeEntries' dialog and finds it; bob, his line manager, sees it read only; john.doe sees it with the rates and the print link",
+      "the bulk changes keep the lock: a submitted week's entry changes only in its money, by john.doe; an open week's is moved and retyped",
+      "joe imports a Time entries CSV through the wizard: the bad rows are named and the others imported; the same file again skips them",
+      "the Today source gives joe's running timer and his week to submit; Stop in the Today panel stops the timer",
+      "ProjectDetail's Time tab renders the project's time with its totals; a work item's All time shows the time logged on it",
+      "TimeSettings keeps the policy and the work types offered; MyTime and the entry dialog offer them",
+      "the time screens name a person given by id only when the user may view that person's week (SEC-BOS-130)",
+      "another organization's Projects manager neither renames nor offers an organization's own work type (SEC-BOS-131)",
+      "a Projects manager who is not payroll: joe's worker rate is left out of his row and the dialog, and saving one is refused"
+    ]
+  },
+  "mr-boss.TodayPanel": {
+    "tests": 9,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the Today view has the demo items in their groups, the Requests source and the approval waiting",
+      "TodayPanel renders in qvt with the groups in order and the approvals line",
+      "the quick-add line links to the record given and names it",
+      "Mark done answers a message and takes the task off Today",
+      "Snooze hides the item from john.doe's Today until tomorrow 9:00",
+      "Reschedule moves the due date to tomorrow, keeping the time",
+      "the quick-add line makes a task due today for john.doe, on the record given",
+      "a task john.doe is not on cannot be marked done or rescheduled",
+      "the demo loaded again on a later day keeps one Assignee row per party, and a data load (no user) dates it in john.doe's zone"
+    ]
+  },
+  "mr-boss.WorkItemDetail": {
+    "tests": 13,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "a work item renders with its path, key, the development flow's stages, the facts with the roll-up and its tabs",
+      "the Development tab on the code demo: IRON-3's branches and its merge request !1",
+      "a task that is an issue of a repository: its number with the public page's link, and the public conversation apart from Chatter",
+      "a confidential issue's task is nowhere for the tracker's project manager (the list, its detail, Today, a time entry by its id, a commit's links) and there for a Smithy Owner and an administrator",
+      "in the terminal (tui) the work item and the work items list render as model documents with no error node",
+      "in the peek pane it renders compact: the title row, the facts, then the description, sub-items and Chatter without tabs",
+      "the sub-items tab: the subtree as a tree with roll-ups, a level as JSON, a quick add under the item and a move within it",
+      "the links tab: IRON-4 is blocked by IRON-3 a day after it; a link added and removed",
+      "the status along the flow from the status-bar: a skip refused, review, then complete with a resolution",
+      "the Edit dialog saves the fields that changed (estimate, milestone, parent); labels, Assign to me and Watch",
+      "the repeat rule: set in words under the facts, then stopped",
+      "Joe Developer, on IRON's team, sees and changes IRON-10; HIRE-1 of the Work group project is not available to him",
+      "Move to project takes the item with its sub-items to a project the user is on; Delete for the owner of an item with no time"
+    ]
+  },
+  "mr-boss.WorkItems": {
+    "tests": 10,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "closed project work is read only in Projects and Commons, while its manager can reopen it",
+      "the smart lists and the find narrow the work items, each row with its type, status, people, plan items, labels and roll-up",
+      "Employees see their member and organization-visible projects; the Work group project HIRE stays private",
+      "the list renders in qvt with the chips and counts, the four views, the peek pane, the find, the saved finds and the quick-add row",
+      "the quick-add row makes a work item in a project the user is on, numbered from the project's key; one the user is not on is refused",
+      "in-place edits, the board's moves (the status along the flow, the assignee, the milestone) and the calendar's due date",
+      "the tree: a level through the form request, the ancestors of a match, and a move under another item and back",
+      "the bulk changes take each selected item on its own: one Joe may not change is skipped and named, the others are changed",
+      "the sprints of WorkItems: the current sprint find, the quick add into a sprint, a board move to a sprint and the bulk Sprint",
+      "QuickCreate's work item in the project of the screen context; QuickTime logs time (P6a); the project kind is the managers' QuickProject"
+    ]
+  },
+  "mr-boss.ClientBilling": {
+    "tests": 8,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "a client's Billing: the menu has Invoices only, Billing opens on Invoices, Unbilled, Rates and OrderDetail are refused",
+      "the team is still refused all of Billing, and john.doe's Billing still opens on Unbilled and lists every invoice",
+      "a client lists only its organization's invoices sent to it on its client projects",
+      "a client opens its own invoice read only: lines, payments, the time of a shared project as hours only, no Chatter and no move",
+      "a client's print and PDF of its invoice: the time as hours only; any other invoice is not available in detail, print or PDF",
+      "no write of InvoiceDetail works for a client, through the screen or the services",
+      "ProjectDetail's Hours for a client: hours by week and work item on shared items when the project shares them, without rates or names",
+      "a status update posted for the client is emailed to Acme's contact only; one for the team is emailed to no one"
+    ]
+  },
+  "mr-boss.CommonsSettings": {
+    "tests": 10,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "NotificationSettings lists the topics by inbox, the providers' private ones too",
+      "NotificationSettings saves the daily digest of a topic for john.doe",
+      "Preferences shows the keys of the shell and of the apps, saves an override in KEYMAP and resets it",
+      "Preferences saves the appearance and answers a page load",
+      "the setup card keeps Done and Dismiss, and goes when every item is; Home lists the recent pages and files",
+      "Account changes the signed-in user only, whatever user the request names",
+      "Account photo: john.doe's own face image, whatever party the request names; replaced by a new one, an SVG named as a PNG refused, removed; shown in Chatter",
+      "the settings index links every settings page",
+      "Where you are signed in lists my sessions and signs another one out, not another user's",
+      "Sign out everywhere ends my own keys and app passwords, after a recent sign-in"
+    ]
+  },
+  "mr-boss.CommsModeration": {
+    "tests": 3,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "a public member's first post in a bound category waits in the queue",
+      "an internal list moderator sees the item in Comms and approves it through the forum",
+      "an internal user who moderates nothing, and a public moderator, have no Comms moderation"
+    ]
+  },
+  "mr-boss.Inbox": {
+    "tests": 15,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the rail has the Internal account and the demo account with its folders, labels and counts, the mailboxes and the totals",
+      "each view lists what it should over both stores",
+      "the search line's operators find mail and internal messages alike",
+      "the reading pane has the thread with its files, contacts, labels, links, invitation and unsubscribe",
+      "state changes go to each message's store, one at a time and in bulk, and a target that fails does not stop the others",
+      "a state change queued offline with what the client saw: a mail or internal thread changed since is a conflict with its state now",
+      "the change cursor through IronStone: the mail's changes after the client's cursor, saying internal messages are not in it",
+      "a bulk action on every thread of a view",
+      "a message is linked to a record and taken off it, a task starts from a message, and the contact card knows the sender",
+      "the contact card names no party the user may not see, by partyId or by address (SEC-BOS-100)",
+      "the palette's Messages group finds threads and mailboxes, and MessageDetail shows a message with its source",
+      "a message downloads as an .eml file, with its files",
+      "another user reaches none of john.doe's mail: threads, files, state changes and MessageDetail are not found",
+      "an invitation from outside is answered: the event goes on the calendar with the answer, and the card says so",
+      "Save to Files copies a message's attachment into a drive folder and the message keeps its copy"
+    ]
+  },
+  "mr-boss.Knowledge": {
+    "tests": 26,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the side pane has the spaces john.doe may read, with their storage and his rights, no notes space, and the review waiting on him",
+      "the engineering space is git in the database",
+      "the tree gives a level at a time: the top pages by name, then a page's own with the restricted one marked",
+      "a page: its title, versions, last change, links and backlinks across spaces, and the review waiting on john.doe",
+      "a page's backlinks include the engineering space",
+      "a new page under Office is made and opened; a page there already is refused, a name used under another page is another page",
+      "a whiteboard is made at the top of a space and opened in Comms' board editor, never as markdown text",
+      "a Chinese page name is created and renamed, and a slash or .. is still refused",
+      "combining marks: a Devanagari name is made, a decomposed (NFD) name is its composed twin and taken, a leading mark is refused",
+      "an edit saves a version with its note; a save from an older version meets the newer one and is kept until forced",
+      "History lists the versions with their notes and authors; compare is the server's diff; restore writes an old one as the newest",
+      "publish marks the current version published; tags, a file, watching and a linked task show on the page",
+      "rename keeps the old path as an alias; a drop moves a page inside another and back",
+      "Move takes a page to a git space and replays its history",
+      "delete takes a page with its files; a page with pages under it, or a space's home, is not deleted",
+      "search finds pages by their path or text in the spaces john.doe may read, never his notes",
+      "Joe Developer may not read the restricted page or the members-only space, in the tree, a page, search or backlinks",
+      "Bob Developer reads the handbook but may not change it nor add to it",
+      "Spaces: a new space on database files, settings, and members who then read it",
+      "a git space and a clone of a database space keep their history",
+      "restricting a page and naming who reads it, as an administrator of the space; Joe Developer then may not read it",
+      "the screens render: Knowledge as its component, and in it the review list and the spaces",
+      "Duplicate: a page with the pages under it, under a new name in the same space; refusals",
+      "a page copied into a git space keeps its file",
+      "the terminal's space links open the space's home, not the open page's path; a wiki link opens its page",
+      "a space kept in a folder: its folders are pages, its README.md the home page's text, its storage files on the server"
+    ]
+  },
+  "mr-boss.MailAccounts": {
+    "tests": 19,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the wizard has five steps, Address first; the list and the account's page render",
+      "the servers of a known provider and of a reserved domain come without a lookup; a bad address and Proton Mail are refused",
+      "Connect shows the provider's app-password help and the servers, and no sign-in where it is not set up; Next with a password makes the account, paused",
+      "Test fails at once on a server that is not there, with what to try; Next needs Continue anyway",
+      "Options saves the name, the sync window and the filing; a personal account has no members",
+      "Finish makes the account active and starts its first sync; its page says so, with the way to the Inbox",
+      "a shared account: the wizard back with another kind changes the account's kind, members are added, and the list says to continue its setup",
+      "a sign-in that failed: the list offers Fix, the page asks for the password again, saves it and tests at once",
+      "the account's page: pause and resume, servers, and members",
+      "Send a test message: to the account's own address (MailCapture), saying when the sync brings it back; a send that fails says why and leaves nothing in the Outbox",
+      "an .eml imported once into a folder",
+      "the outgoing server's own sign-in: tried before it is saved and refused when the server does not take it; emptied, SMTP signs in as the incoming again",
+      "personal or shared on the account's page and in the wizard: made shared and back; a shared one with a member stays shared",
+      "folders: a manager makes a server folder the Archive (the empty one kept only here goes) and stops syncing another; the Inbox stays synced",
+      "another user reaches none of john.doe's accounts; a member who only reads sees the shared one and may leave it",
+      "remove: keeping the mail here takes the account out of the lists; deleting removes it and its mail here",
+      "removed accounts: listed to their owner with the mail kept, deleted with it on a yes; nobody else sees or deletes one, nor an account in use",
+      "a hosted address and a shared address the gateway delivers need no mail server or password",
+      "a provider's sign-in on the screens: Connect offers it, and POP where the provider has a POP server; the account page signs in, says so, and offers it instead of a password; the list says when it ended"
+    ]
+  },
+  "mr-boss.MailSettings": {
+    "tests": 10,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the settings index has a card per group and says an account needs attention; Comms Settings opens on it",
+      "an account of this spec's own, for the rules to run on",
+      "two messages imported into that account's Inbox",
+      "identities: listed per account; add one with a signature cleaned of scripts, make it default, change it, delete it",
+      "rules: the demo's in words with the blocked sender apart; a new rule saved, reordered, turned off, run on a folder; blocking and unblocking",
+      "out of office: the demo's reply shows off; turned on for three days it is on now, the Inbox says so; on every account at once; off again",
+      "out of office to contacts and people inside: Mary, john.doe's personal contact, gets the automatic reply; a stranger does not",
+      "text blocks: the demo's own and shared ones with a search; one added with its shortcut, changed and deleted",
+      "the Mail box of Preferences saves what the Inbox and Compose read",
+      "joe.developer changes none of john.doe's settings; he sees the shared text block and Support's identity without changing them"
+    ]
+  },
+  "mr-boss.MaintenancePlans": {
+    "tests": 3,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "Plans lists the planner's plans with their due; PlanDetail explains the compressor's next threshold over the model default",
+      "the plan choices offer the model's defaults and counting meters and the holiday calendars, each with a selected value",
+      "Due maintenance offers November's filter change; the plan's history, its work, PM compliance and the job's state read as kept (P14)"
+    ]
+  },
+  "mr-boss.MaintenanceProcedures": {
+    "tests": 4,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "ProcedureDetail shows a technician the procedure of their work read only; its tabs and Procedures show their records",
+      "the approval card in Commons' approvals inbox approves a procedure through its topic, as the approver",
+      "a step's assignee is a work order assignment in Admin's offboarding, and is replaced on the step (F113)",
+      "Product360's maintenance default takes only a procedure the applicability check admits"
+    ]
+  },
+  "mr-boss.ProjectDetail": {
+    "tests": 8,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the header of ACME: its status, health, client, manager and numbers, and in progress the status update is the primary action",
+      "ProjectDetail renders in qvt with its title row, numbers, tabs and the overview's boxes; the team sees no Settings tab",
+      "the Work items tab is WorkItems with the project fixed, its links absolute, its quick add into the project",
+      "a status update by the manager sets the health, shows on the overview and tells the members",
+      "the primary action moves a project along the Default flow, and a project the user does not manage is refused",
+      "the Team tab: the members with their roles, the client contacts and the allocations; a member added and ended by the manager",
+      "the Settings tab saves the general fields, the modules, the work item settings and the client access; Files and the status report render",
+      "clone and save as template make projects from ACME; an empty project is deleted, one with work items is not"
+    ]
+  },
+  "mr-boss.ProjectsHome": {
+    "tests": 3,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "a manager's Home: the counters with the projects at risk, my work items, the recent changes and the projects I manage",
+      "a team member's Home has the team's counters, the work assigned to him and the projects he is on",
+      "a user on no project sees the first-run card"
+    ]
+  },
+  "mr-boss.TextFiling": {
+    "tests": 1,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "a new outside number's first text is filed on the party with that number, once; a number nobody has files nothing and tries again"
+    ]
+  },
+  "mr-boss.VaultCommons": {
+    "tests": 4,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "a single-secret vault refuses a member and a recovery key; left out, the same parameters make one",
+      "a private contact in the user's vault never reaches their address book over CardDAV",
+      "a recovery key's holders and the recovery groups are not told to a user without VAULT_RECOVERY",
+      "the recovery register answers the holder and group pickers' POST searches"
+    ]
+  },
+  "mr-boss.ChatCalendar": {
+    "tests": 3,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "Going with Add to calendar puts the event on the member's calendar; a change changes it; No takes it off",
+      "one who cannot read the chat room changes nothing; a change reaches every event of the UID",
+      "a cancelled chat event cancels the calendar's"
+    ]
+  },
+  "mr-boss.InvoiceCalendarDates": {
+    "tests": 1,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "project invoice detail and list use their canonical book day and single issued due day in both zones"
+    ]
+  },
+  "mr-boss.MailSignIn": {
+    "tests": 7,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "not set up: Gmail's sign-in is not set up; a sign-in is refused and makes nothing",
+      "set up: the sign-in component; startSignIn answers the provider's address with PKCE, state and nonce and makes no account until the sign-in succeeds",
+      "the status is this user's only; another user starts or reads nothing of john.doe's",
+      "a code the provider does not take ends the sign-in with an error, which the status tells, and stores no token",
+      "Sign out ends a sign-in: the token goes and the account needs a sign-in again",
+      "a password account at the provider is made with the password; a password saved for a provider's account makes it sign in with the password",
+      "POP with the provider's sign-in: refused where the provider has no POP server; the framework's sign-in asks for the POP scope and makes the account only when it succeeds"
+    ]
+  },
+  "mr-boss.ProjectsAccess": {
+    "tests": 10,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "who opens what: a client opens Projects alone, refused the internal screens, Accounting's and the REST API; the team opens them",
+      "internal users are unchanged by client access: Commons and Comms as under ALWAYS, the team's menus, denies, items, rooms and drive; an ALL_USERS-only account is refused both roots",
+      "the client's own project: its lists, timeline and services hold its project, shared items and requests, nothing internal or of another client",
+      "a client writes only its own: its request, file, message, reply and gate are taken; the same on another's record, and every other write, refused",
+      "every IronStone write service is in the client's deny pattern, and only ironstone.client services are outside it",
+      "a client reads no record of another client nor an internal one: by its id, in search, the palette or the pickers",
+      "a client's request files exclude internal and unclassified content from lists and direct downloads",
+      "a client's chat and drive: Chatter without notes, no record room, records drive, internal presence or agent",
+      "shared repositories: a client reads its project's, read only and without the team's review; never an internal one, another client's or one unshared",
+      "a client approver downloads from a milestone only the estimate a live approval request to them names, never another file on it (SEC-BOS-96)"
+    ]
+  },
+  "mr-boss.PublicShare": {
+    "tests": 6,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the route's token check: a good token tells the page what to show; a bad one nothing",
+      "a link with a password: nothing without the grant, a wrong password refused, the right one opens the folder",
+      "a folder link's zip is kept and sent again, replaced when the folder changes, and the counts and size refuse",
+      "a link without a password to one file: open, list, download",
+      "an upload-only link: no listing, files dropped with the uploader's name, a name already there kept beside it",
+      "a revoked or expired link reads nothing, and the page renders its component"
+    ]
+  },
+  "mr-boss.PublishedCalendar": {
+    "tests": 4,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "the route's token check: a publish link tells the page the name; a bad token, and a share that names a user, nothing",
+      "a publish link with no password shows that calendar's events and no other calendar's",
+      "a link with a password: nothing until the right one, and a wrong one is its own error",
+      "a free/busy link shows Busy, and an ended link reaches the page only to say so"
+    ]
+  },
+  "basic-comms.client.MailActions": {
+    "tests": 2,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "mail actions follow mailbox rights, the message's folder, server refusals and each thread's snooze time",
+      "Compose inserts a whole block at the caret and reads the shared blocks again on every opening"
+    ]
+  },
+  "framework.CallRecording": {
+    "tests": 13,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "with the policy off, even the host's start is refused",
+      "the host records: each current leg gets the notice, logged; no one else may start it with the same call",
+      "a late joiner gets the notice when its leg is bound, logged for its leg",
+      "the Assist presenter's call tab, bound while the call records, is no one to tell: no notice and no phone prompt",
+      "a guest is told of the recording before joining and while waiting in the lobby, and reads nothing more of it",
+      "under the acknowledgement policy the recording waits for every current leg, and each resume is a new period",
+      "a withdrawal pauses the recording; acknowledging again resumes it in a new period; every earlier ack and withdrawal stays as a row",
+      "only the owner and the call's hosts read a recording: another user with the same segment gets not found",
+      "a recorder failure ends the recording and not the call; a segment after it is dropped",
+      "the call's end stops its recording, and retention deletes the files and rows, its transcripts too",
+      "recordings count toward the host's drive quota: a segment that fills it stops the recording, a start on a full drive is refused, and the same start with room records",
+      "a recording whose media node restarted since it began has no recorder: the job fails it, and the call goes on",
+      "an edge node's recorder's segment and end come through the edge link's queue, stored from its copy, for the queue's user only"
+    ]
+  },
+  "framework.ChatSticker": {
+    "tests": 3,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "packs: a user's own and the server's, which only a sticker admin makes; a picture is checked by decoding it",
+      "the picker: one's own packs then the server's; a user pack's picture for its owner only; a hidden server pack offered to no one",
+      "send#Sticker: a copy of its picture in the room, its words for the lists, left out of the room's files, refused in an encrypted room; it stays when its pack goes"
+    ]
+  },
+  "framework.ShellQuickCreate": {
+    "tests": 2,
+    "failed": 0,
+    "errors": 1,
+    "skipped": 1,
+    "features": []
+  },
+  "mr-boss.Compose": {
+    "tests": 16,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "a new message starts with the user's identities and the signature; a reply, reply all and forward with the thread",
+      "the recipient search offers addresses for email and people and mailboxes for an internal message",
+      "the recipient search never offers another organization's party, by name or by address",
+      "the recipient search offers the address of a user account only when its party is one the user may see (SEC-BOS-99)",
+      "an internal message goes to no party the user may not see, by a party chip or an address chip (SEC-BOS-98)",
+      "a contact group in the recipients expands to its members on send",
+      "a draft saves, opens again with what it had, and is discarded",
+      "an email goes now, or waits the undo hold and comes back to Drafts, or waits for its time",
+      "an email with the record chip is filed on the record once sent and shows in its Chatter",
+      "a follower who may open the record is told of an email filed on it, with its subject",
+      "internal messages: new, to a mailbox, a reply all, a reply to the sender only off the mailbox, and Undo",
+      "an internal send queued offline goes once by its clientRef: a retry answers the first send's messages with duplicate",
+      "a draft saved elsewhere since the client's copy is a conflict: the save and the send keep the server's, and a save retried by its saveRef is not",
+      "text blocks for the picker",
+      "another user may not send as john.doe: not from his identity, not his draft, not his internal message's Undo",
+      "quick create's Email loads the composer in its one client mode, qvue, which reads its query from mScreen"
+    ]
+  },
+  "mr-mantle.TimeImports": {
+    "tests": 7,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "workers and a client",
+      "import a time summary: a standard, overtime and double time entry per employee",
+      "import time detail with start and end times, hours alone and pieces",
+      "store a bulk time entry work effort and time entries from it",
+      "a bulk entry before the project start or for a disabled party is refused",
+      "invoice a worker's time entries for a vendor, and the stub work effort cost posting runs",
+      "time files are uploaded: the summary and the detail"
+    ]
+  },
+  "mr-boss.client.NotesResponses": {
+    "tests": 1,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "a note opened while a save is on its way keeps the earlier note's later typing and its own saved state"
+    ]
+  },
+  "mr-boss.client.ProjectsDiffState": {
+    "tests": 2,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "diff submissions retain newer drafts and ignore completions for a different merge request",
+      "an open read-only diff tells the truth and line comments have a keyboard entry point"
+    ]
+  },
+  "mr-boss.client.ProjectsPlanningResponses": {
+    "tests": 7,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "a late sprint summary cannot replace the sprint opened afterward",
+      "quick add preserves a newer title and clears an acknowledged unchanged title",
+      "a dependency save does not close a different dependency dialog or discard newer lag input",
+      "Manufacturing previews remain attached to their operation and submitted target",
+      "leaving a dependency drag releases its pointer handlers",
+      "leaving and returning cannot revive an old planning write",
+      "Manufacturing writes preserve target and decision text edited after submission"
+    ]
+  },
+  "mr-boss.client.ProjectsResourcesAsync": {
+    "tests": 1,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "staffing and people answers belong to the dialog that requested them; pending changes stop at navigation"
+    ]
+  },
+  "mr-boss.client.ProjectsTimeAsync": {
+    "tests": 1,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "a cell save preserves newer drafts, failed cells remain retryable, and leaving time discards pending callbacks"
+    ]
+  },
+  "mr-boss.client.VaultLock": {
+    "tests": 8,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "features": [
+      "a private contact in an open vault shows under Contacts, marked, and no request carries it",
+      "an encrypted export opens with its password, and a file naming a vault's id or no export id is refused",
+      "a rename seals the new name under the vault's key from the revision read; the server keeps only ciphertext",
+      "a website keeps how a fill matches it: a plain one is its site, another mode is saved and shown with it; a new contact's Item name is not its Name",
+      "Codes lists the module's codes of the open vaults' seeds, never a seed; Add a code seals a pasted key; a clock off the server's is told",
+      "a removal the server refuses leaves no key version behind; a manager's changed key gets access with the stranded wraps remade; a write after the rotation makes a new item key",
+      "a masked value shows only when asked for, and the vault locks after the idle time, forgetting it",
+      "leaving the vault for a screen other than the vault's and Contacts locks it; a browser keeps the item revisions it saw"
+    ]
+  }
+}

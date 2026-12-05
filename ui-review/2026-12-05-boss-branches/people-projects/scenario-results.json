@@ -1,0 +1,495 @@
+{
+  "server screen and service scenarios": {
+    "mr-boss.CodeReviewWalk": {
+      "tests": 6,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "joe makes a branch for the work item on its Development tab, named by the project's pattern",
+        "joe commits on the branch through the services, as a push would; the commit links itself to the work item",
+        "joe opens a merge request from Compare; its Closes line links the item to complete on merge and john is asked to review",
+        "john comments on a line of the diff and approves; the merge waits for ci/build",
+        "CI posts a passed ci/build on the head; joe may now merge",
+        "joe merges with a squash and deletes the branch: the merge request is merged and the work item complete"
+      ]
+    },
+    "mr-boss.MaintenanceDispatchWalk": {
+      "tests": 3,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "Assign and schedule ranks the team: Kenji first, Sofia's certificate named expired and Owen, on leave that week, last",
+        "assigning Sofia warns of her expired certificate; under the Block policy the planner cannot assign her",
+        "Teams shows the compressor team read only, its lead and members, and its dispatch defaults"
+      ]
+    },
+    "mr-boss.MaintenanceIntakeWalk": {
+      "tests": 4,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "the requester reports the compressor's oil leak from Commons with a photo and follows it there",
+        "the planner creates the work order; a second report of the same fault is added to it at triage",
+        "an operator's equipment fault stop in Manufacturing appears in Retail's Requests and is made one work order",
+        "the requester follows the work order's state in Commons and never sees its time"
+      ]
+    },
+    "mr-boss.MaintenanceResourcePolicyWalk": {
+      "tests": 4,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "maint.resources makes Room 103 managed, approved by maint.booking and booked for at most two hours",
+        "the planner's booking from Commons waits for approval; the approver's own is booked; three hours is refused",
+        "maint.resources plans a blackout over both bookings: they are kept and counted, and a booking under it is refused",
+        "a Commons user booking the compressor while it is out of service is refused with no more than that"
+      ]
+    },
+    "mr-boss.MilestoneBillingWalk": {
+      "tests": 8,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "john.doe links the client's order line on the Money tab; the tab shows the budget, the line and no milestone shares yet",
+        "the estimate printed and sent for approval: the Estimate milestone waits for the client's manager, the order is a quote, the Roadmap shows it awaiting",
+        "john.doe records the client's approval of the estimate: the Estimate is reached, the project and its order are approved",
+        "two milestones share the order line on MilestoneDetail (Design 25%, Delivery 75%); Design's gate goes to the client's manager",
+        "joe asks for Design's approval; he may not decide it; john.doe records the client's approval and Design is reached, its share due",
+        "joe's approved week and Design's share become one client invoice: the dialog offers both, InvoiceDetail shows the milestone line and the time",
+        "the Money tab shows the invoice, the share billed and the one still to reach; OrderDetail shows the share billed; joe may not see the money",
+        "Delivery reached without a gate is due; Unbilled's Invoice adds it to the open draft; the estimate file opens from its milestone"
+      ]
+    },
+    "mr-boss.PeopleAttendanceUsable": {
+      "tests": 3,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "Tomas clocks in and out from his self-service on his phone, and his attendance shows the day",
+        "a door file has Tomas in with no out; he asks to correct the day and Hannah approves it from Approvals, the punch kept",
+        "a device file imported twice through Time import adds its rows once and names the bad one"
+      ]
+    },
+    "mr-boss.PeopleExpensesUsable": {
+      "tests": 3,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "Tomas asks an advance; Hannah approves it from Approvals; finance approves its bill in Expense posting and a run pays it",
+        "Tomas makes a claim on his phone, adds an expense with its receipt photo and one read from a receipt, and submits it",
+        "Hannah approves the claim from Approvals, leaving it with finance; finance approves it in Expense posting and applies the advance; People shows what is left"
+      ]
+    },
+    "mr-boss.PeopleRecruitingUsable": {
+      "tests": 3,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "people.admin builds a scorecard under People's Forms; Customer Service's feedback forms work as before",
+        "the recruiter opens a seat; an application arrives by mail with its resume",
+        "a video interview with two panel members, who each score it without seeing the other's or another opening's candidate"
+      ]
+    },
+    "mr-boss.PeopleReviewsUsable": {
+      "tests": 4,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "the review administrator adds a template asking for approval and starts a cycle for Store Operations",
+        "Tomas submits his self assessment from his reviews; Hannah keeps a private note, assesses him and finalizes",
+        "the HR officer approves it; Hannah releases it; Tomas reads and prints it, acknowledges it and agrees a goal from it",
+        "Hannah's private note is in no export, Chatter, notice or search, nor in an agent's render"
+      ]
+    },
+    "mr-boss.PeopleSelfServiceUsable": {
+      "tests": 2,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "people.employee, with no People launcher, opens SelfService from Commons Home, sees their employment and requests, keeps an emergency contact no one else finds, and opens their own Employee360",
+        "people.manager sees their reports and the decision waiting on them in My team and Today, and no one else's"
+      ]
+    },
+    "mr-boss.ReleaseWalk": {
+      "tests": 6,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "joe makes a release and a milestone on the project's Roadmap tab; bob, not on the project, may not, and sees neither",
+        "joe puts the work items in the release on ReleaseDetail, by type; one taken out of the milestone comes back",
+        "john sets up the project's documentation in its repository on the Docs tab; joe, not managing it, may not",
+        "joe generates the release notes, saves them, and publishes them to the docs space and CHANGELOG.md; the Docs tab shows the page",
+        "joe releases 1.0: a tag v1.0 at main, the unfinished item out of any release, the release complete",
+        "the demo's IRON: its Roadmap tab with the sprints, its Docs tab with the space in the repository iron and a linked page"
+      ]
+    },
+    "mr-boss.RequestWalk": {
+      "tests": 6,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "a request arrives by email to IRON's address and one from IRON's public form",
+        "john.doe, IRON's triage assignee, finds both to review on the project's Requests tab",
+        "he triages them: accepts both, gives the bug to Joe Developer at priority 2",
+        "he makes a work item from each: a Bug Fix and a New Feature in IRON, assigned to Joe Developer",
+        "Joe Developer starts and completes the work on WorkItemDetail: each request follows to In Progress, then Completed",
+        "a reply to the email joins its request's conversation; the request shows the work done"
+      ]
+    },
+    "mr-boss.ResourceWalk": {
+      "tests": 4,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "john.doe requests a placeholder on the Team tab: a Rust programmer, 20 hours a week in March 2028; it is Unstaffed and counted on Home",
+        "the staffing dialog ranks Joe Developer first: he knows Rust and has the hours free; john.doe staffs the placeholder with him, which allocates it",
+        "from the planner's dialog john.doe allocates Joe 30 more hours and Bob half his week; the planner shows Joe over his capacity and Bob added to the team",
+        "a drag moves Joe's 30 hours a week later, clearing the first week; joe.developer sees the plan read only"
+      ]
+    },
+    "mr-boss.SprintWalk": {
+      "tests": 5,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "the Backlog tab ranks without sprints until the manager turns them on; joe may not",
+        "joe ranks the backlog: one item to the top, then a ticked pair after another as one",
+        "joe makes Sprint 1, plans three items into it by a drag and starts it; a second start is refused while it runs",
+        "the team finishes two items and puts one in through the work item's Edit, a scope change with who made it",
+        "joe completes Sprint 1: the open items are carried over to Sprint 2, which SprintDetail and the report show"
+      ]
+    },
+    "mr-boss.TimeWalk": {
+      "tests": 6,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "joe opens an empty week, adds a row, and times TWK-1 then switches the timer to TWK-2: one runs at a time",
+        "joe types hours in the grid and logs one entry in full; the grid's rules hold; bob may not see the week",
+        "joe submits the week: it is locked; john.doe finds it in To approve and opens TimesheetDetail; bob may not",
+        "john.doe returns the week with a reason; joe sees it, fixes Friday and submits again",
+        "john.doe approves it from Timesheets; the week is approved and read only, with who approved it",
+        "the other screens: MyTime's component, QuickTime, WorkItemDetail's timer and Home's timer strip"
+      ]
+    },
+    "mr-boss.TimelineWalk": {
+      "tests": 8,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "IRON's Plan tab renders its Timeline (the default) and its Calendar, each its component; the terminal lists the timeline",
+        "joe sees IRON's sprints and items on the timeline with their dependencies, a parent's span, and the broken one",
+        "joe makes a dependency on the timeline; a loop is refused; bob, not on the project, sees no timeline and makes none",
+        "joe moves Design a day later with Auto-schedule on: Build moves on by business days past the weekend and the lag, keeping its length",
+        "the project's calendar has its items by due day and the meetings linked to it; a drag moves a due date",
+        "joe removes the dependency on its DependencyForm",
+        "john imports a Jira CSV into the project: the file and the project, the mapping from the Jira preset, the options and the preview",
+        "the import makes the items with their parent, sprints and release; the row without a title fails alone, named; the timeline draws them"
+      ]
+    }
+  },
+  "billing, hire, preventive generation and procedure revisions": {
+    "mr-boss.BillingWalk": {
+      "tests": 6,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "john.doe adds the project's client rate on Rates, from June 2027: 150 an hour; Rates lists it and Which rate finds it for joe's time",
+        "joe logs his week and submits it: Unbilled lists the project, its time waiting for approval and nothing ready to invoice",
+        "john.doe approves the week; the time is ready and the invoice dialog offers each approved billable entry, all ticked",
+        "Create invoice makes a draft client invoice of the approved time, a line per entry, with its time detail; the time is no longer unbilled",
+        "InvoiceDetail shows the lines and the time behind them; john.doe approves the invoice, sends it to the client, and the print has the time detail",
+        "joe may not open Billing: Unbilled, the invoice and its print are refused or not available to him"
+      ]
+    },
+    "mr-boss.MaintenancePreventiveWalk": {
+      "tests": 2,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "the planner generates this month's work: the filter change is made, the stale meter blocked with a request for a reading",
+        "two missed months of a room plan are coalesced into one catch-up; its completion leaves both obligations late"
+      ]
+    },
+    "mr-boss.MaintenanceProceduresWalk": {
+      "tests": 4,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "the author builds the compressor service on ProcedureDetail and asks for approval",
+        "the approver publishes it from Commons' approvals inbox",
+        "the planner makes two work orders of it with New work order; a resubmitted form answers the first",
+        "editing the procedure afterwards changes neither work order; the changed procedure makes no work until it is approved again"
+      ]
+    },
+    "mr-boss.PeopleHireUsable": {
+      "tests": 3,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "people.hr hires the contractor, completes an orphan relationship without a second one and rehires a leaver, no login made",
+        "people.hr asks for Tomas's transfer, may not decide it, and Hannah approves it from her notice; it applies from its date",
+        "people.hr separates Priya from Retail, decided by the HR fallback; her Services employment stays"
+      ]
+    }
+  },
+  "local prepared fixtures for the map and repair": {
+    "branch-review.BranchFixtures": {
+      "tests": 1,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "supply employee addresses and an assigned synthetic customer repair"
+      ]
+    },
+    "mr-boss.PeopleLifecycleUsable": {
+      "tests": 4,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "people.hr hires a new person with an account asked: the New starter checklist starts and one provisioning operation waits for an identity operator, who sends the invitation; the IT task shows Admin's outcome",
+        "the new employee accepts the invitation; their phone lists their onboarding task, which they complete from it, and after their separation lists no offboarding task",
+        "Ines Varga's separation raises the return of her laptop; ending the holding from EquipmentDetail to the HR officer completes the return task",
+        "a CSV of five employees, one a repeat, hires four and names the one; Admin's Imports lists the run for a data operator who also holds PEOPLE_HR_VIEW"
+      ]
+    },
+    "mr-boss.PeopleReviewsUsable": {
+      "tests": 4,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "the review administrator adds a template asking for approval and starts a cycle for Store Operations",
+        "Tomas submits his self assessment from his reviews; Hannah keeps a private note, assesses him and finalizes",
+        "the HR officer approves it; Hannah releases it; Tomas reads and prints it, acknowledges it and agrees a goal from it",
+        "Hannah's private note is in no export, Chatter, notice or search, nor in an agent's render"
+      ]
+    },
+    "mr-boss.PeopleRosterUsable": {
+      "tests": 3,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "Hannah rosters Tomas's week in the timeline: each drop previewed and saved; his Wednesday on leave is refused",
+        "Hannah publishes; Tomas finds his shifts on his SelfService and the team calendar, and is told once",
+        "the HR officer changes Tomas's Friday from the terminal: Shift, its preview, Save shift; Tomas is told"
+      ]
+    }
+  },
+  "local pending report fixture": {
+    "branch-review.UnsentReport": {
+      "tests": 3,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "the agent records the customer's consent and adds the repair: it is a work order the technician sees as a customer repair",
+        "the technician starts it, issues a gasket and completes it; the agent is told and the case stays open",
+        "the technician stores the intervention report; the agent sends it to the customer and closes the case herself"
+      ]
+    }
+  },
+  "local open onboarding task and editable claim fixtures": {
+    "branch-review.OpenOnboarding": {
+      "tests": 2,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "people.hr hires a new person with an account asked: the New starter checklist starts and one provisioning operation waits for an identity operator, who sends the invitation; the IT task shows Admin's outcome",
+        "the new employee accepts the invitation; their phone lists their onboarding task, which they complete from it, and after their separation lists no offboarding task"
+      ]
+    },
+    "branch-review.SubmittedClaim": {
+      "tests": 2,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "Tomas asks an advance; Hannah approves it from Approvals; finance approves its bill in Expense posting and a run pays it",
+        "Tomas makes a claim on his phone, adds an expense with its receipt photo and one read from a receipt, and submits it"
+      ]
+    }
+  },
+  "local handbook board and shared hours fixture": {
+    "branch-review.SharedHoursBoard": {
+      "tests": 1,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "prepare synthetic shared hours and handbook sketch for interactive review"
+      ]
+    }
+  },
+  "loopback calls, guests, presenter and meeting board in Chromium": {
+    "basic-comms.client.CallFlow": {
+      "tests": 4,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "a video call rings, is answered from the ring bar, carries media both ways, and leaving ends it",
+        "a voice call starts with audio only; video turned on in it reaches the other side as a prompt, not a new call, and goes off again",
+        "Move to this device: a second page of the caller takes the call, the first leaves once it is connected, and the other side's connection goes on",
+        "call waiting: hold and answer a second call, swap back, and decline a third with a quick text to the caller's room"
+      ]
+    },
+    "basic-comms.client.CallGuestFlow": {
+      "tests": 1,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "a guest asks to join by link, is let in, and the two carry each other's media"
+      ]
+    },
+    "basic-comms.client.MeetingBoards": {
+      "tests": 1,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "a room meeting presents a share, then a board which an admitted guest draws on"
+      ]
+    },
+    "basic-comms.client.PresenterFlow": {
+      "tests": 3,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "a host adds the presenter: a member sees its browser on the stage, a guest only once the host lets guests watch",
+        "a host's request and a member's approved ask work the browser, and their acts reach the panel",
+        "a director pauses; the host resumes, stops the presentation and presents again, changes the size, and ends it"
+      ]
+    }
+  },
+  "vault and maintenance booking in Chromium": {
+    "mr-boss.client.MaintenanceBookingWalk": {
+      "tests": 4,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "two people ask for Room 101 at overlapping times: the first waits for approval, the second is answered the conflict",
+        "the resource approver approves it from Commons' approvals inbox on a phone, and its organizer is told",
+        "the organizer moves the approved meeting and it waits for approval again; the approver approves the new time",
+        "the approver's resource calendar shows the room booked and the demo blackout blocked, with nothing to drag"
+      ]
+    },
+    "mr-boss.client.VaultPersonal": {
+      "tests": 6,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "each user sets up a vault key, with its recovery code, after a strong sign-in",
+        "both locks: a single-secret vault opens elsewhere with its password only, and refuses members; a shared-key vault holds an item",
+        "a share: Ben, added after both compared fingerprints, opens the vault through its member list, reads and writes; an item sent to Cal is filed in Cal's vault",
+        "a removal: Cal joins, Ben is removed with the vault key rotated; Ben gets nothing, the old key version is refused, Cal opens the new one",
+        "a recovery: Ben's forgotten passphrase is replaced with his recovery code; Cal's new key, after she lost both, opens the vault once Ana compared it and gave it access",
+        "organization recovery: two holders recover the shared vault to Ana's new key, which opens it"
+      ]
+    }
+  },
+  "desktop chat and bridge labels": {
+    "basic-comms.client.ChatDesktop": {
+      "tests": 7,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "in the desktop app Mod+K, two letters and Enter open a room, before a screen of the same letters",
+        "a person with no direct chat, chosen in the palette, opens an unsaved message; the direct chat is made by its first send",
+        "the Activity view lists a mention and a reaction from another user, newest first, and opens the message",
+        "the Threads view lists the threads I am in, mine with only my reply too, the latest reply first, and opens the thread",
+        "All has the Recent, Phone and Bridged groups; Phone folds, and is kept folded for the user",
+        "a person's direct chat has their latest mail thread, with the plain-mail label and no lock, opening in the Inbox",
+        "on the phone's home the mail line is there too, and the Phone filter keeps the number's room alone"
+      ]
+    },
+    "basic-comms.client.ChatLabels": {
+      "tests": 2,
+      "failed": 2,
+      "errors": 0,
+      "skipped": 0,
+      "features": []
+    }
+  },
+  "chat": {
+    "basic-comms.client.ChatDetails": {
+      "tests": 5,
+      "failed": 0,
+      "errors": 1,
+      "skipped": 4,
+      "features": []
+    },
+    "basic-comms.client.ChatSendLater": {
+      "tests": 4,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "Send later from Send's menu and from More ways to send: the time is asked, the composer clears, and the bar says when, then how many",
+        "the bar opens the scheduled list: a message's text is edited in place, the other cancelled after its confirmation",
+        "Send now in the scheduled list sends the message into the room, and the bar goes",
+        "Remind me on a message: the message shows the alarm, Activity lists the reminder at its top and opens the message, and its × cancels it"
+      ]
+    },
+    "basic-comms.client.EncryptedChatFlow": {
+      "tests": 8,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "an encrypted message and an encrypted image go both ways; the server and the outbox never hold the plaintext",
+        "a member who leaves gets no key of the next message: it is in a new session they cannot decrypt",
+        "a second tab of the same browser reads through the tab that holds the store, and takes the store when that tab closes it",
+        "only verified devices: with the sender's setting, or the room's, a device nobody verified gets no key of what follows",
+        "chat.crypto.a verifies chat.crypto.b by emoji: the room's label has its check; b's new device stops the next send until verified (then it goes) or let through for the room, which only verified devices still leaves out",
+        "a store this browser cannot open is kept and reported, never deleted unasked; Start over makes a new device",
+        "a new device of the same user reads older messages only after restoring the key backup with the recovery key",
+        "a new device of a user with no key backup reads an older message once their first device verifies it: the first device forwards the room key"
+      ]
+    }
+  },
+  "offline ChatDetails retry": {
+    "basic-comms.client.ChatDetails": {
+      "tests": 4,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "features": [
+        "on a phone each tab of the details shows the right items, and the viewer swipes",
+        "on a phone a voice note is recorded in place of Send, sent as an audio file and played in the room",
+        "on a desktop each tab of the details shows the same items, in the right pane",
+        "on a desktop a voice note is recorded and sent the same way"
+      ]
+    }
+  },
+  "initial ChatDetails setup": "The first run could not load its stylesheet from the standalone scratch runtime and skipped all four ChatDetails features. The same four features passed alone with the repository webroot and desktop assets."
+}

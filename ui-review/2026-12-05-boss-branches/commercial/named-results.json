@@ -1,0 +1,498 @@
+[
+  {
+    "suite": "mr-mantle.AssetReservationMultipleThreads",
+    "type": "regression",
+    "passed": 1,
+    "failures": 0,
+    "features": [
+      "Asset reservation from multiple threads"
+    ]
+  },
+  {
+    "suite": "mr-mantle.OrderProcureToPayBasicFlow",
+    "type": "regression",
+    "passed": 23,
+    "failures": 0,
+    "features": [
+      "create Purchase Order",
+      "create Purchase Order Shipment and Schedule",
+      "set Shipment Shipped",
+      "receive Purchase Order Shipment",
+      "complete Purchase Order",
+      "validate Assets Received",
+      "move Received Inventory",
+      "validate Assets Receipt Accounting Transactions",
+      "process Purchase Invoice",
+      "approve Purchase Invoice",
+      "validate Purchase Invoice Accounting Transaction",
+      "adjust Purchase Invoice",
+      "send Purchase Invoice Payment",
+      "validate Purchase Payment Accounting Transaction",
+      "validate Purchase Payment Application Accounting Transaction",
+      "receive Supplier Overpay Refund",
+      "validate Refund Payment Accounting Transaction",
+      "validate Refund Payment Application Accounting Transaction",
+      "depreciate Fixed Assets",
+      "sell Depreciated Asset Loss",
+      "sell Depreciated Asset Gain",
+      "inventory Shrinkage",
+      "inventory Found"
+    ]
+  },
+  {
+    "suite": "mr-mantle.OrderToCashBasicFlow",
+    "type": "regression",
+    "passed": 18,
+    "failures": 0,
+    "features": [
+      "create Sales Order",
+      "validate Asset Reservation",
+      "ship Sales Order",
+      "close Partial Filled Order",
+      "validate Asset Issuance",
+      "validate Asset Issuance Accounting Transactions",
+      "validate Shipment Invoice",
+      "validate Shipment Invoice Accounting Transaction",
+      "validate Payment Accounting Transaction",
+      "create and Ship Business Customer Order",
+      "create Customer Credit Memo Invoice",
+      "apply Customer Credit Memo Invoice",
+      "receive and Apply Customer Overpayment",
+      "refund Customer Overpayment",
+      "create Inventory Tests Sales Order",
+      "ship Inventory Sales Order and Cancel Shipment",
+      "ship Partial Inventory Sales Order and Cancel Shipment",
+      "reserve Asset With Displace Reservation"
+    ]
+  },
+  {
+    "suite": "mr-mantle.OrderToCashTime",
+    "type": "regression",
+    "passed": 1,
+    "failures": 0,
+    "features": [
+      "Sales Order Time Check"
+    ]
+  },
+  {
+    "suite": "mr-mantle.ReturnPolicies",
+    "type": "regression",
+    "passed": 9,
+    "failures": 0,
+    "features": [
+      "with no policy a return is manual review, and its authorization needs a reason",
+      "policies: dated rows saved by the administrator, the same conditions refused over the same dates",
+      "two drafts cannot together return more than was shipped and invoiced",
+      "authorize: the return shipment and no credit, responses not immediate without the settlement authority, the RMA stored",
+      "an instant credit at authorization needs the policy and the settlement authority, INVOICE_APPROVE where Mantle answers it",
+      "an exception: the reason the policy does not allow, approved through the topic at the message's revision",
+      "cancel before any effect cancels the return shipment; a cancel after receipt and a close with nothing awaited refused",
+      "a replacement at authorization where the organization does not settle separately: only an advance replacement",
+      "the RMA link's record kind, and the RMA print"
+    ]
+  },
+  {
+    "suite": "mr-mantle.ReturnToResponseBasicFlow",
+    "type": "regression",
+    "passed": 12,
+    "failures": 0,
+    "features": [
+      "create Return From Order",
+      "approve Return",
+      "receive Return Shipment",
+      "validate Return Completed",
+      "validate Replacement Order and Asset Reservation",
+      "validate Return Credit Memo Invoice",
+      "validate Refund Payment",
+      "validate Customer Credit Financial Account Trans",
+      "ship Replacement Order",
+      "validate Replacement Order Complete",
+      "validate Asset Issuance and Accounting Transactions",
+      "purchase with return credit"
+    ]
+  },
+  {
+    "suite": "mr-mantle.StoreAdmin",
+    "type": "regression",
+    "passed": 7,
+    "failures": 0,
+    "features": [
+      "a manager starts a store with its organization's currency and no site; a reader cannot, another organization's manager is refused it",
+      "a store-limited staff member works only their stores: the others of the organization are refused and left out",
+      "a dated child row from a date ends the one it replaces; each save refuses what is not the store organization's or registered",
+      "a policy change needs its reason and is in History with the user and reason; a stale revision is refused",
+      "a clone copies categories, facilities and staff, never the customers' party rows or products, starts unpublished and needs approval",
+      "readiness names what a new store is missing, a facility only warns, and the PASS form answers the checks by name",
+      "a store group holds its organization's stores from a date, refuses another organization's, and is scoped like its stores"
+    ]
+  },
+  {
+    "suite": "mr-mantle.StoreChannels",
+    "type": "regression",
+    "passed": 4,
+    "failures": 0,
+    "features": [
+      "a channel operator binds a registered connector; credentials stay the operator's and enabling waits for them; the scope holds",
+      "intake keeps each order by store, remote, kind and external ID: a replay answers the original, a conflict is quarantined, a failure stops nothing and is retried with its identity",
+      "a staged import previews each order, is guarded by its digest and commits once through the same connector path",
+      "P15: the organization's own customer; a failed original's replay gets its order; a batch claimed once; the import limit in bytes"
+    ]
+  },
+  {
+    "suite": "mr-mantle.StoreFeeds",
+    "type": "regression",
+    "passed": 5,
+    "failures": 0,
+    "features": [
+      "only registered formats and destinations, for a channel operator of the store",
+      "a build of the public projection names its skip, carries no private field, and publishes by revision and key",
+      "a withdrawn product is never served, and a rebuild leaves it out",
+      "P15: a feed names only the store's categories; an allow-list membership ending without a generation change is rechecked",
+      "a fatal build leaves the active build served; the job goes on past a failing feed; channel health counts both"
+    ]
+  },
+  {
+    "suite": "mr-mantle.StorePromotions",
+    "type": "regression",
+    "passed": 10,
+    "failures": 0,
+    "features": [
+      "a promotion takes only a registered rule, its parameters typed by the rule, its store's products; others are refused",
+      "a promotion's description is plain text: a rule puts it on the line as written, and ${ is refused (SEC-BAP-83)",
+      "codes: one taken ignoring case is refused, a generated batch names its collisions and a retry its first result, an expired code stays readable",
+      "a code's text is unique within its store's organization: another organization's taken texts and prefix counts are not answered, and an order takes its own store's code (SEC-BAP-108)",
+      "a store order whose promotions set no limit is placed as before and locks nothing",
+      "the demo store's TEST2 code, as the order screens add it, is placed as before; the same customer's next order is refused the code",
+      "the promotion's per-customer and total limits refuse a placement past them; repriced, the order places without the discount",
+      "a two-part order with a once-per-customer promotion: the second part is priced without it, and the order places",
+      "two concurrent placements past a code's use limit: the second waits for the first's lock and is refused",
+      "an order of no store does not guess between stores' codes of one text (SEC-BAP-108 review)"
+    ]
+  },
+  {
+    "suite": "mr-mantle.StoreReports",
+    "type": "regression",
+    "passed": 3,
+    "failures": 0,
+    "features": [
+      "the cart recovery funnel counts the store's carts once each, by currency, an open cart never placed",
+      "promotion use counts the placed uses by promotion, code and currency, with the uses left",
+      "the reports keep to the store scope and a valid period"
+    ]
+  },
+  {
+    "suite": "mr-mantle.SupportCases",
+    "type": "regression",
+    "passed": 11,
+    "failures": 0,
+    "features": [
+      "with no service policy a customer's submitted request is no case (Mantle's default)",
+      "the service settings: a team and its members, queues, the defaults and a service-enabled type; their refusals",
+      "the case rule after the commit: a customer's submitted request moves into the type's queue with its organization",
+      "on every path: a draft submitted, a Customer party added, a move into a queue, a project's request, a shared customer",
+      "create#Case: the case with its parties and profile in one call; a customer, organization or user it may not have refused",
+      "update#Case: an assignee of the queue's team, another agent's case for a manager only, a stale revision refused",
+      "transition#Case by its workflow: a pause, a resolution required, a reopen with a reason; a move it has not refused",
+      "tags on a case: added, replaced (the old one ended), an unknown tag refused",
+      "update#Request refuses a case's close and due date from any other path (CASE_MANAGED), not a plain request's",
+      "a case's work done leaves it open (a project's case too); Today leaves cases out; a client never sees a case",
+      "a privacy case lands in the restricted Privacy queue and only its team sees it (record visibility)"
+    ]
+  },
+  {
+    "suite": "mr-mantle.SupportKnowledge",
+    "type": "regression",
+    "passed": 7,
+    "failures": 0,
+    "features": [
+      "the knowledge sources: a dated save of each part of a space, and its refusals",
+      "suggestions: the requester's language first; drafts and internal articles only on an agent's surface; never a restricted page",
+      "a published article is its exact published version; the public link refuses a draft and an internal article",
+      "feedback reviewed in a batch: one task for the article, each failure named, the article unchanged",
+      "Suggest edit files a task on the article for its review team",
+      "an article from a case: redacted, unpublished, in the source's draft space and linked; never an internal note",
+      "a part of a space kept internal is never suggested to customers, even when it is not suggested at all"
+    ]
+  },
+  {
+    "suite": "mr-mantle.SupportPortal",
+    "type": "regression",
+    "passed": 16,
+    "failures": 0,
+    "features": [
+      "a staged file's type is read from its first eight bytes alone (SEC-PSS-65)",
+      "a site's article ratings are bounded per hour, whoever sends them (SEC-PSS-25)",
+      "a contact files and sees its own cases, an administrator the customer's, the customer's own account its own",
+      "MyCases pages by an opaque cursor scoped to the list and the account; a changed email ends the self relationship",
+      "a form-filed case is no signed-in reader's until a reply from its typed address confirms it (SEC-PSS-28, SEC-PSS-87)",
+      "a case shows outward messages and shared files only, takes a reply, and is cancelled at its revision",
+      "the case summary's customer copy holds the outward messages and shared files only; the internal one all, labeled",
+      "a queue's form token files a request that reads no case; a forged token finds nothing",
+      "a queue's form stages a file only for a post that makes a request (SEC-PSS-92)",
+      "a signed-in account filing a queue's form with its own verified address has its case at once; another address waits (SEC-PSS-87)",
+      "a return of a shipped order's eligible lines is requested, read through its RMA link and withdrawn before receipt",
+      "a retried return request answers the first; a withdrawal needs the revision shown; the authorization tells the customer",
+      "a cancel request of an approved order is filed as a proposal, read and withdrawn by its filer",
+      "a guest's order link files a case, a return and a cancel request for its one order; another order is refused",
+      "an order link's cancel, return and case need the code emailed to the order: once, for 15 minutes, wrong tries counted (SEC-PSS-23)",
+      "an article's rating takes only the nonce the server signed for that view of that article (SEC-PSS-25)"
+    ]
+  },
+  {
+    "suite": "mr-mantle.SupportRelations",
+    "type": "regression",
+    "passed": 5,
+    "failures": 0,
+    "features": [
+      "a merge keeps the kept case's clock and carries the source's breach; the source is no longer worked; the refusals",
+      "a split starts its clock at the chosen message's receipt and leaves the source open; a manager's start needs its reason",
+      "a customer's reply reopens within the window and after it makes a follow-up; one to a cancelled case and a merged one",
+      "auto-close sets the close date and keeps the status, names a case that fails, changes nothing on a rerun",
+      "mail answering a merged case threads to the case kept; the customer's mail to a closed case makes its follow-up"
+    ]
+  },
+  {
+    "suite": "mr-mantle.SupportReplies",
+    "type": "regression",
+    "passed": 5,
+    "failures": 0,
+    "features": [
+      "the preview resolves the case's values, names the recipient and checks each action; variable errors are errors",
+      "a personal reply is its owner's only, a team's reply its members'; Comms still lists the user's own and shared blocks",
+      "the apply runs the actions and sends the reply on the case's thread, filed once sent; a retry answers the first",
+      "a failed delivery keeps its failed state and is retried by its message ID without a second reply",
+      "the apply is refused without the permission and on another organization's case"
+    ]
+  },
+  {
+    "suite": "mr-mantle.SupportTemplates",
+    "type": "regression",
+    "passed": 4,
+    "failures": 0,
+    "features": [
+      "a template's fields, options and conditions, the allowlist's refusals, Publish and a queue's use of it",
+      "validate#TemplateValues re-evaluates hidden and required fields, a choice's options and the customer's audience",
+      "create#Case refuses a submit without the serial, keeps the values, and the customer's projection has no internal field",
+      "a change from a date leaves an earlier case's values readable as submitted, with the form as it was"
+    ]
+  },
+  {
+    "suite": "mr-mantle.SupportWarranty",
+    "type": "regression",
+    "passed": 5,
+    "failures": 0,
+    "features": [
+      "a claim on a delivered serial is covered from its ship date plus the product's 12-month term; an agreement covers first",
+      "an expired claim is rejected or approved as goodwill with its approver; revisions, overrides and charges are checked",
+      "a repair is an AssetMaintenance with its task; finishing it tells the agent and leaves the case open",
+      "evidence linked or unlinked on its own moves the claim's revision; a second order, another's and a stale one refused",
+      "FACILITY_ALL_ORGANIZATIONS widens no warranty claim list: another organization's claims are not listed (SEC-BAP-99)"
+    ]
+  },
+  {
+    "suite": "mr-mantle.ThemeAuthoring",
+    "type": "regression",
+    "passed": 8,
+    "failures": 0,
+    "features": [
+      "a stale draft revision is refused and changes nothing; a section move and a setting save advance the revision",
+      "a script or an onclick in a template is refused with its file and line; the designer cannot edit source",
+      "a required checkout component cannot be removed or hidden; Liquid and script packages are refused on import",
+      "an image must be its type and is scanned; an export of a release with an image holds no secret",
+      "a page's template key must be a page template of the site's themes (F77)",
+      "a preview needs the site's preview host and answers only its token on that host, with synthetic private state",
+      "store#Mounts binds a preview host, never canonical, and a save that does not name preview keeps its kind",
+      "a theme's package is its own root by its id, whatever its stored packageRoot says (SEC-PSS-91)"
+    ]
+  },
+  {
+    "suite": "mr-mantle.ThemeReleases",
+    "type": "regression",
+    "passed": 6,
+    "failures": 0,
+    "features": [
+      "the validation digest follows the draft, and a template naming ec fails with its file and line",
+      "publish pins the files and advances the revision and generation; restore switches back with an audit record",
+      "a stale active revision or validation digest is refused and nothing changes",
+      "a designer cannot publish, another organization cannot see the theme, another store's theme is refused",
+      "the live reads give only the active release, and the page view keeps to the view contract",
+      "a release's image is read by digest, immutable; a release published before reads its base64 as before"
+    ]
+  },
+  {
+    "suite": "mr-boss.CustomerServiceReportsWalk",
+    "type": "screen scenario",
+    "passed": 4,
+    "failures": 0,
+    "features": [
+      "compliance and volumes: a cancelled case apart, an open one past due counted, a merged one counted once",
+      "response times give median and p90 in business and elapsed time with their counts",
+      "return analysis: amounts per currency, an open return counted as requested",
+      "a manager of the Support team sees only its queues, the administrator Privacy's too; the export has the same rows"
+    ]
+  },
+  {
+    "suite": "mr-boss.CustomerServiceSummaryWalk",
+    "type": "screen scenario",
+    "passed": 2,
+    "failures": 0,
+    "features": [
+      "the customer copy holds no note or internal file; the internal summary holds both; each is labeled and linked from the case",
+      "Send to the customer stores the customer copy on the case and mails Joe once; another address and a reader are refused"
+    ]
+  },
+  {
+    "suite": "mr-boss.CustomerServiceSupportWalk",
+    "type": "screen scenario",
+    "passed": 3,
+    "failures": 0,
+    "features": [
+      "the JoeDist contact sees and replies on its own case; its administrator sees the customer's; Joe sees only his own",
+      "a signed-in customer reads Retail's help and rates an article once per view; a visitor reads no customer article",
+      "the Support queue's public form files a request that reads no case; the manager is offered Invite to support"
+    ]
+  },
+  {
+    "suite": "mr-boss.CustomerServiceTemplatesWalk",
+    "type": "screen scenario",
+    "passed": 5,
+    "failures": 0,
+    "features": [
+      "a Defective product case of equipment needs its serial: NewCase's submit without it is refused, then the case keeps its values",
+      "an internal field never reaches the customer-visible variant of the template or of the case's values",
+      "the administrator builds a template in CaseTemplates; a dependency cycle is refused",
+      "a template changed from a date leaves an earlier case's values readable as submitted, with the form as it was",
+      "TemplatePreview renders for the desktop and phone (qvt) and the terminal (tui)"
+    ]
+  },
+  {
+    "suite": "mr-boss.MarketingImportWalk",
+    "type": "screen scenario",
+    "passed": 3,
+    "failures": 0,
+    "features": [
+      "a CSV of six contacts imports four pending by their evidence and names the malformed and the unsubscribed rows",
+      "the run shows in Admin's Imports for a data operator who also holds the audience view, as a summary",
+      "two lists merge into a third with their histories kept"
+    ]
+  },
+  {
+    "suite": "mr-mantle.AudienceImport",
+    "type": "regression",
+    "passed": 3,
+    "failures": 0,
+    "features": [
+      "an audience editor without the import permission is refused; a list supplies no evidence; another organization's list is missing",
+      "a preview files nothing; a bad row fails alone; another user's private contact is never matched; a withdrawal after the preview survives the apply",
+      "a restart applies only the rows not yet applied, each once; the runs answer by the audience view and the organization"
+    ]
+  },
+  {
+    "suite": "mr-mantle.CartRecovery",
+    "type": "regression",
+    "passed": 5,
+    "failures": 0,
+    "features": [
+      "nothing is sent until a store enables recovery, a policy of dated settings the store editor saves",
+      "the job sends one recovery to the opted-in idle cart and no other; a failing send does not stop the batch",
+      "the link restores the cart for its own account once, repriced with the unavailable line named",
+      "a completed checkout, the shopper back or reminders turned off suppress a queued recovery; a staff send needs COMMERCE_RECOVERY, a reason, the store and an eligible cart, once per key",
+      "a store's recovery has one sender: a Marketing automation, offered with one, and built-in recovery then sends nothing"
+    ]
+  },
+  {
+    "suite": "mr-mantle.CaseFeedback",
+    "type": "regression",
+    "passed": 5,
+    "failures": 0,
+    "features": [
+      "a feedback form is made and published by the administrator, and the policy takes only a published one",
+      "a resolved case is invited once after the commit; an organization with no policy invites nothing",
+      "the job sends the invitation once with its Support link, and a rerun sends nothing",
+      "the Feedback page reads the form and the customer's label, refuses a forged token, and keeps one response",
+      "the follow-up is the manager's or its team's; the framework services cannot change or delete an invited response"
+    ]
+  },
+  {
+    "suite": "mr-mantle.MapPlaces",
+    "type": "regression",
+    "passed": 11,
+    "failures": 0,
+    "features": [
+      "a facility editor sees a facility's place with Choose location, a reader without it, and another organization's is refused",
+      "a reader cannot save a facility's location, a stale version is refused, and a save is a new point with its provenance",
+      "an address with no point answers its postal code, approximate through the framework, and nothing is written to the address",
+      "a coworker reads a person's work address and not their home address, which the person reads and may locate; an internal organization's own address is located by its settings manager alone",
+      "a point chosen for an address is not shown once the address changes, and its old version is refused",
+      "the facility and asset layers answer only the viewport and the caller's organizations, at most the limit",
+      "only the caller's organizations reach other parties: a user of none, an outside user, a disabled or another organization's party are refused",
+      "an asset's point, an organization's own point and an address's point are saved with their provenance",
+      "postalCodeGeoId follows the code in place, keeps a value the caller gave, and a code the country refuses leaves it empty",
+      "a transaction's address is read only by a reader of the document, view only and linked to its party; a member who reads none, an unassigned representative, another organization's and an outside user are refused",
+      "a Sales account editor may locate an account of their scope and its contact, not a shared one, another organization's or an address shared with an internal organization, nor without a Sales read; an HR reader reads, never locates, an employee's home address and not a person People does not admit"
+    ]
+  },
+  {
+    "suite": "mr-mantle.MarketingSubscriptions",
+    "type": "regression",
+    "passed": 7,
+    "failures": 0,
+    "features": [
+      "the same receipt for a known and a new address; a GET changes nothing; a confirm grants only the requested topic",
+      "a replay answers the first result; after a withdrawal it regrants nothing; a withdrawal before the confirm is kept",
+      "a forged, expired or another site's token, a site without the mount and a list not offered disclose nothing",
+      "a checkout's store-news choice is a request of the audience: pending at placement, accepted by its confirmation",
+      "the preferences page's Marketing context: the offered lists with their state; off keeps the reason; a link turns on only its own undo, which asks to confirm (SEC-PSS-44)",
+      "P22 review: a text message topic offered on the site is on the preferences page to leave, never to join",
+      "SEC-PSS-45: PASS's one-click unsubscribe confirms at once on a list that asks unsubscribe confirmation"
+    ]
+  },
+  {
+    "suite": "mr-mantle.ShopSubscriptions",
+    "type": "regression",
+    "passed": 17,
+    "failures": 0,
+    "features": [
+      "paid-access reads require catalog ownership or an authorized store",
+      "a verified buyer subscribes with consent; the first term is the contract's; its base never reserves, invoices, emails or counts",
+      "two concurrent renewal jobs make one occurrence, one order and one charge; access goes on from the paid boundary",
+      "a declined renewal is retried after a day with one notice and no extension; without consent nothing is charged",
+      "cancelling keeps the paid term and stops renewals; a renewal in flight must settle first",
+      "a refund revokes only the term it paid for; a manual grant and the other term stay",
+      "another recurring order keeps today's behaviour; a merge carries a contract but never its consent",
+      "review: retries run out, then a changed card's consent charges the renewal once; another's contract is not reachable",
+      "SEC-PSS-86: a customer has a renewal charged again a bounded number of times a day; past it a card change waits for the job",
+      "P12: the hourly job starts a due renewal, one occurrence with the nightly hand-off (F113); staff retry it once per operation, refused while a payment is unresolved",
+      "P12 (F112): refunding an automatic contract's latest term ends its renewal at the new paid-through; nothing renews",
+      "P12: staff read the store's contracts, the method masked, and cancel keeping the paid term, in their scope; a card's end bumps the revision (F114)",
+      "P12: paid access takes installed resources only, a change starts a successor row, and a resource in use is not removed",
+      "P12 review: refunding a past-due contract's only term ends its renewal; no new period is claimed (R1)",
+      "P12 review: a product also sold in a store outside the user's scope is not theirs to edit (R2)",
+      "Shop P9 (F126): the fulfillment job finds a renewal order whose approval never started fulfillment",
+      "P15 (F148): an in-flight renewal does not hold a newly due contract out of the job's batch"
+    ]
+  },
+  {
+    "suite": "mr-mantle.WarehouseReturns",
+    "type": "regression",
+    "passed": 5,
+    "failures": 0,
+    "features": [
+      "an approved RMA's label request prepares its package once, and the return's files are record files",
+      "the RMA in two boxes: a dock rejection and quarantine with an inspection per box, settling nothing",
+      "inspection restocks one returned unit and scraps the other",
+      "a supplier return of a rejected, expired lot issues the quarantined asset and ships, setting ReturnShipped",
+      "a partial release keeps returned-to-supplier stock out of the match once, and held stock on hold needs disposition authority"
+    ]
+  },
+  {
+    "suite": "vcheck.CommercialCaseBranches",
+    "type": "screen scenario",
+    "passed": 2,
+    "failures": 0,
+    "features": [
+      "CS-10 the manager recovers from a stale merge and completes it on the same pair",
+      "CS-11 a canceled split is inert; a stale selection is refused, and the confirmed split only moves the chosen evidence"
+    ]
+  }
+]

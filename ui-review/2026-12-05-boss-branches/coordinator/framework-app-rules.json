@@ -1,0 +1,588 @@
+{
+  "remaining-rules": {
+    "totals": [
+      "134 features: 134 passed, 0 failed, 0 ignored, 0 skipped; 13 specs in 47.16s"
+    ],
+    "features": [
+      {
+        "name": "InsightsDatasets > a sales order of each organization, indexed in Mantle's sales feed",
+        "result": "PASSED"
+      },
+      {
+        "name": "InsightsDatasets > the steward admits the sales orders once checked; a reader and an author cannot, and nobody reads them before",
+        "result": "PASSED"
+      },
+      {
+        "name": "InsightsDatasets > a reader of ORG_ZIZI_SERVICES reads only its own sales rows, and a Retail reader only Retail's, whatever they send",
+        "result": "PASSED"
+      },
+      {
+        "name": "InsightsDatasets > DatasetView's one qvt render shows the author Retail's rows and its export the same rows, audited",
+        "result": "PASSED"
+      },
+      {
+        "name": "InsightsDatasets > through Insights' route the steward's new dataset is named insights- and scoped on its organization field; the Dashboards screens' own transitions are not there",
+        "result": "PASSED"
+      },
+      {
+        "name": "InsightsDatasets > the steward's own dataset is no way to the log index or past the sales rows' filter (impl-admin F277)",
+        "result": "PASSED"
+      },
+      {
+        "name": "InsightsDatasets > the dataset's readiness and index refresh are in Admin's registries, the refresh the steward's",
+        "result": "PASSED"
+      },
+      {
+        "name": "InsightsDatasets > the steward adds a field to a dataset over a document only Insights groups read (SEC-TLS-92)",
+        "result": "PASSED"
+      },
+      {
+        "name": "InsightsDelivery > through Insights' route a reader schedules for themselves; a distributor's recipients are Insights' readers, checked by the engine, within the organization's cap",
+        "result": "PASSED"
+      },
+      {
+        "name": "InsightsDelivery > Send now gives each recipient their own message; each reads their own delivery and report; ScheduledReportDetail renders once",
+        "result": "PASSED"
+      },
+      {
+        "name": "InsightsDelivery > a distributor composes a digest of dashboards they read and shows it on Home; a reader composes none",
+        "result": "PASSED"
+      },
+      {
+        "name": "InsightsDelivery > Admin's lifecycle finds the schedule through Insights' participant and hands it only to an owner who qualifies",
+        "result": "PASSED"
+      },
+      {
+        "name": "InsightsRecords > a euro order of Retail beside the dataset spec's orders, and a library panel of orders by currency shared with readers",
+        "result": "PASSED"
+      },
+      {
+        "name": "InsightsRecords > a drill answers the viewer's own organization's orders, whatever the request sends, each with its Insights record",
+        "result": "PASSED"
+      },
+      {
+        "name": "InsightsRecords > OrderDetail under Insights shows the order read only with its return; another organization's order is not available",
+        "result": "PASSED"
+      },
+      {
+        "name": "InsightsRecords > an analysis summing amounts across currencies is refused until grouped by currency; only an author runs and saves one",
+        "result": "PASSED"
+      },
+      {
+        "name": "InsightsRecords > a business event of the reader's organization is a marker on the panel, and no other organization's is",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCatalog > an editor creates a draft, fills activation requirements, and transitions with an audited lifecycle",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCatalog > identifier uniqueness and customer item codes use guarded stores and authorized search",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCatalog > kit writes reject cycles and invalid quantities and retain all three components",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCatalog > bulk category applies a fixed ID selection independently and reports a foreign owner by ID",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCatalog > a bulk change from the list reports its outcome as messages that survive the redirect",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCatalog > product choices search the whole authorized catalog and keep the selected product's label",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCatalog > clone copies modern dimensions without external identifiers or status and deletion preserves used masters",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCatalog > catalog settings use dated optimistic tokens and require the administrator grant",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCatalog > successful dated policy saves return to current settings so the next save has a fresh token",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCatalog > a catalog settings save that posts no cost self approval keeps the stored value (SEC-BAP-106)",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCatalog > clone preserves scoped IDs and independently copied document bytes, meters and maintenance references",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCatalog > active distinguishing identity, forged child IDs and supplier-only item codes stay protected",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCatalog > typed content copies an authorized drive file and refuses server paths and inaccessible drives",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCatalog > catalog policy scheduling preserves as-of reads and audits while rejecting stale or duplicate starts",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCatalog > catalog exports include the filtered find across pages and refuse more than 200 matches",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCostFixtures > dated cost demonstration approvals store their PDF through the owner service without stock postings",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCosts > the cost workspace separates cost, pricing, method and GL authority",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCosts > cost \"Prices/StandardCosts\" renders in \"qvt\" with an approved estimate and no other-app launcher",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCosts > cost \"Prices/StandardCosts\" renders in \"html\" with an approved estimate and no other-app launcher",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCosts > cost \"Prices/StandardCosts\" renders in \"tui\" with an approved estimate and no other-app launcher",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCosts > cost \"Prices/CostRollup\" renders in \"qvt\" with an approved estimate and no other-app launcher",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCosts > cost \"Prices/CostRollup\" renders in \"html\" with an approved estimate and no other-app launcher",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCosts > cost \"Prices/CostRollup\" renders in \"tui\" with an approved estimate and no other-app launcher",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCosts > cost \"Prices/CostHistory\" renders in \"qvt\" with an approved estimate and no other-app launcher",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCosts > cost \"Prices/CostHistory\" renders in \"html\" with an approved estimate and no other-app launcher",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCosts > cost \"Prices/CostHistory\" renders in \"tui\" with an approved estimate and no other-app launcher",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCosts > cost \"Products/Product360/Costs\" renders in \"qvt\" with an approved estimate and no other-app launcher",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCosts > cost \"Products/Product360/Costs\" renders in \"html\" with an approved estimate and no other-app launcher",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCosts > cost \"Products/Product360/Costs\" renders in \"tui\" with an approved estimate and no other-app launcher",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCosts > roll-up saves and clones use native totals and preserve the reviewed source fingerprint",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCosts > cost source links and history charts retain the capability and comparison boundaries",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsCosts > the cost tabs are a cost reader's: a price reader's Pricing & costs has none of them",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsFinish > product and taxonomy CSV exports contain the same owner-scoped rows as the catalog",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsFinish > resolved price output and supplier exports keep direction and owner scope",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsFinish > dated price and supplier exports retain interval state and omit action controls",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsFinish > Products alone refuses financial outputs, posting and unsupported contexts",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsFinish > an effective scoped price list prints without its editing controls, and its trace without edit forms",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsFinish > an effective price list's output link under Sales is its own mount's and answers",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsFinish > resolved list and explanation output render in \"tui\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsFinish > resolved list and explanation output render in \"qvt\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPriceLists > shared list and explanation services enforce direction owner and trace grants without relying on artifact checks",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPriceLists > a reader cannot write rules through the native service the shared screens call",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPriceLists > price-list screen \"Prices/PriceLists\" renders its populated data in \"qvt\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPriceLists > price-list screen \"Prices/PriceLists\" renders its populated data in \"tui\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPriceLists > price-list screen \"Settings/PricingSettings\" renders its populated data in \"qvt\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPriceLists > a newly saved fixed rule renders in the shared detail projection",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPriceLists > a legacy cost row without parties still requires the product owner in the native resolver",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPriceLists > a Products administrator configures pricing and reads its rules while retaining owner scope",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPricing > sales, supplier and cost values leave only their own authorized read boundary",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPricing > the list with no product chosen resolves the prices of at most boss@price-list-product-limit products (SEC-BAP-109)",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPricing > an agreement's price row offers no Schedule, Correct or End; a price with no agreement does",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPricing > the Standard sales correction submits its original date once",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPricing > disabling artifact checks never grants write authority for another direction or owner",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPricing > reviewed bulk changes pin rows and stamps, keep independent successes, and retry without duplicates",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPricing > price audit reads interval, tier and amount reasons without merging supplier history",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPricing > transaction statistics require their own direction authority and reject a different organization",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPricing > price history starts with the reader's permitted direction and organization currency",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPricing > transaction statistics isolate organization, direction and currency in the actual indexed order facts",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPricing > change and expiry notices stay inside the direction grant and deduplicate the same expiry",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPricing > a price notice reaches a Products user who holds the price permission through any group",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPricing > the unchanged price REST URLs guard reads, validate writes and expire instead of deleting",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPricing > the client restriction survives composed price-editor grants and disabled artifact authorization",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPricing > private counterparties and legacy scope changes cannot leak historical supplier or cost amounts",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPricing > audit scope follows the selected direction organization and currency for a reader of both directions",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsPricing > a catalog-wide price list pages many products and decorates only the page it returns",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsSharedContext > shared catalog routing derives the Products context and grants",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsSharedContext > unimplemented app contexts are rejected at every shared controller",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsSharedContext > connection visibility follows actual root authorizations rather than an app group name",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsSharedContext > Product360 keeps its tab and link context when a request supplies forged routing metadata in \"qvt\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsSharedContext > Product360 keeps its tab and link context when a request supplies forged routing metadata in \"html\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsSharedContext > Product360 keeps its tab and link context when a request supplies forged routing metadata in \"tui\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsSharedContext > Product360's qvt and terminal levels draw its tabs from the server-derived list, the browser's following the active path",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsSharedContext > paid-access writes stay in Commerce even when a holder calls the read-only Products mount",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsSharedContext > inherited stock and supplier actions require their owning app context",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTaxonomy > multi-parent occurrences remain distinct, branch counts deduplicate members, and moving one dated edge preserves the other",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTaxonomy > cycles are checked across effective overlaps, while disjoint reciprocal edges are allowed",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTaxonomy > feature groups have an owner boundary and shared group writes remain administrator-only",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTaxonomy > a feature pair cannot be repurposed for another product, and preview reports dependency and incompatible selections",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTaxonomy > active distinguishing feature meaning is fixed while a description can be renamed",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTaxonomy > readers cannot mutate taxonomy, forged child owners are refused and source links remain scoped",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTaxonomy > legacy feature groups with a null owner read as shared and refuse editor mutations",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTaxonomy > create-and-apply is atomic and checks the product independently of the new feature owner",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTaxonomy > a keyboard sibling move creates an ordering gap without changing a second parent edge",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTaxonomy > Features offers the feature groups and the interactions beside the features list",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Units/Index\" renders in \"qvt\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Units/Index\" renders in \"html\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Units/Index\" renders in \"tui\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Units/Packaging\" renders in \"qvt\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Units/Packaging\" renders in \"html\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Units/Packaging\" renders in \"tui\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Units/Labels\" renders in \"qvt\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Units/Labels\" renders in \"html\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Units/Labels\" renders in \"tui\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Settings/IdentificationTypes\" renders in \"qvt\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Settings/IdentificationTypes\" renders in \"html\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Settings/IdentificationTypes\" renders in \"tui\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Products/Product360/Packaging\" renders in \"qvt\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Products/Product360/Packaging\" renders in \"html\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Products/Product360/Packaging\" renders in \"tui\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Products/Product360/Identifiers\" renders in \"qvt\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Products/Product360/Identifiers\" renders in \"html\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog tool \"Products/Product360/Identifiers\" renders in \"tui\"",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > a reader sees dated packaging and resolves a pack without global unit or catalog edit authority",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > catalog administrator cannot write framework units or currencies and foreign products stay masked",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > a label selection retains ready products and named failures, and its actor boundary survives disabled authz",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsTools > label resource navigation names unavailable artifacts and actor refusals while preserving authorized bytes",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariants > preview and generation enforce the real editor and owner, including disabled artifact authorization",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariants > preview omits price extras and hidden selectable features before sending the response",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariants > selected generation is idempotent and reports a separate result for each independent combination",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariants > unsafe copying and stale previews cannot change products or existing variant overrides",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariants > variant policies change by effective date, keep old values and reject stale or unauthorized updates",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariants > large selections use a durable manifest, resume in bounded chunks and bind operation keys to the exact request",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariants > a changed batch input fails each affected item without losing its manifest or successes",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariants > blank optional XML form fields retain the previewed copy policy",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariants > the Standard builder fallback reaches the XML twin with encoded product context",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariants > the terminal setup shows its resolved asset type and only nonvirtual choices",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariants > variant JSON transitions report refused requests and preserve a valid generation counterpart",
+        "result": "PASSED"
+      }
+    ]
+  },
+  "variant-offline": {
+    "totals": [
+      "9 features: 9 passed, 0 failed, 0 ignored, 0 skipped; 1 specs in 5.15s"
+    ],
+    "features": [
+      {
+        "name": "ProductsVariantResponses > structured HTTP failures name the refusal and preserve the current operation results",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariantResponses > late preview success and failure cannot overwrite a different source or release its pending preview",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariantResponses > confirmation belongs to the displayed selection and cannot submit a replacement source",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariantResponses > operation changes discard old results and prevent a delayed operation answer from replacing the new one",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariantResponses > typing an operation key while variants generate keeps the generate result",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariantResponses > typing an operation key while variants queue shows the queued batch's key and summary",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariantResponses > leaving the component invalidates callbacks instead of refreshing a different page",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariantResponses > long complete feature keys stay within the phone-width combination list",
+        "result": "PASSED"
+      },
+      {
+        "name": "ProductsVariantResponses > destination parameters cannot start requests while the departing variant component is still mounted",
+        "result": "PASSED"
+      }
+    ]
+  }
+}

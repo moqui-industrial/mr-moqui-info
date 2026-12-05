@@ -1,0 +1,44 @@
+{
+  "before": [
+    "2026-12-05 \u00b7 Debits $110.00 \u00b7 Credits $110.00 \u00b7 Difference $0.00",
+    "$110.00",
+    "$110.00",
+    "100.00",
+    "110.00",
+    "100.00",
+    "110.00"
+  ],
+  "invoice": "100051",
+  "journal": "100051",
+  "import": {
+    "status": 200,
+    "errors": "",
+    "message": "",
+    "parameters": {
+      "importId": "100000",
+      "organizationPartyId": "BOSS_ACCT_ORG"
+    }
+  },
+  "importVisible": [
+    "Rate import: 1 stored, 1 refused",
+    "Stored",
+    "Stored",
+    "Choose distinct currencies, a positive factor, an effective date and source",
+    "1.27",
+    "Later review rate"
+  ],
+  "after": [
+    "2026-12-05 \u00b7 Debits $110.00 \u00b7 Credits $110.00 \u00b7 Difference $0.00",
+    "$110.00",
+    "$110.00",
+    "100.00",
+    "110.00",
+    "100.00",
+    "110.00"
+  ],
+  "invoiceAfter": [
+    "CHF100.00",
+    "CHF0.00",
+    "CHF100.00"
+  ]
+}

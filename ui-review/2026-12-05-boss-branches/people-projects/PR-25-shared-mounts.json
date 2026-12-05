@@ -1,0 +1,139 @@
+{
+  "actor": "john.doe",
+  "navigation": "Both live application mounts were opened with their displayed record ID; browser Back returned to Projects.",
+  "checks": [
+    {
+      "step": "Request Projects record",
+      "route": "/qapps/Projects/Requests/RequestDetail?requestId=BOSS_DEMO_PREQ_IRON1",
+      "record": [
+        " Requests",
+        "BOSS_DEMO_PREQ_IRON1",
+        "Leave holidays out of the burndown",
+        "New Feature",
+        "Draft",
+        "Submitted",
+        "Reviewed",
+        "In Progress"
+      ],
+      "links": []
+    },
+    {
+      "step": "Request other consumer",
+      "route": "/qapps/Commons/Requests/RequestDetail?requestId=BOSS_DEMO_PREQ_IRON1",
+      "record": [
+        " Requests",
+        "Leave holidays out of the burndown",
+        "Request BOSS_DEMO_PREQ_IRON1 \u00b7 New Feature \u00b7 raised by Bob Developer \u00b7 Oct 14, 2026 11:00 AM",
+        "Draft",
+        "Submitted",
+        "Reviewed",
+        "In Progress",
+        "Completed",
+        "Priority",
+        "Normal (5)",
+        "Customer"
+      ]
+    },
+    {
+      "step": "Request Back",
+      "route": "/qapps/Projects/Requests/RequestDetail?requestId=BOSS_DEMO_PREQ_IRON1",
+      "record": [
+        " Requests",
+        "BOSS_DEMO_PREQ_IRON1",
+        "Leave holidays out of the burndown",
+        "New Feature"
+      ]
+    },
+    {
+      "step": "Time approval Projects record",
+      "route": "/qapps/Projects/Time/TimesheetDetail?timesheetId=100001",
+      "record": [
+        "Joe Developer \u00b7 Nov 23 \u2013 29, 2026",
+        "Approved by John Doe \u00b7 Dec 5, 10:34 AM",
+        "In-Process",
+        "Completed",
+        "Approved",
+        "Reopen",
+        "Open the week",
+        "print",
+        "Print",
+        "Hours",
+        "schedule"
+      ],
+      "links": []
+    },
+    {
+      "step": "Time approval other consumer",
+      "route": "/qapps/People/Time/TimesheetDetail?timesheetId=100001",
+      "record": [
+        "Joe Developer \u00b7 Nov 23 \u2013 29, 2026",
+        "Approved by John Doe \u00b7 Dec 5, 10:34 AM",
+        "In-Process",
+        "Completed",
+        "Approved",
+        "Reopen",
+        "Open the week",
+        "print",
+        "Print",
+        "Hours",
+        "schedule"
+      ]
+    },
+    {
+      "step": "Time approval Back",
+      "route": "/qapps/Projects/Time/TimesheetDetail?timesheetId=100001",
+      "record": [
+        "Joe Developer \u00b7 Nov 23 \u2013 29, 2026",
+        "Approved by John Doe \u00b7 Dec 5, 10:34 AM",
+        "In-Process",
+        "Completed"
+      ]
+    },
+    {
+      "step": "Invoice Projects record",
+      "route": "/qapps/Projects/Billing/InvoiceDetail?invoiceId=100000",
+      "record": [
+        "Client invoice 100000",
+        "Brightwater Dental Group",
+        "Draft: approve it, then send it to the client",
+        "In-Process",
+        "Finalized",
+        "Sent",
+        "Payment Received",
+        "task_alt",
+        "Approve",
+        "send",
+        "Send"
+      ],
+      "links": []
+    },
+    {
+      "step": "Invoice other consumer",
+      "route": "/qapps/Accounting/Receivables/InvoiceDetail?invoiceId=100000",
+      "record": [
+        "Invoice",
+        "Invoices",
+        "Billing queue",
+        "Receivables workbench",
+        "Statements",
+        "Collections",
+        "Dunning",
+        "Recurring invoices",
+        " Invoices",
+        "100000",
+        "Invoice for project SUPP: IronStone support desk"
+      ]
+    },
+    {
+      "step": "Invoice Back",
+      "route": "/qapps/Projects/Billing/InvoiceDetail?invoiceId=100000",
+      "record": [
+        "Client invoice 100000",
+        "Brightwater Dental Group",
+        "Draft: approve it, then send it to the client",
+        "In-Process",
+        "Finalized"
+      ]
+    }
+  ]
+}

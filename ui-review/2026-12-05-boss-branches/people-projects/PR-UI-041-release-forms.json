@@ -1,0 +1,63 @@
+{
+  "activity": "PR-09",
+  "finding": "P1 fixed",
+  "surface": "Projects / Projects / ReleaseDetail",
+  "before": {
+    "afterReleaseClick": "Vue error (https://vuejs.org/error-reference/#runtime-15) TypeError: e.tagName.includes is not a function",
+    "openDialogs": [],
+    "forms": 0
+  },
+  "after": [
+    {
+      "step": "Submission form",
+      "scope": "/qapps/Projects/Projects/ReleaseDetail?workEffortId=IRON-REL-3",
+      "buttons": [
+        "Release"
+      ],
+      "externalEffectsEnabled": false
+    },
+    {
+      "step": "Submission form",
+      "scope": "/qapps/Projects/Projects/ReleaseDetail?workEffortId=IRON-REL-3",
+      "buttons": [
+        "Release"
+      ],
+      "externalEffectsEnabled": false
+    },
+    {
+      "step": "First and repeat outcomes",
+      "first": {
+        "messages": [
+          "check_circle Branch R62 fixed release released X"
+        ],
+        "current": 0
+      },
+      "second": {
+        "messages": [
+          "warning Branch R62 fixed release is released or cancelled already X"
+        ],
+        "current": 1
+      }
+    },
+    {
+      "step": "Release reopened",
+      "statusFacts": [
+        "Complete",
+        "Released Dec 5, 2026",
+        "Released",
+        "In Planning \u2192 Complete"
+      ],
+      "releaseButton": 0,
+      "name": "Branch R62 fixed release"
+    }
+  ],
+  "localTag": {
+    "step": "Local repository tag from the release",
+    "tag": "review-r62-proof",
+    "revision": "main",
+    "listed": true,
+    "feedback": [
+      "check_circle\nTag review-r62-proof made in iron\nX"
+    ]
+  }
+}

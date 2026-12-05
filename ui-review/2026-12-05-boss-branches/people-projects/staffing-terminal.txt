@@ -1,0 +1,20 @@
+moqui tui --agent, 125 columns by 43 rows
+Actions: focus Allocations; F10, Down, Enter
+path /apps/Projects/Resources/Allocations?list=requested
+overlay dialog "Staff UI Designer (UI design)"
+ ≡ Projects ▸ Resources ▸ Allocations                 Tdy 5 Cht 4 Ntf 18 App 1 Eml 7 Mss 3 Ovr 3 Upd 46  john.doe  Sat 09:40
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Allocations
+ [ Team planner ]  [ New allocation… ]
+ [ Requested · 2 ]  [ Unstaffed · 1 ]  [ Mine · 13 ]  [ Allocated · 8 ]  [ All · 13 ]
+ │ [  │ UI Designer (UI design)                                                                                      │     │
+ └─── │ Acme customer portal · Dec 14, 2026 – Feb 5, 2027 · 20 h a week                                              │ ────┘
+      │   Candidate                                Fit              Free hours                 Skill and role       ▸│
+      │ ─────────────────────────────────────────────────────────────────────────────────────────────────────────────│
+      │ ▌ John Doe                                 Fits             224 h free of 160 h needed                       │
+      │ ▌ Acme customer portal, Acme mobile app, …                                                                   │
+      │   Ana Designer                             Short in 7 weeks 88 h free of 160 h needed  Has the skill (5 of 5…│
+      │   Acme customer portal                                                                                       │
+      │   Bob Developer                            Short in 8 weeks 56 h free of 160 h needed  Has the skill (2 of 5)│
+      │   IronStone Projects, IronStone support d…                                                                   │
+ F1=Help  F8=Page down  s=Sort  F10=Actions  F3=Back  F5=Refresh  F9=Menu  Esc=Cancel  #=Number links  Ctrl+Q=Quit

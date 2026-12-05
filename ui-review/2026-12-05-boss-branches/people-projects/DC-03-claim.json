@@ -1,0 +1,17 @@
+{
+  "actor": "people.employee",
+  "menu": "New claim",
+  "initialRoute": "/qapps/Commons/Home",
+  "after": {
+    "route": "/qapps/People/Expenses/ExpenseClaimDetail",
+    "dialogCount": 0,
+    "messages": [
+      "check_circle\nClaim 100051 made: add your expenses\nX"
+    ],
+    "observed": [
+      "Claim 100051: DC03 local claim",
+      "Draft",
+      "Claim 100051 made: add your expenses"
+    ]
+  }
+}

@@ -1,0 +1,539 @@
+[
+  {
+    "id": "commons-home-count",
+    "user": "joe.developer",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Tasks today equals filtered rows",
+        "card": 1,
+        "listed": 1,
+        "titles": [
+          "Compare the calendar options for the team"
+        ],
+        "filter": "/qapps/Commons/Tasks/List?list=today"
+      },
+      {
+        "step": "Unread link",
+        "homeUnread": 8,
+        "filter": "/qapps/Commons/Notifications?viewed=N",
+        "list": "Notifications\ndone_all\nMark all read\nNotification settings\nInboxes\nexpand_less\nnotifications\nNotifications\n8\ndynamic_feed\nUpdates\n38\nUnread by reason\nAssignment · 7\nReason\narrow_dr"
+      }
+    ]
+  },
+  {
+    "id": "backlog",
+    "user": "joe.developer",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Backlog item and browser return",
+        "item": "IRON-3",
+        "returned": "/qapps/Projects/WorkItems/Backlog?rootWorkEffortId=IRON"
+      },
+      {
+        "step": "Same item through Commons",
+        "route": "/qapps/Commons/Tasks/TaskDetail?workEffortId=IRON-3",
+        "content": "arrow_back\n Tasks\nExpand and collapse rows\nTask IRON-3 · New Feature · Project: IronStone Projects\ncheck\nIn Planning\nchevron_right\ncheck\nIn Progress\nchevron_right\nIn Review\nchevron_righ",
+        "mountFileLinks": []
+      }
+    ]
+  },
+  {
+    "id": "dav-local",
+    "user": "joe.developer",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Two independent CalDAV credentials",
+        "first": {
+          "status": 207,
+          "multiStatus": true
+        },
+        "second": {
+          "status": 207,
+          "multiStatus": true
+        }
+      },
+      {
+        "step": "Device row",
+        "controls": [
+          {
+            "t": "BUTTON",
+            "label": "block Revoke",
+            "aria": null,
+            "title": ""
+          }
+        ]
+      },
+      {
+        "step": "Revoke confirmation",
+        "actions": [
+          "Cancel",
+          "Confirm"
+        ]
+      },
+      {
+        "step": "Revoked one credential and used the other",
+        "revoked": {
+          "status": 401,
+          "multiStatus": false
+        },
+        "other": {
+          "status": 207,
+          "multiStatus": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "newcomer",
+    "user": "boss.test.nora",
+    "ok": true,
+    "steps": [
+      {
+        "step": "First-run project Home",
+        "route": "/qapps/Projects/Home",
+        "content": "Good afternoon, Nora\nSaturday, December 5\nGet started with Projects\nexpand_less\n\nYou are on no project yet. A project holds the work items, the team, the code and the time of one piece of work.\n\ncode\nConnect a repository\n\nAsk a project manager to add you to a project.\n\nMy open items\n0\nchecklist\nDue this week\n0\ndate_range\nOverdue\n0\nassignment_late\nReviews waiting\n0\nrate_review\nMy hours\n0 / 40 h\nschedule\nMy work items\nAll my work items\nexpand_less\n\nNothing assigned to you\n\nReviews waiting on me\nAll merge requests\nexpand_less\n\nNo review is waiting"
+      }
+    ]
+  },
+  {
+    "id": "worklist",
+    "user": "joe.developer",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Smart count",
+        "chip": "Open",
+        "count": 11,
+        "shown": 11
+      },
+      {
+        "step": "Smart count",
+        "chip": "Assigned to me",
+        "count": 2,
+        "shown": 2
+      },
+      {
+        "step": "Smart count",
+        "chip": "Reported by me",
+        "count": 0,
+        "shown": 0
+      },
+      {
+        "step": "Smart count",
+        "chip": "Watching",
+        "count": 0,
+        "shown": 0
+      },
+      {
+        "step": "Smart count",
+        "chip": "Unassigned",
+        "count": 7,
+        "shown": 7
+      },
+      {
+        "step": "Smart count",
+        "chip": "Due this week",
+        "count": 1,
+        "shown": 1
+      },
+      {
+        "step": "Smart count",
+        "chip": "Overdue",
+        "count": 5,
+        "shown": 5
+      },
+      {
+        "step": "Smart count",
+        "chip": "Recently changed",
+        "count": 16,
+        "shown": 16
+      },
+      {
+        "step": "Smart count",
+        "chip": "Done",
+        "count": 5,
+        "shown": 5
+      },
+      {
+        "step": "Smart count",
+        "chip": "All",
+        "count": 16,
+        "shown": 16
+      },
+      {
+        "step": "View toggle",
+        "mode": "Board",
+        "project": true,
+        "textFilter": true,
+        "visibleItem": true
+      },
+      {
+        "step": "View toggle",
+        "mode": "Calendar",
+        "project": true,
+        "textFilter": true,
+        "visibleItem": false
+      },
+      {
+        "step": "View toggle",
+        "mode": "Tree",
+        "project": true,
+        "textFilter": true,
+        "visibleItem": true
+      },
+      {
+        "step": "View toggle",
+        "mode": "List",
+        "project": true,
+        "textFilter": true,
+        "visibleItem": true
+      },
+      {
+        "step": "Exact filtered CSV",
+        "dataRows": 1,
+        "id": "IRON-3",
+        "title": "Expand and collapse rows",
+        "filename": "WorkItemList.csv"
+      }
+    ]
+  },
+  {
+    "id": "public-drop",
+    "user": "joe.developer",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Anonymous browser opened provided link",
+        "http": 200,
+        "pathPrefix": [
+          "",
+          "s"
+        ],
+        "page": "folder_shared\nShared with you\nLocal branch drop\nBranch anonymous drop · by Joe Developer\nSend files\nThe files you send go to the person who shared this link; you will not see the others.\nYour name\nupload_file\nDrop files here, or choose them"
+      },
+      {
+        "step": "Anonymous file-drop recipient",
+        "listingHidden": true,
+        "confirmation": [
+          "upload_file",
+          "branch-upload.txt",
+          "Sent"
+        ]
+      },
+      {
+        "step": "Share owner reopened folder",
+        "file": "branch-upload.txt",
+        "size": 29
+      }
+    ]
+  },
+  {
+    "id": "vcard-download",
+    "user": "joe.developer",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Phone list",
+        "samples": [
+          [
+            "Sofia Brandt",
+            "/qapps/Commons/Contacts/List?partyId=BOSS_PPL_SOFIA"
+          ],
+          [
+            "Taylor Brooks",
+            "/qapps/Commons/Contacts/List?partyId=BOSS_DEMO_CON_TAYLOR"
+          ],
+          [
+            "Tomas Lindqvist",
+            "/qapps/Commons/Contacts/List?partyId=BOSS_PPL_TOMAS"
+          ],
+          [
+            "Walker Wren",
+            "/qapps/Commons/Contacts/List?partyId=100054"
+          ],
+          [
+            "Walter Pruitt",
+            "/qapps/Commons/Contacts/List?partyId=BOSS_PPL_WALTER"
+          ],
+          [
+            "Warehouse Picking",
+            "/qapps/Commons/Contacts/List?partyId=BOSS_WH_PICK"
+          ],
+          [
+            "Open your vault",
+            "#"
+          ],
+          [
+            "",
+            "/qapps/Commons/Contacts/List?partyId=BOSS_ACCT_CARRIER&tab=overview&showExpired=Y"
+          ]
+        ]
+      },
+      {
+        "step": "Export vCard on phone",
+        "who": "Sofia Brandt",
+        "displayName": "FN:Sofia Brandt",
+        "filename": "Sofia-Brandt.vcf"
+      }
+    ]
+  },
+  {
+    "id": "health-print",
+    "user": "john.doe",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Saved update persisted",
+        "text": "Synthetic branch review status update",
+        "context": "\nStatus update: At Risk\nDec 5, 2026 · John Doe\n\nSynthetic branch review status update\n\nEarlier\nOct 19, 2026 "
+      },
+      {
+        "step": "Project menu",
+        "menu": [
+          "pause\nHold",
+          "task_alt\nComplete",
+          "cancel\nCancel",
+          "visibility\nFollow",
+          "content_copy\nClone",
+          "content_paste\nSave as template",
+          "print\nPrint status report"
+        ],
+        "print": "Print status report"
+      },
+      {
+        "step": "Printed update",
+        "route": "/apps/Projects/Projects/StatusReport?workEffortId=IRON&renderMode=html-print",
+        "contains": true
+      }
+    ]
+  },
+  {
+    "id": "clone",
+    "user": "john.doe",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Clone input choices",
+        "inputs": [
+          [
+            "newWorkEffortName",
+            "text"
+          ],
+          [
+            "newWorkEffortId",
+            "text"
+          ]
+        ],
+        "actions": [
+          "close",
+          "Clone"
+        ]
+      },
+      {
+        "step": "Clone reopened",
+        "id": "BRCLONE",
+        "status": "BRCLONE\nDecember branch clone\nIn Planning\nchevron_right\nApproved\nchevron_right\nIn Progress\nchevron_right\nComplete\nchevron_right\nClosed\nmonitor_heart\nAt Risk\ndom"
+      },
+      {
+        "step": "Nonempty project settings",
+        "deleteVisible": 0,
+        "details": [
+          "Work item flow",
+          "New work items are shared with the client",
+          "Fixes keywords in commits complete work items",
+          "Mail account (one you manage; empty: no mail)",
+          "Work items from the team, requests from others",
+          "Triage assignee (empty: the project managers)",
+          "Branch name of a work item (<id>, <KEY>, <n>, <words>, <type>)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "knowledge-reader-board",
+    "user": "bob.developer",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Reader opened shared handbook board",
+        "boardRoute": "/qapps/Comms/Boards/Board?wikiPageId=100051",
+        "board": "Branch board walk",
+        "saveVersion": false,
+        "history": true
+      },
+      {
+        "step": "Reader returned to Knowledge",
+        "route": "/qapps/Commons/Knowledge?wikiSpaceId=BOSSKB&pagePath=Branch%20board%20walk"
+      },
+      {
+        "step": "Editor opened same board",
+        "route": "/qapps/Comms/Boards/Board?wikiPageId=100051",
+        "saveVersion": true
+      },
+      {
+        "step": "Unavailable board",
+        "text": "Could not open boards",
+        "notice": [],
+        "editable": 0
+      }
+    ]
+  },
+  {
+    "id": "intake-rotate-disable",
+    "user": "john.doe",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Rotated public request link",
+        "before": true,
+        "old": false,
+        "current": true,
+        "oldScreen": "Link not available\n\nThis link has expired or was not found.\n\nAsk the person who shared it for a new link."
+      },
+      {
+        "step": "Disabled newly rotated link",
+        "form": false,
+        "screen": "Link not available\n\nThis link has expired or was not found.\n\nAsk the person who shared it for a new link."
+      }
+    ]
+  },
+  {
+    "id": "out-of-office",
+    "user": "john.doe",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Reply screen",
+        "screen": "Out of office\n\nAn automatic reply to the people who write while you are away. Each sender gets it once every few days; mailing lists, newsletters, other automatic replies and spam get nothing.\n\nJohn Doe · off\nSupport · off\nJohn Doe\nexpand_less\n\nOff.\n\nThis account has no server, so no reply can go out from it.\n\nSave\nApply To All\nThe same reply on all my accounts\nReply content\nex",
+        "forms": [
+          "OutOfOfficeReply"
+        ],
+        "accounts": [
+          [
+            "John Doe · off",
+            "/qapps/Comms/Settings/OutOfOffice?emailAccountId=BOSS_DEMO_MAIL_ACCT"
+          ],
+          [
+            "Support · off",
+            "/qapps/Comms/Settings/OutOfOffice?emailAccountId=BOSS_DEMO_MAIL_SUPPORT"
+          ]
+        ]
+      },
+      {
+        "step": "Fresh sign-in and readback",
+        "subject": "Synthetic local review reply",
+        "route": "/qapps/Comms/Settings/OutOfOffice?emailAccountId=BOSS_DEMO_MAIL_ACCT",
+        "enabled": false
+      }
+    ]
+  },
+  {
+    "id": "client-after-scope",
+    "user": "sheldon.acme",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Client route after grants ended",
+        "route": "Projects/Projects/ProjectDetail/ClientHours?workEffortId=ACME",
+        "matchingText": [
+          "Not available",
+          "Project ACME is not available: it does not exist, or it is a Work group project you are not on."
+        ],
+        "projectOrItemLinks": []
+      },
+      {
+        "step": "Client route after grants ended",
+        "route": "Projects/Projects/ProjectDetail?workEffortId=ACME",
+        "matchingText": [
+          "Not available",
+          "Project ACME is not available: it does not exist, or it is a Work group project you are not on."
+        ],
+        "projectOrItemLinks": []
+      },
+      {
+        "step": "Client route after grants ended",
+        "route": "Projects/WorkItems/WorkItemDetail?workEffortId=ACME-1",
+        "matchingText": [
+          "Not available",
+          "Task ACME-1 is not available: it does not exist, or you are not one of its people or organizations."
+        ],
+        "projectOrItemLinks": []
+      },
+      {
+        "step": "Client route after grants ended",
+        "route": "Projects/Projects/List",
+        "matchingText": [],
+        "projectOrItemLinks": []
+      },
+      {
+        "step": "Client route after grants ended",
+        "route": "Projects/Home",
+        "matchingText": [
+          "No project is shared with you yet",
+          " Customer sign-in (ACME-1)"
+        ],
+        "render": "Good morning, Sheldon\nSaturday, December 5\nsupport\nNew request\nOpen requests\n1\nsupport\nWaiting for your reply\n1\nmark_chat_unread\nWaiting for your approval\n0\napproval\nMilestones in 30 days\n—\nflag\nInvoices due\n0\nreceipt_long\nYour projects\nAll projects\nexpand_less\n\nNo project is shared with you yet\n\nYour open requests\nAll requests\nexpand_less\nExport the portal's users to a spreadsheet\nBOSS_DEMO_PREQ_ACME1 · Dec 5, 2026\n\t\nReviewed\nRecent replies\nexpand_less\n Customer sign-in (ACME-1)\nJohn Doe · Oct 19, 10:30 AM · waiting for your reply\nCould you send us two test accounts in your directory? Sign-in goes live as soon as we have them.",
+        "projectOrItemLinks": []
+      },
+      {
+        "step": "Other client retains own project",
+        "id": "BLUTH",
+        "shown": true
+      }
+    ]
+  },
+  {
+    "id": "subproject-resume",
+    "user": "john.doe",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Program choices",
+        "examples": [
+          "Acme customer portal (ACME)",
+          "Acme mobile app (ACMEAPP)",
+          "Bluth banana stand site (BLUTH)",
+          "Hiring plan 2027 (HIRE)",
+          "IronStone Projects (IRON)"
+        ],
+        "buttons": [
+          "Next\narrow_forward"
+        ]
+      },
+      {
+        "step": "Subproject draft",
+        "parent": "Acme customer portal (ACME)",
+        "team": "/qapps/Projects/Projects/NewProject/Team?workEffortId=BRCHILD"
+      },
+      {
+        "step": "Interrupted wizard resumed",
+        "route": "/qapps/Projects/Projects/NewProject/Team?workEffortId=BRCHILD",
+        "project": "Branch program child",
+        "teamStep": true
+      }
+    ]
+  },
+  {
+    "id": "wiki-concurrent-history",
+    "user": "john.doe",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Editors received each other’s changes",
+        "space": "BOSSENG",
+        "secondActor": "joe.developer",
+        "alpha": true,
+        "beta": true
+      },
+      {
+        "step": "Restored a prior Git-backed version",
+        "firstOriginalWords": "Engineering notes Kept in",
+        "stillContainsAlpha": false,
+        "stillContainsBeta": false
+      }
+    ]
+  }
+]

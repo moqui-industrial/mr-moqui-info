@@ -1,0 +1,45 @@
+{
+  "test": "devaide::the_index_follows_reloads_and_extensions",
+  "gate": "279 passed, 1 failed, 43 ignored; second index pass read 40, expected 0; 1503 files in first build.",
+  "isolated_command": "taskset -c 0,1 target/debug/build/moqui-host/b4c9d05140ff8e20/out/it-b4c9d05140ff8e20 --exact devaide::the_index_follows_reloads_and_extensions --test-threads=1 --nocapture",
+  "isolated_results": [
+    {
+      "iteration": 1,
+      "outcome": "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 322 filtered out; finished in 11.32s",
+      "index": {
+        "artifacts": 49779,
+        "bindings": 1096,
+        "files": 1515,
+        "millis": 2692,
+        "read": 1522,
+        "readMillis": 662,
+        "refs": 14073,
+        "removed": 0,
+        "stale": 0,
+        "unchanged": 0,
+        "writeMillis": 60
+      }
+    },
+    {
+      "iteration": 2,
+      "outcome": "test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 322 filtered out; finished in 13.30s",
+      "index": {
+        "artifacts": 49779,
+        "bindings": 1096,
+        "files": 1515,
+        "millis": 2734,
+        "read": 1522,
+        "readMillis": 653,
+        "refs": 14073,
+        "removed": 0,
+        "stale": 0,
+        "unchanged": 0,
+        "writeMillis": 62
+      }
+    }
+  ],
+  "historical_raw_failure": "mr-moqui-info:e176080/ui-review/2026-11-08-boss-waves-1-3/test-framework-verified.log, lines 3842\u20133845: one reread, expected zero. Committed framework profiling notes also record nine rereads and an isolated pass.",
+  "path": "start_with_files_and_links \u2192 start_seeded_under \u2192 tests/common::temp_dir creates /tmp/moqui-g3-pg-<pid>-<nanos>/data, a short shell-safe socket/data path on this Unix host under both selections. test_cmd/fixture.rs and test_client/serve.rs are not called.",
+  "concurrent_checkout": "The full gate overlapped the 10:42:06 local git fast-forward e564c8723 to 14e08c424. That diff of the linked component trees had 13 added files, 1 deleted, 50 modified, and renames. The isolated runs saw 12 more files. The logs do not identify the 40 reread paths.",
+  "action": "No source change. No build, worktree or interactive server."
+}

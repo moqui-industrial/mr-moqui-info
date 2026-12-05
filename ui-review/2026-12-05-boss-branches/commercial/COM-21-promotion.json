@@ -1,0 +1,35 @@
+{
+  "order": "100058",
+  "amount": 36.07,
+  "lines": [
+    {
+      "type": "ItemProduct",
+      "quantity": 2,
+      "unitAmount": 20,
+      "discount": null
+    },
+    {
+      "type": "ItemDiscount",
+      "quantity": 1,
+      "unitAmount": -2,
+      "discount": "Y"
+    },
+    {
+      "type": "ItemDiscount",
+      "quantity": 1,
+      "unitAmount": -4,
+      "discount": "Y"
+    },
+    {
+      "type": "ItemSalesTax",
+      "quantity": 1,
+      "unitAmount": 2.07,
+      "discount": null
+    }
+  ],
+  "placed": "",
+  "invalidParameter": [
+    "Error: VALUE_INVALID: discountPercent is a number"
+  ],
+  "correctedPercent": 10
+}

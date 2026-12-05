@@ -1,0 +1,119 @@
+{
+  "activity": "MFG-02",
+  "actor": "manufacturing.method and independent manufacturing.methodapprove",
+  "scope": "ORG_ZIZI_RETAIL",
+  "viewport": "1440 x 1000",
+  "screen": "Manufacturing / BOMs / More / Import from CSV",
+  "input": {
+    "valid": "DEMO_1_1, AUDITM02, DEMO_RM_1, 2, OTH_ea",
+    "invalid": "DEMO_3_1, AUDITM02, DEMO_RM_1, 1, NOT_A_UNIT"
+  },
+  "mixed_version_events": [
+    {
+      "step": "start",
+      "messages": [],
+      "saved_named_versions": 0
+    },
+    {
+      "step": "preview",
+      "messages": [
+        "warningDEMO_3_1 AUDITM02 not imported: Line 3: Choose a quantity or duration unitX",
+        "infoDEMO_1_1 AUDITM02 is ready: 1 linesX"
+      ],
+      "saved_named_versions": 0
+    },
+    {
+      "step": "reopen",
+      "messages": [],
+      "saved_named_versions": 0
+    },
+    {
+      "step": "apply",
+      "messages": [
+        "warningDEMO_3_1 AUDITM02 not imported: Line 3: Choose a quantity or duration unitX",
+        "infoDEMO_1_1 AUDITM02 imported as draft lines: 1 linesX"
+      ],
+      "saved_named_versions": 0
+    },
+    {
+      "step": "reopen",
+      "messages": [],
+      "saved_named_versions": 1
+    },
+    {
+      "step": "apply",
+      "messages": [
+        "warningDEMO_3_1 AUDITM02 not imported: Line 3: Choose a quantity or duration unitX",
+        "infoDEMO_1_1 AUDITM02 imported as draft lines: 1 linesX"
+      ],
+      "saved_named_versions": 1
+    },
+    {
+      "step": "reopen",
+      "messages": [],
+      "saved_named_versions": 1
+    }
+  ],
+  "whole_file_replay": {
+    "productBomId": "100052",
+    "draft_checks": [
+      "infoDraft checks passedX"
+    ],
+    "release_steps": [
+      {
+        "action": "Request release",
+        "messages": [
+          "infoRelease requested from the method approversX"
+        ]
+      },
+      {
+        "action": "Approve method",
+        "messages": [
+          "check_circleSubmit successfulX"
+        ]
+      }
+    ],
+    "released_component_quantities": [
+      2,
+      2
+    ]
+  },
+  "failed_version_only_recovery": {
+    "submitted_batches": [
+      [
+        "warningDEMO_3_1 RETRYSAFE not imported: Line 3: Choose a quantity or duration unitX",
+        "infoDEMO_1_1 RETRYSAFE imported as draft lines: 1 linesX"
+      ],
+      [
+        "infoDEMO_3_1 RETRYSAFE imported as draft lines: 1 linesX"
+      ]
+    ],
+    "released": [
+      {
+        "route": "Manufacturing/BillsOfMaterials/BillOfMaterialsDetail/Overview?appRoot=Manufacturing&organizationPartyId=ORG_ZIZI_RETAIL&productBomId=100053&productId=DEMO_1_1",
+        "component_quantities": [
+          2
+        ],
+        "independent_approval": {
+          "action": "Approve method",
+          "notifications": [
+            "check_circleSubmit successfulX"
+          ]
+        }
+      },
+      {
+        "route": "Manufacturing/BillsOfMaterials/BillOfMaterialsDetail/Overview?appRoot=Manufacturing&organizationPartyId=ORG_ZIZI_RETAIL&productBomId=100054&productId=DEMO_3_1",
+        "component_quantities": [
+          1
+        ],
+        "independent_approval": {
+          "action": "Approve method",
+          "notifications": [
+            "check_circleSubmit successfulX"
+          ]
+        }
+      }
+    ]
+  },
+  "UI": "The page named the failed version and successful version separately. The operator manually opened Import from CSV again. No Retry or Resume was offered."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "100023",
+  "order": "BOSS_CS_SO_PICK",
+  "canceledWithdrawal": {
+    "actor": "customerservice.agent",
+    "confirmationCanceled": true,
+    "stateAfterReload": "Requested",
+    "decisions": 0
+  },
+  "notification": {
+    "actor": "customerservice.manager",
+    "path": "/qapps/CustomerService/Orders/OrderChangeDetail",
+    "idMatches": true,
+    "stateOnOpening": "Requested"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "release": "e564c8723, BOSS d865ed77",
+  "fixture": "The isolated fixture committed the real run claim and one supplier payment and returned before the other supplier. Treasury used the ordinary public Resume screen. No bank was contacted.",
+  "run": "http://operations.localhost:18292/qapps/Accounting/Payables/PaymentRunDetail?organizationPartyId=BOSS_ACCT_ORG&paymentRunId=100051",
+  "before": "Payment run\nBills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\narrow_back\n Payment runs\n100051\nResume spec run\nApproved\n\nCompany Check from Operating account · •••• 2345 · Pay date 2026-12-05 · Bills due through 2099-12-31\n\nApproved by Finance Approve\n\nreplay\nResume execution\nmore_horiz\nMore\narrow_drop_down\nTo pay\n$778.00\nBills\n4\nDiscounts taken\n$10.00\nLeft out\n2\nBills in the run\nexpand_less\nBill\n\t\nSupplier\n\t\nPays to\n\t\nDue\n\t\nOpen\n\t\nDiscount\n\t\nDiscount through\n\t\nPay\n\t\nPayment\n\t\nResult\n\t\n\n\nSUPP-1003\n\t\nAccounting Demo Supplier\n\t\n\t\n2026-12-05\n\t\n$180.00\n\t\n$0.00\n\t\n\t\n$180.00\n\t\n \n\t\n\t\n\n\nSUPP-1004\n\t\nAccounting Demo Supplier\n\t\n\t\n2027-01-04\n\t\n$500.00\n\t\n$10.00\n\t\n2026-12-15\n\t\n$490.00\n\t\n \n\t\n\t\n\n\nSUPP-1007\n\t\nAccounting Demo Supplier\n\t\n\t\n2027-01-04\n\t\n$80.00\n\t\n$0.00\n\t\n\t\n$80.00\n\t\n \n\t\n\t\n\n\nFRT-2001\n\t\nAccounting Demo Freight\n\t\n\t\n\t\n$28.00\n\t\n$0.00\n\t\n\t\n$28.00\n\t\n100051 · check 5001\n\t\nPaid\n\t\nLeft out\nexpand_less\nBill\n\t\nSupplier\n\t\nDue\n\t\nOpen\n\t\nWhy\n\t\n\n\nSUPP-1005\n\t\nAccounting Demo Supplier\n\t\n2026-12-05\n\t\n$60.00\n\t\nOn hold: Supplier dispute\n\t\n \n\n\nSUPP-1006\n\t\nAccounting Demo Supplier\n\t\n2026-12-05\n\t\n$120.00\n\t\nIn another open run: Run 100000\n\t\n ",
+  "beforeLinks": [
+    [
+      "100051 · check 5001",
+      "http://operations.localhost:18292/qapps/Accounting/Payments/PaymentDetail/Overview?organizationPartyId=BOSS_ACCT_ORG&paymentId=100051&recordId=100051"
+    ]
+  ],
+  "apResume": 0,
+  "review": "Confirm action\nFinish payment run 100051? Suppliers already paid are not paid again.\nCancel\nConfirm",
+  "messages": [
+    "check_circlePayment run 100051 executed: 4 bills paid and applied, 0 paid and not yet applied, 0 failedX"
+  ],
+  "after": "Payment run\nBills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\narrow_back\n Payment runs\n100051\nResume spec run\nExecuted\n\nCompany Check from Operating account · •••• 2345 · Pay date 2026-12-05 · Bills due through 2099-12-31\n\nApproved by Finance Approve\n\nmore_horiz\nMore\narrow_drop_down\nTo pay\n$778.00\nBills\n4\nDiscounts taken\n$10.00\nLeft out\n2\nFailed\n0\nBills in the run\nexpand_less\nBill\n\t\nSupplier\n\t\nPays to\n\t\nDue\n\t\nOpen\n\t\nDiscount\n\t\nDiscount through\n\t\nPay\n\t\nPayment\n\t\nResult\n\t\n\n\nSUPP-1003\n\t\nAccounting Demo Supplier\n\t\n\t\n2026-12-05\n\t\n$180.00\n\t\n$0.00\n\t\n\t\n$180.00\n\t\n100102 · check 5002\n\t\nPaid\n\t\n\n\nSUPP-1004\n\t\nAccounting Demo Supplier\n\t\n\t\n2027-01-04\n\t\n$500.00\n\t\n$10.00\n\t\n2026-12-15\n\t\n$490.00\n\t\n100102 · check 5002\n\t\nPaid\n\t\n\n\nSUPP-1007\n\t\nAccounting Demo Supplier\n\t\n\t\n2027-01-04\n\t\n$80.00\n\t\n$0.00\n\t\n\t\n$80.00\n\t\n100102 · check 5002\n\t\nPaid\n\t\n\n\nFRT-2001\n\t\nAccounting Demo Freight\n\t\n\t\n\t\n$28.00\n\t\n$0.00\n\t\n\t\n$28.00\n\t\n100051 · check 5001\n\t\nPaid\n\t\nLeft out\nexpand_less\nBill\n\t\nSupplier\n\t\nDue\n\t\nOpen\n\t\nWhy\n\t\n\n\nSUPP-1005\n\t\nAccounting Demo Supplier\n\t\n2026-12-05\n\t\n$60.00\n\t\nOn hold: Supplier dispute\n\t\n \n\n\nSUPP-1006\n\t\nAccounting Demo Supplier\n\t\n2026-12-05\n\t\n$120.00\n\t\nIn another open run: Run 100000\n\t\n ",
+  "afterLinks": [
+    [
+      "100102 · check 5002",
+      "http://operations.localhost:18292/qapps/Accounting/Payments/PaymentDetail/Overview?organizationPartyId=BOSS_ACCT_ORG&paymentId=100102&recordId=100102"
+    ],
+    [
+      "100102 · check 5002",
+      "http://operations.localhost:18292/qapps/Accounting/Payments/PaymentDetail/Overview?organizationPartyId=BOSS_ACCT_ORG&paymentId=100102&recordId=100102"
+    ],
+    [
+      "100102 · check 5002",
+      "http://operations.localhost:18292/qapps/Accounting/Payments/PaymentDetail/Overview?organizationPartyId=BOSS_ACCT_ORG&paymentId=100102&recordId=100102"
+    ],
+    [
+      "100051 · check 5001",
+      "http://operations.localhost:18292/qapps/Accounting/Payments/PaymentDetail/Overview?organizationPartyId=BOSS_ACCT_ORG&paymentId=100051&recordId=100051"
+    ]
+  ]
+}

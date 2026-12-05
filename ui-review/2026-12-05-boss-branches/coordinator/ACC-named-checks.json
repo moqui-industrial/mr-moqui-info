@@ -1,0 +1,122 @@
+{
+  "AccountingCollections": [
+    {
+      "feature": "AR records a call with its outcome and a next action on the customer; a reader cannot",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a promise to pay is open until its day and cannot be dated in the past; a dispute marks its invoice",
+      "result": "PASSED"
+    },
+    {
+      "feature": "the finance admin sets the dunning levels; AR cannot, and two levels cannot start on the same day",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a reminder run leaves out the disputed invoice and names why",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a failed recipient does not stop the others, and sending again sends only the one that failed",
+      "result": "PASSED"
+    },
+    {
+      "feature": "an invoice disputed after the preview is left out when the run is sent, and no reminder goes",
+      "result": "PASSED"
+    },
+    {
+      "feature": "an instalment past due is reminded for its portion, and the credit check ages it by its schedule",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a reminder sent by one organization does not keep another's reminder to the same customer",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a notice left sending is settled by AR as failed or sent with a note; a reader cannot, nor one not sending",
+      "result": "PASSED"
+    }
+  ],
+  "AccountingPaymentGateway": [
+    {
+      "feature": "treasury authorizes a reviewed payment once; a retry with the same key answers the first response",
+      "result": "PASSED"
+    },
+    {
+      "feature": "capture delivers and posts the authorized payment; release is refused once it is captured",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a gateway refund delivers a refund payment applied to the original, within what is left to refund",
+      "result": "PASSED"
+    },
+    {
+      "feature": "pending answers leave the payment and the refund as they were until a lookup resolves them",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a lost answer is unknown: only a lookup is offered until it resolves the payment",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a declined gateway refund declines its refund payment and frees what it held",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a receivables user reads the payment but neither reviews gateway actions nor reads gateway records",
+      "result": "PASSED"
+    },
+    {
+      "feature": "gateway transactions list the organization's responses by payment, action and outcome",
+      "result": "PASSED"
+    }
+  ],
+  "AccountingRecurringAging": [
+    {
+      "feature": "AR schedules a monthly invoice from a template; AP and an empty template are refused",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a period previews its draft, and generating it twice makes one draft",
+      "result": "PASSED"
+    },
+    {
+      "feature": "the job makes the periods due and records a failure with its reason and notice",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a draft copies every template line but its calculated tax, a child under its parent, and no reference",
+      "result": "PASSED"
+    },
+    {
+      "feature": "the aging of a past day buckets by that day, keeps what was paid after it open and ages 121 days as the last",
+      "result": "PASSED"
+    },
+    {
+      "feature": "the aging refuses a day after today, another organization and a user without the side's reads",
+      "result": "PASSED"
+    },
+    {
+      "feature": "Mantle's aging view puts an invoice 121 days past due in its last bucket",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a payroll-origin invoice is no template: a schedule of one is refused, and one whose template is such cannot be previewed (SEC-BOS-92)",
+      "result": "PASSED"
+    }
+  ],
+  "PortalHttp": [
+    {
+      "feature": "a pay link at phone width starts a payment, and the provider's return never marks it paid",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a supplier's order link takes a bill at phone width, and a repeat answers the first submission",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a bad link says unavailable, and a signed-in contact sees its invoices on the desktop",
+      "result": "PASSED"
+    }
+  ]
+}

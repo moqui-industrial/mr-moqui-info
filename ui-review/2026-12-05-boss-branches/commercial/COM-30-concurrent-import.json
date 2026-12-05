@@ -1,0 +1,26 @@
+{
+  "actor": "commerce.channel in two Chromium sessions",
+  "stagedBatch": "100008",
+  "reviewedExternalId": "BRANCH-COM-30-ONE",
+  "staleError": "BATCH_CHANGED: The batch is not the one previewed; prepare it again",
+  "concurrentStatuses": [
+    200,
+    200
+  ],
+  "firstResponseDiscarded": true,
+  "reopened": [
+    "Marketplace API 110871 · Ziziwork Retail Store · Channel orders, CSV (one row per line) · Consumed · prepared 2026-12-05 15:55 · committed 2026-12-05 15:56 by Commerce Channel operator",
+    "Reason: Commit the December channel review order",
+    "Order",
+    "BRANCH-COM-30-ONE"
+  ],
+  "orderLinks": [],
+  "scopedOrders": [
+    {
+      "id": "100102",
+      "route": "/qapps/Commerce/Orders/OrderDetail?orderId=100102"
+    }
+  ],
+  "resultOrderId": "100102",
+  "committedRows": 1
+}

@@ -1,0 +1,184 @@
+{
+  "fixture": "Local staff browser, December 5, 2026. Each check used normal Projects controls. Data and in-app dates are synthetic.",
+  "PR-05": {
+    "calendarCard": {
+      "date": "November 2 2026",
+      "text": "All day\nExpand and collapse rows\nHigh (3)\nKey\nIRON-3\nAssignee\nJoe Developer\nDue\nNov 2",
+      "anchors": [
+        [
+          "Expand and collapse rows",
+          "/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-3"
+        ],
+        [
+          "IRON-3",
+          "/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-3"
+        ]
+      ]
+    },
+    "detail": {
+      "route": "/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-3",
+      "text": "IronStone Projects\nchevron_right\nIRON-1 Work items\nchevron_right\nIRON-2 Work item tree view\nnew_releases\nIRON-3\nExpand and collapse rows\ncheck\nIn Planning\nchevron_right\ncheck\nAppro"
+    },
+    "back": {
+      "route": "/qapps/Projects/WorkItems/List?view=calendar&rootWorkEffortId=IRON&list=all&text=Expand",
+      "card": "Expand and collapse rows",
+      "month": "November 2026"
+    }
+  },
+  "PR-07": {
+    "sprint": "IRON-SP-2. 12 points capacity, 6 committed, 0 complete, 8 remaining. Four rows account for 3+2+1+2. Scope history lists the two added points.",
+    "viewport": 390,
+    "document": 390,
+    "canvasWidth": 332,
+    "board": {
+      "workItem": "IRON-14",
+      "before": "In Planning",
+      "blocked": [
+        "On Hold",
+        "In Review",
+        "In Testing",
+        "Closed"
+      ],
+      "result": {
+        "column": "In Planning",
+        "notices": [
+          "warning\nStatus change not allowed from In Planning to Closed\nX"
+        ]
+      },
+      "afterReload": "In Planning"
+    }
+  },
+  "PR-08": {
+    "Projects timeline": {
+      "before": "IRON-4 Drag to re-parent, Nov 3 \u2013 Nov 6",
+      "moved": "IRON-4 Drag to re-parent, Oct 30 \u2013 Nov 2",
+      "reopened": "IRON-4 Drag to re-parent, Oct 30 \u2013 Nov 2",
+      "restored": "IRON-4 Drag to re-parent, Nov 3 \u2013 Nov 6",
+      "invalidStartAfterDue": "IRON-4 Drag to re-parent, Nov 3 \u2013 Nov 6"
+    },
+    "keys": {
+      "before": "IRON-4 Drag to re-parent, Nov 4 \u2013 Nov 7",
+      "left": {
+        "key": "Alt+ArrowLeft",
+        "status": 200,
+        "request": {
+          "itemWorkEffortId": "IRON-4",
+          "shiftDays": "-1"
+        },
+        "afterReload": "IRON-4 Drag to re-parent, Nov 3 \u2013 Nov 6"
+      },
+      "right": {
+        "key": "Alt+ArrowRight",
+        "status": 200,
+        "request": {
+          "itemWorkEffortId": "IRON-4",
+          "shiftDays": "1"
+        },
+        "afterReload": "IRON-4 Drag to re-parent, Nov 4 \u2013 Nov 7"
+      },
+      "reset": {
+        "key": "Alt+ArrowLeft",
+        "status": 200,
+        "request": {
+          "itemWorkEffortId": "IRON-4",
+          "shiftDays": "-1"
+        },
+        "afterReload": "IRON-4 Drag to re-parent, Nov 3 \u2013 Nov 6"
+      },
+      "verified": true,
+      "mount": "ProjectDetail/Plan/Timeline, IRON"
+    },
+    "Manufacturing": {
+      "actor": "manufacturing.plan",
+      "plant": "ZIRET_WH",
+      "from": "2026-10-27",
+      "days": 14,
+      "displayed": "Oct 27 through Nov 9, consecutive calendar labels on lines A/B; neither lane had a scheduled operation in this interval.",
+      "previousMove": "2026-11-09-boss-projects/pr08-manufacturing-move-after.jpg documents actual Move, Preview, Apply and reload.",
+      "limit": "The earlier Manufacturing review explicitly excludes second-zone and DST checks. No change to the shared timeline. Review boundary schedule 100062 remained Draft; no new manufacturing movement was recorded."
+    }
+  },
+  "PR-17": {
+    "actors": "John Doe and Bob Developer. Temporary Project Manager role added on SUPP for Bob, ended after the check. Joe Developer is the timesheet owner.",
+    "timesheet": 100001,
+    "selected": 1,
+    "bulk": [
+      "check_circle\n1 weeks approved\nX"
+    ],
+    "secondActorHadReturn": true,
+    "staleReturn": "warning\nOnly a submitted week is returned\nX",
+    "reopened": "JD\nJoe Developer \u00b7 Nov 23 \u2013 29, 2026\nApproved by John Doe \u00b7 Dec 5, 11:34 AM\ncheck\nIn-Process\nchevron_right\ncheck\nCompleted\nchevron_right\nApproved",
+    "temporaryRoleEnded": true
+  },
+  "PR-18": {
+    "importId": "1796488131098-200025",
+    "ready": "Import time\nlist_alt\nTime entries\ncheck\nSource\ncheck\nPreview\nedit\nImport\nReady to import\nexpand_less\n\n201 rows of review-projects-time.csv; each row goes in on its own, a row of a submitted week fails.\n\nA row that fails is listed with its reason and the others are imported.\n\narrow_back\nBack\nImport\ncheck",
+    "live": "Import time\nlist_alt\nTime entries\ncheck\nSource\ncheck\nPreview\nedit\nImport\nImporting\nexpand_less\n\n201 rows of review-projects-time.csv; each row goes in on its own, a row of a submitted week fails.\n\ncheck_circle\nImported; showing the result\nrefresh\nRefresh\n2 created \u00b7 0 updated \u00b7 0 skipped \u00b7 199 failed\n\nThe import goes on if you leave this page; come back to the import's result here.\n\narrow_back\nBack",
+    "reopenedRoute": "/qapps/Projects/Time/Import/Result?importId=1796488131098-200025",
+    "reopenedResult": "Import time\nlist_alt\nTime entries\ncheck\nSource\ncheck\nPreview\nedit\nImport\nImported\nexpand_less\nMade\nHours\nSkipped (logged already)\nFailed\nlist_alt\nOpen the time entries\ndownload\nDownload the failed rows (CSV)\nupload_file\nImport another file\nRows that failed\nexpand_less\nRow\n\t\nReason\n\t\nValues\n\n\n4\n\t\nNo work item or project NO-SUCH-WORK-REVIEW\n\t\n2026-12-04, john.doe, NO-SUCH-WORK-REVIEW, 0.01, no",
+    "futureDatePolicy": {
+      "before": "true",
+      "policy feedback": [
+        "check_circle\nTimesheet policy saved\nX"
+      ],
+      "disabled": "false",
+      "preview": {
+        "route": "/qapps/Projects/Time/Import/Preview?fresh=Y&importId=1796488342102-590376",
+        "text": "Import time\nlist_alt\nTime entries\ncheck\nSource\nedit\nPreview\ncloud_done\nImport\nWhat will happen\nexpand_less\n\n2 rows: 1 to create, 0 to skip (logged already), 1 failing, 0 with warnings.\n\nRead from the columns: date \u2190 date, person \u2190 person, work item \u2190 work item, hours \u2190 hours, comment \u2190 comment.\n\nA row that fails is left out and named with its reason; the others are imported.\n\nRows\nexpand_less\nRow\nDay\n\t\nPerson\nWork item\n\t\nHours\nTime\n\t\nWork type\nBillable\n\t\nAction\nProblems\n\n\n2\n2026-12-03\n\t\nJohn Doe\nIRON IronStone Projects\n\t\n0.25\n09:00\u201309:15\n\t\nBillable\n\t\nCreate\n\n\n3\n2026-12-21\n\t\nJohn Doe\nIRON IronStone Projects\n\t\n0.25\n09:00\u201309:15\n\t\nBillable\n\t\nFails\nTime is not logged on future days\narrow_back\nBack\nNext\narrow_forward"
+      },
+      "restored": "true"
+    }
+  },
+  "PR-19": {
+    "allocation": "100007",
+    "drag": {
+      "before": "John Doe, IronStone support desk, Nov 2 \u2013 Feb 5, 2027, 4 h a week",
+      "moved": "John Doe, IronStone support desk, Nov 4 \u2013 Feb 7, 2027, 4 h a week",
+      "reopened": "John Doe, IronStone support desk, Nov 4 \u2013 Feb 7, 2027, 4 h a week",
+      "restored": "John Doe, IronStone support desk, Nov 2 \u2013 Feb 5, 2027, 4 h a week"
+    },
+    "two-open-dialogs": {
+      "allocation": "100008",
+      "first": "check_circle\nJohn Doe staffed and allocated\nX",
+      "stale": "warning\nAn allocated person is changed by cancelling the allocation and making another\nX",
+      "persisted": "John Doe, Acme customer portal, Dec 14 \u2013 Feb 5, 2027, 20 h a week",
+      "actors": "Separate tabs, same manager"
+    },
+    "twopeople": {
+      "temporaryApprover": "BD\nBob Developer\n\t\nProject Manager\n\t\nDec 5, 2026\n\t\nAssigned\n\t\nEnd",
+      "allocation": "100051",
+      "johnFirst": [
+        "check_circle\nJohn Doe staffed and allocated\nX",
+        "Staff: Programmer\nclose\nIronStone support desk \u00b7 Nov 30 \u2013 Dec 27, 2026 \u00b7 3 h a week \u00b7 requested\nJD\nJohn Doe\nFits\n72 h free of 12 h needed \u00b7 75.00 USD / h\nAcme customer portal, Acme mobile app, Bluth banana stand site, Hiring plan 2027, IronStone Projects, IronStone support desk, Office move\nStaff\nAD\nAna Designer\nFits\n32 h free of 12 h needed\nAcme customer portal\nStaff\nJD\nJoe Developer\nShort in 4 weeks\n0 h free of 12 h needed \u00b7 Has the role \u00b7 70.00 USD / h\nAcme customer portal, IronStone Projects, IronStone support desk, Office move\nStaff\nBD\nBob Developer\nShort in 1 weeks\n24 h free of 12 h needed \u00b7 60.00 USD / h\nIronStone Projects, IronStone support desk\nStaff\nClose"
+      ],
+      "bobCanStaffBefore": 4,
+      "bobStale": "warning\nYou may not change this allocation\nX",
+      "reopened": "John Doe, IronStone support desk, Nov 30 \u2013 Dec 27, 2026, 3 h a week",
+      "verified": true,
+      "roleEnded": true
+    },
+    "plannerRoleIssue": {
+      "severity": "P2",
+      "reproduction": "Bob temporarily held the SUPP Project Manager assignment. In Team planner he chose a new allocation, SUPP, A role to staff, Project Manager, 3 hours a week and a note, and clicked Request.",
+      "observed": "The dialog retained the project and Project Manager selection. The warning showed transaction marked rollback-only: Error running service mantle.work.ResourceServices.check#AllocationFields (message).",
+      "serverValidation": "Name a person, or the role or skill of a placeholder to staff.",
+      "control": "As the same requester, ProjectDetail/Team Request allocation succeeded for its Programmer placeholder, 3 h/week. It produced 100051, which the independent approver staffed.",
+      "scope": "The exact outgoing role-field value could not be captured. The repeated validation failures on this local fixture all rolled back."
+    }
+  },
+  "PR-20": {
+    "budget": {
+      "before": "",
+      "reopened": {
+        "route": "/qapps/Projects/Projects/ProjectDetail/Money?workEffortId=BLUTH",
+        "text": "Hours budget\n\t\n13 h\n\n\nEstimated hours\n\t\n12 h\n\n\nActual hours\n\t\n0 h \u00b7 0% of the budget\n\n\nRemaining hours\n\t\n8 h\n\n\nClient budget\n\t\nNone\n\n\nValue at client rates\n\t\n$0.00\n\n\nCost at workers' rates\n\t\n$"
+      },
+      "restored": "Hours budget\n\t\nNone\n\n\nEstimated hours\n\t\n12 h\n\n\nActual hours\n\t\n0 h\n\n\nRemaining hours\n\t\n8 h\n\n\nClient budget\n\t\nNone"
+    },
+    "appliesOnBoundary": {
+      "2026-09-30": "Which rate \u00b7 Anyone \u00b7 ACME \u00b7 any work \u00b7 2026-09-30\nexpand_less\nClient billing\n$135.00 / h\nAcme customer portal \u00b7 Anyone \u00b7 Any work \u00b7 from Sep 14, 2026",
+      "2026-10-01": "Which rate \u00b7 Anyone \u00b7 ACME \u00b7 any work \u00b7 2026-10-01\nexpand_less\nClient billing\n$150.00 / h\nAcme customer portal \u00b7 Anyone \u00b7 Any work \u00b7 from Oct 1, 2026",
+      "2026-10-02": "Which rate \u00b7 Anyone \u00b7 ACME \u00b7 any work \u00b7 2026-10-02\nexpand_less\nClient billing\n$150.00 / h\nAcme customer portal \u00b7 Anyone \u00b7 Any work \u00b7 from Oct 1, 2026"
+    }
+  }
+}

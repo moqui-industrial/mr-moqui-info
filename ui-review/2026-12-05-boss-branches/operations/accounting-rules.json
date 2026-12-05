@@ -1,0 +1,878 @@
+{
+  "access": {
+    "suite": "Selected mr-boss AccountingAccessWalk, fresh database",
+    "result": "15 features: 15 passed, 0 failed, 0 ignored, 0 skipped; 1 specs",
+    "cases": [
+      {
+        "spec": "AccountingAccessWalk",
+        "assertion": "each group opens only its own sections by URL, and other app roots not at all"
+      },
+      {
+        "spec": "AccountingAccessWalk",
+        "assertion": "another organization chosen in the URL is refused on every screen for each group but finance administration"
+      },
+      {
+        "spec": "AccountingAccessWalk",
+        "assertion": "another organization's records stay hidden on the detail screens and shared mounts, as html and in the terminal"
+      },
+      {
+        "spec": "AccountingAccessWalk",
+        "assertion": "the Chatter and files of an own-organization record show only to the groups that read the record (F430)"
+      },
+      {
+        "spec": "AccountingAccessWalk",
+        "assertion": "exports and prints of each group hold only its organization's rows"
+      },
+      {
+        "spec": "AccountingAccessWalk",
+        "assertion": "search, the palette, record links and every drop-down keep each group to its records"
+      },
+      {
+        "spec": "AccountingAccessWalk",
+        "assertion": "imports into the other organization, or without their permission, are refused for each group"
+      },
+      {
+        "spec": "AccountingAccessWalk",
+        "assertion": "each group is refused the other groups' actions for their permission, with artifact authorization off"
+      },
+      {
+        "spec": "AccountingAccessWalk",
+        "assertion": "bank credentials stay masked for the groups that read the bank, and REST reaches no finance record"
+      },
+      {
+        "spec": "AccountingAccessWalk",
+        "assertion": "the P6\u2013P20 finance records and an agreement open in no record panel for a non-finance user or another organization's (F437)"
+      },
+      {
+        "spec": "AccountingAccessWalk",
+        "assertion": "a project manager reads an invoice through Chatter, files or search only on a project it sees (F438)"
+      },
+      {
+        "spec": "AccountingAccessWalk",
+        "assertion": "search counts: a user with no invoice read gets no invoice type, and AR's total is its page when a bill is dropped (F439)"
+      },
+      {
+        "spec": "AccountingAccessWalk",
+        "assertion": "a print route prints only its side's document, and AR cannot read a bill's output (F443)"
+      },
+      {
+        "spec": "AccountingAccessWalk",
+        "assertion": "an inventory asset's cost changes show in its timeline to its cost readers only, its other changes to its readers (F444)"
+      },
+      {
+        "spec": "AccountingAccessWalk",
+        "assertion": "an AR user's invoice search counts only its page, bills matching the same text left out (F446)"
+      }
+    ]
+  },
+  "recovery_rules": {
+    "suite": "Selected mr-mantle regression specs on one fresh database. These cover rules and service outcomes.",
+    "result": "201 features: 201 passed, 0 failed, 0 ignored, 0 skipped; 16 specs",
+    "cases": [
+      {
+        "spec": "AccountingBankReconciliation",
+        "assertion": "a statement with a duplicate and a malformed row imports the rest and lists both"
+      },
+      {
+        "spec": "AccountingBankReconciliation",
+        "assertion": "a statement over 10 MB is refused, and a long amount is a rejected row"
+      },
+      {
+        "spec": "AccountingBankReconciliation",
+        "assertion": "the same BAI2 file imported twice adds nothing the second time, through review and through import#BaiVersion2"
+      },
+      {
+        "spec": "AccountingBankReconciliation",
+        "assertion": "an OFX line is identified by its FIT id; a day without a time is that day; a wrong account is named masked"
+      },
+      {
+        "spec": "AccountingBankReconciliation",
+        "assertion": "a rule applies only an exact unambiguous match; an ambiguous rule suggests and does not apply"
+      },
+      {
+        "spec": "AccountingBankReconciliation",
+        "assertion": "statements follow one another: one claims a period, a finished one keeps its lines and days"
+      },
+      {
+        "spec": "AccountingBankReconciliation",
+        "assertion": "a statement with a difference cannot be finished; at zero difference it finishes and its lines stay reconciled"
+      },
+      {
+        "spec": "AccountingBankReconciliation",
+        "assertion": "a payroll-origin receipt is offered for a deposit, and deposited, only by a reader of payroll's (SEC-BOS-93)"
+      },
+      {
+        "spec": "AccountingBankReconciliation",
+        "assertion": "a deposit's one bank line reconciles its receipts once"
+      },
+      {
+        "spec": "AccountingBankReconciliation",
+        "assertion": "bank reconciliation needs BANK_RECONCILE and a deposit needs payment edit; the same requests pass for those who hold them"
+      },
+      {
+        "spec": "AccountingBankReconciliation",
+        "assertion": "a financial account's movements need payment edit authority in its organization"
+      },
+      {
+        "spec": "AccountingBankReconciliation",
+        "assertion": "a finance user's own movement that cannot post is refused and changes nothing; an order's movement is not"
+      },
+      {
+        "spec": "AccountingBankReconciliation",
+        "assertion": "a payment two lines match is applied to neither, by the rules and by match#PaymentMethodTransUnmatched"
+      },
+      {
+        "spec": "AccountingBankReconciliation",
+        "assertion": "Match automatically takes a payment by reference only at its amount and delivered, and only the bank owner's posted entries"
+      },
+      {
+        "spec": "AccountingBudgets",
+        "assertion": "a budget editor drafts a budget that another user approves as revision 0 with its PDF"
+      },
+      {
+        "spec": "AccountingBudgets",
+        "assertion": "a revision keeps the approved numbers: the budget reads as of either revision"
+      },
+      {
+        "spec": "AccountingBudgets",
+        "assertion": "control policies are dated rows: a finance administrator starts a version that ends the one in effect"
+      },
+      {
+        "spec": "AccountingBudgets",
+        "assertion": "a purchase order's commitment converts to actual when its bill is approved, and is not counted again"
+      },
+      {
+        "spec": "AccountingBudgets",
+        "assertion": "an over-budget bill under Stop is refused; only an overrider's reason passes it"
+      },
+      {
+        "spec": "AccountingBudgets",
+        "assertion": "the variance report and a bill's budget details stay in the reader's organization"
+      },
+      {
+        "spec": "AccountingBudgets",
+        "assertion": "a bill whose approval is undone reverses its actuals; approved again it holds 600 of the order's 1000"
+      },
+      {
+        "spec": "AccountingBudgets",
+        "assertion": "two bill lines against one order line use its 1000 once, and the excess 200 meets the Stop"
+      },
+      {
+        "spec": "AccountingBudgets",
+        "assertion": "a revised order line reserves its new amount less what it already passed on"
+      },
+      {
+        "spec": "AccountingBudgets",
+        "assertion": "an order commitment on another account gives up its share; the bill line counts in full on its own account"
+      },
+      {
+        "spec": "AccountingBudgets",
+        "assertion": "budget writers need BUDGET_EDIT in the budget's organization, and the control reads only revised numbers"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "native finance fixtures with an adopted posting guard"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "verification leaves journal, summaries and operation records unchanged"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "soft locks refuse posting and named expiring exceptions permit it"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "reviewed posting is idempotent and changed operation requests are refused"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "posted lines are immutable and a dated reversal retains the original"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "changed operation requests and stale previews are refused"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "a mixed batch posts its balanced entry and leaves its invalid entry open"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "native configuration writers require explicit permissions without the app"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "native permission checks survive disabled artifact authorization"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "an edit permission alone opens no finance reads; a view permission reads its kind only"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "a hard lock cannot be relaxed or excepted"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "settings save terms and dated rates and preserve source metadata"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "currency CSV continues after an independent invalid row"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "a stale preview cannot post, and a mixed batch commits only independent successes"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "a hard lock rejects an exception and refuses backward movement"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "concurrent retries post exactly one reviewed journal"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "configured fiscal years generate anchored months and quarters"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "journal attachments are native scoped files and readers cannot add them"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "published template versions retain the original and instantiate independent drafts"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "source scopes, transaction-specific exceptions and expiry cannot cross locks"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "required dimensions and supplied cross-organization dimensions are refused"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "clone preview detects conflicts and rejects stale source configuration"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "mapping repair is validated and payment method responses omit secrets"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "a closed fiscal parent refuses a reversal atomically despite a soft exception"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "opt-in issuance adjustments preserve posted history and retry once"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "an operational lock failure retains an unposted error journal and never reports success"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "an adopted financial post with missing mappings is refused atomically"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "payment methods can bind only an active organization-approved gateway"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "the missing-mapping queue identifies and clears an invoice item default"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "new journal and template writers round amounts to the selected currency"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "record reads give screens date text and the audit of header and lines"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "chart accounts, assignments, classifications and periods are kept through the ledger services"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "currencies, rate imports and finance settings are read and kept through the ledger services"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "draft documents, journal previews, corrections and deletes go through the ledger services"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "a posting lock holds while the posting guard is off"
+      },
+      {
+        "spec": "AccountingControls",
+        "assertion": "the posting guard holds a finance administrator to their own organizations"
+      },
+      {
+        "spec": "AccountingCredit",
+        "assertion": "a credit manager sets a customer's limit as dated rows; AR and the default need more authority"
+      },
+      {
+        "spec": "AccountingCredit",
+        "assertion": "an order over the limit is held on a manual approval, keeps its reservations and is not approved again"
+      },
+      {
+        "spec": "AccountingCredit",
+        "assertion": "a credit manager releases the hold with a reason; the order is placed again and approval passes its decision"
+      },
+      {
+        "spec": "AccountingCredit",
+        "assertion": "Mantle's automatic approval holds a paid order of a customer already over its limit"
+      },
+      {
+        "spec": "AccountingCredit",
+        "assertion": "a warn policy approves with a warning, and a customer without a policy approves as before"
+      },
+      {
+        "spec": "AccountingCredit",
+        "assertion": "a second hold reason keeps the order held until it is released too"
+      },
+      {
+        "spec": "AccountingCredit",
+        "assertion": "a release decision stands until it expires; then approval holds the order again"
+      },
+      {
+        "spec": "AccountingCredit",
+        "assertion": "an order of two parts holds the part over its limit, approves the other, and releases only the held part"
+      },
+      {
+        "spec": "AccountingCredit",
+        "assertion": "two parts of one customer approved apart: releasing the held part never checks or holds the approved one"
+      },
+      {
+        "spec": "AccountingCurrency",
+        "assertion": "an invoice in another currency posts at its rate in the base currency, kept on the transaction and the invoice"
+      },
+      {
+        "spec": "AccountingCurrency",
+        "assertion": "paid at a higher rate, the payment posts at its own rate and the application books the realized gain"
+      },
+      {
+        "spec": "AccountingCurrency",
+        "assertion": "paid at a lower rate, the application books the realized loss"
+      },
+      {
+        "spec": "AccountingCurrency",
+        "assertion": "partial payments clear the receivable exactly what the invoice posted, whatever each one rounds to"
+      },
+      {
+        "spec": "AccountingCurrency",
+        "assertion": "the trial balance holds the base currency only"
+      },
+      {
+        "spec": "AccountingCurrency",
+        "assertion": "with no rate a finance user's posting is refused, and with the guard off it waits in the error journal"
+      },
+      {
+        "spec": "AccountingCurrency",
+        "assertion": "readiness names an open document's currency with no rate instead of asking for a single currency"
+      },
+      {
+        "spec": "AccountingCurrency",
+        "assertion": "a provider's file proposes cross rates to the base currency, active only once accepted"
+      },
+      {
+        "spec": "AccountingCurrency",
+        "assertion": "inventory costed in another currency posts every movement at its receipt's rate, so the account clears (F417)"
+      },
+      {
+        "spec": "AccountingCurrency",
+        "assertion": "an adjustment posts the receivable the invoice's total after it, at its rate, less what it posted (F419)"
+      },
+      {
+        "spec": "AccountingCurrency",
+        "assertion": "an invoice posted again after its posting was reversed takes the rate of its day again (F421)"
+      },
+      {
+        "spec": "AccountingCurrency",
+        "assertion": "a bill paid at a higher rate books a loss, again after it is unapplied and applied anew; a credit at its own rate"
+      },
+      {
+        "spec": "AccountingCurrency",
+        "assertion": "an application held in the error journal for a missing exchange account books its difference when posted again (F418)"
+      },
+      {
+        "spec": "AccountingCurrency",
+        "assertion": "only a finance administrator of every organization stores, imports or accepts a rate (F420)"
+      },
+      {
+        "spec": "AccountingCurrency",
+        "assertion": "a revaluation of a cost in another currency changes it at the asset's kept rate, so later issues clear (F417)"
+      },
+      {
+        "spec": "AccountingDelivery",
+        "assertion": "the print is Mantle's template over get#InvoicePrintInfo, with the lines and total"
+      },
+      {
+        "spec": "AccountingDelivery",
+        "assertion": "send#Invoice finalizes, freezes its PDF and sends each valid address past a bad one"
+      },
+      {
+        "spec": "AccountingDelivery",
+        "assertion": "a paid invoice copy uses the already issued PDF and preserves its settled status"
+      },
+      {
+        "spec": "AccountingDelivery",
+        "assertion": "the same key and request answer the first result without sending, another request with it is refused"
+      },
+      {
+        "spec": "AccountingDelivery",
+        "assertion": "a stale or unreviewed version is refused before anything is issued or sent"
+      },
+      {
+        "spec": "AccountingDelivery",
+        "assertion": "an address the mail server does not take stays queued and a retry keeps the one message"
+      },
+      {
+        "spec": "AccountingDelivery",
+        "assertion": "supporting file choices carry versions for a sender only"
+      },
+      {
+        "spec": "AccountingDelivery",
+        "assertion": "the files sent are the bytes reviewed, frozen as immutable copies the source changes do not reach"
+      },
+      {
+        "spec": "AccountingDelivery",
+        "assertion": "a foreign, stale, missing or remote file and the count and size limits refuse before issue"
+      },
+      {
+        "spec": "AccountingDelivery",
+        "assertion": "an issued file cannot be removed, changed, replaced or aliased, while a supporting file stays editable"
+      },
+      {
+        "spec": "AccountingDelivery",
+        "assertion": "a batch does each invoice on its own, names the stale one and keeps its result"
+      },
+      {
+        "spec": "AccountingDelivery",
+        "assertion": "a store's finalized notice is sent once, and not for an invoice send#Invoice issued"
+      },
+      {
+        "spec": "AccountingDelivery",
+        "assertion": "statements are by customer and currency, for a receivables editor"
+      },
+      {
+        "spec": "AccountingFixedAssets",
+        "assertion": "a finance administrator starts a class version that ends the one before; GL posting cannot"
+      },
+      {
+        "spec": "AccountingFixedAssets",
+        "assertion": "an asset is capitalized from its class's version on its in-service day, once per asset"
+      },
+      {
+        "spec": "AccountingFixedAssets",
+        "assertion": "a month's depreciation posts each asset once; one fails to calculate, one to post, and the rest post"
+      },
+      {
+        "spec": "AccountingFixedAssets",
+        "assertion": "a depreciation that goes to the error journal leaves no depreciation row or amount (F38)"
+      },
+      {
+        "spec": "AccountingFixedAssets",
+        "assertion": "a run whose only failure is at calculation is posted with failures (F259)"
+      },
+      {
+        "spec": "AccountingFixedAssets",
+        "assertion": "an adjustment changes the book from its day; a read user cannot"
+      },
+      {
+        "spec": "AccountingFixedAssets",
+        "assertion": "a sale disposes at a gain, a scrap at a loss, and the sale is reversed in an open period"
+      },
+      {
+        "spec": "AccountingFixedAssets",
+        "assertion": "a disposal waits for the months before it; disposed and capitalized assets refuse repair and runs (F257, F258)"
+      },
+      {
+        "spec": "AccountingFixedAssets",
+        "assertion": "a closed month refuses depreciation, capitalization and an acquire cost repair of its postings"
+      },
+      {
+        "spec": "AccountingFixedAssets",
+        "assertion": "a class added today applies to an asset in service today (F261)"
+      },
+      {
+        "spec": "AccountingFixedAssets",
+        "assertion": "an asset sold on a posted invoice line ends its life and is not depreciated again (F262)"
+      },
+      {
+        "spec": "AccountingInternalTransfers",
+        "assertion": "a transfer with a fee is one payment posted on both sides through transit and a fee disbursement to its account"
+      },
+      {
+        "spec": "AccountingInternalTransfers",
+        "assertion": "a posting failure on the incoming side rolls back the whole transfer, and the same key then succeeds"
+      },
+      {
+        "spec": "AccountingInternalTransfers",
+        "assertion": "invalid transfers and users without payment edit are refused without any record"
+      },
+      {
+        "spec": "AccountingInternalTransfers",
+        "assertion": "method and fee account searches page after filtering; a user without ledger read sees no postings"
+      },
+      {
+        "spec": "AccountingPaymentCorrections",
+        "assertion": "unapplying one of two receipts restores only its own original application and keeps the other receipt"
+      },
+      {
+        "spec": "AccountingPaymentCorrections",
+        "assertion": "a selected ordinary application reverses exactly while another application on the same payment remains"
+      },
+      {
+        "spec": "AccountingPaymentCorrections",
+        "assertion": "void zeroes every application before exact application and cash reversals and retries once"
+      },
+      {
+        "spec": "AccountingPaymentCorrections",
+        "assertion": "a closed original fiscal period refuses application reversal with every original amount and posting intact"
+      },
+      {
+        "spec": "AccountingPaymentCorrections",
+        "assertion": "direct cash unapplication reposts the cash unapplied on its original day through revert#PaymentApplicationPost"
+      },
+      {
+        "spec": "AccountingPaymentCorrections",
+        "assertion": "an unreviewed ledger reversal is refused for the same treasury actor whose reviewed native void succeeds"
+      },
+      {
+        "spec": "AccountingPaymentCorrections",
+        "assertion": "bank identity changes invalidate reviewed draft methods and retained delivery without changing money"
+      },
+      {
+        "spec": "AccountingPaymentCorrections",
+        "assertion": "AP bill unapplication restores the approved status while preserving its original outgoing cash"
+      },
+      {
+        "spec": "AccountingPaymentCorrections",
+        "assertion": "simultaneous exact void confirmations reverse each original once and replay the recorded IDs"
+      },
+      {
+        "spec": "AccountingPaymentRunControls",
+        "assertion": "a supplier is paid once when its payment runs twice, and the completed execution answers from its record"
+      },
+      {
+        "spec": "AccountingPaymentRunControls",
+        "assertion": "an ACH run whose bank file fails stays approved, holds its bills from other runs, and its key resumes it"
+      },
+      {
+        "spec": "AccountingPaymentRunControls",
+        "assertion": "a return file declines only the bank account's run payments at their amounts, and imported again changes nothing"
+      },
+      {
+        "spec": "AccountingPaymentRunControls",
+        "assertion": "a pay date in the past and a bank account without NACHA settings are refused"
+      },
+      {
+        "spec": "AccountingPaymentRunControls",
+        "assertion": "a supplier's bank account added or ended voids an approved run that pays it"
+      },
+      {
+        "spec": "AccountingPaymentRunControls",
+        "assertion": "a due schedule is rewritten when an approved bill is changed and approved again"
+      },
+      {
+        "spec": "AccountingPaymentRunControls",
+        "assertion": "a payable discount within its terms is issued without approval; AP's write-off is refused for approval"
+      },
+      {
+        "spec": "AccountingPaymentRunControls",
+        "assertion": "a bill another run took is not put back nor paid twice, and a failed supplier's bills are free again"
+      },
+      {
+        "spec": "AccountingPaymentRunControls",
+        "assertion": "a run payment declined by a NACHA return imported outside the run shows Returned"
+      },
+      {
+        "spec": "AccountingPaymentRunControls",
+        "assertion": "a lapsed discount is not taken by dating the settlement back, nor on another account without approval"
+      },
+      {
+        "spec": "AccountingPeriodClose",
+        "assertion": "the checklist names the unposted invoice and the unfinished statement; another organization's work is not in it"
+      },
+      {
+        "spec": "AccountingPeriodClose",
+        "assertion": "once the invoice is posted and the statement finished, the period closes with its summary rows stored"
+      },
+      {
+        "spec": "AccountingPeriodClose",
+        "assertion": "after the close a backdated invoice, refund and reversal are refused alike"
+      },
+      {
+        "spec": "AccountingPeriodClose",
+        "assertion": "a reopen needs FISCAL_REOPEN and a reason, keeps the close run marked reopened, and the next close is a new run"
+      },
+      {
+        "spec": "AccountingPeriodClose",
+        "assertion": "a fiscal year's close posts its closing entries to the organization's own net income account"
+      },
+      {
+        "spec": "AccountingPeriodClose",
+        "assertion": "closing-typed entries outside a close are refused, into a closed month or past a hard lock"
+      },
+      {
+        "spec": "AccountingPeriodClose",
+        "assertion": "a parent's year close closes a rollup child to its own net income account and stores its summary rows"
+      },
+      {
+        "spec": "AccountingPeriodClose",
+        "assertion": "a close that fails midway leaves the period open, with no run and no summary rows"
+      },
+      {
+        "spec": "AccountingReturns",
+        "assertion": "approving a return creates no credit, and receipt goes through receive#ReturnItems only under the flag"
+      },
+      {
+        "spec": "AccountingReturns",
+        "assertion": "a partial receipt credits only what arrived, and a second box is credited later"
+      },
+      {
+        "spec": "AccountingReturns",
+        "assertion": "a refund goes back to the original payment and stays within what was paid"
+      },
+      {
+        "spec": "AccountingReturns",
+        "assertion": "a credit without receipt needs a reason and an approver"
+      },
+      {
+        "spec": "AccountingReturns",
+        "assertion": "a supplier return creates the payable credit for the billed quantity"
+      },
+      {
+        "spec": "AccountingReturns",
+        "assertion": "the pack invoice waits for ship, a reopened package leaves it, and a captured payment is refunded"
+      },
+      {
+        "spec": "AccountingReturns",
+        "assertion": "a replacement is capped and recorded: one received is replaced, then the other two, then nothing"
+      },
+      {
+        "spec": "AccountingReturns",
+        "assertion": "a line asked twice is refused on both branches"
+      },
+      {
+        "spec": "AccountingReturns",
+        "assertion": "a discount settled one unit at a time credits exactly its total, and the unit credit stays at the billed price"
+      },
+      {
+        "spec": "AccountingReturns",
+        "assertion": "a supplier return of a line with a discount credits the line, not a negative or unbilled adjustment"
+      },
+      {
+        "spec": "AccountingReturns",
+        "assertion": "a refund spreads over the order's payments, the largest first, each within what is left of it"
+      },
+      {
+        "spec": "AccountingReturns",
+        "assertion": "gateway refunds run after the settlement commits: a decline, no answer and a pending answer each keep the credit"
+      },
+      {
+        "spec": "AccountingReturns",
+        "assertion": "a refund over two gateway payments, the second declined: the first refunds once, the second is refundable again"
+      },
+      {
+        "spec": "AccountingReturns",
+        "assertion": "under the flag Mantle's own response paths are refused, and its own receipt leaves the quantity to settle"
+      },
+      {
+        "spec": "AccountingReturns",
+        "assertion": "with invoice approval required the credit memo is approved by its settler, who may self-approve"
+      },
+      {
+        "spec": "AccountingSettlement",
+        "assertion": "open items show current balances and page metadata without payment method details"
+      },
+      {
+        "spec": "AccountingSettlement",
+        "assertion": "a receipt of 60 and a credit of 25 settle an invoice of 100 through the apply services on the reviewed day"
+      },
+      {
+        "spec": "AccountingSettlement",
+        "assertion": "a retry with the review's operation key answers the first result and a changed request with it refuses"
+      },
+      {
+        "spec": "AccountingSettlement",
+        "assertion": "a reader, a Projects editor and a treasury user cannot review a settlement"
+      },
+      {
+        "spec": "AccountingSettlement",
+        "assertion": "a write-off and a discount are credit memos on the chosen account that settle the invoice; a receivables clerk alone is refused them"
+      },
+      {
+        "spec": "AccountingSettlement",
+        "assertion": "an adjustment without an account or with another item type is refused before any write"
+      },
+      {
+        "spec": "AccountingSettlement",
+        "assertion": "a receipt split over two invoices applies the reviewed amounts"
+      },
+      {
+        "spec": "AccountingSettlement",
+        "assertion": "combined allocations over a balance, an old revision, a sub-cent amount or an earlier day refuse without writes"
+      },
+      {
+        "spec": "AccountingSettlement",
+        "assertion": "a payables settlement pays a bill, and a receivables user cannot read payables"
+      },
+      {
+        "spec": "AccountingSettlement",
+        "assertion": "automatic application is a retained review of oldest due invoices, and without a review applies nothing"
+      },
+      {
+        "spec": "AccountingSettlement",
+        "assertion": "retained posting lines are hidden once the owner loses ledger view, and an expired review cannot be confirmed"
+      },
+      {
+        "spec": "AccountingSettlement",
+        "assertion": "account choices leave out an account whose assignment has ended"
+      },
+      {
+        "spec": "AccountingSettlement",
+        "assertion": "a payment posted directly against its invoice settles that invoice with no extra posting"
+      },
+      {
+        "spec": "AccountingSettlement",
+        "assertion": "a direct payment restores only its whole remaining amount to its own invoice"
+      },
+      {
+        "spec": "AccountingSettlement",
+        "assertion": "a caller failure after a complete settlement rolls back its applications, credit memos, postings and key"
+      },
+      {
+        "spec": "AccountingSettlement",
+        "assertion": "a settlement draft is kept for its owner behind an ID and read as none by another user"
+      },
+      {
+        "spec": "AccountingSettlement",
+        "assertion": "a receivables clerk writes off a residual up to the organization's write-off tolerance, and no more"
+      },
+      {
+        "spec": "AccountingSetup",
+        "assertion": "finance administration sets up a new organization from the chart template; others and a non-template are refused"
+      },
+      {
+        "spec": "AccountingSetup",
+        "assertion": "the opening balances are saved, a summary or migration account line is refused, and the totals show"
+      },
+      {
+        "spec": "AccountingSetup",
+        "assertion": "open items: a bad row is named and the rest kept; importing again makes nothing twice"
+      },
+      {
+        "spec": "AccountingSetup",
+        "assertion": "readiness names the untied open items and blocks activation, which posts once the balances tie"
+      },
+      {
+        "spec": "AccountingSetup",
+        "assertion": "aging, dunning and a payment run work on the imported items"
+      },
+      {
+        "spec": "AccountingSetup",
+        "assertion": "a rolled-up organization inherits its configuration: it is not set up from a template, keeps its parent's basis, and needs the guard for open items"
+      },
+      {
+        "spec": "AccountingSetup",
+        "assertion": "a credit on an open item posts to the account mapped to opening balances, never to migration clearing"
+      },
+      {
+        "spec": "AccountingSetup",
+        "assertion": "turning self approval on takes ACCOUNTING_SELF_APPROVAL; keeping it on or turning it off takes finance administration"
+      },
+      {
+        "spec": "AccountingSetup",
+        "assertion": "a configuration cloned from a source with self approval on starts with it off for a finance administrator"
+      },
+      {
+        "spec": "AccountingValuation",
+        "assertion": "a freight line allocated by weight raises the on-hand cost and sends the sold share to cost of goods sold"
+      },
+      {
+        "spec": "AccountingValuation",
+        "assertion": "the valuation agrees with the inventory account after the landed cost"
+      },
+      {
+        "spec": "AccountingValuation",
+        "assertion": "a revaluation is refused with the flag off; on, it sets the forward cost and the valuation still agrees"
+      },
+      {
+        "spec": "AccountingValuation",
+        "assertion": "a receipt without a cost basis and a ledger difference are listed in the valuation and the close checklist"
+      },
+      {
+        "spec": "AccountingValuation",
+        "assertion": "a count variance posts to the reason's account, then a scrap reason to the asset type's scrap account"
+      },
+      {
+        "spec": "AccountingValuation",
+        "assertion": "stock transactions list the period's movements; another organization's period is refused"
+      },
+      {
+        "spec": "AccountingValuation",
+        "assertion": "cost data repair is finance administration's, reposts the product's history and keeps an audit event"
+      },
+      {
+        "spec": "AccountingValuation",
+        "assertion": "a sale between the preview and the post makes the landed cost stale (F275)"
+      },
+      {
+        "spec": "AccountingValuation",
+        "assertion": "two receipts into one asset moved out and back share one cost change (F276)"
+      },
+      {
+        "spec": "AccountingValuation",
+        "assertion": "cost data repair is refused after a landed cost, naming its transaction (F277)"
+      },
+      {
+        "spec": "AccountingValuation",
+        "assertion": "the issued share splits by what took the stock: 99 sold to cost of goods sold, 1 to a run to variance (F278)"
+      },
+      {
+        "spec": "AccountingValuation",
+        "assertion": "stock transferred to another facility keeps its on-hand share there (F279), which its valuation shows (F281)"
+      },
+      {
+        "spec": "AccountingValuation",
+        "assertion": "$100 over 30,000 units posts quantity x unit change to inventory and the rest to cost of goods sold; an earlier day is at that day's cost (F280, F282)"
+      },
+      {
+        "spec": "AccountingValuation",
+        "assertion": "a transfer counts at its destination only what this receipt sent (F289)"
+      },
+      {
+        "spec": "AccountingValuation",
+        "assertion": "today's valuation reads the assets holding stock; an earlier day those that held stock then (F288)"
+      },
+      {
+        "spec": "TaxStatementServices",
+        "assertion": "set up the payer, the vendor with an SSN and address, and approved vendor invoices"
+      },
+      {
+        "spec": "TaxStatementServices",
+        "assertion": "recipient and payer tax info"
+      },
+      {
+        "spec": "TaxStatementServices",
+        "assertion": "1099-MISC form data splits the amounts by box"
+      },
+      {
+        "spec": "TaxStatementServices",
+        "assertion": "create the Vendor 1099 statement from the invoices of the year"
+      },
+      {
+        "spec": "TaxStatementServices",
+        "assertion": "create all the Vendor 1099 statements over a threshold, and delete a statement"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "actor": "finance.ar",
+  "authorityActor": "john.doe",
+  "controlResult": "/qapps/Accounting/Receivables/Dunning?dunningRunId=100053&organizationPartyId=BOSS_ACCT_ORG",
+  "openForm": "/qapps/Accounting/Receivables/Dunning?organizationPartyId=BOSS_ACCT_ORG",
+  "roleChange": [
+    "1 ended membership(s) kept on record.",
+    "Membership ended"
+  ],
+  "replayRoute": "/qapps/Accounting/Receivables/Dunning?organizationPartyId=BOSS_ACCT_ORG",
+  "responses": [
+    {
+      "path": "/apps/Accounting/Receivables/Dunning/previewDunning",
+      "http": 403
+    }
+  ],
+  "reason": [
+    "Error: ACCESS_DENIED: Accounting access is required"
+  ],
+  "runsAfter": [
+    "Run 100053",
+    "Run 100052",
+    "Run 100051",
+    "Run 100000"
+  ]
+}

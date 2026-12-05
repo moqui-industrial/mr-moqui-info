@@ -1,0 +1,41 @@
+{
+  "id": "stale-request-project",
+  "user": "john.doe",
+  "ok": true,
+  "steps": [
+    {
+      "step": "Dedicated new request",
+      "request": "/qapps/Projects/Requests/RequestDetail?requestId=100022",
+      "title": "People reviewer conversion R61"
+    },
+    {
+      "step": "First conversion",
+      "route": "/qapps/Projects/Requests/RequestDetail?requestId=100022",
+      "feedback": [
+        "check_circle Project BRR61 made from the request X",
+        "check_circle Request 100022 submitted: People reviewer conversion R61 X"
+      ]
+    },
+    {
+      "step": "Repeat from previously open dialog",
+      "route": "/qapps/Projects/Requests/RequestDetail?requestId=100022",
+      "feedback": [
+        "warning The key BRR61 is taken X"
+      ],
+      "text": []
+    },
+    {
+      "step": "Original request after repeat",
+      "workLinks": [
+        [
+          "People reviewer conversion project",
+          "/apps/Projects/Projects/ProjectDetail/Requests?workEffortId=BRR61"
+        ]
+      ],
+      "status": [
+        "In Progress",
+        "Submitted \u2192 In Progress"
+      ]
+    }
+  ]
+}

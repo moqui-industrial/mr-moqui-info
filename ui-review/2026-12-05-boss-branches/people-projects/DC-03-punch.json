@@ -1,0 +1,17 @@
+{
+  "actor": "people.employee",
+  "menu": "Clock in",
+  "initialRoute": "/qapps/Commons/Home",
+  "after": {
+    "route": "/qapps/People/Time/Clock",
+    "dialogCount": 0,
+    "messages": [
+      "check_circle\nClocked in at 2026-12-05 16:29\nX"
+    ],
+    "observed": [
+      "Clocked in since 16:29",
+      "Clocked in at 2026-12-05 16:29"
+    ]
+  },
+  "restoredClockedOut": true
+}

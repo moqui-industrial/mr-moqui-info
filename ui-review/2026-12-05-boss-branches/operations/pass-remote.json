@@ -1,0 +1,21 @@
+{
+  "frontend": "PASS, framework, tools and webroot only; RemoteFixtures passed the checks for an absent Mantle catalog",
+  "transport": "REST over loopback. Ports 18289 presentation, 18288 separate authority. Independent fresh databases.",
+  "authority": "ClientFixtures, PortalFixtures, SupplierPortalFixtures and SupportFixtures passed",
+  "scenario_results": {
+    "billing": "RemoteHttp > remote Billing and Supplier pages read a link's record, start its payment and take a supplier's bill  PASSED (0.22s)",
+    "supplier": "RemoteHttp > remote Supplier pages read a quote's and an order's link, take the supplier's quote and acknowledgement, and say an older revision's link is superseded  PASSED (0.37s)"
+  },
+  "billing": [
+    "Valid invoice link showed Pay this invoice",
+    "Hosted payment redirected to its attempt and reported not confirmed yet",
+    "Bad token showed unavailable",
+    "Submitted attachment for linked order and read its receipt"
+  ],
+  "purchasing": [
+    "Order PASS_HTTP_RSUP_PO and quote-request links loaded",
+    "Remote quote REMOTE-Q-1 received",
+    "Acknowledgement persisted and displayed Accepted",
+    "Superseded revision link explicitly reported revision change"
+  ]
+}

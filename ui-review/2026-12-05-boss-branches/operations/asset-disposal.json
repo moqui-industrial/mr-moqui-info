@@ -1,0 +1,26 @@
+{
+  "actor": "finance.gl",
+  "organization": "BOSS_ACCT_ORG",
+  "asset": "BOSS_ACCT_FA_FORKLIFT",
+  "journal": "100051, Posted, equipment credit 131100000 USD 24,000, loss debit 793100000 USD 24,000, no difference. Following the book event opened the matching GL entry.",
+  "display_after_scrap": "Disposed, Net book value USD 24,000. The disposed row of the unfiltered register also said Net book USD 24,000. The field did not identify this as carrying value immediately before disposal.",
+  "comparison": "On the same fixture reversed 100051 via the visible Book event (new posted journal 100052), read the in-use report values, then disposed again (100053) and repeated the same reads. Trial and General ledger cover 2026-12-01 through midnight 2026-12-06, including the posting day.",
+  "in_service": {
+    "current_balance_sheet_period": "ACCTDEMO FY2026m12",
+    "total_assets": "$490.30",
+    "trial_balance_line": "Office Equipment - Furniture - Fixtures USD $0.00 $48,000.00 $24,000.00 $24,000.00",
+    "last_ledger_entry": "131100000 2026-12-05 100052 USD $24,000.00 $0.00 $24,000.00",
+    "in_use_filter_lists_forklift": true,
+    "disposed_filter_lists_forklift": false,
+    "all_assets_lists_forklift": true
+  },
+  "disposed": {
+    "current_balance_sheet_period": "ACCTDEMO FY2026m12",
+    "total_assets": "-$23,509.70",
+    "trial_balance_line": "Office Equipment - Furniture - Fixtures USD $0.00 $48,000.00 $48,000.00 $0.00",
+    "last_ledger_entry": "131100000 2026-12-05 100053 USD $0.00 $24,000.00 $0.00",
+    "in_use_filter_lists_forklift": false,
+    "disposed_filter_lists_forklift": true,
+    "all_assets_lists_forklift": true
+  }
+}

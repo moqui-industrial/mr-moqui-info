@@ -1,0 +1,191 @@
+[
+  {
+    "id": "employee-file",
+    "user": "people.hr",
+    "ok": true,
+    "steps": [
+      {
+        "step": "HR reopened Tomas and downloaded the attachment",
+        "record": "BOSS_PPL_TOMAS_EMP",
+        "filename": "branch-employment-note.txt",
+        "exactBytes": 48
+      },
+      {
+        "step": "Directory reader opened the same employee",
+        "record": "/qapps/People/Employees/Employee360?partyId=BOSS_PPL_TOMAS",
+        "employmentFilesPanel": false,
+        "uploadVisible": false
+      }
+    ]
+  },
+  {
+    "id": "headcount",
+    "user": "people.hr",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Home count and employee list",
+        "metric": "Headcount",
+        "expected": 7,
+        "rows": 7,
+        "route": "/qapps/People/Employees/List"
+      },
+      {
+        "step": "Home count and employee list",
+        "metric": "Employments",
+        "expected": 7,
+        "rows": 7,
+        "route": "/qapps/People/Employees/List"
+      }
+    ]
+  },
+  {
+    "id": "clock",
+    "user": "people.reader",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Clock disabled and Request leave",
+        "destination": "/qapps/People/Time/LeaveRequests?request=Y",
+        "content": "Leave requests\n\nAsk for time off, follow your requests and decide your team's.\n\ncalendar_month\nTeam calendar\nRequest lea"
+      }
+    ]
+  },
+  {
+    "id": "interview-open",
+    "user": "people.recruiter",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Opened the scheduled applicant from the interview agenda",
+        "route": "/qapps/People/Staffing/InterviewsCalendar/EventDetail?workEffortId=100025",
+        "heading": "arrow_back\n Calendar\nInterview: Sales associate (spring)\nEvent 100025 · Time zone UTC\nPlanned\nmore_horiz\nMore\narrow_drop_down\nWhen\nTue, Dec 8, 2026 · 10:00 AM – 10:45 AM\n"
+      }
+    ]
+  },
+  {
+    "id": "team-open",
+    "user": "people.hr",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Calendar agenda",
+        "items": [
+          "All dayTomas Lindqvist · Out"
+        ]
+      },
+      {
+        "step": "Opened authorized leave",
+        "route": "/qapps/People/Time/LeaveRequestDetail?leaveRequestId=100000",
+        "heading": "Tomas Lindqvist: 2026-12-09\n\nZiziwork Retail & Wholesale · Annual leave · 1 days\n\nApproved\narrow_back\n Leave requests\nAsked 2026-12-05 15:21\neven"
+      }
+    ]
+  },
+  {
+    "id": "employee-cycle",
+    "user": "people.develop",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Employee review links",
+        "opts": [
+          [
+            "Store Operations 2026",
+            "/qapps/People/Performance/ReviewDetail?performanceReviewId=100002"
+          ]
+        ]
+      },
+      {
+        "step": "Destination",
+        "route": "/qapps/People/Performance/ReviewDetail?performanceReviewId=100002",
+        "body": "Review of Tomas Lindqvist\n\nStore Operations 2026 · 2026-01-01 – 2026-12-31 · Ziziwork Retail & Wholesale · Store Operations ·"
+      }
+    ]
+  },
+  {
+    "id": "claim-john.doe",
+    "user": "john.doe",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Opened the claim invoice",
+        "destination": "/qapps/People/Payroll/InvoiceDetail?invoiceId=100053",
+        "content": "Expense claim invoice 100053\n\nTomas Lindqvist · Ziziwork Retail & Wholesale · 2026-12-05\n\nFinance approved\nreceipt_long\nOpen the claim\nSettlement"
+      }
+    ]
+  },
+  {
+    "id": "map-both",
+    "user": "people.hr",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Employee360 map",
+        "role": "people.hr",
+        "scope": "work",
+        "mapText": "Tomas Lindqvist\nclose\nTomas Lindqvist\n+\n–\ni\n500 m\nmy_location\nLocate me\nTomas Lindqvist 40.23000, -111.65000\nRecorded location; precision unknown — recorded before provenance\n Copy",
+        "editControl": 0
+      },
+      {
+        "step": "Employee360 map",
+        "role": "people.hr",
+        "scope": "home",
+        "mapText": "Tomas Lindqvist\nclose\nTomas Lindqvist\n\nThis record has no location on the map yet.\n\n+\n–\ni\n5000 km\nmy_location\nLocate me",
+        "editControl": 0
+      },
+      {
+        "step": "Employee360 map",
+        "role": "people.reader",
+        "scope": "work",
+        "mapText": "Tomas Lindqvist\nclose\nTomas Lindqvist\n+\n–\ni\n500 m\nmy_location\nLocate me\nTomas Lindqvist 40.23000, -111.65000\nRecorded location; precision unknown — recorded before provenance\n Copy",
+        "editControl": 0
+      }
+    ]
+  },
+  {
+    "id": "employee-open-task",
+    "user": "una.usable.465378",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Self-service task available",
+        "tasks": [
+          [
+            "Sign the staff handbook",
+            "/qapps/Commons/Tasks/TaskDetail?workEffortId=100012"
+          ]
+        ],
+        "overview": "Una Usable465378\n\nYour employment, your requests and the people to call in an emergency.\n\nbadge\nOpen my employee record\nschedule\nMy time\nevent_busy\nRequest leave\nfact_check\nMy attendance\nreceipt_long\nMy expenses\npayments\nMy advances\nworkspace_premium\nMy q"
+      },
+      {
+        "step": "Selected own onboarding task",
+        "route": "/qapps/Commons/Tasks/TaskDetail?workEffortId=100012",
+        "task": "arrow_back\n Tasks\nSign the staff handbook\nTask 100012 · Task · Project: New starter: Una Usable465378\nIn Planning\nchevron_right\nIn Progress\nchevron_right\nComplete\nBegin\nComplete\nCancel\nDue\nDec 6 3:44 PM\nPriorit"
+      },
+      {
+        "step": "Return",
+        "route": "/qapps/Commons/People/SelfService"
+      }
+    ]
+  },
+  {
+    "id": "cancel-with-receipt",
+    "user": "people.manager",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Cancelled edit and downloaded original",
+        "claim": "100052",
+        "originalDescription": "Hotel near the fair",
+        "restoredDescription": "Hotel near the fair",
+        "receipt": "branch-receipt.txt",
+        "identicalBytes": 58
+      },
+      {
+        "step": "Resubmitted same claim",
+        "claim": "100052",
+        "state": "Submitted"
+      }
+    ]
+  }
+]

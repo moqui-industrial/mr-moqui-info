@@ -4,6 +4,8 @@ Evidence of the UI review passes ([docs/dev/UI-Review.md](https://github.com/moq
 screenshots, captured responses, logs and manifests. The findings are in mr-moqui's `plans/ui-review-*.md` and
 [plans/archive/UI-Refinement.md](https://github.com/moqui/mr-moqui/blob/master/plans/archive/UI-Refinement.md).
 
+[December 5 BOSS review branches](2026-12-05-boss-branches/README.md) covers the remaining branches across 15 application ledgers, the three confirmed P1 fixes, and the disk-backed test fixture correction.
+
 [December 5 BOSS finding fixes](2026-12-05-boss-fixes/README.md) records the fixes and screen rechecks for the seven findings from the verification pass.
 
 [December 5 BOSS finding verification](2026-12-05-boss-verification/README.md) follows the changed screens across 15 application ledgers and records the release retests and open findings.

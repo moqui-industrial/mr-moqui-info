@@ -1,0 +1,104 @@
+{
+  "actor": "john.doe",
+  "runs": [
+    {
+      "kind": "invalid",
+      "id": "1796488173466-614651",
+      "fields": [
+        [
+          "ImportCounts_createdCount_display",
+          "createdCount",
+          "0",
+          ""
+        ],
+        [
+          "ImportCounts_updatedCount_display",
+          "updatedCount",
+          "0",
+          ""
+        ],
+        [
+          "ImportCounts_skippedCount_display",
+          "skippedCount",
+          "0",
+          ""
+        ],
+        [
+          "ImportCounts_failedCount_display",
+          "failedCount",
+          "1",
+          ""
+        ]
+      ],
+      "invalidEmail": true
+    },
+    {
+      "kind": "corrected",
+      "id": "1796488178844-878524",
+      "fields": [
+        [
+          "ImportCounts_createdCount_display",
+          "createdCount",
+          "1",
+          ""
+        ],
+        [
+          "ImportCounts_updatedCount_display",
+          "updatedCount",
+          "0",
+          ""
+        ],
+        [
+          "ImportCounts_skippedCount_display",
+          "skippedCount",
+          "0",
+          ""
+        ],
+        [
+          "ImportCounts_failedCount_display",
+          "failedCount",
+          "0",
+          ""
+        ]
+      ],
+      "invalidEmail": false
+    },
+    {
+      "kind": "replay",
+      "id": "1796488184194-684750",
+      "fields": [
+        [
+          "ImportCounts_createdCount_display",
+          "createdCount",
+          "0",
+          ""
+        ],
+        [
+          "ImportCounts_updatedCount_display",
+          "updatedCount",
+          "0",
+          ""
+        ],
+        [
+          "ImportCounts_skippedCount_display",
+          "skippedCount",
+          "1",
+          ""
+        ],
+        [
+          "ImportCounts_failedCount_display",
+          "failedCount",
+          "0",
+          ""
+        ]
+      ],
+      "invalidEmail": false
+    }
+  ],
+  "reopened": {
+    "record": "100052",
+    "matches": 1,
+    "name": "DC08 Review",
+    "correctedAddressVisible": true
+  }
+}

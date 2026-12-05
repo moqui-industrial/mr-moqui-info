@@ -1,0 +1,33 @@
+{
+  "actor": "anonymous subscriber with their issued preferences link",
+  "sameStaffImport": "100000",
+  "list": "PASS_HTTP_MK_GARDEN",
+  "party": "PASS_HTTP_MK_WALKER",
+  "before": "CLPT_PENDING",
+  "offered": true,
+  "mailboxBefore": "CLPT_ACCEPTED",
+  "saved": true,
+  "after": "CLPT_UNSUBSCRIBED",
+  "mailboxAfter": "CLPT_ACCEPTED",
+  "otherListAfter": null,
+  "staffImport": {
+    "id": "100000",
+    "start": {
+      "status": 302,
+      "errors": ""
+    },
+    "corrected": {
+      "status": 302,
+      "errors": ""
+    },
+    "yes": {
+      "status": 302,
+      "errors": ""
+    },
+    "before": "INVALID_ADDRESS",
+    "after": "staged",
+    "last": "pending",
+    "party": "PASS_HTTP_MK_WALKER",
+    "membership": "CLPT_PENDING"
+  }
+}

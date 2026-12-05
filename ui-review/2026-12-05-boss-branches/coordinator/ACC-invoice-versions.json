@@ -1,0 +1,46 @@
+{
+  "record": "BOSS_ACCT_AR_FINALIZED",
+  "file": "Scope.txt",
+  "actor": "finance.ar",
+  "versions": "Versions · Scope.txt\nclose\n01\nCurrent\nDec 5, 2026 9:16 AM · John Doe\ndownload\nUpload a new version\nFile\nattach_file\nWhat changed (optional)\nupload\nUpload",
+  "controls": [
+    [
+      "close",
+      "Close dialog",
+      null
+    ],
+    [
+      "download",
+      "Download this version",
+      null
+    ],
+    [
+      "upload\nUpload",
+      null,
+      null
+    ]
+  ],
+  "download": {
+    "bytes": 74,
+    "sha256": "b88a8f8f80ea4583439cbbdb73eaeb7ab0aa9e106854dfe47418595de7c7fad7"
+  },
+  "reader": "Versions · Scope.txt\nclose\n01\nCurrent\nDec 5, 2026 9:16 AM · John Doe\ndownload",
+  "revision": {
+    "actor": "finance.ar",
+    "note": "Reviewed second version",
+    "reader": "finance.read",
+    "versionsDownloaded": [
+      {
+        "name": "Scope.txt",
+        "bytes": 43,
+        "sha256": "b5be795396d5360b6d9843977eff1d6f177fe30b6c6b761a659f1aa89d120632"
+      },
+      {
+        "name": "Scope.txt",
+        "bytes": 74,
+        "sha256": "b88a8f8f80ea4583439cbbdb73eaeb7ab0aa9e106854dfe47418595de7c7fad7"
+      }
+    ],
+    "readerUploadControls": 0
+  }
+}

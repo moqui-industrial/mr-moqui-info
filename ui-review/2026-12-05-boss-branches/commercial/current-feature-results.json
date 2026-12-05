@@ -1,0 +1,259 @@
+{
+  "scope": "Individual branch-matched suites including application rules and local review fixtures. Repeat runs of one suite counted once, from its latest fully green result. Different suites may exercise overlapping activities.",
+  "specCount": 63,
+  "featureExecutions": 379,
+  "suites": [
+    {
+      "spec": "mr-boss.CustomerServiceReportsWalk",
+      "features": 4
+    },
+    {
+      "spec": "mr-boss.CustomerServiceSummaryWalk",
+      "features": 2
+    },
+    {
+      "spec": "mr-boss.CustomerServiceSupportWalk",
+      "features": 3
+    },
+    {
+      "spec": "mr-boss.CustomerServiceTemplatesWalk",
+      "features": 5
+    },
+    {
+      "spec": "mr-boss.MarketingImportWalk",
+      "features": 3
+    },
+    {
+      "spec": "mr-mantle.AccountingPaymentGateway",
+      "features": 8
+    },
+    {
+      "spec": "mr-mantle.AccountingPaymentRefunds",
+      "features": 4
+    },
+    {
+      "spec": "mr-mantle.AssetReservationMultipleThreads",
+      "features": 1
+    },
+    {
+      "spec": "mr-mantle.AudienceImport",
+      "features": 3
+    },
+    {
+      "spec": "mr-mantle.CartRecovery",
+      "features": 5
+    },
+    {
+      "spec": "mr-mantle.CaseFeedback",
+      "features": 5
+    },
+    {
+      "spec": "mr-mantle.MapPlaces",
+      "features": 11
+    },
+    {
+      "spec": "mr-mantle.MarketingSubscriptions",
+      "features": 7
+    },
+    {
+      "spec": "mr-mantle.OrderProcureToPayBasicFlow",
+      "features": 23
+    },
+    {
+      "spec": "mr-mantle.OrderToCashBasicFlow",
+      "features": 18
+    },
+    {
+      "spec": "mr-mantle.OrderToCashTime",
+      "features": 1
+    },
+    {
+      "spec": "mr-mantle.ReturnPolicies",
+      "features": 9
+    },
+    {
+      "spec": "mr-mantle.ReturnToResponseBasicFlow",
+      "features": 12
+    },
+    {
+      "spec": "mr-mantle.ShopOperations",
+      "features": 3
+    },
+    {
+      "spec": "mr-mantle.ShopSubscriptions",
+      "features": 17
+    },
+    {
+      "spec": "mr-mantle.StoreAdmin",
+      "features": 7
+    },
+    {
+      "spec": "mr-mantle.StoreChannels",
+      "features": 4
+    },
+    {
+      "spec": "mr-mantle.StoreFeeds",
+      "features": 5
+    },
+    {
+      "spec": "mr-mantle.StoreFulfillment",
+      "features": 4
+    },
+    {
+      "spec": "mr-mantle.StorePromotions",
+      "features": 10
+    },
+    {
+      "spec": "mr-mantle.StoreReports",
+      "features": 3
+    },
+    {
+      "spec": "mr-mantle.SupportCases",
+      "features": 11
+    },
+    {
+      "spec": "mr-mantle.SupportKnowledge",
+      "features": 7
+    },
+    {
+      "spec": "mr-mantle.SupportPortal",
+      "features": 16
+    },
+    {
+      "spec": "mr-mantle.SupportRelations",
+      "features": 5
+    },
+    {
+      "spec": "mr-mantle.SupportReplies",
+      "features": 5
+    },
+    {
+      "spec": "mr-mantle.SupportTemplates",
+      "features": 4
+    },
+    {
+      "spec": "mr-mantle.SupportWarranty",
+      "features": 5
+    },
+    {
+      "spec": "mr-mantle.ThemeAuthoring",
+      "features": 8
+    },
+    {
+      "spec": "mr-mantle.ThemeReleases",
+      "features": 6
+    },
+    {
+      "spec": "mr-mantle.WarehouseReturns",
+      "features": 5
+    },
+    {
+      "spec": "mr-pass.ClientFixtures",
+      "features": 2
+    },
+    {
+      "spec": "mr-pass.MarketingSubscribeFixtures",
+      "features": 2
+    },
+    {
+      "spec": "mr-pass.PortalFixtures",
+      "features": 1
+    },
+    {
+      "spec": "mr-pass.ShopFixtures",
+      "features": 3
+    },
+    {
+      "spec": "mr-pass.ShopOrderScenarios",
+      "features": 4
+    },
+    {
+      "spec": "vcheck.CommercialAccountingReturns",
+      "features": 16
+    },
+    {
+      "spec": "vcheck.CommercialAudienceBranch",
+      "features": 1
+    },
+    {
+      "spec": "vcheck.CommercialBatchBranches",
+      "features": 6
+    },
+    {
+      "spec": "vcheck.CommercialBranchBusiness",
+      "features": 1
+    },
+    {
+      "spec": "vcheck.CommercialCapturedCheckout",
+      "features": 3
+    },
+    {
+      "spec": "vcheck.CommercialCaseActionBranches",
+      "features": 5
+    },
+    {
+      "spec": "vcheck.CommercialCaseBranches",
+      "features": 2
+    },
+    {
+      "spec": "vcheck.CommercialCaseSummaryBranch",
+      "features": 1
+    },
+    {
+      "spec": "vcheck.CommercialContactAndWork",
+      "features": 6
+    },
+    {
+      "spec": "vcheck.CommercialDockBranches",
+      "features": 5
+    },
+    {
+      "spec": "vcheck.CommercialFeedBranches",
+      "features": 2
+    },
+    {
+      "spec": "vcheck.CommercialFeedbackBranches",
+      "features": 6
+    },
+    {
+      "spec": "vcheck.CommercialFeedbackHome",
+      "features": 6
+    },
+    {
+      "spec": "vcheck.CommercialIndexBranches",
+      "features": 6
+    },
+    {
+      "spec": "vcheck.CommercialKnowledgeBranch",
+      "features": 8
+    },
+    {
+      "spec": "vcheck.CommercialOrderBranches",
+      "features": 6
+    },
+    {
+      "spec": "vcheck.CommercialPeriodLock",
+      "features": 23
+    },
+    {
+      "spec": "vcheck.CommercialPromotionBranches",
+      "features": 6
+    },
+    {
+      "spec": "vcheck.CommercialReportCutoff",
+      "features": 1
+    },
+    {
+      "spec": "vcheck.CommercialReturnLabelTimeout",
+      "features": 2
+    },
+    {
+      "spec": "vcheck.CommercialStaffBranches",
+      "features": 2
+    },
+    {
+      "spec": "vcheck.CommercialSupportInviteBranch",
+      "features": 4
+    }
+  ]
+}

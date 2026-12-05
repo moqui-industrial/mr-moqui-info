@@ -1,0 +1,40 @@
+{
+  "actor": "john.doe",
+  "contact": "100053",
+  "account": "BOSS_SAL_ACC_WINGTIP",
+  "association": "Contact added to the account",
+  "results": [
+    {
+      "route": "Commons/Contacts/ContactDetail",
+      "hasContact": true,
+      "editable": true,
+      "fields": [
+        "personalTitle",
+        "firstName",
+        "middleName",
+        "lastName",
+        "suffix",
+        "nickname",
+        "birthDate",
+        "comments"
+      ],
+      "persisted": true
+    },
+    {
+      "route": "Sales/Accounts/ContactDetail",
+      "hasContact": true,
+      "editable": true,
+      "fields": [
+        "personalTitle",
+        "firstName",
+        "middleName",
+        "lastName",
+        "suffix",
+        "nickname",
+        "birthDate",
+        "comments"
+      ],
+      "persisted": true
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "id": "device-denial",
+    "user": "mnt.spec.geoaudit.tech",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Deny browser location for an assigned customer repair",
+        "id": "100043",
+        "notice": "Your location is not allowed: allow it for this site in the browser, then share again",
+        "requests": [
+          "share",
+          "stop"
+        ]
+      },
+      {
+        "step": "Return to work and reopen sharing",
+        "workOrder": "100043",
+        "freshStart": true
+      }
+    ]
+  },
+  {
+    "id": "empty-period",
+    "user": "maint.cost",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Cost reader chose an empty period",
+        "route": "/qapps/Maintenance/Reports/MaintenanceCostReport?fromDate=2033-01-01&thruDate=2033-01-02",
+        "text": "Overview\nWork status\nPM compliance\nCost report\nMaintenance costs\n\nParts, labor and outside service of the work orders you read, each source once, by currency.\n\ndownload\nExport CSV\nprint\nPrint\nOrganization\narrow_drop_down\nFacility\narrow_drop_down\nEquipment\narrow_drop_down\nTeam\narrow_drop_down\nProject\narrow_drop_down\nKind\narrow_drop_down\nComponent\narrow_drop_down\nCurrency\narrow_drop_down\nevent\nFrom\nevent\nBefore\nShow report\n\n12 work orders as of 2026-12-05 15:15\n\nCost by currency\nexpand_less\nCurrency\n\t\nParts\n\t\nLabor\n\t\nOutside service\n\t\nTotal\n\t\nOrdered, not accepted\n\nNo cost in these options.\n\nSources · 0\nexpand_less\nWork order\n\t\nSource\n\t\nDate\n\t\nWhat\n\t\nQuantity or hours\n\t\nCosting rate\n\t\nAmount\n\t\nNot counted\n\t\nState\n\nNo source in these options.",
+        "drillLinks": 0
+      },
+      {
+        "step": "Technician report landing",
+        "text": "Overview\nWork status\nPM compliance\nMaintenance reports\n\nError: PERMISSION_DENIED: Maintenance view is required",
+        "offersCostReport": false
+      }
+    ]
+  },
+  {
+    "id": "cancel-second",
+    "user": "maint.booking",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Same resource day after cancellation",
+        "cancelled": "10:00–11:00",
+        "retained": "09:00–10:00 · Busy",
+        "blackout": "08:00–12:00",
+        "room": "Room 103"
+      }
+    ]
+  },
+  {
+    "id": "unsent-report",
+    "user": "mnt.spec.walk.agent",
+    "ok": true,
+    "steps": [
+      {
+        "step": "Opened report draft",
+        "request": "MNT_SPEC_WALK_CLAIM",
+        "prepared": 1,
+        "controls": [
+          "close",
+          "Send"
+        ]
+      },
+      {
+        "step": "Returned to linked case",
+        "route": "/qapps/CustomerService/Cases/CaseDetail?requestId=MNT_SPEC_WALK_CLAIM",
+        "identity": "Request\nCases\nNew case\nChannel sessions\narrow_back\n Cases\nMNT_SPEC_WALK_CLAIM\nRepair spec WALK: the unit trips on start\nRepair spec customer WALK · Warranty claim · opened 5 Dec 2026 15:31\nNew\nThe customer sees: Received\nCustomer\nRepair spec customer WALK\nPriority\nNormal (nu",
+        "sendRequests": 0
+      }
+    ]
+  }
+]

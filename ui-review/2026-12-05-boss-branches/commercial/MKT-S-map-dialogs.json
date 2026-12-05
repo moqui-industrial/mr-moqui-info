@@ -1,0 +1,26 @@
+{
+  "actor": "marketing.audience",
+  "rows": [
+    {
+      "name": "Mapped review address",
+      "map": [
+        "Mapped review address, 84601 Provo, USA",
+        "my_location",
+        "Mapped review address, 84601 Provo, USA 40.23540, -111.65220",
+        "Recorded location; precision unknown — recorded before provenance"
+      ],
+      "returnedToContact": true,
+      "record": "Marketing/Contacts/ContactDetail?partyId=BOSS_MKT_CON_MAYA"
+    },
+    {
+      "name": "Unmapped review address",
+      "map": [
+        "Unmapped review address, 84601 Provo, USA",
+        "This record has no location on the map yet.",
+        "my_location"
+      ],
+      "returnedToContact": true,
+      "record": "Marketing/Contacts/ContactDetail?partyId=BOSS_MKT_CON_MAYA"
+    }
+  ]
+}

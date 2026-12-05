@@ -1,0 +1,108 @@
+{
+  "finding": "ACC-UI-046",
+  "beforeFix": {
+    "refusedDeliveryReportedSent": [
+      "Run 100000 \u00b7 overdue as of 2026-12-05 \u00b7 Sent",
+      "Sent",
+      "Left out \u00b7 1",
+      "1 sent, 0 to send, 0 failed, 1 left out",
+      "Sent"
+    ],
+    "linkedMessageWithoutReceipt": {
+      "run": "100001",
+      "sentCount": 1,
+      "records": [
+        {
+          "notice": "DntExcluded",
+          "note": null
+        },
+        {
+          "notice": "DntSent",
+          "note": null,
+          "email": "ES_READY",
+          "outcome": null,
+          "server": "BRANCH_LOCAL_MAIL",
+          "msg": "100052"
+        }
+      ]
+    },
+    "focusedRegression": "Expected zero sent for a refused recipient; observed one. AccountingCollections failed this assertion before the change."
+  },
+  "afterFix": {
+    "smtp": "Local test receiver on 127.0.0.1. Refused RCPT at 550, disconnected after receiving DATA before acknowledgement, then accepted the final deliberate retry.",
+    "browser": {
+      "before": [
+        "Send reminders",
+        "0 sent, 1 to send, 0 failed, 1 left out"
+      ],
+      "refusal": [
+        "Send reminders",
+        "DELIVERY_FAILED: The email could not be sent",
+        "0 sent, 0 to send, 1 failed, 1 left out",
+        "0 reminders sent, 1 failed: see each reason below",
+        "Error sending email: permanent error (550): 5.1.1 mailbox unavailable: permanent error (550): 5.1.1 mailbox unavailable"
+      ],
+      "refusalAfterReload": [
+        "Send reminders",
+        "DELIVERY_FAILED: The email could not be sent",
+        "0 sent, 0 to send, 1 failed, 1 left out"
+      ],
+      "uncertain": [
+        "Sending",
+        "SEND_UNKNOWN: Check delivery before settling this reminder",
+        "Settle",
+        "0 sent, 0 to send, 0 failed, 1 left out",
+        "0 reminders sent",
+        "Error sending email: response error: incomplete response: response error: incomplete response"
+      ],
+      "uncertainAfterReload": [
+        "Sending",
+        "SEND_UNKNOWN: Check delivery before settling this reminder",
+        "Settle",
+        "0 sent, 0 to send, 0 failed, 1 left out"
+      ],
+      "sendControls": 0,
+      "settleDialog": [
+        "Settle the reminder to Granite Peak Supply",
+        "close",
+        "Whether this reminder's email went is not",
+        "known. Settle it as sent, or as failed to send it again with",
+        "the run.",
+        "Outcome",
+        "Sent",
+        "Failed",
+        "How it was found",
+        "Settle"
+      ],
+      "settled": [
+        "Send reminders",
+        "Settled: Local receiver confirmed it discarded the message. Retry this one reminder.",
+        "0 sent, 0 to send, 1 failed, 1 left out",
+        "Reminder settled as failed"
+      ],
+      "recovered": [
+        "1 sent, 0 to send, 0 failed, 1 left out",
+        "1 reminders sent",
+        "Reminder settled as failed"
+      ],
+      "final": [
+        "1 sent, 0 to send, 0 failed, 1 left out"
+      ],
+      "events": [
+        "refuse RCPT rejected",
+        "unknown DATA completed",
+        "accept DATA completed"
+      ]
+    },
+    "otherSettlement": "A separate uncertain run was explicitly settled as sent. Its record stayed sent on reload and the Send action disappeared.",
+    "missingTemplate": {
+      "status": 400,
+      "errors": "Error: TEMPLATE_INVALID: Choose an email template",
+      "message": "",
+      "parameters": {
+        "organizationPartyId": "BOSS_ACCT_ORG"
+      }
+    },
+    "focusedRegression": "9/9 AccountingCollections passed, including the refusal, same-run retry and protection of previously sent notices."
+  }
+}

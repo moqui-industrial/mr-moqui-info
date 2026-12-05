@@ -1,0 +1,10 @@
+{
+  "actor": "john.doe",
+  "route": "path /apps/Projects/Projects/ProjectDetail/Team?workEffortId=IRON",
+  "menuAndConfirmation": [
+    "overlay menu, at \"More \u25b8 Hold\"",
+    "overlay menu, at \"Cancel\"",
+    "overlay confirm \"Cancel this allocation of Joe Developer?\", choices No|Yes, at \"No\""
+  ],
+  "afterCancelAndReload": "Joe Developer  Nov 30, 2026 Feb 19, 2027      24 h a week Allocated Cancel"
+}

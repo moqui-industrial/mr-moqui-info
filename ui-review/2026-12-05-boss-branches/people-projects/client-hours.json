@@ -1,0 +1,79 @@
+{
+  "sharedHours": {
+    "step": "Shared hours visible",
+    "rows": [
+      [
+        "ACME-1 Customer sign-in",
+        "/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=ACME-1"
+      ],
+      [
+        "ACME-2 Sign-in page",
+        "/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=ACME-2"
+      ],
+      [
+        "ACME-2 Sign-in page",
+        "/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=ACME-2"
+      ],
+      [
+        "ACME-1 Customer sign-in",
+        "/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=ACME-1"
+      ]
+    ],
+    "totals": "By week\nexpand_less\ndownload\nExport\narrow_drop_down\nWeek\n\t\nWork item\n\t\nHours\n\n\nWeek of Oct 5, 2026\n\t\nACME-1 Customer sign-in\n\t\n3.25\n\n\nWeek of Mar 3, 2025\n\t\nACME-2 Sign-in page\n\t\n6.66\nBy work item\nexpand_less\nWork item\n\t\nHours\n\n\nACME-2 Sign-in page\n\t\n6.66\n\n\nACME-1 Customer sign-in\n\t\n3.25",
+    "internalColumns": false
+  },
+  "afterPersonalRoleEnded": {
+    "total": 9.91,
+    "customerOrganizationGrantStillActive": true
+  },
+  "afterBothRolesEnded": [
+    {
+      "step": "Client route after grants ended",
+      "route": "Projects/Projects/ProjectDetail/ClientHours?workEffortId=ACME",
+      "matchingText": [
+        "Not available",
+        "Project ACME is not available: it does not exist, or it is a Work group project you are not on."
+      ],
+      "projectOrItemLinks": []
+    },
+    {
+      "step": "Client route after grants ended",
+      "route": "Projects/Projects/ProjectDetail?workEffortId=ACME",
+      "matchingText": [
+        "Not available",
+        "Project ACME is not available: it does not exist, or it is a Work group project you are not on."
+      ],
+      "projectOrItemLinks": []
+    },
+    {
+      "step": "Client route after grants ended",
+      "route": "Projects/WorkItems/WorkItemDetail?workEffortId=ACME-1",
+      "matchingText": [
+        "Not available",
+        "Task ACME-1 is not available: it does not exist, or you are not one of its people or organizations."
+      ],
+      "projectOrItemLinks": []
+    },
+    {
+      "step": "Client route after grants ended",
+      "route": "Projects/Projects/List",
+      "matchingText": [],
+      "projectOrItemLinks": []
+    },
+    {
+      "step": "Client route after grants ended",
+      "route": "Projects/Home",
+      "matchingText": [
+        "No project is shared with you yet",
+        " Customer sign-in (ACME-1)"
+      ],
+      "render": "Good morning, Sheldon\nSaturday, December 5\nsupport\nNew request\nOpen requests\n1\nsupport\nWaiting for your reply\n1\nmark_chat_unread\nWaiting for your approval\n0\napproval\nMilestones in 30 days\n—\nflag\nInvoices due\n0\nreceipt_long\nYour projects\nAll projects\nexpand_less\n\nNo project is shared with you yet\n\nYour open requests\nAll requests\nexpand_less\nExport the portal's users to a spreadsheet\nBOSS_DEMO_PREQ_ACME1 · Dec 5, 2026\n\t\nReviewed\nRecent replies\nexpand_less\n Customer sign-in (ACME-1)\nJohn Doe · Oct 19, 10:30 AM · waiting for your reply\nCould you send us two test accounts in your directory? Sign-in goes live as soon as we have them.",
+      "projectOrItemLinks": []
+    },
+    {
+      "step": "Other client retains own project",
+      "id": "BLUTH",
+      "shown": true
+    }
+  ]
+}

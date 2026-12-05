@@ -1,0 +1,33 @@
+{
+  "parentChildAndClone": [
+    {
+      "step": "Opened parent and returned via its child",
+      "parent": [
+        "IRON-2 Work item tree view",
+        "/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-2"
+      ],
+      "subItem": [
+        "IRON-3 Expand and collapse rows",
+        "/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-3"
+      ],
+      "returned": "/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-3"
+    },
+    {
+      "step": "Cloned source",
+      "copy": "/qapps/Projects/WorkItems/WorkItemDetail?tab=overview&workEffortId=100012",
+      "title": [
+        "Expand and collapse rows (copy)"
+      ]
+    }
+  ],
+  "calendar": {
+    "month": "November 2026",
+    "visibleMatchingCards": [
+      "Expand and collapse rows (copy)",
+      "Expand and collapse rows (copy)",
+      "Expand and collapse rows"
+    ],
+    "afterSingleClick": "/qapps/Projects/WorkItems/List?view=calendar&rootWorkEffortId=IRON&list=all&text=Expand",
+    "itemDetailAndCalendarBackVerified": false
+  }
+}

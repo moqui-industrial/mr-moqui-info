@@ -1,0 +1,15 @@
+{
+  "outOfOffice": {
+    "run": "cargo test -p moqui-mail --lib automatic_reply",
+    "passed": 5,
+    "captured": "The real service built the MIME messages and delivered them to the test mail sink after commit. The test checked three recipients, internal/external body, Away subject, Auto-Submitted and In-Reply-To headers. An additional message from the same sender did not send another reply in the window. A sync test confirmed new incoming mail triggered an automatic reply.",
+    "scope": "Framework mail sink. Actual mail-account wizard, sync and out-of-office form sessions are separately recorded in the BOSS ledger."
+  },
+  "hostedMail": {
+    "run": "HostedMailAddress",
+    "passed": 3,
+    "coverage": "The ordinary user was refused a new hosted address and re-address; the holder created one. Other cases checked quota and identity grants.",
+    "priorReceipt": "2026-11-27-pass-2320/C/services.txt, lines 179\u2013181",
+    "currentRun": "All three HostedMailAddress cases also passed in the December 5 two-worker framework regression, 0.01s, 0.01s and 0.02s."
+  }
+}

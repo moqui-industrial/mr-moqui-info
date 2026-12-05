@@ -1,0 +1,45 @@
+{
+  "before": {
+    "launcherLinks": [
+      "campaign\nMarketing"
+    ],
+    "deliveryAnalysis": [
+      "Delivery analysis",
+      "Delivery analysis",
+      "Delivery analysis"
+    ],
+    "http": 200,
+    "commonsPreferences": 1
+  },
+  "end": {
+    "http": 200,
+    "errors": "",
+    "messages": "Membership ended"
+  },
+  "ended": {
+    "launcherLinks": [],
+    "deliveryAnalysis": [
+      "Delivery analysis",
+      "Error: User BOSS_MKT_ANALYST is not authorized for AT_SERVICE [ironstone.marketing.ContextServices.get#SharedContext] action view"
+    ],
+    "http": 403,
+    "commonsPreferences": 1
+  },
+  "restore": {
+    "http": 200,
+    "errors": "",
+    "messages": "Membership added"
+  },
+  "restored": {
+    "launcherLinks": [
+      "campaign\nMarketing"
+    ],
+    "deliveryAnalysis": [
+      "Delivery analysis",
+      "Delivery analysis",
+      "Delivery analysis"
+    ],
+    "http": 200,
+    "commonsPreferences": 1
+  }
+}

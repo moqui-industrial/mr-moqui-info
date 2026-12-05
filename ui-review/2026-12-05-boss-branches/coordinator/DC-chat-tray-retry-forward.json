@@ -1,0 +1,59 @@
+{
+  "common": [
+    {
+      "id": "BOSS_DEMO_CHAT_TEAM",
+      "name": "Team",
+      "encrypted": false
+    },
+    {
+      "id": "BOSS_DEMO_CHAT_JOE",
+      "name": "Joe Developer",
+      "encrypted": false
+    },
+    {
+      "id": "BOSS_DEMO_CHAT_GENERAL",
+      "name": "General",
+      "encrypted": false
+    }
+  ],
+  "stickerId": "100000",
+  "tray": {
+    "panel": true,
+    "room": "BOSS_DEMO_CHAT_TEAM"
+  },
+  "before": {
+    "online": false,
+    "result": null
+  },
+  "after": {
+    "eventSeq": 5,
+    "clientRef": "cmxan3l7zf3bp3j"
+  },
+  "replay": {
+    "eventSeq": 5
+  },
+  "forward": {
+    "attachment": "100001",
+    "sourceSeq": 6,
+    "forwardedSeq": 10,
+    "forwardOf": {
+      "senderUserId": "EX_JOHN_DOE",
+      "senderName": "John Doe",
+      "sentDate": 1796488887744,
+      "body": "<p>DC18 attachment</p>",
+      "bodyText": "DC18 attachment"
+    }
+  },
+  "recipient": {
+    "foundForward": true,
+    "fileReadable": true,
+    "status": 200,
+    "forwardedCopy": {
+      "forwardedAttachment": "100002",
+      "filename": "DC18-note.txt",
+      "http": 200,
+      "exactBytes": true,
+      "length": 26
+    }
+  }
+}

@@ -1,0 +1,443 @@
+{
+  "release": "framework e564c8723; BOSS d865ed77",
+  "mode": "Ordinary Chromium screens on isolated loopback databases. Invoice sends used capture_sends, no external mail.",
+  "activities": {
+    "ACC-01": {
+      "find": {
+        "initial": "Saved Finds\nclose\n\nApply a saved find below. Updating replaces its filters with the current search.\n\nClear Current Find\nSave current filters\nDescription\nSave New Find",
+        "actions": [
+          "close",
+          "Save New Find"
+        ],
+        "saved": "Saved Finds\nclose\n\nApply a saved find below. Updating replaces its filters with the current search.\n\nClear Current Find\nAudit USD receivables\nUpdate to Current\nMake Default\nDelete\nSave current filters\nDescription\nSave New Find",
+        "reopened": {
+          "url": "http://operations.localhost:18286/qapps/Accounting/Receivables/Invoices?formListFindId=100000",
+          "page": "Invoices\nBilling queue\nReceivables workbench\nStatements\nCollections\nDunning\nRecurring invoices\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nChoose organization\nInvoices\nopen_in_new\nNew invoice\nDraft\nUnpaid\nOverdue\nCredits\nAll\nbar_chart\nSummary\narrow_drop_down\nAll\nexpand_less\nview_list\ncalendar_month\nsear"
+        }
+      },
+      "quick": [
+        {
+          "user": "finance.ar",
+          "screen": "NewInvoice",
+          "first": {
+            "text": "New invoice\n\nThe invoice starts as a draft; add its lines, then approve it.\n\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nCustomer\narrow_drop_down\nDescription\nCurrency\narrow_drop_down\nCreate draft invoice",
+            "inputs": [
+              [
+                "",
+                ""
+              ],
+              [
+                "",
+                ""
+              ],
+              [
+                "description",
+                ""
+              ],
+              [
+                "",
+                ""
+              ]
+            ],
+            "width": 390,
+            "viewport": 390
+          },
+          "second": {
+            "text": "New invoice\n\nThe invoice starts as a draft; add its lines, then approve it.\n\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nCustomer\narrow_drop_down\nDescription\nCurrency\narrow_drop_down\nCreate draft invoice",
+            "inputs": [
+              [
+                "",
+                ""
+              ],
+              [
+                "",
+                ""
+              ],
+              [
+                "description",
+                ""
+              ],
+              [
+                "",
+                ""
+              ]
+            ],
+            "width": 390,
+            "viewport": 390
+          }
+        },
+        {
+          "user": "finance.ap",
+          "screen": "NewBill",
+          "first": {
+            "text": "New bill\n\nThe bill starts as a draft; add its lines, then approve it.\n\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nSupplier\narrow_drop_down\nDescription\nCurrency\narrow_drop_down\nCreate draft bill",
+            "inputs": [
+              [
+                "",
+                ""
+              ],
+              [
+                "",
+                ""
+              ],
+              [
+                "description",
+                ""
+              ],
+              [
+                "",
+                ""
+              ]
+            ],
+            "width": 390,
+            "viewport": 390
+          },
+          "second": {
+            "text": "New bill\n\nThe bill starts as a draft; add its lines, then approve it.\n\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nSupplier\narrow_drop_down\nDescription\nCurrency\narrow_drop_down\nCreate draft bill",
+            "inputs": [
+              [
+                "",
+                ""
+              ],
+              [
+                "",
+                ""
+              ],
+              [
+                "description",
+                ""
+              ],
+              [
+                "",
+                ""
+              ]
+            ],
+            "width": 390,
+            "viewport": 390
+          }
+        },
+        {
+          "user": "finance.gl",
+          "screen": "NewEntry",
+          "first": {
+            "text": "New journal entry\n\nThe entry starts as a draft; add its lines, then review and post it.\n\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nDescription\nevent\nDate\naccess_time\nCreate draft entry",
+            "inputs": [
+              [
+                "",
+                ""
+              ],
+              [
+                "description",
+                ""
+              ],
+              [
+                "transactionDate",
+                "____-__-__ __:__"
+              ]
+            ],
+            "width": 390,
+            "viewport": 390
+          },
+          "second": {
+            "text": "New journal entry\n\nThe entry starts as a draft; add its lines, then review and post it.\n\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nDescription\nevent\nDate\naccess_time\nCreate draft entry",
+            "inputs": [
+              [
+                "",
+                ""
+              ],
+              [
+                "description",
+                ""
+              ],
+              [
+                "transactionDate",
+                "____-__-__ __:__"
+              ]
+            ],
+            "width": 390,
+            "viewport": 390
+          }
+        },
+        {
+          "user": "finance.treasury",
+          "screen": "NewPayment",
+          "first": {
+            "text": "Direction\nIncoming receipt\narrow_drop_down\nCounterparty\narrow_drop_down\nAmount\nCurrency\nUnited States Dollar\ncancel\narrow_drop_down\nevent\nPayment date\nInstrument\narrow_drop_down\nOrganization method\narrow_drop_down\nCounterparty method\nReference\nComments\nCreate payment",
+            "inputs": [
+              [
+                "",
+                ""
+              ],
+              [
+                "",
+                ""
+              ],
+              [
+                "amount",
+                ""
+              ],
+              [
+                "",
+                ""
+              ],
+              [
+                "effectiveDate",
+                "2026-12-05"
+              ],
+              [
+                "",
+                ""
+              ],
+              [
+                "",
+                ""
+              ],
+              [
+                "",
+                ""
+              ],
+              [
+                "referenceNumber",
+                ""
+              ]
+            ],
+            "width": 390,
+            "viewport": 390
+          },
+          "second": {
+            "text": "Direction\nIncoming receipt\narrow_drop_down\nCounterparty\narrow_drop_down\nAmount\nCurrency\nUnited States Dollar\ncancel\narrow_drop_down\nevent\nPayment date\nInstrument\narrow_drop_down\nOrganization method\narrow_drop_down\nCounterparty method\nReference\nComments\nCreate payment",
+            "inputs": [
+              [
+                "",
+                ""
+              ],
+              [
+                "",
+                ""
+              ],
+              [
+                "amount",
+                ""
+              ],
+              [
+                "",
+                ""
+              ],
+              [
+                "effectiveDate",
+                "2026-12-05"
+              ],
+              [
+                "",
+                ""
+              ],
+              [
+                "",
+                ""
+              ],
+              [
+                "",
+                ""
+              ],
+              [
+                "referenceNumber",
+                ""
+              ]
+            ],
+            "width": 390,
+            "viewport": 390
+          }
+        }
+      ]
+    },
+    "ACC-03": {
+      "account": "672000000",
+      "input": "Assignment from 2030-01-01, posting date 2026-12-05",
+      "journalReview": "Chart of accounts\nJournal entry\nJournal entries\nTransaction entries\nJournal batches\nJournal templates\n100102\nJournal entry 100102\n\n2026-12-05 15:49 · Debits $5.00 · Credits $5.00 · Difference $0.00\n\nDraft\nfact_check\nReview posting\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nPosting review\nexpand_less\n\nPosts to the books of Accounting Demo Company on 2026-12-05, in USD: Debits $5.00 · Credits $5.00 · Difference $0.00.\n\nCheck\n\t\nFinding\n\n\nACCOUNT_INACTIVE\n\t\nAccount 672000000 is not active for this organization and date\nPosting reason\nPost entry\n",
+      "authority": "finance.gl"
+    },
+    "ACC-04": {
+      "actor": "finance.gl",
+      "initial": "Chart of accounts\nJournal entries\nTransaction entries\nJournal batches\nJournal templates\nJournal batches\nadd\nNew journal batch\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nSearch\nFind\nBatch review: 1 ready, 0 posted, 1 not ready\nexpand_less\nEntry\n\t\nState\n\t\nResult\n\n\n100051\n\t\nReady\n\t\n\n\n100052\n\t\nNot ready\n\t\nPosting reason\nPost 1 ready\n",
+      "mixed": "Chart of accounts\nJournal entries\nTransaction entries\nJournal batches\nJournal templates\nJournal batches\nadd\nNew journal batch\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nSearch\nFind\nBatch review: 0 ready, 1 posted, 1 not ready\nexpand_less\nEntry\n\t\nState\n\t\nResult\n\n\n100051\n\t\nPosted\n\t\nPosted\n\n\n100052\n\t\nNot ready\n\t\nError: Posting inputs changed; preview again\n",
+      "creditCorrected": "\nview_column\nColumns\ndownload\nExport\narrow_drop_down\nChanged\n\t\nBy\n\t\nRecord\n\t\nField\n\t\nWas\n\t\nNow\n\n\n2026-12-05 15:49\n\t\nFinance Gl\n\t\nLine 02\n\t\nAmount\n\t\n9\n\t\n10\n\n\n2026-12-05 15:42\n\t\nFinance Gl\n\t\nEntry\n\t\nIs Posted\n\t\n\t\nN",
+      "secondReview": "Chart of accounts\nJournal entries\nTransaction entries\nJournal batches\nJournal templates\nJournal batches\nadd\nNew journal batch\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nSearch\nFind\nBatch review: 1 ready, 0 posted, 0 not ready\nexpand_less\nEntry\n\t\nState\n\t\nResult\n\n\n100052\n\t\nReady\n\t\nPosting reason\nPost 1 ready\n",
+      "secondResult": "Chart of accounts\nJournal entries\nTransaction entries\nJournal batches\nJournal templates\nJournal batches\nadd\nNew journal batch\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nSearch\nFind\nBatch review: 0 ready, 1 posted, 0 not ready\nexpand_less\nEntry\n\t\nState\n\t\nResult\n\n\n100052\n\t\nPosted\n\t\nPosted\n",
+      "newVersion": "Chart of accounts\nJournal entries\nTransaction entries\nJournal batches\nJournal templates\nJournal templates\nadd\nNew journal template\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nSearch\nFind\nview_column\nColumns\ndownload\nExport\narrow_drop_down\n1-2 / 2\nTemplate\n\t\nID\n\t\nEffective from\n\t\nState\n\n\nAudit cash allocation\n\t\n100000\n\t\n2026-12-05 15:42\n\t\nPublished\n\n\nAudit cash allocation\n\t\n100051\n\t\n2026-12-05 15:47\n\t\nDraft\n1-2 / 2\n100051\nAudit cash allocation\n\nEffective from 2026-12-05 15:47\n\nDraft\npublish\nValidate and publish\nmore_horiz\nMore\narrow_drop_down\nAccount\n\t\nSide\n\t\nAmount\n\t\nAmount parameter\n\t\n\n\n111100000 General Checking Account\n\t\nDebit\n\t\n$5.00\n\t\n\t\nedit\nEdit\ndelete\nRemove\n\n\n672000000 Depreciation - Equipment\n\t\nCredit\n\t\n$5.00\n\t\n\t\nedit\nEdit\ndelete\nRemove",
+      "createdFromPublished": "http://operations.localhost:18291/qapps/Accounting/GeneralLedger/JournalEntryDetail?organizationPartyId=BOSS_ACCT_ORG&pageIndex=0&recordId=100102",
+      "draftTotals": "Chart of accounts\nJournal entry\nJournal entries\nTransaction entries\nJournal batches\nJournal templates\n100102\nJournal entry 100102\n\n2026-12-05 15:49 · Debits $5.00 · Credits $5.00 · Difference $0.00\n\nDraft\nfact_check\nReview posting\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\n"
+    },
+    "ACC-05": {
+      "actor": "finance.admin",
+      "copyTarget": "Overview\nPreferences\nPosting defaults\nPayment terms\nCurrencies\nPayment methods\nDocument settings\nCosting policies\nMatch policies\nCollection policies\nSetup\nAccounting preferences\nOrganization\nAccounting Demo Startup\ncancel\narrow_drop_down\nChoose organization\nBase currency\nUnited States Dollar\ncancel\narrow_drop_down\nDefault due term\nNet 30 days\ncance",
+      "copyResult": [
+        "check_circleSubmit successfulX2"
+      ],
+      "copyConfirmation": "Confirm action\nCopy the missing setup? 498 existing entries stay as they are.\nCancel\nConfirm",
+      "firstConflictRows": "\nCopy the missing configuration of\nAccounting Demo Company\ncancel\narrow_drop_down\nPreview the copy\n498 existing entries stay as they are\nexpand_less\nKind\n\t\nExisting entry\n\n\npreferences\n\t\nBOSS_ACCT_NEWCO\n\n\nassignment\n\t\n139100000\n\n\nassignment\n\t\n141300000\n\n\nassignment\n\t\n120000000\n\n\nassignment\n\t\n149300000\n\n\nassignment\n\t\n121500000\n\n\nassignment\n\t\n122000000\n\n\nassignment\n\t\n124000000\n\n\nassignment\n\t\n125000000\n\n\nassignment\n\t\n212000000\n\n\nassignment\n\t\n216000000\n\n\nassignment\n\t\n13",
+      "lastConflictRows": "cialType\n\t\nDepositAccount\n\n\nfinancialType\n\t\nSupplierDeposit\n\n\nfinancialType\n\t\nEmployeeAdvance\n\n\nfinancialReason\n\t\nFatrPurchase\n\n\nfinancialReason\n\t\nFatrInitDeposit\n\n\nfinancialReason\n\t\nFatrReplenish\n\n\nfinancialReason\n\t\nFatrRefund\n\n\nfinancialReason\n\t\nFatrDisbursement\n\n\nfinancialReason\n\t\nFatrTransfer\n\n\nfinancialReason\n\t\nFatrCsCredit\n\n\nfinancialReason\n\t\nFatrErrorAdjust\nReason\nCopy missing configuration",
+      "availableGateways": [
+        "Local Test: Always Approves",
+        "Local Test, Declines Auth and Capture, Approves Release and Refund",
+        "Demonstration test gateway"
+      ],
+      "gatewayAfterReload": "\n\t\nBank Account\n\t\n•••• 6781\n\t\nDemonstration test gateway\n\t\nOpen\n\t\nedit\nEdit"
+    },
+    "ACC-07": {
+      "source": "BOSS_ACCT_AR_FINALIZED",
+      "created": {
+        "url": "http://operations.localhost:18291/qapps/Accounting/Receivables/InvoiceDetail?invoiceId=100051&organizationPartyId=BOSS_ACCT_ORG&recordId=100051",
+        "page": "Invoice\nInvoices\nBilling queue\nReceivables workbench\nStatements\nCollections\nDunning\nRecurring invoices\narrow_back\n Invoices\n100051\nCorrect five dollars on the original AR invoice\nIn-Process\nAnother Company Making Everything\n\n2026-12-05 15:50 · Due not set\n\ntask_alt\nFinalize invoice\nopen_in_new\nFinalize and send\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nInvoice total\n$5.00\nApplied\n$0.00\nUnpaid\n$5.00\nOverview\nItems and taxes\nPayments and credits\nOrders\nShipments\nBudget details\nGeneral ledger\nFiles\nConversation\nHistory\nOverview\nexpand_less\nFrom\nCustomer\nInvoice date\nDue\nReference\nDescription\nMessage",
+        "messages": [
+          "check_circleSubmit successfulX"
+        ]
+      },
+      "arConfirmation": "Confirm action\nFinalize invoice 100051 for $5.00?\nCancel\nConfirm",
+      "arRefusal": [
+        "warningError: PERMISSION_DENIED: INVOICE_APPROVE authority is requiredX"
+      ],
+      "separateApprover": {
+        "buttons": [
+          "arrow_back Invoices",
+          "Another Company Making Everything",
+          "task_alt Approve invoice",
+          "print Print",
+          "print Print",
+          "more_horizMorearrow_drop_down",
+          "expand_less"
+        ],
+        "page": "Invoice\nInvoices\nBilling queue\nReceivables workbench\nStatements\nCollections\nDunning\nRecurring invoices\narrow_back\n Invoices\n100051\nCorrect five dollars on the original AR invoice\nFinalized\nAnother Company Making Everything\n\n2026-12-05 15:50 · Due not set\n\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nInvoice total\n$5.00\nApplied\n$0.00\nUnpaid\n$5.00\nOverview\nItems and taxes\nPayments and credits\nOrders\nShipments\nBudget details\nGeneral ledger\nFiles\nConversation\nHistory\nOverview\nexpand_less\nFrom\nCustomer\nInvoice date\nDue\nReference\nDescription\nMessage",
+        "messages": [
+          "check_circleSubmit successfulX"
+        ]
+      }
+    },
+    "ACC-08": {
+      "selection": "Invoice batch\nInvoices\nBilling queue\nReceivables workbench\nStatements\nCollections\nDunning\nRecurring invoices\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nChoose organization\narrow_back\n Invoices\nSelected invoices\n\nCheck each customer, amount and recipient. A failed invoice leaves the others to go on.\n\nInvoices\ndownload\nExport\nexpand_less\nInvoice\n\t\nCustomer\n\t\nTotal\n\t\nStatus\n\t\nRecipients\n\t\nNote\n\n\nBOSS_ACCT_AR_FINALIZED\n\t\nAnother Company Making Everything\n\t\n$125.00\n\t\nSent\n\t\nbilling.acme@test.com\n\t\n\n\nBOSS_ACCT_INVOICE\n\t\nAnother Company Making Everything\n\t\n$125.00\n\t\nIn-Process\n\t\nbilling.acme@test.com\n\t\nSend or print\nexpand_less\nAction\nSend\narrow_drop_down\nRecipients\nProcess 2 invoices",
+      "change": [
+        "check_circleSubmit successfulX"
+      ],
+      "result": "Invoice batch\nInvoices\nBilling queue\nReceivables workbench\nStatements\nCollections\nDunning\nRecurring invoices\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nChoose organization\narrow_back\n Invoices\nSelected invoices\n\nCheck each customer, amount and recipient. A failed invoice leaves the others to go on.\n\nInvoices\ndownload\nExport\nexpand_less\nInvoice\n\t\nCustomer\n\t\nTotal\n\t\nStatus\n\t\nRecipients\n\t\nNote\n\n\nBOSS_ACCT_AR_FINALIZED\n\t\nAnother Company Making Everything\n\t\n$125.00\n\t\nSent\n\t\nbilling.acme@test.com\n\t\n\n\nBOSS_ACCT_INVOICE\n\t\nAnother Company Making Everything\n\t\n$125.00\n\t\nIn-Process\n\t\nbilling.acme@test.com\n\t\nSend or print\nexpand_less\nAction\nSend\narrow_drop_down\nRecipients\nProcess 2 invoices\nResults\nSend again\nexpand_less\nInvoice\n\t\nRecipient\n\t\nOutcome\n\t\nFailure\n\t\nSent\n\t\nOutput\n\n\nBOSS_ACCT_AR_FINALIZED\n\t\nfinance-review@example.invalid\n\t\nQueued for delivery\n\t\n\t\n\t\n \n\n\nBOSS_ACCT_INVOICE\n\t\n\t\nFailed\n\t\nSTALE_REVISION: Invoice changed; reload before sending\n\t\n\t\n ",
+      "messages": [
+        "priority_highBOSS_ACCT_INVOICE: STALE_REVISION: Invoice changed; reload before sendingX",
+        "check_circleBOSS_ACCT_AR_FINALIZED: sent to 1 of 1 recipientX"
+      ],
+      "retained": "Invoice batch\nInvoices\nBilling queue\nReceivables workbench\nStatements\nCollections\nDunning\nRecurring invoices\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nChoose organization\narrow_back\n Invoices\nSelected invoices\n\nCheck each customer, amount and recipient. A failed invoice leaves the others to go on.\n\nInvoices\ndownload\nExport\nexpand_less\nInvoice\n\t\nCustomer\n\t\nTotal\n\t\nStatus\n\t\nRecipients\n\t\nNote\n\n\nBOSS_ACCT_AR_FINALIZED\n\t\nAnother Company Making Everything\n\t\n$125.00\n\t\nSent\n\t\nbilling.acme@test.com\n\t\n\n\nBOSS_ACCT_INVOICE\n\t\nAnother Company Making Everything\n\t\n$125.00\n\t\nIn-Process\n\t\nbilling.acme@test.com\n\t\nSend or print\nexpand_less\nAction\nSend\narrow_drop_down\nRecipients\nProcess 2 invoices\nResults\nSend again\nexpand_less\nInvoice\n\t\nRecipient\n\t\nOutcome\n\t\nFailure\n\t\nSent\n\t\nOutput\n\n\nBOSS_ACCT_AR_FINALIZED\n\t\nfinance-review@example.invalid\n\t\nQueued for delivery\n\t\n\t\n\t\n \n\n\nBOSS_ACCT_INVOICE\n\t\n\t\nFailed\n\t\nSTALE_REVISION: Invoice changed; reload before sending\n\t\n\t\n ",
+      "retry": "Invoice batch\nInvoices\nBilling queue\nReceivables workbench\nStatements\nCollections\nDunning\nRecurring invoices\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nChoose organization\narrow_back\n Invoices\nSelected invoices\n\nCheck each customer, amount and recipient. A failed invoice leaves the others to go on.\n\nInvoices\ndownload\nExport\nexpand_less\nInvoice\n\t\nCustomer\n\t\nTotal\n\t\nStatus\n\t\nRecipients\n\t\nNote\n\n\nBOSS_ACCT_INVOICE\n\t\nAnother Company Making Everything\n\t\n$125.00\n\t\nSent\n\t\nbilling.acme@test.com\n\t\nSend or print\nexpand_less\nAction\nSend\narrow_drop_down\nRecipients\nProcess 1 invoices\nResults\nSend again\nexpand_less\nInvoice\n\t\nRecipient\n\t\nOutcome\n\t\nFailure\n\t\nSent\n\t\nOutput\n\n\nBOSS_ACCT_INVOICE\n\t\nfinance-review@example.invalid\n\t\nQueued for delivery\n\t\n\t\n\t\n ",
+      "retryMessages": [
+        "check_circleBOSS_ACCT_INVOICE: sent to 1 of 1 recipientX"
+      ]
+    },
+    "ACC-11": {
+      "actor": "finance.ap",
+      "paidRow": "BOSS_ACCT_1099_NOTIN_BILL",
+      "heldRow": "BOSS_ACCT_BILL_OVER",
+      "review": "Place a hold on the selected bills\nclose\nReason\narrow_drop_down\nevent\nReview on\nNote\nPlace hold",
+      "perBillResult": [
+        "check_circle1 of 2 bills heldX",
+        "priority_highBill BOSS_ACCT_1099_NOTIN_BILL: Error: HOLD_STATE_INVALID: A cancelled or paid bill is not heldX"
+      ],
+      "heldRegister": "Bills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nChoose organization\nBills\nadd\nNew bill\nupload_file\nUpload bill\nIncoming\nAwaiting approval\nHeld\nApproved\nDue\nOverdue\nCredits\nAll\nBills on hold\nexpand_less\n1-3 / 3\nBill\n\t\nSupplier\n\t\nHold\n\t\nPlaced by\n\t\nRelease\n\t\nUnpaid\n\n\nBOSS_ACCT_BILL_HELD\n\t\nAccounting Demo Supplier\n\t\nSupplier dispute\n\t\nJohn Doe · 2026-12-05 15:42\n\t\n\t\n$90.00\n\n\nBOSS_ACCT_BILL_DISPUTE\n\t\nAccounting Demo Supplier\n\t\nSupplier dispute\n\t\nJohn Doe · 2026-12-05 15:42\n\t\n\t\n$60.00\n\n\nBOSS_ACCT_BILL_OVER\n\t\nAccounting Demo Supplier\n\t\nMatch exception\n\t\nFinance Ap · 2026-12-05 15:49\n\t\n\t\n$3,500.00\n1-3 / 3"
+    },
+    "ACC-12": {
+      "actors": [
+        "finance.ap",
+        "finance.match"
+      ],
+      "legacyPreview": "Bills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\nLegacy matches\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nChoose organization\n\nLink earlier bills to their orders and receipts from the billing links and receipts they\nalready have. A line whose evidence points to more than one order line is named, not linked,\nand a quantity the evidence does not explain stays unmatched.\n\nSupplier\narrow_drop_down\nevent\nBills from\nevent\nBefore\nPreview links\nLines to link\n1\nAmbiguous\n0\nNo evidence\n1\nNot explained\n1\nlink\nLink bills\narrow_forward\nNext bills\nBill\n\t\nQuantity\n\t\nResult\n\t\nEvidence\n\n\nBOSS_ACCT_BILL_MATCH\nLine 01 · Supplies\n\t\n6\n\t\nLink\n\t\nLink 3 to order line BOSS_ACCT_PO_MATCH:01 receipt 100001\n\n\nBOSS_ACCT_BILL_MATCH\nLine 01 · Supplies\n\t\n6\n\t\nNot explained\n\t\n3 not explained; left unmatched\n\n\nBOSS_ACCT_BILL_PRICE\nLine 01 · Supplies\n\t\n4\n\t\nNo evidence\n\t\nNo billing link or receipt names this line",
+      "applyMessages": [
+        "check_circle1 bills linked from their evidenceX"
+      ],
+      "undoConfirm": "Confirm action\nUnapply the match of bill BOSS_ACCT_BILL_MATCH? Its billing links go back; a hold stays.\nCancel\nConfirm",
+      "undoMessages": [
+        "check_circleThe match of bill BOSS_ACCT_BILL_MATCH is undoneX"
+      ],
+      "reopened": "Bill\nBills\nPayables workbench\nExpense posting\nLegacy matches\nPayment runs\nLanded costs\narrow_back\n Bills\nBOSS_ACCT_BILL_MATCH\nSupplies SUPP-1101\nIncoming\nAccounting Demo Supplier\n\nSupplier reference SUPP-1101 · 2026-12-05 15:42 · Due 2027-01-04 15:42 · Net 30 days\n\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nBill total\n$48.00\nPaid\n$0.00\nUnpaid\n$48.00\nOverview\nItems and taxes\nHolds\nMatch\nPayments and credits\nOrders\nReceipts\nBudget details\nGeneral ledger\nFiles\nHistory\nMatch\nProposed · Exception\nPurchase order\narrow_drop_down\nFind sources\nBill lines\nexpand_less\nLine\n\t\nQuantity\n\t\nPrice\n\t\nMatched\n\t\nResult\n\n\n01 · Supplies\n\t\n6\n\t\n$8.00\n\t\n3\n\t\n3 of line 01 (6) is not matched, outside the quantity tolerance of match policy 100000\nOrder and receipt sources\nexpand_less\nOrder line\n\t\nReceipt\n\t\nAccepted\n\t\nIn quarantine\n\t\nBilled before\n\t\nLeft to bill\n\t\nOrder price\n\t\nMatched\n\t\nCheck\n\t\n\n\nBOSS_ACCT_PO_MATCH:01\nBill line 01\n\t\n100001 · 2026-12-05 15:42\n\t\n10\n\t\n0\n\t\n0\n\t\n10\n\t\n$8.00\n\t\nTo match\n\t\nWithin the policy\n\t\n\nApply match\nExceptions\nexpand_less\nException\n\t\nDetail\n\t\n\n\nQuantity variance · line 01\n\t\n3 of line 01 (6) is not matched, outside the quantity tolerance of match policy 100000\n\t\nHolds the bill\n\nQuantity in quarantine is left out until it is released. Inspection results are not\nrecorded yet, so no inspection is checked."
+    },
+    "ACC-15": {
+      "actor": "finance.treasury",
+      "before": "Bank accounts\nStatement import\nStatements\nOpen lines\nBank rules\nStored value\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nChoose organization\nBank rules\n\nRules suggest who a bank line is from or to; one set to reconcile needs one payment.\n\nopen_in_new\nAdd rule\nShow ended rules\nRules\nexpand_less\nPriority\n\t\nRule\n\t\nText in the line\n\t\nBank account\n\t\nDirection\n\t\nAmount\n\t\nParty\n\t\nState\n\t\n\n\n5\n\t\nAudit customer Alpha\n\t\nCustomer\n\t\nEvery bank account\n\t\nEither\n\t\nAny\n\t\n\t\nSuggests\n\t\nTest\nEdit\nEnd\n\n\n10\n\t\nPayment customer receipts\n\t\npayment customer\n\t\nEvery bank account\n\t\nMoney in\n\t\nAny\n\t\nPayment customer\n\t\nSuggests\n\t\nTest\nEdit\nEnd\n\n\n40\n\t\nAudit customer Beta\n\t\nCustomer\n\t\nEvery bank account\n\t\nEither\n\t\nAny\n\t\n\t\nSuggests\n\t\nTest\nEdit\nEnd",
+      "reorderedAfterReload": "Bank accounts\nStatement import\nStatements\nOpen lines\nBank rules\nStored value\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nChoose organization\nBank rules\n\nRules suggest who a bank line is from or to; one set to reconcile needs one payment.\n\nopen_in_new\nAdd rule\nShow ended rules\nRules\nexpand_less\nPriority\n\t\nRule\n\t\nText in the line\n\t\nBank account\n\t\nDirection\n\t\nAmount\n\t\nParty\n\t\nState\n\t\n\n\n1\n\t\nAudit customer Beta\n\t\nCustomer\n\t\nEvery bank account\n\t\nEither\n\t\nAny\n\t\n\t\nSuggests\n\t\nTest\nEdit\nEnd\n\n\n5\n\t\nAudit customer Alpha\n\t\nCustomer\n\t\nEvery bank account\n\t\nEither\n\t\nAny\n\t\n\t\nSuggests\n\t\nTest\nEdit\nEnd\n\n\n10\n\t\nPayment customer receipts\n\t\npayment customer\n\t\nEvery bank account\n\t\nMoney in\n\t\nAny\n\t\nPayment customer\n\t\nSuggests\n\t\nTest\nEdit\nEnd",
+      "testResult": "Bank accounts\nStatement import\nStatements\nOpen lines\nBank rules\nStored value\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nChoose organization\nBank rules\n\nRules suggest who a bank line is from or to; one set to reconcile needs one payment.\n\nopen_in_new\nAdd rule\nShow ended rules\nTest of Audit customer Beta\nClose test\nexpand_less\n\n1 open lines match; 0 would be reconciled, 1 are ambiguous. Nothing was changed.\n\nPosted\n\t\nAmount\n\t\nDescription\n\t\nPayments found\n\t\nResult\n\t\nWhy\n\n\n2026-12-05\n\t\n250.00\n\t\nPAYMENT CUSTOMER WIRE\n\t\n0\n\t\nAmbiguous\n\t\nMore than one rule matches with different parties\n"
+    },
+    "ACC-16": {
+      "actor": "finance.treasury",
+      "readback": "Statement\nBank accounts\nStatement import\nStatements\nOpen lines\nBank rules\nStored value\narrow_back\n Bank statements\n100000\nFebruary screen statement\nFinished\n\nOperating account · •••• 4321 · 2025-02-01 – 2025-02-28\n\nFinished on 2026-12-05 15:23\n\nprint\nPrint\nOpening\n$100.00\nCleared in\n$30.00\nCleared out\n$5.00\nClosing\n$125.00\nDifference\n$0.00\nLines to clear\n0\nBank lines of the period\nexpand_less\nsearch\nFind Options\n1-2 / 2\nPosted\n\t\nAmount\n\t\nDescription\n\t\nState\n\t\nMatched with\n\t\nCleared\n\t\n\n\n2025-02-03\n\t\n$30.00\n\t\n\t\nNot reconciled\n\t\nScreen spec\n\t\nCleared\n\t\n  \n\n\n2025-02-04\n\t\n-$5.00\n\t\n\t\nNot reconciled\n\t\nScreen spec\n\t\nCleared\n\t\n  \n1-2 / 2",
+      "offeredActions": [
+        "arrow_back Bank statements",
+        "print Print",
+        "print Print",
+        "expand_less",
+        "searchFind Options"
+      ],
+      "actualPrint": {
+        "url": "http://operations.localhost:18287/apps/Accounting/Banking/ReconciliationDetail?bankReconciliationId=100000&organizationPartyId=BOSS_ACCT_ORG&pageIndex=0&renderMode=html-print",
+        "title": "",
+        "text": "Bank statements\nFebruary screen statement\nOperating account · •••• 4321 · 2025-02-01 – 2025-02-28\nFinished on 2026-12-05 15:23\nPrint\nOPENING\n$100.00\n \nCLEARED IN\n$30.00\n \nCLEARED OUT\n$5.00\n \nCLOSING\n$125.00\n \nDIFFERENCE\n$0.00\n \nLINES TO CLEAR\n0\n1 - 2 / 2\nPosted\n\t\nAmount\n\t\nDescription\n\t\nState\n\t\nMatched with\n\t\nCleared\n\t\nActions\n\n\n2025-02-03\n\t\n$30.00\n\t\n\t\n\t\nScreen spec\n\t\nCleared\n\t\n\n\n2025-02-04\n\t\n-$5.00\n\t\n\t\n\t\nScreen spec\n\t\nCleared\n\t"
+      }
+    },
+    "ACC-17": {
+      "before": "Stored-value account\nBank accounts\nStatement import\nStatements\nOpen lines\nBank rules\nStored value\narrow_back\n Stored-value accounts\n100000\nScreen store credit\nActive\n\nCustomer Credit · Payment customer · USD\n\nopen_in_new\nDeposit\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nBalance\n$28.25\nAvailable\n$28.25\nTransactions\nexpand_less\n1-2 / 2\nDate\n\t\nType\n\t\nReason\n\t\nAmount\n\t\nBalance after\n\t\nPayment\n\n\n2026-12-05 15:30\n\t\nDeposit\n\t\nReplenishment\n\t\n$3.25\n\t\n$28.25\n\t\n \n\n\n2026-12-05 15:23\n\t\nDeposit\n\t\nReplenishment\n\t\n$25.00\n\t\n$25.00\n\t\n \n1-2 / 2",
+      "form": "Adjust Screen store credit\nclose\nAmount\nReason\narrow_drop_down\nevent\nDate\nAdjust",
+      "messages": [
+        "infoThe balance went from 28.25 to 25.00.X"
+      ],
+      "after": "Stored-value account\nBank accounts\nStatement import\nStatements\nOpen lines\nBank rules\nStored value\narrow_back\n Stored-value accounts\n100000\nScreen store credit\nActive\n\nCustomer Credit · Payment customer · USD\n\nopen_in_new\nDeposit\nprint\nPrint\nmore_horiz\nMore\narrow_drop_down\nBalance\n$25.00\nAvailable\n$25.00\nTransactions\nexpand_less\n1-3 / 3\nDate\n\t\nType\n\t\nReason\n\t\nAmount\n\t\nBalance after\n\t\nPayment\n\n\n2026-12-05 15:49\n\t\nAdjustment\n\t\nError Adjustment\n\t\n-$3.25\n\t\n$25.00\n\t\n \n\n\n2026-12-05 15:30\n\t\nDeposit\n\t\nReplenishment\n\t\n$3.25\n\t\n$28.25\n\t\n \n\n\n2026-12-05 15:23\n\t\nDeposit\n\t\nReplenishment\n\t\n$25.00\n\t\n$25.00\n\t\n \n1-3 / 3"
+    },
+    "ACC-18": {
+      "actor": "finance.ar",
+      "promise": [
+        "check_circlePromise recordedX"
+      ],
+      "overdueRow": "and_less\nsearch\nFind Options\nview_column\nColumns\nCustomer: Granite Peak Supply\nclear\nCustomer\n\t\nCollector\n\t\nOverdue\n\t\nOverdue amount\n\t\nOldest due\n\t\nDisputes\n\t\nLast contact\n\t\nNext action\n\t\nPromise\n\t\n\n\nGranite Peak Supply\n\t\nFinance Ar\n\t\n20 days · 1–30 days\n\t\n$380.00\n\t\n2026-11-15\n\t\n1 disputed\n\t\n2026-12-05 15:42\n\t\nCall Granite Peak about the installation invoice · 2026-12-06\n\t\nOpen · $10.00 by 2026-12-07\n\t\ncall\nRecord contact\nhandshake\nPromise to pay",
+      "contact": [
+        "infoTask Updated 100012 - Check Granite Peak promise - In Planning - P 5 - Phone CallViewX",
+        "infoTask Updated 100011 - Reached the customer · Granite Peak Supply - Complete - P 5 - Phone CallViewX",
+        "check_circleContact recorded; the next action is scheduledX",
+        "check_circlePromise recordedX"
+      ],
+      "today": "Today\nSaturday, Dec 5\nDue today\n1\ncall\nCheck Granite Peak promise\nToday ·Granite Peak Supply\ncheck\nsnooze\nevent_repeat\nAdd a task for today\nadd\nAdd\nOpen in Commons",
+      "followedTask": "http://operations.localhost:18291/qapps/Commons/Tasks/TaskDetail?workEffortId=100012",
+      "task": "arrow_back\n Tasks\nCheck Granite Peak promise\nTask 100012 · Phone Call\nIn Planning\nchevron_right\nIn Progress\nchevron_right\nComplete\nBegin\nComplete\nCancel\nDue\nToday\nPriority\nNormal (5)\nAssignees\nFA\nFinance Ar\nToday\ntoday\nOn your Today\nperson_add\nReassign\nevent\nSet due\nmore_horiz\nMore\narrow_drop_down\nOverview\nSub-tasks\nTime\nFiles\nDetails\nedit\nEdit\nexpand_less\n\nConfirmed the promised payment by phone\n\nStatus\nPurpose\nLinked records\nexpand_less\ncorporate_fare\nGranite Peak Supply\nOrganization · BOSS_ACCT_COLLECT\nId BOSS_ACCT_COLLECT\nPeople\nexpand_less\nFinance Ar (you)\n\t\nOwner\n\t\n\n\nFinance Ar (you)\n\t\nAssignee\n\t\nAssigned\nopen_in_new\nChatter\nTask 100012\nforum\nexpand_less\nMessage\nNote\nActivity\nInternal note\nformat_bold\nformat_italic\nlink\nformat_list_bulleted\ncode\n\n\n\n\nedit_note\nLog\nOnly people who can "
+    },
+    "ACC-22": {
+      "actor": "finance.admin",
+      "form": "A new version of Forklifts\nclose\nUseful life (years)\nResidual\nBook method\nStraight Line\ncancel\narrow_drop_down\nevent\nStarts\naccess_time\nReason\nSave version",
+      "first": [
+        "check_circleSubmit successfulX"
+      ],
+      "second": [
+        "warningError: CLASS_OVERLAP: Another version of this class covers these dates; start a new version of it or end itX"
+      ],
+      "secondFormRetained": "A new version of Forklifts\nclose\nUseful life (years)\nResidual\nBook method\nStraight Line\ncancel\narrow_drop_down\nevent\nStarts\naccess_time\nReason\nSave version",
+      "register": "Assets\nAsset classes\nDepreciation\nAsset classes\nadd\nAdd class\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nClass\narrow_drop_down\nShow\narrow_drop_down\nFind\nview_column\nColumns\n1-3 / 3\nClass\n\t\nAsset type\n\t\nLife (years)\n\t\nResidual\n\t\nBook method\n\t\nTax method\n\t\nAccounts\n\t\nStarts\n\t\nEnds\n\t\nState\n\t\n\n\nForklifts\n\t\nEquipment\n\t\n7\n\t\n5%\n\t\nStraight Line\n\t\n\t\nAsset type defaults\n\t\n2026-12-05\n\t\n\t\nIn effect\n\t\nedit\nNew version\nevent_busy\nEnd\n\n\nForklifts\n\t\nEquipment\n\t\n8\n\t\n5%\n\t\nStraight Line\n\t\n\t\nAsset type defaults\n\t\n2020-01-01 06:00\n\t\n2026-12-05\n\t\nEnded\n\t\n\n\nTrucks\n\t\nEquipment\n\t\n5\n\t\n10%\n\t\nStraight Line\n\t\n\t\nAsset type defaults\n\t\n2020-01-01 06:00\n\t\n\t\nIn effect\n\t\nedit\nNew version\nevent_busy\nEnd\n1-3 / 3"
+    },
+    "ACC-25": {
+      "actor": "finance.admin",
+      "form": "A new version of Utah sales tax 6.1%\nclose\nNew rate (percent)\nevent\nStarts\naccess_time\nReason\nSave version",
+      "first": [
+        "check_circleSubmit successfulX"
+      ],
+      "second": [
+        "warningRATE_OVERLAP: Another rate of this authority and scope covers these dates; replace or end itX"
+      ],
+      "secondFormRetained": "A new version of Utah sales tax 6.1%\nclose\nNew rate (percent)\nevent\nStarts\naccess_time\nReason\nSave version",
+      "register": "Authorities\nRates\nStatements\nTax rates\ncalculate\nSimulate\nadd\nAdd rate\nOrganization\nAccounting Demo Company\ncancel\narrow_drop_down\nAuthority\narrow_drop_down\nShow\narrow_drop_down\nFind\nview_column\nColumns\ndownload\nExport\narrow_drop_down\n1-2 / 2\nAuthority\n\t\nRate\n\t\nApplies to\n\t\nShipping\n\t\nStarts\n\t\nEnds\n\t\nState\n\t\n\n\nUtah sales tax\n\t\n6.35%\n\t\nAll sales\n\t\nTaxed\n\t\n2026-12-05 15:51\n\t\n\t\nCurrent\n\t\nedit\nNew version\nevent_busy\nEnd\n\n\nUtah sales tax\n\t\n6.1%\n\t\nAll sales\n\t\nTaxed\n\t\n2020-01-01\n\t\n2026-12-05 15:51\n\t\nEnded\n\t\n1-2 / 2"
+    },
+    "ACC-26": {
+      "actors": [
+        "finance.gl",
+        "finance.approve"
+      ],
+      "budget": "100000",
+      "prompt": "Confirm action\nApprove budget 100000, Audit separate approval, for $450.00? Its amounts then change only by a revision.\nCancel\nConfirm",
+      "first": [
+        "check_circleBudget 100000 approvedX"
+      ],
+      "second": [
+        "warningError: STATE_TRANSITION_INVALID: Only a draft budget is approvedX"
+      ],
+      "retained": "Budget\nBudgets\nControls\narrow_back\n Budgets\n100000\nAudit separate approval\nApproved\n\nAccounting Demo Company · ACCTDEMO FY2027q01 · Operating · As approved\n\nTotal $450.00\n\nmore_horiz\nMore\narrow_drop_down\nAmounts\nexpand_less\nAccount\n\t\nPeriod total\n\t\nBy period\n\t\n\n\n110000000 — Cash and Equivalent Asset\n\t\n$450.00\n\t\nACCTDEMO FY2027m01 $150.00 · ACCTDEMO FY2027m02 $150.00 · ACCTDEMO FY2027m03 $150.00\n\t\nRevisions\nexpand_less\nRevision\n\t\nWhen\n\t\nBy\n\t\nReason\n\t\nPDF\n\n\nApproved\n\t\n2026-12-05 15:53\n\t\nFinance Approve\n\t\nApproved\n\t\npicture_as_pdf\n PDF"
+    }
+  }
+}

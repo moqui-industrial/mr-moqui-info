@@ -1,0 +1,36 @@
+{
+  "system": "Linux; 60 GiB physical RAM. /tmp mounted as tmpfs, repository on ext4.",
+  "availableGiB": {
+    "09:10": 37.79,
+    "09:40": 5.52,
+    "10:00": 1.36,
+    "10:05 after stopping idle servers": 28,
+    "10:58 after last manual review fixture stopped": 40
+  },
+  "kernelOomKillsAt10_05": 0,
+  "observation": "Seven coordinator fixture servers were stopped together, as were the completed servers in the three other reviewer lanes. The four application regression workers were still running when available memory recovered.",
+  "temporarySpaceUsedGiB": {
+    "beforeCleanup": "20",
+    "afterStoppingMostServers": "11",
+    "afterFinalAccountingServerStopped": "about 5",
+    "10:58": 4.5
+  },
+  "storageVerification": {
+    "databaseFilesystem": "ext4",
+    "database": "target/on-disk-ui-review-fixture-location-long-check/runtime/tmp/mt-1763374-377bfbbca5f571f0/db/embedded/data",
+    "socketDirectory": "/tmp/moqui-pg-f430a9bbcea10a47",
+    "ready": true,
+    "removedOnExit": true,
+    "socketRemovedOnExit": true
+  },
+  "retainedLegacyFixtures": {
+    "count": 6,
+    "size": "about 2.3 GiB total",
+    "reason": "Six December 4 fixtures have the explicit keep marker, and all six original process IDs were absent. Their retained files still occupy the previous /tmp mount."
+  },
+  "finalReviewServer": {
+    "site": "loopback port 18473",
+    "runtime": "target/branch-media-runtime",
+    "shutdown": "SIGINT after all four reviewers released it; process exited and runtime/tmp was empty."
+  }
+}

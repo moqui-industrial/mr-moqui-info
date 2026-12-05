@@ -1,0 +1,47 @@
+{
+  "activity": "ACC-18",
+  "date": "2026-12-05",
+  "fixture": "Disposable local Accounting demo company, Summit Retail sales order BOSS_ACCT_SO_HELD, line 01. Unit price USD 25, credit limit USD 100.",
+  "method": "Independent Chromium sessions through the mounted Accounting, Sales and Admin screens.",
+  "setup": {
+    "initialSalesAccess": "sales.approver and sales.change saw the unavailable record before organizational membership.",
+    "membership": "Admin added both as temporary Agent members of Accounting Demo Company. Both members were ended and verified absent from the reopened current membership list after the check."
+  },
+  "initialAccountingHold": {
+    "route": "/qapps/Accounting/Records/OrderDetail?orderId=BOSS_ACCT_SO_HELD&organizationPartyId=BOSS_ACCT_ORG",
+    "visibleText": "Order BOSS_ACCT_SO_HELD\nSales order · Summit Retail · $250.00\nHeld\nOn hold · 1\nexpand_less\nHold\nWhy\nPlaced\nCredit\nCredit hold for Summit Retail: exposure $250.00 is over the limit $100.00\n2026-12-05 16:47 · John Doe\nRelease hold\nItems\nexpand_less\nItem\nOrdered\nAccepted\nBilled\nAmount\nAccounting demo office supplies\n10\n0\n0\n$250.00\nInvoices and payments\nexpand_less\nInvoice\nTotal\nStatus\nNothing is invoiced for this order.\nPayment\nAmount\nStatus\nFulfillment\nexpand_less\nShipment\nStatus\nNo shipments for this order.\nHistory\nexpand_less\nWhen\nStatus\n2026-12-05 16:47\nPlaced by Customer → Held\n2026-12-05 16:47\nOpen (Tentative) → Placed by Customer\n2026-12-05 16:47\nOpen (Tentative)"
+  },
+  "release": {
+    "actor": "finance.approve",
+    "action": "Release hold",
+    "reason": "ACC-18 demo review approves the original exposure on this order",
+    "freshAccountingRead": {
+      "route": "/qapps/Accounting/Records/OrderDetail?orderId=BOSS_ACCT_SO_HELD&organizationPartyId=BOSS_ACCT_ORG",
+      "visibleText": "Order BOSS_ACCT_SO_HELD\nSales order · Summit Retail · $250.00\nPlaced by Customer\nItems\nexpand_less\nItem\nOrdered\nAccepted\nBilled\nAmount\nAccounting demo office supplies\n10\n0\n0\n$250.00\nInvoices and payments\nexpand_less\nInvoice\nTotal\nStatus\nNothing is invoiced for this order.\nPayment\nAmount\nStatus\nFulfillment\nexpand_less\nShipment\nStatus\nNo shipments for this order.\nHistory\nexpand_less\nWhen\nStatus\n2026-12-05 16:49\nHeld → Placed by Customer\n2026-12-05 16:47\nPlaced by Customer → Held\n2026-12-05 16:47\nOpen (Tentative) → Placed by Customer\n2026-12-05 16:47\nOpen (Tentative)"
+    }
+  },
+  "salesChange": {
+    "salesChangeId": "100011",
+    "line": "01",
+    "requestedBy": "sales.change",
+    "request": {
+      "route": "/qapps/Sales/Orders/OrderChanges?organizationPartyId=BOSS_ACCT_ORG&state=all",
+      "visibleText": "Orders\nChanges\nOrder changes\nTo decide\nApproved\nApplied\nStale\nAll\nsearch\nFind Options\nOrganization: Accounting Demo Company\nclear\nChange\nOrder\nCustomer\nChange\nLines\nAsked by\nDecision\nConflict\nState\n100011\nBOSS_ACCT_SO_HELD\nSummit Retail\nQuantity increase\nNew quantity 12 × BOSS_ACCT_SUPPLY · Accounting demo office supplies (line 01)\nSales Change operator · 2026-12-05 16:51\nRequested"
+    },
+    "decisionActor": "sales.approver",
+    "decision": {
+      "route": "/qapps/Sales/Orders/OrderChangeDetail?requestId=100011",
+      "visibleText": "Order change\nOrders\nChanges\nOrder change 100011\nOrder BOSS_ACCT_SO_HELD\nQuantity increase · Summit Retail · Accounting Demo Company · asked 2026-12-05 16:51 by Sales Change operator\nApproved\nmore_horiz\nMore\narrow_drop_down\nProposal\nexpand_less\nACC-18 demo review increases the same sales order to twelve units\nRevision of 2026-12-05 16:51 · made against order revision 6 · customer consent: ACC18-local-demo-agreement\nDecisions · 1\nexpand_less\nDecision\nBy\nWhen\nRevision\nHolds until\nReason\nApproved\nSales Approver\n2026-12-05 16:51\n2026-12-05 16:51\n2026-12-12 16:51\nACC-18 demo independent order change decision\nImpact\nexpand_less\nLine\nChange\nProduct\nBefore\nAfter\nReserved\nPicked\nPacked\nShipped\nBilled\nSubstitute\nOff the package\n01\nNew quantity\nBOSS_ACCT_SUPPLY · Accounting demo office supplies\n10\n12 × BOSS_ACCT_SUPPLY · Accounting demo office supplies\n10\n0\n0\n0\n0\nEffects\nexpand_less\nOrder total $250.00 → about $300.00 (lines $50.00)\nNo tax on the order now; the tax is calculated again when the change is applied.\nShipping is a charge line on this order; the change leaves it as it is.\nThe customer is within its credit now; Accounting's credit check runs again on the higher total when the change is applied.\nexpand_less\nThe order's owner (Sales) decides and applies this kind"
+    },
+    "appliedBy": "sales.change",
+    "freshSalesRead": {
+      "route": "/qapps/Sales/Orders/OrderChangeDetail?requestId=100011",
+      "visibleText": "Order change\nOrders\nChanges\nOrder change 100011\nOrder BOSS_ACCT_SO_HELD\nQuantity increase · Summit Retail · Accounting Demo Company · asked 2026-12-05 16:51 by Sales Change operator\nApplied\nforward_to_inbox\nSend confirmation\nmore_horiz\nMore\narrow_drop_down\nProposal\nexpand_less\nACC-18 demo review increases the same sales order to twelve units\nRevision of 2026-12-05 16:51 · made against order revision 6 (the order is at 10 now) · customer consent: ACC18-local-demo-agreement · applied 2026-12-05 16:52\nDecisions · 1\nexpand_less\nDecision\nBy\nWhen\nRevision\nHolds until\nReason\nApproved\nSales Approver\n2026-12-05 16:51\n2026-12-05 16:51\n2026-12-12 16:51\nACC-18 demo independent order change decision\nImpact\nexpand_less\nLine\nChange\nProduct\nBefore\nAfter\nReserved\nPicked\nPacked\nShipped\nBilled\nSubstitute\nOff the package\n01\nNew quantity\nBOSS_ACCT_SUPPLY · Accounting demo office supplies\n12\n12 × BOSS_ACCT_SUPPLY · Accounting demo office supplies\n12\n0\n0\n0\n0\nEffects\nexpand_less\nOrder total $300.00 → about $300.00 (lines $0.00)\nNo tax on the order now; the tax is calculated again when the change is applied.\nShipping is a charge line on this order; the change leaves it as it is.\nThe change does not raise the order's total.\nexpand_less\nOrder BOSS_ACCT_SO_HELD is at revision 10, the proposal was made at revision 6\nexpand_less\nLine 01 is 12 now; the change no longer raises it\nThe order is held: Credit."
+    }
+  },
+  "freshAccountingRead": {
+    "route": "/qapps/Accounting/Records/OrderDetail?orderId=BOSS_ACCT_SO_HELD&organizationPartyId=BOSS_ACCT_ORG",
+    "visibleText": "Order BOSS_ACCT_SO_HELD\nSales order · Summit Retail · $300.00\nHeld\nOn hold · 1\nexpand_less\nHold\nWhy\nPlaced\nCredit\nCredit hold for Summit Retail: exposure $300.00 is over the limit $100.00\n2026-12-05 16:52 · Sales Change operator\nRelease hold\nItems\nexpand_less\nItem\nOrdered\nAccepted\nBilled\nAmount\nAccounting demo office supplies\n12\n0\n0\n$300.00\nInvoices and payments\nexpand_less\nInvoice\nTotal\nStatus\nNothing is invoiced for this order.\nPayment\nAmount\nStatus\nFulfillment\nexpand_less\nShipment\nStatus\nNo shipments for this order.\nHistory\nexpand_less\nWhen\nStatus\n2026-12-05 16:52\nPlaced by Customer → Held\n2026-12-05 16:49\nHeld → Placed by Customer\n2026-12-05 16:47\nPlaced by Customer → Held\n2026-12-05 16:47\nOpen (Tentative) → Placed by Customer\n2026-12-05 16:47\nOpen (Tentative)"
+  },
+  "outcome": "The same order gained a new, single open Credit hold after the independently approved increase to 12 units. The first hold had been released at 10 units. No invoice, payment or shipment appeared."
+}

@@ -1,0 +1,61 @@
+{
+  "actor": "boss_pcc_approve",
+  "close": "100012",
+  "event": "100003",
+  "before": [
+    "Adjustment after the close",
+    "Closed \u00b7 review Cost closed \u00b7 cost closed 2026-12-05 15:49 \u00b7 accounting date 2026-12-05",
+    "Cost closed",
+    "Post adjustment",
+    "Default policy: overhead Rate per work-center hour, co-products by Quantity in a common unit. Work in process before $0.00, absorbed $5.00, overhead $0.00, scrap $0.00; to variance $5.00.",
+    "Labor",
+    "$5.00",
+    "$5.00",
+    "$5.00",
+    "$5.00",
+    "$5.00",
+    "Labor"
+  ],
+  "after": [
+    "Adjustment after the close",
+    "Closed \u00b7 review Cost closed \u00b7 cost closed 2026-12-05 15:49 \u00b7 accounting date 2026-12-05",
+    "Cost closed",
+    "No adjustment to post: the cost close is posted below, and nothing has changed since.",
+    "Labor",
+    "Work in process (adjustment)",
+    "Labor",
+    "$5.00",
+    "Output (adjustment)",
+    "$5.00",
+    "Production variance (adjustment)",
+    "-$5.00",
+    "Cost adjustment posted"
+  ],
+  "persisted": [
+    "Adjustment after the close",
+    "Closed \u00b7 review Cost closed \u00b7 cost closed 2026-12-05 15:49 \u00b7 accounting date 2026-12-05",
+    "Cost closed",
+    "No adjustment to post: the cost close is posted below, and nothing has changed since.",
+    "Labor",
+    "Work in process (adjustment)",
+    "Labor",
+    "$5.00",
+    "Output (adjustment)",
+    "$5.00",
+    "Production variance (adjustment)",
+    "-$5.00"
+  ],
+  "manufacturing": [
+    "Costs",
+    "Closed",
+    "Costs",
+    "Cost closed",
+    "Cost closed on 2026-12-05 09:49 at revision 4, for 2026-12-05",
+    "Labor",
+    "Actual cost",
+    "Actual",
+    "Labor",
+    "Labor",
+    "Labor"
+  ]
+}

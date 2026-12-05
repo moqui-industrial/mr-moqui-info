@@ -1,0 +1,22 @@
+{
+  "actor": "insights.reader",
+  "fixture": "Current BOSS_USERS membership ended; the Insights reader grant remains.",
+  "mapLoaded": true,
+  "panels": {
+    "Chatter/chatterData": {
+      "http": 500,
+      "refused": true,
+      "containsPageText": false
+    },
+    "RecordFiles/filesData": {
+      "http": 500,
+      "refused": true,
+      "containsPageText": false
+    },
+    "Flows/ProcessStory/Knowledge/page": {
+      "http": 500,
+      "refused": true,
+      "containsPageText": false
+    }
+  }
+}

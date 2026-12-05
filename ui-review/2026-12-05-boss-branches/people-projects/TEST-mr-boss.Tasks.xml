@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="mr-boss.Tasks" tests="18" failures="0" errors="0" skipped="0" time="2.811">
+  <properties><property name="file" value="mr-boss/test/Commons/Tasks.spec.js"/></properties>
+  <testcase name="each smart list has john.doe&apos;s tasks of the demo, with the counts of every list" classname="mr-boss.Tasks" time="0.308"></testcase>
+  <testcase name="the find narrows a list: text, status, purpose, project, due period and a linked record" classname="mr-boss.Tasks" time="0.066"></testcase>
+  <testcase name="the list renders in qvt with the chips and counts, the views, the find, the quick-add row, the done checks and the in-place edits" classname="mr-boss.Tasks" time="0.308"></testcase>
+  <testcase name="the quick-add row makes a task for john.doe, due on the date given, or today on the Today list" classname="mr-boss.Tasks" time="0.071"></testcase>
+  <testcase name="the due date and the priority change in place, as JSON for m-editable; a task john.doe may not change is refused" classname="mr-boss.Tasks" time="0.024"></testcase>
+  <testcase name="the bulk actions take each selected task on its own: complete, reassign, set due, set priority, move to project" classname="mr-boss.Tasks" time="0.234"></testcase>
+  <testcase name="a task goes into or out of a project only for a member of it: a General project joe is not on is refused (SEC-BOS-110)" classname="mr-boss.Tasks" time="0.160"></testcase>
+  <testcase name="the row actions: the done check completes a task and opens it again; Add to Today makes it due today" classname="mr-boss.Tasks" time="0.070"></testcase>
+  <testcase name="the board moves a task&apos;s status along the flow and refuses a move the flow has not; the calendar moves its due day and adds a task on an empty day" classname="mr-boss.Tasks" time="0.078"></testcase>
+  <testcase name="the calendar asks for the tasks due on the dates it shows (range-find), so a task past the list&apos;s page shows in its range" classname="mr-boss.Tasks" time="0.433"></testcase>
+  <testcase name="the task list return context accepts only find fields and never a return destination" classname="mr-boss.Tasks" time="0.001"></testcase>
+  <testcase name="TaskDetail renders the task with its stage chips, the next status as the primary action, the facts, the tabs and Chatter" classname="mr-boss.Tasks" time="0.170"></testcase>
+  <testcase name="a stale task edit cannot replace a newer description, and reopening allows a title change" classname="mr-boss.Tasks" time="0.047"></testcase>
+  <testcase name="TaskDetail&apos;s status action completes a task along the flow; reassign, set due and add a sub-task" classname="mr-boss.Tasks" time="0.131"></testcase>
+  <testcase name="TaskDetail: clone copies the task for john.doe; convert to request drafts a request linked to the task" classname="mr-boss.Tasks" time="0.240"></testcase>
+  <testcase name="TaskDetail time: clock in and out count the hours, add time logs more, and john.doe removes an entry of his" classname="mr-boss.Tasks" time="0.116"></testcase>
+  <testcase name="TaskDetail: Add to Today, and Delete own only for a task john.doe made with no time" classname="mr-boss.Tasks" time="0.075"></testcase>
+  <testcase name="a task Joe Developer is not on is not available to him, and its changes are refused; his own shows" classname="mr-boss.Tasks" time="0.124"></testcase>
+</testsuite>

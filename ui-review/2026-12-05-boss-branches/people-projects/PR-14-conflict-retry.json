@@ -1,0 +1,56 @@
+{
+  "id": "conflict-head-retry",
+  "user": "john.doe",
+  "ok": true,
+  "steps": [
+    {
+      "step": "Original conflicting heads",
+      "route": "/qapps/Projects/Code/MergeRequestDetail?mergeRequestId=100051",
+      "lines": [
+        "R64 local conflict and retry",
+        "Merged",
+        "r64-source",
+        "r64-target",
+        "1 commit · 1 file · +1 −1 · 1 behind r64-target",
+        "0 approvals, none required",
+        "Conflicts in 1 files: r64-conflict.txt",
+        "Conflicts in r64-conflict.txt",
+        "Reviewers · 0 approvals, none required"
+      ],
+      "buttons": []
+    },
+    {
+      "step": "After resolution and fresh source head",
+      "route": "/qapps/Projects/Code/MergeRequestDetail?mergeRequestId=100051",
+      "lines": [
+        "R64 local conflict and retry",
+        "Merged",
+        "r64-source",
+        "r64-target",
+        "0 approvals, none required",
+        "No merge conflicts (fast-forward possible)",
+        "Delete r64-source after the merge",
+        "Merge into r64-target",
+        "Reviewers · 0 approvals, none required"
+      ],
+      "buttons": [
+        "Merge into r64-target"
+      ]
+    },
+    {
+      "step": "Merge retry reopened",
+      "route": "/qapps/Projects/Code/MergeRequestDetail?mergeRequestId=100051",
+      "lines": [
+        "R64 local conflict and retry",
+        "Merged",
+        "r64-source",
+        "r64-target",
+        "Merged",
+        "Merged into r64-target by John Doe Dec 5, 2026 10:40 AM",
+        "Reviewers · 0 approvals, none required",
+        "Open → Merged"
+      ],
+      "buttons": []
+    }
+  ]
+}

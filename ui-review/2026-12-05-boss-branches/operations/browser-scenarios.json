@@ -1,0 +1,141 @@
+{
+  "sources": {
+    "framework": "e564c8723",
+    "mr-boss": "d865ed77"
+  },
+  "execution": "Named Chromium acceptance scenarios using the release available at 09:12 local on December 5, each Accounting group on its own fresh loopback fixture with captured email. The warehouse and shared product scenarios used the separate operations fixture. Statements below are the passing scenario assertions.",
+  "observations": [
+    {
+      "scenario": "AccountingSettingsWalk",
+      "observed": "a finance administrator saves due terms and document preferences; the system administrator imports dated rates"
+    },
+    {
+      "scenario": "AccountingPayablesWalk",
+      "observed": "AP uploads and holds a bill, the approver releases and approves it, and a bill from an order takes its terms"
+    },
+    {
+      "scenario": "AccountingPaymentRunsWalk",
+      "observed": "AP starts and sends a run, an approver approves it and treasury executes it"
+    },
+    {
+      "scenario": "AccountingPaymentRunsWalk",
+      "observed": "AP applies the supplier's advance to a bill on the payables workbench and previews the settlement"
+    },
+    {
+      "scenario": "AccountingCloseWalk",
+      "observed": "close is blocked by the draft invoice and the unfinished statement; once both are dealt with the period closes"
+    },
+    {
+      "scenario": "AccountingTaxWalk",
+      "observed": "a finance administrator starts a new rate version and simulates a Utah sale"
+    },
+    {
+      "scenario": "AccountingTaxWalk",
+      "observed": "an AR user finalizes a product invoice to a Utah customer and it gets its tax line"
+    },
+    {
+      "scenario": "AccountingTaxWalk",
+      "observed": "a tax user makes the month's sales tax statement and the year's 1099 data"
+    },
+    {
+      "scenario": "AccountingCollectionsWalk",
+      "observed": "AR records a contact with an overdue customer and sends the reminder run"
+    },
+    {
+      "scenario": "AccountingCollectionsWalk",
+      "observed": "an approver releases the order held for credit with a reason, and it is placed again"
+    },
+    {
+      "scenario": "AccountingReturnsWalk",
+      "observed": "AR settles the received part of a return, and a reader sees it without Settle"
+    },
+    {
+      "scenario": "AccountingSetupWalk",
+      "observed": "a finance administrator sets up a new organization's accounting and activates it"
+    },
+    {
+      "scenario": "AccountingCurrencyWalk",
+      "observed": "the system administrator proposes the day's rates from the provider's file and accepts one"
+    },
+    {
+      "scenario": "AccountingLedgerWalk",
+      "observed": "a GL operator creates balanced lines, reviews and posts a journal"
+    },
+    {
+      "scenario": "AccountingSettlementWalk",
+      "observed": "AR reviews a partial receipt and credit together and retries the saved settlement without another application"
+    },
+    {
+      "scenario": "AccountingPaymentsWalk",
+      "observed": "treasury creates an incoming draft, validates it, records delivery and retries the retained result"
+    },
+    {
+      "scenario": "AccountingPaymentGatewayWalk",
+      "observed": "treasury validates a gateway payment, authorizes it and captures it through the test gateway"
+    },
+    {
+      "scenario": "AccountingMatchingWalk",
+      "observed": "a bill matches its accepted receipt; one priced outside the policy goes on hold for an approver to release"
+    },
+    {
+      "scenario": "AccountingBankingWalk",
+      "observed": "treasury imports a statement, then one with a duplicate and a malformed row adds only its new line"
+    },
+    {
+      "scenario": "AccountingBankingWalk",
+      "observed": "a bank line is reconciled from its row, and a deposit slip's one bank line reconciles its receipts"
+    },
+    {
+      "scenario": "AccountingBankingWalk",
+      "observed": "a statement session clears a line left unmatched with its reason, and is not finished with a difference"
+    },
+    {
+      "scenario": "AccountingBudgetsWalk",
+      "observed": "a GL user starts a draft budget, adds an account, and revises the approved budget with a reason"
+    },
+    {
+      "scenario": "AccountingBudgetsWalk",
+      "observed": "an approver's over-budget bill is stopped, then approved over budget with a reason"
+    },
+    {
+      "scenario": "AccountingBudgetsWalk",
+      "observed": "a reader's budget variance shows the committed order and the controls its exception"
+    },
+    {
+      "scenario": "AccountingReportsWalk",
+      "observed": "a reader opens the balance sheet for a period from the catalog and drills an account into the ledger"
+    },
+    {
+      "scenario": "AccountingReportsWalk",
+      "observed": "the partner ledger opens a customer's invoice with the report's organization"
+    },
+    {
+      "scenario": "AccountingReportsWalk",
+      "observed": "Home shows the money cards and the work waiting for a finance administrator"
+    },
+    {
+      "scenario": "AccountingFixedAssetsWalk",
+      "observed": "the van is capitalized from its class and this month's depreciation posts with the printer failing"
+    },
+    {
+      "scenario": "AccountingValuationWalk",
+      "observed": "a freight line allocated by weight to two receipts posts once, and the valuation and the product show it"
+    },
+    {
+      "scenario": "ProductsMethodWalk",
+      "observed": "a method engineer imports legacy material, releases a routing and method and compares dated changes in Products"
+    },
+    {
+      "scenario": "WarehouseFoundationWalk",
+      "observed": "a reader chooses a facility, reads the queues and looks up their own unit only"
+    },
+    {
+      "scenario": "WarehouseFoundationWalk",
+      "observed": "a shipment's record link opens its lookup under Warehouse"
+    },
+    {
+      "scenario": "WarehouseFoundationWalk",
+      "observed": "Home fits 390 px"
+    }
+  ]
+}

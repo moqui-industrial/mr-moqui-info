@@ -1,0 +1,113 @@
+{
+  "receiptless": {
+    "notApprover": "FORBIDDEN",
+    "notReceived": "NOTHING_TO_SETTLE",
+    "noReason": "REASON_REQUIRED",
+    "noSelfApproval": "SELF_APPROVAL_DENIED",
+    "settled": "SETTLED",
+    "returnId": "100001",
+    "invoice": "100056",
+    "status": "InvoicePmtRecvd",
+    "approver": "RETS_APPROVER",
+    "receiptless": "Y",
+    "physicalReceipt": null
+  },
+  "gateways": {
+    "returnId": "100007",
+    "decline": "REFUND_DECLINED",
+    "declineStatus": "PmntDeclined",
+    "noConfiguredAnswer": "REFUND_DECLINED",
+    "pending": "REFUND_PENDING",
+    "pendingStatus": "PmntPromised",
+    "credits": 3,
+    "remaining": "NOTHING_TO_SETTLE"
+  },
+  "action": {
+    "reason": "GATEWAY_ACTION_UNAVAILABLE",
+    "refundReason": "NOTHING_TO_REFUND",
+    "action": [],
+    "summary": {
+      "paymentId": "100074",
+      "amount": 40,
+      "unappliedTotal": 0,
+      "completedRefundAmount": 0,
+      "pendingRefundAmount": 0,
+      "refundableAmount": 0,
+      "currencyUomId": "USD"
+    },
+    "applied": [
+      {
+        "id": "100070",
+        "invoice": "100074"
+      }
+    ]
+  },
+  "unapplied": {
+    "payment": "100074",
+    "invoice": [
+      "100075"
+    ],
+    "selected": [
+      "100070"
+    ],
+    "selectedReceivableApplication": "Only the failed original receipt was fully applied. Treasury reviewed that application and unapplied it before retrying the USD 20 gateway refund."
+  },
+  "accounting_retry": {
+    "returnId": "100008",
+    "paid": [
+      "100073",
+      "100074"
+    ],
+    "original": [
+      "PmntDelivered",
+      "PmntDeclined"
+    ],
+    "operationReplay": true,
+    "before": {
+      "firstResponses": 1,
+      "secondResponses": 1,
+      "credits": [
+        "100075"
+      ]
+    },
+    "recovery": {
+      "outcome": "accepted",
+      "refund": "100077",
+      "after": "PmntDelivered",
+      "replayed": true
+    },
+    "after": {
+      "firstResponses": 1,
+      "secondResponses": 2,
+      "credits": [
+        "100075"
+      ]
+    }
+  },
+  "unknown": {
+    "ret": "100010",
+    "original": "100080",
+    "refund": "100081",
+    "status": "PmntPromised",
+    "credit": [
+      "100079"
+    ],
+    "result": "REFUND_PENDING",
+    "alreadyApplied": true,
+    "lost": 1,
+    "afterReplay": 1,
+    "allowed": [
+      "lookup"
+    ],
+    "last": "GATEWAY_OUTCOME_UNKNOWN",
+    "lookup": "PmntDelivered",
+    "creditsAfter": [
+      "100079"
+    ],
+    "attemptsAfter": 1
+  },
+  "checks": [
+    "CommercialAccountingReturns: 16 passed",
+    "AccountingPaymentGateway and AccountingPaymentRefunds: 12 passed"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "server": {
+    "status": 200,
+    "moduleBuilt": false,
+    "integrityHash": null
+  },
+  "dialog": [
+    "A generated key",
+    "Your generated key",
+    "The vault module is not built: ./moq build or scripts/vault-wasm.sh"
+  ],
+  "makeVaultEnabled": false,
+  "scope": "The optional vault WASM file was omitted from a materialized disposable webroot. The server and browser used their normal setup path with no response interception."
+}

@@ -1,0 +1,49 @@
+{
+  "activity": "DC-05",
+  "finding": "P1 fixed",
+  "surface": "Commons / Tasks / TaskDetail, separate authenticated Chromium sessions",
+  "before": [
+    {
+      "step": "First edit persisted and fresh browser read it",
+      "task": "100011",
+      "description": "John saved independent description R61",
+      "priorTitle": "People reviewer task R61 title B"
+    },
+    {
+      "step": "Second editor changed title only",
+      "secondEditor": "joe.developer",
+      "secondChanged": "title only",
+      "newTitleSaved": true,
+      "latestDescriptionPreserved": false,
+      "oldDescriptionReinstated": true,
+      "feedback": [
+        "check_circle\nTask saved\nX"
+      ]
+    }
+  ],
+  "after": [
+    {
+      "step": "First edit persisted and fresh browser read it",
+      "task": "Commons/Tasks/TaskDetail?workEffortId=100055&taskListFind=%7B%22list%22%3A%22all%22%2C%22text%22%3A%22People+reviewer+fixed+concurrency%22%7D",
+      "description": "John saved independent description R61",
+      "priorTitle": "People reviewer fixed concurrency"
+    },
+    {
+      "step": "Second editor changed title only",
+      "secondEditor": "joe.developer",
+      "secondChanged": "title only",
+      "newTitleSaved": false,
+      "latestDescriptionPreserved": true,
+      "feedback": [
+        "warning\nThis task changed while you were editing it. Reopen Edit to use the latest values.\nX",
+        "info\nTask Updated 100055 - People reviewer fixed concurrency - In Planning - P 5 - Task\nView\nX"
+      ]
+    },
+    {
+      "step": "Fresh editor retry",
+      "descriptionPreserved": true,
+      "titleSaved": true
+    }
+  ],
+  "regression": "TEST-mr-boss.Tasks.xml"
+}

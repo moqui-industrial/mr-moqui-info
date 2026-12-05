@@ -1,0 +1,221 @@
+[
+  {
+    "format": "jira",
+    "wizardSteps": [
+      "Source",
+      "Mapping",
+      "Options",
+      "Preview",
+      "Result"
+    ],
+    "result": [
+      {
+        "step": "Import completed",
+        "preset": "jira",
+        "result": "Import work items\nchecklist\nWork items\ncheck\nSource\ncheck\nMapping\ncheck\nOptions\ncheck\nPreview\nedit\nImport\nImported\nexpand_less\nMade\nUpdated\nSkipped\nFailed\nchecklist\nOpen the work items of IronStone Projects\nview_timeline\nTimeline\ndownload\nDownload the failed rows (CSV)\nupload_file\nImport another file\nRows that failed\nexpand_less\nRow\n\t\nKey\n\t\nReason\n\t\nValues\n\n\n3\n\t\nBR-IMPORT-JUNK\n\t\nNo title\n\t\nBR-IMPORT-JUNK, 99, Task\narrow_back\nBack",
+        "route": "/qapps/Projects/WorkItems/Import/Result?done=Y&importId=1796485389166-295926",
+        "alerts": []
+      },
+      {
+        "step": "Downloaded just failures",
+        "filename": "import-failures.csv",
+        "csv": [
+          "Row,Error,Issue key,Issue id,Summary,Issue Type",
+          "3,No title,BR-IMPORT-JUNK,99,,Task"
+        ]
+      }
+    ],
+    "destination": [
+      {
+        "step": "Imported record in destination",
+        "label": "Plan JIRA local branch",
+        "found": true,
+        "route": "/qapps/Projects/WorkItems/List?list=all&rootWorkEffortId=IRON&text=Plan%20JIRA%20local%20branch",
+        "record": [
+          [
+            "Plan JIRA local branch",
+            "/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-17"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "format": "redmine",
+    "wizardSteps": [
+      "Source",
+      "Mapping",
+      "Options",
+      "Preview",
+      "Result"
+    ],
+    "result": [
+      {
+        "step": "Import completed",
+        "preset": "redmine",
+        "result": "Import work items\nchecklist\nWork items\ncheck\nSource\ncheck\nMapping\ncheck\nOptions\ncheck\nPreview\nedit\nImport\nImported\nexpand_less\nMade\nUpdated\nSkipped\nFailed\nchecklist\nOpen the work items of IronStone Projects\nview_timeline\nTimeline\nupload_file\nImport another file\narrow_back\nBack",
+        "route": "/qapps/Projects/WorkItems/Import/Result?done=Y&importId=1796485389183-196403",
+        "alerts": []
+      }
+    ],
+    "destination": [
+      {
+        "step": "Imported record in destination",
+        "label": "Plan Redmine local branch",
+        "found": true,
+        "route": "/qapps/Projects/WorkItems/List?list=all&rootWorkEffortId=IRON&text=Plan%20Redmine%20local%20branch",
+        "record": [
+          [
+            "Plan Redmine local branch",
+            "/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-18"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "format": "github",
+    "wizardSteps": [
+      "Source",
+      "Mapping",
+      "Options",
+      "Preview",
+      "Result"
+    ],
+    "result": [
+      {
+        "step": "Import completed",
+        "preset": "github",
+        "result": "Import work items\nchecklist\nWork items\ncheck\nSource\ncheck\nMapping\ncheck\nOptions\ncheck\nPreview\nedit\nImport\nImported\nexpand_less\nMade\nUpdated\nSkipped\nFailed\n\nAlso made: Label task.\n\nchecklist\nOpen the work items of IronStone Projects\nview_timeline\nTimeline\nupload_file\nImport another file\narrow_back\nBack",
+        "route": "/qapps/Projects/WorkItems/Import/Result?done=Y&importId=1796485389184-341467",
+        "alerts": []
+      }
+    ],
+    "destination": [
+      {
+        "step": "Imported record in destination",
+        "label": "Plan GitHub local branch",
+        "found": true,
+        "route": "/qapps/Projects/WorkItems/List?list=all&rootWorkEffortId=IRON&text=Plan%20GitHub%20local%20branch",
+        "record": [
+          [
+            "Plan GitHub local branch",
+            "/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-19"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "format": "csv",
+    "wizardSteps": [
+      "Source",
+      "Mapping",
+      "Options",
+      "Preview",
+      "Result"
+    ],
+    "result": [
+      {
+        "step": "Import completed",
+        "preset": "csv",
+        "result": "Import contacts\ncontacts\nContacts\ncheck\nSource\ncheck\nMapping\ncheck\nOptions\ncheck\nPreview\nedit\nImport\nImported\nexpand_less\nCreated\nUpdated\nSkipped\nFailed\ncontacts\nOpen My Contacts\ndownload\nDownload the failures (CSV)\nupload_file\nImport another file\nRows that failed\nexpand_less\nRow\n\t\nReason\n\t\nValues\n\n\n2\n\t\nValue entered (bad-value) is not a valid email address.(for field Email Address of service Mantle Party Contact Services Create Email Address\n\t\nbad-value\narrow_back\nBack",
+        "route": "/qapps/Commons/Contacts/Import/Result?done=Y&importId=1796485389130-464114",
+        "alerts": []
+      },
+      {
+        "step": "Downloaded just failures",
+        "filename": "import-failures.csv",
+        "csv": [
+          "Row,Error,First Name,Last Name,Email",
+          "2,Value entered (bad-value) is not a valid email address.(for field Email Address of service Mantle Party Contact Services Create Email Address,,,bad-value"
+        ]
+      }
+    ],
+    "destination": [
+      {
+        "step": "Imported record in destination",
+        "label": "Branch Contact",
+        "found": true,
+        "route": "/qapps/Commons/Contacts/List?find=Y&term=Branch%20Contact",
+        "record": [
+          [
+            "Branch Contact",
+            "/qapps/Commons/Contacts/List?partyId=100103"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "format": "vcf",
+    "wizardSteps": [
+      "Source",
+      "Mapping",
+      "Options",
+      "Preview",
+      "Result"
+    ],
+    "result": [
+      {
+        "step": "Import completed",
+        "preset": "vcf",
+        "result": "Import contacts\ncontacts\nContacts\ncheck\nSource\ncheck\nMapping\ncheck\nOptions\ncheck\nPreview\nedit\nImport\nImported\nexpand_less\nCreated\nUpdated\nSkipped\nFailed\ncontacts\nOpen My Contacts\nupload_file\nImport another file\narrow_back\nBack",
+        "route": "/qapps/Commons/Contacts/Import/Result?done=Y&importId=1796485389129-825256",
+        "alerts": []
+      }
+    ],
+    "destination": [
+      {
+        "step": "Imported record in destination",
+        "label": "Branch Vcard",
+        "found": true,
+        "route": "/qapps/Commons/Contacts/List?find=Y&term=Branch%20Vcard",
+        "record": [
+          [
+            "Branch Vcard",
+            "/qapps/Commons/Contacts/List?partyId=100102"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "format": "work items",
+    "background": [
+      {
+        "step": "Returned to finished background work",
+        "result": "/qapps/Projects/WorkItems/Import/Result?importId=1796485771081-497509",
+        "rowCount": 101,
+        "backgroundNotice": true,
+        "state": "Imported"
+      },
+      {
+        "step": "Last source row opened in destination",
+        "record": [
+          "Background project review 101",
+          "/qapps/Projects/WorkItems/WorkItemDetail?workEffortId=IRON-120"
+        ]
+      }
+    ]
+  },
+  {
+    "format": "contacts",
+    "background": [
+      {
+        "step": "Returned to finished background work",
+        "result": "/qapps/Commons/Contacts/Import/Result?importId=1796485771062-234037",
+        "rowCount": 101,
+        "backgroundNotice": true,
+        "state": "Imported"
+      },
+      {
+        "step": "Last source row opened in destination",
+        "record": [
+          "Import Contact101",
+          "/qapps/Commons/Contacts/List?partyId=100205"
+        ]
+      }
+    ]
+  }
+]

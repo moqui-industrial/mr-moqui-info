@@ -1,0 +1,89 @@
+{
+  "build": "Release build completed. On ext4 a fresh long-path runtime started a real PostgreSQL cluster, passed the 13 Forum scenarios, served HTTP and removed its database and short socket directory on shutdown.",
+  "rust": {
+    "cargo lint": "passed",
+    "cargo lint-min": "passed",
+    "focused host and driver tests": {
+      "passed": 14
+    },
+    "lint repeat": "cargo lint and cargo lint-min both passed again after the checkout advanced to 14e08c424.",
+    "index recheck": "During the workspace run devaide::the_index_follows_reloads_and_extensions reread 40 files while its assertion expected zero. It passed on the same test executable twice when run alone. See framework-index-recheck.json.",
+    "automatic responses": "All five filtered automatic_reply cases passed."
+  },
+  "p1": {
+    "ACC-UI-046": {
+      "before": "1 failing focused AccountingCollections case",
+      "after": "9 passed",
+      "commit": "d9f692ad"
+    },
+    "DC-UI-048": {
+      "after": "18 Tasks cases passed and two browser editors retested the stale and refreshed form",
+      "commit": "6145f003"
+    },
+    "PR-UI-041": {
+      "after": "Both dialogs opened, tag persisted, release completed, duplicate release refused",
+      "commit": "edbe2cc9"
+    }
+  },
+  "application gate": {
+    "command": "MOQ_TEST_WORKERS=2 ./moq test-apps",
+    "server features": {
+      "passed": 5101,
+      "failed": 4
+    },
+    "failed cases": [
+      "AdminRelays \u2013 SYSTEM did not appear on the selected result page",
+      "ContactsDuplicates \u2013 expected Quinn Consulting LLC in rendered output",
+      "MarketingReports \u2013 expected SendDetail link absent",
+      "ProjectRequests \u2013 expected request missing from rendered list"
+    ],
+    "single spec time cap": "ProductsMethods 21.08s against 15s",
+    "component time budgets": {
+      "mr-mantle": "786.3s against 745s",
+      "mr-boss": "419.7s against 415s"
+    },
+    "served client features": {
+      "passed": 51,
+      "failed": 0
+    },
+    "proof features": {
+      "passed": 31,
+      "failed": 0,
+      "skipped": 3
+    },
+    "isolated repeats": "Two isolated runs of the four failing cases with Tasks and their spec dependencies passed 90 of 90 cases each.",
+    "gate exit": 1
+  },
+  "framework gate": {
+    "command": "MOQ_TEST_WORKERS=2 ./moq test-framework",
+    "Rust workspace": "The Dev AIDE index assertion failed once in the full run, passed twice alone. The historical occurrence and changed checkout are recorded in framework-index-recheck.json.",
+    "shell regression": "655 passed; sccache-missing skipped",
+    "framework server features": {
+      "passed": 1248,
+      "failed": 0
+    },
+    "server spec limit exceeded": {
+      "BusinessDatasets": 46.01,
+      "AgentEvals": 40.29,
+      "CallRecording": 26.02,
+      "CallEncryption": 25.78,
+      "BasicComms": 21.25,
+      "CallAgent": 16.17
+    },
+    "component timing": "framework 221.4s against 33s; basic-comms 39.2s against 11s; tools 12.6s against 9s.",
+    "demo": "12 passed",
+    "webroot offline client": "676 passed",
+    "dev-aide offline client": "86 passed",
+    "served client": "171 passed; basic-comms 19.6s against 12s triggered a budget failure; framework 6.8s against 5s.",
+    "proof features": {
+      "passed": 63,
+      "failed": 0,
+      "skipped": 11
+    },
+    "gate exit": 1
+  },
+  "commits": {
+    "framework disk-backed fixtures": "08ee9c519",
+    "BOSS review ledgers": "88c26587"
+  }
+}

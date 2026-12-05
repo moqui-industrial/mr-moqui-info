@@ -1,0 +1,17 @@
+{
+  "actor": "maint.requester",
+  "menu": "Report a problem",
+  "initialRoute": "/qapps/Commons/Home",
+  "after": {
+    "route": "/qapps/Commons/Home",
+    "dialogCount": 0,
+    "messages": [
+      "check_circle\nProblem reported as request 100022\nOpen\nX",
+      "info\nRequest Updated 100022 - DC03 local equipment review - Submitted - P 5 - Maintenance\nView\nX"
+    ],
+    "observed": [
+      "Problem reported as request 100022",
+      "Request Updated 100022 - DC03 local equipment review - Submitted - P 5 - Maintenance"
+    ]
+  }
+}

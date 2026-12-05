@@ -1,0 +1,50 @@
+{
+  "fixture": "Independent fresh review database",
+  "ids": {
+    "ar": "100051",
+    "ap": "100052",
+    "apControl": "100053",
+    "bill": "100051",
+    "deposit": "100051"
+  },
+  "expired": {
+    "actor": "finance.ar",
+    "route": "/qapps/Accounting/Receivables/SettlementReview?organizationPartyId=BOSS_ACCT_ORG&previewId=100051",
+    "text": [
+      "Settlement review",
+      "Settlement review",
+      "Settlement for Settlement customer",
+      "Settlement customer",
+      "Settlement date",
+      "This review can no longer be confirmed. Go back to the selection to prepare a new one."
+    ],
+    "confirm": 0
+  },
+  "revoked": {
+    "actor": "finance.ap",
+    "authorityActor": "john.doe",
+    "offered": true,
+    "returnPath": "/qapps/Accounting/Payables/SettlementReview?organizationPartyId=BOSS_ACCT_ORG&previewId=100052",
+    "response": [
+      {
+        "http": 403,
+        "path": "/apps/Accounting/Payables/SettlementReview/confirmSettlement"
+      }
+    ],
+    "reason": [
+      "Error: ACCESS_DENIED: Accounting access is required"
+    ],
+    "beforeBill": [
+      "$38.00",
+      "$0.00",
+      "$38.00",
+      "No receipts or credits are applied to this invoice."
+    ],
+    "afterBill": [
+      "$38.00",
+      "$0.00",
+      "$38.00",
+      "No receipts or credits are applied to this invoice."
+    ]
+  }
+}

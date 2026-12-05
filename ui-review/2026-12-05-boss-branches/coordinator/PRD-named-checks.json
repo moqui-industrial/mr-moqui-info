@@ -1,0 +1,100 @@
+{
+  "ProductsTaxonomyWalk": [
+    {
+      "feature": "an editor moves one category edge, retains the other parent and manages a feature group",
+      "result": "PASSED"
+    }
+  ],
+  "ProductsVariantWalk": [
+    {
+      "feature": "an editor generates one choice, retries it, resumes a durable batch and uses the XML twin",
+      "result": "PASSED"
+    },
+    {
+      "feature": "an administrator saves an effective-dated variant policy and sees its history",
+      "result": "PASSED"
+    }
+  ],
+  "ProductsPriceWalk": [
+    {
+      "feature": "a price editor creates, corrects, schedules, reviews bulk changes and ends an interval",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a price editor selects products on the Products list and opens their price change review",
+      "result": "PASSED"
+    }
+  ],
+  "ProductsPriceListWalk": [
+    {
+      "feature": "an editor drafts a policy, adds a fixed rule, publishes the reviewed scope and explains it",
+      "result": "PASSED"
+    }
+  ],
+  "ProductsCatalogSettings": [
+    {
+      "feature": "an administrator saves catalog policy and sees the effective dates and reason",
+      "result": "PASSED"
+    }
+  ],
+  "ProductsInventoryWalk": [
+    {
+      "feature": "a stock planner opens the Stock tab and saves stock levels and a dated lot exception without Warehouse",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a catalog editor reads stock policy without its write actions",
+      "result": "PASSED"
+    }
+  ],
+  "ProductsMethodWalk": [
+    {
+      "feature": "a method engineer imports legacy material, releases a routing and method and compares dated changes in Products",
+      "result": "PASSED"
+    }
+  ],
+  "ProductsDocumentWalk": [
+    {
+      "feature": "two editors retain a conflict draft, then a source edit flags the saved translation for review",
+      "result": "PASSED"
+    },
+    {
+      "feature": "the guarded product datasheet opens as HTML and prints to PDF without a search document",
+      "result": "PASSED"
+    }
+  ],
+  "ProductsToolsWalk": [
+    {
+      "feature": "an editor schedules a successor pack size and scans its base quantity",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a reader prepares existing pack codes, renders a PDF and opens the exact print layout",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a catalog administrator stores an effective identifier policy while framework unit writes remain absent",
+      "result": "PASSED"
+    },
+    {
+      "feature": "a system administrator maintains non-currency unit metadata from Products",
+      "result": "PASSED"
+    }
+  ],
+  "ProductsChecks": [
+    {
+      "feature": "a reader opens Home readiness and retries one issue without changing catalog records",
+      "result": "PASSED"
+    }
+  ],
+  "ProductsImportWalk": [
+    {
+      "feature": "an editor uploads a real CSV part and receives the durable import location",
+      "result": "PASSED"
+    },
+    {
+      "feature": "an editor maps a file, reviews valid and invalid rows, applies and resumes without a duplicate write",
+      "result": "PASSED"
+    }
+  ]
+}

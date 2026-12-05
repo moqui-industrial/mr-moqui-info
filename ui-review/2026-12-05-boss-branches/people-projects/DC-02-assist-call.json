@@ -1,0 +1,47 @@
+{
+  "provider": "In-process repository fake model, no outbound request or model credential",
+  "actor": "john.doe",
+  "caller": "bob.developer",
+  "media": "Two local browser sessions with simulated microphone input",
+  "call": "100005",
+  "initialCall": {
+    "phase": "connected",
+    "session": "100005",
+    "localStream": true
+  },
+  "action": {
+    "route": "/qapps/Commons/Notes",
+    "tool": "ask",
+    "interaction": "Submitted an answer on the Assist question card",
+    "terminal": "TASK_STATE_COMPLETED",
+    "toolState": "done",
+    "callWhenDone": {
+      "id": "100005",
+      "phase": "connected",
+      "hasLocalAudio": true,
+      "rtc": "connected"
+    }
+  },
+  "stopped": {
+    "operation": "Stopped a second run from the drawer",
+    "terminal": "TASK_STATE_CANCELED",
+    "recap": "Something went wrong1 step \u00b7 3,892 tokens\nRetry",
+    "callWhenDone": {
+      "id": "100005",
+      "phase": "connected",
+      "hasLocalAudio": true,
+      "rtc": "connected"
+    }
+  },
+  "projectsHome": {
+    "route": "/qapps/Projects/Home",
+    "tool": "ask",
+    "toolState": "done",
+    "terminal": "TASK_STATE_COMPLETED"
+  },
+  "finding": {
+    "id": "DC-UI-049",
+    "severity": "P2",
+    "observed": "The correctly canceled run displays Something went wrong and a Retry action."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "route": "/qapps/Accounting/Receivables/Dunning?dunningRunId=100000&organizationPartyId=BOSS_ACCT_ORG",
+  "readerSettleControls": 0,
+  "before": [
+    "Granite Peak Supply",
+    "Sending",
+    "Settle",
+    "Granite Peak Supply",
+    "BOSS_ACCT_AR_DISPUTED",
+    "Disputed"
+  ],
+  "after": [
+    "Run 100000 · overdue as of 2026-12-05 · Sent",
+    "Granite Peak Supply",
+    "Sent",
+    "Settled: Local capture confirmed the reminder arrived once",
+    "Granite Peak Supply",
+    "BOSS_ACCT_AR_DISPUTED",
+    "Disputed",
+    "1 sent, 0 to send, 0 failed, 1 left out",
+    "Sent"
+  ],
+  "afterSettleControls": 0,
+  "note": "Local capture confirmed the reminder arrived once"
+}

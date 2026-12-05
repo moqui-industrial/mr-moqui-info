@@ -1,0 +1,28 @@
+{
+  "actor": "finance.read",
+  "inbox": "/qapps/Commons/Notifications?inboxEnumId=NinUpdates",
+  "title": "Finance Ar added to a record you follow",
+  "destination": "/qapps/Commons/Notifications",
+  "link": "SPAN",
+  "trace": [
+    {
+      "http": 200,
+      "path": "/apps/Commons/Notifications/openNotification",
+      "result": {
+        "screenUrl": "/qapps/Commons/Notifications",
+        "messageInfos": [
+          {
+            "message": "This notification has no link",
+            "type": "warning"
+          }
+        ]
+      }
+    }
+  ],
+  "notices": [],
+  "record": false,
+  "reply": false,
+  "note": false,
+  "directReopen": "/qapps/Accounting/Receivables/InvoiceDetail/Conversation?invoiceId=BOSS_ACCT_AR_FINALIZED&organizationPartyId=BOSS_ACCT_ORG",
+  "directShowsReply": true
+}

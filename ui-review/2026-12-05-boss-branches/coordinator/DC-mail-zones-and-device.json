@@ -1,0 +1,134 @@
+{
+  "America/Los_Angeles": {
+    "snooze": {
+      "options": [
+        {
+          "key": "later",
+          "at": 1796522400000
+        },
+        {
+          "key": "tomorrow",
+          "at": 1796572800000
+        },
+        {
+          "key": "weekend",
+          "at": 1797091200000
+        },
+        {
+          "key": "week",
+          "at": 1796659200000
+        }
+      ],
+      "custom": 1801670400000,
+      "shown": "Wed, Feb 3 8:00 AM",
+      "zone": "America/Los_Angeles",
+      "action": {
+        "row": "email:BOSS_DEMO_MAIL_S_INTAKE1",
+        "saved": {
+          "failed": []
+        }
+      }
+    },
+    "send": {
+      "options": [
+        {
+          "key": "tomorrowAm",
+          "at": 1796572800000
+        },
+        {
+          "key": "tomorrowPm",
+          "at": 1796590800000
+        },
+        {
+          "key": "monday",
+          "at": 1796659200000
+        }
+      ],
+      "custom": 1801670400000,
+      "shown": "Wed, Feb 3 8:00 AM",
+      "mode": "email",
+      "zone": "America/Los_Angeles",
+      "posted": [
+        {
+          "route": "/apps/Comms/Inbox/Compose/send",
+          "status": 200,
+          "id": "100053",
+          "state": "ES_SCHEDULED",
+          "when": 1801670400000
+        }
+      ]
+    }
+  },
+  "device": {
+    "before": "default",
+    "options": [
+      "The default",
+      "Fake Default Audio Input",
+      "Fake Audio Input 1",
+      "Fake Audio Input 2"
+    ],
+    "after": "default",
+    "open": 0
+  },
+  "America/New_York": {
+    "snooze": {
+      "options": [
+        {
+          "key": "later",
+          "at": 1796511600000
+        },
+        {
+          "key": "tomorrow",
+          "at": 1796562000000
+        },
+        {
+          "key": "weekend",
+          "at": 1797080400000
+        },
+        {
+          "key": "week",
+          "at": 1796648400000
+        }
+      ],
+      "custom": 1801659600000,
+      "shown": "Wed, Feb 3 11:00 AM",
+      "zone": "America/New_York",
+      "action": {
+        "row": "email:BOSS_DEMO_MAIL_INVITE",
+        "saved": {
+          "failed": []
+        }
+      }
+    },
+    "send": {
+      "options": [
+        {
+          "key": "tomorrowAm",
+          "at": 1796562000000
+        },
+        {
+          "key": "tomorrowPm",
+          "at": 1796580000000
+        },
+        {
+          "key": "monday",
+          "at": 1796648400000
+        }
+      ],
+      "custom": 1801659600000,
+      "shown": "Wed, Feb 3 11:00 AM",
+      "mode": "email",
+      "zone": "America/New_York",
+      "posted": [
+        {
+          "route": "/apps/Comms/Inbox/Compose/send",
+          "status": 200,
+          "id": "100054",
+          "state": "ES_SCHEDULED",
+          "when": 1801659600000
+        }
+      ]
+    }
+  },
+  "scope": "Same staff account with two browser time zones. Real Inbox and Compose actions used the same future wall time, February 3 at 08:00. Accounting demo mail was the configured sender. Escape dismissed the actual microphone picker without changing the selection."
+}

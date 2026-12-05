@@ -1,0 +1,33 @@
+{
+  "actor": "john.doe",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "map": "ins-flowmap-bossinsflow-1796484098328",
+  "page": "100021",
+  "storyRoute": "/qapps/Insights/Flows/ProcessStory/Knowledge?wikiPageId=100021&definitionId=ins-flowmap-bossinsflow-1796484098328&stepId=approve",
+  "readOnlyAddFilesCount": 0,
+  "download": "Follow the recorded review instructions.\n",
+  "file": "review-instructions.txt",
+  "returned": "/qapps/Insights/Flows/FlowMap?definitionId=ins-flowmap-bossinsflow-1796484098328&stepId=approve",
+  "panelResults": {
+    "Chatter/chatterData": {
+      "http": 200,
+      "refused": false,
+      "disclosedFile": false
+    },
+    "RecordFiles/filesData": {
+      "http": 200,
+      "refused": false,
+      "disclosedFile": false
+    }
+  },
+  "actors": {
+    "map": "insights.flow",
+    "file": "john.doe",
+    "reader": "insights.servicemanager",
+    "comparison": "insights.reader with ordinary Commons membership"
+  },
+  "readerWithCommonsStoryLinks": 1
+}

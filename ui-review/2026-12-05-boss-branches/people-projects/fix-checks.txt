@@ -1,0 +1,13 @@
+December 5, 2026. Both commands used the rebuilt target/release/moqui.
+
+moqui lint --screens
+files scanned: 2451 (excluded: 0)
+expression sites: 71603
+parse failures: 0 (site: 0, other: 0)
+
+moqui check runtime/components/addon/mr-boss/screen/Shared/WorkItemDetail.xml runtime/components/addon/mr-boss/screen/Projects/Projects/ReleaseDetail.xml --project .
+moqui check: 2 paths, 0 errors, 0 warnings
+
+mr-boss Tasks, full focused regression
+18 cases, 0 failures, 0 errors, 0 skipped, 2.811 seconds
+See TEST-mr-boss.Tasks.xml for case-level results.

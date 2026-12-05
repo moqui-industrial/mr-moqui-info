@@ -1,0 +1,18 @@
+{
+  "ACC-12": {
+    "source": "mr-boss/test/acceptance/Purchasing/PurchasingBillsWalk.spec.js, legacy backfill feature",
+    "receipt": "2026-12-04-boss-continuation/supply/purchasing-scenarios.md, PurchasingBillsWalk 6/6",
+    "fixture": "One four-unit bill line tied to a single four-unit receipt, another eight-unit bill line tied to two four-unit receipts from different purchase orders.",
+    "action": "POST Bills/MatchExceptions/linkLegacyBills as buyer and matcher through the Purchasing screen.",
+    "outcome": "Buyer received PERMISSION_DENIED. Matcher applied the single-source legacy match and marked the conflicting line ImrException / MeAmbiguous."
+  },
+  "ACC-18": {
+    "owner": "mr-mantle/test/order/SalesOrderChanges.spec.js",
+    "proof": "a credit release covers the exposure it was made on: a change raising the total past it is checked again (SEC-BAP-91)",
+    "observedRun": "Current full app suite: SalesOrderChanges feature passed (0.30s).",
+    "fixture": "Order with 2 units at USD 5, a USD 1 credit policy and an unexpired release for current exposure. Approved quantity increase to 4.",
+    "result": "Before change: pass. The Sales service applied the approved change, reported stillHeld, and left exactly one open Credit hold.",
+    "relatedScreen": "CustomerServiceOrderChangesWalk retained a pre-existing Credit hold on a change. Accounting recorded and re-opened the original credit decision.",
+    "staffScreen": "ACC-18-changed-release.json: Accounting released USD 250 on BOSS_ACCT_SO_HELD. Sales operator and approver filed, approved and applied change 100011 from 10 to 12 at USD 25. Fresh Accounting showed exactly one new Credit hold, USD 300 exposure against USD 100."
+  }
+}

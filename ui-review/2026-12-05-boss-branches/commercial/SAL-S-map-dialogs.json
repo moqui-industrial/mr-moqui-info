@@ -1,0 +1,34 @@
+{
+  "actor": "sales.rep",
+  "rows": [
+    {
+      "name": "Mapped review address",
+      "map": [
+        "Mapped review address, 84601 Provo, USA",
+        "my_location",
+        "place",
+        "Mapped review address, 84601 Provo, USA 40.23540, -111.65220",
+        "Recorded location; precision unknown — recorded before provenance",
+        "Choose location",
+        "Click the map, press Enter on it to take its center, or enter a latitude and a longitude. Nothing is saved until Save location.",
+        "Save location"
+      ],
+      "returnedToContact": true,
+      "record": "Sales/Accounts/ContactDetail?partyId=BOSS_SAL_ACC_WINGTIP"
+    },
+    {
+      "name": "Unmapped review address",
+      "map": [
+        "Unmapped review address, 84601 Provo, USA",
+        "This record has no location on the map yet.",
+        "my_location",
+        "place",
+        "Choose location",
+        "Click the map, press Enter on it to take its center, or enter a latitude and a longitude. Nothing is saved until Save location.",
+        "Save location"
+      ],
+      "returnedToContact": true,
+      "record": "Sales/Accounts/ContactDetail?partyId=BOSS_SAL_ACC_WINGTIP"
+    }
+  ]
+}

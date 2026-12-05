@@ -1,0 +1,122 @@
+{
+  "actor": "john.doe",
+  "wizard": [
+    {
+      "step": "default charset source and field mapping",
+      "route": "/qapps/Projects/WorkItems/Import/Mapping?fresh=Y&rootWorkEffortId=IRON&importId=1796488593669-422259",
+      "output": [
+        "R64-encoding.csv: Jira CSV, 7 columns, 7 fields mapped, into IronStone Projects. Choose the column of each field; an empty one is left out.",
+        "Issue key \u00b7 R64-MAP",
+        "Summary \u00b7 Caf\ufffd R64 import",
+        "Status \u00b7 MissingStatusR64",
+        "Assignee \u00b7 MissingActorR64",
+        "Parent \u00b7 MissingParentR64",
+        "MissingStatusR64"
+      ],
+      "alerts": []
+    },
+    {
+      "step": "default charset preview",
+      "summary": [
+        "1 rows: 1 to create, 0 to update, 0 to skip, 0 failing, 1 with warnings.",
+        "A row that fails is left out and named with its reason; the others are imported.",
+        "Parent",
+        "R64-MAP",
+        "Caf\ufffd R64 import",
+        "In Planning",
+        "MissingParentR64",
+        "No one matches the assignee \"MissingActorR64\"; left unassigned; The parent MissingParentR64 is not in the file or the project; imported at the top level"
+      ]
+    },
+    {
+      "step": "western encoding source and field mapping",
+      "route": "/qapps/Projects/WorkItems/Import/Mapping?fresh=Y&rootWorkEffortId=IRON&importId=1796488598372-157787",
+      "output": [
+        "R64-encoding.csv: Jira CSV, 7 columns, 7 fields mapped, into IronStone Projects. Choose the column of each field; an empty one is left out.",
+        "Issue key \u00b7 R64-MAP",
+        "Summary \u00b7 Caf\u00e9 R64 import",
+        "Status \u00b7 MissingStatusR64",
+        "Assignee \u00b7 MissingActorR64",
+        "Parent \u00b7 MissingParentR64",
+        "MissingStatusR64"
+      ],
+      "alerts": []
+    },
+    {
+      "step": "western encoding preview",
+      "summary": [
+        "1 rows: 1 to create, 0 to update, 0 to skip, 0 failing, 1 with warnings.",
+        "A row that fails is left out and named with its reason; the others are imported.",
+        "Parent",
+        "R64-MAP",
+        "Caf\u00e9 R64 import",
+        "In Planning",
+        "MissingParentR64",
+        "No one matches the assignee \"MissingActorR64\"; left unassigned; The parent MissingParentR64 is not in the file or the project; imported at the top level"
+      ]
+    },
+    {
+      "step": "corrected source replay source and field mapping",
+      "route": "/qapps/Projects/WorkItems/Import/Mapping?fresh=Y&rootWorkEffortId=IRON&importId=1796488607634-760405",
+      "output": [
+        "R64-encoding.csv: Jira CSV, 7 columns, 7 fields mapped, into IronStone Projects. Choose the column of each field; an empty one is left out.",
+        "Issue key \u00b7 R64-MAP",
+        "Summary \u00b7 Caf\u00e9 R64 import"
+      ],
+      "alerts": []
+    },
+    {
+      "step": "corrected source replay preview",
+      "summary": [
+        "1 rows: 0 to create, 0 to update, 1 to skip, 0 failing, 0 with warnings.",
+        "A row that fails is left out and named with its reason; the others are imported.",
+        "Parent",
+        "R64-MAP",
+        "Caf\u00e9 R64 import",
+        "In Planning",
+        "Skip"
+      ]
+    },
+    {
+      "step": "Update corrected source",
+      "preview": [
+        "1 rows: 0 to create, 1 to update, 0 to skip, 0 failing, 0 with warnings.",
+        "Caf\u00e9 R64 import",
+        "John Doe",
+        "Update"
+      ]
+    },
+    {
+      "step": "Completed result",
+      "result": [
+        "Import work items",
+        "checklist",
+        "Work items",
+        "check",
+        "Source",
+        "check",
+        "Mapping",
+        "check",
+        "Options",
+        "check",
+        "Preview",
+        "edit",
+        "Import",
+        "Imported",
+        "expand_less",
+        "Made",
+        "Updated",
+        "Skipped",
+        "Failed",
+        "checklist",
+        "Open the work items of IronStone Projects",
+        "view_timeline",
+        "Timeline",
+        "upload_file",
+        "Import another file",
+        "arrow_back",
+        "Back"
+      ]
+    }
+  ]
+}

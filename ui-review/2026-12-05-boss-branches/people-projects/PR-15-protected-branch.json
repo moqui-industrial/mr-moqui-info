@@ -1,0 +1,27 @@
+{
+  "scope": [
+    "r64-role-check",
+    "no force push \u00b7 no delete \u00b7 1 approval \u00b7 checks: \u00b7 pushes: BOSS_PROJECT_MANAGER"
+  ],
+  "Joe": {
+    "status": 1,
+    "feedback": [
+      "To http://staff.localhost:18371/git/iron.git",
+      " ! [remote rejected] HEAD -> r64-role-check (GitProtectedBranch: protected branch: only BOSS_PROJECT_MANAGER may push to r64-role-check)",
+      "error: failed to push some refs to 'http://staff.localhost:18371/git/iron.git'"
+    ]
+  },
+  "John": {
+    "status": 0,
+    "feedback": [
+      "To http://staff.localhost:18371/git/iron.git",
+      " * [new branch]      HEAD -> r64-role-check"
+    ]
+  },
+  "remote": {
+    "status": 0,
+    "feedback": [
+      "77cb42b647bb7024fcfeded560546b81194729c3\trefs/heads/r64-role-check"
+    ]
+  }
+}

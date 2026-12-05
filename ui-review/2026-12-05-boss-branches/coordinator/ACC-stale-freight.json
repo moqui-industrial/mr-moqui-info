@@ -1,0 +1,32 @@
+{
+  "actor": "ACCT_P13_VAL_ORG_GL",
+  "before": [
+    "Freight in",
+    "01 \u00b7 Freight in \u00b7 10",
+    "Quantity",
+    "Find receipts",
+    "Receipts",
+    "Preview allocation",
+    "Allocation preview \u00b7 $10.00",
+    "Receipt",
+    "On hand",
+    "Issued",
+    "$7.00",
+    "$3.00",
+    "$3.00"
+  ],
+  "refusal": {
+    "status": 400,
+    "message": "Error: STALE_PREVIEW: The receipts or the charge changed; preview again"
+  },
+  "reopened": [
+    "Preview allocation",
+    "Allocation preview \u00b7 $10.00",
+    "Post landed cost",
+    "On hand",
+    "Issued",
+    "$7.00",
+    "$3.00",
+    "$3.00"
+  ]
+}

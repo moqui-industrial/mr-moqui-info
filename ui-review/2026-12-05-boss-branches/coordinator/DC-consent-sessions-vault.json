@@ -1,0 +1,54 @@
+{
+  "DC-20": {
+    "filter": "Joe Q Public",
+    "exportHttp": 200,
+    "mimeType": "text/csv;charset=UTF-8",
+    "dataRows": 1,
+    "columns": [
+      "Party ID",
+      "Name",
+      "Email",
+      "Email Allow Solicitation",
+      "Phone",
+      "Phone Allow Solicitation",
+      "Lists",
+      "Purposes Granted",
+      "Purposes Withdrawn",
+      "Last Change",
+      "Last Change Status",
+      "Last Change Purpose",
+      "Last Change Source"
+    ],
+    "matchingId": "CustJqp",
+    "namedPublicVerification": "December 4 MarketingSubscribeHttp used a new verification email, confirmed only the selected list, then withdrew preferences. The archived exact case names each outcome."
+  },
+  "DC-21": {
+    "separateSignedInBrowserContexts": {
+      "first": {
+        "thisSessionMarkers": 1,
+        "signOutControls": 13
+      },
+      "second": {
+        "thisSessionMarkers": 1,
+        "signOutControls": 13
+      }
+    },
+    "calendarWorkDays": {
+      "day": "Sunday",
+      "original": "false",
+      "updated": "true",
+      "monday": "true",
+      "restored": "false"
+    }
+  },
+  "DC-23": {
+    "test": "Only the moduleBuilt availability flag was overridden in this browser; the shared server retained the built module.",
+    "screen": "Commons/Vault > New vault > Single secret > A generated key",
+    "display": [
+      "A generated key",
+      "Your generated key",
+      "The vault module is not built: ./moq build or scripts/vault-wasm.sh"
+    ],
+    "createdVault": false
+  }
+}

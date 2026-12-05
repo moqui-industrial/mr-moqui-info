@@ -1,0 +1,22 @@
+{
+  "actor": "NATIVE_AR_AR",
+  "invoice": "100074",
+  "exception": "NATIVE_AR_EXCEPTION",
+  "softResult": "InvoiceFinalized",
+  "hardRefusal": "Error: HARD_LOCK: Invoice date is protected by an accounting lock",
+  "legacy": "Error: HARD_LOCK: Posting lock NATIVE_AR_LOCK (sales): Native lock review",
+  "before": [
+    {
+      "id": "100066",
+      "posted": "Y",
+      "type": "AttSalesInvoice"
+    }
+  ],
+  "after": [
+    {
+      "id": "100066",
+      "posted": "Y",
+      "type": "AttSalesInvoice"
+    }
+  ]
+}

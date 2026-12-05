@@ -1,0 +1,58 @@
+{
+  "fixture": "Fresh private release runtimes with Accounting Demo Company, BOSS_ACCT_ORG. Each entry names its own role and record. Repeat numeric IDs can belong to separate databases.",
+  "viewport": "1440 x 1000",
+  "ACC-04": {
+    "actor": "finance.gl",
+    "journalBatch": "100000",
+    "result": "New December review batch persisted as Open after reload; mixed-batch posting was a separate branch."
+  },
+  "ACC-08": {
+    "actor": "finance.ar",
+    "source": "BOSS_ACCT_PROJECT, EX_JOHN_DOE, one approved hour, USD 85",
+    "result": "Created in-process customer invoice 100051, USD 85. Reopened Billing queue showed no approved unbilled work for the same filters."
+  },
+  "ACC-12": {
+    "actor": "finance.ap",
+    "result": "Preview preserved the two legacy lines and their original quantities, 6 on BOSS_ACCT_BILL_MATCH and 4 on BOSS_ACCT_BILL_PRICE. Both said No evidence and No billing link or receipt names this line."
+  },
+  "ACC-14": {
+    "actors": [
+      "finance.ap",
+      "finance.approve",
+      "finance.treasury"
+    ],
+    "fixture": "AP-created and separately approved claim stopped before execution",
+    "runId": "100051",
+    "apResumeActionCount": 0,
+    "confirmation": "Confirm action\nFinish payment run 100051? Suppliers already paid are not paid again.\nCancel\nConfirm",
+    "completion": [
+      "check_circlePayment run 100051 executed: 4 bills paid and applied, 0 paid and not yet applied, 0 failedX"
+    ],
+    "afterReload": "Executed; USD 778, 4 bills, 0 failed, USD 10 discount. This fixture stopped after the claim and before paying the first line."
+  },
+  "ACC-17": {
+    "actor": "finance.treasury",
+    "recordId": "100000",
+    "result": "Screen store credit. Confirmed USD 3.25 deposit. On reload USD 25.00 + USD 3.25 = USD 28.25, both balance and available."
+  },
+  "ACC-22": {
+    "actor": "finance.gl",
+    "asset": "BOSS_ACCT_FA_FORKLIFT",
+    "before": "In service; acquisition USD 24,000; accumulated depreciation USD 0",
+    "after": "Disposed. Book event Scrapped, USD 24,000, loss USD 24,000. Book header and Net book value field still display USD 24,000.",
+    "journal": "100051; Posted. Credit equipment 131100000 USD 24,000; debit loss on disposal 793100000 USD 24,000; difference USD 0."
+  },
+  "ACC-25": {
+    "actor": "finance.tax",
+    "statementId": "100000",
+    "type": "1099-MISC, FY2026, Demo Contractor",
+    "confirm": "Confirm action\nExport statement 100000? An exported statement is kept as it is.\nCancel\nConfirm",
+    "canceled": "Not exported remained until explicit confirmation",
+    "download": {
+      "name": "TaxStatement-100000.csv",
+      "length": 1360,
+      "sha256": "c652f1e3214661d86abe82c3ee786c75ad9dcfa4e401c2039bb3a80626cf047c"
+    },
+    "afterReload": "Exported as usa-1099-misc-data-v1; taxpayer identifier remains masked on the statement. CSV bytes are intentionally excluded from this archive."
+  }
+}

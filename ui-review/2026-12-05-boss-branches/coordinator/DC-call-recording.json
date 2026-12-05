@@ -1,0 +1,129 @@
+{
+  "started": {
+    "id": "100000",
+    "errors": null
+  },
+  "policy": {
+    "enabled": true,
+    "ackRequired": true,
+    "reason": null,
+    "errors": null
+  },
+  "start": {
+    "reason": null,
+    "errors": null,
+    "state": "paused",
+    "id": "100000"
+  },
+  "ack": {
+    "reason": null,
+    "errors": null,
+    "state": "recording",
+    "id": "100000"
+  },
+  "stop": {
+    "reason": null,
+    "errors": null,
+    "state": "stopped",
+    "id": "100000"
+  },
+  "playback": {
+    "status": "stopped",
+    "segments": [
+      {
+        "callRecordingSegmentId": "100000",
+        "trackKind": "audio",
+        "source": "microphone",
+        "callLegId": "100000",
+        "name": "John Doe",
+        "contentType": "audio/ogg",
+        "startOffsetMs": 16,
+        "durationMs": 5480,
+        "segmentSeq": 1,
+        "byteSize": 15292
+      },
+      {
+        "callRecordingSegmentId": "100001",
+        "trackKind": "mix",
+        "source": null,
+        "callLegId": null,
+        "name": "Everyone (mixed)",
+        "contentType": "audio/ogg",
+        "startOffsetMs": 20,
+        "durationMs": 5480,
+        "segmentSeq": 1,
+        "byteSize": 12247
+      },
+      {
+        "callRecordingSegmentId": "100002",
+        "trackKind": "audio",
+        "source": "microphone",
+        "callLegId": "100001",
+        "name": "Joe Developer",
+        "contentType": "audio/ogg",
+        "startOffsetMs": 12,
+        "durationMs": 5500,
+        "segmentSeq": 1,
+        "byteSize": 15760
+      },
+      {
+        "callRecordingSegmentId": "100003",
+        "trackKind": "video",
+        "source": "camera",
+        "callLegId": "100001",
+        "name": "Joe Developer",
+        "contentType": "video/webm",
+        "startOffsetMs": 17,
+        "durationMs": 5456,
+        "segmentSeq": 1,
+        "byteSize": 422584
+      },
+      {
+        "callRecordingSegmentId": "100004",
+        "trackKind": "video",
+        "source": "camera",
+        "callLegId": "100000",
+        "name": "John Doe",
+        "contentType": "video/webm",
+        "startOffsetMs": 1079,
+        "durationMs": 4400,
+        "segmentSeq": 1,
+        "byteSize": 335250
+      }
+    ],
+    "player": [
+      {
+        "type": "VIDEO",
+        "time": 2.861,
+        "playing": true,
+        "ready": 4
+      },
+      {
+        "type": "VIDEO",
+        "time": 1.4857,
+        "playing": true,
+        "ready": 4
+      },
+      {
+        "type": "AUDIO",
+        "time": 2.779221,
+        "playing": true,
+        "ready": 4
+      },
+      {
+        "type": "AUDIO",
+        "time": 2.569736,
+        "playing": true,
+        "ready": 4
+      },
+      {
+        "type": "AUDIO",
+        "time": 2.781605,
+        "playing": true,
+        "ready": 4
+      }
+    ],
+    "recordingsVisibleToNonHostParticipant": 0,
+    "note": "Both demo users exchanged media through the local SFU, with synthetic browser devices. After segment finalization the host reopened the recording, pressed Play and all five tracks advanced."
+  }
+}

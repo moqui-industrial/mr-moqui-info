@@ -1,0 +1,14 @@
+{
+  "actor": "finance.ar",
+  "notice": "Recurring invoice 100051 for 2026-12-05 was not made",
+  "target": "/qapps/Accounting/Receivables/RecurringInvoices?organizationPartyId=BOSS_ACCT_ORG&previewScheduleId=100051",
+  "targetText": [
+    "Next draft of 100051: Granite Peak Supply · 2026-12-05 · due 2027-01-04",
+    "Not made: Error: TEMPLATE_EMPTY: The template invoice has no lines",
+    "Last failure",
+    "Review missing template line",
+    "2026-12-05: Error: TEMPLATE_EMPTY: The template invoice has no lines"
+  ],
+  "returned": "/qapps/Commons/Notifications",
+  "jobFixture": "The template line was removed in the disposable fixture before running the schedule job. The failure generated no draft for this occurrence."
+}

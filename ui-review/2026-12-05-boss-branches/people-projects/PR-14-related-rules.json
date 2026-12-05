@@ -1,0 +1,10 @@
+{
+  "source": "December 5 application regression, apps-disk.log",
+  "cases": [
+    "SmithyEdit > where an edit may be saved is by role and branch rule, the default first  PASSED (0.40s)",
+    "SmithyMergeRequests > a line comment is a post with its anchor, read beside the comments Projects wrote before  PASSED (0.49s)",
+    "SmithyMergeRequests > a merge into a protected branch is a Maintainer's, into any other a Developer's; Fixes #n completes its issue  PASSED (0.69s)",
+    "SmithyPipelines > each new head of an outside merge request waits for a Maintainer; an approval covers its head; a Maintainer's reopening approves nothing  PASSED (0.21s)",
+    "SmithyReview > a save through Smithy/Do goes to the branch, to a new branch with a merge request, or as a proposal; a stale one is a conflict  PASSED (0.20s)"
+  ]
+}
