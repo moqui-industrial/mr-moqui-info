@@ -1,0 +1,381 @@
+{
+  "review": "HEMP-B01",
+  "date": "2026-12-06",
+  "frameworkRevision": "686778124",
+  "releaseBinarySha256": "3890068120872a5d5c1117ed41cf82a1780f15e0aee7ef2917198efa767de64a",
+  "browser": "Chrome 158.0.8127.107, headless, Material light",
+  "actor": "demo administrator",
+  "components": [
+    "framework",
+    "webroot",
+    "tools",
+    "basic-comms",
+    "dev-aide",
+    "example"
+  ],
+  "siteConfigured": false,
+  "artifactIndex": "building at capture",
+  "bootstrap": "ClientFixtures: 20 passed, 0 failed",
+  "viewports": [
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "mapBounds": [
+        8,
+        131,
+        1904,
+        872
+      ],
+      "fullyVisibleCardNames": [
+        "Requirement Statement",
+        "Business Case",
+        "Experience Story",
+        "Process Story",
+        "Actor Definition",
+        "Gap Description",
+        "Overlap Description",
+        "Screen Flow Diagram",
+        "Functional Wireframe",
+        "Screen Outline",
+        "Graphic Design",
+        "Screen"
+      ],
+      "mapCardCount": 23
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "mapBounds": [
+        8,
+        131,
+        1424,
+        692
+      ],
+      "fullyVisibleCardNames": [
+        "Requirement Statement",
+        "Business Case",
+        "Experience Story",
+        "Process Story",
+        "Actor Definition",
+        "Gap Description",
+        "Overlap Description"
+      ],
+      "mapCardCount": 23
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mapBounds": null,
+      "fullyVisibleCardNames": [],
+      "mapCardCount": 0
+    }
+  ],
+  "phone": {
+    "width": 390,
+    "firstProcessStoryTop": 577,
+    "scrollHeight": 2757,
+    "docWidth": 390,
+    "tableWidths": []
+  },
+  "activityState": "Activities by state: 25 gap, 4 designed, 75 implemented",
+  "counts": [
+    {
+      "name": "Requirement Statement",
+      "role": "BA",
+      "count": "0 statements",
+      "coverage": "0 ideas not yet incorporated"
+    },
+    {
+      "name": "Business Case",
+      "role": "EU",
+      "count": "16 objectives",
+      "coverage": "36 of 104 activities linked to an objective"
+    },
+    {
+      "name": "Experience Story",
+      "role": "BA",
+      "count": "0 stories",
+      "coverage": ""
+    },
+    {
+      "name": "Process Story",
+      "role": "BA",
+      "count": "7 stories, 104 activities",
+      "coverage": "0 activities without an actor definition"
+    },
+    {
+      "name": "Actor Definition",
+      "role": "BA",
+      "count": "8 actors",
+      "coverage": ""
+    },
+    {
+      "name": "Gap Description",
+      "role": "BA",
+      "count": "104 activities",
+      "coverage": "0 activities not analysed"
+    },
+    {
+      "name": "Overlap Description",
+      "role": "BA",
+      "count": "0 activities",
+      "coverage": "0 activities not analysed"
+    },
+    {
+      "name": "Screen Flow Diagram",
+      "role": "UI",
+      "count": "derived: 14 transitions",
+      "coverage": ""
+    },
+    {
+      "name": "Functional Wireframe",
+      "role": "UI",
+      "count": "0 prototypes or images",
+      "coverage": "0 outlines with only a layout sketch"
+    },
+    {
+      "name": "Screen Outline",
+      "role": "UI",
+      "count": "25 outlines",
+      "coverage": "83 of 104 gap activities in an outline"
+    },
+    {
+      "name": "Graphic Design",
+      "role": "UI",
+      "count": "not in Dev AIDE yet",
+      "coverage": ""
+    },
+    {
+      "name": "System Interface",
+      "role": "SA",
+      "count": "0 interfaces",
+      "coverage": "0 of 0 with a service"
+    },
+    {
+      "name": "Data Mapping",
+      "role": "SA",
+      "count": "0 fields mapped",
+      "coverage": "62 fields without a mapping"
+    },
+    {
+      "name": "Data Model",
+      "role": "SA",
+      "count": "counted once the index is built",
+      "coverage": ""
+    },
+    {
+      "name": "Process Outline",
+      "role": "SA",
+      "count": "3 process outlines",
+      "coverage": "3 of 3 with a service"
+    },
+    {
+      "name": "Data Statement",
+      "role": "SA",
+      "count": "0 statements",
+      "coverage": "0 of 0 with something made in the model"
+    },
+    {
+      "name": "Initial Data",
+      "role": "SA",
+      "count": "counted once the index is built",
+      "coverage": ""
+    },
+    {
+      "name": "Screen",
+      "role": "SD",
+      "count": "24 of 25 outlines finished",
+      "coverage": ""
+    },
+    {
+      "name": "Service & API",
+      "role": "SD",
+      "count": "counted once the index is built",
+      "coverage": ""
+    },
+    {
+      "name": "End User Documentation",
+      "role": "UI",
+      "count": "not in Dev AIDE yet",
+      "coverage": ""
+    },
+    {
+      "name": "Deployment and Migration Plan",
+      "role": "SA",
+      "count": "not in Dev AIDE yet",
+      "coverage": ""
+    },
+    {
+      "name": "Low Level (Task) Test Scenario",
+      "role": "SA",
+      "count": "counted once the index is built",
+      "coverage": ""
+    },
+    {
+      "name": "High Level Test Scenario",
+      "role": "BA",
+      "count": "0 scenarios",
+      "coverage": "0 of 7 stories with one"
+    }
+  ],
+  "interactions": [
+    {
+      "action": "Overview card → Process Story",
+      "route": "/qapps/dev/Requirements/Stories?component=dev-aide"
+    },
+    {
+      "action": "Story row → View",
+      "route": "/qapps/dev/Requirements/Stories/View?component=dev-aide&rootId=mr-moqui&story=HempProcess"
+    },
+    {
+      "action": "Requirements summary",
+      "route": "/qapps/dev/Requirements/Summary?component=dev-aide"
+    },
+    {
+      "action": "Summary → About Requirements",
+      "route": "/qapps/dev/Book/Gathering-Requirements.md"
+    },
+    {
+      "action": "Section entry → ExistingSystem",
+      "route": "/qapps/dev/ExistingSystem?component=dev-aide"
+    },
+    {
+      "action": "Section entry → UiDesign",
+      "route": "/qapps/dev/UiDesign?component=dev-aide"
+    },
+    {
+      "action": "Section entry → TechnicalDesign",
+      "route": "/qapps/dev/TechnicalDesign?component=dev-aide"
+    },
+    {
+      "action": "Section entry → Implementation",
+      "route": "/qapps/dev/Implementation?component=dev-aide"
+    },
+    {
+      "action": "Section entry → Review",
+      "route": "/qapps/dev/Review?component=dev-aide"
+    },
+    {
+      "action": "Section entry → Boards",
+      "route": "/qapps/dev/Boards?component=dev-aide"
+    }
+  ],
+  "exampleOutline": {
+    "route": "/qapps/dev/UiDesign/Outlines?component=example",
+    "matchedHeading": true
+  },
+  "exampleCardTargets": [
+    {
+      "name": "Requirement Statement",
+      "href": "/qapps/dev/Requirements/Statements?component=example"
+    },
+    {
+      "name": "Business Case",
+      "href": "/qapps/dev/Requirements/BusinessCase?component=example"
+    },
+    {
+      "name": "Experience Story",
+      "href": "/qapps/dev/Requirements/Experience?component=example"
+    },
+    {
+      "name": "Process Story",
+      "href": "/qapps/dev/Requirements/Stories?component=example"
+    },
+    {
+      "name": "Actor Definition",
+      "href": "/qapps/dev/Requirements/Actors?component=example"
+    },
+    {
+      "name": "Gap Description",
+      "href": "/qapps/dev/ExistingSystem/Analysis?component=example"
+    },
+    {
+      "name": "Overlap Description",
+      "href": "/qapps/dev/ExistingSystem/Analysis?component=example"
+    },
+    {
+      "name": "Screen Flow Diagram",
+      "href": "/qapps/dev/UiDesign/Flow?component=example"
+    },
+    {
+      "name": "Functional Wireframe",
+      "href": "/qapps/dev/UiDesign/Outlines?component=example"
+    },
+    {
+      "name": "Screen Outline",
+      "href": "/qapps/dev/UiDesign/Outlines?component=example"
+    },
+    {
+      "name": "Graphic Design",
+      "href": "/qapps/dev/Book/User-Interface-Design.md#graphic-design"
+    },
+    {
+      "name": "System Interface",
+      "href": "/qapps/dev/TechnicalDesign/SystemInterfaces?component=example"
+    },
+    {
+      "name": "Data Mapping",
+      "href": "/qapps/dev/TechnicalDesign/DataMapping?component=example"
+    },
+    {
+      "name": "Data Model",
+      "href": "/qapps/dev/TechnicalDesign/DataModel?component=example"
+    },
+    {
+      "name": "Process Outline",
+      "href": "/qapps/dev/TechnicalDesign/ProcessOutlines?component=example"
+    },
+    {
+      "name": "Data Statement",
+      "href": "/qapps/dev/TechnicalDesign/DataStatements?component=example"
+    },
+    {
+      "name": "Initial Data",
+      "href": "/qapps/dev/TechnicalDesign/InitialData?component=example"
+    },
+    {
+      "name": "Screen",
+      "href": "/qapps/dev/Implementation/Screens?component=example"
+    },
+    {
+      "name": "Service & API",
+      "href": "/qapps/dev/Implementation/Services?component=example"
+    },
+    {
+      "name": "End User Documentation",
+      "href": "/qapps/dev/Book/Implementation.md#business-implementation"
+    },
+    {
+      "name": "Deployment and Migration Plan",
+      "href": "/qapps/dev/Book/Implementation.md#business-implementation"
+    },
+    {
+      "name": "Low Level (Task) Test Scenario",
+      "href": "/qapps/dev/Review/TestScenarios?at=specs&component=example"
+    },
+    {
+      "name": "High Level Test Scenario",
+      "href": "/qapps/dev/Review/TestScenarios?component=example"
+    }
+  ],
+  "reviewSummaryLinks": [
+    "Implementation Review",
+    "About",
+    "High Level Test Scenario",
+    "About",
+    "Low Level (Task) Test Scenario",
+    "About",
+    "menu_book About Review"
+  ],
+  "concepts": {
+    "phase-grid.png": "Six phase panels; bottom of last panel at y=732 in a 900 px viewport.",
+    "relationship-focus.png": "Book relationships around Screen Outline; counts belong to the component.",
+    "coverage-worklist.png": "One actionable coverage measure per phase."
+  }
+}

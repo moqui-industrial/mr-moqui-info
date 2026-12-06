@@ -1,0 +1,334 @@
+{
+  "build": "ac88b896c",
+  "browser": "158.0.8127.107",
+  "actor": "hemp.viewer",
+  "observations": [
+    {
+      "name": "Keyboard opens each card action for Process Story",
+      "result": {
+        "choices": [
+          [
+            "/qapps/dev/Requirements/Stories?component=review-hub",
+            "Process Story, made by Business Analyst. 2 stories, 11 activities, 10 upstream. 1 activity without an actor definition. By component: review-hub 1, example 10"
+          ],
+          [
+            "/qapps/dev/Book/Gathering-Requirements.md#business-process-story",
+            "About Process Story"
+          ]
+        ],
+        "book": "/qapps/dev/Book/Gathering-Requirements.md"
+      }
+    },
+    {
+      "name": "Role labels and diagram connections",
+      "result": {
+        "roles": [
+          "BABusiness Analyst",
+          "UIUI Designer",
+          "SASystem Architect",
+          "SDSoftware Developer",
+          "EUExpert User"
+        ],
+        "cards": 23,
+        "arrows": 36,
+        "dashed": 9,
+        "join": 1
+      }
+    },
+    {
+      "name": "Keyboard tab and focus with browser history",
+      "result": {
+        "names": [],
+        "copy": "?component=review-hub&view=relationships&focus=Screen+Flow+Diagram"
+      }
+    },
+    {
+      "name": "Component picker in Phases",
+      "result": {
+        "query": "?component=example",
+        "selectedTab": "grid_view\nPhases"
+      }
+    },
+    {
+      "name": "Component picker in Relationships",
+      "result": {
+        "query": "?component=example&view=relationships",
+        "selectedTab": "account_tree\nRelationships"
+      }
+    },
+    {
+      "name": "Component picker in Coverage",
+      "result": {
+        "query": "?component=example&view=coverage",
+        "selectedTab": "bar_chart\nCoverage"
+      }
+    },
+    {
+      "name": "Coverage ratios and owning destinations",
+      "result": [
+        {
+          "text": "Requirements\tActivities linked to a business objective\t0 / 11\n\tBusiness Case",
+          "url": "/qapps/dev/Requirements/BusinessCase?component=review-hub",
+          "progress": true,
+          "arrived": "/qapps/dev/Requirements/BusinessCase",
+          "destination": [
+            "review-hub (site, read only)",
+            "review-hub"
+          ]
+        },
+        {
+          "text": "Existing System\tActivities without analysis\t0 / 11\tGap Description",
+          "url": "/qapps/dev/ExistingSystem/Analysis?component=review-hub",
+          "progress": false,
+          "arrived": "/qapps/dev/ExistingSystem/Analysis",
+          "destination": [
+            "review-hub (site, read only)"
+          ]
+        },
+        {
+          "text": "User Interface Design\tGap activities covered by an outline\t5 / 11\n\tScreen Outline",
+          "url": "/qapps/dev/UiDesign/Outlines?component=review-hub",
+          "progress": true,
+          "arrived": "/qapps/dev/UiDesign/Outlines",
+          "destination": [
+            "review-hub (site, read only)",
+            "Screen Outlines of review-hub"
+          ]
+        },
+        {
+          "text": "Technical Design\tFields without a data mapping\t4\tData Mapping",
+          "url": "/qapps/dev/TechnicalDesign/DataMapping?component=review-hub",
+          "progress": false,
+          "arrived": "/qapps/dev/TechnicalDesign/DataMapping",
+          "destination": [
+            "review-hub (site, read only)",
+            "Data Mapping of review-hub"
+          ]
+        },
+        {
+          "text": "Implementation\tOutlines with a finished screen\t0 / 1\n\tScreen",
+          "url": "/qapps/dev/Implementation/Screens?component=review-hub",
+          "progress": true,
+          "arrived": "/qapps/dev/Implementation/Screens",
+          "destination": []
+        },
+        {
+          "text": "Review\tStories with a high level test scenario\t0 / 2\n\tHigh Level Test Scenario",
+          "url": "/qapps/dev/Review/TestScenarios?component=review-hub",
+          "progress": true,
+          "arrived": "/qapps/dev/Review/TestScenarios",
+          "destination": [
+            "review-hub (site, read only)",
+            "High Level Test Scenarios of review-hub"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Empty component starts a story",
+      "result": {
+        "text": "framework has no Process Story yet: start with a Process Story, the activities of its business process.\nRequirements",
+        "rows": [
+          "Requirements\tActivities linked to a business objective\t0 / 0\tBusiness Case",
+          "Existing System\tActivities without analysis\t0 / 0\tGap Description",
+          "User Interface Design\tGap activities covered by an outline\t0 / 0\tScreen Outline",
+          "Technical Design\tFields without a data mapping\t0\tData Mapping",
+          "Implementation\tOutlines with a finished screen\t0 / 0\tScreen",
+          "Review\tStories with a high level test scenario\t0 / 0\tHigh Level Test Scenario"
+        ],
+        "route": "?component=framework"
+      }
+    },
+    {
+      "name": "Viewer Publish offer",
+      "result": "Publish the site's changes\nCommit and push the 1 changed files of review-hub's site component? The activities could not be offered (This needs the extend tier of Dev AIDE; you have view): the commit names none.\nCANCEL\nPUBLISH"
+    },
+    {
+      "name": "Light/dark tabs and constrained widths",
+      "result": [
+        {
+          "scheme": "light",
+          "w": 1920,
+          "h": 1080,
+          "pageWidth": 1920,
+          "dark": false,
+          "headings": [
+            221,
+            221,
+            221,
+            500,
+            500,
+            500
+          ]
+        },
+        {
+          "scheme": "light",
+          "w": 1280,
+          "h": 800,
+          "pageWidth": 1280,
+          "dark": false,
+          "headings": [
+            221,
+            221,
+            221,
+            500,
+            500,
+            500
+          ]
+        },
+        {
+          "scheme": "light",
+          "w": 390,
+          "h": 844,
+          "pageWidth": 390,
+          "dark": false,
+          "headings": [
+            348,
+            398,
+            448,
+            498,
+            548,
+            598
+          ]
+        },
+        {
+          "scheme": "dark",
+          "w": 1920,
+          "h": 1080,
+          "pageWidth": 1920,
+          "dark": true,
+          "headings": [
+            221,
+            221,
+            221,
+            500,
+            500,
+            500
+          ]
+        },
+        {
+          "scheme": "dark",
+          "w": 1280,
+          "h": 800,
+          "pageWidth": 1280,
+          "dark": true,
+          "headings": [
+            221,
+            221,
+            221,
+            500,
+            500,
+            500
+          ]
+        },
+        {
+          "scheme": "dark",
+          "w": 390,
+          "h": 844,
+          "pageWidth": 390,
+          "dark": true,
+          "headings": [
+            348,
+            398,
+            448,
+            498,
+            548,
+            598
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Book-only artifact sections",
+      "result": [
+        {
+          "label": "Graphic Design",
+          "chapter": "/qapps/dev/Book/User-Interface-Design.md",
+          "section": "#graphic-design"
+        },
+        {
+          "label": "End User Documentation",
+          "chapter": "/qapps/dev/Book/Implementation.md",
+          "section": "#business-implementation"
+        },
+        {
+          "label": "Deployment and Migration Plan",
+          "chapter": "/qapps/dev/Book/Implementation.md",
+          "section": "#business-implementation"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    [
+      "Process Story",
+      "BA Business Analyst / Process Story / 2 stories, 11 activities, 10 upstream / Joint input with Gap Description"
+    ],
+    [
+      "Gap Description",
+      "BA Business Analyst / Gap Description / 11 activities, 10 upstream / Joint input with Process Story · Dashed arrow"
+    ],
+    [
+      "Screen Outline",
+      "UI UI Designer / Screen Outline / 1 outline, 1 upstream / 5 of 11 gap activities in an outline / Open artifact"
+    ],
+    [
+      "Screen Flow Diagram",
+      "UI UI Designer / Screen Flow Diagram / derived: 0 transitions / Dashed arrow"
+    ],
+    [
+      "Functional Wireframe",
+      "UI UI Designer / Functional Wireframe / 1 prototype or image, 1 upstream"
+    ],
+    [
+      "Data Mapping",
+      "SA System Architect / Data Mapping / 16 fields mapped, 16 upstream"
+    ],
+    [
+      "Screen",
+      "SD Software Developer / Screen / 0 of 1 outline finished"
+    ]
+  ],
+  "figure": {
+    "width": 557,
+    "alt": "The HEMP artifacts, by group, with the roles that produce them and which feeds which",
+    "src": "/qapps/dev/Book/figures/HempArtifactDiagram.svg"
+  },
+  "bookSearch": [
+    "7 lines with role playing",
+    "UI Designer and Business Analyst review screen outlines and wireframes with Expert User by role playing. Expert User",
+    "which is what the role playing walks through. Dev Assist's hemp-outline skill drafts the outlines from the gap",
+    "Another purpose for wireframes is to use as a visual aid when role playing to review and “test” a user interface design."
+  ],
+  "noHits": [
+    "No line of the book has unfindablequartz9281"
+  ],
+  "sampledMutedCountContrast": {
+    "light": 6.19,
+    "dark": 6.29
+  },
+  "indexedSearch": {
+    "result": "menu\nDev AIDE\narrow_drop_down\nArtifacts\n/\nSearch\nsearch\nSearch\nCtrl K\nnotifications\nHV\nSearch\nReferences\nBrowser\nDocs\nExport docs\nName\nKind\narrow_drop_down\nComponent\nFind\n\nShowing 1 matches. Open a name for references or a file to edit its source.\n\nKind\n\t\nName\n\t\nComponent\n\t\nSummary\n\t\nFile\n\n\nstory\n\t\nGroupManagerReviewsGroupTasks\n\t\nexample\n\t\nGroup Manager reviews group tasks\n\t\nstory/GroupManagerReviewsGroupTasks.xml:15\nBuilt on MR Moqui 0.1.0\nSite Map",
+    "counts": "Technical Design\nSA\nData Statement\n22 statements, 22 upstream\nData Model\n0 entities and extensions\nData Mapping\n16 fields mapped, 16 upstream\nInitial Data\n0 data files\nProcess Outline\n0 process outlines\nSystem Interface\n0 interfaces\nFields without a data mapping: 4"
+  },
+  "standardForms": {
+    "/apps/dev/Requirements/Actors?component=review-hub": {
+      "status": 200,
+      "landed": "/apps/dev/Requirements/Actors",
+      "labels": [
+        "menu_book About Actor Definitions",
+        "Actor Definitions of review-hub",
+        "No Actor Definitions yet: add each actor the stories name, with its nature and its primary roles and responsibilities."
+      ]
+    },
+    "/apps/dev/Requirements/Statements?component=review-hub": {
+      "status": 200,
+      "landed": "/apps/dev/Requirements/Statements",
+      "labels": [
+        "menu_book About Requirement Statements",
+        "Requirement Statements and Ideas to Incorporate of review-hub",
+        "No statements or ideas yet. A requirement that is not an activity and cannot be carried by the story's activities is a Requirement Statement; a high-level idea is held as an Idea to Incorporate until the story carries it."
+      ]
+    }
+  }
+}

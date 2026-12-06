@@ -1,0 +1,98 @@
+{
+  "durableOutcomes": [
+    "Created delivery-site",
+    "Settings site selected",
+    "List restart banner",
+    "Diagram restart banner",
+    "First-site story before restart",
+    "Extender finds site Summary",
+    "First activity by extender",
+    "Summary Text in Workspace",
+    "Coverage after first activity",
+    "Viewer in site Edit",
+    "Extender upstream Edit",
+    "Admin reads first-activity coverage",
+    "Round 1 and starting revision",
+    "Three distinct functional marks",
+    "John accepted item marked by extender",
+    "Note alone as second writer",
+    "Accepted item returned to Undecided",
+    "Mark, acceptance and text filter",
+    "Changing mark clears acceptance",
+    "Round 2 with previous round",
+    "Detailed story state after round 2",
+    "Scenario generated from detailed story",
+    "Deleted step offers Restore",
+    "Saved first acceptance spec",
+    "Saved again with fourth step",
+    "Unrelated spec name refused",
+    "Low Level opens suites",
+    "Opened generated spec in Workspace",
+    "Overview publish suggestions",
+    "Overview published chosen two",
+    "First activity commit dialog with two commits",
+    "Browser list Publish",
+    "Second activity commits after list Publish",
+    "Workspace site changes",
+    "Tasks entry and filters",
+    "Workspace choices with one activity left",
+    "Workspace published with task",
+    "Story commit after closing task",
+    "Worktree picker opens alternate story",
+    "Story Interview role chip fills composer"
+  ],
+  "commits": {
+    "Overview": "c8ecb09",
+    "Grouped list": "d0edf8a",
+    "Workspace with DLV-17": "58328fe"
+  },
+  "scenarioSpec": "test/acceptance/DeliveryDetail.spec.js",
+  "preservedAssertion": "\"handwritten fixture assertion\".includes(\"fixture\")",
+  "suggestions": [
+    {
+      "route": "/qapps/dev/Requirements/Stories/Edit",
+      "label": "Check this story"
+    },
+    {
+      "route": "/qapps/dev/Requirements/Stories/Edit",
+      "label": "What comes next in this story?"
+    },
+    {
+      "route": "/qapps/dev/Requirements/Stories/Edit",
+      "label": "Interview me for a process story"
+    },
+    {
+      "route": "/qapps/dev/Requirements/Statements",
+      "label": "Incorporate the open ideas"
+    },
+    {
+      "route": "/qapps/dev/ExistingSystem/Analysis",
+      "label": "Analyse this story"
+    },
+    {
+      "route": "/qapps/dev/UiDesign/Outlines",
+      "label": "Outline the gaps of this story"
+    },
+    {
+      "route": "/qapps/dev/UiDesign/Outlines",
+      "label": "Review this outline's screen"
+    },
+    {
+      "route": "/qapps/dev/TechnicalDesign/DataStatements",
+      "label": "Write data statements"
+    },
+    {
+      "route": "/qapps/dev/TechnicalDesign/ProcessOutlines",
+      "label": "Review this process outline's service"
+    },
+    {
+      "route": "/qapps/dev/TechnicalDesign/SystemInterfaces",
+      "label": "Review this interface's service"
+    },
+    {
+      "route": "/qapps/dev/Review/Implementation",
+      "label": "Review what was built for this story"
+    }
+  ],
+  "providerConfigured": false
+}

@@ -1,0 +1,60 @@
+{
+  "lsp": {
+    "proposed": {
+      "hemp/board/Reconciliation.excalidraw": [
+        [
+          12,
+          "review.ReviewServices.reconcileHempFixture#Tasks",
+          "review.ReviewServices.auditHempFixture#Tasks"
+        ]
+      ],
+      "hemp/process/ReconcileTasks.xml": [
+        [
+          3,
+          "review.ReviewServices.reconcileHempFixture#Tasks",
+          "review.ReviewServices.auditHempFixture#Tasks"
+        ]
+      ],
+      "service/review/ReviewServices.xml": [
+        [
+          4,
+          "review.ReviewServices.reconcileHempFixture#Tasks",
+          "review.ReviewServices.auditHempFixture#Tasks"
+        ],
+        [
+          3,
+          "reconcileHempFixture",
+          "auditHempFixture"
+        ]
+      ]
+    },
+    "applied": true
+  },
+  "browserPull": [
+    "Pull",
+    "hemp",
+    "HEMP links broken: 2",
+    "hemp/board/Reconciliation.excalidraw:12 service:review.ReviewServices.auditHempFixture#Tasks · hemp/process/ReconcileTasks.xml:3 service:review.ReviewServices.auditHempFixture#Tasks",
+    "SHOW",
+    "Pull done: 8cd3ef3..4641207 master -> origin/master"
+  ],
+  "show": [
+    "Reconciliation.excalidraw",
+    "review-hub › hemp/board/Reconciliation.excalidraw",
+    "      \"link\": \"artifact:service:review.ReviewServices.auditHempFixture#Tasks\",",
+    "HEMP links the pull broke 2",
+    "the link names service:review.ReviewServices.auditHempFixture#Tasks, which the pull removed or renamed (review.ReviewServices.auditHempFixture#Tasks)",
+    "hemp-drawn · hemp/board/Reconciliation.excalidraw:12",
+    "the link names service:review.ReviewServices.auditHempFixture#Tasks, which the pull removed or renamed (review.ReviewServices.auditHempFixture#Tasks)",
+    "hemp-implements · hemp/process/ReconcileTasks.xml:3",
+    "ReviewServices.xml: service file reloaded: 2 services, added 1, removed 1",
+    "HEMP links broken: 2",
+    "hemp/board/Reconciliation.excalidraw:12 service:review.ReviewServices.auditHempFixture#Tasks · hemp/process/ReconcileTasks.xml:3 service:review.ReviewServices.auditHempFixture#Tasks"
+  ],
+  "localTerminalPull": "message Pulled:    08b6798..db4c1e8  master     -> origin/master; HEMP links broken: 2; review-hub › hemp/board/Reconciliation.excalidraw:12: the link names service:review.ReviewServices.auditHempFixture#Tasks, which the pull removed or renamed (review.ReviewServices.auditHempFixture#Tasks); review-hub › hemp/process/ReconcileTasks.xml:3: the link names service:review.ReviewServices.auditHempFixture#Tasks, which the pull removed or renamed (review.ReviewServices.auditHempFixture#Tasks)",
+  "pullAll": [
+    "HEMP links broken: 2 (moqui check --hemp lists them)",
+    "trace-bootstrap: no remote"
+  ],
+  "terminalCheck": "File > Check returned No problems for ReviewWarning.xml. The CLI found hemp.story.no-actor and hemp.story.verb, both at line 2."
+}

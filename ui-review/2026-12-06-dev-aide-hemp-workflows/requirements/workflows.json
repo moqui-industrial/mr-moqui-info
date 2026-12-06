@@ -1,0 +1,102 @@
+{
+  "build": "ac88b896c",
+  "initialRevisions": {
+    "review-req": "2fadb93",
+    "review-destination": "7b5638d"
+  },
+  "sessionNotes": [
+    {
+      "activity": "HEMP02 actor",
+      "note": "Added Coordinator",
+      "route": "/qapps/dev/Requirements/Actors"
+    },
+    {
+      "activity": "HEMP02 create",
+      "note": "Created actor, condition and action via Find and Edit",
+      "route": "/qapps/dev/Requirements/Stories/Edit"
+    },
+    {
+      "activity": "HEMP15 saved warning",
+      "note": "Added submits the request without actor",
+      "route": "/qapps/dev/Requirements/Stories/Edit"
+    },
+    {
+      "activity": "HEMP15 workspace",
+      "note": "Text opened correct line-numbered XML; inspecting Reloads",
+      "route": "/qapps/dev/Workspace"
+    },
+    {
+      "activity": "HEMP02 Business Case Read",
+      "note": "Mission, high priority general and medium priority detailed objective",
+      "route": "/qapps/dev/Requirements/BusinessCase"
+    },
+    {
+      "activity": "HEMP15 unlinked idea",
+      "note": "Incorporated before assigning activity",
+      "route": "/qapps/dev/Requirements/Statements"
+    },
+    {
+      "activity": "HEMP02 linked idea",
+      "note": "Statement and incorporated idea link to same first sentence",
+      "route": "/qapps/dev/Requirements/Statements"
+    },
+    {
+      "activity": "HEMP02 experience read",
+      "note": "Read mode shows linked first paragraph followed by second",
+      "route": "/qapps/dev/Requirements/Experience"
+    },
+    {
+      "activity": "HEMP05 state",
+      "note": "Gap restored on one row, second partial and third no system interaction",
+      "route": "/qapps/dev/ExistingSystem/Analysis"
+    },
+    {
+      "activity": "HEMP05 upstream",
+      "note": "Named dev-aide Overview as upstream implementation",
+      "route": "/qapps/dev/ExistingSystem/Analysis"
+    },
+    {
+      "activity": "HEMP04 moved and copied",
+      "note": "Destination rows + actor labels after transfer",
+      "route": "/qapps/dev/Requirements/Stories/Edit"
+    },
+    {
+      "activity": "HEMP03 detail",
+      "note": "Opens generated detailed story after save warning",
+      "route": "/qapps/dev/Requirements/Stories/Edit"
+    },
+    {
+      "activity": "HEMP03 numbered",
+      "note": "Read expanded numbered hierarchy and upstream detail",
+      "route": "/qapps/dev/Requirements/Stories/View"
+    },
+    {
+      "activity": "HEMP03 time flow",
+      "note": "Custom Handoff hour beside built-in periods",
+      "route": "/qapps/dev/Requirements/Stories/Edit"
+    },
+    {
+      "activity": "HEMP04 cross-copy",
+      "note": "Copied Courier to destination with no previous Courier glossary entry",
+      "route": "/qapps/dev/Requirements/Stories/Edit"
+    }
+  ],
+  "print": {
+    "format": "?component=review-req&mode=outline&rootId=review-req&story=ReviewHandoff&renderMode=html-print",
+    "rows": [
+      "1. Handoff Owner Check handoff details.",
+      "1.1. when a request arrives, Handoff Owner reviews the checked handoff.",
+      "2. Handoff Owner closes the handoff.",
+      "2.1. Group Manager reviews tasks assigned to a group they manage including information such as task name, task type, description, priority, estimated work time, actual work time (work time so far), status, and due date.",
+      "2.2. Group Manager assigns tasks to a member of their group, or delegates the task to another group.",
+      "2.3. Group Manager reviews tasks assigned to all members of their group.",
+      "2.4. Group Manager may assign a task assigned to a Contributor in their group to another Contributor in their group, or delegate it to another group.",
+      "2.5. Group Manager and Contributor review outstanding tasks not associated with a milestone and the tasks associated with the next two milestones along with a total estimated time for all open tasks (deferred, omitted from design) and the working time available for the group in each milestone work period (deferred, omitted from design).",
+      "2.6. Group Manager moves tasks between milestones and the unassociated set to plan work for the next milestone.",
+      "2.7. Group Manager and Contributor review a task plan chart that shows for each Contributor the recent tasks worked on and projects future tasks for the next milestone (sorted by priority/dependency, then by estimated time shortest first for equal priorities), with task working time determined by available calendar configured for each Contributor.",
+      "2.8. Group Manager reassigns tasks to Contributors as needed to balance the work load for the coming milestone.",
+      "3. when a request arrives, Handoff Owner reviews the checked handoff."
+    ],
+    "actorAndOrder": true
+  }
+}

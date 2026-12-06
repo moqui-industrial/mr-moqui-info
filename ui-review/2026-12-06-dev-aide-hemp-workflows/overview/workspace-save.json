@@ -1,0 +1,88 @@
+{
+  "service/review/ReviewServices.xml change": {
+    "stored": true,
+    "status": 200,
+    "problems": [
+      {
+        "line": 12,
+        "severity": "warning",
+        "message": "the link names service:review.ReviewServices.auditHempFixture#Tasks, which this change removed or renamed (review.ReviewServices.auditHempFixture#Tasks)"
+      },
+      {
+        "line": 3,
+        "severity": "warning",
+        "message": "the link names service:review.ReviewServices.auditHempFixture#Tasks, which this change removed or renamed (review.ReviewServices.auditHempFixture#Tasks)"
+      }
+    ],
+    "notes": [
+      "Problems 2",
+      "Saved · service file reloaded: 2 services, added 1, removed 1 · 1 ms",
+      "Saved · service file reloaded: 2 services, added 1, removed 1 · 1 ms"
+    ],
+    "displayed": [
+      "warning\n12:1 the link names service:review.ReviewServices.auditHempFixture#Tasks, which this change removed or renamed (review.ReviewServices.auditHempFixture#Tasks)\nhemp.broken",
+      "warning\n3:5 the link names service:review.ReviewServices.auditHempFixture#Tasks, which this change removed or renamed (review.ReviewServices.auditHempFixture#Tasks)\nhemp.broken",
+      "Links/buttons inside Problems: 0",
+      "Problems rows after 1.5 seconds: 0",
+      "Background Check returned 0 problems"
+    ]
+  },
+  "service/review/ReviewServices.xml repair": {
+    "stored": true,
+    "status": 200,
+    "problems": [],
+    "notes": [
+      "Saved · service file reloaded: 2 services, added 1, removed 1 · 1 ms",
+      "Saved · service file reloaded: 2 services, added 1, removed 1 · 1 ms"
+    ],
+    "displayed": []
+  },
+  "hemp/story/ReviewWarning.xml restore baseline": {
+    "stored": true,
+    "status": 200,
+    "problems": [],
+    "notes": [
+      "Saved · nothing to reload: the artifact index reads it again · 0 ms",
+      "Saved · nothing to reload: the artifact index reads it again · 0 ms"
+    ],
+    "displayed": []
+  },
+  "hemp/story/ReviewWarning.xml change": {
+    "stored": true,
+    "status": 200,
+    "problems": [
+      {
+        "line": 5,
+        "severity": "error",
+        "message": "the id a8w92 is the item's at line 2 too: an id is one item's, so a link to it would name either"
+      },
+      {
+        "line": 5,
+        "severity": "warning",
+        "message": "activity a8w92 has no actor: a story's sentence is an actor performing an action"
+      }
+    ],
+    "notes": [
+      "Problems 2",
+      "Saved · nothing to reload: the artifact index reads it again · 0 ms",
+      "Saved · nothing to reload: the artifact index reads it again · 0 ms"
+    ],
+    "displayed": [
+      "error\n5:5 the id a8w92 is the item's at line 2 too: an id is one item's, so a link to it would name either\nhemp.duplicate-id",
+      "warning\n5:5 activity a8w92 has no actor: a story's sentence is an actor performing an action\nhemp.story.no-actor",
+      "Links/buttons inside Problems: 0",
+      "Problems rows after 1.5 seconds: 0",
+      "Background Check returned 0 problems"
+    ]
+  },
+  "hemp/story/ReviewWarning.xml repair": {
+    "stored": true,
+    "status": 200,
+    "problems": [],
+    "notes": [
+      "Saved · nothing to reload: the artifact index reads it again · 0 ms",
+      "Saved · nothing to reload: the artifact index reads it again · 0 ms"
+    ],
+    "displayed": []
+  }
+}
