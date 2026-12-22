@@ -17,7 +17,8 @@ only a token or link, do that they should not?** What needs a sign-in first is i
 ## Rules
 
 - Read only. You write exactly two files, named in your prompt, and nothing else anywhere. No builds, tests, servers, network
-  requests, or git commands that change anything. No exploit code; a request written out in words is enough.
+  requests, or git commands that change anything. No exploit code, and no request, payload or
+  sequence of steps written out: say which check is missing, where, what it lets through, and the fix.
 - No helpers: do not start agents of any kind.
 - About 150 tool calls. Batch independent reads in one turn. Read long files by the part you need. At 130, stop reading and
   finish writing.
@@ -78,7 +79,7 @@ Where: <path:line, more if needed>
 Caller: <who, and what they had before; what they control>
 Gain: <what they get that they did not have, and how far it reaches>
 Needs: <what must already be true: a switch, a setting, a victim's act; or "nothing">
-What happens: <two to four sentences, step by step>
+What is wrong: <two to four sentences: the check that is missing or made too late, and why the code after it relies on it>
 Evidence: <the lines, trimmed>
 Guard looked for: <where you looked for a check that stops it, and what is there>
 Known: <round 1's id, or "not found in the register">

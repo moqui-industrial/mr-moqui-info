@@ -1,0 +1,10 @@
+id,depth,anonymous,controls,note
+E027,traced,no,"parser bounds, trusted authserv-id, duplicate check, limits on rules and replies","polled, synced and delivered mail share parse and store; F13-3 and F13-4; the forum mail services were left to their reader"
+E028,whole,yes,"allowed-addresses, hosted recipients only, line, size, recipient and hourly limits, SPF/DKIM/DMARC/ARC","off by default; F13-1, F13-2, F13-5, F13-6 and F13-7, all in internet mode; smtp_queue.rs nearly whole"
+E029,traced,yes,"16 waiting and 4 per source, 30 s, 6 attempts, web protection's rate limit and ban","ssh/server.rs nearly whole, intake.rs in part, dialog login gate; no finding"
+E030,whole,yes,"fixed 301","uses no input"
+E031,whole,yes,"fixed 301","uses no input"
+E032,traced,token,"HTTPS only, bearer token bound to one job or runner, pool addresses, body limits","runner_http.rs, token.rs, trust.rs, registered.rs and most of artifact.rs read; queue.rs, attest.rs and pools.rs not; F13-8"
+E033,traced,yes,"Basic over HTTPS, refused from the head before the body","the entry only; what a signed-in user reaches is another unit's"
+E034,traced,yes,"as E033","as E033"
+E035,traced,yes,"as E033; a PUT's credentials checked before its body is spooled","as E033"

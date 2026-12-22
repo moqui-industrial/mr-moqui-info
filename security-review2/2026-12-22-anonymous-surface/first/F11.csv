@@ -1,0 +1,5 @@
+id,depth,anonymous,controls,note
+E020,traced,token,"provider signature, authenticated s2s domain or radio key; ingest#Event and process#InboundItem checks; per-bridge room and byte caps","SMS core, JMP, federation, mesh inbound and SIM read; GroupMe and BlueBubbles sampled. F11-1 to F11-6 are all on the federation path, behind xmpp-server@s2s-enabled (off)"
+E021,traced,token,"remote member: own MCP login plus hashed turn token; push: A2A sign-in, check_url, connect-time address guard, no redirects","a2a/push.rs with its delivery loop and remote_member.rs read whole; F11-2 reaches the remote member's outside-member rule"
+E022,whole,token,"HMAC-SHA256 token over bridge, attachment and expiry; on an edge node the hash of an HMAC token, bridge, pairing and expiry","full node and edge node halves read; no finding"
+E023,traced,token,"signature over the raw body (Telnyx, Twilio, Sinch) or a query secret (BlueBubbles); size cap, clock window, shared replay store","route, core webhook and three providers whole; edge queue traced; no finding"
