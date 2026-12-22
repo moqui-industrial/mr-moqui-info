@@ -1,0 +1,78 @@
+cargo deny: crates/moqui-client-tauri for x86_64-unknown-linux-gnu
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ ~/mr-moqui/deny.toml:83:6
+   │
+83 │     "https://github.com/moqui/candle",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ ~/mr-moqui/deny.toml:85:6
+   │
+85 │     "https://github.com/moqui/IronCalc",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ ~/mr-moqui/deny.toml:87:6
+   │
+87 │     "https://github.com/huskarl-rs/huskarl",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ ~/mr-moqui/deny.toml:88:6
+   │
+88 │     "https://github.com/moqui/quickjs-oxide",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ ~/mr-moqui/deny.toml:89:6
+   │
+89 │     "https://github.com/moqui/rust-mysql-simple",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ ~/mr-moqui/deny.toml:91:6
+   │
+91 │     "https://github.com/moqui/stun-proto",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ ~/mr-moqui/deny.toml:93:6
+   │
+93 │     "https://github.com/moqui/y-crdt",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+advisories ok, sources ok
+cargo deny: crates/moqui-mobile for aarch64-linux-android
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ ~/mr-moqui/deny.toml:85:6
+   │
+85 │     "https://github.com/moqui/IronCalc",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ ~/mr-moqui/deny.toml:87:6
+   │
+87 │     "https://github.com/huskarl-rs/huskarl",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ ~/mr-moqui/deny.toml:89:6
+   │
+89 │     "https://github.com/moqui/rust-mysql-simple",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ ~/mr-moqui/deny.toml:93:6
+   │
+93 │     "https://github.com/moqui/y-crdt",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+advisories ok, sources ok
+Linking component crate dev-aide (runtime/components/dev/dev-aide)
+Linking component crate example (runtime/components/dev/example)
+cargo deny: crates/moqui-desktop for aarch64-apple-darwin
+advisories ok, sources ok
+Linking component crate dev-aide (runtime/components/dev/dev-aide)
+Linking component crate example (runtime/components/dev/example)
+cargo deny: crates/moqui-desktop for x86_64-unknown-linux-gnu
+advisories ok, sources ok

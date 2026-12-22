@@ -1,0 +1,81 @@
+rules:
+- id: js-run-as-system
+  languages: [javascript]
+  severity: INFO
+  message: Runs as the system; check that every id and text it takes from the caller is the caller's to act on
+  pattern: $EC.artifactExecution.runAsSystem(...)
+- id: js-disable-authz-not-restored-on-throw
+  languages: [javascript]
+  severity: WARNING
+  message: disableAuthz() with no enableAuthz() in a finally; a throw leaves authorization off for the rest of the request (unless the framework restores it per call)
+  patterns:
+  - pattern: $EC.artifactExecution.disableAuthz()
+  - pattern-not-inside: |
+      try { ... } finally { ... $EC.artifactExecution.enableAuthz() ... }
+  - pattern-not-inside: |
+      try { ... } catch ($E) { ... } finally { ... $EC.artifactExecution.enableAuthz() ... }
+  - pattern-not-inside: |
+      if (...) { ... }
+- id: js-like-with-raw-term
+  languages: [javascript]
+  severity: WARNING
+  message: A LIKE value built from input with % on both sides and no escaping of % and _ (G:C-7)
+  pattern-either:
+  - pattern: '"%" + $X + "%"'
+  - pattern: '`%${$X}%`'
+- id: js-group-as-permission
+  languages: [javascript]
+  severity: INFO
+  message: A user group used as an authorization decision; plan G says permissions, not group names
+  pattern-either:
+  - pattern: $EC.user.isInGroup(...)
+  - pattern: $EC.user.userGroupIdSet.contains(...)
+  - pattern: $EC.user.userGroupIdSet.has(...)
+- id: rust-disable-authz-guard-dropped
+  languages: [rust]
+  severity: WARNING
+  message: The authorization guard is dropped at once, so authorization is not off where the author meant (or, read the other way, this line does nothing)
+  pattern: let _ = $CTX.disable_authz();
+- id: rust-secret-compare-not-constant-time
+  languages: [rust]
+  severity: WARNING
+  message: A secret-looking value compared with == or !=; G2 says constant_time_eq
+  patterns:
+  - pattern-either:
+    - pattern: $A == $B
+    - pattern: $A != $B
+  - metavariable-regex:
+      metavariable: $A
+      regex: (?i).*(token|secret|signature|hmac|mac_|digest|password|passwd|api_key|apikey|nonce|otp|code_hash|csrf).*
+  - pattern-not: $A == ""
+  - pattern-not: $A != ""
+  - pattern-not: $A.is_empty()
+- id: rust-http-client-outside-moqui-lib
+  languages: [rust]
+  severity: INFO
+  message: An HTTP client built outside moqui_lib::http (outbound policy, SSRF guard, proxy and timeouts may not apply)
+  pattern-either:
+  - pattern: reqwest::Client::new()
+  - pattern: reqwest::Client::builder()
+  - pattern: reqwest::blocking::Client::new()
+  - pattern: reqwest::blocking::Client::builder()
+  - pattern: reqwest::get(...)
+  - pattern: ureq::agent()
+  - pattern: ureq::get(...)
+  - pattern: ureq::post(...)
+  - pattern: ureq::AgentBuilder::new()
+  - pattern: hyper_util::client::legacy::Client::builder(...)
+- id: rust-kill-program-negative-pid
+  languages: [rust]
+  severity: ERROR
+  message: A negative pid passed to the kill program; procps-ng 4.0.4 may make it kill(-1). Use rustix kill_process_group
+  patterns:
+  - pattern-inside: Command::new("kill")...
+  - pattern-regex: format!\("-\{
+- id: xml-disable-authz
+  languages: [generic]
+  severity: INFO
+  message: disable-authz="true" in XML (an ECA's or a screen's call runs unchecked)
+  pattern-regex: disable-authz="true"
+  paths:
+    include: ["*.xml"]

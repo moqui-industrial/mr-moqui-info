@@ -1,0 +1,43 @@
+warning[source-not-allowed]: detected 'git' source not explicitly allowed
+   ┌─ ~/mr-moqui/helpers/mr-gpl-helper/Cargo.lock:44:20
+   │
+44 │ moqui-helper 0.1.0 git+https://github.com/moqui/mr-moqui?rev=9bcf668b72f6ea566899f6eece766cf93f8c7e58
+   │                    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ source
+   │
+   ├ moqui-helper v0.1.0
+     ├── moqui-media v0.1.0
+     │   └── mr-gpl-helper v0.1.0-rc2
+     │       └── (dev) mr-gpl-helper v0.1.0-rc2 (*)
+     └── moqui-mesh v0.1.0
+         └── mr-gpl-helper v0.1.0-rc2 (*)
+
+warning[source-not-allowed]: detected 'git' source not explicitly allowed
+   ┌─ ~/mr-moqui/helpers/mr-gpl-helper/Cargo.lock:45:19
+   │
+45 │ moqui-media 0.1.0 git+https://github.com/moqui/mr-moqui?rev=9bcf668b72f6ea566899f6eece766cf93f8c7e58
+   │                   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ source
+   │
+   ├ moqui-media v0.1.0
+     └── mr-gpl-helper v0.1.0-rc2
+         └── (dev) mr-gpl-helper v0.1.0-rc2 (*)
+
+warning[source-not-allowed]: detected 'git' source not explicitly allowed
+   ┌─ ~/mr-moqui/helpers/mr-gpl-helper/Cargo.lock:46:18
+   │
+46 │ moqui-mesh 0.1.0 git+https://github.com/moqui/mr-moqui?rev=9bcf668b72f6ea566899f6eece766cf93f8c7e58
+   │                  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ source
+   │
+   ├ moqui-mesh v0.1.0
+     └── mr-gpl-helper v0.1.0-rc2
+         └── (dev) mr-gpl-helper v0.1.0-rc2 (*)
+
+warning[license-not-encountered]: license was not encountered
+  ┌─ helpers/mr-gpl-helper/deny.toml:7:6
+  │
+7 │     "Apache-2.0 WITH LLVM-exception",
+  │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ unmatched license allowance
+
+ advisories ok: 0 errors, 0 warnings, 0 notes
+       bans ok: 0 errors, 0 warnings, 0 notes
+   licenses ok: 0 errors, 1 warnings, 94 notes
+    sources ok: 0 errors, 3 warnings, 0 notes

@@ -1,0 +1,985 @@
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ deny.toml:85:6
+   │
+85 │     "https://github.com/moqui/IronCalc",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ deny.toml:87:6
+   │
+87 │     "https://github.com/huskarl-rs/huskarl",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ deny.toml:89:6
+   │
+89 │     "https://github.com/moqui/rust-mysql-simple",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ deny.toml:93:6
+   │
+93 │     "https://github.com/moqui/y-crdt",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+error[workspace-duplicate]: crate base64 = 0.23.1 is used 2 times in the workspace, and there is no shared workspace dependency for it
+   ┌─ ~/mr-moqui/crates/moqui-mobile/Cargo.toml:38:1
+   │
+38 │ base64 = "0.23"
+   │ ━━━━━━
+   │
+   ┌─ ~/mr-moqui/crates/tauri-plugin-sim-sms/Cargo.toml:32:1
+   │
+32 │ base64 = "0.23"
+   │ ━━━━━━
+   │
+   ├ base64 v0.23.1
+     ├── hyper-util v0.1.22
+     │   ├── hyper-rustls v0.27.11
+     │   │   └── reqwest v0.13.5
+     │   │       ├── moqui-client v0.1.0-rc2
+     │   │       │   ├── moqui-client-tauri v0.1.0-rc2
+     │   │       │   │   └── moqui-mobile v0.1.0-rc2
+     │   │       │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │       ├── moqui-lib v0.1.0-rc2
+     │   │       │   ├── moqui-client v0.1.0-rc2 (*)
+     │   │       │   ├── moqui-client-tauri v0.1.0-rc2 (*)
+     │   │       │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │       ├── moqui-mobile v0.1.0-rc2 (*)
+     │   │       └── tauri v3.0.0-alpha.7
+     │   │           ├── moqui-client-tauri v0.1.0-rc2 (*)
+     │   │           ├── moqui-mobile v0.1.0-rc2 (*)
+     │   │           ├── tauri-plugin-notification v3.0.0-alpha.3
+     │   │           │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │           ├── tauri-plugin-sim-dialer v0.1.0-rc2
+     │   │           │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │           ├── tauri-plugin-sim-sms v0.1.0-rc2
+     │   │           │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │           └── tauri-runtime-wry v3.0.0-alpha.7
+     │   │               └── moqui-mobile v0.1.0-rc2 (*)
+     │   └── reqwest v0.13.5 (*)
+     ├── moqui-client v0.1.0-rc2 (*)
+     ├── moqui-lib v0.1.0-rc2 (*)
+     ├── moqui-mobile v0.1.0-rc2 (*)
+     ├── moqui-rtc v0.1.0-rc2
+     │   └── (dev) moqui-mobile v0.1.0-rc2 (*)
+     ├── reqwest v0.13.5 (*)
+     ├── tauri-codegen v3.0.0-alpha.5
+     │   └── tauri-macros v3.0.0-alpha.5
+     │       └── tauri v3.0.0-alpha.7 (*)
+     ├── tauri-plugin-sim-sms v0.1.0-rc2 (*)
+     └── wry v0.58.2
+         └── tauri-runtime-wry v3.0.0-alpha.7 (*)
+
+error[workspace-duplicate]: crate getrandom = 0.4.4 is used 2 times in the workspace, and there is no shared workspace dependency for it
+   ┌─ ~/mr-moqui/crates/moqui-mobile/Cargo.toml:45:1
+   │
+45 │ getrandom = { version = "0.4", features = ["std"] }
+   │ ━━━━━━━━━
+   │
+   ┌─ ~/mr-moqui/crates/tauri-plugin-sim-sms/Cargo.toml:34:1
+   │
+34 │ getrandom = { version = "0.4", features = ["std"] }
+   │ ━━━━━━━━━
+   │
+   ├ getrandom v0.4.4
+     ├── ahash v0.8.17
+     │   └── tokenizers v0.23.2
+     │       ├── candle-core v0.11.1
+     │       │   ├── candle-nn v0.11.1
+     │       │   │   └── moqui-ml v0.1.0-rc2
+     │       │   │       └── moqui-client v0.1.0-rc2
+     │       │   │           ├── moqui-client-tauri v0.1.0-rc2
+     │       │   │           │   └── moqui-mobile v0.1.0-rc2
+     │       │   │           └── moqui-mobile v0.1.0-rc2 (*)
+     │       │   └── moqui-ml v0.1.0-rc2 (*)
+     │       └── moqui-ml v0.1.0-rc2 (*)
+     ├── crypto-bigint v0.7.12
+     │   ├── crypto-primes v0.7.2
+     │   │   └── rsa v0.10.0
+     │   │       └── moqui-lib v0.1.0-rc2
+     │   │           ├── moqui-client v0.1.0-rc2 (*)
+     │   │           ├── moqui-client-tauri v0.1.0-rc2 (*)
+     │   │           └── moqui-mobile v0.1.0-rc2 (*)
+     │   ├── elliptic-curve v0.14.3
+     │   │   ├── ecdsa v0.17.1
+     │   │   │   └── p256 v0.14.0
+     │   │   │       ├── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │       └── moqui-vault v0.1.0-rc2
+     │   │   │           ├── moqui-client v0.1.0-rc2 (*)
+     │   │   │           └── moqui-mobile v0.1.0-rc2 (*)
+     │   │   ├── p256 v0.14.0 (*)
+     │   │   └── primeorder v0.14.0
+     │   │       └── p256 v0.14.0 (*)
+     │   ├── primefield v0.14.0
+     │   │   ├── p256 v0.14.0 (*)
+     │   │   ├── primeorder v0.14.0 (*)
+     │   │   └── wnaf v0.14.1
+     │   │       └── primeorder v0.14.0 (*)
+     │   ├── rfc6979 v0.6.0
+     │   │   └── ecdsa v0.17.1 (*)
+     │   └── rsa v0.10.0 (*)
+     ├── crypto-common v0.2.2
+     │   ├── aead v0.6.1
+     │   │   ├── aes-gcm v0.11.1
+     │   │   │   ├── hpke v0.15.3
+     │   │   │   │   └── moqui-vault v0.1.0-rc2 (*)
+     │   │   │   ├── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   ├── moqui-vault v0.1.0-rc2 (*)
+     │   │   │   └── sframe v2.1.1
+     │   │   │       └── moqui-mobile v0.1.0-rc2 (*)
+     │   │   ├── ccm v0.6.1
+     │   │   │   └── dimpl v0.9.0
+     │   │   │       ├── str0m v0.25.0
+     │   │   │       │   ├── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │       │   └── moqui-rtc v0.1.0-rc2
+     │   │   │       │       └── (dev) moqui-mobile v0.1.0-rc2 (*)
+     │   │   │       ├── str0m-aws-lc-rs v0.7.0
+     │   │   │       │   └── str0m v0.25.0 (*)
+     │   │   │       └── str0m-proto v0.8.0
+     │   │   │           ├── is v0.12.1
+     │   │   │           │   └── str0m v0.25.0 (*)
+     │   │   │           ├── str0m v0.25.0 (*)
+     │   │   │           └── str0m-aws-lc-rs v0.7.0 (*)
+     │   │   └── hpke v0.15.3 (*)
+     │   ├── cipher v0.5.2
+     │   │   ├── aes v0.9.4
+     │   │   │   ├── aes-gcm v0.11.1 (*)
+     │   │   │   └── dimpl v0.9.0 (*)
+     │   │   ├── aes-gcm v0.11.1 (*)
+     │   │   ├── ccm v0.6.1 (*)
+     │   │   ├── ctr v0.10.1
+     │   │   │   ├── aes-gcm v0.11.1 (*)
+     │   │   │   ├── ccm v0.6.1 (*)
+     │   │   │   └── sframe v2.1.1 (*)
+     │   │   └── sframe v2.1.1 (*)
+     │   ├── digest v0.11.3
+     │   │   ├── blake2 v0.11.0
+     │   │   │   └── argon2 v0.6.0
+     │   │   │       └── moqui-vault v0.1.0-rc2 (*)
+     │   │   ├── curve25519-dalek v5.1.0
+     │   │   │   ├── ed25519-dalek v3.0.0
+     │   │   │   │   └── moqui-vault v0.1.0-rc2 (*)
+     │   │   │   ├── hpke v0.15.3 (*)
+     │   │   │   └── x25519-dalek v3.0.0
+     │   │   │       ├── hpke v0.15.3 (*)
+     │   │   │       └── x-wing v0.1.1
+     │   │   │           └── hpke v0.15.3 (*)
+     │   │   ├── ecdsa v0.17.1 (*)
+     │   │   ├── elliptic-curve v0.14.3 (*)
+     │   │   ├── hmac v0.13.0
+     │   │   │   ├── hkdf v0.13.0
+     │   │   │   │   ├── elliptic-curve v0.14.3 (*)
+     │   │   │   │   ├── hpke v0.15.3 (*)
+     │   │   │   │   ├── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   │   ├── moqui-vault v0.1.0-rc2 (*)
+     │   │   │   │   └── sframe v2.1.1 (*)
+     │   │   │   ├── moqui-client v0.1.0-rc2 (*)
+     │   │   │   ├── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   ├── moqui-rtc v0.1.0-rc2 (*)
+     │   │   │   ├── moqui-vault v0.1.0-rc2 (*)
+     │   │   │   ├── rfc6979 v0.6.0 (*)
+     │   │   │   ├── rsa v0.10.0 (*)
+     │   │   │   └── stun-types v2.0.5
+     │   │   │       ├── stun-proto v2.0.5
+     │   │   │       │   ├── turn-server-proto v0.8.0
+     │   │   │       │   │   └── moqui-rtc v0.1.0-rc2 (*)
+     │   │   │       │   └── turn-types v0.8.0
+     │   │   │       │       └── turn-server-proto v0.8.0 (*)
+     │   │   │       └── turn-types v0.8.0 (*)
+     │   │   ├── md-5 v0.11.0
+     │   │   │   └── stun-types v2.0.5 (*)
+     │   │   ├── rsa v0.10.0 (*)
+     │   │   ├── sha1 v0.11.0
+     │   │   │   ├── moqui-lib v0.1.0-rc2 (*)
+     │   │   │   ├── moqui-rtc v0.1.0-rc2 (*)
+     │   │   │   ├── moqui-vault v0.1.0-rc2 (*)
+     │   │   │   └── stun-types v2.0.5 (*)
+     │   │   ├── sha2 v0.11.3
+     │   │   │   ├── ed25519-dalek v3.0.0 (*)
+     │   │   │   ├── hpke v0.15.3 (*)
+     │   │   │   ├── moqui-client v0.1.0-rc2 (*)
+     │   │   │   ├── moqui-lib v0.1.0-rc2 (*)
+     │   │   │   ├── moqui-mesh v0.1.0-rc2
+     │   │   │   │   ├── moqui-client v0.1.0-rc2 (*)
+     │   │   │   │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   ├── moqui-ml v0.1.0-rc2 (*)
+     │   │   │   ├── moqui-ml-meta v0.1.0-rc2
+     │   │   │   │   ├── moqui-ml v0.1.0-rc2 (*)
+     │   │   │   │   └── moqui-ml-proto v0.1.0-rc2
+     │   │   │   │       └── moqui-ml v0.1.0-rc2 (*)
+     │   │   │   ├── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   ├── moqui-vault v0.1.0-rc2 (*)
+     │   │   │   ├── p256 v0.14.0 (*)
+     │   │   │   ├── rsa v0.10.0 (*)
+     │   │   │   ├── sframe v2.1.1 (*)
+     │   │   │   ├── stun-types v2.0.5 (*)
+     │   │   │   ├── tauri-codegen v3.0.0-alpha.5
+     │   │   │   │   └── tauri-macros v3.0.0-alpha.5
+     │   │   │   │       └── tauri v3.0.0-alpha.7
+     │   │   │   │           ├── moqui-client-tauri v0.1.0-rc2 (*)
+     │   │   │   │           ├── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   │           ├── tauri-plugin-notification v3.0.0-alpha.3
+     │   │   │   │           │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   │           ├── tauri-plugin-sim-dialer v0.1.0-rc2
+     │   │   │   │           │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   │           ├── tauri-plugin-sim-sms v0.1.0-rc2
+     │   │   │   │           │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   │           └── tauri-runtime-wry v3.0.0-alpha.7
+     │   │   │   │               └── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   ├── tauri-plugin-sim-sms v0.1.0-rc2 (*)
+     │   │   │   └── wry v0.58.2
+     │   │   │       └── tauri-runtime-wry v3.0.0-alpha.7 (*)
+     │   │   ├── sha3 v0.12.0
+     │   │   │   ├── hpke v0.15.3 (*)
+     │   │   │   ├── ml-kem v0.3.8
+     │   │   │   │   ├── hpke v0.15.3 (*)
+     │   │   │   │   └── x-wing v0.1.1 (*)
+     │   │   │   └── x-wing v0.1.1 (*)
+     │   │   ├── shake v0.1.0
+     │   │   │   ├── hpke v0.15.3 (*)
+     │   │   │   ├── ml-kem v0.3.8 (*)
+     │   │   │   └── x-wing v0.1.1 (*)
+     │   │   ├── signature v3.0.0
+     │   │   │   ├── dimpl v0.9.0 (*)
+     │   │   │   ├── ecdsa v0.17.1 (*)
+     │   │   │   ├── ed25519 v3.0.0
+     │   │   │   │   └── ed25519-dalek v3.0.0 (*)
+     │   │   │   └── rsa v0.10.0 (*)
+     │   │   └── turboshake v0.7.1
+     │   │       └── hpke v0.15.3 (*)
+     │   ├── elliptic-curve v0.14.3 (*)
+     │   ├── kem v0.3.0
+     │   │   ├── ml-kem v0.3.8 (*)
+     │   │   └── x-wing v0.1.1 (*)
+     │   ├── primefield v0.14.0 (*)
+     │   ├── rsa v0.10.0 (*)
+     │   └── universal-hash v0.6.1
+     │       └── polyval v0.7.3
+     │           └── ghash v0.6.0
+     │               └── aes-gcm v0.11.1 (*)
+     ├── moqui-client v0.1.0-rc2 (*)
+     ├── moqui-lib v0.1.0-rc2 (*)
+     ├── moqui-mobile v0.1.0-rc2 (*)
+     ├── moqui-vault v0.1.0-rc2 (*)
+     ├── rand v0.10.5
+     │   ├── dimpl v0.9.0 (*)
+     │   ├── stun-proto v2.0.5 (*)
+     │   └── stun-types v2.0.5 (*)
+     ├── sframe v2.1.1 (*)
+     ├── tauri-plugin-sim-sms v0.1.0-rc2 (*)
+     ├── tempfile v3.27.0
+     │   └── safetensors v0.8.0
+     │       ├── candle-core v0.11.1 (*)
+     │       └── candle-nn v0.11.1 (*)
+     ├── uuid v1.29.3
+     │   ├── cfb v0.14.0
+     │   │   └── infer v0.22.0
+     │   │       └── tauri-utils v3.0.0-alpha.5
+     │   │           ├── tauri v3.0.0-alpha.7 (*)
+     │   │           ├── tauri-build v3.0.0-alpha.5
+     │   │           │   └── (build) moqui-mobile v0.1.0-rc2 (*)
+     │   │           ├── tauri-codegen v3.0.0-alpha.5 (*)
+     │   │           ├── tauri-macros v3.0.0-alpha.5 (*)
+     │   │           ├── tauri-plugin v3.0.0-alpha.5
+     │   │           │   ├── (build) tauri-plugin-notification v3.0.0-alpha.3 (*)
+     │   │           │   ├── (build) tauri-plugin-sim-dialer v0.1.0-rc2 (*)
+     │   │           │   └── (build) tauri-plugin-sim-sms v0.1.0-rc2 (*)
+     │   │           ├── tauri-runtime v3.0.0-alpha.6
+     │   │           │   ├── tauri v3.0.0-alpha.7 (*)
+     │   │           │   └── tauri-runtime-wry v3.0.0-alpha.7 (*)
+     │   │           └── tauri-runtime-wry v3.0.0-alpha.7 (*)
+     │   ├── schemars v1.2.3
+     │   │   ├── tauri-plugin v3.0.0-alpha.5 (*)
+     │   │   └── tauri-utils v3.0.0-alpha.5 (*)
+     │   ├── tauri-codegen v3.0.0-alpha.5 (*)
+     │   └── tauri-utils v3.0.0-alpha.5 (*)
+     └── zip v9.10.0
+         ├── candle-core v0.11.1 (*)
+         └── moqui-lib v0.1.0-rc2 (*)
+
+error[workspace-duplicate]: crate jni = 0.22.5 is used 3 times in the workspace, and there is no shared workspace dependency for it
+   ┌─ ~/mr-moqui/crates/moqui-mobile/Cargo.toml:71:1
+   │
+71 │ jni = "0.22"
+   │ ━━━
+   │
+   ┌─ ~/mr-moqui/crates/tauri-plugin-sim-dialer/Cargo.toml:32:1
+   │
+32 │ jni = "0.22"
+   │ ━━━
+   │
+   ┌─ ~/mr-moqui/crates/tauri-plugin-sim-sms/Cargo.toml:39:1
+   │
+39 │ jni = "0.22"
+   │ ━━━
+   │
+   ├ jni v0.22.5
+     ├── moqui-mobile v0.1.0-rc2
+     ├── rustls-platform-verifier v0.7.1
+     │   ├── moqui-client v0.1.0-rc2
+     │   │   ├── moqui-client-tauri v0.1.0-rc2
+     │   │   │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   ├── moqui-lib v0.1.0-rc2
+     │   │   ├── moqui-client v0.1.0-rc2 (*)
+     │   │   ├── moqui-client-tauri v0.1.0-rc2 (*)
+     │   │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   ├── moqui-mobile v0.1.0-rc2 (*)
+     │   └── reqwest v0.13.5
+     │       ├── moqui-client v0.1.0-rc2 (*)
+     │       ├── moqui-lib v0.1.0-rc2 (*)
+     │       ├── moqui-mobile v0.1.0-rc2 (*)
+     │       └── tauri v3.0.0-alpha.7
+     │           ├── moqui-client-tauri v0.1.0-rc2 (*)
+     │           ├── moqui-mobile v0.1.0-rc2 (*)
+     │           ├── tauri-plugin-notification v3.0.0-alpha.3
+     │           │   └── moqui-mobile v0.1.0-rc2 (*)
+     │           ├── tauri-plugin-sim-dialer v0.1.0-rc2
+     │           │   └── moqui-mobile v0.1.0-rc2 (*)
+     │           ├── tauri-plugin-sim-sms v0.1.0-rc2
+     │           │   └── moqui-mobile v0.1.0-rc2 (*)
+     │           └── tauri-runtime-wry v3.0.0-alpha.7
+     │               └── moqui-mobile v0.1.0-rc2 (*)
+     ├── tauri-plugin-sim-dialer v0.1.0-rc2 (*)
+     └── tauri-plugin-sim-sms v0.1.0-rc2 (*)
+
+error[workspace-duplicate]: crate log = 0.4.35 is used 3 times in the workspace, and there is no shared workspace dependency for it
+   ┌─ ~/mr-moqui/crates/moqui-mobile/Cargo.toml:50:1
+   │
+50 │ log = "0.4"
+   │ ━━━
+   │
+   ┌─ ~/mr-moqui/crates/tauri-plugin-sim-dialer/Cargo.toml:27:1
+   │
+27 │ log = "0.4"
+   │ ━━━
+   │
+   ┌─ ~/mr-moqui/crates/tauri-plugin-sim-sms/Cargo.toml:26:1
+   │
+26 │ log = "0.4"
+   │ ━━━
+   │
+   ├ log v0.4.35
+     ├── android_logger v0.15.1
+     │   └── moqui-mobile v0.1.0-rc2
+     ├── dimpl v0.9.0
+     │   ├── str0m v0.25.0
+     │   │   ├── moqui-mobile v0.1.0-rc2 (*)
+     │   │   └── moqui-rtc v0.1.0-rc2
+     │   │       └── (dev) moqui-mobile v0.1.0-rc2 (*)
+     │   ├── str0m-aws-lc-rs v0.7.0
+     │   │   └── str0m v0.25.0 (*)
+     │   └── str0m-proto v0.8.0
+     │       ├── is v0.12.1
+     │       │   └── str0m v0.25.0 (*)
+     │       ├── str0m v0.25.0 (*)
+     │       └── str0m-aws-lc-rs v0.7.0 (*)
+     ├── env_filter v0.1.4
+     │   └── android_logger v0.15.1 (*)
+     ├── html5ever v0.40.1
+     │   ├── ammonia v4.2.6
+     │   │   └── moqui-lib v0.1.0-rc2
+     │   │       ├── moqui-client v0.1.0-rc2
+     │   │       │   ├── moqui-client-tauri v0.1.0-rc2
+     │   │       │   │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │       │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │       ├── moqui-client-tauri v0.1.0-rc2 (*)
+     │   │       └── moqui-mobile v0.1.0-rc2 (*)
+     │   ├── dom_query v0.30.0
+     │   │   ├── tauri-utils v3.0.0-alpha.5
+     │   │   │   ├── tauri v3.0.0-alpha.7
+     │   │   │   │   ├── moqui-client-tauri v0.1.0-rc2 (*)
+     │   │   │   │   ├── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   │   ├── tauri-plugin-notification v3.0.0-alpha.3
+     │   │   │   │   │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   │   ├── tauri-plugin-sim-dialer v0.1.0-rc2
+     │   │   │   │   │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   │   ├── tauri-plugin-sim-sms v0.1.0-rc2
+     │   │   │   │   │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   │   └── tauri-runtime-wry v3.0.0-alpha.7
+     │   │   │   │       └── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   ├── tauri-build v3.0.0-alpha.5
+     │   │   │   │   └── (build) moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   ├── tauri-codegen v3.0.0-alpha.5
+     │   │   │   │   └── tauri-macros v3.0.0-alpha.5
+     │   │   │   │       └── tauri v3.0.0-alpha.7 (*)
+     │   │   │   ├── tauri-macros v3.0.0-alpha.5 (*)
+     │   │   │   ├── tauri-plugin v3.0.0-alpha.5
+     │   │   │   │   ├── (build) tauri-plugin-notification v3.0.0-alpha.3 (*)
+     │   │   │   │   ├── (build) tauri-plugin-sim-dialer v0.1.0-rc2 (*)
+     │   │   │   │   └── (build) tauri-plugin-sim-sms v0.1.0-rc2 (*)
+     │   │   │   ├── tauri-runtime v3.0.0-alpha.6
+     │   │   │   │   ├── tauri v3.0.0-alpha.7 (*)
+     │   │   │   │   └── tauri-runtime-wry v3.0.0-alpha.7 (*)
+     │   │   │   └── tauri-runtime-wry v3.0.0-alpha.7 (*)
+     │   │   └── wry v0.58.2
+     │   │       └── tauri-runtime-wry v3.0.0-alpha.7 (*)
+     │   └── moqui-lib v0.1.0-rc2 (*)
+     ├── jni v0.21.1
+     │   ├── tao v0.38.0
+     │   │   └── tauri-runtime-wry v3.0.0-alpha.7 (*)
+     │   ├── tauri v3.0.0-alpha.7 (*)
+     │   ├── tauri-runtime v3.0.0-alpha.6 (*)
+     │   ├── tauri-runtime-wry v3.0.0-alpha.7 (*)
+     │   └── wry v0.58.2 (*)
+     ├── jni v0.22.5
+     │   ├── moqui-mobile v0.1.0-rc2 (*)
+     │   ├── rustls-platform-verifier v0.7.1
+     │   │   ├── moqui-client v0.1.0-rc2 (*)
+     │   │   ├── moqui-lib v0.1.0-rc2 (*)
+     │   │   ├── moqui-mobile v0.1.0-rc2 (*)
+     │   │   └── reqwest v0.13.5
+     │   │       ├── moqui-client v0.1.0-rc2 (*)
+     │   │       ├── moqui-lib v0.1.0-rc2 (*)
+     │   │       ├── moqui-mobile v0.1.0-rc2 (*)
+     │   │       └── tauri v3.0.0-alpha.7 (*)
+     │   ├── tauri-plugin-sim-dialer v0.1.0-rc2 (*)
+     │   └── tauri-plugin-sim-sms v0.1.0-rc2 (*)
+     ├── markup5ever v0.40.0
+     │   └── html5ever v0.40.1 (*)
+     ├── mio v1.2.6
+     │   ├── mdns-sd v0.22.1
+     │   │   └── moqui-client v0.1.0-rc2 (*)
+     │   └── tokio v1.54.2
+     │       ├── h2 v0.4.21
+     │       │   ├── hyper v1.13.1
+     │       │   │   ├── hyper-rustls v0.27.11
+     │       │   │   │   └── reqwest v0.13.5 (*)
+     │       │   │   ├── hyper-util v0.1.22
+     │       │   │   │   ├── hyper-rustls v0.27.11 (*)
+     │       │   │   │   └── reqwest v0.13.5 (*)
+     │       │   │   └── reqwest v0.13.5 (*)
+     │       │   └── reqwest v0.13.5 (*)
+     │       ├── hyper v1.13.1 (*)
+     │       ├── hyper-rustls v0.27.11 (*)
+     │       ├── hyper-util v0.1.22 (*)
+     │       ├── moqui-lib v0.1.0-rc2 (*)
+     │       ├── reqwest v0.13.5 (*)
+     │       ├── tauri v3.0.0-alpha.7 (*)
+     │       ├── tokio-rustls v0.26.6
+     │       │   ├── hyper-rustls v0.27.11 (*)
+     │       │   └── reqwest v0.13.5 (*)
+     │       ├── tokio-util v0.7.20
+     │       │   ├── h2 v0.4.21 (*)
+     │       │   └── reqwest v0.13.5 (*)
+     │       └── tower v0.5.3
+     │           ├── reqwest v0.13.5 (*)
+     │           └── tower-http v0.6.11
+     │               └── reqwest v0.13.5 (*)
+     ├── moqui-mobile v0.1.0-rc2 (*)
+     ├── ndk v0.9.0
+     │   ├── tao v0.38.0 (*)
+     │   └── wry v0.58.2 (*)
+     ├── reqwest v0.13.5 (*)
+     ├── rustls-platform-verifier v0.7.1 (*)
+     ├── sctp-proto v0.10.9
+     │   └── str0m v0.25.0 (*)
+     ├── selectors v0.41.0
+     │   └── dom_query v0.30.0 (*)
+     ├── sframe v2.1.1
+     │   └── moqui-mobile v0.1.0-rc2 (*)
+     ├── tao v0.38.0 (*)
+     ├── tauri v3.0.0-alpha.7 (*)
+     ├── tauri-plugin-notification v3.0.0-alpha.3 (*)
+     ├── tauri-plugin-sim-dialer v0.1.0-rc2 (*)
+     ├── tauri-plugin-sim-sms v0.1.0-rc2 (*)
+     ├── tauri-runtime-wry v3.0.0-alpha.7 (*)
+     ├── tauri-utils v3.0.0-alpha.5 (*)
+     ├── tokenizers v0.23.2
+     │   ├── candle-core v0.11.1
+     │   │   ├── candle-nn v0.11.1
+     │   │   │   └── moqui-ml v0.1.0-rc2
+     │   │   │       └── moqui-client v0.1.0-rc2 (*)
+     │   │   └── moqui-ml v0.1.0-rc2 (*)
+     │   └── moqui-ml v0.1.0-rc2 (*)
+     ├── tracing v0.1.45
+     │   ├── h2 v0.4.21 (*)
+     │   ├── hyper-util v0.1.22 (*)
+     │   ├── is v0.12.1 (*)
+     │   ├── moqui-audio v0.1.0-rc2
+     │   │   ├── moqui-ml v0.1.0-rc2 (*)
+     │   │   └── moqui-rtc v0.1.0-rc2 (*)
+     │   ├── moqui-client v0.1.0-rc2 (*)
+     │   ├── moqui-client-tauri v0.1.0-rc2 (*)
+     │   ├── moqui-lib v0.1.0-rc2 (*)
+     │   ├── moqui-mesh v0.1.0-rc2
+     │   │   ├── moqui-client v0.1.0-rc2 (*)
+     │   │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   ├── moqui-ml v0.1.0-rc2 (*)
+     │   ├── moqui-ml-meta v0.1.0-rc2
+     │   │   ├── moqui-ml v0.1.0-rc2 (*)
+     │   │   └── moqui-ml-proto v0.1.0-rc2
+     │   │       └── moqui-ml v0.1.0-rc2 (*)
+     │   ├── moqui-mobile v0.1.0-rc2 (*)
+     │   ├── moqui-rtc v0.1.0-rc2 (*)
+     │   ├── str0m v0.25.0 (*)
+     │   ├── stun-proto v2.0.5
+     │   │   ├── turn-server-proto v0.8.0
+     │   │   │   └── moqui-rtc v0.1.0-rc2 (*)
+     │   │   └── turn-types v0.8.0
+     │   │       └── turn-server-proto v0.8.0 (*)
+     │   ├── stun-types v2.0.5
+     │   │   ├── stun-proto v2.0.5 (*)
+     │   │   └── turn-types v0.8.0 (*)
+     │   ├── turn-server-proto v0.8.0 (*)
+     │   └── turn-types v0.8.0 (*)
+     ├── tungstenite v0.29.0
+     │   └── moqui-client v0.1.0-rc2 (*)
+     └── zopfli v0.8.4
+         └── zip v9.10.0
+             ├── candle-core v0.11.1 (*)
+             └── moqui-lib v0.1.0-rc2 (*)
+
+error[workspace-duplicate]: crate ndk-context = 0.1.1 is used 3 times in the workspace, and there is no shared workspace dependency for it
+   ┌─ ~/mr-moqui/crates/moqui-mobile/Cargo.toml:69:1
+   │
+69 │ ndk-context = "0.1"
+   │ ━━━━━━━━━━━
+   │
+   ┌─ ~/mr-moqui/crates/tauri-plugin-sim-dialer/Cargo.toml:33:1
+   │
+33 │ ndk-context = "0.1"
+   │ ━━━━━━━━━━━
+   │
+   ┌─ ~/mr-moqui/crates/tauri-plugin-sim-sms/Cargo.toml:40:1
+   │
+40 │ ndk-context = "0.1"
+   │ ━━━━━━━━━━━
+   │
+   ├ ndk-context v0.1.1
+     ├── moqui-mobile v0.1.0-rc2
+     ├── tao v0.38.0
+     │   └── tauri-runtime-wry v3.0.0-alpha.7
+     │       └── moqui-mobile v0.1.0-rc2 (*)
+     ├── tauri-plugin-sim-dialer v0.1.0-rc2
+     │   └── moqui-mobile v0.1.0-rc2 (*)
+     └── tauri-plugin-sim-sms v0.1.0-rc2
+         └── moqui-mobile v0.1.0-rc2 (*)
+
+error[workspace-duplicate]: crate serde = 1.0.230 is used 2 times in the workspace, and there is no shared workspace dependency for it
+   ┌─ ~/mr-moqui/crates/moqui-mobile/Cargo.toml:48:1
+   │
+48 │ serde = { version = "1", features = ["derive"] }
+   │ ━━━━━
+   │
+   ┌─ ~/mr-moqui/crates/tauri-plugin-sim-sms/Cargo.toml:28:1
+   │
+28 │ serde = { version = "1", features = ["derive"] }
+   │ ━━━━━
+   │
+   ├ serde v1.0.230
+     ├── ahash v0.8.17
+     │   └── tokenizers v0.23.2
+     │       ├── candle-core v0.11.1
+     │       │   ├── candle-nn v0.11.1
+     │       │   │   └── moqui-ml v0.1.0-rc2
+     │       │   │       └── moqui-client v0.1.0-rc2
+     │       │   │           ├── moqui-client-tauri v0.1.0-rc2
+     │       │   │           │   └── moqui-mobile v0.1.0-rc2
+     │       │   │           └── moqui-mobile v0.1.0-rc2 (*)
+     │       │   └── moqui-ml v0.1.0-rc2 (*)
+     │       └── moqui-ml v0.1.0-rc2 (*)
+     ├── bytes v1.12.2
+     │   ├── combine v4.6.10
+     │   │   ├── jni v0.21.1
+     │   │   │   ├── tao v0.38.0
+     │   │   │   │   └── tauri-runtime-wry v3.0.0-alpha.7
+     │   │   │   │       └── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   ├── tauri v3.0.0-alpha.7
+     │   │   │   │   ├── moqui-client-tauri v0.1.0-rc2 (*)
+     │   │   │   │   ├── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   │   ├── tauri-plugin-notification v3.0.0-alpha.3
+     │   │   │   │   │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   │   ├── tauri-plugin-sim-dialer v0.1.0-rc2
+     │   │   │   │   │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   │   ├── tauri-plugin-sim-sms v0.1.0-rc2
+     │   │   │   │   │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   │   └── tauri-runtime-wry v3.0.0-alpha.7 (*)
+     │   │   │   ├── tauri-runtime v3.0.0-alpha.6
+     │   │   │   │   ├── tauri v3.0.0-alpha.7 (*)
+     │   │   │   │   └── tauri-runtime-wry v3.0.0-alpha.7 (*)
+     │   │   │   ├── tauri-runtime-wry v3.0.0-alpha.7 (*)
+     │   │   │   └── wry v0.58.2
+     │   │   │       └── tauri-runtime-wry v3.0.0-alpha.7 (*)
+     │   │   └── str0m v0.25.0
+     │   │       ├── moqui-mobile v0.1.0-rc2 (*)
+     │   │       └── moqui-rtc v0.1.0-rc2
+     │   │           └── (dev) moqui-mobile v0.1.0-rc2 (*)
+     │   ├── h2 v0.4.21
+     │   │   ├── hyper v1.13.1
+     │   │   │   ├── hyper-rustls v0.27.11
+     │   │   │   │   └── reqwest v0.13.5
+     │   │   │   │       ├── moqui-client v0.1.0-rc2 (*)
+     │   │   │   │       ├── moqui-lib v0.1.0-rc2
+     │   │   │   │       │   ├── moqui-client v0.1.0-rc2 (*)
+     │   │   │   │       │   ├── moqui-client-tauri v0.1.0-rc2 (*)
+     │   │   │   │       │   └── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   │       ├── moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   │       └── tauri v3.0.0-alpha.7 (*)
+     │   │   │   ├── hyper-util v0.1.22
+     │   │   │   │   ├── hyper-rustls v0.27.11 (*)
+     │   │   │   │   └── reqwest v0.13.5 (*)
+     │   │   │   └── reqwest v0.13.5 (*)
+     │   │   └── reqwest v0.13.5 (*)
+     │   ├── http v1.6.0
+     │   │   ├── h2 v0.4.21 (*)
+     │   │   ├── http-body v1.1.0
+     │   │   │   ├── http-body-util v0.1.5
+     │   │   │   │   └── reqwest v0.13.5 (*)
+     │   │   │   ├── hyper v1.13.1 (*)
+     │   │   │   ├── hyper-util v0.1.22 (*)
+     │   │   │   ├── reqwest v0.13.5 (*)
+     │   │   │   └── tower-http v0.6.11
+     │   │   │       └── reqwest v0.13.5 (*)
+     │   │   ├── http-body-util v0.1.5 (*)
+     │   │   ├── hyper v1.13.1 (*)
+     │   │   ├── hyper-rustls v0.27.11 (*)
+     │   │   ├── hyper-util v0.1.22 (*)
+     │   │   ├── reqwest v0.13.5 (*)
+     │   │   ├── tauri v3.0.0-alpha.7 (*)
+     │   │   ├── tauri-runtime v3.0.0-alpha.6 (*)
+     │   │   ├── tauri-runtime-wry v3.0.0-alpha.7 (*)
+     │   │   ├── tauri-utils v3.0.0-alpha.5
+     │   │   │   ├── tauri v3.0.0-alpha.7 (*)
+     │   │   │   ├── tauri-build v3.0.0-alpha.5
+     │   │   │   │   └── (build) moqui-mobile v0.1.0-rc2 (*)
+     │   │   │   ├── tauri-codegen v3.0.0-alpha.5
+     │   │   │   │   └── tauri-macros v3.0.0-alpha.5
+     │   │   │   │       └── tauri v3.0.0-alpha.7 (*)
+     │   │   │   ├── tauri-macros v3.0.0-alpha.5 (*)
+     │   │   │   ├── tauri-plugin v3.0.0-alpha.5
+     │   │   │   │   ├── (build) tauri-plugin-notification v3.0.0-alpha.3 (*)
+     │   │   │   │   ├── (build) tauri-plugin-sim-dialer v0.1.0-rc2 (*)
+     │   │   │   │   └── (build) tauri-plugin-sim-sms v0.1.0-rc2 (*)
+     │   │   │   ├── tauri-runtime v3.0.0-alpha.6 (*)
+     │   │   │   └── tauri-runtime-wry v3.0.0-alpha.7 (*)
+     │   │   ├── tower-http v0.6.11 (*)
+     │   │   ├── tungstenite v0.29.0
+     │   │   │   └── moqui-client v0.1.0-rc2 (*)
+     │   │   └── wry v0.58.2 (*)
+     │   ├── http-body v1.1.0 (*)
+     │   ├── http-body-util v0.1.5 (*)
+     │   ├── hyper v1.13.1 (*)
+     │   ├── hyper-util v0.1.22 (*)
+     │   ├── moqui-lib v0.1.0-rc2 (*)
+     │   ├── reqwest v0.13.5 (*)
+     │   ├── sctp-proto v0.10.9
+     │   │   └── str0m v0.25.0 (*)
+     │   ├── tauri v3.0.0-alpha.7 (*)
+     │   ├── tokio v1.54.2
+     │   │   ├── h2 v0.4.21 (*)
+     │   │   ├── hyper v1.13.1 (*)
+     │   │   ├── hyper-rustls v0.27.11 (*)
+     │   │   ├── hyper-util v0.1.22 (*)
+     │   │   ├── moqui-lib v0.1.0-rc2 (*)
+     │   │   ├── reqwest v0.13.5 (*)
+     │   │   ├── tauri v3.0.0-alpha.7 (*)
+     │   │   ├── tokio-rustls v0.26.6
+     │   │   │   ├── hyper-rustls v0.27.11 (*)
+     │   │   │   └── reqwest v0.13.5 (*)
+     │   │   ├── tokio-util v0.7.20
+     │   │   │   ├── h2 v0.4.21 (*)
+     │   │   │   └── reqwest v0.13.5 (*)
+     │   │   └── tower v0.5.3
+     │   │       ├── reqwest v0.13.5 (*)
+     │   │       └── tower-http v0.6.11 (*)
+     │   ├── tokio-util v0.7.20 (*)
+     │   ├── tower-http v0.6.11 (*)
+     │   └── tungstenite v0.29.0 (*)
+     ├── candle-nn v0.11.1 (*)
+     ├── cargo_metadata v0.23.1
+     │   └── tauri-utils v3.0.0-alpha.5 (*)
+     ├── cargo_toml v1.0.1
+     │   └── tauri-build v3.0.0-alpha.5 (*)
+     ├── compact_str v0.9.1
+     │   └── tokenizers v0.23.2 (*)
+     ├── dary_heap v0.3.9
+     │   └── tokenizers v0.23.2 (*)
+     ├── dpi v0.1.2
+     │   ├── tao v0.38.0 (*)
+     │   ├── tauri-runtime v3.0.0-alpha.6 (*)
+     │   └── wry v0.58.2 (*)
+     ├── is v0.12.1
+     │   └── str0m v0.25.0 (*)
+     ├── json-patch v5.0.0
+     │   ├── tauri-build v3.0.0-alpha.5 (*)
+     │   ├── tauri-codegen v3.0.0-alpha.5 (*)
+     │   └── tauri-utils v3.0.0-alpha.5 (*)
+     ├── jsonptr v0.8.2
+     │   └── json-patch v5.0.0 (*)
+     ├── moqui-client v0.1.0-rc2 (*)
+     ├── moqui-helper v0.1.0-rc2
+     │   └── moqui-ml-proto v0.1.0-rc2
+     │       └── moqui-ml v0.1.0-rc2 (*)
+     ├── moqui-lib v0.1.0-rc2 (*)
+     ├── moqui-ml v0.1.0-rc2 (*)
+     ├── moqui-ml-meta v0.1.0-rc2
+     │   ├── moqui-ml v0.1.0-rc2 (*)
+     │   └── moqui-ml-proto v0.1.0-rc2 (*)
+     ├── moqui-ml-proto v0.1.0-rc2 (*)
+     ├── moqui-mobile v0.1.0-rc2 (*)
+     ├── moqui-rtc v0.1.0-rc2 (*)
+     ├── reqwest v0.13.5 (*)
+     ├── rust_decimal v1.43.0
+     │   └── moqui-lib v0.1.0-rc2 (*)
+     ├── safetensors v0.8.0
+     │   ├── candle-core v0.11.1 (*)
+     │   └── candle-nn v0.11.1 (*)
+     ├── schemars v1.2.3
+     │   ├── tauri-plugin v3.0.0-alpha.5 (*)
+     │   └── tauri-utils v3.0.0-alpha.5 (*)
+     ├── serialize-to-javascript v0.1.2
+     │   └── tauri v3.0.0-alpha.7 (*)
+     ├── spm_precompiled v0.1.4
+     │   └── tokenizers v0.23.2 (*)
+     ├── str0m v0.25.0 (*)
+     ├── str0m-proto v0.8.0
+     │   ├── is v0.12.1 (*)
+     │   ├── str0m v0.25.0 (*)
+     │   └── str0m-aws-lc-rs v0.7.0
+     │       └── str0m v0.25.0 (*)
+     ├── tauri v3.0.0-alpha.7 (*)
+     ├── tauri-plugin v3.0.0-alpha.5 (*)
+     ├── tauri-plugin-notification v3.0.0-alpha.3 (*)
+     ├── tauri-plugin-sim-sms v0.1.0-rc2 (*)
+     ├── tauri-runtime v3.0.0-alpha.6 (*)
+     ├── tauri-utils v3.0.0-alpha.5 (*)
+     ├── tokenizers v0.23.2 (*)
+     └── url v2.5.9
+         ├── ammonia v4.2.6
+         │   └── moqui-lib v0.1.0-rc2 (*)
+         ├── moqui-client v0.1.0-rc2 (*)
+         ├── moqui-lib v0.1.0-rc2 (*)
+         ├── moqui-ml-meta v0.1.0-rc2 (*)
+         ├── reqwest v0.13.5 (*)
+         ├── schemars v1.2.3 (*)
+         ├── tao v0.38.0 (*)
+         ├── tauri v3.0.0-alpha.7 (*)
+         ├── tauri-plugin-notification v3.0.0-alpha.3 (*)
+         ├── tauri-runtime v3.0.0-alpha.6 (*)
+         ├── tauri-runtime-wry v3.0.0-alpha.7 (*)
+         ├── tauri-utils v3.0.0-alpha.5 (*)
+         └── tower-http v0.6.11 (*)
+
+error[workspace-duplicate]: crate serde_json = 1.0.157 is used 3 times in the workspace, and there is no shared workspace dependency for it
+   ┌─ ~/mr-moqui/crates/moqui-mobile/Cargo.toml:49:1
+   │
+49 │ serde_json = "1"
+   │ ━━━━━━━━━━
+   │
+   ┌─ ~/mr-moqui/crates/tauri-plugin-sim-dialer/Cargo.toml:26:1
+   │
+26 │ serde_json = "1"
+   │ ━━━━━━━━━━
+   │
+   ┌─ ~/mr-moqui/crates/tauri-plugin-sim-sms/Cargo.toml:25:1
+   │
+25 │ serde_json = "1"
+   │ ━━━━━━━━━━
+   │
+   ├ serde_json v1.0.157
+     ├── cargo_metadata v0.23.1
+     │   └── tauri-utils v3.0.0-alpha.5
+     │       ├── tauri v3.0.0-alpha.7
+     │       │   ├── moqui-client-tauri v0.1.0-rc2
+     │       │   │   └── moqui-mobile v0.1.0-rc2
+     │       │   ├── moqui-mobile v0.1.0-rc2 (*)
+     │       │   ├── tauri-plugin-notification v3.0.0-alpha.3
+     │       │   │   └── moqui-mobile v0.1.0-rc2 (*)
+     │       │   ├── tauri-plugin-sim-dialer v0.1.0-rc2
+     │       │   │   └── moqui-mobile v0.1.0-rc2 (*)
+     │       │   ├── tauri-plugin-sim-sms v0.1.0-rc2
+     │       │   │   └── moqui-mobile v0.1.0-rc2 (*)
+     │       │   └── tauri-runtime-wry v3.0.0-alpha.7
+     │       │       └── moqui-mobile v0.1.0-rc2 (*)
+     │       ├── tauri-build v3.0.0-alpha.5
+     │       │   └── (build) moqui-mobile v0.1.0-rc2 (*)
+     │       ├── tauri-codegen v3.0.0-alpha.5
+     │       │   └── tauri-macros v3.0.0-alpha.5
+     │       │       └── tauri v3.0.0-alpha.7 (*)
+     │       ├── tauri-macros v3.0.0-alpha.5 (*)
+     │       ├── tauri-plugin v3.0.0-alpha.5
+     │       │   ├── (build) tauri-plugin-notification v3.0.0-alpha.3 (*)
+     │       │   ├── (build) tauri-plugin-sim-dialer v0.1.0-rc2 (*)
+     │       │   └── (build) tauri-plugin-sim-sms v0.1.0-rc2 (*)
+     │       ├── tauri-runtime v3.0.0-alpha.6
+     │       │   ├── tauri v3.0.0-alpha.7 (*)
+     │       │   └── tauri-runtime-wry v3.0.0-alpha.7 (*)
+     │       └── tauri-runtime-wry v3.0.0-alpha.7 (*)
+     ├── json-patch v5.0.0
+     │   ├── tauri-build v3.0.0-alpha.5 (*)
+     │   ├── tauri-codegen v3.0.0-alpha.5 (*)
+     │   └── tauri-utils v3.0.0-alpha.5 (*)
+     ├── jsonptr v0.8.2
+     │   └── json-patch v5.0.0 (*)
+     ├── moqui-client v0.1.0-rc2
+     │   ├── moqui-client-tauri v0.1.0-rc2 (*)
+     │   └── moqui-mobile v0.1.0-rc2 (*)
+     ├── moqui-client-tauri v0.1.0-rc2 (*)
+     ├── moqui-helper v0.1.0-rc2
+     │   └── moqui-ml-proto v0.1.0-rc2
+     │       └── moqui-ml v0.1.0-rc2
+     │           └── moqui-client v0.1.0-rc2 (*)
+     ├── moqui-lib v0.1.0-rc2
+     │   ├── moqui-client v0.1.0-rc2 (*)
+     │   ├── moqui-client-tauri v0.1.0-rc2 (*)
+     │   └── moqui-mobile v0.1.0-rc2 (*)
+     ├── moqui-ml v0.1.0-rc2 (*)
+     ├── moqui-ml-meta v0.1.0-rc2
+     │   ├── moqui-ml v0.1.0-rc2 (*)
+     │   └── moqui-ml-proto v0.1.0-rc2 (*)
+     ├── moqui-ml-proto v0.1.0-rc2 (*)
+     ├── moqui-mobile v0.1.0-rc2 (*)
+     ├── moqui-vault v0.1.0-rc2
+     │   ├── moqui-client v0.1.0-rc2 (*)
+     │   └── moqui-mobile v0.1.0-rc2 (*)
+     ├── reqwest v0.13.5
+     │   ├── moqui-client v0.1.0-rc2 (*)
+     │   ├── moqui-lib v0.1.0-rc2 (*)
+     │   ├── moqui-mobile v0.1.0-rc2 (*)
+     │   └── tauri v3.0.0-alpha.7 (*)
+     ├── safetensors v0.8.0
+     │   ├── candle-core v0.11.1
+     │   │   ├── candle-nn v0.11.1
+     │   │   │   └── moqui-ml v0.1.0-rc2 (*)
+     │   │   └── moqui-ml v0.1.0-rc2 (*)
+     │   └── candle-nn v0.11.1 (*)
+     ├── schemars v1.2.3
+     │   ├── tauri-plugin v3.0.0-alpha.5 (*)
+     │   └── tauri-utils v3.0.0-alpha.5 (*)
+     ├── serialize-to-javascript v0.1.2
+     │   └── tauri v3.0.0-alpha.7 (*)
+     ├── tauri v3.0.0-alpha.7 (*)
+     ├── tauri-build v3.0.0-alpha.5 (*)
+     ├── tauri-codegen v3.0.0-alpha.5 (*)
+     ├── tauri-plugin v3.0.0-alpha.5 (*)
+     ├── tauri-plugin-notification v3.0.0-alpha.3 (*)
+     ├── tauri-plugin-sim-dialer v0.1.0-rc2 (*)
+     ├── tauri-plugin-sim-sms v0.1.0-rc2 (*)
+     ├── tauri-runtime v3.0.0-alpha.6 (*)
+     ├── tauri-utils v3.0.0-alpha.5 (*)
+     └── tokenizers v0.23.2
+         ├── candle-core v0.11.1 (*)
+         └── moqui-ml v0.1.0-rc2 (*)
+
+error[workspace-duplicate]: crate sha2 = 0.11.3 is used 2 times in the workspace, and there is no shared workspace dependency for it
+   ┌─ ~/mr-moqui/crates/moqui-mobile/Cargo.toml:44:1
+   │
+44 │ sha2 = "0.11"
+   │ ━━━━
+   │
+   ┌─ ~/mr-moqui/crates/tauri-plugin-sim-sms/Cargo.toml:30:1
+   │
+30 │ sha2 = "0.11"
+   │ ━━━━
+   │
+   ├ sha2 v0.11.3
+     ├── ed25519-dalek v3.0.0
+     │   └── moqui-vault v0.1.0-rc2
+     │       ├── moqui-client v0.1.0-rc2
+     │       │   ├── moqui-client-tauri v0.1.0-rc2
+     │       │   │   └── moqui-mobile v0.1.0-rc2
+     │       │   └── moqui-mobile v0.1.0-rc2 (*)
+     │       └── moqui-mobile v0.1.0-rc2 (*)
+     ├── hpke v0.15.3
+     │   └── moqui-vault v0.1.0-rc2 (*)
+     ├── moqui-client v0.1.0-rc2 (*)
+     ├── moqui-lib v0.1.0-rc2
+     │   ├── moqui-client v0.1.0-rc2 (*)
+     │   ├── moqui-client-tauri v0.1.0-rc2 (*)
+     │   └── moqui-mobile v0.1.0-rc2 (*)
+     ├── moqui-mesh v0.1.0-rc2
+     │   ├── moqui-client v0.1.0-rc2 (*)
+     │   └── moqui-mobile v0.1.0-rc2 (*)
+     ├── moqui-ml v0.1.0-rc2
+     │   └── moqui-client v0.1.0-rc2 (*)
+     ├── moqui-ml-meta v0.1.0-rc2
+     │   ├── moqui-ml v0.1.0-rc2 (*)
+     │   └── moqui-ml-proto v0.1.0-rc2
+     │       └── moqui-ml v0.1.0-rc2 (*)
+     ├── moqui-mobile v0.1.0-rc2 (*)
+     ├── moqui-vault v0.1.0-rc2 (*)
+     ├── p256 v0.14.0
+     │   ├── moqui-mobile v0.1.0-rc2 (*)
+     │   └── moqui-vault v0.1.0-rc2 (*)
+     ├── rsa v0.10.0
+     │   └── moqui-lib v0.1.0-rc2 (*)
+     ├── sframe v2.1.1
+     │   └── moqui-mobile v0.1.0-rc2 (*)
+     ├── stun-types v2.0.5
+     │   ├── stun-proto v2.0.5
+     │   │   ├── turn-server-proto v0.8.0
+     │   │   │   └── moqui-rtc v0.1.0-rc2
+     │   │   │       └── (dev) moqui-mobile v0.1.0-rc2 (*)
+     │   │   └── turn-types v0.8.0
+     │   │       └── turn-server-proto v0.8.0 (*)
+     │   └── turn-types v0.8.0 (*)
+     ├── tauri-codegen v3.0.0-alpha.5
+     │   └── tauri-macros v3.0.0-alpha.5
+     │       └── tauri v3.0.0-alpha.7
+     │           ├── moqui-client-tauri v0.1.0-rc2 (*)
+     │           ├── moqui-mobile v0.1.0-rc2 (*)
+     │           ├── tauri-plugin-notification v3.0.0-alpha.3
+     │           │   └── moqui-mobile v0.1.0-rc2 (*)
+     │           ├── tauri-plugin-sim-dialer v0.1.0-rc2
+     │           │   └── moqui-mobile v0.1.0-rc2 (*)
+     │           ├── tauri-plugin-sim-sms v0.1.0-rc2
+     │           │   └── moqui-mobile v0.1.0-rc2 (*)
+     │           └── tauri-runtime-wry v3.0.0-alpha.7
+     │               └── moqui-mobile v0.1.0-rc2 (*)
+     ├── tauri-plugin-sim-sms v0.1.0-rc2 (*)
+     └── wry v0.58.2
+         └── tauri-runtime-wry v3.0.0-alpha.7 (*)
+
+error[workspace-duplicate]: crate tauri = 3.0.0-alpha.7 is used 3 times in the workspace, and there is no shared workspace dependency for it
+   ┌─ ~/mr-moqui/crates/moqui-mobile/Cargo.toml:33:1
+   │
+33 │ tauri = { version = "=3.0.0-alpha.7", features = ["unstable"] }
+   │ ━━━━━
+   │
+   ┌─ ~/mr-moqui/crates/tauri-plugin-sim-dialer/Cargo.toml:25:1
+   │
+25 │ tauri = { version = "=3.0.0-alpha.7", default-features = false }
+   │ ━━━━━
+   │
+   ┌─ ~/mr-moqui/crates/tauri-plugin-sim-sms/Cargo.toml:24:1
+   │
+24 │ tauri = { version = "=3.0.0-alpha.7", default-features = false }
+   │ ━━━━━
+   │
+   ├ tauri v3.0.0-alpha.7
+     ├── moqui-client-tauri v0.1.0-rc2
+     │   └── moqui-mobile v0.1.0-rc2
+     ├── moqui-mobile v0.1.0-rc2 (*)
+     ├── tauri-plugin-notification v3.0.0-alpha.3
+     │   └── moqui-mobile v0.1.0-rc2 (*)
+     ├── tauri-plugin-sim-dialer v0.1.0-rc2
+     │   └── moqui-mobile v0.1.0-rc2 (*)
+     ├── tauri-plugin-sim-sms v0.1.0-rc2
+     │   └── moqui-mobile v0.1.0-rc2 (*)
+     └── tauri-runtime-wry v3.0.0-alpha.7
+         └── moqui-mobile v0.1.0-rc2 (*)
+
+error[workspace-duplicate]: crate tauri-plugin = 3.0.0-alpha.5 is used 2 times in the workspace, and there is no shared workspace dependency for it
+   ┌─ ~/mr-moqui/crates/tauri-plugin-sim-dialer/Cargo.toml:37:1
+   │
+37 │ tauri-plugin = { version = "=3.0.0-alpha.5", features = ["build"] }
+   │ ━━━━━━━━━━━━
+   │
+   ┌─ ~/mr-moqui/crates/tauri-plugin-sim-sms/Cargo.toml:44:1
+   │
+44 │ tauri-plugin = { version = "=3.0.0-alpha.5", features = ["build"] }
+   │ ━━━━━━━━━━━━
+   │
+   ├ tauri-plugin v3.0.0-alpha.5
+     ├── (build) tauri-plugin-notification v3.0.0-alpha.3
+     │   └── moqui-mobile v0.1.0-rc2
+     ├── (build) tauri-plugin-sim-dialer v0.1.0-rc2
+     │   └── moqui-mobile v0.1.0-rc2 (*)
+     └── (build) tauri-plugin-sim-sms v0.1.0-rc2
+         └── moqui-mobile v0.1.0-rc2 (*)
+
+ advisories ok: 0 errors, 0 warnings, 0 notes
+   bans FAILED: 10 errors, 0 warnings, 0 notes
+    sources ok: 0 errors, 4 warnings, 7 notes

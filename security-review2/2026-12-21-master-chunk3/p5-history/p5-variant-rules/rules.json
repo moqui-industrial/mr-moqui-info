@@ -1,0 +1,515 @@
+[
+ {
+  "id": "S01a",
+  "shape": "S01",
+  "desc": "ec.resource expand/template/condition/script on a record or parameter field (not a literal)",
+  "pcre": true,
+  "pattern": "ec\\.resource\\.(expand|template|expression|condition|script)\\(\\s*(?!ec\\.l10n)(?!['\"`])[a-zA-Z_]\\w*(\\.\\w+|\\[['\"]\\w+['\"]\\])+\\s*[,)]",
+  "globs": [
+   "*.{js,xml,fancy,qvue,ftl}"
+  ]
+ },
+ {
+  "id": "S01b",
+  "shape": "S01",
+  "desc": "XML attribute expanding a row field: ${ec.resource.expand(x.y) or condition on row",
+  "pcre": true,
+  "pattern": "(text|url|title|condition)=\"[^\"]*ec\\.resource\\.(expand|condition)\\(\\s*\\w+\\.\\w+",
+  "globs": [
+   "*.xml"
+  ]
+ },
+ {
+  "id": "S01c",
+  "shape": "S01",
+  "desc": "Rust: script/template expansion of a row or caller value (expand/render_template/eval with field())",
+  "pcre": true,
+  "pattern": "(script::(runtime::)?expand|expand_template_in_context|eval_expression|run_script_text|render_template_text|template::render_str)\\(\\s*&?(field|row|value|params|parameters|text_of|get_text)",
+  "globs": [
+   "*.rs"
+  ]
+ },
+ {
+  "id": "S02a",
+  "shape": "S02",
+  "desc": "Command::new with a non-literal program (host process from a variable)",
+  "pcre": true,
+  "pattern": "Command::new\\(\\s*(?![\"'])(?!env!)[^)]",
+  "globs": [
+   "*.rs"
+  ],
+  "exclude": "Command::new\\(\\s*(\"|std::env::current_exe|current_exe|exe\\b|self_exe|&?program_path\\(\\)|which\\(\"|\\&?cargo\\b)"
+ },
+ {
+  "id": "S02b",
+  "shape": "S02",
+  "desc": "runTokenCommand / process start from JS",
+  "pattern": "runTokenCommand\\(|ec\\.(resource|system)\\.(exec|run|spawn)\\w*\\(",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S02c",
+  "shape": "S02",
+  "desc": "Raw SQL from a variable (sql_query/execute with format! or a row field)",
+  "pcre": true,
+  "pattern": "(execute|query|sql_find|run_sql|raw_sql|batch_execute)\\(\\s*&?(format!\\(|field\\(|row\\.|text_of\\(|statement\\b)",
+  "globs": [
+   "*.rs"
+  ]
+ },
+ {
+  "id": "S03a",
+  "shape": "S03",
+  "desc": "read-only transition (GET with URL parameters) whose body calls a writing service",
+  "multiline": true,
+  "pcre": true,
+  "pattern": "<transition\\b[^>]*read-only=\"true\"[^>]*>(?:(?!</transition>).){0,1200}?<service-call name=\"[^\"]*[.#](create|update|delete|store|send|set|cancel|approve|remove|expire|reset|clear|import|run|merge|move|accept|reject|post|void|disable|enable)",
+  "globs": [
+   "*.xml"
+  ]
+ },
+ {
+  "id": "S03b",
+  "shape": "S03",
+  "desc": "read-only transition whose script writes (.create()/.update()/.delete()/ec.service.sync() of create/update/delete)",
+  "multiline": true,
+  "pcre": true,
+  "pattern": "<transition\\b[^>]*read-only=\"true\"[^>]*>(?:(?!</transition>).){0,1500}?(\\.(create|update|delete|deleteAll|store)\\(\\)|name\\(['\"][^'\"]*#?(create|update|delete|store|send|cancel|approve|remove|set)#)",
+  "globs": [
+   "*.xml"
+  ]
+ },
+ {
+  "id": "S03c",
+  "shape": "S03",
+  "desc": "Rust route that writes on GET (Method::GET arm calling a store/update/delete)",
+  "pcre": true,
+  "pattern": "(Method::GET|\\.get\\()[^\\n]{0,120}(mark_|set_status|update_|delete_|store_|accept_|confirm_)\\w*\\(",
+  "globs": [
+   "*.rs"
+  ]
+ },
+ {
+  "id": "S04a",
+  "shape": "S04",
+  "desc": "content-root or upload root from a user preference",
+  "pattern": "getPreference\\(\\s*['\"](mantle\\.content(\\.large)?\\.root|[\\w.]*\\.(root|dir|directory|path|location))['\"]",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S04b",
+  "shape": "S04",
+  "desc": "resource location built by concatenating a variable (JS)",
+  "pcre": true,
+  "pattern": "getLocationReference\\(\\s*(?!['\"`][^'\"`]*['\"`]\\s*\\))[^)]*(\\+\\s*[a-zA-Z_]|\\$\\{)",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S04c",
+  "shape": "S04",
+  "desc": "file: or dbresource: location from a variable (JS)",
+  "pcre": true,
+  "pattern": "['\"`](file|component|dbresource|content):(//)?['\"`]?\\s*\\+\\s*[a-zA-Z_]|`(file|dbresource):[^`]*\\$\\{",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S04d",
+  "shape": "S04",
+  "desc": "Rust: path joined from a request/row value then opened/written (join(&name)) in server crates",
+  "pcre": true,
+  "pattern": "\\.join\\(\\s*&?(name|file_name|filename|rel|relative|path_param|segment|entry_name|requested|key|location)\\b[^)]*\\)",
+  "globs": [
+   "*.rs"
+  ],
+  "exclude_path": "moqui-(devkit|tui|desktop|client|mobile|release|gpl)|/build\\.rs$"
+ },
+ {
+  "id": "S04e",
+  "shape": "S04",
+  "desc": "Rust: file read that follows a symlink in the CI runner / artifact upload",
+  "pcre": true,
+  "pattern": "(fs::read|File::open|fs::copy|fs::metadata)\\(",
+  "globs": [
+   "**/ci/**/*.rs",
+   "**/runner/**/*.rs"
+  ]
+ },
+ {
+  "id": "S05a",
+  "shape": "S05",
+  "desc": "hand-built reqwest client outside moqui-lib http (no address guard resolver)",
+  "pattern": "reqwest::(blocking::)?Client::(builder|new)\\(\\)|reqwest::(blocking::)?get\\(",
+  "globs": [
+   "*.rs"
+  ],
+  "exclude_path": "moqui-lib/src/http\\.rs"
+ },
+ {
+  "id": "S05b",
+  "shape": "S05",
+  "desc": "JS rest client allowed to reach internal addresses from a stored or caller value",
+  "pcre": true,
+  "pattern": "\\.allowInternal\\(\\s*(?!false\\s*\\))[^)]",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S05c",
+  "shape": "S05",
+  "desc": "Rust RestClient / TcpStream to a configured host without deny_internal_addresses nearby (raw socket)",
+  "pcre": true,
+  "pattern": "(TcpStream::connect|tokio::net::TcpStream::connect|UdpSocket::bind)\\(\\s*(?![\"(])",
+  "globs": [
+   "*.rs"
+  ],
+  "exclude_path": "moqui-(devkit|tui|desktop|client|mobile|release)|/tests?/"
+ },
+ {
+  "id": "S05d",
+  "shape": "S05",
+  "desc": "allowPrivateNetwork / allow_private read with a fail-open default",
+  "pcre": true,
+  "pattern": "allow(Private|Internal)\\w*['\"]?\\)?\\s*(!=|!==)\\s*['\"]N['\"]|allow_private\\w*\\s*[:=]\\s*(true|field\\(row|text\\(row)",
+  "globs": [
+   "*.{rs,js,xml}"
+  ]
+ },
+ {
+  "id": "S06a",
+  "shape": "S06",
+  "desc": "entity find/makeValue on an entity name taken from a variable (generic tool shape)",
+  "pcre": true,
+  "pattern": "ec\\.entity\\.(find|makeValue|makeFind|getEntityDefinition)\\(\\s*(parameters\\.|ctx\\.|params\\.|entityName\\b|body\\.|input\\.|req\\.)",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S06b",
+  "shape": "S06",
+  "desc": "entity-auto service from a variable entity (create#/update#/store# + entityName)",
+  "pcre": true,
+  "pattern": "ec\\.service\\.sync\\(\\)\\.name\\(\\s*['\"`](create|update|store|delete)#['\"`]?\\s*\\+|name\\(`(create|update|store|delete)#\\$\\{",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S07a",
+  "shape": "S07",
+  "desc": "secret-named field copied out into an answer map",
+  "pcre": true,
+  "pattern": "\\b(\\w*(Secret|Token|Password|PrivateKey|ApiKey|passwordHash|currentPassword))\\s*:\\s*\\w+\\.(\\1|get\\(['\"]\\1)",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ],
+  "exclude": "(csrf|sessionToken|moquiSessionToken|tokenCount|TokenId|tokenName|hasToken|IsSet)"
+ },
+ {
+  "id": "S07b",
+  "shape": "S07",
+  "desc": "selectField / select of password, hash, token, secret columns",
+  "pcre": true,
+  "pattern": "select(Field|Fields)\\([^)]*['\"](currentPassword|passwordHash\\w*|resetPassword|refreshToken|accessToken|clientSecret|privateKey\\w*|apiKey|secretKey|password)['\"]",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S07c",
+  "shape": "S07",
+  "desc": "getProperty / env read in a script host path without the secret check",
+  "pcre": true,
+  "pattern": "std::env::vars\\(\\)|System\\.getenv\\(|ec\\.(factory|ecfi)\\.\\w*[Pp]ropert\\w*\\(",
+  "globs": [
+   "*.{rs,js,xml}"
+  ],
+  "exclude_path": "moqui-(devkit|tui|desktop|client|mobile|release|lib/src/env)"
+ },
+ {
+  "id": "S08c",
+  "shape": "S08",
+  "desc": "rate-limit conf entries (login family) for comparison with the sign-in paths",
+  "pattern": "<rate-limit\\b[^>]*name=\"[^\"]*(login|sign|auth|reset|code|factor|password|request-form|invitation)",
+  "globs": [
+   "*.xml"
+  ]
+ },
+ {
+  "id": "S09a",
+  "shape": "S09",
+  "desc": "disabled set to N (re-enable) outside the login core",
+  "pcre": true,
+  "pattern": "disabled\\s*[:=]\\s*['\"]N['\"]|set\\(['\"]disabled['\"],\\s*['\"]N['\"]|field=\"disabled\"\\s+value=\"N\"",
+  "globs": [
+   "*.{js,xml,fancy,rs}"
+  ]
+ },
+ {
+  "id": "S10a",
+  "shape": "S10",
+  "desc": "userId from input with fall back to the caller (acts on any userId given)",
+  "pcre": true,
+  "pattern": "(parameters\\.|ctx\\.|params\\.)?\\buserId\\s*(\\|\\||\\?\\?|\\?:)\\s*ec\\.user\\.userId",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S10b",
+  "shape": "S10",
+  "desc": "service-call on a transition passing the whole context (in-map=\"true\"/ctx) to a write service",
+  "pcre": true,
+  "pattern": "<service-call name=\"[^\"]*[.#](update|store|delete|create)[^\"]*\"[^>]*in-map=\"(true|context|ec\\.web\\.parameters)\"",
+  "globs": [
+   "*.xml"
+  ]
+ },
+ {
+  "id": "S10c",
+  "shape": "S10",
+  "desc": "_isMulti / <name>_N multi-row parameters read",
+  "pattern": "_isMulti|isMulti\\b",
+  "globs": [
+   "*.{rs,js,xml}"
+  ]
+ },
+ {
+  "id": "S11a",
+  "shape": "S11",
+  "desc": "UserGroupMember / permission rows written in scripts (grant path)",
+  "pcre": true,
+  "pattern": "(makeValue|find)\\(['\"]moqui\\.security\\.(UserGroupMember|UserGroupPermission|ArtifactAuthz|ArtifactGroupMember)['\"]\\)[^\\n]*\\.(create|createOrUpdate|store|update)\\(|name\\(['\"](create|store|update)#moqui\\.security\\.(UserGroupMember|ArtifactAuthz|UserGroupPermission)",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S12a",
+  "shape": "S12",
+  "desc": "find on an org-bearing Mantle entity with authorization off (org scope must be in the conditions)",
+  "pcre": true,
+  "pattern": "ec\\.entity\\.find\\(['\"]mantle\\.(account|ledger|order|humanres|work|request|party\\.PartyRelationship|shipment|product\\.store|marketing)\\.[\\w.]+['\"]\\)[^\\n]{0,200}\\.disableAuthz\\(\\)",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S12b",
+  "shape": "S12",
+  "desc": "get by id (one by primary key) from a parameter, authz off",
+  "pcre": true,
+  "pattern": "\\.condition\\(['\"]\\w+Id['\"],\\s*(parameters|params|ctx|body)\\.\\w+Id\\)[^\\n]{0,120}\\.disableAuthz\\(\\)[^\\n]{0,60}\\.one\\(\\)",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S13a",
+  "shape": "S13",
+  "desc": "lookup / search / suggest / autocomplete code that reads with authorization off",
+  "pcre": true,
+  "pattern": "(lookup|search|suggest|autocomplete|palette|chip|contactCard|directory)\\w*[^\\n]{0,160}\\.disableAuthz\\(\\)",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S13b",
+  "shape": "S13",
+  "desc": "party found by a typed email (enumeration shape)",
+  "pcre": true,
+  "pattern": "(infoString|emailAddress)['\"]\\s*,\\s*(parameters|params|ctx|body|input)\\.\\w*[Ee]mail",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S14a",
+  "shape": "S14",
+  "desc": "Rust read_to_end / read_to_string / collect body without a take() bound",
+  "pcre": true,
+  "pattern": "\\.(read_to_end|read_to_string)\\(|to_bytes\\(\\s*\\w+\\s*\\)|body::to_bytes\\(|\\.collect\\(\\)\\.await",
+  "globs": [
+   "*.rs"
+  ],
+  "exclude": "\\.take\\(|limited|Limited|max_|MAX_",
+  "exclude_path": "moqui-(devkit|tui|desktop|client|mobile|release|gpl)|/build\\.rs$|gpl-helper"
+ },
+ {
+  "id": "S14b",
+  "shape": "S14",
+  "desc": "Rust allocation sized by a decoded value (with_capacity / vec![_; n] / resize)",
+  "pcre": true,
+  "pattern": "(Vec::with_capacity|String::with_capacity|vec!\\[[^;\\]]+;)\\s*\\(?\\s*(len|size|count|n|width|height|rows|cols|cells|length|declared|claimed|header)\\w*\\s*\\)?",
+  "globs": [
+   "*.rs"
+  ],
+  "exclude": "min\\(|clamp\\(|\\.max\\(|MAX",
+  "exclude_path": "moqui-(devkit|release)"
+ },
+ {
+  "id": "S14c",
+  "shape": "S14",
+  "desc": "Rust: loop/frame sized by client terminal size or window (resize / pty window)",
+  "pcre": true,
+  "pattern": "(window_change|pty_req|resize\\w*|set_size)\\([^)]*(cols|rows|width|height|col_width|row_height)",
+  "globs": [
+   "*.rs"
+  ],
+  "exclude": "min\\(|clamp\\("
+ },
+ {
+  "id": "S17a",
+  "shape": "S17",
+  "desc": "stored or uploaded content sent with an HTML/SVG type or inline disposition",
+  "pcre": true,
+  "pattern": "(sendTextResponse|sendBytesResponse|sendResourceResponse)\\([^)]*(text/html|image/svg|inline|contentType\\b|mimeType\\b|\\.contentType)",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S17b",
+  "shape": "S17",
+  "desc": "Rust: content type taken from a file/stored value, served inline",
+  "pcre": true,
+  "pattern": "(CONTENT_TYPE|\"content-type\"|\"Content-Type\")[^\\n]{0,80}(mime_guess|content_type_of|guess|from_path|\\.content_type\\b|stored_type|row)",
+  "globs": [
+   "*.rs"
+  ]
+ },
+ {
+  "id": "S17c",
+  "shape": "S17",
+  "desc": "v-html / innerHTML of a value (client-side unescaped)",
+  "pcre": true,
+  "pattern": "v-html=\"(?!\\s*\\$?(sanitize|safe|clean|purify|md|marked))|\\.innerHTML\\s*=\\s*(?![\"'`]\\s*[\"'`;])[a-zA-Z_]",
+  "globs": [
+   "*.{js,qvue,vue,html,xml,ftl}"
+  ]
+ },
+ {
+  "id": "S18a",
+  "shape": "S18",
+  "desc": "CI: token or secret passed to a step's environment, or a fixed /tmp work dir",
+  "pcre": true,
+  "pattern": "(\\.env\\(\\s*\"[A-Z_]*(TOKEN|SECRET|KEY|PASSWORD)\"|\"/tmp/[\\w-]+\")",
+  "globs": [
+   "*.rs"
+  ],
+  "exclude_path": "moqui-(devkit|tui|desktop|mobile|release)"
+ },
+ {
+  "id": "S19a",
+  "shape": "S19",
+  "desc": "git: objects served by id without a reachability or read check (shallow/want/have)",
+  "pcre": true,
+  "pattern": "(shallow|want|deepen)\\w*[^\\n]{0,80}(find_object|odb\\.|contains\\(|has_object|find_commit)",
+  "globs": [
+   "*.rs"
+  ]
+ },
+ {
+  "id": "S20a",
+  "shape": "S20",
+  "desc": "credential sent without TLS: plain http:// defaults or STARTTLS optional",
+  "pcre": true,
+  "pattern": "(default|DEFAULT|unwrap_or)[^\\n]{0,40}\"http://(?!localhost|127\\.0\\.0\\.1|\\[::1\\])|Tls::None|danger_accept_invalid_certs\\(true\\)|starttls\\w*\\s*[:=]\\s*(false|\"opportunistic\")",
+  "globs": [
+   "*.{rs,xml,yml,yaml,toml}"
+  ]
+ },
+ {
+  "id": "S21a",
+  "shape": "S21",
+  "desc": "Rust sign-in entry points (post-filtered for ip_allowed and second-factor calls)",
+  "pcre": true,
+  "pattern": "pub(\\(crate\\))? fn \\w*(login|sign_in|authenticate|auth_plain|check_credentials|verify_login)\\w*\\(",
+  "globs": [
+   "*.rs"
+  ]
+ },
+ {
+  "id": "S22a",
+  "shape": "S22",
+  "desc": "internalLoginUser / run-as another user from a stored or caller value",
+  "pcre": true,
+  "pattern": "ec\\.user\\.(internalLoginUser|loginUser)\\(\\s*(?!['\"])[^)]",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S23a",
+  "shape": "S23",
+  "desc": "process-wide flags switched by a request (static Atomic / global disable)",
+  "pcre": true,
+  "pattern": "(disableEntityEca|disableAuditLog|disable_entity_eca|disable_audit)\\s*[:=(]|static \\w+: Atomic(Bool|U\\w+) = Atomic\\w+::new\\((false|true)\\)",
+  "globs": [
+   "*.{rs,js,xml}"
+  ]
+ },
+ {
+  "id": "S24a",
+  "shape": "S24",
+  "desc": "crates that depend on yrs or stun-proto (patched copies must be used)",
+  "pcre": true,
+  "pattern": "^\\s*(yrs|stun-proto|stun_proto)\\s*=",
+  "globs": [
+   "Cargo.toml"
+  ]
+ },
+ {
+  "id": "S08a",
+  "shape": "S08",
+  "desc": "short numeric code or hashed code compared to a stored hash in a script (guessable, needs a counted gate)",
+  "pcre": true,
+  "pattern": "\\^\\[0-9\\]\\{[4-8]\\}\\$|\\^\\\\\\\\?d\\{[4-8]\\}\\$|\\b\\w*(tokenHash|codeHash|Digest|digest)\\w*\\s*(===|==|!==|!=)\\s*\\w*(Digest|digest|hash|Hash)\\w*\\(",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S08b",
+  "shape": "S08",
+  "desc": "Rust secret compared with == / != (not constant time) to a presented value",
+  "pcre": true,
+  "pattern": "\\b\\w*(token|secret|code|password|signature|mac|hmac|digest|key_hash|token_hash)\\w*\\s*(==|!=)\\s*&?\\*?\\w*(presented|provided|given|supplied|expected|stored|header|param|query|form|body|candidate|sent|got)\\w*",
+  "globs": [
+   "*.rs"
+  ],
+  "exclude": "is_empty|len\\(\\)|None\\b|\\bkind\\b|_type\\b|\\.0\\b|matches!"
+ },
+ {
+  "id": "S16a",
+  "shape": "S16",
+  "desc": "party or account matched from an inbound message's From address",
+  "pcre": true,
+  "pattern": "(message|msg|email|em|mail|row|inbound|stored)\\.(fromAddress|from_address|fromEmail)\\b",
+  "globs": [
+   "*.{js,xml,fancy}"
+  ]
+ },
+ {
+  "id": "S16b",
+  "shape": "S16",
+  "desc": "Rust: sender identity from a header display name or Sender (mail/forum intake)",
+  "pcre": true,
+  "pattern": "(display_name|\\.name\\(\\)|header\\(\"(From|Sender|Reply-To)\"\\)|get_first_value\\(\"(From|Sender)\")",
+  "globs": [
+   "**/moqui-mail/**/*.rs",
+   "**/smtp*.rs",
+   "**/forum*.rs"
+  ]
+ }
+]

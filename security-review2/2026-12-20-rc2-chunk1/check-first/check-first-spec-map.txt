@@ -1,0 +1,54 @@
+105 commits
+mr-boss test/Accounting/AccountingPayables.spec.js | R:A2
+mr-boss test/Commerce/CommerceAccess.spec.js | `isPermittedOwn` answered true with auth
+mr-boss test/Comms/CommsModeration.spec.js | 1.1, 1.16, 1.17: script in a qvt page fr
+mr-boss test/Comms/Consent.spec.js | 1.1, 1.16, 1.17: script in a qvt page fr
+mr-boss test/Maintenance/MaintenanceAccess.spec.js | R:A2
+mr-boss test/Marketing/MarketingAccess.spec.js | R:A2
+mr-boss test/People/PeopleReviews.spec.js | 1.1, 1.16, 1.17: script in a qvt page fr
+mr-boss test/Projects/Code.spec.js | R:B1-12, R:B2-4, R:C1-15
+mr-boss test/Projects/Projects.spec.js | R:B2-3, R:C1-4
+mr-boss test/Sales/SalesAccess.spec.js | `isPermittedOwn` answered true with auth
+mr-boss test/Sales/SalesSettings.spec.js | R:A2
+mr-mantle test/account/AccountingBankReconciliation.spec.js | EW (C1)
+mr-mantle test/account/AccountingPaymentLifecycle.spec.js | A person's payments: another party's ban
+mr-mantle test/account/MoneyGuards.spec.js | R:B1-7, R:B2-2
+mr-mantle test/account/PaymentBillApproval.spec.js | A person's payments: another party's ban
+mr-mantle test/facility/ContactAndFacilityServices.spec.js | G:B2-5
+mr-mantle test/forum/ForumOperator.spec.js | R:B1-12, R:B2-4, R:C1-15
+mr-mantle test/forum/ForumSiteScope.spec.js | G:B1-2
+mr-mantle test/ledger/AccountingGroupPayments.spec.js | A person's payments: another party's ban
+mr-mantle test/ledger/LedgerWriteGuards.spec.js | R:B1-7, R:B2-2
+mr-mantle test/ledger/PostedLedgerEdit.spec.js | R:B1-7, R:B2-2
+mr-mantle test/order/OrderToCashBasicFlow.spec.js | G:B2-5
+mr-mantle test/other/AccessWithheld.spec.js | R:B1-12, R:B2-4, R:C1-15
+mr-mantle test/party/OrderShipmentAddresses.spec.js | A person's payments: another party's ban; G:B2-5
+mr-mantle test/party/PrivateContactNames.spec.js | R:B1-1, R:B2-15
+mr-mantle test/party/SharedRecordNotes.spec.js | 2.6: internal notes on a record two orga
+mr-mantle test/product/CatalogMasters.spec.js | R:A2
+mr-mantle test/product/WarehouseStockChecks.spec.js | R:B1-7, R:B2-2
+mr-mantle test/shipment/PackShipmentProductGuard.spec.js | R:B1-7, R:B2-2
+mr-mantle test/shipment/ReceiveShipmentGuard.spec.js | R:B1-7, R:B2-2
+mr-mantle test/shipment/ShipmentSources.spec.js | G:B2-5
+mr-mantle test/work/EventCheckIn.spec.js | R:B1-1, R:B2-15
+mr-mantle test/work/ProductionDowntime.spec.js | G:B1-2
+mr-mantle test/work/WorkProjectMilestones.spec.js | G:B1-2
+mr-mantle test/work/WorkTaskAccess.spec.js | R:B1-12, R:B2-4, R:C1-15; R:B2-3, R:C1-4; Whose time a time entry records; two run
+mr-mantle test/work/WorkTimeEntries.spec.js | R:B2-6
+mr-marble test/RecordScreenScope.spec.js | 1.2: a screen's actions erased a guard's
+mr-marble test/ReportExport.spec.js | Framework NEW-5: Marble's report screens
+mr-marble test/ReportScope.spec.js | R:C1-1, -9, -12
+mr-marble test/ShipToAddresses.spec.js | G:B2-5
+mr-moqui runtime/components/base/basic-comms/test/client/ChatViewOnceOpen.spec.js | G:A2-4, G:B1-8
+mr-moqui runtime/components/base/framework/test/AdminReadiness.spec.js | R:A2
+mr-moqui runtime/components/base/framework/test/DriveMirror.spec.js | R:B1-12, R:B2-4, R:C1-15
+mr-moqui runtime/components/base/framework/test/GitRemoteUrl.spec.js | A git remote by file, ssh or path withou; R:A2
+mr-moqui runtime/components/base/framework/test/MapsOverture.spec.js | `isPermittedOwn` answered true with auth
+mr-moqui runtime/components/base/framework/test/ReportAudience.spec.js | `isPermittedOwn` answered true with auth
+mr-moqui runtime/components/base/framework/test/WikiPageTypes.spec.js | 1.1, 1.16, 1.17: script in a qvt page fr; R:B1-12, R:B2-4, R:C1-15
+mr-moqui runtime/components/base/tools/test/ReportMounts.spec.js | `isPermittedOwn` answered true with auth
+mr-moqui runtime/components/base/webroot/test/client/WebrootVue.qvt.entry.spec.js | 1.1, 1.16, 1.17: script in a qvt page fr
+mr-moqui runtime/components/base/webroot/test/client/WebrootVue.qvt.fields.spec.js | 1.1, 1.16, 1.17: script in a qvt page fr
+mr-moqui runtime/components/base/webroot/test/client/WebrootVue.qvt.spec.js | 1.1, 1.16, 1.17: script in a qvt page fr
+mr-pass test/Forum/Import.spec.js | R:B2-9
+mr-pass test/Forum/Media.spec.js | R:B2-9

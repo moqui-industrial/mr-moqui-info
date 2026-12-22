@@ -1,0 +1,45 @@
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ deny.toml:83:6
+   │
+83 │     "https://github.com/moqui/candle",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ deny.toml:85:6
+   │
+85 │     "https://github.com/moqui/IronCalc",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ deny.toml:87:6
+   │
+87 │     "https://github.com/huskarl-rs/huskarl",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ deny.toml:88:6
+   │
+88 │     "https://github.com/moqui/quickjs-oxide",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ deny.toml:89:6
+   │
+89 │     "https://github.com/moqui/rust-mysql-simple",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ deny.toml:91:6
+   │
+91 │     "https://github.com/moqui/stun-proto",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+warning[unmatched-source]: allowed source was not encountered
+   ┌─ deny.toml:93:6
+   │
+93 │     "https://github.com/moqui/y-crdt",
+   │      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ no crate source matched these criteria
+
+ advisories ok: 0 errors, 0 warnings, 0 notes
+       bans ok: 0 errors, 0 warnings, 0 notes
+    sources ok: 0 errors, 7 warnings, 0 notes

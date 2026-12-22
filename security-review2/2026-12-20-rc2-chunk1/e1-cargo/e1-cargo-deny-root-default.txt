@@ -1,0 +1,9 @@
+warning[unused-workspace-dependency]: workspace dependency is declared, but unused
+    ┌─ ~/mr-moqui/Cargo.toml:353:1
+    │
+353 │ windows-sys = { version = "0.61", default-features = false }
+    │ ━━━━━━━━━━━ unused workspace dependency
+
+ advisories ok: 0 errors, 0 warnings, 0 notes
+       bans ok: 0 errors, 1 warnings, 0 notes
+    sources ok: 0 errors, 0 warnings, 16 notes

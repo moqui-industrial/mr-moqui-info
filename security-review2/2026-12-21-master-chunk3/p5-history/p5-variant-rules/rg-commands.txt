@@ -1,0 +1,101 @@
+# Run from each repo root (mr-moqui mr-mantle mr-boss mr-pass mr-marble mr-l10n mr-gpl-helper). Tests, specs, plans, docs and archives are dropped afterwards by scan.py EXCL.
+# S01a (S01): ec.resource expand/template/condition/script on a record or parameter field (not a literal)
+rg -n -P -g '*.{js,xml,fancy,qvue,ftl}' -e 'ec\.resource\.(expand|template|expression|condition|script)\(\s*(?!ec\.l10n)(?!['\''"`])[a-zA-Z_]\w*(\.\w+|\[['\''"]\w+['\''"]\])+\s*[,)]' .
+# S01b (S01): XML attribute expanding a row field: ${ec.resource.expand(x.y) or condition on row
+rg -n -P -g '*.xml' -e '(text|url|title|condition)="[^"]*ec\.resource\.(expand|condition)\(\s*\w+\.\w+' .
+# S01c (S01): Rust: script/template expansion of a row or caller value (expand/render_template/eval with field())
+rg -n -P -g '*.rs' -e '(script::(runtime::)?expand|expand_template_in_context|eval_expression|run_script_text|render_template_text|template::render_str)\(\s*&?(field|row|value|params|parameters|text_of|get_text)' .
+# S02a (S02): Command::new with a non-literal program (host process from a variable)  [line exclude: Command::new\(\s*("|std::env::current_exe|current_exe|exe\b|self_exe|&?program_path\(\)|which\("|\&?cargo\b)]
+rg -n -P -g '*.rs' -e 'Command::new\(\s*(?!["'\''])(?!env!)[^)]' .
+# S02b (S02): runTokenCommand / process start from JS
+rg -n -g '*.{js,xml,fancy}' -e 'runTokenCommand\(|ec\.(resource|system)\.(exec|run|spawn)\w*\(' .
+# S02c (S02): Raw SQL from a variable (sql_query/execute with format! or a row field)
+rg -n -P -g '*.rs' -e '(execute|query|sql_find|run_sql|raw_sql|batch_execute)\(\s*&?(format!\(|field\(|row\.|text_of\(|statement\b)' .
+# S03a (S03): read-only transition (GET with URL parameters) whose body calls a writing service
+rg -n -U --multiline-dotall -P -g '*.xml' -e '<transition\b[^>]*read-only="true"[^>]*>(?:(?!</transition>).){0,1200}?<service-call name="[^"]*[.#](create|update|delete|store|send|set|cancel|approve|remove|expire|reset|clear|import|run|merge|move|accept|reject|post|void|disable|enable)' .
+# S03b (S03): read-only transition whose script writes (.create()/.update()/.delete()/ec.service.sync() of create/update/delete)
+rg -n -U --multiline-dotall -P -g '*.xml' -e '<transition\b[^>]*read-only="true"[^>]*>(?:(?!</transition>).){0,1500}?(\.(create|update|delete|deleteAll|store)\(\)|name\(['\''"][^'\''"]*#?(create|update|delete|store|send|cancel|approve|remove|set)#)' .
+# S03c (S03): Rust route that writes on GET (Method::GET arm calling a store/update/delete)
+rg -n -P -g '*.rs' -e '(Method::GET|\.get\()[^\n]{0,120}(mark_|set_status|update_|delete_|store_|accept_|confirm_)\w*\(' .
+# S04a (S04): content-root or upload root from a user preference
+rg -n -g '*.{js,xml,fancy}' -e 'getPreference\(\s*['\''"](mantle\.content(\.large)?\.root|[\w.]*\.(root|dir|directory|path|location))['\''"]' .
+# S04b (S04): resource location built by concatenating a variable (JS)
+rg -n -P -g '*.{js,xml,fancy}' -e 'getLocationReference\(\s*(?!['\''"`][^'\''"`]*['\''"`]\s*\))[^)]*(\+\s*[a-zA-Z_]|\$\{)' .
+# S04c (S04): file: or dbresource: location from a variable (JS)
+rg -n -P -g '*.{js,xml,fancy}' -e '['\''"`](file|component|dbresource|content):(//)?['\''"`]?\s*\+\s*[a-zA-Z_]|`(file|dbresource):[^`]*\$\{' .
+# S04d (S04): Rust: path joined from a request/row value then opened/written (join(&name)) in server crates  [path exclude: moqui-(devkit|tui|desktop|client|mobile|release|gpl)|/build\.rs$]
+rg -n -P -g '*.rs' -e '\.join\(\s*&?(name|file_name|filename|rel|relative|path_param|segment|entry_name|requested|key|location)\b[^)]*\)' .
+# S04e (S04): Rust: file read that follows a symlink in the CI runner / artifact upload
+rg -n -P -g '**/ci/**/*.rs' -g '**/runner/**/*.rs' -e '(fs::read|File::open|fs::copy|fs::metadata)\(' .
+# S05a (S05): hand-built reqwest client outside moqui-lib http (no address guard resolver)  [path exclude: moqui-lib/src/http\.rs]
+rg -n -g '*.rs' -e 'reqwest::(blocking::)?Client::(builder|new)\(\)|reqwest::(blocking::)?get\(' .
+# S05b (S05): JS rest client allowed to reach internal addresses from a stored or caller value
+rg -n -P -g '*.{js,xml,fancy}' -e '\.allowInternal\(\s*(?!false\s*\))[^)]' .
+# S05c (S05): Rust RestClient / TcpStream to a configured host without deny_internal_addresses nearby (raw socket)  [path exclude: moqui-(devkit|tui|desktop|client|mobile|release)|/tests?/]
+rg -n -P -g '*.rs' -e '(TcpStream::connect|tokio::net::TcpStream::connect|UdpSocket::bind)\(\s*(?!["(])' .
+# S05d (S05): allowPrivateNetwork / allow_private read with a fail-open default
+rg -n -P -g '*.{rs,js,xml}' -e 'allow(Private|Internal)\w*['\''"]?\)?\s*(!=|!==)\s*['\''"]N['\''"]|allow_private\w*\s*[:=]\s*(true|field\(row|text\(row)' .
+# S06a (S06): entity find/makeValue on an entity name taken from a variable (generic tool shape)
+rg -n -P -g '*.{js,xml,fancy}' -e 'ec\.entity\.(find|makeValue|makeFind|getEntityDefinition)\(\s*(parameters\.|ctx\.|params\.|entityName\b|body\.|input\.|req\.)' .
+# S06b (S06): entity-auto service from a variable entity (create#/update#/store# + entityName)
+rg -n -P -g '*.{js,xml,fancy}' -e 'ec\.service\.sync\(\)\.name\(\s*['\''"`](create|update|store|delete)#['\''"`]?\s*\+|name\(`(create|update|store|delete)#\$\{' .
+# S07a (S07): secret-named field copied out into an answer map  [line exclude: (csrf|sessionToken|moquiSessionToken|tokenCount|TokenId|tokenName|hasToken|IsSet)]
+rg -n -P -g '*.{js,xml,fancy}' -e '\b(\w*(Secret|Token|Password|PrivateKey|ApiKey|passwordHash|currentPassword))\s*:\s*\w+\.(\1|get\(['\''"]\1)' .
+# S07b (S07): selectField / select of password, hash, token, secret columns
+rg -n -P -g '*.{js,xml,fancy}' -e 'select(Field|Fields)\([^)]*['\''"](currentPassword|passwordHash\w*|resetPassword|refreshToken|accessToken|clientSecret|privateKey\w*|apiKey|secretKey|password)['\''"]' .
+# S07c (S07): getProperty / env read in a script host path without the secret check  [path exclude: moqui-(devkit|tui|desktop|client|mobile|release|lib/src/env)]
+rg -n -P -g '*.{rs,js,xml}' -e 'std::env::vars\(\)|System\.getenv\(|ec\.(factory|ecfi)\.\w*[Pp]ropert\w*\(' .
+# S08c (S08): rate-limit conf entries (login family) for comparison with the sign-in paths
+rg -n -g '*.xml' -e '<rate-limit\b[^>]*name="[^"]*(login|sign|auth|reset|code|factor|password|request-form|invitation)' .
+# S09a (S09): disabled set to N (re-enable) outside the login core
+rg -n -P -g '*.{js,xml,fancy,rs}' -e 'disabled\s*[:=]\s*['\''"]N['\''"]|set\(['\''"]disabled['\''"],\s*['\''"]N['\''"]|field="disabled"\s+value="N"' .
+# S10a (S10): userId from input with fall back to the caller (acts on any userId given)
+rg -n -P -g '*.{js,xml,fancy}' -e '(parameters\.|ctx\.|params\.)?\buserId\s*(\|\||\?\?|\?:)\s*ec\.user\.userId' .
+# S10b (S10): service-call on a transition passing the whole context (in-map="true"/ctx) to a write service
+rg -n -P -g '*.xml' -e '<service-call name="[^"]*[.#](update|store|delete|create)[^"]*"[^>]*in-map="(true|context|ec\.web\.parameters)"' .
+# S10c (S10): _isMulti / <name>_N multi-row parameters read
+rg -n -g '*.{rs,js,xml}' -e '_isMulti|isMulti\b' .
+# S11a (S11): UserGroupMember / permission rows written in scripts (grant path)
+rg -n -P -g '*.{js,xml,fancy}' -e '(makeValue|find)\(['\''"]moqui\.security\.(UserGroupMember|UserGroupPermission|ArtifactAuthz|ArtifactGroupMember)['\''"]\)[^\n]*\.(create|createOrUpdate|store|update)\(|name\(['\''"](create|store|update)#moqui\.security\.(UserGroupMember|ArtifactAuthz|UserGroupPermission)' .
+# S12a (S12): find on an org-bearing Mantle entity with authorization off (org scope must be in the conditions)
+rg -n -P -g '*.{js,xml,fancy}' -e 'ec\.entity\.find\(['\''"]mantle\.(account|ledger|order|humanres|work|request|party\.PartyRelationship|shipment|product\.store|marketing)\.[\w.]+['\''"]\)[^\n]{0,200}\.disableAuthz\(\)' .
+# S12b (S12): get by id (one by primary key) from a parameter, authz off
+rg -n -P -g '*.{js,xml,fancy}' -e '\.condition\(['\''"]\w+Id['\''"],\s*(parameters|params|ctx|body)\.\w+Id\)[^\n]{0,120}\.disableAuthz\(\)[^\n]{0,60}\.one\(\)' .
+# S13a (S13): lookup / search / suggest / autocomplete code that reads with authorization off
+rg -n -P -g '*.{js,xml,fancy}' -e '(lookup|search|suggest|autocomplete|palette|chip|contactCard|directory)\w*[^\n]{0,160}\.disableAuthz\(\)' .
+# S13b (S13): party found by a typed email (enumeration shape)
+rg -n -P -g '*.{js,xml,fancy}' -e '(infoString|emailAddress)['\''"]\s*,\s*(parameters|params|ctx|body|input)\.\w*[Ee]mail' .
+# S14a (S14): Rust read_to_end / read_to_string / collect body without a take() bound  [line exclude: \.take\(|limited|Limited|max_|MAX_]  [path exclude: moqui-(devkit|tui|desktop|client|mobile|release|gpl)|/build\.rs$|gpl-helper]
+rg -n -P -g '*.rs' -e '\.(read_to_end|read_to_string)\(|to_bytes\(\s*\w+\s*\)|body::to_bytes\(|\.collect\(\)\.await' .
+# S14b (S14): Rust allocation sized by a decoded value (with_capacity / vec![_; n] / resize)  [line exclude: min\(|clamp\(|\.max\(|MAX]  [path exclude: moqui-(devkit|release)]
+rg -n -P -g '*.rs' -e '(Vec::with_capacity|String::with_capacity|vec!\[[^;\]]+;)\s*\(?\s*(len|size|count|n|width|height|rows|cols|cells|length|declared|claimed|header)\w*\s*\)?' .
+# S14c (S14): Rust: loop/frame sized by client terminal size or window (resize / pty window)  [line exclude: min\(|clamp\(]
+rg -n -P -g '*.rs' -e '(window_change|pty_req|resize\w*|set_size)\([^)]*(cols|rows|width|height|col_width|row_height)' .
+# S17a (S17): stored or uploaded content sent with an HTML/SVG type or inline disposition
+rg -n -P -g '*.{js,xml,fancy}' -e '(sendTextResponse|sendBytesResponse|sendResourceResponse)\([^)]*(text/html|image/svg|inline|contentType\b|mimeType\b|\.contentType)' .
+# S17b (S17): Rust: content type taken from a file/stored value, served inline
+rg -n -P -g '*.rs' -e '(CONTENT_TYPE|"content-type"|"Content-Type")[^\n]{0,80}(mime_guess|content_type_of|guess|from_path|\.content_type\b|stored_type|row)' .
+# S17c (S17): v-html / innerHTML of a value (client-side unescaped)
+rg -n -P -g '*.{js,qvue,vue,html,xml,ftl}' -e 'v-html="(?!\s*\$?(sanitize|safe|clean|purify|md|marked))|\.innerHTML\s*=\s*(?!["'\''`]\s*["'\''`;])[a-zA-Z_]' .
+# S18a (S18): CI: token or secret passed to a step's environment, or a fixed /tmp work dir  [path exclude: moqui-(devkit|tui|desktop|mobile|release)]
+rg -n -P -g '*.rs' -e '(\.env\(\s*"[A-Z_]*(TOKEN|SECRET|KEY|PASSWORD)"|"/tmp/[\w-]+")' .
+# S19a (S19): git: objects served by id without a reachability or read check (shallow/want/have)
+rg -n -P -g '*.rs' -e '(shallow|want|deepen)\w*[^\n]{0,80}(find_object|odb\.|contains\(|has_object|find_commit)' .
+# S20a (S20): credential sent without TLS: plain http:// defaults or STARTTLS optional
+rg -n -P -g '*.{rs,xml,yml,yaml,toml}' -e '(default|DEFAULT|unwrap_or)[^\n]{0,40}"http://(?!localhost|127\.0\.0\.1|\[::1\])|Tls::None|danger_accept_invalid_certs\(true\)|starttls\w*\s*[:=]\s*(false|"opportunistic")' .
+# S21a (S21): Rust sign-in entry points (post-filtered for ip_allowed and second-factor calls)
+rg -n -P -g '*.rs' -e 'pub(\(crate\))? fn \w*(login|sign_in|authenticate|auth_plain|check_credentials|verify_login)\w*\(' .
+# S22a (S22): internalLoginUser / run-as another user from a stored or caller value
+rg -n -P -g '*.{js,xml,fancy}' -e 'ec\.user\.(internalLoginUser|loginUser)\(\s*(?!['\''"])[^)]' .
+# S23a (S23): process-wide flags switched by a request (static Atomic / global disable)
+rg -n -P -g '*.{rs,js,xml}' -e '(disableEntityEca|disableAuditLog|disable_entity_eca|disable_audit)\s*[:=(]|static \w+: Atomic(Bool|U\w+) = Atomic\w+::new\((false|true)\)' .
+# S24a (S24): crates that depend on yrs or stun-proto (patched copies must be used)
+rg -n -P -g 'Cargo.toml' -e '^\s*(yrs|stun-proto|stun_proto)\s*=' .
+# S08a (S08): short numeric code or hashed code compared to a stored hash in a script (guessable, needs a counted gate)
+rg -n -P -g '*.{js,xml,fancy}' -e '\^\[0-9\]\{[4-8]\}\$|\^\\\\?d\{[4-8]\}\$|\b\w*(tokenHash|codeHash|Digest|digest)\w*\s*(===|==|!==|!=)\s*\w*(Digest|digest|hash|Hash)\w*\(' .
+# S08b (S08): Rust secret compared with == / != (not constant time) to a presented value  [line exclude: is_empty|len\(\)|None\b|\bkind\b|_type\b|\.0\b|matches!]
+rg -n -P -g '*.rs' -e '\b\w*(token|secret|code|password|signature|mac|hmac|digest|key_hash|token_hash)\w*\s*(==|!=)\s*&?\*?\w*(presented|provided|given|supplied|expected|stored|header|param|query|form|body|candidate|sent|got)\w*' .
+# S16a (S16): party or account matched from an inbound message's From address
+rg -n -P -g '*.{js,xml,fancy}' -e '(message|msg|email|em|mail|row|inbound|stored)\.(fromAddress|from_address|fromEmail)\b' .
+# S16b (S16): Rust: sender identity from a header display name or Sender (mail/forum intake)
+rg -n -P -g '**/moqui-mail/**/*.rs' -g '**/smtp*.rs' -g '**/forum*.rs' -e '(display_name|\.name\(\)|header\("(From|Sender|Reply-To)"\)|get_first_value\("(From|Sender)")' .

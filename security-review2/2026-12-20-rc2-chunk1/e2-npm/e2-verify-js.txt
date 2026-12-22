@@ -1,0 +1,98 @@
+Component library builder tests
+TAP version 13
+#   Installing component-libs-xV4Dfk from package-lock.json (28 packages)
+#     Bundling add v4.18.1 (lodash-es) for client
+#     Bundling subtract v4.18.1 (lodash-es) for server
+#     Bundling multiply v4.18.1 (lodash-es) for server, client
+#   Installing component-libs-xV4Dfk from package-lock.json (28 packages)
+#     Bundling add v4.18.1 (lodash-es) for client
+#     Bundling subtract v4.18.1 (lodash-es) for server
+#     Bundling multiply v4.18.1 (lodash-es) for server, client
+# Subtest: policy evaluates the whole SPDX expression and the release cutoff
+ok 1 - policy evaluates the whole SPDX expression and the release cutoff
+  ---
+  duration_ms: 1.521318
+  type: 'test'
+  ...
+# Subtest: one lock reproduces the shipped packages and only the selected targets
+ok 2 - one lock reproduces the shipped packages and only the selected targets
+  ---
+  duration_ms: 1458.248124
+  type: 'test'
+  ...
+# Subtest: apply binds the review to its author and refuses a stale file before writing
+ok 3 - apply binds the review to its author and refuses a stale file before writing
+  ---
+  duration_ms: 178.807828
+  type: 'test'
+  ...
+# Subtest: an interrupted apply restores renamed files and removes its staged output
+ok 4 - an interrupted apply restores renamed files and removes its staged output
+  ---
+  duration_ms: 2.854204
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1744.958195
+npm JavaScript libraries of webroot (build/libs, build/whiteboard)
+  Installing libs from package-lock.json (364 packages)
+    Checking drauu v1.0.0 (@drauu/core)
+    Checking fontawesome v4.7.0 (font-awesome)
+    Checking tom-select v2.7.0 (tom-select)
+    Checking tabulator v6.7.1 (tabulator-tables)
+    Checking sortablejs v1.15.7 (sortablejs)
+    Checking xterm v6.0.0 (@xterm/xterm)
+    Checking xterm-addon-fit v0.11.0 (@xterm/addon-fit)
+    Checking xterm-addon-search v0.16.0 (@xterm/addon-search)
+    Checking xterm-addon-web-links v0.12.0 (@xterm/addon-web-links)
+    Checking xterm-addon-unicode11 v0.9.0 (@xterm/addon-unicode11)
+    Checking vue v3.5.47 (vue)
+    Checking vue-compiler-dom v3.5.47 (@vue/compiler-dom)
+    Checking quasar v2.36.0 (quasar)
+    Checking material-icons v1.13.14 (material-icons)
+    Checking material-symbols v0.49.0 (@material-symbols/font-400)
+    Checking atkinson-next v5.3.0 (@fontsource-variable/atkinson-hyperlegible-next)
+    Checking atkinson-mono v5.3.0 (@fontsource-variable/atkinson-hyperlegible-mono)
+    Checking orbitron v5.3.0 (@fontsource-variable/orbitron)
+    Checking barlow v5.3.0 (@fontsource/barlow)
+    Checking chartjs v4.6.2 (chart.js)
+    Checking naturalearth v2.0.2 (world-atlas)
+    Checking emoji v0.9.0 (unicode-emoji-json)
+    Checking mermaid v12.4.1 (mermaid)
+    Checking marked v18.4.0 (marked)
+    Checking dompurify v3.5.1 (dompurify)
+    Checking highlightjs v11.12.0 (highlight.js)
+    Checking tiptap v3.35.1 (@tiptap/core)
+    Checking codemirror v6.44.2 (@codemirror/view)
+    Checking yjs v13.6.33 (yjs)
+    Checking y-codemirror v0.3.6 (y-codemirror.next)
+    Checking codemirror-vim v6.4.0 (@replit/codemirror-vim)
+    Checking codemirror-legacy v6.5.5 (@codemirror/legacy-modes)
+    Checking typescript v6.0.3 (typescript)
+    Checking openlayers v10.11.0 (ol)
+    Checking mapfonts v5.3.0 (@fontsource/noto-sans)
+    Checking protomaps v5.7.2 (@protomaps/basemaps)
+    Checking openui-lang-core v0.2.18 (@openuidev/lang-core)
+    Checking pdfjs v6.5.438 (pdfjs-dist)
+    Checking rrweb v2.3.1 (rrweb)
+    Checking qz-tray v2.3.0 (qz-tray)
+    Checking matrix-sdk-crypto v19.1.0 (@matrix-org/matrix-sdk-crypto-wasm)
+    Checking font-noto-sans-sc v5.3.1 (@fontsource-variable/noto-sans-sc)
+    Checking font-noto-sans-tc v5.3.1 (@fontsource-variable/noto-sans-tc)
+    Checking font-noto-sans-jp v5.3.1 (@fontsource-variable/noto-sans-jp)
+    Checking font-noto-sans-kr v5.3.1 (@fontsource-variable/noto-sans-kr)
+    Checking font-noto-sans-arabic v5.3.0 (@fontsource-variable/noto-sans-arabic)
+    Checking font-noto-sans-devanagari v5.3.0 (@fontsource-variable/noto-sans-devanagari)
+    Checking font-noto-sans v5.3.0 (@fontsource-variable/noto-sans)
+  Installing whiteboard from package-lock.json (292 packages)
+npm warn deprecated sliced@1.0.1: Unsupported
+    Checking excalidraw v0.18.1 (@excalidraw/excalidraw)
+    Verified 49 npm libraries of webroot: 859 files in screen/webroot/libs
+exit=0

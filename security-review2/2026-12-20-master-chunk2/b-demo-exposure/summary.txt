@@ -1,0 +1,61 @@
+John Doe: 3490 {200: 3125, 302: 124, 500: 116, 404: 117, 403: 8}
+stranger: 3490 {302: 3351, 200: 23, 404: 116}
+stranger 200 on a screen that needs a sign-in: []
+stubs: ['/apps/tools/Data/Export', '/apps/tools/Data/Load', '/apps/tools/Data/Snapshots', '/apps/tools/Database/Activity', '/apps/tools/Database/Connections', '/apps/tools/Database/Queries', '/apps/tools/Database/SpeedTest', '/apps/tools/Load', '/apps/tools/Service/ServiceRun', '/apps/tools/Sql', '/apps/tools/SqlDownload', '/apps/tools/SqlTui']
+/: {'200': 1}
+/ChangePassword: {'200': 1}
+/ChatKeys: {'200': 1}
+/Device: {'200': 1}
+/Login: {'302': 1}
+/PublicShell: {'302': 1}
+/ReAuth: {'200': 1}
+/SecondFactor: {'302': 1}
+/WebPush: {'200': 1}
+/apps: {'200': 1}
+/apps/Accounting: {'200': 229, '302': 2}
+/apps/Admin: {'200': 295, '302': 8}
+/apps/AppList: {'200': 1}
+/apps/BasicComms: {'200': 40, '302': 20}
+/apps/Commerce: {'200': 153, '302': 5}
+/apps/Commons: {'200': 59, '302': 11}
+/apps/Comms: {'200': 48, '302': 22}
+/apps/CustomerService: {'200': 143, '302': 4}
+/apps/Insights: {'200': 54, '500': 102, '302': 5}
+/apps/Maintenance: {'200': 144, '302': 4}
+/apps/Manufacturing: {'200': 183, '302': 3}
+/apps/Marketing: {'200': 128, '302': 5}
+/apps/People: {'200': 138, '302': 5}
+/apps/Products: {'200': 127, '302': 2}
+/apps/Projects: {'200': 132, '302': 6}
+/apps/Purchasing: {'200': 129, '302': 2}
+/apps/Sales: {'200': 141, '302': 2}
+/apps/ScreenTree: {'200': 2}
+/apps/Terminal: {'200': 1}
+/apps/Warehouse: {'200': 205, '302': 2}
+/apps/dashboards: {'200': 26, '302': 1}
+/apps/dev: {'404': 82}
+/apps/gallery: {'404': 33}
+/apps/maps: {'200': 14, '302': 3}
+/apps/marble: {'200': 409, '500': 6, '404': 1}
+/apps/my: {'500': 8, '200': 27}
+/apps/system: {'200': 217, '302': 5, '403': 8}
+/apps/tools: {'200': 43, '302': 4, 'stub': 12}
+/assets: {'200': 1}
+/assist: {'200': 1}
+/devstatic: {'404': 1}
+/emailOAuth: {'200': 1}
+/error: {'200': 1}
+/error/Forbidden: {'200': 1}
+/error/InternalError: {'200': 1}
+/error/NotFound: {'200': 1}
+/error/TooMany: {'200': 1}
+/error/Unauthorized: {'200': 1}
+/find: {'200': 1}
+/oauth: {'200': 1}
+/oauth/mcp: {'200': 1}
+/presenter: {'200': 1}
+/qapps: {'200': 1}
+/rest: {'200': 1}
+/rum: {'200': 1}
+/sso: {'200': 1}
+/ssstatic: {'200': 1}
