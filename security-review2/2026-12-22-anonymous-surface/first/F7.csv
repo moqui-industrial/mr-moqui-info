@@ -1,0 +1,119 @@
+id,depth,anonymous,controls,note
+E384,traced,yes,group/repository viewable; another handle needs Developer,group form counts private repositories: F7-4; branchSignatures not read
+E385,whole,yes,site open; repositoryViewable per row,
+E386,whole,no,sign-in + site owner,
+E387,traced,yes,groupRights per row; counts narrowed,
+E388,traced,yes,core.group,
+E389,whole,yes,core.group; only repositories public to an anonymous actor; XML escaped,
+E390,traced,yes,core.group; content repository view; handles through profileView,
+E391,traced,yes,core.group; profileShown for non-owners,
+E392,traced,yes,core.site; lists by view,
+E393,whole,no,"group Owner, or operator with no group",
+E394,whole,no,site + group Owner of the run,
+E395,whole,yes,tracker view; listCondition + heldIssue; Confidential filter is an Owner's,
+E396,whole,no,requireUser; own account only,
+E397,whole,yes,view; hiddenDate condition; heldRequest per row,"group form scans every request of the group in batches, no cap"
+E398,whole,no,sign-in + Maintainer,
+E399,whole,no,"requireUser; own, group Owner or site owner",
+E400,whole,yes,core.site; targetViewable for repository and group targets,
+E401,whole,no,sign-in + site owner,
+E402,traced,yes,view; drafts only to a Maintainer,
+E403,traced,yes,repositoryRights per row,
+E404,whole,yes,site open + repository viewable else one Not Found; hidden requests not counted,
+E405,whole,yes,"anonymous only for a public branch or tag; 2 builds at once, size, entry and disk caps",
+E406,whole,yes,view; pipelines on; run of this repository; visible(run); attachment only,
+E407,whole,no,sign-in + Reporter,
+E408,traced,yes,"view; bytes, lines, commits, diffs and 10 s limits",the entry lookup builds the tree index: F7-2
+E409,whole,yes,view; text limit; readable refs only,entry lookup builds the tree index: F7-2
+E410,whole,no,sign-in + Maintainer,
+E411,whole,no,sign-in + Developer; group form Owner,
+E412,whole,no,sign-in + Maintainer; names only,
+E413,whole,yes,"view; limit 100; 10,000 path compares",
+E414,whole,yes,view; id reached by a readable ref,statusList goes out raw: F7-1
+E415,whole,yes,view of both repositories; hidden request left out,no time or commit bound: F7-2
+E416,whole,no,sign-in + Developer,
+E417,whole,no,sign-in + Developer; repository matched,
+E418,traced,yes,view; docs enabled; cleaned HTML; bounded caches,tree index: F7-2
+E419,whole,yes,view; destinations empty for a visitor,tree index: F7-2
+E420,whole,yes,view of each fork,
+E421,whole,yes,tracker view; issueAccess; held post hidden,linked held merge requests are not filtered: F7-3
+E422,whole,yes,tracker view; counts by listCondition,also lists the project organization's own labels
+E423,whole,no,sign-in + Maintainer,
+E424,whole,yes,view; heldRequest; fork path only if viewable,
+E425,traced,yes,view; heldRequest; bounded diffs; threads by post state,
+E426,whole,yes,tracker view; repository's own milestones,
+E427,whole,no,Maintainer; errors scrubbed,
+E428,whole,yes,view; visible(run); scan cap,
+E429,whole,yes,view; visible(run),shown while pipelines are off (documented)
+E430,whole,yes,view; run and job matched; visible(run),shown while pipelines are off (documented)
+E431,whole,yes,view; pipelines on; visible(run); chunk and byte caps,
+E432,whole,yes,view; 16 MiB; inert types; nosniff + sandbox CSP,tree index: F7-2
+E433,whole,yes,view; hidden request numbers left out,a compare per branch: F7-2
+E434,whole,yes,view; asset of this repository; draft only to a Maintainer; attachment,
+E435,traced,yes,view; draft only to a Maintainer,
+E436,whole,yes,view; readable refs only,whole-history index per commit id: F7-2
+E437,whole,no,sign-in + Maintainer; masked URL,
+E438,whole,no,sign-in + Maintainer; webhook of this repository,
+E439,traced,yes,"one Not Found for hidden, private and missing",
+E440,whole,yes,each kind by the caller's view; docs byte budget; 500-row scans,
+E441,whole,yes,core.site; numbers only to the site owner,
+E442,traced,yes,reachable refs only; anonymous slots; body and line caps; one 401 for private and missing; push and LFS upload need a user; LFS object by repository row,read path whole; receive-pack internals not read
+E443,traced,yes,"submitReport: no cookie, Authorization or Origin, fixed allow-list, private repository, 10 a minute, receipt; reportLogin strict path; redirect own paths",submitReport off unless pass@anonymous-reports is set
+E444,traced,yes,profile or viewable repository,
+E445,traced,yes,getCommit; escaped; https status links,page does not show the status creator
+E446,traced,yes,getCompare; escaped,F7-2
+E447,traced,no,getDeployment needs Developer,
+E448,sampled,yes,every transition is method=post with a session token except heldReport (read-only GET),"transition list whole, SmithyForms.js sampled; writers need sign-in in the authority"
+E449,traced,yes,"findRepositories, findGroups",
+E450,traced,yes,resolve + getGroup; addons nosniff; avatar,
+E451,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E452,traced,yes,findGroupMembers,
+E453,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E454,traced,yes,getGroupLanding; cleaned HTML,
+E455,whole,yes,findReleases,
+E456,traced,yes,"findGroups, findRepositories",
+E457,sampled,no,role or sign-in asked first; the authority's own check behind it,"screen file read, page builder script only searched"
+E458,traced,yes,getSmithyHome,
+E459,sampled,no,role or sign-in asked first; the authority's own check behind it,"screen file read, page builder script only searched"
+E460,whole,yes,"no data, no transition",
+E461,whole,yes,static template; v-html of the server-cleaned preview only,
+E462,whole,yes,"static template; text bound, not markup",
+E463,whole,yes,static template,
+E464,whole,yes,static template; lines as text nodes,
+E465,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E466,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E467,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E468,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E469,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E470,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E471,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E472,whole,no,mayHide else Not Found,
+E473,whole,yes,a visitor gets the sign-in gate only,
+E474,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E475,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E476,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E477,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E478,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E479,traced,yes,artifact and log transitions through the authority; no-store,page builder sampled
+E480,whole,yes,getRelease; asset streamed as attachment,
+E481,traced,yes,"resolve + getRepository; raw, attachment, archive through the authority",
+E482,traced,yes,the authority's read; escaped or cleaned,F7-2
+E483,traced,yes,the authority's read; escaped or cleaned,F7-2
+E484,traced,yes,the authority's read; escaped or cleaned,F7-2
+E485,traced,yes,the authority's read; escaped or cleaned,
+E486,sampled,no,role or sign-in asked first; the authority's own check behind it,"screen file read, page builder script only searched"
+E487,traced,yes,the authority's read; escaped or cleaned,F7-2
+E488,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E489,traced,yes,the authority's read; escaped or cleaned,F7-2
+E490,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E491,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E492,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E493,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E494,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E495,sampled,yes,reads and escaping through the traced operations,"screen file read, page builder script only searched"
+E496,traced,yes,the authority's read; escaped or cleaned,
+E497,sampled,no,role or sign-in asked first; the authority's own check behind it,"screen file read, page builder script only searched"
+E498,traced,yes,the authority's read; escaped or cleaned,
+E499,traced,yes,searchSite; escaped,
+E500,sampled,no,role or sign-in asked first; the authority's own check behind it,"screen file read, page builder script only searched"
+E501,sampled,no,role or sign-in asked first; the authority's own check behind it,"screen file read, page builder script only searched"

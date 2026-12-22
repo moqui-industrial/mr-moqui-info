@@ -1,0 +1,12 @@
+id,depth,anonymous,controls,note
+E046,traced,yes,"account gate, lockout, auth-failure count, Origin check on POST, key scopes","F2-3; login.rs whole, the rest of the path traced"
+E047,whole,yes,"enabled flag, no accounts, loopback or secret, row lock",
+E048,traced,yes,"state, nonce, issuer, audience, algorithm list, PKCE, https only","sso.rs files and huskarl verifier, key fetch and code flow whole; its shared token exchange not read"
+E049,whole,yes,"single-use code, hashed secret, route allow list, daily rotation",
+E050,whole,yes,"session token, account gate, factor code",F2-2
+E051,whole,yes,"session token, single-use code",
+E052,whole,yes,"session token except login, account gate","F2-1, F2-2, F2-4, F2-5"
+E053,whole,no,"signed-in user, session token, counted password and code",
+E054,whole,yes,"session token, pre-authenticated session, counted codes","F2-4, F2-6, F2-7"
+E055,traced,no,"state in the user's session, same user","callback, finish and page read; storing the account not read"
+E056,whole,yes,"session token on POST, state, PKCE, confirmation page",

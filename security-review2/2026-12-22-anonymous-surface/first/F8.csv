@@ -1,0 +1,87 @@
+id,depth,anonymous,controls,note
+E502,traced,no,site from the path or call and checked against input.siteId; schema fields only; staff of the site or category,refused before any row is read
+E503,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; signed-in contact by grant",may ask the gateway and settle a pending payment on a GET; bounded by the lookup limit
+E504,whole,no,signed-in contact grants of the mount organization,
+E505,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; return key reads only the attempt state on its own site",
+E506,traced,no,site owner or operator; others get an empty list or are refused,
+E507,whole,yes,"site from the path or call and checked against input.siteId; schema fields only; published site, live window, exact published version, cleanHtml",Forum roles and policy roles both read
+E508,traced,no,site owner or operator,
+E509,whole,no,registered frontend only (CLIENT_READS); only the active release of the site; path and digest pinned,authority bodies in Themes.js read
+E510,whole,no,registered frontend only (CLIENT_READS); only the active release of the site; path and digest pinned,authority bodies in Themes.js read
+E511,whole,no,registered frontend only (CLIENT_READS); only the active release of the site; path and digest pinned,authority bodies in Themes.js read
+E512,whole,yes,published site; hostname must be the site's; brand values limited by pattern,
+E513,whole,yes,published site; generation and release id only,
+E514,whole,yes,published site; destinations checked again at read; https or site path only,
+E515,whole,yes,published site; redirect target on the site only; scheme refused,
+E516,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; signed-in supplier contact",
+E517,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; signed-in supplier contact",
+E518,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; signed-in supplier contact",
+E519,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; signed-in supplier contact",
+E520,whole,yes,published version of a customer or public source of the mount organization; cleanHtml,
+E521,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; own case or return only",
+E522,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; own case or return only",
+E523,whole,no,sign-in; own cases or customer administrator; cursor signed,
+E524,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester",
+E525,whole,yes,public sources only for a visitor,
+E526,whole,no,sign-in; order of the account's own customer,
+E527,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; own case or return only",
+E528,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; own case or return only",
+E529,whole,no,sign-in; own cases or customer administrator; cursor signed,
+E530,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; 60 POSTs/10 min; amount from the invoice; at most 5 open bills",
+E531,traced,token,"list token 32 random characters, hashed, expiring; 100 lookups/10 min; unsubscribe only, undo within a day",AccountHub.js whole; ConsentServices.xml in the parts reached
+E532,traced,token,"list token 32 random characters, hashed, expiring; 100 lookups/10 min; unsubscribe only, undo within a day",AccountHub.js whole; ConsentServices.xml in the parts reached
+E533,traced,token,"list token 32 random characters, hashed, expiring; 100 lookups/10 min; unsubscribe only, undo within a day",AccountHub.js whole; ConsentServices.xml in the parts reached
+E534,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; lines limited to the order; file type, size and scanner",
+E535,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; lines limited to the order; file type, size and scanner",
+E536,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; lines limited to the order; file type, size and scanner",
+E537,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; lines limited to the order; file type, size and scanner",
+E538,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; lines limited to the order; file type, size and scanner",
+E539,whole,yes,"signed nonce per site and article, once; 30/10 min per requester, 500/h per site",F8-1: tag pattern runs on the whole comment before the cut to 2000
+E540,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; case link; revision or operation key",F8-1: tag pattern runs before the length check
+E541,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; case link; revision or operation key",F8-1: tag pattern runs before the length check
+E542,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; case link; revision or operation key",F8-1: tag pattern runs before the length check
+E543,traced,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; form token or order link with emailed code; limits per hour",create#IntakeRequest itself not read
+E544,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; one response under lock; values checked against the form",
+E545,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester",
+E546,traced,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; emailed code for a guest; open lines only; consent",save#OrderChange itself not read
+E547,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; 5 codes/10 min per requester, 5/h per order; code 8 digits, 5 tries, 15 min",
+E548,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; emailed code for a guest write; policy lines only",
+E549,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; emailed code for a guest write; policy lines only",
+E550,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; emailed code for a guest write; policy lines only",
+E551,whole,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; emailed code for a guest write; policy lines only",
+E552,whole,yes,"off by default (pass-authority@grpc-enabled); TLS or loopback; client secret, held checks, limit per source",client.rs read too
+E553,whole,yes,static files only,
+E554,traced,yes,site bound by conf over parameters; CSP and no-store set first; names reset,"screen XML whole, its template sampled"
+E555,traced,yes,layout only,"screen XML whole, its template sampled"
+E556,whole,token,session token; list token or sign-in,
+E557,whole,no,sign-in,
+E558,traced,yes,shows sign-in to a visitor,"screen XML whole, its template sampled"
+E559,traced,token,"session token; two ids as token, hashed; verified address of the invitation needed to redeem","screen XML whole, its template sampled"
+E560,traced,yes,"session token; fields allow-listed; 20/10 min per requester, 10 per user name; session rotated","F8-3; screen XML whole, its template sampled"
+E561,traced,no,sign-in,
+E562,traced,yes,"session token; registration mode; 10/10 min per requester, 3/h per address","F8-1, F8-3; screen XML whole, its template sampled"
+E563,traced,yes,session token; pre-sign-in session state; same limits as sign-in,"screen XML whole, its template sampled"
+E564,traced,no,"sign-in; actions read, the form markup sampled",
+E565,whole,yes,"state and handoff id must equal the session's; verifier; 60 s, once",
+E566,whole,token,session token except one click by token,
+E567,whole,yes,layout only,
+E568,traced,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester; pay and share by session token","screen XML whole, its template sampled"
+E569,traced,no,sign-in,"screen XML whole, its template sampled"
+E570,whole,yes,layout only,
+E571,traced,no,"site owner or operator; actions read, the form markup sampled",
+E572,traced,no,"site owner or operator; actions read, the form markup sampled",
+E573,whole,yes,layout only,
+E574,traced,token,"session token on writes; site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester","screen XML whole, its template sampled"
+E575,traced,token,"session token on writes; site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester","screen XML whole, its template sampled"
+E576,traced,token,"session token on writes; site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester","screen XML whole, its template sampled"
+E577,traced,token,"site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester","screen XML whole, its template sampled"
+E578,whole,yes,layout only,
+E579,traced,yes,raw(body) is the authority's cleanHtml; nonce,"screen XML whole, its template sampled"
+E580,traced,token,"session token on writes; site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester","screen XML whole, its template sampled"
+E581,traced,token,"session token on writes; site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester","screen XML whole, its template sampled"
+E582,traced,token,"session token on writes; site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester","screen XML whole, its template sampled"
+E583,traced,no,sign-in,"screen XML whole, its template sampled"
+E584,traced,no,sign-in,"screen XML whole, its template sampled"
+E585,traced,token,"session token on writes; site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester","screen XML whole, its template sampled"
+E586,traced,token,"session token on writes; site from the path or call and checked against input.siteId; schema fields only; link token hashed, scope+record+organization checked, 100 lookups/10 min per requester","screen XML whole, its template sampled"
+E587,traced,yes,public sources only for a visitor,"screen XML whole, its template sampled"

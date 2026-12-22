@@ -1,0 +1,591 @@
+id,kind,entry,source,first,second
+E001,protocol,ACME HTTP-01 and TLS-ALPN-01 answers,crates/moqui-host/src/acme/,F1,S5
+E002,protocol,"CORS, origin and session token checks",moqui-core/src/web/origin.rs,F1,S1
+E003,protocol,"HTTP and HTTPS accept: TLS, PROXY header, HTTP/1 and /2 framing, admission, body limits","crates/moqui-host/src/http.rs, http/, tls.rs, proxy_header.rs, stall.rs",F1,S1
+E004,protocol,"Request guard: host, client address, rate limits, bans, shedding","crates/moqui-host/src/guard*.rs, shed.rs; moqui-core/src/web/address.rs",F1,S1
+E005,protocol,"Servlets and filters of the conf, the proxies /search and /dashboard","moqui-core/src/web/servlet.rs, webroot/script/ProxyServlet.js, AuthFilter.js",F1,S1
+E006,protocol,Static files and screens by extension or render mode,"moqui-core/src/screen/static_files.rs, web/reserved.rs",F1,S1
+E007,protocol,/agentws handshake,crates/moqui-host/src/agentws.rs,F10,S3
+E008,protocol,LAN discovery (mDNS),crates/moqui-host/src/lan/,F10,S5
+E009,protocol,OTLP over gRPC (HTTPS and 4317),"crates/moqui-host/src/monitor/grpc.rs, grpc_listen.rs",F10,S1
+E010,rust route,/.well-known/moqui/agent-code,crates/moqui-host/src/http.rs:363,F10,S3
+E011,rust route,/health,crates/moqui-host/src/http.rs:336,F10,S1
+E012,rust route,/metrics,crates/moqui-host/src/http.rs:337,F10,S1
+E013,rust route,/notws,crates/moqui-host/src/http.rs:343,F10,S1
+E014,rust route,/termws,crates/moqui-host/src/http.rs:350,F10,S1
+E015,rust route,/v1/annotations,crates/moqui-host/src/monitor/receiver.rs:213,F10,S1
+E016,rust route,/v1/logs,crates/moqui-host/src/monitor/receiver.rs:211,F10,S1
+E017,rust route,/v1/metrics,crates/moqui-host/src/monitor/receiver.rs:212,F10,S1
+E018,rust route,/v1/recovery,crates/moqui-host/src/monitor/receiver.rs:214,F10,S1
+E019,rust route,/v1/traces,crates/moqui-host/src/monitor/receiver.rs:210,F10,S1
+E020,protocol,Chat and text bridges: polled and pushed messages,crates/moqui-channels/src,F11,S4
+E021,protocol,Remote chat members and A2A push callbacks,"crates/moqui-llm/src/remote_member.rs, a2a/push.rs",F11,S4
+E022,rust route,/channels/{bridge}/media/{token},crates/moqui-host/src/channels.rs:50,F11,S4
+E023,rust route,/channels/{bridge}/webhook,crates/moqui-host/src/channels.rs:49,F11,S4
+E024,protocol,/xmpp-websocket before sign-in,crates/moqui-host/src/xmpp/ws.rs,F12,S4
+E025,protocol,XMPP client port before sign-in,crates/moqui-xmpp; crates/moqui-host/src/xmpp/,F12,S4
+E026,protocol,"XMPP server-to-server: dialback, certificates, stanzas","crates/moqui-xmpp/src/s2s; crates/moqui-host/src/xmpp/s2s.rs, edge_s2s.rs",F12,S4
+E027,protocol,"Mail read from mailboxes: parsing, routing to lists, requests and cases",crates/moqui-mail/src,F13,S4
+E028,protocol,SMTP inbound,"crates/moqui-host/src/smtp*.rs, listeners/smtp.rs",F13,S4
+E029,protocol,"SSH before sign-in, and its sign-in dialog","crates/moqui-host/src/ssh/server.rs, intake.rs",F13,S5
+E030,rust route,/.well-known/caldav,crates/moqui-host/src/http.rs:393,F13,S1
+E031,rust route,/.well-known/carddav,crates/moqui-host/src/http.rs:394,F13,S1
+E032,rust route,/ci/runner/{*rest},crates/moqui-host/src/http.rs:378,F13,S1
+E033,rust route,/dav,crates/moqui-host/src/http.rs:390,F13,S1
+E034,rust route,/dav/,crates/moqui-host/src/http.rs:391,F13,S1
+E035,rust route,/dav/{*rest},crates/moqui-host/src/http.rs:392,F13,S1
+E036,protocol,"A call guest: link, session and what it reaches",basic-comms CallGuest; framework service org/moqui/call,F14,S2
+E037,protocol,"Call media, ICE and data channels","crates/moqui-host/src/rtc/, listeners/media.rs; crates/moqui-rtc",F14,S5
+E038,protocol,"SIP over UDP, TCP and TLS","crates/moqui-host/src/sip/, listeners/sip.rs; crates/moqui-sip",F14,S5
+E039,protocol,TURN and STUN,"crates/moqui-host/src/rtc/turn.rs, listeners/turn.rs",F14,S5
+E040,rust route,/callws,crates/moqui-host/src/notws/rtc.rs:1117,F14,S5
+E041,protocol,Cluster listener (8444) and /cluster,"crates/moqui-host/src/listeners/cluster.rs, cluster_edge/",F15,S5
+E042,protocol,Edge front and tunnel: what an edge node passes on,"crates/moqui-host/src/edge_link/front.rs, web.rs, tunnel.rs, hosts.rs; listeners/edge.rs",F15,S5
+E043,protocol,"Edge link: acceptance, pairing, member key","crates/moqui-host/src/edge_link/accept.rs, pair.rs, member_key.rs, offer.rs",F15,S5
+E044,protocol,"Management link: acceptance, unseal shares",crates/moqui-host/src/manage_link/,F15,S5
+E045,protocol,Vault server and managed instance entry points,"crates/moqui-vault-server, moqui-instance",F15,S2
+E046,protocol,"/rest/login, /rest/logout and sign-in by header, key or parameter",moqui-core/src/user/,F2,S2
+E047,protocol,First administrator setup,moqui-core/src/user/setup.rs,F2,S2
+E048,protocol,"SSO: OIDC callback, JWS verifier, key fetch, app sign-in",crates/moqui-host/src/sso.rs; framework service sso,F2,S2
+E049,protocol,Shared device registration and its session,moqui-core/src/user/device.rs,F2,S2
+E050,screen,/ChangePassword,components/base/webroot/screen/webroot/ChangePassword.xml | transitions: changePassword*,F2,S2
+E051,screen,/Device,components/base/webroot/screen/webroot/Device.xml | transitions: redeem*,F2,S2
+E052,screen,/Login,components/base/webroot/screen/webroot/Login.xml | transitions: login* logout* removePreAuth* resetPassword* changePassword* createInitialAdminAccount* initialAdminNeeded sendOtp*,F2,S2
+E053,screen,/ReAuth,components/base/webroot/screen/webroot/ReAuth.xml | transitions: check password* sendCode* sendEmailCode*,F2,S2
+E054,screen,/SecondFactor,components/base/webroot/screen/webroot/SecondFactor.xml | transitions: sendOtp* verifyUserAuthcFactor*,F2,S2
+E055,screen,/emailOAuth,components/base/webroot/screen/webroot/emailOAuth.xml | transitions: callback,F2,S2
+E056,screen,/sso,components/base/webroot/screen/webroot/sso.xml | transitions: login reauth* callback logout* appProviders appLogin appCode appCodeConfirm* appToken*,F2,S2
+E057,rest,/rest/s1/moqui/components/deploy,runtime/components/base/tools/service/moqui.rest.xml,F3,S1
+E058,rest,/rest/s1/moqui/hosting/offer,runtime/components/base/tools/service/moqui.rest.xml,F3,S1
+E059,rest,/rest/s1/moqui/terminal,runtime/components/base/tools/service/moqui.rest.xml,F3,S1
+E060,rest,/rest/s1/moqui/terminal/{sessionId}/events,runtime/components/base/tools/service/moqui.rest.xml,F3,S1
+E061,rest,/rest/s1/moqui/terminal/{sessionId}/input,runtime/components/base/tools/service/moqui.rest.xml,F3,S1
+E062,rest,/rest/s1/moqui/terminal/{sessionId}/run,runtime/components/base/tools/service/moqui.rest.xml,F3,S1
+E063,rest,/rest/s1/moqui/terminal/{sessionId}/screen,runtime/components/base/tools/service/moqui.rest.xml,F3,S1
+E064,rest,/rest/s1/moqui/terminal/{sessionId}/wait,runtime/components/base/tools/service/moqui.rest.xml,F3,S1
+E065,screen,/,components/base/webroot/screen/webroot.xml | transitions: clientLibrary status* menuData extItems shellData shellSearch listViewColumns statusBar shellIndicators shellCounts userStatus setUserStatus* userStatusHeartbeat* userStatuses chatTyping* chatAssistCard* chatUnread richTextImage* richTextImage resources email* robots.txt,F3,S1
+E066,screen,/ChatKeys,components/base/webroot/screen/webroot/ChatKeys.xml | transitions: device* devices rename* revoke* whoami upload* query* claim* send* sync* storeKey* signingUpload* signaturesUpload* backupVersionCreate* backupVersion backupVersionUpdate* backupVersionDelete* backupKeysPut* backupKeys backupKeysDelete* backupVersions settings settingsStore*,F3,S1
+E067,screen,/PublicShell,components/base/webroot/screen/webroot/PublicShell.xml,F3,S1
+E068,screen,/WebPush,components/base/webroot/screen/webroot/WebPush.xml | transitions: status* store* delete*,F3,S1
+E069,screen,/apps,components/base/webroot/screen/webroot/apps.xml | transitions: setPreference* recentRecord* recentRecords setScreenTheme* setPrefGoLast* windowLayouts saveWindowLayout* getPreferences colorSchemeCss l10nCatalog,F3,S1
+E070,screen,/devstatic,components/dev/dev-aide/screen/devstatic.xml,F3,S1
+E071,screen,/error,components/base/webroot/screen/webroot/error.xml,F3,S1
+E072,screen,/error/Forbidden,components/base/webroot/screen/webroot/error/Forbidden.xml,F3,S1
+E073,screen,/error/InternalError,components/base/webroot/screen/webroot/error/InternalError.xml,F3,S1
+E074,screen,/error/NotFound,components/base/webroot/screen/webroot/error/NotFound.xml,F3,S1
+E075,screen,/error/TooMany,components/base/webroot/screen/webroot/error/TooMany.xml,F3,S1
+E076,screen,/error/Unauthorized,components/base/webroot/screen/webroot/error/Unauthorized.xml,F3,S1
+E077,screen,/find,components/base/webroot/screen/webroot/find.xml | transitions: rank*,F3,S1
+E078,screen,/qapps,components/base/webroot/screen/webroot/qapps.xml | transitions: clientConfig clientDevices revokeClientDevice* contactsAppPassword* revokeContactsAppPassword* simBridge* simIn* simOutbox* simFile* simSent* phoneScreening* meshLinkCode* meshCommandKey* meshFile* renewClientDevice* registerClientPush* unregisterClientPush* reportClientLocation* reportClientLocations* clientLocationShare* stopClientLocation* testClientPush* ackClientPush*,F3,S1
+E079,screen,/rest,components/base/webroot/screen/webroot/rest.xml | transitions: login* sendOtp* verifyOtp* logout* e1 m1 v1 entity.json entity.raml entity.swagger master.json master.raml master.swagger s1 service.swagger service.raml sm,F3,S1
+E080,screen,/rum,components/base/webroot/screen/webroot/rum.xml | transitions: traces* logs* replay*,F3,S1
+E081,screen,/ssstatic,components/addon/mr-marble/screen/ssstatic.xml,F3,S1
+E082,token-route,/cal/<token>,component://mr-boss/screen/PublishedCalendar.xml token-service=ironstone.commons.CalendarServices.check#PublishedCalendarToken title=Calendar,F3,S2
+E083,token-route,/call/<token>,component://basic-comms/screen/CallGuest.xml token-service=org.moqui.call.CallServices.check#CallLinkToken title=Call,F3,S2
+E084,token-route,/i/<token>,component://mr-boss/screen/AcceptInvitation.xml token-service=mantle.party.IdentityServices.check#InvitationToken title=Accept invitation,F3,S2
+E085,token-route,/join/<token>,component://basic-comms/screen/ChatJoin.xml token-service=org.moqui.chat.ChatInviteServices.check#InviteToken title=Join a room,F3,S2
+E086,token-route,/location/<token>,component://tools/screen/Maps/SharedLocation.xml token-service=org.moqui.maps.LocationServices.check#LinkKey title=Shared location,F3,S2
+E087,token-route,/r/<token>,component://mr-boss/screen/RequestIntake.xml token-service=mantle.request.RequestServices.check#IntakeToken title=Send a request,F3,S2
+E088,token-route,/s/<token>,component://mr-boss/screen/PublicShare.xml token-service=org.moqui.resource.FileServices.check#PublicShareToken title=Shared files,F3,S2
+E089,token-route,/u/<token>,component://mr-boss/screen/Unsubscribe.xml token-service=mantle.party.ConsentServices.check#UnsubscribeToken title=Email preferences post-transition=oneClick,F3,S2
+E090,rust route,/.well-known/agent-card.json,crates/moqui-host/src/llm/mod.rs:47,F4,S3
+E091,rust route,/.well-known/ai-catalog.json,crates/moqui-host/src/llm/mod.rs:53,F4,S3
+E092,rust route,/.well-known/mcp.json,crates/moqui-host/src/llm/mod.rs:52,F4,S3
+E093,rust route,/.well-known/oauth-authorization-server,crates/moqui-host/src/llm/mod.rs:57,F4,S3
+E094,rust route,/.well-known/oauth-protected-resource,crates/moqui-host/src/llm/mod.rs:55,F4,S3
+E095,rust route,/.well-known/oauth-protected-resource/mcp,crates/moqui-host/src/llm/mod.rs:56,F4,S3
+E096,rust route,/a2a,crates/moqui-host/src/llm/mod.rs:44,F4,S3
+E097,rust route,/a2a/,crates/moqui-host/src/llm/mod.rs:45,F4,S3
+E098,rust route,/a2a/{*rest},crates/moqui-host/src/llm/mod.rs:46,F4,S3
+E099,rust route,/assist/runs/{run_id}/events,crates/moqui-host/src/llm/mod.rs:63,F4,S3
+E100,rust route,/assist/runs/{run_id}/events.json,crates/moqui-host/src/llm/mod.rs:64,F4,S3
+E101,rust route,/assist/sandbox,crates/moqui-host/src/llm/mod.rs:65,F4,S3
+E102,rust route,/assist/sandboxHost,crates/moqui-host/src/llm/mod.rs:66,F4,S3
+E103,rust route,/mcp,crates/moqui-host/src/llm/mod.rs:49,F4,S3
+E104,rust route,/mcp/server-card,crates/moqui-host/src/llm/mod.rs:50,F4,S3
+E105,rust route,/mcp/setup,crates/moqui-host/src/llm/mod.rs:51,F4,S3
+E106,rust route,/oauth/mcp/register,crates/moqui-host/src/llm/mod.rs:58,F4,S3
+E107,rust route,/oauth/mcp/token,crates/moqui-host/src/llm/mod.rs:59,F4,S3
+E108,screen,/assist,components/base/webroot/screen/webroot/assist.xml | transitions: bootstrap constitution constitutionReference conversations conversation turn* cancel* archive* page* mode* summarize* retry* follow* context* submitted* renameConversation* attachConversation* exportConversation* returnHandoff* deciderTicket* decide* allowOnce* grants grants* taskAnswer* takeBack* preview* answer* feedback* tasks prompts mentions documentFiles queued* attachments* document attachment transcribe* speak* textAction* memories memory* skills skill* events settings settings* canvasState* canvasAction* canvasAdjust* canvasProblems* read,F4,S3
+E109,screen,/oauth,components/base/webroot/screen/webroot/oauth.xml,F4,S3
+E110,screen,/oauth/mcp,components/base/webroot/screen/webroot/oauth/mcp.xml | transitions: authorize authorizeConfirm*,F4,S3
+E111,screen,/presenter,components/base/webroot/screen/webroot/presenter.xml | transitions: signin*,F4,S3
+E112,pass operation,GET marketing/event,getMarketingEvent,F5,S6
+E113,pass operation,GET marketing/form,getMarketingForm,F5,S6
+E114,pass operation,GET marketing/page,getMarketingPage,F5,S6
+E115,pass operation,GET marketing/publication,getMarketingPublication,F5,S6
+E116,pass operation,GET marketing/subscription/request,getSubscriptionRequest,F5,S6
+E117,pass operation,GET marketing/tracking/link,resolveTrackingLink,F5,S6
+E118,pass operation,GET sales/order,getSalesOrder,F5,S6
+E119,pass operation,GET sales/order/document,getSalesOrderDocument,F5,S6
+E120,pass operation,GET sales/orders,findSalesOrders,F5,S6
+E121,pass operation,GET sales/quote,getSalesQuote,F5,S6
+E122,pass operation,GET sales/quote/document,getSalesQuoteDocument,F5,S6
+E123,pass operation,GET sales/quote/response,getSalesQuoteResponse,F5,S6
+E124,pass operation,GET sales/quotes,findSalesQuotes,F5,S6
+E125,pass operation,GET shop/account,getShopAccount,F5,S6
+E126,pass operation,GET shop/addresses,getAddresses,F5,S6
+E127,pass operation,GET shop/categories,getStoreCategories,F5,S6
+E128,pass operation,GET shop/categories/{productCategoryId},getStoreCategory,F5,S6
+E129,pass operation,GET shop/context,getShopContext,F5,S6
+E130,pass operation,GET shop/downloads/file,getShopDownload,F5,S6
+E131,pass operation,GET shop/feeds,getShopFeed,F5,S6
+E132,pass operation,GET shop/home,getShopHome,F5,S6
+E133,pass operation,GET shop/media,getShopProductImage,F5,S6
+E134,pass operation,GET shop/media/review,getShopReviewImage,F5,S6
+E135,pass operation,GET shop/orders/reorder,previewReorder,F5,S6
+E136,pass operation,GET shop/page,getShopPage,F5,S6
+E137,pass operation,GET shop/pages,getStorePage,F5,S6
+E138,pass operation,GET shop/payment-methods,getPaymentMethods,F5,S6
+E139,pass operation,GET shop/products,findProducts,F5,S6
+E140,pass operation,GET shop/products/{productId},getProduct,F5,S6
+E141,pass operation,GET shop/products/{productId}/quote,quoteSelection,F5,S6
+E142,pass operation,GET shop/products/{productId}/reviews,getProductReviews,F5,S6
+E143,pass operation,GET shop/search,searchShop,F5,S6
+E144,pass operation,GET shop/sitemap,getShopSitemap,F5,S6
+E145,pass operation,GET shop/subscriptions,getSubscriptions,F5,S6
+E146,pass operation,GET shop/subscriptions/view,getSubscription,F5,S6
+E147,pass operation,POST marketing/form/submission,submitMarketingForm (token write),F5,S6
+E148,pass operation,POST marketing/registration,reserveRegistration (token write),F5,S6
+E149,pass operation,POST marketing/registration/cancellation,cancelRegistration (token write),F5,S6
+E150,pass operation,POST marketing/registration/completion,completeRegistration (token write),F5,S6
+E151,pass operation,POST marketing/registration/payment,startRegistrationPayment (token write),F5,S6
+E152,pass operation,POST marketing/registration/payment/form,getRegistrationPaymentForm (token write),F5,S6
+E153,pass operation,POST marketing/registration/view,getRegistration (token write),F5,S6
+E154,pass operation,POST marketing/subscription,requestSubscription (token write),F5,S6
+E155,pass operation,POST marketing/subscription/verification,verifySubscription (token write),F5,S6
+E156,pass operation,POST marketing/tracking/event,recordTrackingEvent (token write),F5,S6
+E157,pass operation,POST sales/quote/response,respondSalesQuote (token write),F5,S6
+E158,pass operation,POST shop/cart/codes,applyPromoCode (token write),F5,S6
+E159,pass operation,POST shop/cart/codes/removal,removePromoCode (token write),F5,S6
+E160,pass operation,POST shop/cart/items,addCartItem (token write),F5,S6
+E161,pass operation,POST shop/cart/items/{orderItemSeqId}/quantity,updateCartItem (token write),F5,S6
+E162,pass operation,POST shop/cart/items/{orderItemSeqId}/removal,removeCartItem (token write),F5,S6
+E163,pass operation,POST shop/cart/recovery,recoverCart (token write),F5,S6
+E164,pass operation,POST shop/cart/view,getCart (token write),F5,S6
+E165,pass operation,POST shop/checkout,beginCheckout (token write),F5,S6
+E166,pass operation,POST shop/checkout/addresses,setCheckoutAddresses (token write),F5,S6
+E167,pass operation,POST shop/checkout/contact,setCheckoutContact (token write),F5,S6
+E168,pass operation,POST shop/checkout/delivery,selectDelivery (token write),F5,S6
+E169,pass operation,POST shop/checkout/delivery/options,getDeliveryOptions (token write),F5,S6
+E170,pass operation,POST shop/checkout/payment,selectPayment (token write),F5,S6
+E171,pass operation,POST shop/checkout/payment/form,getCheckoutPaymentForm (token write),F5,S6
+E172,pass operation,POST shop/checkout/payment/options,getPaymentOptions (token write),F5,S6
+E173,pass operation,POST shop/checkout/result,getCheckoutPaymentResult (token write),F5,S6
+E174,pass operation,POST shop/checkout/resumption,resumeCheckout (token write),F5,S6
+E175,pass operation,POST shop/checkout/submission,submitCheckout (token write),F5,S6
+E176,pass operation,POST shop/checkout/view,getCheckout (token write),F5,S6
+E177,pass operation,POST shop/downloads,issueDownload (token write),F5,S6
+E178,pass operation,POST shop/downloads/list,getDownloads (token write),F5,S6
+E179,pass operation,POST shop/orders/confirmation,getOrderConfirmation (token write),F5,S6
+E180,pass operation,POST shop/orders/document,getShopOrderDocument (token write),F5,S6
+E181,pass operation,POST shop/orders/list,findShopOrders (token write),F5,S6
+E182,pass operation,POST shop/orders/view,getShopOrder (token write),F5,S6
+E183,screen,[public-site]/Marketing,components/addon/mr-pass/screen/Marketing.xml,F5,S6
+E184,screen,[public-site]/Marketing/Event,components/addon/mr-pass/screen/Marketing/Event.xml,F5,S6
+E185,screen,[public-site]/Marketing/Page,components/addon/mr-pass/screen/Marketing/Page.xml,F5,S6
+E186,screen,[public-site]/Marketing/Register,components/addon/mr-pass/screen/Marketing/Register.xml | transitions: reserve* complete* pay*,F5,S6
+E187,screen,[public-site]/Marketing/Registration,components/addon/mr-pass/screen/Marketing/Registration.xml | transitions: showTicket* confirm* cancel*,F5,S6
+E188,screen,[public-site]/Marketing/RegistrationRelay,components/addon/mr-pass/screen/Marketing/RegistrationRelay.xml,F5,S6
+E189,screen,[public-site]/Marketing/SubmitForm,components/addon/mr-pass/screen/Marketing/SubmitForm.xml | transitions: submit*,F5,S6
+E190,screen,[public-site]/Marketing/Subscribe,components/addon/mr-pass/screen/Marketing/Subscribe.xml | transitions: request*,F5,S6
+E191,screen,[public-site]/Marketing/VerifySubscription,components/addon/mr-pass/screen/Marketing/VerifySubscription.xml | transitions: confirm*,F5,S6
+E192,screen,[public-site]/Sales,components/addon/mr-pass/screen/Sales.xml,F5,S6
+E193,screen,[public-site]/Sales/CustomerOrder,components/addon/mr-pass/screen/Sales/CustomerOrder.xml | transitions: document,F5,S6
+E194,screen,[public-site]/Sales/CustomerOrders,components/addon/mr-pass/screen/Sales/CustomerOrders.xml,F5,S6
+E195,screen,[public-site]/Sales/CustomerQuote,components/addon/mr-pass/screen/Sales/CustomerQuote.xml | transitions: respond* document,F5,S6
+E196,screen,[public-site]/Sales/CustomerQuotes,components/addon/mr-pass/screen/Sales/CustomerQuotes.xml,F5,S6
+E197,screen,[public-site]/Sales/QuoteResponse,components/addon/mr-pass/screen/Sales/QuoteResponse.xml,F5,S6
+E198,screen,[public-site]/Shop,components/addon/mr-pass/screen/Shop.xml | transitions: themeAsset robots sitemap feed media,F5,S6
+E199,screen,[public-site]/Shop/Account,components/addon/mr-pass/screen/Shop/Account.xml,F5,S6
+E200,screen,[public-site]/Shop/Addresses,components/addon/mr-pass/screen/Shop/Addresses.xml | transitions: store* end*,F5,S6
+E201,screen,[public-site]/Shop/Cart,components/addon/mr-pass/screen/Shop/Cart.xml | transitions: add* quote* update* remove* applyCode* removeCode* state,F5,S6
+E202,screen,[public-site]/Shop/Categories,components/addon/mr-pass/screen/Shop/Categories.xml,F5,S6
+E203,screen,[public-site]/Shop/Categories/CategoryDetail,components/addon/mr-pass/screen/Shop/Categories/CategoryDetail.xml,F5,S6
+E204,screen,[public-site]/Shop/Categories/List,components/addon/mr-pass/screen/Shop/Categories/List.xml,F5,S6
+E205,screen,[public-site]/Shop/Checkout,components/addon/mr-pass/screen/Shop/Checkout.xml | transitions: begin* contact* addresses* delivery* payment* submit* resume* return enhance,F5,S6
+E206,screen,[public-site]/Shop/Downloads,components/addon/mr-pass/screen/Shop/Downloads.xml | transitions: file*,F5,S6
+E207,screen,[public-site]/Shop/Home,components/addon/mr-pass/screen/Shop/Home.xml,F5,S6
+E208,screen,[public-site]/Shop/MethodRelay,components/addon/mr-pass/screen/Shop/MethodRelay.xml,F5,S6
+E209,screen,[public-site]/Shop/OrderConfirmation,components/addon/mr-pass/screen/Shop/OrderConfirmation.xml,F5,S6
+E210,screen,[public-site]/Shop/Orders,components/addon/mr-pass/screen/Shop/Orders.xml | transitions: reorder*,F5,S6
+E211,screen,[public-site]/Shop/Orders/Document,components/addon/mr-pass/screen/Shop/Orders/Document.xml,F5,S6
+E212,screen,[public-site]/Shop/Orders/OrderDetail,components/addon/mr-pass/screen/Shop/Orders/OrderDetail.xml,F5,S6
+E213,screen,[public-site]/Shop/Orders/OrderList,components/addon/mr-pass/screen/Shop/Orders/OrderList.xml,F5,S6
+E214,screen,[public-site]/Shop/Orders/Status,components/addon/mr-pass/screen/Shop/Orders/Status.xml,F5,S6
+E215,screen,[public-site]/Shop/Page,components/addon/mr-pass/screen/Shop/Page.xml,F5,S6
+E216,screen,[public-site]/Shop/PaymentMethods,components/addon/mr-pass/screen/Shop/PaymentMethods.xml | transitions: add* return* end*,F5,S6
+E217,screen,[public-site]/Shop/PaymentRelay,components/addon/mr-pass/screen/Shop/PaymentRelay.xml,F5,S6
+E218,screen,[public-site]/Shop/PaymentResult,components/addon/mr-pass/screen/Shop/PaymentResult.xml | transitions: state,F5,S6
+E219,screen,[public-site]/Shop/Products,components/addon/mr-pass/screen/Shop/Products.xml,F5,S6
+E220,screen,[public-site]/Shop/Products/ProductDetail,components/addon/mr-pass/screen/Shop/Products/ProductDetail.xml,F5,S6
+E221,screen,[public-site]/Shop/Purchase,components/addon/mr-pass/screen/Shop/Purchase.xml | transitions: quote,F5,S6
+E222,screen,[public-site]/Shop/Recover,components/addon/mr-pass/screen/Shop/Recover.xml | transitions: restore*,F5,S6
+E223,screen,[public-site]/Shop/Review,components/addon/mr-pass/screen/Shop/Review.xml | transitions: submit*,F5,S6
+E224,screen,[public-site]/Shop/Search,components/addon/mr-pass/screen/Shop/Search.xml,F5,S6
+E225,screen,[public-site]/Shop/Subscriptions,components/addon/mr-pass/screen/Shop/Subscriptions.xml | transitions: purchase* method* cancel* resume*,F5,S6
+E226,screen,[public-site]/Shop/Subscriptions/SubscriptionDetail,components/addon/mr-pass/screen/Shop/Subscriptions/SubscriptionDetail.xml,F5,S6
+E227,screen,[public-site]/Shop/Subscriptions/SubscriptionList,components/addon/mr-pass/screen/Shop/Subscriptions/SubscriptionList.xml,F5,S6
+E228,screen,[public-site]/ShopPreview,components/addon/mr-pass/screen/ShopPreview.xml | transitions: page asset,F5,S8
+E229,pass operation,GET attachments/{attachmentId},getAttachment,F6,S7
+E230,pass operation,GET categories,findCategories,F6,S7
+E231,pass operation,GET categories/{contactListId},getCategory,F6,S7
+E232,pass operation,GET categories/{contactListId}/members,findCategoryMembers,F6,S7
+E233,pass operation,GET conversations,findConversations,F6,S7
+E234,pass operation,GET data-requests,findDataRequests,F6,S7
+E235,pass operation,GET exports,findExports,F6,S7
+E236,pass operation,GET exports/{exportId},getExport,F6,S7
+E237,pass operation,GET feed,getFeed,F6,S7
+E238,pass operation,GET hub,getAccountHub,F6,S7
+E239,pass operation,GET imports,findImports,F6,S7
+E240,pass operation,GET imports/{importId},getImport,F6,S7
+E241,pass operation,GET invitations/inspect,inspectInvitation,F6,S7
+E242,pass operation,GET mail/deliveries,findDeliveries,F6,S7
+E243,pass operation,GET mail/inbound,findInboundReceipts,F6,S7
+E244,pass operation,GET mail/routes,findRoutes,F6,S7
+E245,pass operation,GET mbox-imports/{importId},getMboxImport,F6,S7
+E246,pass operation,GET me/bookmarks,findBookmarks,F6,S7
+E247,pass operation,GET me/drafts,findDrafts,F6,S7
+E248,pass operation,GET me/drafts/{draftId},getDraft,F6,S7
+E249,pass operation,GET me/notifications,findNotifications,F6,S7
+E250,pass operation,GET me/preferences,getPreferences,F6,S7
+E251,pass operation,GET me/reviews,findMyReviews,F6,S7
+E252,pass operation,GET members,findMembers,F6,S7
+E253,pass operation,GET membership,getMembership,F6,S7
+E254,pass operation,GET moderation/actions,findActions,F6,S7
+E255,pass operation,GET moderation/members/{targetPartyId},getMember,F6,S7
+E256,pass operation,GET operations,getHealth,F6,S7
+E257,pass operation,GET operations/retention,getRetentionPolicy,F6,S7
+E258,pass operation,GET operations/runs,findRuns,F6,S7
+E259,pass operation,GET opt-out,inspectOptOut,F6,S7
+E260,pass operation,GET permalinks,resolvePermalink,F6,S7
+E261,pass operation,GET policies,getPolicy,F6,S7
+E262,pass operation,GET polls/{pollId},getPoll,F6,S7
+E263,pass operation,GET posts/{postId}/edit,getEditablePost,F6,S7
+E264,pass operation,GET posts/{postId}/location,getPostLocation,F6,S7
+E265,pass operation,GET posts/{postId}/revisions,getPostHistory,F6,S7
+E266,pass operation,GET posts/{postId}/revisions/compare,comparePostRevisions,F6,S7
+E267,pass operation,GET profiles/{handle},getProfile,F6,S7
+E268,pass operation,GET reports/activity,getActivity,F6,S7
+E269,pass operation,GET reviews,findReviews,F6,S7
+E270,pass operation,GET reviews/{reviewId},getReview,F6,S7
+E271,pass operation,GET rules,findRules,F6,S7
+E272,pass operation,GET search,searchForum,F6,S7
+E273,pass operation,GET subscription-bindings,findSubscriptionBindings,F6,S7
+E274,pass operation,GET tags,findTags,F6,S7
+E275,pass operation,GET topics,findTopics,F6,S7
+E276,pass operation,GET topics/{rootCommEventId},getTopic,F6,S7
+E277,pass operation,GET topics/{rootCommEventId}/links,getTopicLinks,F6,S7
+E278,pass operation,GET topics/{rootCommEventId}/posts,getPosts,F6,S7
+E279,screen,[public-site]/Forum,components/addon/mr-pass/screen/Forum.xml | transitions: feed legacy,F6,S7
+E280,screen,[public-site]/Forum/Bookmarks,components/addon/mr-pass/screen/Forum/Bookmarks.xml | transitions: save*,F6,S7
+E281,screen,[public-site]/Forum/Categories,components/addon/mr-pass/screen/Forum/Categories.xml,F6,S7
+E282,screen,[public-site]/Forum/Categories/CategoryDetail,components/addon/mr-pass/screen/Forum/Categories/CategoryDetail.xml | transitions: save*,F6,S7
+E283,screen,[public-site]/Forum/Categories/List,components/addon/mr-pass/screen/Forum/Categories/List.xml | transitions: save*,F6,S7
+E284,screen,[public-site]/Forum/Compose,components/addon/mr-pass/screen/Forum/Compose.xml | transitions: save* publish* state preview* removeAttachment* upload*,F6,S7
+E285,screen,[public-site]/Forum/Drafts,components/addon/mr-pass/screen/Forum/Drafts.xml | transitions: save*,F6,S7
+E286,screen,[public-site]/Forum/Guidelines,components/addon/mr-pass/screen/Forum/Guidelines.xml | transitions: save*,F6,S7
+E287,screen,[public-site]/Forum/HeldMail,components/addon/mr-pass/screen/Forum/HeldMail.xml | transitions: claim*,F6,S7
+E288,screen,[public-site]/Forum/Messages,components/addon/mr-pass/screen/Forum/Messages.xml | transitions: save*,F6,S7
+E289,screen,[public-site]/Forum/Messages/ConversationDetail,components/addon/mr-pass/screen/Forum/Messages/ConversationDetail.xml | transitions: download save* state read*,F6,S7
+E290,screen,[public-site]/Forum/Messages/List,components/addon/mr-pass/screen/Forum/Messages/List.xml | transitions: save*,F6,S7
+E291,screen,[public-site]/Forum/Moderation,components/addon/mr-pass/screen/Forum/Moderation.xml,F6,S7
+E292,screen,[public-site]/Forum/Moderation/Log,components/addon/mr-pass/screen/Forum/Moderation/Log.xml | transitions: save*,F6,S7
+E293,screen,[public-site]/Forum/Moderation/MemberDetail,components/addon/mr-pass/screen/Forum/Moderation/MemberDetail.xml | transitions: save*,F6,S7
+E294,screen,[public-site]/Forum/Moderation/ReviewDetail,components/addon/mr-pass/screen/Forum/Moderation/ReviewDetail.xml | transitions: save*,F6,S7
+E295,screen,[public-site]/Forum/Moderation/ReviewQueue,components/addon/mr-pass/screen/Forum/Moderation/ReviewQueue.xml | transitions: save*,F6,S7
+E296,screen,[public-site]/Forum/Post,components/addon/mr-pass/screen/Forum/Post.xml,F6,S7
+E297,screen,[public-site]/Forum/Reports,components/addon/mr-pass/screen/Forum/Reports.xml,F6,S7
+E298,screen,[public-site]/Forum/Reports/Activity,components/addon/mr-pass/screen/Forum/Reports/Activity.xml | transitions: downloadExport save*,F6,S7
+E299,screen,[public-site]/Forum/Search,components/addon/mr-pass/screen/Forum/Search.xml | transitions: save*,F6,S7
+E300,screen,[public-site]/Forum/Settings,components/addon/mr-pass/screen/Forum/Settings.xml,F6,S7
+E301,screen,[public-site]/Forum/Settings/Categories,components/addon/mr-pass/screen/Forum/Settings/Categories.xml | transitions: save*,F6,S7
+E302,screen,[public-site]/Forum/Settings/Import,components/addon/mr-pass/screen/Forum/Settings/Import.xml | transitions: downloadExport save*,F6,S7
+E303,screen,[public-site]/Forum/Settings/Mail,components/addon/mr-pass/screen/Forum/Settings/Mail.xml | transitions: save*,F6,S7
+E304,screen,[public-site]/Forum/Settings/Members,components/addon/mr-pass/screen/Forum/Settings/Members.xml | transitions: save*,F6,S7
+E305,screen,[public-site]/Forum/Settings/Operations,components/addon/mr-pass/screen/Forum/Settings/Operations.xml | transitions: downloadExport save*,F6,S7
+E306,screen,[public-site]/Forum/Settings/Policies,components/addon/mr-pass/screen/Forum/Settings/Policies.xml | transitions: save*,F6,S7
+E307,screen,[public-site]/Forum/Tags,components/addon/mr-pass/screen/Forum/Tags.xml | transitions: save*,F6,S7
+E308,screen,[public-site]/Forum/Topics,components/addon/mr-pass/screen/Forum/Topics.xml,F6,S7
+E309,screen,[public-site]/Forum/Topics/List,components/addon/mr-pass/screen/Forum/Topics/List.xml | transitions: save*,F6,S7
+E310,screen,[public-site]/Forum/Topics/PostHistory,components/addon/mr-pass/screen/Forum/Topics/PostHistory.xml | transitions: save*,F6,S7
+E311,screen,[public-site]/Forum/Topics/TopicDetail,components/addon/mr-pass/screen/Forum/Topics/TopicDetail.xml | transitions: download save* state read*,F6,S7
+E312,screen,[public-site]/Members,components/addon/mr-pass/screen/Members.xml,F6,S7
+E313,screen,[public-site]/Members/MemberDetail,components/addon/mr-pass/screen/Members/MemberDetail.xml | transitions: download save*,F6,S7
+E314,screen,[public-site]/Smithy/GroupDetail/Forum,components/addon/mr-pass/screen/Forum.xml | transitions: feed legacy,F6,S7
+E315,screen,[public-site]/Smithy/GroupDetail/Forum/Bookmarks,components/addon/mr-pass/screen/Forum/Bookmarks.xml | transitions: save*,F6,S7
+E316,screen,[public-site]/Smithy/GroupDetail/Forum/Categories,components/addon/mr-pass/screen/Forum/Categories.xml,F6,S7
+E317,screen,[public-site]/Smithy/GroupDetail/Forum/Categories/CategoryDetail,components/addon/mr-pass/screen/Forum/Categories/CategoryDetail.xml | transitions: save*,F6,S7
+E318,screen,[public-site]/Smithy/GroupDetail/Forum/Categories/List,components/addon/mr-pass/screen/Forum/Categories/List.xml | transitions: save*,F6,S7
+E319,screen,[public-site]/Smithy/GroupDetail/Forum/Compose,components/addon/mr-pass/screen/Forum/Compose.xml | transitions: save* publish* state preview* removeAttachment* upload*,F6,S7
+E320,screen,[public-site]/Smithy/GroupDetail/Forum/Drafts,components/addon/mr-pass/screen/Forum/Drafts.xml | transitions: save*,F6,S7
+E321,screen,[public-site]/Smithy/GroupDetail/Forum/Guidelines,components/addon/mr-pass/screen/Forum/Guidelines.xml | transitions: save*,F6,S7
+E322,screen,[public-site]/Smithy/GroupDetail/Forum/HeldMail,components/addon/mr-pass/screen/Forum/HeldMail.xml | transitions: claim*,F6,S7
+E323,screen,[public-site]/Smithy/GroupDetail/Forum/Messages,components/addon/mr-pass/screen/Forum/Messages.xml | transitions: save*,F6,S7
+E324,screen,[public-site]/Smithy/GroupDetail/Forum/Messages/ConversationDetail,components/addon/mr-pass/screen/Forum/Messages/ConversationDetail.xml | transitions: download save* state read*,F6,S7
+E325,screen,[public-site]/Smithy/GroupDetail/Forum/Messages/List,components/addon/mr-pass/screen/Forum/Messages/List.xml | transitions: save*,F6,S7
+E326,screen,[public-site]/Smithy/GroupDetail/Forum/Moderation,components/addon/mr-pass/screen/Forum/Moderation.xml,F6,S7
+E327,screen,[public-site]/Smithy/GroupDetail/Forum/Moderation/Log,components/addon/mr-pass/screen/Forum/Moderation/Log.xml | transitions: save*,F6,S7
+E328,screen,[public-site]/Smithy/GroupDetail/Forum/Moderation/MemberDetail,components/addon/mr-pass/screen/Forum/Moderation/MemberDetail.xml | transitions: save*,F6,S7
+E329,screen,[public-site]/Smithy/GroupDetail/Forum/Moderation/ReviewDetail,components/addon/mr-pass/screen/Forum/Moderation/ReviewDetail.xml | transitions: save*,F6,S7
+E330,screen,[public-site]/Smithy/GroupDetail/Forum/Moderation/ReviewQueue,components/addon/mr-pass/screen/Forum/Moderation/ReviewQueue.xml | transitions: save*,F6,S7
+E331,screen,[public-site]/Smithy/GroupDetail/Forum/Post,components/addon/mr-pass/screen/Forum/Post.xml,F6,S7
+E332,screen,[public-site]/Smithy/GroupDetail/Forum/Reports,components/addon/mr-pass/screen/Forum/Reports.xml,F6,S7
+E333,screen,[public-site]/Smithy/GroupDetail/Forum/Reports/Activity,components/addon/mr-pass/screen/Forum/Reports/Activity.xml | transitions: downloadExport save*,F6,S7
+E334,screen,[public-site]/Smithy/GroupDetail/Forum/Search,components/addon/mr-pass/screen/Forum/Search.xml | transitions: save*,F6,S7
+E335,screen,[public-site]/Smithy/GroupDetail/Forum/Settings,components/addon/mr-pass/screen/Forum/Settings.xml,F6,S7
+E336,screen,[public-site]/Smithy/GroupDetail/Forum/Settings/Categories,components/addon/mr-pass/screen/Forum/Settings/Categories.xml | transitions: save*,F6,S7
+E337,screen,[public-site]/Smithy/GroupDetail/Forum/Settings/Import,components/addon/mr-pass/screen/Forum/Settings/Import.xml | transitions: downloadExport save*,F6,S7
+E338,screen,[public-site]/Smithy/GroupDetail/Forum/Settings/Mail,components/addon/mr-pass/screen/Forum/Settings/Mail.xml | transitions: save*,F6,S7
+E339,screen,[public-site]/Smithy/GroupDetail/Forum/Settings/Members,components/addon/mr-pass/screen/Forum/Settings/Members.xml | transitions: save*,F6,S7
+E340,screen,[public-site]/Smithy/GroupDetail/Forum/Settings/Operations,components/addon/mr-pass/screen/Forum/Settings/Operations.xml | transitions: downloadExport save*,F6,S7
+E341,screen,[public-site]/Smithy/GroupDetail/Forum/Settings/Policies,components/addon/mr-pass/screen/Forum/Settings/Policies.xml | transitions: save*,F6,S7
+E342,screen,[public-site]/Smithy/GroupDetail/Forum/Tags,components/addon/mr-pass/screen/Forum/Tags.xml | transitions: save*,F6,S7
+E343,screen,[public-site]/Smithy/GroupDetail/Forum/Topics,components/addon/mr-pass/screen/Forum/Topics.xml,F6,S7
+E344,screen,[public-site]/Smithy/GroupDetail/Forum/Topics/List,components/addon/mr-pass/screen/Forum/Topics/List.xml | transitions: save*,F6,S7
+E345,screen,[public-site]/Smithy/GroupDetail/Forum/Topics/PostHistory,components/addon/mr-pass/screen/Forum/Topics/PostHistory.xml | transitions: save*,F6,S7
+E346,screen,[public-site]/Smithy/GroupDetail/Forum/Topics/TopicDetail,components/addon/mr-pass/screen/Forum/Topics/TopicDetail.xml | transitions: download save* state read*,F6,S7
+E347,screen,[public-site]/Smithy/Moderation/Log,components/addon/mr-pass/screen/Forum/Moderation/Log.xml | transitions: save*,F6,S7
+E348,screen,[public-site]/Smithy/Moderation/MemberDetail,components/addon/mr-pass/screen/Forum/Moderation/MemberDetail.xml | transitions: save*,F6,S7
+E349,screen,[public-site]/Smithy/Moderation/ReviewDetail,components/addon/mr-pass/screen/Forum/Moderation/ReviewDetail.xml | transitions: save*,F6,S7
+E350,screen,[public-site]/Smithy/Moderation/ReviewQueue,components/addon/mr-pass/screen/Forum/Moderation/ReviewQueue.xml | transitions: save*,F6,S7
+E351,screen,[public-site]/Smithy/RepositoryDetail/Forum,components/addon/mr-pass/screen/Forum.xml | transitions: feed legacy,F6,S7
+E352,screen,[public-site]/Smithy/RepositoryDetail/Forum/Bookmarks,components/addon/mr-pass/screen/Forum/Bookmarks.xml | transitions: save*,F6,S7
+E353,screen,[public-site]/Smithy/RepositoryDetail/Forum/Categories,components/addon/mr-pass/screen/Forum/Categories.xml,F6,S7
+E354,screen,[public-site]/Smithy/RepositoryDetail/Forum/Categories/CategoryDetail,components/addon/mr-pass/screen/Forum/Categories/CategoryDetail.xml | transitions: save*,F6,S7
+E355,screen,[public-site]/Smithy/RepositoryDetail/Forum/Categories/List,components/addon/mr-pass/screen/Forum/Categories/List.xml | transitions: save*,F6,S7
+E356,screen,[public-site]/Smithy/RepositoryDetail/Forum/Compose,components/addon/mr-pass/screen/Forum/Compose.xml | transitions: save* publish* state preview* removeAttachment* upload*,F6,S7
+E357,screen,[public-site]/Smithy/RepositoryDetail/Forum/Drafts,components/addon/mr-pass/screen/Forum/Drafts.xml | transitions: save*,F6,S7
+E358,screen,[public-site]/Smithy/RepositoryDetail/Forum/Guidelines,components/addon/mr-pass/screen/Forum/Guidelines.xml | transitions: save*,F6,S7
+E359,screen,[public-site]/Smithy/RepositoryDetail/Forum/HeldMail,components/addon/mr-pass/screen/Forum/HeldMail.xml | transitions: claim*,F6,S7
+E360,screen,[public-site]/Smithy/RepositoryDetail/Forum/Messages,components/addon/mr-pass/screen/Forum/Messages.xml | transitions: save*,F6,S7
+E361,screen,[public-site]/Smithy/RepositoryDetail/Forum/Messages/ConversationDetail,components/addon/mr-pass/screen/Forum/Messages/ConversationDetail.xml | transitions: download save* state read*,F6,S7
+E362,screen,[public-site]/Smithy/RepositoryDetail/Forum/Messages/List,components/addon/mr-pass/screen/Forum/Messages/List.xml | transitions: save*,F6,S7
+E363,screen,[public-site]/Smithy/RepositoryDetail/Forum/Moderation,components/addon/mr-pass/screen/Forum/Moderation.xml,F6,S7
+E364,screen,[public-site]/Smithy/RepositoryDetail/Forum/Moderation/Log,components/addon/mr-pass/screen/Forum/Moderation/Log.xml | transitions: save*,F6,S7
+E365,screen,[public-site]/Smithy/RepositoryDetail/Forum/Moderation/MemberDetail,components/addon/mr-pass/screen/Forum/Moderation/MemberDetail.xml | transitions: save*,F6,S7
+E366,screen,[public-site]/Smithy/RepositoryDetail/Forum/Moderation/ReviewDetail,components/addon/mr-pass/screen/Forum/Moderation/ReviewDetail.xml | transitions: save*,F6,S7
+E367,screen,[public-site]/Smithy/RepositoryDetail/Forum/Moderation/ReviewQueue,components/addon/mr-pass/screen/Forum/Moderation/ReviewQueue.xml | transitions: save*,F6,S7
+E368,screen,[public-site]/Smithy/RepositoryDetail/Forum/Post,components/addon/mr-pass/screen/Forum/Post.xml,F6,S7
+E369,screen,[public-site]/Smithy/RepositoryDetail/Forum/Reports,components/addon/mr-pass/screen/Forum/Reports.xml,F6,S7
+E370,screen,[public-site]/Smithy/RepositoryDetail/Forum/Reports/Activity,components/addon/mr-pass/screen/Forum/Reports/Activity.xml | transitions: downloadExport save*,F6,S7
+E371,screen,[public-site]/Smithy/RepositoryDetail/Forum/Search,components/addon/mr-pass/screen/Forum/Search.xml | transitions: save*,F6,S7
+E372,screen,[public-site]/Smithy/RepositoryDetail/Forum/Settings,components/addon/mr-pass/screen/Forum/Settings.xml,F6,S7
+E373,screen,[public-site]/Smithy/RepositoryDetail/Forum/Settings/Categories,components/addon/mr-pass/screen/Forum/Settings/Categories.xml | transitions: save*,F6,S7
+E374,screen,[public-site]/Smithy/RepositoryDetail/Forum/Settings/Import,components/addon/mr-pass/screen/Forum/Settings/Import.xml | transitions: downloadExport save*,F6,S7
+E375,screen,[public-site]/Smithy/RepositoryDetail/Forum/Settings/Mail,components/addon/mr-pass/screen/Forum/Settings/Mail.xml | transitions: save*,F6,S7
+E376,screen,[public-site]/Smithy/RepositoryDetail/Forum/Settings/Members,components/addon/mr-pass/screen/Forum/Settings/Members.xml | transitions: save*,F6,S7
+E377,screen,[public-site]/Smithy/RepositoryDetail/Forum/Settings/Operations,components/addon/mr-pass/screen/Forum/Settings/Operations.xml | transitions: downloadExport save*,F6,S7
+E378,screen,[public-site]/Smithy/RepositoryDetail/Forum/Settings/Policies,components/addon/mr-pass/screen/Forum/Settings/Policies.xml | transitions: save*,F6,S7
+E379,screen,[public-site]/Smithy/RepositoryDetail/Forum/Tags,components/addon/mr-pass/screen/Forum/Tags.xml | transitions: save*,F6,S7
+E380,screen,[public-site]/Smithy/RepositoryDetail/Forum/Topics,components/addon/mr-pass/screen/Forum/Topics.xml,F6,S7
+E381,screen,[public-site]/Smithy/RepositoryDetail/Forum/Topics/List,components/addon/mr-pass/screen/Forum/Topics/List.xml | transitions: save*,F6,S7
+E382,screen,[public-site]/Smithy/RepositoryDetail/Forum/Topics/PostHistory,components/addon/mr-pass/screen/Forum/Topics/PostHistory.xml | transitions: save*,F6,S7
+E383,screen,[public-site]/Smithy/RepositoryDetail/Forum/Topics/TopicDetail,components/addon/mr-pass/screen/Forum/Topics/TopicDetail.xml | transitions: download save* state read*,F6,S7
+E384,pass operation,GET smithy/agreement,getAgreement,F7,S9
+E385,pass operation,GET smithy/components,findComponents,F7,S9
+E386,pass operation,GET smithy/group-requests,findGroupRequests,F7,S9
+E387,pass operation,GET smithy/groups,findGroups,F7,S9
+E388,pass operation,GET smithy/groups/{groupId},getGroup,F7,S9
+E389,pass operation,GET smithy/groups/{groupId}/addons,getAddons,F7,S9
+E390,pass operation,GET smithy/groups/{groupId}/landing,getGroupLanding,F7,S9
+E391,pass operation,GET smithy/groups/{groupId}/members,findGroupMembers,F7,S9
+E392,pass operation,GET smithy/home,getSmithyHome,F7,S9
+E393,pass operation,GET smithy/imports,findGitHubImports,F7,S9
+E394,pass operation,GET smithy/imports/{importId},getGitHubImport,F7,S9
+E395,pass operation,GET smithy/issues,findIssues,F7,S9
+E396,pass operation,GET smithy/me/git-access,findGitAccess,F7,S9
+E397,pass operation,GET smithy/merge-requests,findMergeRequests,F7,S9
+E398,pass operation,GET smithy/pipeline-settings,getPipelineSettings,F7,S9
+E399,pass operation,GET smithy/quota,getQuotaUsage,F7,S9
+E400,pass operation,GET smithy/redirect,resolveRedirect,F7,S9
+E401,pass operation,GET smithy/redirects,findRedirects,F7,S9
+E402,pass operation,GET smithy/releases,findReleases,F7,S9
+E403,pass operation,GET smithy/repositories,findRepositories,F7,S9
+E404,pass operation,GET smithy/repositories/{repositoryId},getRepository,F7,S9
+E405,pass operation,GET smithy/repositories/{repositoryId}/archive,downloadArchive,F7,S9
+E406,pass operation,GET smithy/repositories/{repositoryId}/artifacts/{artifactId},downloadArtifact,F7,S9
+E407,pass operation,GET smithy/repositories/{repositoryId}/assignees,findAssignees,F7,S9
+E408,pass operation,GET smithy/repositories/{repositoryId}/blame,getBlame,F7,S9
+E409,pass operation,GET smithy/repositories/{repositoryId}/blob,getBlob,F7,S9
+E410,pass operation,GET smithy/repositories/{repositoryId}/branch-rules,getBranchRules,F7,S9
+E411,pass operation,GET smithy/repositories/{repositoryId}/ci-environments,findCiEnvironments,F7,S9
+E412,pass operation,GET smithy/repositories/{repositoryId}/ci-secrets,findCiSecrets,F7,S9
+E413,pass operation,GET smithy/repositories/{repositoryId}/commits,findCommits,F7,S9
+E414,pass operation,GET smithy/repositories/{repositoryId}/commits/{commitId},getCommit,F7,S9
+E415,pass operation,GET smithy/repositories/{repositoryId}/compare,getCompare,F7,S9
+E416,pass operation,GET smithy/repositories/{repositoryId}/deployments,findDeployments,F7,S9
+E417,pass operation,GET smithy/repositories/{repositoryId}/deployments/{deploymentId},getDeployment,F7,S9
+E418,pass operation,GET smithy/repositories/{repositoryId}/docs,getDocsPage,F7,S9
+E419,pass operation,GET smithy/repositories/{repositoryId}/edit,getEditContext,F7,S9
+E420,pass operation,GET smithy/repositories/{repositoryId}/forks,findForks,F7,S9
+E421,pass operation,GET smithy/repositories/{repositoryId}/issues/{issueNumber},getIssue,F7,S9
+E422,pass operation,GET smithy/repositories/{repositoryId}/labels,findLabels,F7,S9
+E423,pass operation,GET smithy/repositories/{repositoryId}/members,findRepositoryMembers,F7,S9
+E424,pass operation,GET smithy/repositories/{repositoryId}/merge-requests/{mergeRequestNum},getMergeRequest,F7,S9
+E425,pass operation,GET smithy/repositories/{repositoryId}/merge-requests/{mergeRequestNum}/changes,getMergeRequestChanges,F7,S9
+E426,pass operation,GET smithy/repositories/{repositoryId}/milestones,findMilestones,F7,S9
+E427,pass operation,GET smithy/repositories/{repositoryId}/mirrors,findMirrors,F7,S9
+E428,pass operation,GET smithy/repositories/{repositoryId}/pipelines,findPipelineRuns,F7,S9
+E429,pass operation,GET smithy/repositories/{repositoryId}/pipelines/{runNum},getPipelineRun,F7,S9
+E430,pass operation,GET smithy/repositories/{repositoryId}/pipelines/{runNum}/jobs/{jobRunId},getJobRun,F7,S9
+E431,pass operation,GET smithy/repositories/{repositoryId}/pipelines/{runNum}/jobs/{jobRunId}/log,getJobLog,F7,S9
+E432,pass operation,GET smithy/repositories/{repositoryId}/raw,downloadBlob,F7,S9
+E433,pass operation,GET smithy/repositories/{repositoryId}/refs,findRefs,F7,S9
+E434,pass operation,GET smithy/repositories/{repositoryId}/release-assets/{assetId},downloadReleaseAsset,F7,S9
+E435,pass operation,GET smithy/repositories/{repositoryId}/releases/{tag},getRelease,F7,S9
+E436,pass operation,GET smithy/repositories/{repositoryId}/tree,getTree,F7,S9
+E437,pass operation,GET smithy/repositories/{repositoryId}/webhooks,findWebhooks,F7,S9
+E438,pass operation,GET smithy/repositories/{repositoryId}/webhooks/{webhookId}/deliveries,findWebhookDeliveries,F7,S9
+E439,pass operation,GET smithy/resolve,resolveSmithyPath,F7,S9
+E440,pass operation,GET smithy/search,searchSite,F7,S9
+E441,pass operation,GET smithy/settings,getSmithySettings,F7,S9
+E442,rust route,/git/{*rest},crates/moqui-host/src/http.rs:370,F7,S9
+E443,screen,[public-site]/Smithy,components/addon/mr-pass/screen/Smithy.xml | transitions: submitReport* reportLogin redirect,F7,S9
+E444,screen,[public-site]/Smithy/AccountDetail,components/addon/mr-pass/screen/Smithy/AccountDetail.xml,F7,S9
+E445,screen,[public-site]/Smithy/CommitDetail,components/addon/mr-pass/screen/Smithy/CommitDetail.xml,F7,S9
+E446,screen,[public-site]/Smithy/Compare,components/addon/mr-pass/screen/Smithy/Compare.xml,F7,S9
+E447,screen,[public-site]/Smithy/DeploymentDetail,components/addon/mr-pass/screen/Smithy/DeploymentDetail.xml,F7,S9
+E448,screen,[public-site]/Smithy/Do,components/addon/mr-pass/screen/Smithy/Do.xml | transitions: requestGroup* createSubgroup* updateGroup* renameGroup* deleteGroup* setGroupMember* leaveGroup* createRepository* updateRepository* setRepositoryVisibility* renameRepository* transferRepository* setRepositoryArchived* deleteRepository* setRepositoryMember* storeBranchRule* deleteBranchRule* storeWebhook* deleteWebhook* testWebhook* createRef* deleteRef* addSshKey* removeSshKey* createAccessToken* revokeAccessToken* storeSmithySettings* decideGroupRequest* setQuota* createIssue* updateIssue* setIssueState* setIssueLabels* setIssueAssignees* setIssueMilestone* setIssueConfidential* storeLabel* deleteLabel* storeMilestone* publishPost* updatePost* setReaction* flagPost* setPreferences* createMergeRequest* updateMergeRequest* setMergeRequestReviewers* submitReview* createReviewComment* resolveReviewThread* setMergeRequestState* mergeMergeRequest* forkRepository* editFile* commitFile* setAgreement* recheckAgreement* declareBotOperator* confirmBotOperator* setScopeForum* reportSmithyTarget* hideSmithyTarget* convertTopicToIssue* storeIssueMailRoute* claimHeldReport* storeCategory* storeRoute* importMbox* inviteListMembers* runPipeline* rerunPipelineRun* cancelPipelineRun* retryJobRun* approvePipelineRun* storeCiSecret* deleteCiSecret* storeCiEnvironment* deleteCiEnvironment* storePipelineSettings* requestDeploy* decideDeploy* cancelDeploy* setGroupLanding* storeRelease* deleteRelease* addReleaseAsset* removeReleaseAsset* storeRedirect* deleteRedirect* importRedirects* heldReport saveBudget* setGitHubSync* startGitHubImport* resumeGitHubImport* cancelGitHubImport* storeMirror* deleteMirror* pushMirror* previewPost*,F7,S9
+E449,screen,[public-site]/Smithy/Explore,components/addon/mr-pass/screen/Smithy/Explore.xml,F7,S9
+E450,screen,[public-site]/Smithy/GroupDetail,components/addon/mr-pass/screen/Smithy/GroupDetail.xml | transitions: addons avatar,F7,S9
+E451,screen,[public-site]/Smithy/GroupDetail/Issues,components/addon/mr-pass/screen/Smithy/GroupDetail/Issues.xml,F7,S9
+E452,screen,[public-site]/Smithy/GroupDetail/Members,components/addon/mr-pass/screen/Smithy/GroupDetail/Members.xml,F7,S9
+E453,screen,[public-site]/Smithy/GroupDetail/MergeRequests,components/addon/mr-pass/screen/Smithy/GroupDetail/MergeRequests.xml,F7,S9
+E454,screen,[public-site]/Smithy/GroupDetail/Overview,components/addon/mr-pass/screen/Smithy/GroupDetail/Overview.xml,F7,S9
+E455,screen,[public-site]/Smithy/GroupDetail/Releases,components/addon/mr-pass/screen/Smithy/GroupDetail/Releases.xml,F7,S9
+E456,screen,[public-site]/Smithy/GroupDetail/Repositories,components/addon/mr-pass/screen/Smithy/GroupDetail/Repositories.xml,F7,S9
+E457,screen,[public-site]/Smithy/GroupDetail/Settings,components/addon/mr-pass/screen/Smithy/GroupDetail/Settings.xml,F7,S9
+E458,screen,[public-site]/Smithy/Home,components/addon/mr-pass/screen/Smithy/Home.xml,F7,S9
+E459,screen,[public-site]/Smithy/Import,components/addon/mr-pass/screen/Smithy/Import.xml,F7,S9
+E460,screen,[public-site]/Smithy/Islands,components/addon/mr-pass/screen/Smithy/Islands.xml,F7,S9
+E461,screen,[public-site]/Smithy/Islands/Composer,components/addon/mr-pass/screen/Smithy/Islands/Composer.xml,F7,S9
+E462,screen,[public-site]/Smithy/Islands/DiffReview,components/addon/mr-pass/screen/Smithy/Islands/DiffReview.xml,F7,S9
+E463,screen,[public-site]/Smithy/Islands/Editor,components/addon/mr-pass/screen/Smithy/Islands/Editor.xml,F7,S9
+E464,screen,[public-site]/Smithy/Islands/JobLog,components/addon/mr-pass/screen/Smithy/Islands/JobLog.xml,F7,S9
+E465,screen,[public-site]/Smithy/IssueDetail,components/addon/mr-pass/screen/Smithy/IssueDetail.xml,F7,S9
+E466,screen,[public-site]/Smithy/MergeRequestDetail,components/addon/mr-pass/screen/Smithy/MergeRequestDetail.xml,F7,S9
+E467,screen,[public-site]/Smithy/MergeRequestDetail/Changes,components/addon/mr-pass/screen/Smithy/MergeRequestDetail/Changes.xml,F7,S9
+E468,screen,[public-site]/Smithy/MergeRequestDetail/Checks,components/addon/mr-pass/screen/Smithy/MergeRequestDetail/Checks.xml,F7,S9
+E469,screen,[public-site]/Smithy/MergeRequestDetail/Commits,components/addon/mr-pass/screen/Smithy/MergeRequestDetail/Commits.xml,F7,S9
+E470,screen,[public-site]/Smithy/MergeRequestDetail/Overview,components/addon/mr-pass/screen/Smithy/MergeRequestDetail/Overview.xml,F7,S9
+E471,screen,[public-site]/Smithy/Moderation,components/addon/mr-pass/screen/Smithy/Moderation.xml,F7,S9
+E472,screen,[public-site]/Smithy/Moderation/Hide,components/addon/mr-pass/screen/Smithy/Moderation/Hide.xml,F7,S9
+E473,screen,[public-site]/Smithy/Moderation/Report,components/addon/mr-pass/screen/Smithy/Moderation/Report.xml,F7,S9
+E474,screen,[public-site]/Smithy/New,components/addon/mr-pass/screen/Smithy/New.xml,F7,S9
+E475,screen,[public-site]/Smithy/New/Group,components/addon/mr-pass/screen/Smithy/New/Group.xml,F7,S9
+E476,screen,[public-site]/Smithy/New/Repository,components/addon/mr-pass/screen/Smithy/New/Repository.xml,F7,S9
+E477,screen,[public-site]/Smithy/NewIssue,components/addon/mr-pass/screen/Smithy/NewIssue.xml,F7,S9
+E478,screen,[public-site]/Smithy/NewMergeRequest,components/addon/mr-pass/screen/Smithy/NewMergeRequest.xml,F7,S9
+E479,screen,[public-site]/Smithy/PipelineDetail,components/addon/mr-pass/screen/Smithy/PipelineDetail.xml | transitions: artifact log,F7,S9
+E480,screen,[public-site]/Smithy/ReleaseDetail,components/addon/mr-pass/screen/Smithy/ReleaseDetail.xml | transitions: asset,F7,S9
+E481,screen,[public-site]/Smithy/RepositoryDetail,components/addon/mr-pass/screen/Smithy/RepositoryDetail.xml | transitions: raw attachment archive,F7,S9
+E482,screen,[public-site]/Smithy/RepositoryDetail/Blame,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Blame.xml,F7,S9
+E483,screen,[public-site]/Smithy/RepositoryDetail/Blob,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Blob.xml,F7,S9
+E484,screen,[public-site]/Smithy/RepositoryDetail/Branches,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Branches.xml,F7,S9
+E485,screen,[public-site]/Smithy/RepositoryDetail/Commits,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Commits.xml,F7,S9
+E486,screen,[public-site]/Smithy/RepositoryDetail/Deployments,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Deployments.xml,F7,S9
+E487,screen,[public-site]/Smithy/RepositoryDetail/Docs,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Docs.xml,F7,S9
+E488,screen,[public-site]/Smithy/RepositoryDetail/Edit,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Edit.xml,F7,S9
+E489,screen,[public-site]/Smithy/RepositoryDetail/Files,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Files.xml,F7,S9
+E490,screen,[public-site]/Smithy/RepositoryDetail/Fork,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Fork.xml,F7,S9
+E491,screen,[public-site]/Smithy/RepositoryDetail/Issues,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Issues.xml,F7,S9
+E492,screen,[public-site]/Smithy/RepositoryDetail/Labels,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Labels.xml,F7,S9
+E493,screen,[public-site]/Smithy/RepositoryDetail/MergeRequests,components/addon/mr-pass/screen/Smithy/RepositoryDetail/MergeRequests.xml,F7,S9
+E494,screen,[public-site]/Smithy/RepositoryDetail/Milestones,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Milestones.xml,F7,S9
+E495,screen,[public-site]/Smithy/RepositoryDetail/Pipelines,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Pipelines.xml,F7,S9
+E496,screen,[public-site]/Smithy/RepositoryDetail/Releases,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Releases.xml,F7,S9
+E497,screen,[public-site]/Smithy/RepositoryDetail/Settings,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Settings.xml,F7,S9
+E498,screen,[public-site]/Smithy/RepositoryDetail/Tags,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Tags.xml,F7,S9
+E499,screen,[public-site]/Smithy/Search,components/addon/mr-pass/screen/Smithy/Search.xml,F7,S9
+E500,screen,[public-site]/Smithy/Site,components/addon/mr-pass/screen/Smithy/Site.xml,F7,S9
+E501,screen,[public-site]/Smithy/Usage,components/addon/mr-pass/screen/Smithy/Usage.xml,F7,S9
+E502,pass operation,GET access-grants,findAccessGrants,F8,S8
+E503,pass operation,GET billing/invoice,getInvoice,F8,S6
+E504,pass operation,GET billing/invoices,findInvoices,F8,S6
+E505,pass operation,GET billing/payments/{attemptId},getPaymentResult,F8,S6
+E506,pass operation,GET configuration,findSites,F8,S8
+E507,pass operation,GET pages/{pageRole},getSitePage,F8,S8
+E508,pass operation,GET readiness,checkReadiness,F8,S8
+E509,pass operation,GET shop/theme/asset,getShopThemeAsset,F8,S8
+E510,pass operation,GET shop/theme/files,getShopThemeFiles,F8,S8
+E511,pass operation,GET shop/theme/release,getShopThemeRelease,F8,S8
+E512,pass operation,GET site,getSiteInfo,F8,S8
+E513,pass operation,GET site/generation,getSiteGeneration,F8,S8
+E514,pass operation,GET site/navigation,getSiteNavigation,F8,S8
+E515,pass operation,GET site/redirect,resolveSiteRedirect,F8,S8
+E516,pass operation,GET supplier/home,getSupplierHome,F8,S6
+E517,pass operation,GET supplier/order,getSubmission,F8,S6
+E518,pass operation,GET supplier/purchase-order,getPublishedPurchaseOrder,F8,S6
+E519,pass operation,GET supplier/quote,getQuoteInvitation,F8,S6
+E520,pass operation,GET support/article,getCustomerArticle,F8,S6
+E521,pass operation,GET support/case,getCustomerCase,F8,S6
+E522,pass operation,GET support/case/file,getCaseFile,F8,S6
+E523,pass operation,GET support/cases,findCustomerCases,F8,S6
+E524,pass operation,GET support/feedback,getCaseFeedbackInvitation,F8,S6
+E525,pass operation,GET support/home,getSupportHome,F8,S6
+E526,pass operation,GET support/order-cancel,getOrderCancelRequest,F8,S6
+E527,pass operation,GET support/return,getCustomerReturn,F8,S6
+E528,pass operation,GET support/return/label,getReturnLabel,F8,S6
+E529,pass operation,GET support/returns,findCustomerReturns,F8,S6
+E530,pass operation,POST billing/payments,startInvoicePayment (token write),F8,S6
+E531,pass operation,POST email-preferences,storeEmailPreferences (token write),F8,S6
+E532,pass operation,POST email-preferences/one-click,applyOneClickUnsubscribe (token write),F8,S6
+E533,pass operation,POST email-preferences/view,getEmailPreferences (token write),F8,S6
+E534,pass operation,POST supplier/bills,submitSupplierBill (token write),F8,S6
+E535,pass operation,POST supplier/purchase-order/acknowledgement,acknowledgePurchaseOrder (token write),F8,S6
+E536,pass operation,POST supplier/purchase-order/delivery,reportDropShipDelivery (token write),F8,S6
+E537,pass operation,POST supplier/quote/draft,saveQuoteResponse (token write),F8,S6
+E538,pass operation,POST supplier/quote/response,submitQuoteResponse (token write),F8,S6
+E539,pass operation,POST support/article/rating,rateArticle (token write),F8,S6
+E540,pass operation,POST support/case/cancel,cancelCustomerCase (token write),F8,S6
+E541,pass operation,POST support/case/messages,replyCustomerCase (token write),F8,S6
+E542,pass operation,POST support/case/reopen,requestCaseReopen (token write),F8,S6
+E543,pass operation,POST support/cases,createCustomerCase (token write),F8,S6
+E544,pass operation,POST support/feedback/response,submitCaseFeedback (token write),F8,S6
+E545,pass operation,POST support/intake,getCaseIntake (token write),F8,S6
+E546,pass operation,POST support/order-cancel,requestOrderCancel (token write),F8,S6
+E547,pass operation,POST support/order-code,sendOrderChangeCode (token write),F8,S6
+E548,pass operation,POST support/return/evidence,addReturnEvidence (token write),F8,S6
+E549,pass operation,POST support/return/withdrawal,withdrawCustomerReturn (token write),F8,S6
+E550,pass operation,POST support/returnable,getReturnableOrder (token write),F8,S6
+E551,pass operation,POST support/returns,requestCustomerReturn (token write),F8,S6
+E552,protocol,PASS authority over gRPC,crates/moqui-host/src/pass_authority/,F8,S8
+E553,screen,/assets,components/addon/mr-pass/screen/assets.xml,F8,S8
+E554,screen,[public-site],components/addon/mr-pass/screen/Pass.xml,F8,S8
+E555,screen,[public-site]/Account,components/addon/mr-pass/screen/Account.xml,F8,S6
+E556,screen,[public-site]/Account/EmailPreferences,components/addon/mr-pass/screen/Account/EmailPreferences.xml | transitions: save* oneClick*,F8,S6
+E557,screen,[public-site]/Account/GitAccess,components/addon/mr-pass/screen/Account/GitAccess.xml,F8,S6
+E558,screen,[public-site]/Account/Home,components/addon/mr-pass/screen/Account/Home.xml,F8,S6
+E559,screen,[public-site]/Account/Invitation,components/addon/mr-pass/screen/Account/Invitation.xml | transitions: save*,F8,S6
+E560,screen,[public-site]/Account/Login,components/addon/mr-pass/screen/Account/Login.xml | transitions: save*,F8,S6
+E561,screen,[public-site]/Account/Notifications,components/addon/mr-pass/screen/Account/Notifications.xml | transitions: save*,F8,S6
+E562,screen,[public-site]/Account/Register,components/addon/mr-pass/screen/Account/Register.xml | transitions: save*,F8,S6
+E563,screen,[public-site]/Account/SecondFactor,components/addon/mr-pass/screen/Account/SecondFactor.xml | transitions: save*,F8,S6
+E564,screen,[public-site]/Account/Settings,components/addon/mr-pass/screen/Account/Settings.xml | transitions: downloadExport save* avatar*,F8,S6
+E565,screen,[public-site]/Account/Sso,components/addon/mr-pass/screen/Account/Sso.xml,F8,S6
+E566,screen,[public-site]/Account/Unsubscribe,components/addon/mr-pass/screen/Account/Unsubscribe.xml | transitions: oneClick* save*,F8,S6
+E567,screen,[public-site]/Billing,components/addon/mr-pass/screen/Billing.xml,F8,S6
+E568,screen,[public-site]/Billing/InvoicePay,components/addon/mr-pass/screen/Billing/InvoicePay.xml | transitions: pay* return share*,F8,S6
+E569,screen,[public-site]/Billing/Invoices,components/addon/mr-pass/screen/Billing/Invoices.xml,F8,S6
+E570,screen,[public-site]/Sites,components/addon/mr-pass/screen/Sites.xml,F8,S8
+E571,screen,[public-site]/Sites/List,components/addon/mr-pass/screen/Sites/List.xml | transitions: save*,F8,S8
+E572,screen,[public-site]/Sites/SiteDetail,components/addon/mr-pass/screen/Sites/SiteDetail.xml | transitions: save*,F8,S8
+E573,screen,[public-site]/Supplier,components/addon/mr-pass/screen/Supplier.xml,F8,S6
+E574,screen,[public-site]/Supplier/BillUpload,components/addon/mr-pass/screen/Supplier/BillUpload.xml | transitions: submit*,F8,S6
+E575,screen,[public-site]/Supplier/OrderAcknowledgement,components/addon/mr-pass/screen/Supplier/OrderAcknowledgement.xml | transitions: acknowledge* deliver*,F8,S6
+E576,screen,[public-site]/Supplier/QuoteResponse,components/addon/mr-pass/screen/Supplier/QuoteResponse.xml | transitions: respond*,F8,S6
+E577,screen,[public-site]/Supplier/SupplierHome,components/addon/mr-pass/screen/Supplier/SupplierHome.xml,F8,S6
+E578,screen,[public-site]/Support,components/addon/mr-pass/screen/Support.xml,F8,S6
+E579,screen,[public-site]/Support/CustomerArticle,components/addon/mr-pass/screen/Support/CustomerArticle.xml | transitions: rate*,F8,S6
+E580,screen,[public-site]/Support/CustomerCase,components/addon/mr-pass/screen/Support/CustomerCase.xml | transitions: reply* reopen* cancel* file,F8,S6
+E581,screen,[public-site]/Support/CustomerReturn,components/addon/mr-pass/screen/Support/CustomerReturn.xml | transitions: evidence* withdraw* label,F8,S6
+E582,screen,[public-site]/Support/Feedback,components/addon/mr-pass/screen/Support/Feedback.xml | transitions: submit*,F8,S6
+E583,screen,[public-site]/Support/MyCases,components/addon/mr-pass/screen/Support/MyCases.xml,F8,S6
+E584,screen,[public-site]/Support/MyReturns,components/addon/mr-pass/screen/Support/MyReturns.xml,F8,S6
+E585,screen,[public-site]/Support/NewCustomerCase,components/addon/mr-pass/screen/Support/NewCustomerCase.xml | transitions: submit* cancelOrder* sendCode*,F8,S6
+E586,screen,[public-site]/Support/RequestReturn,components/addon/mr-pass/screen/Support/RequestReturn.xml | transitions: submit* sendCode*,F8,S6
+E587,screen,[public-site]/Support/SupportHome,components/addon/mr-pass/screen/Support/SupportHome.xml,F8,S6
+E588,protocol,"Local model server, its own port","crates/moqui-ml-helper/src/serve.rs, api/; crates/moqui-ml-api",F9,S3
+E589,rust route,/llm/v1,crates/moqui-host/src/llm/mod.rs:61,F9,S3
+E590,rust route,/llm/v1/{*rest},crates/moqui-host/src/llm/mod.rs:62,F9,S3

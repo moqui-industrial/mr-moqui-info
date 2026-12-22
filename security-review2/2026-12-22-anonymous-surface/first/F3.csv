@@ -1,0 +1,34 @@
+id,depth,anonymous,controls,note
+E057,traced,yes,"HMAC attestation (32+ byte secret, constant time), audience, age, replay order, allow list",sound; the deploy that follows an accepted claim was not read
+E058,traced,yes,none needed: configuration only,"URLs, ports and flags; an app's offer-service hook decides what it adds (IronStone's not read)"
+E059,traced,token,"loopback peer with no forwarding header, plus HMAC terminal token; else sign-in and place checks",sound
+E060,traced,token,as E059; the session must be the same user's and kind,events: same caller and target checks
+E061,traced,token,as E059; the session must be the same user's and kind,input: same caller and target checks
+E062,traced,token,as E059; the session must be the same user's and kind,run: same caller and target checks
+E063,traced,token,as E059; the session must be the same user's and kind,screen: same caller and target checks
+E064,traced,token,as E059; the session must be the same user's and kind,wait: same caller and target checks
+E065,traced,yes,each transition answers 401 without a user; status by address; clientLibrary by name pattern and manifest; email by keyed MAC,webroot.xml whole; services behind the signed-in transitions not read
+E066,traced,no,ChatKeys.js web() checks the user first,screen whole; operations past the user check not read
+E067,whole,yes,redirects to / unless a token route set tokenRoute,a request's own tokenRoute is stripped
+E068,traced,yes,store 401; delete does nothing without a user,status gives the VAPID public key
+E069,traced,yes,401 in the transition or authenticate=true on the service,colorSchemeCss and the static files are open by design
+E070,traced,yes,anonymous-view static files; dev instances only,screen whole; the files below it not read
+E071,whole,yes,none,parent of the error screens
+E072,whole,yes,none,F3-1: errorCode written unescaped
+E073,whole,yes,none,F3-1: errorCode written unescaped
+E074,whole,yes,none,F3-1: errorCode written unescaped
+E075,whole,yes,none,F3-1: errorCode written unescaped
+E076,whole,yes,none,F3-1: errorCode written unescaped
+E077,traced,no,401 first,ranking service not read
+E078,traced,no,401 first in each transition; pre-actions redirect to Login,screen whole; the services behind the signed-in transitions not read
+E079,traced,yes,"login, OTP, schema and entity REST check the user; s1 by resource; sm by the remote's scheme",sm's signature schemes not read (another unit)
+E080,traced,no,401 first,ingest not read
+E081,traced,yes,anonymous-view static files,screen whole; the files below it not read
+E082,traced,token,"token, dates, password grant, try limits, range cap",plain-text token is SEC-BOS-135 (accepted)
+E083,traced,token,"token hash, expiry, revocation, guest credential hash, join limits",F3-3
+E084,traced,token,"token hash, expiry, inviter's authority rechecked, address match, factor step",sound; Invitations.js 121-775 not read whole
+E085,traced,token,"token hash, expiry, uses, maker checks, signed-in user",F3-4
+E086,traced,token,"selector plus secret hash, failed tries, view limit",sound; locking by selector is documented
+E087,traced,token,"token rechecked, limits, honeypot, file kinds",plain-text token is SEC-BOS-135 (accepted)
+E088,traced,token,"token hash, expiry, maker's drive level, password grant, limits","F3-2, F3-3"
+E089,traced,token,"token hash, expiry, party fixed by the token",sound

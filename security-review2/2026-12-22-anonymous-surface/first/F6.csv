@@ -1,0 +1,156 @@
+id,depth,anonymous,controls,note
+E229,traced,yes,"topic()/postVisible evaluator per post; inert types, sandbox CSP, nosniff, attachment disposition",
+E230,traced,yes,categoryAccess per row; scopeOf,
+E231,traced,yes,"category() evaluator, else Not Found",gives qualifyingSources and policyRevision to a visitor (Info)
+E232,traced,no,canModerate of the category,
+E233,traced,no,requireUser; own live participant rows,
+E234,traced,no,"requireUser; own rows, all for owner",
+E235,traced,no,requireUser; own rows,
+E236,traced,no,"requireUser; requester only, complete, unexpired; site export rechecks site(id,true), report rechecks staff()",
+E237,traced,yes,evaluated with actor null; unlisted and gated topics skipped; XML escaped,
+E238,traced,no,signedIn(); each card asked in its own transaction,"card services of Shop, Billing, Support are other units"
+E239,traced,no,"site(id,true) owner/operator",
+E240,traced,no,"site(id,true) owner/operator",
+E241,traced,token,"64 random characters, stored hashed, expiry",
+E242,traced,no,"site(id,true)",
+E243,traced,no,"site(id,true)",
+E244,traced,no,"site(id,true)",
+E245,traced,no,listStaff,
+E246,traced,no,requireUser; topic() again per row,
+E247,traced,no,requireUser; own,
+E248,traced,no,requireUser; own,
+E249,traced,no,requireUser; own; topic access asked again,
+E250,traced,no,requireUser; own,
+E251,traced,no,requireUser; own,
+E252,traced,no,"site(id,true)",
+E253,traced,no,requireUser; own,
+E254,traced,no,staff/reviewStaff,
+E255,traced,no,staff/reviewStaff,
+E256,traced,no,"site(id,true)",
+E257,traced,no,"site(id,true)",
+E258,traced,no,"site(id,true)",
+E259,traced,token,"hashed token, expiry; scope is that member's own",
+E260,traced,yes,"category()/topic() before any answer, else Not Found",
+E261,traced,no,"site(id,true)",
+E262,traced,yes,topic evaluator; counts hidden by policy,
+E263,traced,no,requireUser; canEditPost,
+E264,traced,yes,topic() and postVisible(),
+E265,traced,yes,"historyAccess: topic(), postVisible(), publicHistoryAllowed","staff edit reason shown to readers, the SEC-PFS-86 decision"
+E266,traced,yes,historyAccess; hidden revisions Not Found,diff cost bounded by the library heuristic
+E267,traced,yes,PpdPublic only for a visitor; bio cleaned,
+E268,traced,no,staff() by reportScope,
+E269,traced,no,staff/reviewStaff; scope,
+E270,traced,no,staff/reviewStaff; scope,
+E271,traced,no,"site(id,true)",
+E272,traced,yes,"categoryAccess, topic(), postVisible() on rows, NOT on the cursor",F6-1
+E273,traced,no,"site(id,true)",
+E274,traced,yes,"tagDiscoverable; counts by topic(), 1000 budget",F6-4
+E275,traced,yes,topic() per row; more counts visible rows only; new/unread need a user,F6-3 cost
+E276,traced,yes,topic() evaluator,
+E277,traced,yes,topic() evaluator; cases for internal staff only,
+E278,traced,yes,"topic(), postVisible()",
+E279,traced,yes,feed and legacy: same-site path after access check; actor null in feed,
+E280,sampled,no,needsLogin page; each operation refuses a visitor,
+E281,sampled,yes,container; findCategories evaluator,
+E282,sampled,yes,getCategory/findTopics evaluator; save needs session token and sign-in,
+E283,sampled,yes,findCategories evaluator,
+E284,traced,yes,"shell renders for a visitor; save, publish, upload, preview refuse without sign-in; state GET own draft only",
+E285,sampled,no,needsLogin page; each operation refuses a visitor,
+E286,traced,yes,"public text, cleaned",
+E287,traced,token,"path token hashed; claim POST, signed in, same verified address",
+E288,sampled,no,needsLogin page; each operation refuses a visitor,
+E289,traced,no,getTopic privateTopic: live participant and active member; read is POST,
+E290,sampled,no,needsLogin page; each operation refuses a visitor,
+E291,sampled,no,needsLogin page; each operation refuses a visitor,
+E292,sampled,no,needsLogin page; each operation refuses a visitor,
+E293,sampled,no,needsLogin page; each operation refuses a visitor,
+E294,traced,no,getReview staff; scopeTargetHtml built with the escaping h tag,
+E295,sampled,no,needsLogin page; each operation refuses a visitor,
+E296,traced,yes,resolvePermalink then local redirect,
+E297,sampled,no,needsLogin page; each operation refuses a visitor,
+E298,traced,no,staff(); downloadExport requester only,
+E299,traced,yes,searchForum,F6-1
+E300,sampled,no,needsLogin page; each operation refuses a visitor,
+E301,sampled,no,needsLogin page; each operation refuses a visitor,
+E302,sampled,no,needsLogin page; each operation refuses a visitor,"downloadExport is getExport, requester only"
+E303,sampled,no,needsLogin page; each operation refuses a visitor,
+E304,sampled,no,needsLogin page; each operation refuses a visitor,
+E305,sampled,no,needsLogin page; each operation refuses a visitor,"downloadExport is getExport, requester only"
+E306,sampled,no,needsLogin page; each operation refuses a visitor,
+E307,traced,yes,findTags,F6-4
+E308,sampled,yes,container,
+E309,traced,yes,findTopics evaluator,F6-3
+E310,sampled,yes,historyAccess,
+E311,traced,yes,"getTopic, getPosts evaluators; download inert; save and read need token and sign-in",
+E312,traced,yes,container,
+E313,traced,yes,getProfile: PpdPublic only; download inert; save needs token and sign-in,
+E314,traced,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; feed and legacy: same-site path after access check; actor null in feed",remount; page file as on the forum mount
+E315,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E316,sampled,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; container; findCategories evaluator",remount; page file as on the forum mount
+E317,sampled,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; getCategory/findTopics evaluator; save needs session token and sign-in",remount; page file as on the forum mount
+E318,sampled,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; findCategories evaluator",remount; page file as on the forum mount
+E319,traced,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; shell renders for a visitor; save, publish, upload, preview refuse without sign-in; state GET own draft only",remount; page file as on the forum mount
+E320,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E321,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E322,traced,token,"shell needs view of the group or repository; forumScope from the shell, not the request; path token hashed; claim POST, signed in, same verified address",remount; page file as on the forum mount
+E323,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E324,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E325,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E326,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E327,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E328,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E329,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E330,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E331,traced,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; resolvePermalink then local redirect",remount; page file as on the forum mount
+E332,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E333,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E334,traced,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; searchForum",remount; F6-1; page file as on the forum mount
+E335,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E336,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E337,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E338,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E339,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E340,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E341,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E342,traced,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; findTags",remount; F6-4; page file as on the forum mount
+E343,sampled,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; container",remount; page file as on the forum mount
+E344,traced,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; findTopics evaluator",remount; F6-3; page file as on the forum mount
+E345,sampled,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; historyAccess",remount; page file as on the forum mount
+E346,traced,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; getTopic, getPosts evaluators; download inert; save and read need token and sign-in",remount; page file as on the forum mount
+E347,sampled,no,SmithyScope.moderation: no moderationScope is Not Found; operations ask staff of the scope again,moderationScope is given to owners and staff only (SmithyForum.js:225)
+E348,sampled,no,SmithyScope.moderation: no moderationScope is Not Found; operations ask staff of the scope again,moderationScope is given to owners and staff only (SmithyForum.js:225)
+E349,traced,no,SmithyScope.moderation: no moderationScope is Not Found; operations ask staff of the scope again,moderationScope is given to owners and staff only (SmithyForum.js:225)
+E350,sampled,no,SmithyScope.moderation: no moderationScope is Not Found; operations ask staff of the scope again,moderationScope is given to owners and staff only (SmithyForum.js:225)
+E351,traced,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; feed and legacy: same-site path after access check; actor null in feed",remount; page file as on the forum mount
+E352,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E353,sampled,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; container; findCategories evaluator",remount; page file as on the forum mount
+E354,sampled,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; getCategory/findTopics evaluator; save needs session token and sign-in",remount; page file as on the forum mount
+E355,sampled,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; findCategories evaluator",remount; page file as on the forum mount
+E356,traced,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; shell renders for a visitor; save, publish, upload, preview refuse without sign-in; state GET own draft only",remount; page file as on the forum mount
+E357,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E358,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E359,traced,token,"shell needs view of the group or repository; forumScope from the shell, not the request; path token hashed; claim POST, signed in, same verified address",remount; page file as on the forum mount
+E360,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E361,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E362,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E363,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E364,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E365,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E366,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E367,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E368,traced,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; resolvePermalink then local redirect",remount; page file as on the forum mount
+E369,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E370,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E371,traced,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; searchForum",remount; F6-1; page file as on the forum mount
+E372,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E373,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E374,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E375,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E376,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E377,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E378,traced,no,SmithyRoutes.forumSection does not list it: Not Found,remount not routable
+E379,traced,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; findTags",remount; F6-4; page file as on the forum mount
+E380,sampled,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; container",remount; page file as on the forum mount
+E381,traced,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; findTopics evaluator",remount; F6-3; page file as on the forum mount
+E382,sampled,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; historyAccess",remount; page file as on the forum mount
+E383,traced,yes,"shell needs view of the group or repository; forumScope from the shell, not the request; getTopic, getPosts evaluators; download inert; save and read need token and sign-in",remount; page file as on the forum mount
