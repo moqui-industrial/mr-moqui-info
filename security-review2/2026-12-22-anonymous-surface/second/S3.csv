@@ -1,0 +1,28 @@
+id,depth,anonymous,controls,note
+E007,whole,no,"origin, session or full key, 1 min recheck, caps, scope and permission per method",S3-2: closed account not checked for a session
+E010,traced,yes,endpoint switch (dev); reduced descriptor,"no host name, OS or exact version"
+E090,whole,yes,A2A switch,public card; no user data
+E091,whole,yes,switches,public catalog
+E092,whole,yes,MCP switch,public document
+E093,whole,yes,OAuth switch; issuer from public-url or Host,static metadata
+E094,whole,yes,OAuth switch,static metadata
+E095,whole,yes,OAuth switch,static metadata
+E096,whole,no,"TLS, key or app password, A2aServerUse+AgentUse, owner of each task",S3-3 streams; S3-4 push; body before credential is SEC-AI-88
+E097,whole,no,as /a2a,same handler
+E098,whole,no,as /a2a,REST binding of the same operations
+E099,whole,no,"origin, session or login key, run owner, stream caps","S3-2, S3-3"
+E100,whole,no,"origin, session or login key, run owner",S3-2
+E101,whole,yes,"Host checked, strict CSP, opaque origin","static document, no data"
+E102,whole,yes,"Host checked, CSP","static document, no data"
+E103,whole,no,"TLS, key or live grant, McpServerUse+AgentUse, tarpit",server/discover is public; S3-1; report and wiki resources read in part
+E104,whole,yes,MCP switch,public card
+E105,whole,yes,MCP switch,setup text
+E106,whole,yes,"OAuth switch, tarpit, 64 KiB body, redirect hosts",S3-5
+E107,whole,token,"code with PKCE or refresh token, client bound, rotation",S3-1
+E108,whole,no,"sign-in, AgentUse, owner of each id, session token on POST",every transition followed; page scripts not read
+E109,whole,yes,none needed,parent screen only
+E110,whole,no,"sign-in, permissions, recent sign-in, session token, no framing",S3-5
+E111,traced,token,"one-time key, 1 minute, own scope",sign-in followed; the workers past it not read
+E588,traced,token,"bearer keys, or loopback with Host and Origin checks; sandbox","calls.rs and form.rs not read, server.rs in part"
+E589,traced,no,"switch, TLS, key, LlmGatewayUse, client limits, quota",gateway/mod.rs read from 330 to 1236
+E590,traced,no,as /llm/v1,same handler

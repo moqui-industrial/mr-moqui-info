@@ -1,0 +1,10 @@
+id,depth,anonymous,controls,note
+E020,sampled,token,"provider signature; one mark for each bridge; number and gateway match; caps on new rooms","S4-1 (JMP client). Read: SMS core, Telnyx, Twilio, Sinch, BlueBubbles webhook, JMP, part of GroupMe and SmsRoom. Not read: mesh past its notes, sim services, RCS, BlueBubbles sync, JMP commands"
+E021,traced,token,"MCP sign-in as the member's own user; turn token kept as a hash with an end time and a reply cap; no agent wakes an agent; push URL checked and no redirect","push is outbound only: there is no inbound callback route. Touched by S4-2 (outside members not seen). DNS check at connect not opened"
+E022,traced,token,"HMAC over bridge, attachment and expiry; only files with a delivery on that bridge; attachment and nosniff",sound
+E023,traced,token,"provider signature over the raw body in constant time; time window; replay table; size limit before and while reading; unknown bridge answered as unsigned",sound
+E024,whole,yes,"off by default; block after failed sign-ins; 20 connections a source; frame size limit; 60 s to sign in; no cookie so no Origin need","ws.rs whole; shares the session code with E025"
+E025,traced,yes,"TLS before anything on the plain port; SCRAM with binding and downgrade check; decoy salt; app password only; stanza size and depth limits; 60 s to sign in","conn, framing, auth and the server half of scram read; fast.rs, registry.rs and the XmppServices behind it not opened in this pass"
+E026,traced,yes,"TLS; SASL EXTERNAL or dialback; from-domain held for each stanza; contact policy; room must be opened by its owner","S4-2, S4-3, S4-4, S4-5, S4-7, S4-9, S4-10; resolve.rs not read"
+E027,traced,yes,"From held to a trusted Authentication-Results for cases, projects and forum posts; bounce key; forward and reply caps","S4-6. Traced from delivery to rules and handlers; sync.rs and inbound.rs only listed; quote, lead, maintenance and supplier handlers not read"
+E028,traced,yes,"allow-list or internet-mode limits; no smuggling; STARTTLS injection refused; own Authentication-Results replaced","S4-8; smtp_queue.rs and listeners/smtp.rs not read"

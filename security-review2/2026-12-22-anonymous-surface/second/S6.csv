@@ -1,0 +1,186 @@
+id,depth,anonymous,controls,note
+E112,traced,yes,site mount and organization; published offer only; no attendee data,
+E113,traced,yes,site and organization binding; invited form by its link token only,
+E114,traced,yes,exact published version in its window; site mount,SitePages.js not read whole
+E115,whole,yes,explicit public offer on the site only,
+E116,traced,token,token digest; address masked; read only,
+E117,traced,yes,registered link of the site only; per-requester limit,S6-4
+E118,whole,token,order capability or invited contact; storeless order of the seller; no location answered,
+E119,whole,token,order capability or invited contact; storeless order of the seller; no location answered,
+E120,whole,no,signed-in contact; own customers only,
+E121,whole,token,quote capability of one issue or invited contact; latest issue only; lookups counted,
+E122,whole,token,quote capability of one issue or invited contact; latest issue only; lookups counted,
+E123,whole,token,quote capability of one issue or invited contact; latest issue only; lookups counted,
+E124,whole,no,signed-in contact; own customers only,
+E125,whole,no,"signed-in self relationship; own party only; order link scope, type and store checked",
+E126,whole,no,"signed-in self relationship; own party only; order link scope, type and store checked",
+E127,whole,yes,store from the site mount; merchandising resolver; browse tree only,
+E128,whole,yes,store from the site mount; merchandising resolver; browse tree only,
+E129,whole,yes,store from the site mount; merchandising resolver; browse tree only,
+E130,whole,token,ten-minute DownloadFile capability of its grant; grant checked again; sandboxed types,
+E131,traced,yes,feed of the site and store; complete active build; servable now,servable() not followed to its end
+E132,whole,yes,store from the site mount; public products only,
+E133,whole,yes,public product; location scheme and extension limited; no traversal,
+E134,traced,yes,digest of an approved review of the store; type from the stored list,
+E135,whole,no,"signed-in self relationship; own party only; order link scope, type and store checked",
+E136,traced,yes,page kind allow-list; view projected through contract(),
+E137,traced,yes,published route of the site only,SitePages.js not read whole
+E138,whole,no,"signed-in self relationship; own party only; order link scope, type and store checked",
+E139,whole,yes,public products only; no requester count on query,S6-5
+E140,whole,yes,public in store; price by the store; quantity 1 to 999; stock in bands,
+E141,whole,yes,public in store; price by the store; quantity 1 to 999; stock in bands,
+E142,traced,yes,approved reviews of a public product; own review for its author only,
+E143,whole,yes,query length and syntax escaped; 120 per ten minutes,S6-4
+E144,whole,yes,public pages only; kept by the remote read cache,
+E145,traced,no,self relationship; contract owner checked,
+E146,traced,no,self relationship; contract owner checked,
+E147,traced,yes,unknown and hidden fields dropped; per-requester and per-site counts; neutral receipt,S6-4
+E148,traced,yes,ticket prices from the server; seats under the offer lock; address and requester counts,S6-4
+E149,traced,token,reservation capability or verified buyer; terms revision; operation key,
+E150,traced,token,reservation capability or verified buyer; terms revision; operation key,
+E151,traced,token,price key; amount from the server; paced provider calls,provider adapter read in part
+E152,traced,token,price key; amount from the server; paced provider calls,provider adapter read in part
+E153,traced,token,"capability, verified buyer, or return key with state only for a day",
+E154,whole,yes,"neutral receipt; mail after commit; address, requester and site counts",S6-4
+E155,whole,token,digest; POST confirm; exact topics once,
+E156,traced,yes,registered code of the site; requester and code counts,S6-4
+E157,whole,token,"revision, total, terms and threshold checked under the lock; operation key bound to the actor",
+E158,whole,token,"cart capability digest bound to site, store, currency and open order; token lookups counted; replay key; revision; order lock; code tries counted, uniform refusal",
+E159,whole,token,"cart capability digest bound to site, store, currency and open order; token lookups counted; replay key; revision; order lock; code tries counted, uniform refusal",
+E160,whole,yes,"cart capability digest bound to site, store, currency and open order; token lookups counted; replay key; revision; order lock; price from the store; cart making counted",S6-4
+E161,whole,token,"cart capability digest bound to site, store, currency and open order; token lookups counted; replay key; revision; order lock",
+E162,whole,token,"cart capability digest bound to site, store, currency and open order; token lookups counted; replay key; revision; order lock",
+E163,whole,no,recovery link single use and the owning account signed in; pending checkout left alone,
+E164,whole,token,"cart capability digest bound to site, store, currency and open order; token lookups counted; replay key; revision; order lock",
+E165,whole,token,"reach() by cart capability, own account, or reference with return key; replay key; revision; offers and policy from the store; no lock on the existing-checkout look",S6-1
+E166,whole,token,"reach() by cart capability, own account, or reference with return key; replay key; revision; own saved address only; editable status read without a lock","S6-1, S6-6"
+E167,whole,token,"reach() by cart capability, own account, or reference with return key; replay key; revision; own saved address only; editable status read without a lock","S6-1, S6-6"
+E168,whole,token,"reach() by cart capability, own account, or reference with return key; replay key; revision; own saved address only; editable status read without a lock","S6-1, S6-6"
+E169,whole,token,"reach() by cart capability, own account, or reference with return key; replay key; revision; rates from the store settings; counted by token lookup only",S6-6
+E170,whole,token,"reach() by cart capability, own account, or reference with return key; replay key; revision; option of the store only; editable status read without a lock",S6-1
+E171,traced,token,"reach() by cart capability, own account, or reference with return key; replay key; revision; pending attempt only; payment calls counted",provider adapter read in part
+E172,whole,token,"reach() by cart capability, own account, or reference with return key; replay key; revision",
+E173,traced,token,"return key; the provider is asked, the browser is not believed; look-ups paced",provider adapter read in part
+E174,whole,token,"reach() by cart capability, own account, or reference with return key; replay key; revision",
+E175,traced,token,"freeze under locks sets prices, tax, delivery, promotions and terms again; placement needs the frozen revision and amount","S6-1, S6-8; provider adapter read in part"
+E176,whole,token,"reach() by cart capability, own account, or reference with return key; replay key; revision; minimal view by the return key",
+E177,whole,token,order link with Download scope or own verified account; 60 per ten minutes,
+E178,whole,token,order link with Download scope or own verified account; 60 per ten minutes,
+E179,whole,token,"reach() by cart capability, own account, or reference with return key; replay key; revision; order link given once",
+E180,whole,token,"signed-in self relationship; own party only; order link scope, type and store checked",
+E181,whole,no,"signed-in self relationship; own party only; order link scope, type and store checked",
+E182,whole,token,"signed-in self relationship; own party only; order link scope, type and store checked",
+E183,sampled,yes,site mount,"section root: header only read; Pass.xml, which resolves the site, read whole"
+E184,traced,yes,session token on posts; capability kept in the session; escaped text,S6-2 for the kept capability
+E185,traced,yes,session token on posts; capability kept in the session; escaped text,S6-2 for the kept capability
+E186,traced,yes,session token on posts; capability kept in the session; escaped text,S6-2 for the kept capability
+E187,traced,yes,session token on posts; capability kept in the session; escaped text,S6-2 for the kept capability
+E188,traced,yes,session token on posts; capability kept in the session; escaped text,S6-2 for the kept capability
+E189,traced,yes,session token on posts; GET reads only; escaped text,
+E190,traced,yes,session token on posts; GET reads only; escaped text,
+E191,traced,yes,session token on posts; GET reads only; escaped text,
+E192,sampled,yes,site mount,"section root: header only read; Pass.xml, which resolves the site, read whole"
+E193,traced,token,order link or contact; kept in the session for Support,S6-2
+E194,sampled,no,operation read whole,screen file itself not read
+E195,traced,token,session token on respond; document read only,
+E196,sampled,no,operation read whole,screen file itself not read
+E197,traced,token,session token on respond; document read only,
+E198,whole,yes,"context from the site; feed, media and asset paths limited",
+E199,traced,no,self relationship at the authority; session token on posts,
+E200,traced,no,self relationship at the authority; session token on posts,
+E201,whole,yes,session token on posts; capability never in a page,
+E202,traced,yes,getShopPage only; canonical redirect after the access check; public cache only with no session,
+E203,traced,yes,getShopPage only; canonical redirect after the access check; public cache only with no session,
+E204,traced,yes,getShopPage only; canonical redirect after the access check; public cache only with no session,
+E205,traced,yes,session token on posts; references cleaned; relay address limited,"S6-1, S6-2"
+E206,traced,token,grant checked at each file; GET,S6-2
+E207,traced,yes,getShopPage only; canonical redirect after the access check; public cache only with no session,
+E208,traced,no,setup form kept once in the session; provider host checked,
+E209,traced,token,checkout reference with the key kept in the session,S6-2
+E210,traced,token,own account or order link kept in the session; ids cleaned,S6-2
+E211,traced,token,own account or order link kept in the session; ids cleaned,S6-2
+E212,traced,token,own account or order link kept in the session; ids cleaned,S6-2
+E213,traced,token,own account or order link kept in the session; ids cleaned,S6-2
+E214,traced,token,own account or order link kept in the session; ids cleaned,S6-2
+E215,traced,yes,getShopPage only; canonical redirect after the access check; public cache only with no session,
+E216,traced,no,session token on add and end; return asks the provider,provider adapter read in part
+E217,traced,token,relay address limited; return key,S6-2
+E218,traced,token,relay address limited; return key,S6-2
+E219,traced,yes,getShopPage only; canonical redirect after the access check; public cache only with no session,
+E220,traced,yes,getShopPage only; canonical redirect after the access check; public cache only with no session,
+E221,sampled,yes,quoteSelection read whole,screen body not read
+E222,whole,no,link taken out of the address; owning account,
+E223,traced,no,verified buyer with a delivered order; approval before display,reading the reviews is anonymous
+E224,traced,yes,getShopPage only; canonical redirect after the access check; public cache only with no session,
+E225,sampled,no,self relationship and contract owner at the authority,"page script searched, not read whole"
+E226,sampled,no,self relationship and contract owner at the authority,"page script searched, not read whole"
+E227,sampled,no,self relationship and contract owner at the authority,"page script searched, not read whole"
+E503,whole,token,"InvoicePay capability, customer, or Billing contact; organization of the site",
+E504,whole,no,signed-in customer or Billing contact,
+E505,whole,token,return key reads the state alone for a day,
+E516,whole,token,token record or invited contact; superseded revision hidden; own part only,
+E517,whole,token,token record or invited contact; superseded revision hidden; own part only,
+E518,whole,token,token record or invited contact; superseded revision hidden; own part only,
+E519,whole,token,token record or invited contact; superseded revision hidden; own part only,
+E520,traced,yes,public audience sources; published version; restricted pages out,
+E521,whole,token,CaseView capability or acted-for customer; outward messages and files only,
+E522,whole,token,CaseView capability or acted-for customer; outward messages and files only,
+E523,whole,no,acted-for customers only; cursor scoped,
+E524,traced,token,feedback capability; never the case,
+E525,whole,yes,public help; own counts only when signed in,
+E526,whole,token,"order link or RMA capability, or acted-for customer; label only when authorised",
+E527,whole,token,"order link or RMA capability, or acted-for customer; label only when authorised",
+E528,whole,token,"order link or RMA capability, or acted-for customer; label only when authorised",
+E529,whole,no,acted-for customers only,
+E530,whole,token,amount from the invoice under the lock; operation key; 60 posts per ten minutes,
+E531,traced,token,list link undoes only its own unsubscribe for a day; signed-in account else; look-ups counted,S6-4
+E532,traced,token,list link undoes only its own unsubscribe for a day; signed-in account else; look-ups counted,S6-4
+E533,traced,token,list link undoes only its own unsubscribe for a day; signed-in account else; look-ups counted,S6-4
+E534,whole,token,order capability; five open bills; file staged after the checks and scanned,
+E535,whole,token,"capability or invited contact; revision; own lines; price, date and reference only",
+E536,whole,token,"capability or invited contact; revision; own lines; price, date and reference only",
+E537,whole,token,"capability or invited contact; revision; own lines; price, date and reference only",
+E538,whole,token,"capability or invited contact; revision; own lines; price, date and reference only",
+E539,traced,yes,server-made nonce; requester and site counts,S6-4
+E540,whole,token,CaseView capability or acted-for customer; revision; replay key; posts counted,
+E541,whole,token,CaseView capability or acted-for customer; revision; replay key; posts counted,
+E542,whole,token,CaseView capability or acted-for customer; revision; replay key; posts counted,
+E543,whole,token,"form token of the site organization, order link with mailed code, or customer; posts counted; unproven sender marked",S6-4
+E544,traced,token,feedback capability; form rules checked again; kept once,
+E545,whole,token,"form token of the site organization, order link with mailed code, or customer; posts counted; unproven sender marked",S6-4
+E546,whole,token,order link with mailed code for a write; eligible lines and quantity from the server; replay key,
+E547,whole,token,order link with mailed code for a write; eligible lines and quantity from the server; replay key,
+E548,whole,token,order link with mailed code for a write; eligible lines and quantity from the server; replay key,
+E549,whole,token,order link with mailed code for a write; eligible lines and quantity from the server; replay key,
+E550,whole,token,order link with mailed code for a write; eligible lines and quantity from the server; replay key,
+E551,whole,token,order link with mailed code for a write; eligible lines and quantity from the server; replay key,
+E555,sampled,yes,site mount,root screen header only read
+E556,traced,token,session token on save; oneClick needs the link token,
+E557,sampled,no,not found without Smithy,SmithyForms.js not read here
+E558,traced,no,each card asked on its own; escaped,
+E559,sampled,no,form action allow-list; session token,View.js and the invitation and export operations not followed
+E560,traced,yes,fixed fields per action; requester and address counts; neutral answers; safe return path; session id renewed,"S6-3, S6-4; View.js not read whole"
+E561,sampled,no,form action allow-list; session token,forum operations not followed
+E562,traced,yes,fixed fields per action; requester and address counts; neutral answers; safe return path; session id renewed,"S6-3, S6-4; View.js not read whole"
+E563,traced,yes,fixed fields per action; requester and address counts; neutral answers; safe return path; session id renewed,"S6-3, S6-4; View.js not read whole"
+E564,sampled,no,form action allow-list; session token,View.js and the invitation and export operations not followed
+E565,traced,token,"state and verifier of this session; handoff single use, code one minute",
+E566,sampled,token,forum opt-out token; oneClick with no session token by design,applyOptOut not followed (forum family)
+E567,sampled,yes,site mount,"section root: header only read; Pass.xml, which resolves the site, read whole"
+E568,whole,token,capability kept in the session per attempt; share by a contact,S6-2
+E569,whole,no,signed-in customer or Billing contact,
+E573,sampled,yes,site mount,"section root: header only read; Pass.xml, which resolves the site, read whole"
+E574,whole,token,session token on posts; operations as above,
+E575,whole,token,session token on posts; operations as above,
+E576,whole,token,session token on posts; operations as above,
+E577,whole,token,session token on posts; operations as above,
+E578,sampled,yes,site mount,"section root: header only read; Pass.xml, which resolves the site, read whole"
+E579,traced,token,session token on posts; downloads read only; escaped text,
+E580,traced,token,session token on posts; downloads read only; escaped text,
+E581,traced,token,session token on posts; downloads read only; escaped text,
+E582,traced,token,session token on posts; downloads read only; escaped text,
+E583,sampled,no,operation read whole,screen file itself not read; SupportHome is also anonymous
+E584,sampled,no,operation read whole,screen file itself not read; SupportHome is also anonymous
+E585,traced,token,session token on posts; order link from the session; mailed code,S6-2
+E586,traced,token,session token on posts; order link from the session; mailed code,S6-2
+E587,sampled,no,operation read whole,screen file itself not read; SupportHome is also anonymous

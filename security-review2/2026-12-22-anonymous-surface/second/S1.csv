@@ -1,0 +1,47 @@
+id,depth,anonymous,controls,note
+E002,whole,yes,refused_origin before running; csrf token on writing transitions; SameSite=Lax,no way past found; * never carries credentials
+E003,traced,yes,"admit; request size, idle, stall and stream limits; body limits before and after sign-in","serve.rs and proxy_header.rs whole, http.rs production parts, admission and upload read, tls.rs sampled; S1-4"
+E004,traced,yes,"allowed-hosts, client rules, bans, rate limits, shedding","guard.rs and address.rs whole, guard_conf.rs in part, shed.rs not read; S1-3"
+E005,whole,no,AuthFilter: user and SearchRemote or DashboardRemote; same raw path picks filter and servlet,no path reaches a proxy past its filter
+E006,traced,yes,"source files refused, safe segments, canonical path check, every screen on the path asked for sign-in",render mode and extension do not change the sign-in decision
+E009,whole,token,"ingest key before decode, permits, key rate",S1-4: the request guard is not asked on HTTPS
+E011,whole,yes,status_request_allowed: peer and named client,"reached by a first header line the caller sends, S1-3"
+E012,whole,yes,status_request_allowed: peer and named client,as E011
+E013,traced,token,whole origin compared; session cookie MAC or login_key; user rechecked each minute,upgrade whole; the frame handlers not read
+E014,traced,token,"origin; session cookie or login_key; place, permission and recent sign-in for command and host sessions",S1-5; the byte loop not read
+E015,whole,token,"ingest key, runs as its owner",the service behind not read
+E016,whole,token,"ingest key, runs as its owner",decoder not read
+E017,whole,token,ingest key; manager metrics and other instances refused,decoder not read
+E018,whole,token,ingest key and the action callback token,"recovery::callback not read, so the callback token check is the comment and the map only"
+E019,whole,token,"ingest key, runs as its owner",decoder not read
+E030,whole,yes,fixed 301 to the DAV base,no request text in the Location
+E031,whole,yes,fixed 301 to the DAV base,no request text in the Location
+E032,sampled,token,"Bearer job, pool or runner token, taken over HTTPS only",host route whole; the engine by its token checks
+E033,traced,token,app password before a PUT body; HTTPS only; 404 while off,handler whole; methods after sign-in not read
+E034,traced,token,as /dav,as E033
+E035,traced,token,as /dav,as E033
+E057,traced,token,"HMAC attestation, age, audience, allow entry, single claim",fetch and load after the checks not read
+E058,whole,yes,"anonymous-view, read only","tells the SSH host and port and which services are on, by design; offer-service hook not read"
+E059,traced,token,"user, or session token from this machine only",caller() and target() whole
+E060,traced,token,caller_and_target,as E059
+E061,traced,token,caller_and_target with write; effect fence; session token of the web request,as E059
+E062,sampled,token,described as caller_and_target; run.rs not read,definition read
+E063,traced,token,caller_and_target,as E059
+E064,sampled,token,4 waits a user; the wait body not read,definition read
+E065,whole,yes,"401 without a user but for clientLibrary, status, email, robots.txt","clientLibrary names checked, email needs the signed view key, status by address; menuData takes extra path, S1-2"
+E066,whole,no,ChatKeys.js web(): 401 without a user before any service,services not read
+E067,whole,token,redirect to / without a token route; tokenRoute stripped from requests,config block escapes <
+E068,whole,yes,store and delete act for the user only,"status gives an anonymous caller the public key only, never whether an endpoint is known"
+E069,whole,yes,401 without a user but colorSchemeCss; window layouts by service sign-in,colorSchemeCss is public by design
+E070,whole,yes,anonymous-view static files of its own directory,no parameters
+E071,whole,yes,none needed,parent of the five below
+E072,whole,yes,,
+E073,whole,yes,,
+E074,whole,yes,,
+E075,whole,yes,,
+E076,whole,yes,,
+E077,whole,no,POST with session token; 401 without a user,service not read
+E078,whole,no,every transition 401 without a user; page redirects to Login,redirect to /apps keeps the request own path only
+E079,traced,yes,sign-in per REST node; schema needs REST_SCHEMA; sm by remote auth,"screen, rest.rs walk and message.rs read; login, OTP services and entity REST body not read here; S1-2"
+E080,whole,no,401 without a user,ingest behind it not read
+E081,whole,yes,anonymous-view static files of its own directory,no parameters

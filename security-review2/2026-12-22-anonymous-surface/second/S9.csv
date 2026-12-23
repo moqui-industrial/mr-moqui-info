@@ -1,0 +1,119 @@
+id,depth,anonymous,controls,note
+E384,traced,yes,view of the repository or group,S9-8: a group count includes private repositories
+E385,traced,yes,rows evaluated per reader,
+E386,traced,no,site operators,
+E387,traced,yes,core.group view rule; Not Found otherwise,
+E388,traced,yes,core.group view rule; Not Found otherwise,S9-8: counts by own visibility
+E389,traced,yes,core.group view rule; Not Found otherwise; public repositories only,
+E390,traced,yes,core.group view rule; Not Found otherwise,
+E391,traced,yes,core.group view rule; Not Found otherwise; profileShown per member,
+E392,traced,yes,rows evaluated per reader,
+E393,traced,no,group Owner or operator,
+E394,traced,no,group Owner or operator,
+E395,traced,yes,view rule per row; issueAccess in the query,
+E396,traced,no,own account,
+E397,traced,yes,view rule per row; heldRequest,
+E398,traced,no,group Owner or repository Maintainer,
+E399,traced,no,own usage or group Owner or operator,
+E400,traced,yes,targetViewable,S9-6
+E401,traced,no,site operators,
+E402,traced,yes,view rule per row,
+E403,traced,yes,view rule per row,
+E404,traced,yes,core.repository view rule; Not Found otherwise,
+E405,traced,yes,core.repository view rule; Not Found otherwise; a visitor only a public branch or tag; archive limits,
+E406,traced,yes,core.repository view rule; Not Found otherwise; pipelines on; run and artifact of this repository,
+E407,traced,no,Reporter,
+E408,traced,yes,core.repository view rule; Not Found otherwise; blame limits; readable refs,
+E409,traced,yes,core.repository view rule; Not Found otherwise; readable refs,
+E410,traced,no,Maintainer role,pages and API treat a refusal as no rules
+E411,traced,no,Maintainer role,
+E412,traced,no,Maintainer role,
+E413,traced,yes,core.repository view rule; Not Found otherwise; readable refs; no email addresses,
+E414,traced,yes,core.repository view rule; Not Found otherwise; reachable commit ids,S9-1 S9-2 S9-4
+E415,traced,yes,core.repository view rule; Not Found otherwise for both repositories; same fork network,S9-2 S9-3
+E416,traced,no,Developer role,
+E417,traced,no,Developer role,
+E418,traced,yes,core.repository view rule; Not Found otherwise; docs on; cleaned Markdown,
+E419,traced,yes,core.repository view rule; Not Found otherwise,a visitor gets no destinations
+E420,traced,yes,core.repository view rule; Not Found otherwise; each fork evaluated,
+E421,traced,yes,core.repository view rule; Not Found otherwise; issues on; issueAccess,S9-5
+E422,traced,yes,core.repository view rule; Not Found otherwise; issues on,S9-8
+E423,traced,no,Maintainer role,
+E424,traced,yes,core.repository view rule; Not Found otherwise; heldRequest,S9-4
+E425,traced,yes,core.repository view rule; Not Found otherwise; heldRequest,S9-2
+E426,traced,yes,core.repository view rule; Not Found otherwise; issues on,
+E427,traced,no,Maintainer role,
+E428,traced,yes,core.repository view rule; Not Found otherwise; hidden and held runs left out,S9-7
+E429,traced,yes,core.repository view rule; Not Found otherwise; hidden and held runs left out,S9-7
+E430,traced,yes,core.repository view rule; Not Found otherwise; hidden and held runs left out,S9-7
+E431,traced,yes,core.repository view rule; Not Found otherwise; pipelines on,
+E432,traced,yes,"core.repository view rule; Not Found otherwise; safe types, nosniff, sandbox policy",
+E433,traced,yes,core.repository view rule; Not Found otherwise; hidden requests left out,S9-3
+E434,traced,yes,core.repository view rule; Not Found otherwise; asset of a visible release,
+E435,traced,yes,core.repository view rule; Not Found otherwise; draft rule,
+E436,traced,yes,core.repository view rule; Not Found otherwise; readable refs,S9-2 by the path index
+E437,traced,no,Maintainer role,
+E438,traced,no,Maintainer role,
+E439,traced,yes,one Not Found for private and missing,
+E440,traced,yes,"issueAccess, heldRequest and view rule per row",
+E441,traced,yes,policies only; the site fields to operators,
+E442,traced,yes,server/mod.rs authorization; anonymous slots; wants and haves held to readable refs,LFS download body not read
+E443,traced,yes,"submitReport off by default, no cookie, write only; reportLogin path pattern; redirect targetViewable",S9-6
+E444,traced,yes,operations decide; output escaped,
+E445,traced,yes,operations decide; output escaped,S9-2 S9-4
+E446,traced,yes,operations decide; output escaped,S9-2 S9-3
+E447,traced,no,"Developer role, read before rendering",
+E448,traced,yes,POST with session token; signed-in user; one operation each; returnTo under the mount,heldReport is a GET by its token
+E449,traced,yes,operations decide; output escaped,
+E450,traced,yes,core.group view rule; Not Found otherwise; avatar and addons by operation,
+E451,traced,yes,operations decide; output escaped,
+E452,traced,yes,operations decide; output escaped,
+E453,traced,yes,operations decide; output escaped,
+E454,traced,yes,operations decide; output escaped,
+E455,traced,yes,operations decide; output escaped,
+E456,traced,yes,operations decide; output escaped,
+E457,sampled,no,"group Owner, before rendering",gate read; tab fields sampled
+E458,traced,yes,operations decide; output escaped,
+E459,traced,no,sign-in; operator or group Owner,
+E460,sampled,yes,static host page,
+E461,traced,yes,static; v-html of server-cleaned preview only,
+E462,traced,yes,static; text nodes,
+E463,sampled,yes,static,script searched for raw markup only
+E464,traced,yes,static; text nodes,
+E465,traced,yes,operations decide; output escaped,S9-5
+E466,traced,yes,operations decide; output escaped,
+E467,traced,yes,operations decide; output escaped,S9-2
+E468,traced,yes,operations decide; output escaped,S9-4
+E469,traced,yes,operations decide; output escaped,
+E470,traced,yes,operations decide; output escaped,
+E471,traced,no,"moderators of the scope, before rendering",
+E472,traced,no,"moderators of the scope, before rendering",
+E473,traced,no,"moderators of the scope, before rendering",
+E474,sampled,yes,host of two forms,subscreens sampled
+E475,sampled,no,sign-in to post; createSubgroup or requestGroup decides,form fields not read
+E476,sampled,no,sign-in to post; createRepository decides,form fields not read
+E477,traced,yes,sign-in gate; operation decides,
+E478,traced,yes,sign-in gate; operation decides,
+E479,traced,yes,operations decide; output escaped; pipelines on; artifact and log by operation,
+E480,traced,yes,operations decide; output escaped; asset by operation,
+E481,traced,yes,core.repository view rule; Not Found otherwise; raw safe types; archive rule,
+E482,traced,yes,operations decide; output escaped,
+E483,traced,yes,operations decide; output escaped,
+E484,traced,yes,operations decide; output escaped,S9-3
+E485,traced,yes,operations decide; output escaped,
+E486,traced,no,"Developer role, before rendering",
+E487,traced,yes,docs on; cleaned Markdown twice,
+E488,traced,yes,sign-in gate; getEditContext,
+E489,traced,yes,operations decide; output escaped,S9-2 by the path index
+E490,traced,yes,sign-in gate for the form; forks evaluated per row,
+E491,traced,yes,operations decide; output escaped,
+E492,traced,yes,operations decide; output escaped,S9-8
+E493,traced,yes,operations decide; output escaped,
+E494,traced,yes,operations decide; output escaped,
+E495,traced,yes,operations decide; output escaped,
+E496,traced,yes,operations decide; output escaped,
+E497,sampled,no,"Maintainer, before rendering",gate read; tab fields sampled
+E498,traced,yes,operations decide; output escaped,
+E499,traced,yes,operations decide; output escaped,
+E500,sampled,no,"site operators, before rendering",gate and redirects read; other tabs sampled
+E501,sampled,no,own account,page function sampled

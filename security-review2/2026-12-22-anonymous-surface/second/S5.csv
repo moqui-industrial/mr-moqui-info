@@ -1,0 +1,12 @@
+id,depth,anonymous,controls,note
+E001,whole,yes,"Answer only on acme-tls/1 and only for a name with an order open","TLS-ALPN-01 alone; order.rs asks for no HTTP-01, so the entry's name is wider than the code"
+E008,whole,yes,"Responder only on a dev instance or with client-lan@discovery=true","Tells the fingerprint, port and name; nothing is kept from a stranger"
+E029,whole,yes,"16 connections before sign-in, 4 a source, 30 s deadline; dialog sessions bounded (4, 2 a source); permissions and account read again at each channel request","Findings E029-1 and E029-2"
+E037,traced,token,"ICE credentials and DTLS; frames need route and generation; relay buckets; leg close ends relay and SFU peer","Transport, driver and SFU join/receive read; SFU rest, SRTP/SDP and leg media only outlined. Finding E037-1"
+E038,traced,yes,"Per-source rate, 2,000 running transactions, stream caps with a share for unknown sources, digest with source-bound nonces, revisions of bindings","UA, registrar, digest and the rsipstack parser and codec read; IVR and leg media not. Finding E038-1"
+E039,whole,yes,"MESSAGE-INTEGRITY before a name is kept, 2 allocations a leg, 1,000 in all, bandwidth bucket, peers limited to media ports, streams 512 and 16 a source","Finding E037-1 covers its streams; the library's own nonce state not read"
+E040,whole,yes,"Origin, 64 waiting and 4 a source, 5 s first frame, credential checked again each 30 s, frames only of its own call and leg",
+E041,whole,yes,"mTLS with the whole certificate pinned, 64 connections and 8 a source, 10 s handshake",
+E042,traced,yes,"Hosts and tunnel kinds pick local listeners only, forwarding headers stripped at both ends, bans and guard at the port","Front and down read whole; host claims and replica sampled. Finding E042-1"
+E043,traced,yes,"Code of 60 bits hashed and used once, pinned keys, member key bound to the TLS exporter, generation and token on the down connection, delegate list of the local node","Accept side whole; dial side read but for the row keepers; delegated services sampled. Findings E043-1 to E043-3"
+E044,traced,yes,"Code hashed and used once, pinned manager key, gates for sealed and verified on each call, revoke closes the link","Accept side whole; dial.rs read to take_sealed_shares, the rest outlined. Finding E044-1"

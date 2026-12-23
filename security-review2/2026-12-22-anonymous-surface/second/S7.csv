@@ -1,0 +1,156 @@
+id,depth,anonymous,controls,note
+E229,traced,yes,"site; clean file; topic()+postVisible, or getProfile, or group view",S7-3 (null author)
+E230,traced,yes,site; categoryAccess per row; cursor moves on visible rows,
+E231,traced,yes,site; category(),
+E232,traced,no,category() + canModerate,
+E233,traced,no,site; sign-in; active member; own participant rows,
+E234,traced,no,"site; sign-in; own rows, all only for the owner",
+E235,traced,no,site; sign-in; own unexpired rows,
+E236,traced,no,own row; expiry; owner or staff asked again,
+E237,traced,yes,published site; public categories as the anonymous reader; root approved; not unlisted; sourceGate,also the sitemap format; access not memoized (Not settled)
+E238,sampled,no,published site; sign-in,the cards of each app not read
+E239,traced,no,site owner or operator,
+E240,traced,no,site owner or operator; import of the site,
+E241,traced,token,site; hash of a 64-character token; expiry,names no address
+E242,traced,no,site owner or operator,
+E243,traced,no,site owner or operator,inbound mail: S7-1 and S7-4
+E244,traced,no,site owner or operator,
+E245,traced,no,site; listStaff of the import's category,
+E246,traced,no,sign-in; own rows; each through topic(),
+E247,traced,no,sign-in; own rows,
+E248,traced,no,sign-in; own row of the site,
+E249,traced,no,sign-in; own rows; access asked again,
+E250,traced,no,sign-in; own key,
+E251,traced,no,sign-in; own posts,
+E252,traced,no,site owner or operator,
+E253,traced,no,sign-in; own membership,
+E254,traced,no,"staff() of the site, category or scope",
+E255,traced,no,staff(); category staff get the scope part only,
+E256,traced,no,site owner or operator,
+E257,traced,no,site owner or operator,
+E258,traced,no,site owner or operator,
+E259,traced,token,hash of a 64-character token; site; expiry,names a category only if the recipient still reads it
+E260,traced,yes,site; category() or topic(); post only when approved,
+E261,traced,no,site owner or operator,
+E262,traced,yes,pollAccess through topic() and postVisible; results hidden until vote or close,S7-3
+E263,traced,no,sign-in; topic(); canEditPost,
+E264,traced,yes,topic(); postVisible,S7-3
+E265,traced,yes,topic(); postVisible; publicHistoryAllowed,S7-3
+E266,traced,yes,as the history; diff escaped (map and register; renderer not read),S7-3
+E267,traced,yes,active target; discoverability,S7-5
+E268,traced,no,staff() of the site or category,
+E269,traced,no,site; staff or own queue decided before the page is cut,
+E270,traced,no,site and id; reviewStaff,
+E271,traced,no,site owner or operator,
+E272,traced,yes,categoryAccess; approved; rows through topic() after the page is cut,S7-2
+E273,traced,no,site owner or operator,
+E274,traced,yes,"site; tagDiscoverable; counts through topic(), capped",S7-6
+E275,traced,yes,categoryAccess and topic rules per row; cursor moves on visible rows,
+E276,traced,yes,topic() or recordAccess or participant,S7-3; S7-6 (tag names)
+E277,traced,yes,topic(); case links to internal staff only,
+E278,traced,yes,"topic(); approved or own, in the query; staff posts filtered",around uses postVisible: S7-3
+E279,traced,yes,feed and legacy are reads through getFeed and resolvePermalink,
+E280,sampled,no,needsLogin; findBookmarks,form XML not read
+E281,traced,yes,container only,
+E282,sampled,yes,getCategory and findTopics; save by session token,form XML not read
+E283,traced,yes,findCategories,
+E284,traced,yes,state is a read; writes by session token and sign-in at the authority,"Compose.qvue searched, not read whole"
+E285,sampled,no,needsLogin; findDrafts,form XML not read
+E286,traced,yes,getSitePage,getSitePage is outside these entries
+E287,traced,token,"page writes nothing; claim is POST, signed in, confirmed address equal to the sender",
+E288,sampled,no,needsLogin; findConversations,form XML not read
+E289,traced,no,getTopic as a participant; read is POST,forms part read
+E290,sampled,no,needsLogin; findConversations,form XML not read
+E291,sampled,no,container only,file not read
+E292,traced,no,needsLogin; findActions staff(),
+E293,sampled,no,needsLogin; getMember staff(),form XML not read
+E294,sampled,no,needsLogin; getReview reviewStaff,form XML not read
+E295,sampled,no,needsLogin; findReviews,form XML not read
+E296,traced,yes,"getPostLocation, then a redirect on the site",S7-3
+E297,sampled,no,container only,file not read
+E298,traced,no,needsLogin; staff(); getExport asks again,
+E299,traced,yes,searchForum,S7-2
+E300,sampled,no,container only,file not read
+E301,sampled,no,needsLogin; owner or operator at the authority,form XML not read
+E302,sampled,no,needsLogin; owner or operator at the authority,form XML not read
+E303,traced,no,needsLogin; owner or operator,forms part read
+E304,traced,no,"needsLogin; owner, or category staff",forms part read
+E305,sampled,no,needsLogin; owner or operator at the authority,form XML not read
+E306,sampled,no,needsLogin; owner or operator at the authority,form XML not read
+E307,traced,yes,findTags,S7-6
+E308,traced,yes,container only,
+E309,traced,yes,findTopics,
+E310,traced,yes,getPostHistory and comparePostRevisions,S7-3
+E311,traced,yes,"getTopic, getPosts, getPoll, getAttachment; read is POST",S7-3; forms part read
+E312,traced,yes,getProfile; save needs the session token and a listed form,
+E313,traced,yes,getProfile; save needs the session token and a listed form,S7-5
+E314,traced,yes,shell read first; feed and legacy are reads through getFeed and resolvePermalink; scope from the page,legacy has no path here; getGroup/getRepository not read
+E315,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E316,traced,yes,shell read first; container only; scope from the page,getGroup/getRepository not read
+E317,sampled,yes,shell read first; getCategory and findTopics; save by session token; scope from the page,form XML not read; getGroup/getRepository not read
+E318,traced,yes,shell read first; findCategories; scope from the page,getGroup/getRepository not read
+E319,traced,yes,shell read first; state is a read; writes by session token and sign-in at the authority; scope from the page,"Compose.qvue searched, not read whole; getGroup/getRepository not read"
+E320,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E321,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E322,traced,token,"shell read first; page writes nothing; claim is POST, signed in, confirmed address equal to the sender; scope from the page",getGroup/getRepository not read
+E323,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E324,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E325,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E326,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E327,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E328,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E329,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E330,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E331,traced,yes,"shell read first; getPostLocation, then a redirect on the site; scope from the page",S7-3; getGroup/getRepository not read
+E332,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E333,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E334,traced,yes,shell read first; searchForum; scope from the page,S7-2; getGroup/getRepository not read
+E335,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E336,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E337,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E338,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E339,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E340,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E341,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E342,traced,yes,shell read first; findTags; scope from the page,S7-6; getGroup/getRepository not read
+E343,traced,yes,shell read first; container only; scope from the page,getGroup/getRepository not read
+E344,traced,yes,shell read first; findTopics; scope from the page,getGroup/getRepository not read
+E345,traced,yes,shell read first; getPostHistory and comparePostRevisions; scope from the page,S7-3; getGroup/getRepository not read
+E346,traced,yes,"shell read first; getTopic, getPosts, getPoll, getAttachment; read is POST; scope from the page",S7-3; forms part read; getGroup/getRepository not read
+E347,traced,no,SmithyScope.moderation: Not Found without moderationScope; then staff() or reviewStaff,
+E348,sampled,no,SmithyScope.moderation: Not Found without moderationScope; then staff() or reviewStaff,service traced; form XML not read
+E349,sampled,no,SmithyScope.moderation: Not Found without moderationScope; then staff() or reviewStaff,service traced; form XML not read
+E350,sampled,no,SmithyScope.moderation: Not Found without moderationScope; then staff() or reviewStaff,service traced; form XML not read
+E351,traced,yes,shell read first; feed and legacy are reads through getFeed and resolvePermalink; scope from the page,legacy has no path here; getGroup/getRepository not read
+E352,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E353,traced,yes,shell read first; container only; scope from the page,getGroup/getRepository not read
+E354,sampled,yes,shell read first; getCategory and findTopics; save by session token; scope from the page,form XML not read; getGroup/getRepository not read
+E355,traced,yes,shell read first; findCategories; scope from the page,getGroup/getRepository not read
+E356,traced,yes,shell read first; state is a read; writes by session token and sign-in at the authority; scope from the page,"Compose.qvue searched, not read whole; getGroup/getRepository not read"
+E357,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E358,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E359,traced,token,"shell read first; page writes nothing; claim is POST, signed in, confirmed address equal to the sender; scope from the page",getGroup/getRepository not read
+E360,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E361,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E362,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E363,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E364,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E365,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E366,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E367,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E368,traced,yes,"shell read first; getPostLocation, then a redirect on the site; scope from the page",S7-3; getGroup/getRepository not read
+E369,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E370,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E371,traced,yes,shell read first; searchForum; scope from the page,S7-2; getGroup/getRepository not read
+E372,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E373,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E374,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E375,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E376,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E377,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E378,traced,no,the route map (FORUM_SCREENS) has no path to it: Not Found,map correction
+E379,traced,yes,shell read first; findTags; scope from the page,S7-6; getGroup/getRepository not read
+E380,traced,yes,shell read first; container only; scope from the page,getGroup/getRepository not read
+E381,traced,yes,shell read first; findTopics; scope from the page,getGroup/getRepository not read
+E382,traced,yes,shell read first; getPostHistory and comparePostRevisions; scope from the page,S7-3; getGroup/getRepository not read
+E383,traced,yes,"shell read first; getTopic, getPosts, getPoll, getAttachment; read is POST; scope from the page",S7-3; forms part read; getGroup/getRepository not read
