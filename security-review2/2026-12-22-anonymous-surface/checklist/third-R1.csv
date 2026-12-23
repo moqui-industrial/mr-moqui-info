@@ -1,0 +1,96 @@
+id,kind,entry,source
+E020,protocol,Chat and text bridges: polled and pushed messages,crates/moqui-channels/src
+E032,rust route,/ci/runner/{*rest},crates/moqui-host/src/http.rs:378
+E045,protocol,Vault server and managed instance entry points,"crates/moqui-vault-server, moqui-instance"
+E062,rest,/rest/s1/moqui/terminal/{sessionId}/run,runtime/components/base/tools/service/moqui.rest.xml
+E064,rest,/rest/s1/moqui/terminal/{sessionId}/wait,runtime/components/base/tools/service/moqui.rest.xml
+E087,token-route,/r/<token>,component://mr-boss/screen/RequestIntake.xml token-service=mantle.request.RequestServices.check#IntakeToken title=Send a request
+E089,token-route,/u/<token>,component://mr-boss/screen/Unsubscribe.xml token-service=mantle.party.ConsentServices.check#UnsubscribeToken title=Email preferences post-transition=oneClick
+E108,screen,/assist,components/base/webroot/screen/webroot/assist.xml | transitions: bootstrap constitution constitutionReference conversations conversation turn* cancel* archive* page* mode* summarize* retry* follow* context* submitted* renameConversation* attachConversation* exportConversation* returnHandoff* deciderTicket* decide* allowOnce* grants grants* taskAnswer* takeBack* preview* answer* feedback* tasks prompts mentions documentFiles queued* attachments* document attachment transcribe* speak* textAction* memories memory* skills skill* events settings settings* canvasState* canvasAction* canvasAdjust* canvasProblems* read
+E183,screen,[public-site]/Marketing,components/addon/mr-pass/screen/Marketing.xml
+E192,screen,[public-site]/Sales,components/addon/mr-pass/screen/Sales.xml
+E194,screen,[public-site]/Sales/CustomerOrders,components/addon/mr-pass/screen/Sales/CustomerOrders.xml
+E196,screen,[public-site]/Sales/CustomerQuotes,components/addon/mr-pass/screen/Sales/CustomerQuotes.xml
+E221,screen,[public-site]/Shop/Purchase,components/addon/mr-pass/screen/Shop/Purchase.xml | transitions: quote
+E225,screen,[public-site]/Shop/Subscriptions,components/addon/mr-pass/screen/Shop/Subscriptions.xml | transitions: purchase* method* cancel* resume*
+E226,screen,[public-site]/Shop/Subscriptions/SubscriptionDetail,components/addon/mr-pass/screen/Shop/Subscriptions/SubscriptionDetail.xml
+E227,screen,[public-site]/Shop/Subscriptions/SubscriptionList,components/addon/mr-pass/screen/Shop/Subscriptions/SubscriptionList.xml
+E238,pass operation,GET hub,getAccountHub
+E280,screen,[public-site]/Forum/Bookmarks,components/addon/mr-pass/screen/Forum/Bookmarks.xml | transitions: save*
+E281,screen,[public-site]/Forum/Categories,components/addon/mr-pass/screen/Forum/Categories.xml
+E282,screen,[public-site]/Forum/Categories/CategoryDetail,components/addon/mr-pass/screen/Forum/Categories/CategoryDetail.xml | transitions: save*
+E283,screen,[public-site]/Forum/Categories/List,components/addon/mr-pass/screen/Forum/Categories/List.xml | transitions: save*
+E285,screen,[public-site]/Forum/Drafts,components/addon/mr-pass/screen/Forum/Drafts.xml | transitions: save*
+E288,screen,[public-site]/Forum/Messages,components/addon/mr-pass/screen/Forum/Messages.xml | transitions: save*
+E290,screen,[public-site]/Forum/Messages/List,components/addon/mr-pass/screen/Forum/Messages/List.xml | transitions: save*
+E291,screen,[public-site]/Forum/Moderation,components/addon/mr-pass/screen/Forum/Moderation.xml
+E292,screen,[public-site]/Forum/Moderation/Log,components/addon/mr-pass/screen/Forum/Moderation/Log.xml | transitions: save*
+E293,screen,[public-site]/Forum/Moderation/MemberDetail,components/addon/mr-pass/screen/Forum/Moderation/MemberDetail.xml | transitions: save*
+E294,screen,[public-site]/Forum/Moderation/ReviewDetail,components/addon/mr-pass/screen/Forum/Moderation/ReviewDetail.xml | transitions: save*
+E295,screen,[public-site]/Forum/Moderation/ReviewQueue,components/addon/mr-pass/screen/Forum/Moderation/ReviewQueue.xml | transitions: save*
+E297,screen,[public-site]/Forum/Reports,components/addon/mr-pass/screen/Forum/Reports.xml
+E300,screen,[public-site]/Forum/Settings,components/addon/mr-pass/screen/Forum/Settings.xml
+E301,screen,[public-site]/Forum/Settings/Categories,components/addon/mr-pass/screen/Forum/Settings/Categories.xml | transitions: save*
+E302,screen,[public-site]/Forum/Settings/Import,components/addon/mr-pass/screen/Forum/Settings/Import.xml | transitions: downloadExport save*
+E303,screen,[public-site]/Forum/Settings/Mail,components/addon/mr-pass/screen/Forum/Settings/Mail.xml | transitions: save*
+E304,screen,[public-site]/Forum/Settings/Members,components/addon/mr-pass/screen/Forum/Settings/Members.xml | transitions: save*
+E305,screen,[public-site]/Forum/Settings/Operations,components/addon/mr-pass/screen/Forum/Settings/Operations.xml | transitions: downloadExport save*
+E306,screen,[public-site]/Forum/Settings/Policies,components/addon/mr-pass/screen/Forum/Settings/Policies.xml | transitions: save*
+E308,screen,[public-site]/Forum/Topics,components/addon/mr-pass/screen/Forum/Topics.xml
+E310,screen,[public-site]/Forum/Topics/PostHistory,components/addon/mr-pass/screen/Forum/Topics/PostHistory.xml | transitions: save*
+E316,screen,[public-site]/Smithy/GroupDetail/Forum/Categories,components/addon/mr-pass/screen/Forum/Categories.xml
+E317,screen,[public-site]/Smithy/GroupDetail/Forum/Categories/CategoryDetail,components/addon/mr-pass/screen/Forum/Categories/CategoryDetail.xml | transitions: save*
+E318,screen,[public-site]/Smithy/GroupDetail/Forum/Categories/List,components/addon/mr-pass/screen/Forum/Categories/List.xml | transitions: save*
+E343,screen,[public-site]/Smithy/GroupDetail/Forum/Topics,components/addon/mr-pass/screen/Forum/Topics.xml
+E345,screen,[public-site]/Smithy/GroupDetail/Forum/Topics/PostHistory,components/addon/mr-pass/screen/Forum/Topics/PostHistory.xml | transitions: save*
+E347,screen,[public-site]/Smithy/Moderation/Log,components/addon/mr-pass/screen/Forum/Moderation/Log.xml | transitions: save*
+E348,screen,[public-site]/Smithy/Moderation/MemberDetail,components/addon/mr-pass/screen/Forum/Moderation/MemberDetail.xml | transitions: save*
+E349,screen,[public-site]/Smithy/Moderation/ReviewDetail,components/addon/mr-pass/screen/Forum/Moderation/ReviewDetail.xml | transitions: save*
+E350,screen,[public-site]/Smithy/Moderation/ReviewQueue,components/addon/mr-pass/screen/Forum/Moderation/ReviewQueue.xml | transitions: save*
+E353,screen,[public-site]/Smithy/RepositoryDetail/Forum/Categories,components/addon/mr-pass/screen/Forum/Categories.xml
+E354,screen,[public-site]/Smithy/RepositoryDetail/Forum/Categories/CategoryDetail,components/addon/mr-pass/screen/Forum/Categories/CategoryDetail.xml | transitions: save*
+E355,screen,[public-site]/Smithy/RepositoryDetail/Forum/Categories/List,components/addon/mr-pass/screen/Forum/Categories/List.xml | transitions: save*
+E380,screen,[public-site]/Smithy/RepositoryDetail/Forum/Topics,components/addon/mr-pass/screen/Forum/Topics.xml
+E382,screen,[public-site]/Smithy/RepositoryDetail/Forum/Topics/PostHistory,components/addon/mr-pass/screen/Forum/Topics/PostHistory.xml | transitions: save*
+E448,screen,[public-site]/Smithy/Do,components/addon/mr-pass/screen/Smithy/Do.xml | transitions: requestGroup* createSubgroup* updateGroup* renameGroup* deleteGroup* setGroupMember* leaveGroup* createRepository* updateRepository* setRepositoryVisibility* renameRepository* transferRepository* setRepositoryArchived* deleteRepository* setRepositoryMember* storeBranchRule* deleteBranchRule* storeWebhook* deleteWebhook* testWebhook* createRef* deleteRef* addSshKey* removeSshKey* createAccessToken* revokeAccessToken* storeSmithySettings* decideGroupRequest* setQuota* createIssue* updateIssue* setIssueState* setIssueLabels* setIssueAssignees* setIssueMilestone* setIssueConfidential* storeLabel* deleteLabel* storeMilestone* publishPost* updatePost* setReaction* flagPost* setPreferences* createMergeRequest* updateMergeRequest* setMergeRequestReviewers* submitReview* createReviewComment* resolveReviewThread* setMergeRequestState* mergeMergeRequest* forkRepository* editFile* commitFile* setAgreement* recheckAgreement* declareBotOperator* confirmBotOperator* setScopeForum* reportSmithyTarget* hideSmithyTarget* convertTopicToIssue* storeIssueMailRoute* claimHeldReport* storeCategory* storeRoute* importMbox* inviteListMembers* runPipeline* rerunPipelineRun* cancelPipelineRun* retryJobRun* approvePipelineRun* storeCiSecret* deleteCiSecret* storeCiEnvironment* deleteCiEnvironment* storePipelineSettings* requestDeploy* decideDeploy* cancelDeploy* setGroupLanding* storeRelease* deleteRelease* addReleaseAsset* removeReleaseAsset* storeRedirect* deleteRedirect* importRedirects* heldReport saveBudget* setGitHubSync* startGitHubImport* resumeGitHubImport* cancelGitHubImport* storeMirror* deleteMirror* pushMirror* previewPost*
+E451,screen,[public-site]/Smithy/GroupDetail/Issues,components/addon/mr-pass/screen/Smithy/GroupDetail/Issues.xml
+E453,screen,[public-site]/Smithy/GroupDetail/MergeRequests,components/addon/mr-pass/screen/Smithy/GroupDetail/MergeRequests.xml
+E457,screen,[public-site]/Smithy/GroupDetail/Settings,components/addon/mr-pass/screen/Smithy/GroupDetail/Settings.xml
+E459,screen,[public-site]/Smithy/Import,components/addon/mr-pass/screen/Smithy/Import.xml
+E460,screen,[public-site]/Smithy/Islands,components/addon/mr-pass/screen/Smithy/Islands.xml
+E463,screen,[public-site]/Smithy/Islands/Editor,components/addon/mr-pass/screen/Smithy/Islands/Editor.xml
+E465,screen,[public-site]/Smithy/IssueDetail,components/addon/mr-pass/screen/Smithy/IssueDetail.xml
+E466,screen,[public-site]/Smithy/MergeRequestDetail,components/addon/mr-pass/screen/Smithy/MergeRequestDetail.xml
+E467,screen,[public-site]/Smithy/MergeRequestDetail/Changes,components/addon/mr-pass/screen/Smithy/MergeRequestDetail/Changes.xml
+E468,screen,[public-site]/Smithy/MergeRequestDetail/Checks,components/addon/mr-pass/screen/Smithy/MergeRequestDetail/Checks.xml
+E469,screen,[public-site]/Smithy/MergeRequestDetail/Commits,components/addon/mr-pass/screen/Smithy/MergeRequestDetail/Commits.xml
+E470,screen,[public-site]/Smithy/MergeRequestDetail/Overview,components/addon/mr-pass/screen/Smithy/MergeRequestDetail/Overview.xml
+E471,screen,[public-site]/Smithy/Moderation,components/addon/mr-pass/screen/Smithy/Moderation.xml
+E474,screen,[public-site]/Smithy/New,components/addon/mr-pass/screen/Smithy/New.xml
+E475,screen,[public-site]/Smithy/New/Group,components/addon/mr-pass/screen/Smithy/New/Group.xml
+E476,screen,[public-site]/Smithy/New/Repository,components/addon/mr-pass/screen/Smithy/New/Repository.xml
+E477,screen,[public-site]/Smithy/NewIssue,components/addon/mr-pass/screen/Smithy/NewIssue.xml
+E478,screen,[public-site]/Smithy/NewMergeRequest,components/addon/mr-pass/screen/Smithy/NewMergeRequest.xml
+E486,screen,[public-site]/Smithy/RepositoryDetail/Deployments,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Deployments.xml
+E488,screen,[public-site]/Smithy/RepositoryDetail/Edit,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Edit.xml
+E490,screen,[public-site]/Smithy/RepositoryDetail/Fork,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Fork.xml
+E491,screen,[public-site]/Smithy/RepositoryDetail/Issues,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Issues.xml
+E492,screen,[public-site]/Smithy/RepositoryDetail/Labels,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Labels.xml
+E493,screen,[public-site]/Smithy/RepositoryDetail/MergeRequests,components/addon/mr-pass/screen/Smithy/RepositoryDetail/MergeRequests.xml
+E494,screen,[public-site]/Smithy/RepositoryDetail/Milestones,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Milestones.xml
+E495,screen,[public-site]/Smithy/RepositoryDetail/Pipelines,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Pipelines.xml
+E497,screen,[public-site]/Smithy/RepositoryDetail/Settings,components/addon/mr-pass/screen/Smithy/RepositoryDetail/Settings.xml
+E500,screen,[public-site]/Smithy/Site,components/addon/mr-pass/screen/Smithy/Site.xml
+E501,screen,[public-site]/Smithy/Usage,components/addon/mr-pass/screen/Smithy/Usage.xml
+E555,screen,[public-site]/Account,components/addon/mr-pass/screen/Account.xml
+E557,screen,[public-site]/Account/GitAccess,components/addon/mr-pass/screen/Account/GitAccess.xml
+E559,screen,[public-site]/Account/Invitation,components/addon/mr-pass/screen/Account/Invitation.xml | transitions: save*
+E561,screen,[public-site]/Account/Notifications,components/addon/mr-pass/screen/Account/Notifications.xml | transitions: save*
+E564,screen,[public-site]/Account/Settings,components/addon/mr-pass/screen/Account/Settings.xml | transitions: downloadExport save* avatar*
+E566,screen,[public-site]/Account/Unsubscribe,components/addon/mr-pass/screen/Account/Unsubscribe.xml | transitions: oneClick* save*
+E567,screen,[public-site]/Billing,components/addon/mr-pass/screen/Billing.xml
+E573,screen,[public-site]/Supplier,components/addon/mr-pass/screen/Supplier.xml
+E578,screen,[public-site]/Support,components/addon/mr-pass/screen/Support.xml
+E583,screen,[public-site]/Support/MyCases,components/addon/mr-pass/screen/Support/MyCases.xml
+E584,screen,[public-site]/Support/MyReturns,components/addon/mr-pass/screen/Support/MyReturns.xml
+E587,screen,[public-site]/Support/SupportHome,components/addon/mr-pass/screen/Support/SupportHome.xml

@@ -1,0 +1,96 @@
+id,depth,anonymous,controls,note
+E020,traced,token,"/channels/{bridge}/webhook behind channels@webhooks-enabled; provider signature before parse, missing secret refuses, replay_take, 256 KiB body; media link HMAC with expiry; JMP only from the gateway's domain; receive#Sms number and bridge match, new room caps, spam filter; ingest#Event transport mark; process#InboundItem mapping, member, own-message and reaction checks, text escaped; mesh find#Sender, link code limits, accept#Line","Each kind of message followed from the outside party's words to its room event, receipt or refusal. An outside party posts as its own external actor in a mapped room, never as a user; a linked radio key posts as its user. GroupMe is outbound polls with the owner's token. Not read: the last lines of the GroupMe coordinator (leases) and the later part of send#Message"
+E032,traced,token,"runner_http::serve: bearer, HTTPS, token hash, running job and its id, pool addresses, per-minute limits; artifact store and find_cache by trust class","No answer without a job, runner or pool token; behind git-ci@runner-enabled"
+E045,traced,token,"vault, instance and link services all need sign-in; manager link: client key required, pairing serves only Pair (limited, one-time hashed token of 15 minutes), up role needs a pinned key looked up again at Hello; refuse() and require_verified by call; transit and shares check the pinned key again","The instance of every call is the one the connection's key is pinned to; an id in the request is compared with it or not read. A holder of the link key alone gets no root key, share set, holders or commands. R1-4: a verified instance's deposits have no cap"
+E062,traced,token,"drive.rs caller(): signed-in user with access::check, or a session's HMAC token from this machine only; reaches(); WaitSlot",No request without a user or a valid terminal token gets past caller_and_target; run and wait refuse before they look at a session
+E064,traced,token,"drive.rs caller(): signed-in user with access::check, or a session's HMAC token from this machine only; reaches(); WaitSlot",No request without a user or a valid terminal token gets past caller_and_target; run and wait refuse before they look at a session
+E087,traced,token,"token route check#IntakeToken (shape, project form open); create#IntakeRequest checks token again, honeypot, field and file rules, 30 an hour a form and 5 an address, optional CAPTCHA","One transition, submit (POST, no session token by design). Renders only the project's name, offered types and file limits. Answers only the request id; sender marked not verified"
+E089,traced,token,token route check#UnsubscribeToken; resolve/unsubscribe/apply check the token hash and thruDate again; lookups limited per requester; ListLinks undo window of a day,"state is read only (names, masked address, the party's lists of that organization); unsubscribe, preferences and oneClick change only the token's party; oneClick needs its form field"
+E108,traced,no,"assist::call: Caller::current first for every call name; constitution, constitutionReference, mentions records and documentFiles check ec.user.userId",Every transition refuses a visitor; the POSTs also need the session token
+E183,traced,yes,"Pass.xml always-actions: resolvedSiteId, getSiteInfo; no read of its own","Container: sets passApp and shows its default subscreen; no transitions, no conditions"
+E192,traced,yes,"Pass.xml always-actions: resolvedSiteId, getSiteInfo; no read of its own",Container: sets passApp and shows its default subscreen; no transitions
+E194,traced,no,"screen reads only when siteInfo.authenticated; SalesPortal.findCustomerOrders: served(site), signInRequired, actingFor",Visitor gets the sign-in text; the direct operation is refused too
+E196,traced,no,"screen reads only when siteInfo.authenticated; SalesPortal.findCustomerQuotes: served(site), signInRequired, actingFor",Visitor gets the sign-in text; the direct operation is refused too
+E221,traced,yes,"Shop.xml getShopContext; ShopCatalog.quoteSelection: shopOf (published site, mount, store), merchandising resolve isPublic, variant must be of the product, quantityOf","GET read-only quote: a public product's price, total and label; nothing is added. The page itself is one line of text"
+E225,traced,no,"POST transitions with the session token; ShopSubscriptions.reach: party with a verified address (selfOf); contractReached: store, organization and customerPartyId","purchase, method, cancel and resume are refused with sign-in to a visitor; ids are cleaned; redirects go to fixed paths"
+E226,traced,no,getSubscription: reach and contractReached,Visitor gets the refusal and a sign-in link; another account's contract answers as absent
+E227,traced,no,getSubscriptions: reach,"Visitor gets the refusal and a sign-in link, not the offers"
+E238,traced,no,"AccountHub.getAccountHub: siteOf published, signedIn before any card is asked",A visitor is refused before any card service runs
+E280,traced,no,"View.load/save, Facade.call schema, ForumCore; requireUser or site(siteId,true)","Visitor: needsLogin, no read, no forms; save has no matching form on a bare GET and the authority refuses a visitor"
+E281,traced,yes,"View.load/save, Facade.call schema, ForumCore; categoryAccess canRead",Public categories only; hidden ones answer NotFound; Categories/List has no forms
+E282,traced,yes,"View.load/save, Facade.call schema, ForumCore; categoryAccess canRead",Public categories only; hidden ones answer NotFound; Categories/List has no forms
+E283,traced,yes,"View.load/save, Facade.call schema, ForumCore; categoryAccess canRead",Public categories only; hidden ones answer NotFound; Categories/List has no forms
+E285,traced,no,"View.load/save, Facade.call schema, ForumCore; requireUser or site(siteId,true)","Visitor: needsLogin, no read, no forms; save has no matching form on a bare GET and the authority refuses a visitor"
+E288,traced,no,"View.load/save, Facade.call schema, ForumCore; findConversations requireUser",Messages is a container; its list needs sign-in
+E290,traced,no,"View.load/save, Facade.call schema, ForumCore; findConversations requireUser",Messages is a container; its list needs sign-in
+E291,traced,yes,"Pass.xml always-actions: resolvedSiteId, getSiteInfo; no read of its own",Container for the moderation pages: no transitions; each subscreen refuses a visitor itself
+E292,traced,no,"View.load/save, Facade.call schema, ForumCore; staff()/reviewStaff()/site(siteId,true)","Visitor: needsLogin, no read; save refused (Log has no forms at all)"
+E293,traced,no,"View.load/save, Facade.call schema, ForumCore; staff()/reviewStaff()/site(siteId,true)","Visitor: needsLogin, no read; save refused (Log has no forms at all)"
+E294,traced,no,"View.load/save, Facade.call schema, ForumCore; staff()/reviewStaff()/site(siteId,true)","Visitor: needsLogin, no read; save refused (Log has no forms at all)"
+E295,traced,no,"View.load/save, Facade.call schema, ForumCore; staff()/reviewStaff()/site(siteId,true)","Visitor: needsLogin, no read; save refused (Log has no forms at all)"
+E297,traced,no,"View.load/save, Facade.call schema, ForumCore; receipt requires a user; reportScope(p)","Reports page: reportScope calls staff(site, category) first, so a visitor or an ordinary member is refused"
+E300,traced,no,"View.load/save, Facade.call schema, ForumCore; requireUser or site(siteId,true)","Visitor: needsLogin, no read, no forms; save has no matching form on a bare GET and the authority refuses a visitor"
+E301,traced,no,"View.load/save, Facade.call schema, ForumCore; staff()/reviewStaff()/site(siteId,true)","Visitor: needsLogin, no read; save refused (Log has no forms at all)"
+E302,traced,no,"View.load/save, Facade.call schema, ForumCore; site(siteId,true) or ownerOrOperator; getExport by owner party, expiry and role",downloadExport is a read-only GET whose authority call needs the export's owner; the page needs sign-in
+E303,traced,no,"View.load/save, Facade.call schema, ForumCore; requireUser or site(siteId,true)","Visitor: needsLogin, no read, no forms; save has no matching form on a bare GET and the authority refuses a visitor"
+E304,traced,no,"View.load/save, Facade.call schema, ForumCore; requireUser or site(siteId,true)","Visitor: needsLogin, no read, no forms; save has no matching form on a bare GET and the authority refuses a visitor"
+E305,traced,no,"View.load/save, Facade.call schema, ForumCore; site(siteId,true) or ownerOrOperator; getExport by owner party, expiry and role",downloadExport is a read-only GET whose authority call needs the export's owner; the page needs sign-in
+E306,traced,no,"View.load/save, Facade.call schema, ForumCore; requireUser or site(siteId,true)","Visitor: needsLogin, no read, no forms; save has no matching form on a bare GET and the authority refuses a visitor"
+E308,traced,yes,"View.load/save, Facade.call schema, ForumCore; categoryAccess, topic(), postVisible, historyAccess",Public reads by design. R1-1 (post history of a post with no author) is reached from PostHistory
+E310,traced,yes,"View.load/save, Facade.call schema, ForumCore; categoryAccess, topic(), postVisible, historyAccess",Public reads by design. R1-1 (post history of a post with no author) is reached from PostHistory
+E316,traced,yes,"SmithyRoutes resolveSmithyPath (group view), forumScope limits contactListId to the group's list; View.load/save, Facade.call schema, ForumCore; ","What differs here: the group is resolved with the view check, the category must be the group's own; E345 also has R1-1"
+E317,traced,yes,"SmithyRoutes resolveSmithyPath (group view), forumScope limits contactListId to the group's list; View.load/save, Facade.call schema, ForumCore; ","What differs here: the group is resolved with the view check, the category must be the group's own; E345 also has R1-1"
+E318,traced,yes,"SmithyRoutes resolveSmithyPath (group view), forumScope limits contactListId to the group's list; View.load/save, Facade.call schema, ForumCore; ","What differs here: the group is resolved with the view check, the category must be the group's own; E345 also has R1-1"
+E343,traced,yes,"SmithyRoutes resolveSmithyPath (group view), forumScope limits contactListId to the group's list; View.load/save, Facade.call schema, ForumCore; ","What differs here: the group is resolved with the view check, the category must be the group's own; E345 also has R1-1"
+E345,traced,yes,"SmithyRoutes resolveSmithyPath (group view), forumScope limits contactListId to the group's list; View.load/save, Facade.call schema, ForumCore; ","What differs here: the group is resolved with the view check, the category must be the group's own; E345 also has R1-1"
+E347,traced,no,Smithy/Moderation always-actions: NotFound without moderationScope,A visitor is refused in the parent before any subscreen or its save runs
+E348,traced,no,Smithy/Moderation always-actions: NotFound without moderationScope,A visitor is refused in the parent before any subscreen or its save runs
+E349,traced,no,Smithy/Moderation always-actions: NotFound without moderationScope,A visitor is refused in the parent before any subscreen or its save runs
+E350,traced,no,Smithy/Moderation always-actions: NotFound without moderationScope,A visitor is refused in the parent before any subscreen or its save runs
+E353,traced,yes,"SmithyRoutes resolveSmithyPath (repository view), forumScope limits contactListId to the repository's list; View.load/save, Facade.call schema, ForumCore; ","What differs here: the repository is resolved with the view check, the category must be its own; E382 also has R1-1"
+E354,traced,yes,"SmithyRoutes resolveSmithyPath (repository view), forumScope limits contactListId to the repository's list; View.load/save, Facade.call schema, ForumCore; ","What differs here: the repository is resolved with the view check, the category must be its own; E382 also has R1-1"
+E355,traced,yes,"SmithyRoutes resolveSmithyPath (repository view), forumScope limits contactListId to the repository's list; View.load/save, Facade.call schema, ForumCore; ","What differs here: the repository is resolved with the view check, the category must be its own; E382 also has R1-1"
+E380,traced,yes,"SmithyRoutes resolveSmithyPath (repository view), forumScope limits contactListId to the repository's list; View.load/save, Facade.call schema, ForumCore; ","What differs here: the repository is resolved with the view check, the category must be its own; E382 also has R1-1"
+E382,traced,yes,"SmithyRoutes resolveSmithyPath (repository view), forumScope limits contactListId to the repository's list; View.load/save, Facade.call schema, ForumCore; ","What differs here: the repository is resolved with the view check, the category must be its own; E382 also has R1-1"
+E448,traced,no,"POST only, session token; SmithyForms.run sends a visitor to Login; authority writer()",97 transitions; heldReport is read only and needs a member; saveBudget and setGitHubSync NotFound for a visitor
+E451,traced,yes,"SmithyIssues listCondition, issueAccess (confidential: owner or reporter)",Lists and counts hold only what the caller may read; a confidential issue answers NotFound
+E453,traced,yes,"SmithyReviews listCondition, per-repository rights","Shows only viewable requests, but scans the whole group on each GET: R1-2"
+E457,traced,no,groupSettings: owner or NotFound,No read before the role check
+E459,traced,no,importPageView: NotFound without sign-in; findMirrors ownerOf,Import page
+E460,traced,yes,none needed,"Islands is a container with no actions; Editor is static text and a qvue component, no data"
+E463,traced,yes,none needed,"Islands is a container with no actions; Editor is static text and a qvue component, no data"
+E465,traced,yes,"SmithyIssues listCondition, issueAccess (confidential: owner or reporter)",Lists and counts hold only what the caller may read; a confidential issue answers NotFound
+E466,traced,yes,"SmithyReviews heldRequest, listCondition, commit views without email",Pending or hidden requests answer NotFound to a visitor; text and diffs escaped
+E467,traced,yes,"SmithyReviews heldRequest, listCondition, commit views without email",Pending or hidden requests answer NotFound to a visitor; text and diffs escaped
+E468,traced,yes,heldRequest; requestRuns,Runs of the request; shows them with pipelines turned off: R1-3
+E469,traced,yes,"SmithyReviews heldRequest, listCondition, commit views without email",Pending or hidden requests answer NotFound to a visitor; text and diffs escaped
+E470,traced,yes,"SmithyReviews heldRequest, listCondition, commit views without email",Pending or hidden requests answer NotFound to a visitor; text and diffs escaped
+E471,traced,no,Smithy/Moderation always-actions: NotFound without moderationScope,A visitor is refused in the parent before any subscreen or its save runs
+E474,traced,no,gate: sign-in shown before any read; writes through Smithy/Do,New is a container with links; the fork list on -/forks shows only viewable forks
+E475,traced,no,gate: sign-in shown before any read; writes through Smithy/Do,New is a container with links; the fork list on -/forks shows only viewable forks
+E476,traced,no,gate: sign-in shown before any read; writes through Smithy/Do,New is a container with links; the fork list on -/forks shows only viewable forks
+E477,traced,no,gate: sign-in shown before any read; writes through Smithy/Do,New is a container with links; the fork list on -/forks shows only viewable forks
+E478,traced,no,gate: sign-in shown before any read; writes through Smithy/Do,New is a container with links; the fork list on -/forks shows only viewable forks
+E486,traced,no,requireRoleRead: AuthenticationRequired for a visitor,Deployments and environments need a member role
+E488,traced,no,gate: sign-in shown before any read; writes through Smithy/Do,New is a container with links; the fork list on -/forks shows only viewable forks
+E490,traced,no,gate: sign-in shown before any read; writes through Smithy/Do,New is a container with links; the fork list on -/forks shows only viewable forks
+E491,traced,yes,"SmithyIssues listCondition, issueAccess (confidential: owner or reporter)",Lists and counts hold only what the caller may read; a confidential issue answers NotFound
+E492,traced,yes,"findLabels, findMilestones with listCondition counts",Labels and milestones of a viewable repository
+E493,traced,yes,"SmithyReviews heldRequest, listCondition, commit views without email",Pending or hidden requests answer NotFound to a visitor; text and diffs escaped
+E494,traced,yes,"findLabels, findMilestones with listCondition counts",Labels and milestones of a viewable repository
+E495,traced,yes,requirePipelines on the page; run visible by held check,Page refuses when pipelines are off; the direct operations do not: R1-3
+E497,traced,no,repositorySettings: Maintainer or NotFound,No read before the role check
+E500,traced,no,site(): NotFound without canManageSite,
+E501,traced,no,accountUsage: NotFound without sign-in,
+E555,traced,yes,"Pass.xml always-actions: resolvedSiteId, getSiteInfo; returnTo compared with mount prefixes only","Container: picks a style, reads nothing, no transitions"
+E557,traced,no,"gitAccess: sign-in, NotFound with no Smithy mount",
+E559,traced,token,"inspectInvitation by token hash, site and expiry; redeemInvitation requireUser and the verified invited address",A link's holder sees only that it is valid and until when
+E561,traced,no,"View.load/save, Facade.call schema, ForumCore; requireUser",needsLogin for a visitor; avatar is a POST with the session token needing a profile; downloadExport by owner
+E564,traced,no,"View.load/save, Facade.call schema, ForumCore; requireUser",needsLogin for a visitor; avatar is a POST with the session token needing a profile; downloadExport by owner
+E566,traced,token,"optOut: token hash, site and expiry; applyOptOut limited to the token's party and scope or the whole site",oneClick is a POST without a session token by design; inspectOptOut names a category only when the recipient may still read it
+E567,traced,yes,"Pass.xml always-actions: resolvedSiteId, getSiteInfo; no read of its own",Container: sets passApp and shows its default subscreen; no transitions
+E573,traced,yes,"Pass.xml always-actions: resolvedSiteId, getSiteInfo; no read of its own",Container: sets passApp and shows its default subscreen; no transitions
+E578,traced,yes,"Pass.xml always-actions: resolvedSiteId, getSiteInfo; no read of its own",Container: sets passApp and shows its default subscreen; no transitions
+E583,traced,no,"screen reads only when authenticated; SupportPortal.findCustomerCases: served, signInRequired, actingFor, own case or administrator",
+E584,traced,no,"screen reads only when authenticated; CustomerReturns.findCustomerReturns: served, signInRequired, actingFor",
+E587,traced,yes,"SupportPortal.getSupportHome: served, helpSources RecPublic only for a visitor, published and unrestricted pages",Titles of public help articles; the query is cut to 200 characters
